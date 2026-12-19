@@ -1,122 +1,313 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mohamed Refaei - Islamic Knowledge and Education">
-  <title>Mohamed Refaei | Islamic Knowledge & Education</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f8f7f2;
-      color: #183d32;
-    }
-    header {
-      background: #123c32;
-      color: white;
-      padding: 22px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
-    header h2 { margin: 0; letter-spacing: 1px; }
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 8px;
-      font-size: 14px;
-    }
-    .hero {
-      text-align: center;
-      padding: 95px 20px;
-      background: linear-gradient(135deg, #123c32, #205b49);
-      color: white;
-    }
-    .hero h1 { font-size: 42px; margin: 10px; }
-    .hero p { font-size: 18px; color: #ead9a8; }
-    .hero button {
-      background: #d7bd78;
-      color: #183d32;
-      border: 0;
-      padding: 14px 28px;
-      border-radius: 6px;
-      font-weight: bold;
-      cursor: pointer;
-    }
-    main { max-width: 1050px; margin: auto; padding: 45px 20px; }
-    .intro { text-align: center; margin-bottom: 40px; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
-    .card {
-      background: white;
-      padding: 28px 20px;
-      border-radius: 12px;
-      border: 1px solid #e6e1d3;
-      text-align: center;
-    }
-    .card h3 { color: #a1813f; }
-    footer {
-      background: #123c32;
-      color: white;
-      text-align: center;
-      padding: 25px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed Refaei | Islamic Knowledge & Education</title>
+<style>
+:root {
+  --green: #102f27;
+  --gold: #c9a45c;
+  --cream: #f8f6ef;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  color: #24332d;
+  background: var(--cream);
+  line-height: 1.7;
+}
+header {
+  background: var(--green);
+  color: white;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo { font-size: 23px; font-weight: bold; }
+.logo span, footer span { color: var(--gold); }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 9px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+nav a:hover { color: var(--gold); }
+.hero {
+  background: linear-gradient(120deg, #102f27, #1d5140);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero h1 {
+  font-size: clamp(34px, 6vw, 60px);
+  line-height: 1.2;
+  max-width: 850px;
+  margin: 0 auto 20px;
+}
+.hero p {
+  font-size: 19px;
+  color: #e5e1d5;
+  max-width: 650px;
+  margin: 0 auto 30px;
+}
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #172b23;
+  text-decoration: none;
+  padding: 13px 27px;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  margin: 7px;
+}
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+}
+section {
+  padding: 70px 8%;
+  text-align: center;
+}
+.section-title {
+  font-size: 36px;
+  color: var(--green);
+  margin: 0 0 12px;
+}
+.subtitle {
+  color: #777;
+  max-width: 700px;
+  margin: 0 auto 35px;
+}
+.about {
+  max-width: 850px;
+  margin: auto;
+  font-size: 18px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+  text-align: left;
+}
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 8px;
+  border-bottom: 4px solid var(--gold);
+  box-shadow: 0 5px 20px #102f2710;
+}
+.card h3 {
+  color: var(--green);
+  font-size: 22px;
+  margin-top: 0;
+}
+.card p { color: #666; }
+.card a {
+  color: #96712e;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+}
+.dark { background: #eae8df; }
+.cta {
+  background: var(--green);
+  color: white;
+}
+.cta h2 {
+  font-size: 34px;
+  color: white;
+}
+.cta p { color: #e1e5df; }
+footer {
+  background: #0a211b;
+  color: #ddd;
+  text-align: center;
+  padding: 30px 15px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+#arabic { display: none; }
+@media (max-width: 600px) {
+  header { justify-content: center; text-align: center; }
+  nav a { margin: 5px; font-size: 12px; }
+  .hero { padding: 75px 18px; }
+  section { padding: 55px 6%; }
+}
+</style>
 </head>
 <body>
-  <header>
-    <h2>MOHAMED REFAEI</h2>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#library">Library</a>
-      <a href="#academy">Academy</a>
-    </nav>
-  </header>
 
-  <section class="hero">
-    <p>ISLAMIC KNOWLEDGE & EDUCATION</p>
-    <h1>Learn. Understand. Practice.</h1>
-    <p>Authentic Islamic Knowledge for Everyone</p>
-    <button onclick="document.getElementById('library').scrollIntoView({behavior:'smooth'})">
-      Explore the Library
-    </button>
-  </section>
+<header>
+  <div class="logo">MOHAMED <span>REFAEI</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#academy">Academy</a>
+    <a href="#library">Library</a>
+    <a href="#contact">Contact</a>
+    <a href="#" onclick="toggleLanguage(); return false;">العربية</a>
+  </nav>
+</header>
 
-  <main>
-    <section class="intro" id="about">
-      <h2>Welcome to My Educational Platform</h2>
-      <p>A place for learning the Quran, Arabic, Tajweed and Islamic Studies.</p>
-    </section>
+<div id="english">
 
-    <section class="grid" id="library">
-      <div class="card">
-        <h3>Islamic Library</h3>
-        <p>Books, articles and Islamic research.</p>
-      </div>
-      <div class="card">
-        <h3>Quran & Tajweed</h3>
-        <p>Learn to read and recite the Holy Quran.</p>
-      </div>
-      <div class="card" id="academy">
-        <h3>Online Academy</h3>
-        <p>Structured courses and educational lessons.</p>
-      </div>
-      <div class="card">
-        <h3>Friday Khutbahs</h3>
-        <p>Sermons, reminders and lectures.</p>
-      </div>
-    </section>
-  </main>
+<section class="hero" id="home">
+  <h1>A Journey of Knowledge and Faith</h1>
+  <p>Discover the beauty of the Quran, Arabic language, and Islamic knowledge through authentic learning and meaningful education.</p>
+  <a class="btn" href="#academy">Explore the Academy</a>
+  <a class="btn btn-outline" href="#library">Explore the Library</a>
+</section>
 
-  <footer>
-    <p>© 2026 Mohamed Refaei. All rights reserved.</p>
-  </footer>
+<section id="about">
+  <h2 class="section-title">About Mohamed Refaei</h2>
+  <p class="subtitle">Islamic Knowledge & Education</p>
+  <div class="about">
+    <p>Welcome! I am Mohamed Refaei, an Imam, Khatib, and Quran and Arabic teacher.</p>
+    <p>My mission is to make authentic Islamic knowledge accessible to students around the world through clear explanations, structured courses, and a love of learning.</p>
+  </div>
+</section>
+
+<section class="dark" id="academy">
+  <h2 class="section-title">Islamic Online Academy</h2>
+  <p class="subtitle">Learn at your own pace through organized educational programs.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Quran & Tajweed</h3>
+      <p>Learn to read the Holy Quran correctly, improve your recitation, and study the rules of Tajweed.</p>
+      <a href="#contact">Discover Courses →</a>
+    </div>
+    <div class="card">
+      <h3>Arabic Language</h3>
+      <p>Build your Arabic skills step by step, from reading and vocabulary to understanding and speaking.</p>
+      <a href="#contact">Discover Courses →</a>
+    </div>
+    <div class="card">
+      <h3>Islamic Studies</h3>
+      <p>Explore Aqeedah, Seerah, Hadith, Fiqh, and Islamic manners through structured lessons.</p>
+      <a href="#contact">Discover Courses →</a>
+    </div>
+  </div>
+</section>
+
+<section id="library">
+  <h2 class="section-title">Knowledge Library</h2>
+  <p class="subtitle">A growing collection of educational resources for students and seekers of knowledge.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Islamic Books</h3>
+      <p>Useful books and reading resources in Islamic studies.</p>
+    </div>
+    <div class="card">
+      <h3>Friday Sermons</h3>
+      <p>Khutbah topics, reminders, and beneficial lessons.</p>
+    </div>
+    <div class="card">
+      <h3>Articles & Research</h3>
+      <p>Reflections and educational writings on Islamic knowledge.</p>
+    </div>
+    <div class="card">
+      <h3>Quran Reflections</h3>
+      <p>Learn meanings and lessons from the Book of Allah.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <h2>Begin Your Journey of Learning</h2>
+  <p>Take the next step in learning Quran, Arabic, and Islamic knowledge.</p>
+  <a class="btn" href="https://islamson.com">Visit IslamSon Academy</a>
+</section>
+
+</div>
+
+<div id="arabic" dir="rtl">
+
+<section class="hero">
+  <h1>رحلة في العلم والإيمان</h1>
+  <p>اكتشف جمال القرآن الكريم واللغة العربية والعلوم الإسلامية من خلال تعلم أصيل وتعليم هادف.</p>
+  <a class="btn" href="#academy">اكتشف الأكاديمية</a>
+  <a class="btn btn-outline" href="#library">اكتشف المكتبة</a>
+</section>
+
+<section>
+  <h2 class="section-title">عن محمد الرفاعي</h2>
+  <p class="about">مرحبًا بكم. أنا محمد الرفاعي، إمام وخطيب ومعلم للقرآن الكريم واللغة العربية. رسالتي نشر العلم الشرعي الصحيح وتيسير تعلمه للطلاب حول العالم.</p>
+</section>
+
+<section class="dark">
+  <h2 class="section-title">الأكاديمية الإسلامية</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>القرآن والتجويد</h3>
+      <p>تعلم قراءة القرآن الكريم قراءة صحيحة ودراسة أحكام التجويد.</p>
+    </div>
+    <div class="card">
+      <h3>اللغة العربية</h3>
+      <p>تعلم اللغة العربية خطوة بخطوة.</p>
+    </div>
+    <div class="card">
+      <h3>الدراسات الإسلامية</h3>
+      <p>دراسة العقيدة والسيرة والحديث والفقه والآداب الإسلامية.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">المكتبة العلمية</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>الكتب الإسلامية</h3>
+      <p>مصادر وكتب نافعة في العلوم الإسلامية.</p>
+    </div>
+    <div class="card">
+      <h3>الخطب والدروس</h3>
+      <p>موضوعات ومواعظ ودروس نافعة.</p>
+    </div>
+    <div class="card">
+      <h3>المقالات والبحوث</h3>
+      <p>كتابات علمية وتربوية.</p>
+    </div>
+    <div class="card">
+      <h3>تدبر القرآن</h3>
+      <p>تعلم المعاني والدروس المستفادة من كتاب الله.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>ابدأ رحلتك في طلب العلم</h2>
+  <p>خطوتك القادمة في تعلم القرآن والعربية والعلوم الإسلامية.</p>
+  <a class="btn" href="https://islamson.com">زيارة أكاديمية إسلام سون</a>
+</section>
+
+</div>
+
+<footer>
+  <p>MOHAMED <span>REFAEI</span> | Islamic Knowledge & Education</p>
+  <p>© 2026 All Rights Reserved.</p>
+</footer>
+
+<script>
+function toggleLanguage() {
+  let en = document.getElementById('english');
+  let ar = document.getElementById('arabic');
+  let isArabic = ar.style.display === 'block';
+
+  ar.style.display = isArabic ? 'none' : 'block';
+  en.style.display = isArabic ? 'block' : 'none';
+  document.documentElement.lang = isArabic ? 'en' : 'ar';
+}
+</script>
+
 </body>
 </html>
