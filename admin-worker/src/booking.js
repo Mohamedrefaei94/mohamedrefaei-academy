@@ -18,6 +18,7 @@ export const DEFAULT_SETTINGS = {
   featuredVideo: "",
   arabicTitles: {},
   hiddenVideos: [],
+  adminEmails: ["mouhamedaborefei561@gmail.com"],
   certificates: [],
   msgPackage: "Assalamu alaikum wa rahmatullahi wa barakatuh. I would like to book the {n}-lesson package (${amount}).",
   msgSingle: "Assalamu alaikum wa rahmatullahi wa barakatuh. I would like to book one single lesson (${amount}).",
@@ -257,7 +258,7 @@ async function listUsers(env) {
 function publicUser(u) {
   return {
     id: u.id, name: u.name, email: u.email, credits: u.credits || 0,
-    createdAt: u.createdAt, bookings: u.bookings || [], lastPackage: u.lastPackage || null,
+    createdAt: u.createdAt, bookings: u.bookings || [], lastPackage: u.lastPackage || null, role: u.role || "student",
   };
 }
 
@@ -347,14 +348,14 @@ function authPages() {
 <button id="go" style="margin-top:16px">${T("Create account", "إنشاء الحساب")}</button>
 <div id="msg" class="msg"></div>
 </div>
-<p class="muted">${T("Already have an account?", "عندك حساب؟")} <a href="/login">${T("Log in", "دخول")}</a></p>
+<p style="margin-top:18px"><a class="btn ghost" href="/login">${T("Log in", "دخول")}</a></p>
 <script>
 var $=function(i){return document.getElementById(i)};
 function show(t){var m=$('msg');m.textContent=t;m.className='msg err';}
 $('go').addEventListener('click',function(){
   var b=this;b.disabled=true;
   fetch('/api/auth/signup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:$('name').value,email:$('email').value,password:$('password').value})})
-   .then(function(r){return r.json()}).then(function(d){b.disabled=false;if(d.ok){location.href='/account';}else{show(window.__t(d.en||d.error||'Something went wrong',d.error||'حصل خطأ'));}})
+   .then(function(r){return r.json()}).then(function(d){b.disabled=false;if(d.ok){location.href=d.redirect||'/account';}else{show(window.__t(d.en||d.error||'Something went wrong',d.error||'حصل خطأ'));}})
    .catch(function(){b.disabled=false;show(window.__t('Connection problem','مشكلة في الاتصال'));});
 });
 </script>`,
@@ -369,14 +370,14 @@ $('go').addEventListener('click',function(){
 <button id="go" style="margin-top:16px">${T("Log in", "دخول")}</button>
 <div id="msg" class="msg"></div>
 </div>
-<p class="muted">${T("No account yet?", "معندكش حساب؟")} <a href="/signup">${T("Create one", "افتح حساب جديد")}</a></p>
+<p style="margin-top:18px"><a class="btn" href="/signup">${T("Create account", "افتح حساب جديد")}</a></p>
 <script>
 var $=function(i){return document.getElementById(i)};
 function show(t){var m=$('msg');m.textContent=t;m.className='msg err';}
 $('go').addEventListener('click',function(){
   var b=this;b.disabled=true;
   fetch('/api/auth/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:$('email').value,password:$('password').value})})
-   .then(function(r){return r.json()}).then(function(d){b.disabled=false;if(d.ok){location.href='/account';}else{show(window.__t(d.en||d.error||'Something went wrong',d.error||'حصل خطأ'));}})
+   .then(function(r){return r.json()}).then(function(d){b.disabled=false;if(d.ok){location.href=d.redirect||'/account';}else{show(window.__t(d.en||d.error||'Something went wrong',d.error||'حصل خطأ'));}})
    .catch(function(){b.disabled=false;show(window.__t('Connection problem','مشكلة في الاتصال'));});
 });
 </script>`,
@@ -576,6 +577,7 @@ function loadArTitles(){
 }
 function load(){api('/api/admin/data').then(function(d){if(d.ok){window.__arTitles=d.settings.arabicTitles||{};render(d);loadArTitles();}else show(window.__t('Wrong password','كلمة السر غلط'),false);});}
 $('load').addEventListener('click',function(){pass=$('pass').value;load();});
+fetch('/api/admin/data',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({})}).then(function(r){return r.json()}).then(function(d){if(d&&d.ok){window.__arTitles=d.settings.arabicTitles||{};render(d);loadArTitles();}}).catch(function(){});
 $('open').addEventListener('click',function(){
   var times=$('times').value.split(/[\n,]+/).map(function(t){return t.trim();}).filter(Boolean);
   if(!$('date').value||!times.length){show(window.__t('Enter a date and times','اكتب التاريخ والمواعيد'),false);return;}
@@ -623,15 +625,17 @@ export async function handleBookingApi(request, env, path) {
     if (password.length < 6) return j({ error: "كلمة السر ٦ حروف على الأقل", en: "Password must be at least 6 characters" }, 400);
     if (await findUser(env, email)) return j({ error: "فيه حساب بالبريد ده بالفعل", en: "An account with this email already exists" }, 409);
     const salt = randomId(8);
+    const admins = (settings.adminEmails || []).map(function (e) { return String(e).toLowerCase(); });
+    const role = admins.indexOf(email) >= 0 ? "admin" : "student";
     const user = {
-      id: randomId(8), name: name, email: email, salt: salt,
+      id: randomId(8), name: name, email: email, salt: salt, role: role,
       hash: await pbkdf2(password, salt), createdAt: new Date().toISOString(),
       credits: 0, bookings: [],
     };
     await putJson(env, userKey(email), user);
     await putJson(env, "userid:" + user.id, user);
     const headers = { "Set-Cookie": await makeCookie(env, user.id) };
-    return new Response(JSON.stringify({ ok: true }), { status: 200, headers: Object.assign({ "Content-Type": "application/json" }, headers) });
+    return new Response(JSON.stringify({ ok: true, redirect: role === "admin" ? "/manage" : "/account" }), { status: 200, headers: Object.assign({ "Content-Type": "application/json" }, headers) });
   }
 
   if (path === "/api/auth/login") {
@@ -641,7 +645,7 @@ export async function handleBookingApi(request, env, path) {
     if (!user) return j({ error: "البريد أو كلمة السر غلط", en: "Wrong email or password" }, 401);
     const hash = await pbkdf2(password, user.salt);
     if (hash !== user.hash) return j({ error: "البريد أو كلمة السر غلط", en: "Wrong email or password" }, 401);
-    return new Response(JSON.stringify({ ok: true }), {
+    return new Response(JSON.stringify({ ok: true, redirect: (user.role === "admin") ? "/manage" : "/account" }), {
       status: 200,
       headers: { "Content-Type": "application/json", "Set-Cookie": await makeCookie(env, user.id) },
     });
@@ -787,8 +791,9 @@ export async function handleBookingApi(request, env, path) {
   /* admin (panel passcode) */
   if (path.indexOf("/api/admin/") === 0) {
     const pass = String(body.pass || "");
-    const ok = pass ? await checkPanelPass(env, pass) : false;
-    if (!ok) return j({ error: "كلمة السر غلط" }, 401);
+    const passOk = pass ? await checkPanelPass(env, pass) : false;
+    const sessionAdmin = Boolean(user && user.role === "admin");
+    if (!passOk && !sessionAdmin) return j({ error: "كلمة السر غلط", en: "Wrong password" }, 401);
 
     if (path === "/api/admin/data") {
       return j({
