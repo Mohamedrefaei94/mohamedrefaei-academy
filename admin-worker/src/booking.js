@@ -66,12 +66,14 @@ function esc(s) {
     .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 
+const T = (en, ar) => `<span data-en="${esc(en)}" data-ar="${esc(ar)}">${esc(en)}</span>`;
+
 function page({ title, body, user }) {
   const nav = user
-    ? `<nav><a href="/account">حسابي</a><a href="/articles">المقالات</a><a href="/">الرئيسية</a><a href="#" id="logout">خروج</a></nav>`
-    : `<nav><a href="/login">دخول</a><a href="/signup">حساب جديد</a><a href="/articles">المقالات</a><a href="/">الرئيسية</a></nav>`;
+    ? `<nav><a href="/account">${T("My account", "حسابي")}</a><a href="/articles">${T("Articles", "المقالات")}</a><a href="/">${T("Home", "الرئيسية")}</a><a href="#" id="logout">${T("Log out", "خروج")}</a><button id="langBtn" type="button">العربية</button></nav>`
+    : `<nav><a href="/login">${T("Log in", "دخول")}</a><a href="/signup">${T("Create account", "حساب جديد")}</a><a href="/articles">${T("Articles", "المقالات")}</a><a href="/">${T("Home", "الرئيسية")}</a><button id="langBtn" type="button">العربية</button></nav>`;
   return `<!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -88,10 +90,27 @@ ${nav}
 <main class="wrap">
 ${body}
 </main>
-<footer>© 2026 Mohamed Refaei · الأكاديمية</footer>
+<footer>© 2026 Mohamed Refaei · Academy</footer>
 <script>
-var lo=document.getElementById('logout');
-if(lo){lo.addEventListener('click',function(e){e.preventDefault();fetch('/api/auth/logout',{method:'POST'}).then(function(){location.href='/login';});});}
+(function(){
+var K="mrf_lang";
+function apply(l){
+  document.documentElement.lang=l;
+  document.documentElement.dir=(l==="ar"?"rtl":"ltr");
+  document.querySelectorAll("[data-en]").forEach(function(el){el.textContent=el.getAttribute("data-"+l);});
+  document.querySelectorAll("[data-ph-en]").forEach(function(el){el.placeholder=el.getAttribute("data-ph-"+l);});
+  var b=document.getElementById("langBtn");if(b)b.textContent=(l==="ar"?"English":"العربية");
+  window.__lang=l;
+}
+window.__setLang=function(l){try{localStorage.setItem(K,l);}catch(e){}apply(l);if(window.__afterLang)window.__afterLang(l);};
+window.__t=function(en,ar){return window.__lang==="ar"?ar:en;};
+var saved=null;try{saved=localStorage.getItem(K);}catch(e){}
+apply(saved||"en");
+var lb=document.getElementById("langBtn");
+if(lb)lb.addEventListener("click",function(){window.__setLang(window.__lang==="ar"?"en":"ar");});
+var lo=document.getElementById("logout");
+if(lo){lo.addEventListener("click",function(e){e.preventDefault();fetch("/api/auth/logout",{method:"POST"}).then(function(){location.href="/login";});});}
+})();
 </script>
 </body>
 </html>`;
@@ -318,47 +337,47 @@ async function paypalCapture(env, settings, orderId) {
 function authPages() {
   return {
     signup: page({
-      title: "حساب جديد",
-      body: `<h1>افتح حساب طالب</h1>
-<p class="lead">التسجيل مجاني، وبمجرد ما تعمل حساب تبقى طالب في الأكاديمية.</p>
+      title: "Create account",
+      body: `<h1>${T("Create a student account", "افتح حساب طالب")}</h1>
+<p class="lead">${T("Signing up is free. Once you have an account you are a student in the academy.", "التسجيل مجاني، وبمجرد ما تعمل حساب تبقى طالب في الأكاديمية.")}</p>
 <div class="card">
-<label for="name">الاسم</label><input id="name" type="text" autocomplete="name">
-<label for="email">البريد الإلكتروني</label><input id="email" type="email" autocomplete="email">
-<label for="password">كلمة السر</label><input id="password" type="password" autocomplete="new-password">
-<button id="go" style="margin-top:16px">إنشاء الحساب</button>
+<label for="name">${T("Name", "الاسم")}</label><input id="name" type="text" autocomplete="name">
+<label for="email">${T("Email", "البريد الإلكتروني")}</label><input id="email" type="email" autocomplete="email">
+<label for="password">${T("Password", "كلمة السر")}</label><input id="password" type="password" autocomplete="new-password">
+<button id="go" style="margin-top:16px">${T("Create account", "إنشاء الحساب")}</button>
 <div id="msg" class="msg"></div>
 </div>
-<p class="muted">عندك حساب؟ <a href="/login">دخول</a></p>
+<p class="muted">${T("Already have an account?", "عندك حساب؟")} <a href="/login">${T("Log in", "دخول")}</a></p>
 <script>
 var $=function(i){return document.getElementById(i)};
-function show(t,ok){var m=$('msg');m.textContent=t;m.className='msg '+(ok?'ok':'err');}
+function show(t){var m=$('msg');m.textContent=t;m.className='msg err';}
 $('go').addEventListener('click',function(){
   var b=this;b.disabled=true;
   fetch('/api/auth/signup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:$('name').value,email:$('email').value,password:$('password').value})})
-   .then(function(r){return r.json()}).then(function(d){b.disabled=false;if(d.ok){location.href='/account';}else{show(d.error||'حصل خطأ',false);}})
-   .catch(function(){b.disabled=false;show('مشكلة في الاتصال',false);});
+   .then(function(r){return r.json()}).then(function(d){b.disabled=false;if(d.ok){location.href='/account';}else{show(window.__t(d.en||d.error||'Something went wrong',d.error||'حصل خطأ'));}})
+   .catch(function(){b.disabled=false;show(window.__t('Connection problem','مشكلة في الاتصال'));});
 });
 </script>`,
     }),
     login: page({
-      title: "دخول",
-      body: `<h1>تسجيل الدخول</h1>
-<p class="lead">ادخل على حسابك عشان تحجز مواعيدك.</p>
+      title: "Log in",
+      body: `<h1>${T("Log in", "تسجيل الدخول")}</h1>
+<p class="lead">${T("Log in to book your lessons.", "ادخل على حسابك عشان تحجز مواعيدك.")}</p>
 <div class="card">
-<label for="email">البريد الإلكتروني</label><input id="email" type="email" autocomplete="email">
-<label for="password">كلمة السر</label><input id="password" type="password" autocomplete="current-password">
-<button id="go" style="margin-top:16px">دخول</button>
+<label for="email">${T("Email", "البريد الإلكتروني")}</label><input id="email" type="email" autocomplete="email">
+<label for="password">${T("Password", "كلمة السر")}</label><input id="password" type="password" autocomplete="current-password">
+<button id="go" style="margin-top:16px">${T("Log in", "دخول")}</button>
 <div id="msg" class="msg"></div>
 </div>
-<p class="muted">معندكش حساب؟ <a href="/signup">افتح حساب جديد</a></p>
+<p class="muted">${T("No account yet?", "معندكش حساب؟")} <a href="/signup">${T("Create one", "افتح حساب جديد")}</a></p>
 <script>
 var $=function(i){return document.getElementById(i)};
-function show(t,ok){var m=$('msg');m.textContent=t;m.className='msg '+(ok?'ok':'err');}
+function show(t){var m=$('msg');m.textContent=t;m.className='msg err';}
 $('go').addEventListener('click',function(){
   var b=this;b.disabled=true;
   fetch('/api/auth/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:$('email').value,password:$('password').value})})
-   .then(function(r){return r.json()}).then(function(d){b.disabled=false;if(d.ok){location.href='/account';}else{show(d.error||'حصل خطأ',false);}})
-   .catch(function(){b.disabled=false;show('مشكلة في الاتصال',false);});
+   .then(function(r){return r.json()}).then(function(d){b.disabled=false;if(d.ok){location.href='/account';}else{show(window.__t(d.en||d.error||'Something went wrong',d.error||'حصل خطأ'));}})
+   .catch(function(){b.disabled=false;show(window.__t('Connection problem','مشكلة في الاتصال'));});
 });
 </script>`,
     }),
@@ -378,34 +397,34 @@ function accountPage(user, settings) {
   const price = settings.pricePerLesson;
   const packages = (settings.packages || []).map((n) => {
     const msg = String(settings.msgPackage || "").replace(/\{n\}/g, n).replace(/\{amount\}/g, n * price);
-    return `<div class="pkg"><div class="n">${n}</div><div class="p">حصة شهريًا</div><div class="p">${money(n * price, settings.currency)}</div><a class="btn" href="${esc(waLink(settings, msg))}" target="_blank" rel="noopener">اطلب الباقة</a></div>`;
+    return `<div class="pkg"><div class="n">${n}</div><div class="p">${T("lessons / month", "حصة شهريًا")}</div><div class="p">${money(n * price, settings.currency)}</div><a class="btn" href="${esc(waLink(settings, msg))}" target="_blank" rel="noopener">${T("Request package", "اطلب الباقة")}</a></div>`;
   }).join("");
   const singleMsg = String(settings.msgSingle || "").replace(/\{amount\}/g, price);
   const single = settings.singleLessonEnabled === false ? "" :
-    `<div class="pkg"><div class="n">1</div><div class="p">درس واحد</div><div class="p">${money(price, settings.currency)}</div><a class="btn" href="${esc(waLink(settings, singleMsg))}" target="_blank" rel="noopener">اطلب درس</a></div>`;
+    `<div class="pkg"><div class="n">1</div><div class="p">${T("Single lesson", "درس واحد")}</div><div class="p">${money(price, settings.currency)}</div><a class="btn" href="${esc(waLink(settings, singleMsg))}" target="_blank" rel="noopener">${T("Request lesson", "اطلب درس")}</a></div>`;
   return page({
-    title: "حسابي",
+    title: "My account",
     user,
-    body: `<h1>أهلاً ${esc(user.name)}</h1>
-<p class="lead">رصيدك: <b>${user.credits || 0}</b> حصة · مدة الحصة ${settings.lessonMinutes} دقيقة</p>
+    body: `<h1>${T("Welcome, ", "أهلاً ")}${esc(user.name)}</h1>
+<p class="lead">${T("Your balance: ", "رصيدك: ")}<b>${user.credits || 0}</b> ${T("lessons", "حصة")} · ${T("lesson length ", "مدة الحصة ")}${settings.lessonMinutes} ${T("minutes", "دقيقة")}</p>
 <div id="msg" class="msg"></div>
 
-<h2>الباقات</h2>
-<p class="muted">سعر الحصة ${money(settings.pricePerLesson, settings.currency)} · الباقات بتتجدد شهريًا. اختار الباقة وهتفتح واتساب برسالة جاهزة للشيخ، وبعد ما يأكد الدفع يفعّل رصيدك ويظهر هنا.</p>
+<h2>${T("Packages", "الباقات")}</h2>
+<p class="muted">${T("Price per lesson " + money(settings.pricePerLesson, settings.currency) + ". Pick a package and WhatsApp opens with a ready message for the teacher; your balance appears here once he confirms the payment.", "سعر الحصة " + money(settings.pricePerLesson, settings.currency) + " · الباقات بتتجدد شهريًا. اختار الباقة وهتفتح واتساب برسالة جاهزة للشيخ، وبعد ما يأكد الدفع يفعّل رصيدك ويظهر هنا.")}</p>
 <div class="grid" id="pkgs">${single}${packages}</div>
 
-<h2>المواعيد المتاحة</h2>
-<div id="slots"><p class="muted">جارٍ التحميل…</p></div>
+<h2>${T("Available times", "المواعيد المتاحة")}</h2>
+<div id="slots"><p class="muted">${T("Loading…", "جارٍ التحميل…")}</p></div>
 
-<h2>حجوزاتي</h2>
-<div id="bookings"><p class="muted">جارٍ التحميل…</p></div>
+<h2>${T("My bookings", "حجوزاتي")}</h2>
+<div id="bookings"><p class="muted">${T("Loading…", "جارٍ التحميل…")}</p></div>
 <script>
 var $=function(i){return document.getElementById(i)};
 function show(t,ok){var m=$('msg');m.textContent=t;m.className='msg '+(ok?'ok':'err');}
 function loadSlots(){
   fetch('/api/slots').then(function(r){return r.json()}).then(function(d){
     var box=$('slots');
-    if(!d.slots||!d.slots.length){box.innerHTML='<div class="empty">مفيش مواعيد متاحة حاليًا. افتح الباقات وانتظر الشيخ يفتح مواعيد جديدة.</div>';return;}
+    if(!d.slots||!d.slots.length){box.innerHTML='<div class="empty">'+window.__t('No times open right now. Your balance stays until new times are opened.','مفيش مواعيد متاحة حاليًا. رصيدك محفوظ لحد ما تتفتح مواعيد جديدة.')+'</div>';return;}
     var byDate={},order=[];
     d.slots.forEach(function(s){if(!byDate[s.date]){byDate[s.date]=[];order.push(s.date);}byDate[s.date].push(s);});
     box.innerHTML=order.map(function(dt){
@@ -417,7 +436,7 @@ function loadSlots(){
         b.disabled=true;
         fetch('/api/book',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slotKey:b.dataset.key})})
           .then(function(r){return r.json()}).then(function(d){
-            if(d.ok){location.href='/booking/'+d.bookingId;}else{b.disabled=false;show(d.error||'تعذر الحجز',false);}
+            if(d.ok){location.href='/booking/'+d.bookingId;}else{b.disabled=false;show(window.__t(d.en||d.error||'Could not book',d.error||'تعذر الحجز'),false);}
           });
       });
     });
@@ -426,21 +445,22 @@ function loadSlots(){
 function loadBookings(){
   fetch('/api/me').then(function(r){return r.json()}).then(function(d){
     var box=$('bookings');
-    if(!d.bookings||!d.bookings.length){box.innerHTML='<div class="empty">مفيش حجوزات لسه.</div>';return;}
+    if(!d.bookings||!d.bookings.length){box.innerHTML='<div class="empty">'+window.__t('No bookings yet.','مفيش حجوزات لسه.')+'</div>';return;}
     box.innerHTML=d.bookings.map(function(b){
-      var st=b.status==='confirmed'?'مؤكد':(b.status==='cancelled'?'ملغي':'بانتظار الدفع');
-      return '<div class="row"><span><b>'+b.date+' · '+b.time+'</b><br><span class="muted">'+b.minutes+' دقيقة · '+st+'</span></span>'+
-        (b.status==='confirmed'?'<button class="ghost" data-cancel="'+b.id+'">إلغاء</button>':'')+'</div>';
+      var st=b.status==='confirmed'?window.__t('Confirmed','مؤكد'):(b.status==='cancelled'?window.__t('Cancelled','ملغي'):window.__t('Pending','بانتظار الدفع'));
+      return '<div class="row"><span><b>'+b.date+' · '+b.time+'</b><br><span class="muted">'+b.minutes+' '+window.__t('min','دقيقة')+' · '+st+'</span></span>'+
+        (b.status==='confirmed'?'<button class="ghost" data-cancel="'+b.id+'">'+window.__t('Cancel','إلغاء')+'</button>':'')+'</div>';
     }).join('');
     box.querySelectorAll('[data-cancel]').forEach(function(b){
       b.addEventListener('click',function(){
-        if(!confirm('تأكيد الإلغاء؟'))return;
+        if(!confirm(window.__t('Cancel this booking?','تأكيد الإلغاء؟')))return;
         fetch('/api/cancel',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({bookingId:b.dataset.cancel})})
-          .then(function(r){return r.json()}).then(function(d){show(d.ok?d.note:(d.error||'تعذر الإلغاء'),d.ok);loadBookings();});
+          .then(function(r){return r.json()}).then(function(d){show(d.ok?window.__t(d.noteEn||d.note,d.note):window.__t(d.en||d.error||'Could not cancel',d.error||'تعذر الإلغاء'),d.ok);loadBookings();});
       });
     });
   });
 }
+window.__afterLang=function(){loadSlots();loadBookings();};
 loadSlots();loadBookings();
 </script>`,
   });
@@ -449,63 +469,64 @@ loadSlots();loadBookings();
 function bookingPage(user, booking) {
   const cancelled = booking.status === "cancelled";
   return page({
-    title: "تأكيد الحجز",
+    title: "Booking",
     user,
-    body: `<h1>${cancelled ? "الحجز ملغي" : "تم تأكيد حجزك"}</h1>
-<p class="lead">${cancelled ? "الحجز ده اتلغى." : "الموعد محفوظ باسمك."}</p>
+    body: `<h1>${cancelled ? T("Booking cancelled", "الحجز ملغي") : T("Your booking is confirmed", "تم تأكيد حجزك")}</h1>
+<p class="lead">${cancelled ? T("This booking was cancelled.", "الحجز ده اتلغى.") : T("The time is saved under your name.", "الموعد محفوظ باسمك.")}</p>
 <div class="card">
-<div class="row"><span>التاريخ</span><b>${esc(booking.date)}</b></div>
-<div class="row"><span>الوقت</span><b>${esc(booking.time)}</b></div>
-<div class="row"><span>المدة</span><b>${booking.minutes} دقيقة</b></div>
-<div class="row"><span>الحالة</span><b>${cancelled ? "ملغي" : "مؤكد"}</b></div>
+<div class="row"><span>${T("Date", "التاريخ")}</span><b>${esc(booking.date)}</b></div>
+<div class="row"><span>${T("Time", "الوقت")}</span><b>${esc(booking.time)}</b></div>
+<div class="row"><span>${T("Length", "المدة")}</span><b>${booking.minutes} ${T("minutes", "دقيقة")}</b></div>
+<div class="row"><span>${T("Status", "الحالة")}</span><b>${cancelled ? T("Cancelled", "ملغي") : T("Confirmed", "مؤكد")}</b></div>
 </div>
-<p class="muted">رقم الحجز: ${esc(booking.id)}</p>
-<p><a class="btn" href="/account">رجوع لحسابي</a></p>`,
+<p class="muted">${T("Booking number: ", "رقم الحجز: ")}${esc(booking.id)}</p>
+<p><a class="btn" href="/account">${T("Back to my account", "رجوع لحسابي")}</a></p>`,
   });
 }
 
 export function managePage() {
   return page({
-    title: "المواعيد والإعدادات",
-    body: `<h1>المواعيد والإعدادات</h1>
-<p class="lead">افتح المواعيد اللي الطلاب يحجزوا فيها، وظبط السعر والمدة وسياسة الإلغاء.</p>
+    title: "Times & settings",
+    body: `<h1>${T("Times and settings", "المواعيد والإعدادات")}</h1>
+<p class="lead">${T("Open the times students can book, and set the price, lesson length and cancellation policy.", "افتح المواعيد اللي الطلاب يحجزوا فيها، وظبط السعر والمدة وسياسة الإلغاء.")}</p>
 <div class="card">
-<label for="pass">كلمة سر اللوحة</label><input id="pass" type="password" autocomplete="current-password">
-<button id="load" style="margin-top:14px">تحميل</button>
+<label for="pass">${T("Panel password", "كلمة سر اللوحة")}</label><input id="pass" type="password" autocomplete="current-password">
+<button id="load" style="margin-top:14px">${T("Load", "تحميل")}</button>
 <div id="msg" class="msg"></div>
 </div>
 
 <div id="panel" style="display:none">
-<h2>فتح مواعيد</h2>
+<h2>${T("Open times", "فتح مواعيد")}</h2>
 <div class="card">
-<label for="date">التاريخ</label><input id="date" type="date">
-<label for="times">المواعيد (سطر لكل موعد، مثال 16:00)</label><textarea id="times" placeholder="16:00&#10;17:00&#10;18:30"></textarea>
-<button id="open" style="margin-top:12px">افتح المواعيد</button>
+<label for="date">${T("Date", "التاريخ")}</label><input id="date" type="date">
+<label for="times">${T("Times (one per line, e.g. 16:00)", "المواعيد (سطر لكل موعد، مثال 16:00)")}</label><textarea id="times" placeholder="16:00&#10;17:00&#10;18:30"></textarea>
+<button id="open" style="margin-top:12px">${T("Open times", "افتح المواعيد")}</button>
 </div>
 
-<h2>المواعيد</h2>
+<h2>${T("Times", "المواعيد")}</h2>
 <div id="slots" class="card"><p class="muted">—</p></div>
 
-<h2>الإعدادات</h2>
+<h2>${T("Settings", "الإعدادات")}</h2>
 <div class="card">
-<label for="price">سعر الحصة (دولار)</label><input id="price" type="number" min="1" step="1">
-<label for="minutes">مدة الحصة (دقيقة)</label><input id="minutes" type="number" min="15" step="5">
-<label for="cancelHours">سياسة الإلغاء: عدد الساعات قبل الموعد</label><input id="cancelHours" type="number" min="0" step="1">
-<label for="packages">الباقات (أرقام مفصولة بفاصلة)</label><input id="packages" type="text">
-<label for="whatsapp">رقم واتساب (بكود الدولة بدون +)</label><input id="whatsapp" type="text" inputmode="tel">
-<label for="msgPackage">رسالة الباقة (استخدم {n} و{amount})</label><textarea id="msgPackage" style="min-height:80px"></textarea>
-<label for="msgSingle">رسالة الدرس الواحد (استخدم {amount})</label><textarea id="msgSingle" style="min-height:80px"></textarea>
-<label for="heroVideo">لينك الفيديو التعريفي (يوتيوب — سيبه فاضي لو مفيش)</label><input id="heroVideo" type="text" placeholder="https://www.youtube.com/watch?v=...">
-<label for="certs">صور الشهادات (لينك صورة في كل سطر)</label><textarea id="certs" style="min-height:80px"></textarea>
-<label for="featuredVideo">لينك الفيديو المميز (يوتيوب أو شورت — لو فاضي يظهر الأكثر مشاهدة تلقائيًا)</label><input id="featuredVideo" type="text" placeholder="https://youtu.be/... او https://www.youtube.com/shorts/...">
-<h2 style="margin-top:26px">عناوين عربية للفيديوهات</h2>
-<p class="muted">العنوان العربي بيظهر في النسخة العربية بدل عنوان يوتيوب. سيب الخانة فاضية لو مش عايز تغيير.</p>
-<div class="card" id="arTitles"><p class="muted">اضغط تحميل الأول.</p></div>
-<button id="saveAr" style="margin-top:12px">حفظ العناوين العربية</button>
-<button id="save" style="margin-top:12px">حفظ الإعدادات</button>
+<label for="price">${T("Price per lesson (USD)", "سعر الحصة (دولار)")}</label><input id="price" type="number" min="1" step="1">
+<label for="minutes">${T("Lesson length (minutes)", "مدة الحصة (دقيقة)")}</label><input id="minutes" type="number" min="15" step="5">
+<label for="cancelHours">${T("Free cancellation window (hours before the lesson)", "سياسة الإلغاء: عدد الساعات قبل الموعد")}</label><input id="cancelHours" type="number" min="0" step="1">
+<label for="packages">${T("Packages (numbers separated by commas)", "الباقات (أرقام مفصولة بفاصلة)")}</label><input id="packages" type="text">
+<label for="whatsapp">${T("WhatsApp number (country code, no +)", "رقم واتساب (بكود الدولة بدون +)")}</label><input id="whatsapp" type="text" inputmode="tel">
+<label for="msgPackage">${T("Package message (use {n} and {amount})", "رسالة الباقة (استخدم {n} و{amount})")}</label><textarea id="msgPackage" style="min-height:80px"></textarea>
+<label for="msgSingle">${T("Single lesson message (use {amount})", "رسالة الدرس الواحد (استخدم {amount})")}</label><textarea id="msgSingle" style="min-height:80px"></textarea>
+<label for="heroVideo">${T("Intro video link (YouTube, leave empty if none)", "لينك الفيديو التعريفي (يوتيوب — سيبه فاضي لو مفيش)")}</label><input id="heroVideo" type="text" placeholder="https://www.youtube.com/watch?v=...">
+<label for="certs">${T("Certificate images (one link per line)", "صور الشهادات (لينك صورة في كل سطر)")}</label><textarea id="certs" style="min-height:80px"></textarea>
+<label for="featuredVideo">${T("Featured video link (YouTube or Shorts; if empty the latest video shows)", "لينك الفيديو المميز (يوتيوب أو شورت — لو فاضي يظهر آخر فيديو)")}</label><input id="featuredVideo" type="text" placeholder="https://youtu.be/...">
+<button id="save" style="margin-top:12px">${T("Save settings", "حفظ الإعدادات")}</button>
 </div>
 
-<h2>الطلاب</h2>
+<h2>${T("Arabic titles for videos", "عناوين عربية للفيديوهات")}</h2>
+<p class="muted">${T("Shown in the Arabic version instead of the YouTube title. Leave empty to keep the original.", "العنوان العربي بيظهر في النسخة العربية بدل عنوان يوتيوب. سيب الخانة فاضية لو مش عايز تغيير.")}</p>
+<div class="card" id="arTitles"><p class="muted">${T("Press Load first.", "اضغط تحميل الأول.")}</p></div>
+<button id="saveAr" style="margin-top:12px">${T("Save Arabic titles", "حفظ العناوين العربية")}</button>
+
+<h2>${T("Students", "الطلاب")}</h2>
 <div id="students" class="card"><p class="muted">—</p></div>
 </div>
 <script>
@@ -520,21 +541,21 @@ function render(d){
   var s=d.settings;
   $('price').value=s.pricePerLesson;$('minutes').value=s.lessonMinutes;$('cancelHours').value=s.cancelHours;$('packages').value=(s.packages||[]).join(', ');
   $('whatsapp').value=s.whatsappNumber||'';$('msgPackage').value=s.msgPackage||'';$('msgSingle').value=s.msgSingle||'';
-  $('heroVideo').value=s.heroVideo||'';$('certs').value=(s.certificates||[]).join('\\n');$('featuredVideo').value=s.featuredVideo||'';
+  $('heroVideo').value=s.heroVideo||'';$('certs').value=(s.certificates||[]).join('\n');$('featuredVideo').value=s.featuredVideo||'';
   var today=new Date().toISOString().slice(0,10);
   var upcoming=(d.slots||[]).filter(function(x){return x.date>=today;});
   $('slots').innerHTML=upcoming.length?upcoming.map(function(x){
-    var badge=x.status==='booked'?('محجوز · '+(x.studentName||'')):'متاح';
+    var badge=x.status==='booked'?(window.__t('Booked · ','محجوز · ')+(x.studentName||'')):window.__t('Open','متاح');
     return '<div class="row"><span><b>'+x.date+' · '+x.time+'</b> <span class="muted">'+badge+'</span></span>'+
-      (x.status==='open'?'<button class="danger" data-remove="'+x.key+'">حذف</button>':'')+'</div>';
-  }).join(''):'<div class="empty">مفيش مواعيد مفتوحة.</div>';
+      (x.status==='open'?'<button class="danger" data-remove="'+x.key+'">'+window.__t('Delete','حذف')+'</button>':'')+'</div>';
+  }).join(''):'<div class="empty">'+window.__t('No open times.','مفيش مواعيد مفتوحة.')+'</div>';
   $('slots').querySelectorAll('[data-remove]').forEach(function(b){
     b.addEventListener('click',function(){api('/api/admin/slots',{action:'remove',key:b.dataset.remove}).then(function(r){if(r.ok)load();});});
   });
   $('students').innerHTML=(d.students&&d.students.length)?d.students.map(function(u){
-    return '<div class="row"><span><b>'+u.name+'</b><br><span class="muted">'+u.email+' · رصيد '+u.credits+'</span></span>'+
+    return '<div class="row"><span><b>'+u.name+'</b><br><span class="muted">'+u.email+' · '+window.__t('balance ','رصيد ')+u.credits+'</span></span>'+
       '<span><button data-credit="'+u.email+'" data-n="4">+4</button> <button data-credit="'+u.email+'" data-n="8">+8</button></span></div>';
-  }).join(''):'<div class="empty">مفيش طلاب مسجلين لسه.</div>';
+  }).join(''):'<div class="empty">'+window.__t('No students yet.','مفيش طلاب مسجلين لسه.')+'</div>';
   $('students').querySelectorAll('[data-credit]').forEach(function(b){
     b.addEventListener('click',function(){api('/api/admin/students',{action:'credit',email:b.dataset.credit,lessons:parseInt(b.dataset.n,10)}).then(function(r){if(r.ok)load();});});
   });
@@ -545,32 +566,33 @@ function loadArTitles(){
     var seen={},list=[];
     [f.featured,f.latest].concat(f.top||[]).forEach(function(v){if(v&&v.id&&!seen[v.id]){seen[v.id]=1;list.push(v);}});
     var box=$('arTitles');
-    if(!list.length){box.innerHTML='<div class="empty">مفيش فيديوهات متاحة دلوقتي.</div>';return;}
+    if(!list.length){box.innerHTML='<div class="empty">'+window.__t('No videos available right now.','مفيش فيديوهات متاحة دلوقتي.')+'</div>';return;}
     box.innerHTML=list.map(function(v){
       var cur=(window.__arTitles&&window.__arTitles[v.id])||v.titleAr||'';
       return '<label style="font-size:13px;color:#7b8880">'+(v.title||v.id)+'</label>'+
-        '<input data-ar-id="'+v.id+'" type="text" value="'+String(cur).replace(/"/g,'&quot;')+'" placeholder="العنوان بالعربي">';
+        '<input data-ar-id="'+v.id+'" type="text" value="'+String(cur).replace(/"/g,'&quot;')+'" placeholder="'+window.__t('Arabic title','العنوان بالعربي')+'">';
     }).join('');
   });
 }
-function load(){api('/api/admin/data').then(function(d){if(d.ok){window.__arTitles=d.settings.arabicTitles||{};render(d);loadArTitles();}else show(d.error||'كلمة السر غلط',false);});}
+function load(){api('/api/admin/data').then(function(d){if(d.ok){window.__arTitles=d.settings.arabicTitles||{};render(d);loadArTitles();}else show(window.__t('Wrong password','كلمة السر غلط'),false);});}
+$('load').addEventListener('click',function(){pass=$('pass').value;load();});
+$('open').addEventListener('click',function(){
+  var times=$('times').value.split(/[\n,]+/).map(function(t){return t.trim();}).filter(Boolean);
+  if(!$('date').value||!times.length){show(window.__t('Enter a date and times','اكتب التاريخ والمواعيد'),false);return;}
+  api('/api/admin/slots',{action:'open',date:$('date').value,times:times}).then(function(d){show(d.ok?window.__t('Opened ','تم فتح ')+d.opened+window.__t(' time(s)',' موعد'):window.__t('Error','خطأ'),d.ok);load();});
+});
+$('save').addEventListener('click',function(){
+  api('/api/admin/settings',{settings:{pricePerLesson:parseInt($('price').value,10)||15,lessonMinutes:parseInt($('minutes').value,10)||45,cancelHours:parseInt($('cancelHours').value,10)||0,packages:$('packages').value.split(',').map(function(x){return parseInt(x,10);}).filter(function(x){return x>0;}),whatsappNumber:$('whatsapp').value.replace(/[^0-9]/g,''),msgPackage:$('msgPackage').value,msgSingle:$('msgSingle').value,heroVideo:$('heroVideo').value.trim(),featuredVideo:$('featuredVideo').value.trim(),certificates:$('certs').value.split(/\\n+/).map(function(x){return x.trim();}).filter(Boolean)}})
+    .then(function(d){show(d.ok?window.__t('Settings saved','تم حفظ الإعدادات'):window.__t('Error','خطأ'),d.ok);load();});
+});
 $('saveAr').addEventListener('click',function(){
   var obj={};
   document.querySelectorAll('#arTitles input[data-ar-id]').forEach(function(i){
     var v=i.value.trim();if(v)obj[i.getAttribute('data-ar-id')]=v;
   });
-  api('/api/admin/settings',{settings:{arabicTitles:obj}}).then(function(d){show(d.ok?'تم حفظ العناوين':'خطأ: '+(d.error||''),d.ok);load();});
+  api('/api/admin/settings',{settings:{arabicTitles:obj}}).then(function(d){show(d.ok?window.__t('Titles saved','تم حفظ العناوين'):window.__t('Error','خطأ'),d.ok);load();});
 });
-$('load').addEventListener('click',function(){pass=$('pass').value;load();});
-$('open').addEventListener('click',function(){
-  var times=$('times').value.split(/[\\n,]+/).map(function(t){return t.trim();}).filter(Boolean);
-  if(!$('date').value||!times.length){show('اكتب التاريخ والمواعيد',false);return;}
-  api('/api/admin/slots',{action:'open',date:$('date').value,times:times}).then(function(d){show(d.ok?'تم فتح '+d.opened+' موعد':'خطأ: '+(d.error||''),d.ok);load();});
-});
-$('save').addEventListener('click',function(){
-  api('/api/admin/settings',{settings:{pricePerLesson:parseInt($('price').value,10)||15,lessonMinutes:parseInt($('minutes').value,10)||45,cancelHours:parseInt($('cancelHours').value,10)||0,packages:$('packages').value.split(',').map(function(x){return parseInt(x,10);}).filter(function(x){return x>0;}),whatsappNumber:$('whatsapp').value.replace(/[^0-9]/g,''),msgPackage:$('msgPackage').value,msgSingle:$('msgSingle').value,heroVideo:$('heroVideo').value.trim(),featuredVideo:$('featuredVideo').value.trim(),certificates:$('certs').value.split(/\\n+/).map(function(x){return x.trim();}).filter(Boolean)}})
-    .then(function(d){show(d.ok?'تم حفظ الإعدادات':'خطأ: '+(d.error||''),d.ok);load();});
-});
+window.__afterLang=function(){if(pass)load();};
 </script>`,
   });
 }
@@ -596,10 +618,10 @@ export async function handleBookingApi(request, env, path) {
     const name = String(body.name || "").trim().slice(0, 80);
     const email = String(body.email || "").trim().toLowerCase();
     const password = String(body.password || "");
-    if (name.length < 2) return j({ error: "اكتب اسمك" }, 400);
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return j({ error: "البريد غير صحيح" }, 400);
-    if (password.length < 6) return j({ error: "كلمة السر ٦ حروف على الأقل" }, 400);
-    if (await findUser(env, email)) return j({ error: "فيه حساب بالبريد ده بالفعل" }, 409);
+    if (name.length < 2) return j({ error: "اكتب اسمك", en: "Enter your name" }, 400);
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return j({ error: "البريد غير صحيح", en: "That email is not valid" }, 400);
+    if (password.length < 6) return j({ error: "كلمة السر ٦ حروف على الأقل", en: "Password must be at least 6 characters" }, 400);
+    if (await findUser(env, email)) return j({ error: "فيه حساب بالبريد ده بالفعل", en: "An account with this email already exists" }, 409);
     const salt = randomId(8);
     const user = {
       id: randomId(8), name: name, email: email, salt: salt,
@@ -616,9 +638,9 @@ export async function handleBookingApi(request, env, path) {
     const email = String(body.email || "").trim().toLowerCase();
     const password = String(body.password || "");
     const user = await findUser(env, email);
-    if (!user) return j({ error: "البريد أو كلمة السر غلط" }, 401);
+    if (!user) return j({ error: "البريد أو كلمة السر غلط", en: "Wrong email or password" }, 401);
     const hash = await pbkdf2(password, user.salt);
-    if (hash !== user.hash) return j({ error: "البريد أو كلمة السر غلط" }, 401);
+    if (hash !== user.hash) return j({ error: "البريد أو كلمة السر غلط", en: "Wrong email or password" }, 401);
     return new Response(JSON.stringify({ ok: true }), {
       status: 200,
       headers: { "Content-Type": "application/json", "Set-Cookie": await makeCookie(env, user.id) },
@@ -635,7 +657,7 @@ export async function handleBookingApi(request, env, path) {
   const user = await currentUser(request, env);
 
   if (path === "/api/me") {
-    if (!user) return j({ error: "مش مسجل دخول" }, 401);
+    if (!user) return j({ error: "مش مسجل دخول", en: "Please log in first" }, 401);
     return j({
       user: publicUser(user), settings: {
         pricePerLesson: settings.pricePerLesson, currency: settings.currency,
@@ -654,9 +676,9 @@ export async function handleBookingApi(request, env, path) {
     if (!user) return j({ error: "سجّل دخول الأول" }, 401);
     const key = String(body.slotKey || "");
     const slot = await getJson(env, "slot:" + key, null);
-    if (!slot) return j({ error: "الموعد غير موجود" }, 404);
-    if (slot.status !== "open") return j({ error: "الموعد اتحجز بالفعل" }, 409);
-    if ((user.credits || 0) < 1) return j({ error: "محتاج باقة الأول: اشترِ باقة عشان تحجز" }, 402);
+    if (!slot) return j({ error: "الموعد غير موجود", en: "That time is no longer available" }, 404);
+    if (slot.status !== "open") return j({ error: "الموعد اتحجز بالفعل", en: "That time was just booked" }, 409);
+    if ((user.credits || 0) < 1) return j({ error: "محتاج باقة الأول: اشترِ باقة عشان تحجز", en: "You need a package first: request a package, then book" }, 402);
     const id = randomId(6);
     const booking = {
       id: id, key: key, studentId: user.id, studentName: user.name, email: user.email,
@@ -677,8 +699,8 @@ export async function handleBookingApi(request, env, path) {
   if (path === "/api/cancel") {
     if (!user) return j({ error: "سجّل دخول الأول" }, 401);
     const booking = await getJson(env, "booking:" + String(body.bookingId || ""), null);
-    if (!booking || booking.studentId !== user.id) return j({ error: "الحجز غير موجود" }, 404);
-    if (booking.status !== "confirmed") return j({ error: "الحجز مش مؤكد" }, 409);
+    if (!booking || booking.studentId !== user.id) return j({ error: "الحجز غير موجود", en: "Booking not found" }, 404);
+    if (booking.status !== "confirmed") return j({ error: "الحجز مش مؤكد", en: "This booking is not confirmed" }, 409);
     const start = new Date(booking.date + "T" + booking.time + ":00+02:00").getTime();
     const hours = (start - Date.now()) / 3600000;
     const free = hours >= (settings.cancelHours || 0);
@@ -699,6 +721,7 @@ export async function handleBookingApi(request, env, path) {
     return j({
       ok: true, refunded: free,
       note: free ? "تم الإلغاء ورجع الرصيد." : "تم الإلغاء، والحصة بتتحسب لأن الإلغاء أقل من " + settings.cancelHours + " ساعة قبل الموعد.",
+      noteEn: free ? "Cancelled and your lesson credit is back." : "Cancelled. The lesson is counted because it is within " + settings.cancelHours + " hours of the start.",
     });
   }
 
