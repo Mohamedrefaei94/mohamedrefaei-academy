@@ -363,7 +363,10 @@ function renderLibrary(){
     else{a.style.opacity=".72";}
     var ic=document.createElement("div");ic.className="symbol";ic.textContent=LIBICONS[c.slug]||"📚";
     var h=document.createElement("h3");h.textContent=isAr?c.ar:c.en;
-    var p=document.createElement("p");p.textContent=soon?(isAr?"قريبًا":"Coming soon"):(c.count+" "+(isAr?"عنصر":"items"));
+    var p=document.createElement("p");
+    if(soon){p.textContent=isAr?"قريبًا":"Coming soon";}
+    else if(isAr){p.textContent=c.count+" عنصر";}
+    else{p.textContent=c.count+(c.count===1?" item":" items");}
     a.appendChild(ic);a.appendChild(h);a.appendChild(p);
     box.appendChild(a);
   });
