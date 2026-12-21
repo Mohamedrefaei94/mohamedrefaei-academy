@@ -364,7 +364,7 @@ function renderLib(){
   box.innerHTML=CATS.map(function(c){
     var soon=!c.count;
     var name=isAr?c.ar:c.en;
-    var sub=soon?window.__t('Coming soon','قريبًا'):(c.count+' '+window.__t(c.count===1?'item':'items','عنصر'));
+    var sub=soon?window.__t('Coming soon','قريبًا'):(c.count+' '+(c.count===1?window.__t('item','عنصر'):window.__t('items','عناصر')));
     var inner='<div class="symbol">'+(ICONS[c.slug]||'📚')+'</div><h3>'+name+'</h3><p>'+sub+'</p>';
     if(soon)return '<div class="card lib-card" style="opacity:.72">'+inner+'</div>';
     return '<a class="card lib-card" href="/library/'+c.slug+'" style="text-decoration:none;color:inherit">'+inner+'</a>';
@@ -393,7 +393,7 @@ function renderCat(){
       +'<div class="empty">'+window.__t('Material for this section is being prepared and will be added here soon.','بنحضّر محتوى القسم ده وهيتم إضافته هنا قريبًا.')+'</div>';
     return;
   }
-  var html='<h1>'+(isAr?CAT.ar:CAT.en)+'</h1><p class="lead">'+items.length+' '+window.__t(items.length===1?'item':'items','عنصر')+'</p><div class="card-grid">';
+  var html='<h1>'+(isAr?CAT.ar:CAT.en)+'</h1><p class="lead">'+items.length+' '+(items.length===1?window.__t('item','عنصر'):window.__t('items','عناصر'))+'</p><div class="card-grid">';
   html+=items.map(function(it){
     var href=it.kind==='article'?('/articles/'+it.slug):('https://www.youtube.com/watch?v='+it.youtube);
     var meta=(it.date||'')+(it.series?' · '+it.series:'');

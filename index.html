@@ -366,7 +366,7 @@ function renderLibrary(){
     var h=document.createElement("h3");h.textContent=isAr?c.ar:c.en;
     var p=document.createElement("p");
     if(soon){p.textContent=isAr?"قريبًا":"Coming soon";}
-    else if(isAr){p.textContent=c.count+" عنصر";}
+    else if(isAr){p.textContent=c.count+(c.count===1?" عنصر":" عناصر");}
     else{p.textContent=c.count+(c.count===1?" item":" items");}
     a.appendChild(ic);a.appendChild(h);a.appendChild(p);
     box.appendChild(a);
