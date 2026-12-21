@@ -54,6 +54,18 @@ footer{background:#092b24;color:white;text-align:center;padding:25px}
 
 
 footer .socials{justify-content:center;margin:16px auto 12px}
+
+.search{width:100%;max-width:460px;display:block;margin:0 auto 14px;padding:13px 15px;border:1px solid #d8d4c6;border-radius:10px;font-family:Arial,sans-serif;font-size:17px;background:#fff;color:#26342e}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:0 auto 24px;max-width:900px}
+.chip{background:#fff;border:1px solid #d6ad58;color:#103d32;border-radius:20px;padding:7px 14px;font-size:15px;cursor:pointer}
+.chip.on{background:#d6ad58;color:#092b24}
+
+/* readable type */
+body{font-size:19px;line-height:1.8}
+nav a{font-size:18px}
+.section-title h2{font-size:34px}
+footer{font-size:15px}
+@media(max-width:650px){body{font-size:18px}nav a{font-size:17px}.section-title h2{font-size:28px}}
 @media(max-width:980px){header .socials{display:none}}
 
 
@@ -179,18 +191,31 @@ function listPage() {
   const body = `<div class="page">
 <h1>المقالات والفتاوى</h1>
 <p class="lead">مقالات وفتاوى ودروس مكتوبة.</p>
+<input id="q" class="search" type="search" placeholder="ابحث في المقالات…" aria-label="بحث">
 <div id="list" class="card-grid"><p class="meta">جارٍ التحميل…</p></div>
 </div>
 <script>
-fetch('/api/items?kind=articles').then(function(r){return r.json()}).then(function(d){
+var all=[];
+function render(){
   var box=document.getElementById('list');
-  if(!d.items||!d.items.length){box.outerHTML='<div class="empty">لا توجد مقالات منشورة بعد.</div>';return;}
-  box.innerHTML=d.items.map(function(it){
+  var q=(document.getElementById('q').value||'').trim().toLowerCase();
+  var items=all.filter(function(it){
+    if(!q)return true;
+    return ((it.title||'')+' '+(it.excerpt||'')+' '+(it.kindLabel||'')).toLowerCase().indexOf(q)>=0;
+  });
+  if(!all.length){box.innerHTML='<div class="empty">لا توجد مقالات منشورة بعد.</div>';return;}
+  if(!items.length){box.innerHTML='<div class="empty">مفيش نتايج للبحث ده.</div>';return;}
+  box.innerHTML=items.map(function(it){
     return '<article class="card"><div class="meta">'+it.date+' · '+(it.kindLabel||'')+'</div><h3><a href="/articles/'+it.slug+'">'+it.title+'</a></h3><div class="excerpt">'+(it.excerpt||'')+'</div><a class="more" href="/articles/'+it.slug+'">اقرأ المزيد</a></article>';
   }).join('');
-}).catch(function(){document.getElementById('list').outerHTML='<div class="empty">تعذر تحميل المقالات.</div>';});
+}
+fetch('/api/items?kind=articles').then(function(r){return r.json()}).then(function(d){
+  all=d.items||[];render();
+  document.getElementById('q').addEventListener('input',render);
+}).catch(function(){document.getElementById('list').innerHTML='<div class="empty">تعذر تحميل المقالات.</div>';});
 </script>`;
   return page({ title: "المقالات والفتاوى", body });
+}
 }
 
 function articlePage(slug) {
@@ -216,22 +241,50 @@ function videosPage() {
   const body = `<div class="page">
 <h1>الأكاديمية بالفيديوهات</h1>
 <p class="lead">دروس مصورة مرتبة في سلاسل.</p>
+<input id="q" class="search" type="search" placeholder="ابحث في الفيديوهات…" aria-label="بحث">
+<div class="chips" id="chips"></div>
 <div id="list"><p class="meta">جارٍ التحميل…</p></div>
 </div>
 <script>
-fetch('/api/items?kind=videos').then(function(r){return r.json()}).then(function(d){
+var all=[], series='';
+function render(){
   var box=document.getElementById('list');
-  if(!d.items||!d.items.length){box.innerHTML='<div class="empty">لا توجد فيديوهات منشورة بعد.</div>';return;}
+  var q=(document.getElementById('q').value||'').trim().toLowerCase();
+  var items=all.filter(function(v){
+    if(series&&(v.series||'فيديوهات')!==series)return false;
+    if(!q)return true;
+    return ((v.title||'')+' '+(v.desc||'')+' '+(v.series||'')).toLowerCase().indexOf(q)>=0;
+  });
+  if(!all.length){box.innerHTML='<div class="empty">لا توجد فيديوهات منشورة بعد.</div>';return;}
+  if(!items.length){box.innerHTML='<div class="empty">مفيش نتايج.</div>';return;}
   var groups={},order=[];
-  d.items.forEach(function(v){var s=v.series||'فيديوهات';if(!groups[s]){groups[s]=[];order.push(s);}groups[s].push(v);});
-  box.innerHTML=order.map(function(s){
-    return '<section class="series"><h2>'+s+'</h2><div class="card-grid">'+groups[s].map(function(v){
+  items.forEach(function(v){var k=v.series||'فيديوهات';if(!groups[k]){groups[k]=[];order.push(k);}groups[k].push(v);});
+  box.innerHTML=order.map(function(k){
+    return '<section class="series"><h2>'+k+'</h2><div class="card-grid">'+groups[k].map(function(v){
       return '<a class="vcard" href="https://www.youtube.com/watch?v='+v.youtube+'" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/'+v.youtube+'/hqdefault.jpg" alt="" loading="lazy"><div class="vc-body"><h3>'+v.title+'</h3><p>'+(v.desc||'')+'</p></div></a>';
     }).join('')+'</div></section>';
   }).join('');
+}
+function chips(){
+  var set={},order=[];
+  all.forEach(function(v){var k=v.series||'فيديوهات';if(!set[k]){set[k]=1;order.push(k);}});
+  var box=document.getElementById('chips');
+  box.innerHTML='<button class="chip on" data-s="">الكل</button>'+order.map(function(k){return '<button class="chip" data-s="'+k+'">'+k+'</button>';}).join('');
+  box.querySelectorAll('.chip').forEach(function(b){
+    b.addEventListener('click',function(){
+      series=b.dataset.s;
+      box.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');render();
+    });
+  });
+}
+fetch('/api/items?kind=videos').then(function(r){return r.json()}).then(function(d){
+  all=d.items||[];chips();render();
+  document.getElementById('q').addEventListener('input',render);
 }).catch(function(){document.getElementById('list').innerHTML='<div class="empty">تعذر تحميل الفيديوهات.</div>';});
 </script>`;
   return page({ title: "الأكاديمية بالفيديوهات", body });
+}
 }
 
 function adminPage() {
@@ -361,6 +414,11 @@ async function handleApi(request, env, path) {
       };
     });
     return json({ items: limit > 0 ? list.slice(0, limit) : list });
+  }
+
+  if (path === "/api/site" && request.method === "GET") {
+    const st = await bookingSettings(env);
+    return json({ heroVideo: st.heroVideo || "", certificates: st.certificates || [] });
   }
 
   if (path === "/api/top-video" && request.method === "GET") {

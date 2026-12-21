@@ -14,6 +14,8 @@ export const DEFAULT_SETTINGS = {
   paymentEnabled: false,
   whatsappNumber: "201111941145",
   singleLessonEnabled: true,
+  heroVideo: "",
+  certificates: [],
   msgPackage: "Assalamu alaikum wa rahmatullahi wa barakatuh. I would like to book the {n}-lesson package (${amount}).",
   msgSingle: "Assalamu alaikum wa rahmatullahi wa barakatuh. I would like to book one single lesson (${amount}).",
 };
@@ -490,6 +492,8 @@ export function managePage() {
 <label for="whatsapp">رقم واتساب (بكود الدولة بدون +)</label><input id="whatsapp" type="text" inputmode="tel">
 <label for="msgPackage">رسالة الباقة (استخدم {n} و{amount})</label><textarea id="msgPackage" style="min-height:80px"></textarea>
 <label for="msgSingle">رسالة الدرس الواحد (استخدم {amount})</label><textarea id="msgSingle" style="min-height:80px"></textarea>
+<label for="heroVideo">لينك الفيديو التعريفي (يوتيوب — سيبه فاضي لو مفيش)</label><input id="heroVideo" type="text" placeholder="https://www.youtube.com/watch?v=...">
+<label for="certs">صور الشهادات (لينك صورة في كل سطر)</label><textarea id="certs" style="min-height:80px"></textarea>
 <button id="save" style="margin-top:12px">حفظ الإعدادات</button>
 </div>
 
@@ -508,6 +512,7 @@ function render(d){
   var s=d.settings;
   $('price').value=s.pricePerLesson;$('minutes').value=s.lessonMinutes;$('cancelHours').value=s.cancelHours;$('packages').value=(s.packages||[]).join(', ');
   $('whatsapp').value=s.whatsappNumber||'';$('msgPackage').value=s.msgPackage||'';$('msgSingle').value=s.msgSingle||'';
+  $('heroVideo').value=s.heroVideo||'';$('certs').value=(s.certificates||[]).join('\n');
   var today=new Date().toISOString().slice(0,10);
   var upcoming=(d.slots||[]).filter(function(x){return x.date>=today;});
   $('slots').innerHTML=upcoming.length?upcoming.map(function(x){
@@ -535,7 +540,7 @@ $('open').addEventListener('click',function(){
   api('/api/admin/slots',{action:'open',date:$('date').value,times:times}).then(function(d){show(d.ok?'تم فتح '+d.opened+' موعد':'خطأ: '+(d.error||''),d.ok);load();});
 });
 $('save').addEventListener('click',function(){
-  api('/api/admin/settings',{settings:{pricePerLesson:parseInt($('price').value,10)||15,lessonMinutes:parseInt($('minutes').value,10)||45,cancelHours:parseInt($('cancelHours').value,10)||0,packages:$('packages').value.split(',').map(function(x){return parseInt(x,10);}).filter(function(x){return x>0;}),whatsappNumber:$('whatsapp').value.replace(/[^0-9]/g,''),msgPackage:$('msgPackage').value,msgSingle:$('msgSingle').value}})
+  api('/api/admin/settings',{settings:{pricePerLesson:parseInt($('price').value,10)||15,lessonMinutes:parseInt($('minutes').value,10)||45,cancelHours:parseInt($('cancelHours').value,10)||0,packages:$('packages').value.split(',').map(function(x){return parseInt(x,10);}).filter(function(x){return x>0;}),whatsappNumber:$('whatsapp').value.replace(/[^0-9]/g,''),msgPackage:$('msgPackage').value,msgSingle:$('msgSingle').value,heroVideo:$('heroVideo').value.trim(),certificates:$('certs').value.split(/\n+/).map(function(x){return x.trim();}).filter(Boolean)}})
     .then(function(d){show(d.ok?'تم حفظ الإعدادات':'خطأ: '+(d.error||''),d.ok);load();});
 });
 </script>`,
@@ -753,6 +758,11 @@ export async function handleBookingApi(request, env, path) {
       if (typeof s.msgPackage === "string" && s.msgPackage.trim()) next.msgPackage = s.msgPackage.slice(0, 400);
       if (typeof s.msgSingle === "string" && s.msgSingle.trim()) next.msgSingle = s.msgSingle.slice(0, 400);
       if (typeof s.singleLessonEnabled === "boolean") next.singleLessonEnabled = s.singleLessonEnabled;
+      if (typeof s.heroVideo === "string") {
+        const m = s.heroVideo.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([A-Za-z0-9_-]{11})/);
+        next.heroVideo = m ? m[1] : (/^[A-Za-z0-9_-]{11}$/.test(s.heroVideo.trim()) ? s.heroVideo.trim() : "");
+      }
+      if (Array.isArray(s.certificates)) next.certificates = s.certificates.filter(Boolean).slice(0, 12);
       await putJson(env, "settings", next);
       return j({ ok: true, settings: next });
     }
