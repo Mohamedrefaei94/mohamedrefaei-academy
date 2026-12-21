@@ -4,7 +4,7 @@
   "compatibility_date": "2026-01-01",
   "observability": { "enabled": true },
   "kv_namespaces": [
-    { "binding": "CONTENT", "id": "0000000000000000000000000000000a" }
+    { "binding": "CONTENT", "id": "90481b8a835f4c2ab9957cebfbec4bce" }
   ],
   "routes": [
     { "pattern": "mohamedrefaei.com/api*", "zone_name": "mohamedrefaei.com" },
