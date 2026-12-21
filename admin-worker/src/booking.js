@@ -34,11 +34,11 @@ nav{display:flex;gap:14px;flex-wrap:wrap;font-size:15px}
 h1{font-size:26px;color:${C.dark};margin-bottom:6px}
 h2{font-size:20px;color:${C.mid};margin:26px 0 10px}
 .lead{color:#5b6b63;margin-bottom:18px}
-.card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 4px 16px #0000000d;margin-bottom:14px;border-bottom:3px solid ${C.gold}}
+.card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 6px 22px #00000012;margin-bottom:16px;border-bottom:3px solid ${C.gold}}
 label{display:block;font-weight:bold;font-size:14px;margin:12px 0 5px;color:${C.mid}}
 input,select,textarea{width:100%;padding:12px;border:1px solid #d8d4c6;border-radius:8px;font-family:inherit;font-size:16px;background:#fff;color:#26342e}
 textarea{min-height:110px}
-button,.btn{background:${C.gold};color:${C.dark};border:0;padding:12px 20px;border-radius:8px;font-weight:bold;font-size:16px;cursor:pointer;text-decoration:none;display:inline-block}
+button,.btn{background:${C.gold};color:${C.dark};border:0;padding:13px 22px;border-radius:10px;font-weight:bold;font-size:16px;cursor:pointer;text-decoration:none;display:inline-block}
 button:disabled{opacity:.55}
 .ghost{background:transparent;border:1px solid ${C.gold};color:${C.gold}}
 .danger{background:#b23a3a;color:#fff}

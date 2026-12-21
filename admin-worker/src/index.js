@@ -55,6 +55,12 @@ footer{background:#092b24;color:white;text-align:center;padding:25px}
 
 footer .socials{justify-content:center;margin:16px auto 12px}
 
+.card{border-radius:14px;box-shadow:0 6px 22px #00000012}
+.btn,button{border-radius:10px}
+.search{border-radius:12px}
+section{padding:clamp(44px,6vw,72px) 7%}
+.section-title h2{font-size:clamp(26px,3.4vw,34px);line-height:1.3}
+.vcard{border-radius:14px;box-shadow:0 6px 22px #00000012}
 .search{width:100%;max-width:460px;display:block;margin:0 auto 14px;padding:13px 15px;border:1px solid #d8d4c6;border-radius:10px;font-family:Arial,sans-serif;font-size:17px;background:#fff;color:#26342e}
 .chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:0 auto 24px;max-width:900px}
 .chip{background:#fff;border:1px solid #d6ad58;color:#103d32;border-radius:20px;padding:7px 14px;font-size:15px;cursor:pointer}
