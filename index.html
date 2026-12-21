@@ -47,6 +47,13 @@ footer{background:#092b24;color:white;text-align:center;padding:25px}
 .top-body{padding:16px 18px}
 .top-title{font-size:19px;font-weight:bold;color:#103d32;line-height:1.5}
 .top-views{color:#5b6b63;font-size:15px;margin-top:6px}
+.top-row-title{text-align:center;color:#103d32;font-size:21px;margin:30px 0 12px}
+.top-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;max-width:760px;margin:0 auto}
+.trow-card{background:#fff;border-radius:10px;overflow:hidden;text-decoration:none;color:inherit;border-bottom:3px solid #d6ad58;display:block}
+.trow-card img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.trow-body{padding:10px 12px}
+.trow-title{font-size:15px;font-weight:bold;color:#103d32;line-height:1.5}
+.trow-views{font-size:13px;color:#5b6b63;margin-top:4px}
 
 /* readable type */
 body{font-size:19px;line-height:1.8}
@@ -71,7 +78,7 @@ footer{font-size:15px}
 /* testimonials */
 .testimonials{background:#f0eee5}
 .tstrip{overflow:hidden;max-width:1100px;margin:0 auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
-.ttrack{display:flex;gap:16px;width:max-content;animation:tscroll 70s linear infinite}
+.ttrack{display:flex;gap:16px;width:max-content;animation:tscroll 48s linear infinite}
 .tstrip:hover .ttrack,.tstrip:focus-within .ttrack{animation-play-state:paused}
 @keyframes tscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .tcard{width:310px;flex:0 0 310px;background:#fff;border:1px solid #eae5d6;border-bottom:4px solid #d6ad58;border-radius:12px;padding:16px 18px;direction:ltr;text-align:left}
@@ -79,7 +86,6 @@ footer{font-size:15px}
 .tdate{color:#7b8880;font-size:13px}
 .tstars{color:#d6ad58;letter-spacing:2px;margin:4px 0}
 .tbody{margin-top:6px;font-size:16px;line-height:1.75;color:#26342e}
-@media(prefers-reduced-motion:reduce){.ttrack{animation:none}}
 @media(max-width:650px){.tcard{width:270px;flex:0 0 270px}}
 .articles-teaser{background:#f0eee5}
 .articles-teaser .cards{max-width:1000px;margin:0 auto}
@@ -184,6 +190,8 @@ footer .brand-seal{height:116px;width:116px;display:block;margin:0 auto 14px}
 <section class="top-video" id="top-video" hidden>
 <div class="section-title"><h2 id="top-video-title" data-en="Most watched" data-ar="الأكثر مشاهدة">Most watched</h2><p id="top-video-sub" data-en="The lesson watched most on YouTube." data-ar="أكثر درس اتشاف على يوتيوب.">The most watched lesson on YouTube.</p></div>
 <div class="top-card" id="top-video-card"></div>
+<h3 class="top-row-title" id="top-row-title" hidden>الأكثر مشاهدة</h3>
+<div class="top-row" id="top-video-row"></div>
 </section>
 
 <section class="articles-teaser" id="articles-teaser" hidden>
@@ -262,36 +270,55 @@ document.getElementById("articles-teaser").hidden=false;
 </script>
 <script>
 (function(){
-fetch("/api/top-video").then(function(r){return r.json()}).then(function(d){
-var v=d&&d.video;
-if(!v||!v.id){return}
-var featured=(d.kind==="featured")||(v.kind==="featured");
-if(featured){
-var h=document.getElementById("top-video-title");
-h.setAttribute("data-en","Featured video");
-h.textContent="فيديو مختار";
-document.getElementById("top-video-sub").textContent="";
+fetch("/api/videos-feed").then(function(r){return r.json()}).then(function(d){
+var main=(d&&d.featured)?d.featured:((d&&d.latest)?d.latest:null);
+var isAr=document.documentElement.lang==="ar";
+function views(v){
+  var x=String(v||"").replace(/\s*views?$/i,"").replace(/,/g,"");
+  if(!x)return "";
+  return x+" "+(isAr?"مشاهدة":"views");
 }
-var card=document.getElementById("top-video-card");
-var wrap=document.createElement("div");
-wrap.className="card";
-var fr=document.createElement("iframe");
-fr.src="https://www.youtube.com/embed/"+v.id;
-fr.title=v.title||"YouTube";
-fr.loading="lazy";
-fr.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
-fr.allowFullscreen=true;
-var body=document.createElement("div");body.className="top-body";
-var t=document.createElement("a");t.className="top-title";t.textContent=v.title||"";
-t.href="https://www.youtube.com/watch?v="+v.id;t.target="_blank";t.rel="noopener";t.style.textDecoration="none";
-var n=document.createElement("div");n.className="top-views";
-var views=String(v.views||"").replace(/\s*views?$/i,"");
-n.textContent=views?(views+" "+(document.documentElement.lang==="ar"?"مشاهدة":"views")):"";
-body.appendChild(t);
-if(views){body.appendChild(n);}
-wrap.appendChild(fr);wrap.appendChild(body);
-card.appendChild(wrap);
-document.getElementById("top-video").hidden=false;
+if(main&&main.id){
+  var h=document.getElementById("top-video-title");
+  if(d.featured){h.setAttribute("data-en","Featured video");h.textContent="فيديو مختار";document.getElementById("top-video-sub").textContent="";}
+  else{h.setAttribute("data-en","Latest video");h.textContent="آخر فيديو";document.getElementById("top-video-sub").textContent="";}
+  var card=document.getElementById("top-video-card");
+  var wrap=document.createElement("div");
+  wrap.className="card";
+  var fr=document.createElement("iframe");
+  fr.src="https://www.youtube.com/embed/"+main.id;
+  fr.title=main.title||"YouTube";
+  fr.loading="lazy";
+  fr.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+  fr.allowFullscreen=true;
+  var body=document.createElement("div");body.className="top-body";
+  var t=document.createElement("a");t.className="top-title";t.textContent=main.title||"";
+  t.href="https://www.youtube.com/watch?v="+main.id;t.target="_blank";t.rel="noopener";t.style.textDecoration="none";
+  body.appendChild(t);
+  var vv=views(main.views);
+  if(vv){var n=document.createElement("div");n.className="top-views";n.textContent=vv;body.appendChild(n);}
+  wrap.appendChild(fr);wrap.appendChild(body);
+  card.appendChild(wrap);
+}
+if(d&&d.top&&d.top.length){
+  var row=document.getElementById("top-video-row");
+  d.top.forEach(function(v){
+    if(!v.id||(main&&v.id===main.id))return;
+    var a=document.createElement("a");
+    a.className="trow-card";
+    a.href="https://www.youtube.com/watch?v="+v.id;a.target="_blank";a.rel="noopener";
+    var img=document.createElement("img");img.src=v.thumb;img.alt="";img.loading="lazy";
+    var b=document.createElement("div");b.className="trow-body";
+    var tt=document.createElement("div");tt.className="trow-title";tt.textContent=v.title||"";
+    b.appendChild(tt);
+    var vv2=views(v.views);
+    if(vv2){var nv=document.createElement("div");nv.className="trow-views";nv.textContent=vv2;b.appendChild(nv);}
+    a.appendChild(img);a.appendChild(b);
+    row.appendChild(a);
+  });
+  if(row.children.length){document.getElementById("top-row-title").hidden=false;}
+}
+if((main&&main.id)||(d&&d.top&&d.top.length)){document.getElementById("top-video").hidden=false;}
 }).catch(function(){});
 })();
 </script>

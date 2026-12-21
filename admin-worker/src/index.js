@@ -419,6 +419,56 @@ async function handleApi(request, env, path) {
     return json({ heroVideo: st.heroVideo || "", featuredVideo: st.featuredVideo || "", certificates: st.certificates || [] });
   }
 
+  if (path === "/api/videos-feed" && request.method === "GET") {
+    const cached = await env.CONTENT.get("yt:feed", { cacheTtl: 600 });
+    if (cached) {
+      return new Response(cached, {
+        headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=600" },
+      });
+    }
+    const st = await bookingSettings(env);
+    let featured = null;
+    if (st.featuredVideo) featured = await fetchVideoInfo(env, st.featuredVideo);
+    let latest = null;
+    let top = [];
+    try {
+      const rssRes = await fetch("https://www.youtube.com/feeds/videos.xml?channel_id=UCci3gM1QxKK3iSbJjwLoOfQ", {
+        headers: {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+          "Accept": "application/atom+xml,application/xml,text/xml",
+        },
+      });
+      const xml = await rssRes.text();
+      const entries = [];
+      const re = /<entry>([\s\S]*?)<\/entry>/g;
+      let m;
+      while ((m = re.exec(xml)) !== null) {
+        const block = m[1];
+        const idM = block.match(/<yt:videoId>([^<]+)</);
+        const tM = block.match(/<title>([\s\S]*?)<\/title>/);
+        const pM = block.match(/<published>([^<]+)</);
+        const vM = block.match(/<media:statistics views="(\d+)"/);
+        if (!idM) continue;
+        entries.push({
+          id: idM[1],
+          title: tM ? tM[1].replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">") : "",
+          views: vM ? vM[1] : "",
+          published: pM ? pM[1].slice(0, 10) : "",
+          thumb: "https://i.ytimg.com/vi/" + idM[1] + "/hqdefault.jpg",
+        });
+      }
+      if (entries.length) {
+        latest = entries[0];
+        top = entries.slice().sort(function (a, b) { return (parseInt(b.views, 10) || 0) - (parseInt(a.views, 10) || 0); }).slice(0, 3);
+      }
+    } catch (e) { /* ignore */ }
+    const body = JSON.stringify({ featured: featured, latest: latest, top: top });
+    if (latest || featured) await env.CONTENT.put("yt:feed", body, { expirationTtl: 21600 });
+    return new Response(body, {
+      headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=600" },
+    });
+  }
+
   if (path === "/api/top-video" && request.method === "GET") {
     const cached = await env.CONTENT.get("yt:top:v2", { cacheTtl: 600 });
     if (cached) {
