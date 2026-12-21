@@ -1,0 +1,438 @@
+// Mohamed Refaei site worker: /admin, /articles, /videos, /api/*
+// Generated file - edit template.js in the build folder and rebuild.
+
+const PASS_HASH = "73f4d2a1bee636f8f5e90cf1613c35601b0fb66e12966f136ac67301bfd7929d";
+const SITE_CSS = `*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#faf8f1;color:#26342e;line-height:1.7}
+header{background:#092b24;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{display:flex;align-items:center;gap:12px;color:#d6ad58;font-size:22px;font-weight:bold;text-decoration:none;line-height:1}
+nav{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+nav a{color:white;text-decoration:none}
+button{background:#d6ad58;border:0;padding:10px 16px;border-radius:5px;cursor:pointer}
+.hero{background:linear-gradient(120deg,#092b24,#185443);color:white;text-align:center;padding:90px 6%}
+.hero h1{font-size:clamp(34px,6vw,56px);line-height:1.2;margin:20px 0}
+.hero p{max-width:700px;margin:0 auto 25px;font-size:18px;color:#e3eee8}
+.small-title{color:#d6ad58;letter-spacing:3px}
+.buttons{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin-top:25px}
+.btn{display:inline-block;padding:14px 23px;border-radius:6px;text-decoration:none;font-weight:bold}
+.gold{background:#d6ad58;color:#092b24}
+.whatsapp{background:#20c56b;color:white;font-size:17px}
+.outline{border:1px solid #d6ad58;color:#d6ad58}
+section{padding:70px 7%}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{font-size:32px;color:#103d32;margin-bottom:10px}
+.about{max-width:850px;text-align:center;margin:auto;font-size:17px}
+.academy{background:#f0eee5}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:white;padding:28px 22px;border-radius:10px;border-bottom:4px solid #d6ad58;text-align:center;box-shadow:0 5px 20px #0000000d}
+.card .symbol{font-size:35px}
+.card h3{color:#103d32;margin:10px 0}
+.cta{background:#103d32;color:white;text-align:center}
+.cta h2{color:#d6ad58;font-size:32px;margin-bottom:15px}
+footer{background:#092b24;color:white;text-align:center;padding:25px}
+.floating-whatsapp{position:fixed;bottom:20px;right:18px;z-index:99999;background:#20c56b;color:white;padding:15px 20px;border-radius:50px;text-decoration:none;font-weight:bold;box-shadow:0 4px 15px #0005}
+[dir=rtl] body{text-align:right}
+[dir=rtl] .floating-whatsapp{right:auto;left:18px}
+@media(max-width:650px){header{justify-content:center}nav{justify-content:center}.hero{padding:65px 6%}section{padding:50px 6%}}
+
+.reviews-teaser{background:#f0eee5;padding:26px 7%}
+.teaser-inner{display:flex;justify-content:center;align-items:center;gap:18px;flex-wrap:wrap;text-align:center}
+.teaser-text{font-size:19px;color:#103d32;margin:0}
+.stars{color:#d6ad58;font-weight:bold}
+.hero-photo{width:134px;height:134px;border-radius:50%;object-fit:cover;border:3px solid #d6ad58;box-shadow:0 8px 24px #0006;margin:0 auto 20px;display:block;background:#fff}
+.hero-seal{width:232px;height:232px;display:block;margin:0 auto 18px}
+@media(max-width:650px){.hero-seal{width:172px;height:172px}}
+.hero-proof{color:#d6ad58;font-size:15px;margin:0 0 18px}
+@media(max-width:650px){.hero-photo{width:110px;height:110px}}
+
+.socials{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.soc{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:9px;background:#ffffff14;color:#d6ad58;transition:background .2s,color .2s,transform .2s}
+.soc:hover{background:#d6ad58;color:#092b24;transform:translateY(-1px)}
+.soc svg{width:21px;height:21px;display:block;fill:currentColor}
+
+
+
+footer .socials{justify-content:center;margin:16px auto 12px}
+@media(max-width:980px){header .socials{display:none}}
+
+
+
+.logo:hover{color:#faf8f1}
+.logo-mark{height:56px;width:56px;display:block;flex:0 0 56px}
+footer .brand-seal{height:116px;width:116px;display:block;margin:0 auto 14px}
+@media(max-width:650px){footer{padding-bottom:96px}.logo-mark{height:46px;width:46px;flex:0 0 46px}.logo{font-size:19px;gap:9px}footer .brand-seal{height:112px;width:112px}}`;
+const HEADER = `<header>
+<a class="logo" href="/#home" aria-label="Mohamed Refaei - home"><img class="logo-mark" src="/assets/logo-mark.svg" alt="" width="512" height="512"><span class="logo-text">MOHAMED REFAEI</span></a>
+<nav>
+<a href="/#home" data-en="Home" data-ar="الرئيسية">Home</a>
+<a href="/#about" data-en="About" data-ar="من أنا">About</a>
+<a href="/#academy" data-en="Academy" data-ar="الأكاديمية">Academy</a>
+<a href="/#library" data-en="Library" data-ar="المكتبة">Library</a>
+<a href="/reviews" data-en="Reviews" data-ar="التقييمات">Reviews</a>
+<a href="/articles" data-en="Articles" data-ar="المقالات">المقالات</a>
+<a href="/videos" data-en="Videos" data-ar="الفيديوهات">الفيديوهات</a>
+<a href="/#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a>
+<div class="socials" aria-label="Mohamed Refaei on other platforms"><a class="soc" href="https://wa.me/201111941145" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a><a class="soc" href="https://www.youtube.com/channel/UCci3gM1QxKK3iSbJjwLoOfQ" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a class="soc" href="https://www.instagram.com/imammohamedrefaei/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a class="soc" href="https://www.tiktok.com/@imam.mohamed.refa" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a class="soc" href="https://x.com/mohamedrefaei94" target="_blank" rel="noopener" aria-label="X" title="X"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></div>
+</nav>
+</header>`;
+const FOOTER = `<footer>
+<img class="brand-seal" src="/assets/logo-seal.svg" alt="Imam Mohamed Refaei" width="512" height="512">
+<div class="socials" aria-label="Mohamed Refaei on other platforms"><a class="soc" href="https://wa.me/201111941145" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a><a class="soc" href="https://www.youtube.com/channel/UCci3gM1QxKK3iSbJjwLoOfQ" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a class="soc" href="https://www.instagram.com/imammohamedrefaei/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a class="soc" href="https://www.tiktok.com/@imam.mohamed.refa" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a class="soc" href="https://x.com/mohamedrefaei94" target="_blank" rel="noopener" aria-label="X" title="X"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></div>
+<p>© 2026 Mohamed Refaei. All Rights Reserved.</p>
+<p>Islamic Knowledge & Education</p>
+</footer>`;
+
+const TYPES = { fatwa: "فتوى", lesson: "درس", article: "مقالة", video: "فيديو" };
+
+function esc(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+
+async function sha256hex(text) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+function safeEqual(a, b) {
+  if (a.length !== b.length) return false;
+  let out = 0;
+  for (let i = 0; i < a.length; i++) out |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return out === 0;
+}
+
+async function checkPass(pass) {
+  if (!pass) return false;
+  return safeEqual(await sha256hex(String(pass)), PASS_HASH);
+}
+
+function page({ title, body, extraHead = "", extraCss = "" }) {
+  return `<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${esc(title)} | Mohamed Refaei</title>
+<meta name="theme-color" content="#092b24">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<style>${SITE_CSS}</style>
+<style>${INNER_CSS}</style>
+<style>${extraCss}</style>
+${extraHead}
+</head>
+<body>
+${HEADER}
+<main>${body}</main>
+${FOOTER}
+</body>
+</html>`;
+}
+
+const INNER_CSS = `
+.page{max-width:980px;margin:0 auto;padding:50px 6%}
+.page h1{font-size:clamp(26px,4vw,40px);color:#092b24;margin-bottom:10px;line-height:1.35}
+.page .lead{color:#4d5b54;margin-bottom:30px}
+.badge{display:inline-block;background:#103d32;color:#faf8f1;font-size:13px;padding:3px 10px;border-radius:20px;margin-inline-start:8px;vertical-align:middle}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e6e2d6;border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:20px;line-height:1.4}
+.card h3 a{color:#092b24;text-decoration:none}
+.card h3 a:hover{color:#d6ad58}
+.card .meta{color:#6b7a72;font-size:14px}
+.card .excerpt{color:#3c4a43;font-size:15px;flex:1}
+.card .more{color:#d6ad58;font-weight:bold;text-decoration:none;font-size:15px}
+.article-body{background:#fff;border:1px solid #e6e2d6;border-radius:10px;padding:26px;font-size:18px;line-height:1.9;color:#26342e}
+.article-body p{margin:0 0 16px}
+.article-body img{max-width:100%;height:auto;border-radius:8px;margin:10px 0}
+.video-frame{position:relative;padding-top:56.25%;margin:20px 0;border-radius:10px;overflow:hidden;background:#000}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.series{margin-bottom:40px}
+.series h2{color:#092b24;font-size:24px;margin-bottom:14px;border-bottom:2px solid #d6ad58;padding-bottom:8px;display:inline-block}
+.vcard{background:#fff;border:1px solid #e6e2d6;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.vcard img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.vcard .vc-body{padding:14px 16px}
+.vcard h3{margin:0 0 6px;font-size:17px;line-height:1.45;color:#092b24}
+.vcard p{margin:0;color:#5a675f;font-size:14px}
+.empty{background:#f0eee5;border-radius:10px;padding:30px;text-align:center;color:#4d5b54}
+.admin{max-width:720px;margin:0 auto;padding:36px 6%}
+.admin h1{color:#092b24;font-size:30px;margin-bottom:8px}
+.admin label{display:block;margin:14px 0 6px;font-weight:bold;color:#092b24}
+.admin input,.admin textarea,.admin select{width:100%;padding:12px;border:1px solid #cfd6d1;border-radius:8px;font-family:inherit;font-size:16px;background:#fff}
+.admin textarea{min-height:220px;line-height:1.8}
+.admin button{background:#092b24;color:#fff;border:0;padding:14px 22px;border-radius:8px;font-size:17px;font-weight:bold;cursor:pointer;margin-top:18px}
+.admin button:disabled{opacity:.6}
+.note{background:#f0eee5;border-inline-start:4px solid #d6ad58;padding:12px 16px;border-radius:6px;margin:16px 0;font-size:15px;color:#3c4a43}
+.msg{margin-top:16px;padding:12px 16px;border-radius:8px;display:none;font-size:15px}
+.msg.ok{display:block;background:#e4f4ea;color:#0c5c31}
+.msg.err{display:block;background:#fbe9e7;color:#8c2318}
+.list-item{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1px solid #e6e2d6;border-radius:8px;padding:12px 16px;margin-bottom:10px;font-size:15px}
+.list-item button{background:#8c2318;margin:0;padding:8px 14px;font-size:14px}
+@media(max-width:650px){.page{padding:34px 5%}.article-body{padding:18px;font-size:17px}}
+`;
+
+function listPage() {
+  const body = `<div class="page">
+<h1>المقالات والفتاوى</h1>
+<p class="lead">مقالات وفتاوى ودروس مكتوبة.</p>
+<div id="list" class="card-grid"><p class="meta">جارٍ التحميل…</p></div>
+</div>
+<script>
+fetch('/api/items?kind=articles').then(function(r){return r.json()}).then(function(d){
+  var box=document.getElementById('list');
+  if(!d.items||!d.items.length){box.outerHTML='<div class="empty">لا توجد مقالات منشورة بعد.</div>';return;}
+  box.innerHTML=d.items.map(function(it){
+    return '<article class="card"><div class="meta">'+it.date+' · '+(it.kindLabel||'')+'</div><h3><a href="/articles/'+it.slug+'">'+it.title+'</a></h3><div class="excerpt">'+(it.excerpt||'')+'</div><a class="more" href="/articles/'+it.slug+'">اقرأ المزيد</a></article>';
+  }).join('');
+}).catch(function(){document.getElementById('list').outerHTML='<div class="empty">تعذر تحميل المقالات.</div>';});
+</script>`;
+  return page({ title: "المقالات والفتاوى", body });
+}
+
+function articlePage(slug) {
+  const body = `<div class="page" id="article"><p class="meta">جارٍ التحميل…</p></div>
+<script>
+var slug=${JSON.stringify(slug)};
+fetch('/api/items?kind=articles&slug='+encodeURIComponent(slug)).then(function(r){return r.json()}).then(function(d){
+  var box=document.getElementById('article');
+  if(!d.item){box.innerHTML='<div class="empty">المقال غير موجود.</div>';return;}
+  var it=d.item;
+  document.title=it.title+' | Mohamed Refaei';
+  var html='<h1>'+it.title+'<span class="badge">'+it.kindLabel+'</span></h1><p class="lead">'+it.date+'</p>';
+  if(it.image){html+='<img src="'+it.image+'" alt="" style="max-width:100%;border-radius:10px;margin-bottom:20px">';}
+  html+='<div class="article-body">'+(it.body||'').split(/\\n{2,}/).map(function(p){return '<p>'+p.replace(/\\n/g,'<br>')+'</p>';}).join('')+'</div>';
+  if(it.youtube){html+='<div class="video-frame"><iframe src="https://www.youtube.com/embed/'+it.youtube+'" title="'+it.title+'" allowfullscreen loading="lazy"></iframe></div>';}
+  box.innerHTML=html;
+}).catch(function(){document.getElementById('article').innerHTML='<div class="empty">تعذر تحميل المقال.</div>';});
+</script>`;
+  return page({ title: "مقالة", body });
+}
+
+function videosPage() {
+  const body = `<div class="page">
+<h1>الأكاديمية بالفيديوهات</h1>
+<p class="lead">دروس مصورة مرتبة في سلاسل.</p>
+<div id="list"><p class="meta">جارٍ التحميل…</p></div>
+</div>
+<script>
+fetch('/api/items?kind=videos').then(function(r){return r.json()}).then(function(d){
+  var box=document.getElementById('list');
+  if(!d.items||!d.items.length){box.innerHTML='<div class="empty">لا توجد فيديوهات منشورة بعد.</div>';return;}
+  var groups={},order=[];
+  d.items.forEach(function(v){var s=v.series||'فيديوهات';if(!groups[s]){groups[s]=[];order.push(s);}groups[s].push(v);});
+  box.innerHTML=order.map(function(s){
+    return '<section class="series"><h2>'+s+'</h2><div class="card-grid">'+groups[s].map(function(v){
+      return '<a class="vcard" href="https://www.youtube.com/watch?v='+v.youtube+'" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/'+v.youtube+'/hqdefault.jpg" alt="" loading="lazy"><div class="vc-body"><h3>'+v.title+'</h3><p>'+(v.desc||'')+'</p></div></a>';
+    }).join('')+'</div></section>';
+  }).join('');
+}).catch(function(){document.getElementById('list').innerHTML='<div class="empty">تعذر تحميل الفيديوهات.</div>';});
+</script>`;
+  return page({ title: "الأكاديمية بالفيديوهات", body });
+}
+
+function adminPage() {
+  const body = `<div class="admin">
+<h1>لوحة التحكم</h1>
+<p class="lead">اكتب المقالة أو ضع لينك فيديو يوتيوب، واضغط نشر.</p>
+<div class="note">النشر بيظهر على الموقع في أقل من دقيقة.</div>
+<label for="pass">كلمة السر</label>
+<input id="pass" type="password" autocomplete="current-password" placeholder="كلمة سر اللوحة">
+<label for="kind">النوع</label>
+<select id="kind">
+<option value="fatwa">فتوى</option>
+<option value="lesson">درس</option>
+<option value="article">مقالة</option>
+<option value="video">فيديو</option>
+</select>
+<label for="title">العنوان</label>
+<input id="title" type="text" placeholder="عنوان المقالة أو الفيديو">
+<div id="videoFields" style="display:none">
+<label for="youtube">لينك يوتيوب</label>
+<input id="youtube" type="text" placeholder="https://www.youtube.com/watch?v=...">
+<label for="series">السلسلة</label>
+<input id="series" type="text" list="seriesList" placeholder="مثال: كيف أقرأ القرآن">
+<datalist id="seriesList"></datalist>
+<label for="desc">وصف قصير</label>
+<input id="desc" type="text" placeholder="سطر واحد يوصف الفيديو">
+</div>
+<div id="articleFields">
+<label for="text">النص</label>
+<textarea id="text" placeholder="اكتب المقالة هنا. سطر فاضي بين الفقرات."></textarea>
+<label for="image">رابط صورة (اختياري)</label>
+<input id="image" type="url" placeholder="https://...">
+</div>
+<button id="publish">نشر</button>
+<div id="msg" class="msg"></div>
+<h2 style="margin-top:44px;color:#092b24;font-size:24px">المنشور</h2>
+<div id="items"><p class="meta">جارٍ التحميل…</p></div>
+</div>
+<script>
+var $=function(id){return document.getElementById(id)};
+$('kind').addEventListener('change',function(){
+  var isVideo=this.value==='video';
+  $('videoFields').style.display=isVideo?'block':'none';
+  $('articleFields').style.display=isVideo?'none':'block';
+});
+function show(text,ok){var m=$('msg');m.textContent=text;m.className='msg '+(ok?'ok':'err');}
+function loadItems(){
+  Promise.all([fetch('/api/items?kind=articles').then(function(r){return r.json()}),fetch('/api/items?kind=videos').then(function(r){return r.json()})]).then(function(res){
+    var all=[].concat(res[0].items||[],res[1].items||[]);
+    var box=$('items');
+    if(!all.length){box.innerHTML='<div class="empty">لا يوجد محتوى منشور بعد.</div>';return;}
+    box.innerHTML=all.map(function(it){
+      return '<div class="list-item"><span>'+(it.kindLabel||'')+' · '+it.title+' <span style="color:#6b7a72">('+it.date+')</span></span><button data-kind="'+(it.kind==='video'?'videos':'articles')+'" data-slug="'+it.slug+'">حذف</button></div>';
+    }).join('');
+    var series={};(res[1].items||[]).forEach(function(v){if(v.series)series[v.series]=1;});
+    $('seriesList').innerHTML=Object.keys(series).map(function(s){return '<option value="'+s+'">';}).join('');
+    box.querySelectorAll('button').forEach(function(b){
+      b.addEventListener('click',function(){
+        if(!confirm('تأكيد الحذف؟'))return;
+        fetch('/api/delete',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pass:$('pass').value,kind:b.dataset.kind,slug:b.dataset.slug})})
+          .then(function(r){return r.json()}).then(function(d){show(d.ok?'تم الحذف':'خطأ: '+(d.error||''),d.ok);loadItems();});
+      });
+    });
+  });
+}
+$('publish').addEventListener('click',function(){
+  var btn=this;btn.disabled=true;
+  var payload={pass:$('pass').value,kind:$('kind').value,title:$('title').value.trim(),body:$('text').value,image:$('image').value.trim(),youtube:$('youtube').value.trim(),series:$('series').value.trim(),desc:$('desc').value.trim()};
+  fetch('/api/publish',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
+    .then(function(r){return r.json()}).then(function(d){
+      btn.disabled=false;
+      if(d.ok){show('تم النشر: '+d.url,true);$('title').value='';$('text').value='';$('youtube').value='';$('desc').value='';$('image').value='';loadItems();}
+      else show('خطأ: '+(d.error||'مش عارف'),false);
+    }).catch(function(){btn.disabled=false;show('مشكلة في الاتصال.',false);});
+});
+loadItems();
+</script>`;
+  return page({ title: "لوحة التحكم", body });
+}
+
+function ytId(input) {
+  if (!input) return "";
+  const s = String(input).trim();
+  const m = s.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([A-Za-z0-9_-]{11})/);
+  if (m) return m[1];
+  if (/^[A-Za-z0-9_-]{11}$/.test(s)) return s;
+  return "";
+}
+
+function json(obj, status = 200) {
+  return new Response(JSON.stringify(obj), {
+    status,
+    headers: {
+      "Content-Type": "application/json; charset=utf-8",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "no-store",
+    },
+  });
+}
+
+async function readList(env, kind) {
+  const raw = await env.CONTENT.get(kind);
+  if (!raw) return [];
+  try { return JSON.parse(raw); } catch (e) { return []; }
+}
+
+async function handleApi(request, env, path) {
+  const url = new URL(request.url);
+
+  if (path === "/api/items" && request.method === "GET") {
+    const kind = url.searchParams.get("kind") === "videos" ? "videos" : "articles";
+    const slug = url.searchParams.get("slug");
+    const items = await readList(env, kind);
+    if (slug) {
+      const item = items.find(function (i) { return i.slug === slug; });
+      if (!item) return json({ item: null }, 404);
+      const bodyRaw = await env.CONTENT.get("body:" + slug);
+      return json({ item: Object.assign({}, item, { body: bodyRaw || "", kindLabel: TYPES[item.kind] || "" }) });
+    }
+    const limit = parseInt(url.searchParams.get("limit") || "0", 10);
+    const list = items.map(function (i) {
+      return {
+        slug: i.slug, title: i.title, date: i.date, kind: i.kind,
+        kindLabel: TYPES[i.kind] || "", excerpt: i.excerpt || "", series: i.series || "",
+        youtube: i.youtube || "", desc: i.desc || "", image: i.image || "",
+      };
+    });
+    return json({ items: limit > 0 ? list.slice(0, limit) : list });
+  }
+
+  if (request.method !== "POST") return json({ error: "method not allowed" }, 405);
+
+  let body;
+  try { body = await request.json(); } catch (e) { return json({ error: "bad json" }, 400); }
+  if (!(await checkPass(body.pass))) return json({ error: "كلمة السر غلط" }, 401);
+
+  if (path === "/api/publish") {
+    const kind = ["fatwa", "lesson", "article", "video"].indexOf(body.kind) >= 0 ? body.kind : "article";
+    const title = String(body.title || "").trim().slice(0, 200);
+    if (title.length < 3) return json({ error: "العنوان قصير" }, 400);
+    const date = new Date().toISOString().slice(0, 10);
+    const slug = (kind === "video" ? "v-" : "a-") + date.replace(/-/g, "") + "-" + Math.random().toString(36).slice(2, 6);
+
+    if (kind === "video") {
+      const yid = ytId(body.youtube);
+      if (!yid) return json({ error: "لينك يوتيوب غير صالح" }, 400);
+      const videos = await readList(env, "videos");
+      videos.unshift({
+        slug: slug, title: title, date: date, kind: kind, youtube: yid,
+        series: String(body.series || "").trim().slice(0, 80),
+        desc: String(body.desc || "").trim().slice(0, 200),
+      });
+      await env.CONTENT.put("videos", JSON.stringify(videos));
+      return json({ ok: true, url: "https://mohamedrefaei.com/videos" });
+    }
+
+    const text = String(body.body || "").trim();
+    if (text.length < 20) return json({ error: "النص قصير" }, 400);
+    const excerpt = text.replace(/\s+/g, " ").slice(0, 160);
+    const articles = await readList(env, "articles");
+    articles.unshift({
+      slug: slug, title: title, date: date, kind: kind, excerpt: excerpt,
+      image: String(body.image || "").trim().slice(0, 500),
+    });
+    await env.CONTENT.put("body:" + slug, text);
+    await env.CONTENT.put("articles", JSON.stringify(articles));
+    return json({ ok: true, url: "https://mohamedrefaei.com/articles/" + slug });
+  }
+
+  if (path === "/api/delete") {
+    const kind = body.kind === "videos" ? "videos" : "articles";
+    const slug = String(body.slug || "");
+    const items = await readList(env, kind);
+    const next = items.filter(function (i) { return i.slug !== slug; });
+    if (next.length === items.length) return json({ error: "غير موجود" }, 404);
+    await env.CONTENT.put(kind, JSON.stringify(next));
+    if (kind === "articles") await env.CONTENT.delete("body:" + slug);
+    return json({ ok: true });
+  }
+
+  return json({ error: "not found" }, 404);
+}
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    const p = url.pathname.replace(/\/+$/, "") || "/";
+
+    if (p.indexOf("/api/") === 0) return handleApi(request, env, p);
+
+    if (request.method !== "GET" && request.method !== "HEAD") {
+      return new Response("Method not allowed", { status: 405 });
+    }
+
+    let resp;
+    if (p === "/admin") resp = adminPage();
+    else if (p === "/articles") resp = listPage();
+    else if (p.indexOf("/articles/") === 0) resp = articlePage(decodeURIComponent(p.slice("/articles/".length)));
+    else if (p === "/videos") resp = videosPage();
+    else return new Response("Not found", { status: 404 });
+
+    return new Response(resp, {
+      headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-cache" },
+    });
+  },
+};
