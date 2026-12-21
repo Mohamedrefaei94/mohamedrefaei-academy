@@ -106,24 +106,25 @@ const FOOTER = `<footer>
 const TYPES = { fatwa: "فتوى", lesson: "درس", article: "مقالة", video: "فيديو" };
 
 const CATEGORIES = [
-  { slug: "arabic-language", en: "Arabic Language", ar: "اللغة العربية", series: ["كيف أقرأ القرآن"], kw: ["arabic", "اللغة العربية", "نحو", "قراءة"] },
-  { slug: "tajweed", en: "Tajweed", ar: "التجويد", series: ["كيف أقرأ القرآن"], kw: ["tajweed", "تجويد", "pronounce", "recitation", "تلاوة", "surah", "سورة"] },
-  { slug: "hadith", en: "Hadith", ar: "الحديث", series: ["حديث"], kw: ["hadith", "حديث"] },
-  { slug: "aqeedah", en: "Aqeedah", ar: "العقيدة", series: ["عقيدة المسلم"], kw: ["aqeedah", "aqidah", "عقيدة", "belief", "توحيد"] },
-  { slug: "tafsir", en: "Tafsir & Reflection", ar: "التفسير والتدبر", series: [], kw: ["tafsir", "تفسير", "reflection", "تدبر", "تدبير"] },
-  { slug: "fiqh", en: "Fiqh", ar: "الفقه", series: [], kw: ["fiqh", "فقه", "ruling", "أحكام"] },
-  { slug: "seerah", en: "Seerah", ar: "السيرة", series: ["حبيب الله"], kw: ["seerah", "sirah", "سيرة", "prophet muhammad", "النبي"] },
-  { slug: "adab", en: "Adab & Akhlaq", ar: "الآداب والأخلاق", series: ["موسوعة الآداب"], kw: ["adab", "akhlaq", "أدب", "أخلاق", "manners"] },
+  { slug: "how-to-read-quran", en: "How to Read the Quran", ar: "كيف أقرأ القرآن", series: ["كيف أقرأ القرآن"], kw: ["how to read quran", "how to read the quran", "how to recite", "read quran correctly", "قراءة القرآن"] },
+  { slug: "arabic-quran", en: "Arabic through the Quran", ar: "تعلّم العربية من خلال القرآن", series: ["تعلم اللغة العربية من خلال القرآن", "تعلّم اللغة العربية من خلال القرآن"], kw: ["arabic through the quran", "اللغة العربية من خلال القرآن", "quranic arabic"] },
+  { slug: "adab", en: "Adab & Akhlaq", ar: "آداب وأخلاق", series: ["موسوعة الآداب"], kw: ["adab", "akhlaq", "أدب", "أخلاق"] },
+  { slug: "hadith", en: "Hadith", ar: "حديث", series: ["حديث"], kw: ["hadith", "حديث"] },
+  { slug: "tafsir", en: "Tafsir & Reflection", ar: "تفسير وتدبر", series: [], kw: ["tafsir", "تفسير", "reflection", "تدبر", "تدبير"] },
+  { slug: "aqeedah", en: "Aqeedah", ar: "عقيدة", series: ["عقيدة المسلم"], kw: ["aqeedah", "aqidah", "عقيدة", "belief", "توحيد"] },
+  { slug: "tajweed", en: "Tajweed", ar: "تجويد", series: [], kw: ["tajweed", "تجويد", "pronounce", "pronunciation", "recitation", "تلاوة", "tilawah", "surah", "سورة"] },
   { slug: "stories", en: "Stories of the Prophets", ar: "قصص الأنبياء", series: ["قصص الأنبياء"], kw: ["stories of the prophets", "قصص", "story of"] },
-  { slug: "sermons", en: "Friday Sermons", ar: "خطب الجمعة", series: ["خطبه", "خطبة"], kw: ["sermon", "khutbah", "خطبة", "جمعة"] },
-  { slug: "arabic-quran", en: "Arabic through the Quran", ar: "تعلم اللغة العربية من خلال القرآن", series: ["تعلم اللغة العربية من خلال القرآن"], kw: ["arabic through the quran", "اللغة العربية من خلال القرآن", "quranic arabic"] },
+  { slug: "seerah", en: "The Beloved of Allah ﷺ", ar: "حبيب الله ﷺ", series: ["حبيب الله"], kw: ["seerah", "sirah", "سيرة", "prophet muhammad", "النبي"] },
+  { slug: "sermons", en: "Friday Sermons", ar: "خطب", series: ["خطبه", "خطبة"], kw: ["sermon", "khutbah", "خطبة", "جمعة"] },
+  { slug: "fiqh", en: "Fiqh", ar: "فقه", series: [], kw: ["fiqh", "فقه", "ruling", "أحكام"] },
+  { slug: "duas", en: "Duas & Dhikr", ar: "أذكار وأدعية", series: ["أذكار"], kw: ["dua", "duaa", "dhikr", "دعاء", "أذكار", "ذكر"] },
+  { slug: "ramadan", en: "Ramadan & Seasons", ar: "رمضان والمواسم", series: [], kw: ["ramadan", "رمضان", "eid", "عيد", "hajj", "حج"] },
+  { slug: "arabic-language", en: "Arabic Language", ar: "اللغة العربية", series: [], kw: ["arabic language", "اللغة العربية"] },
+  { slug: "grammar", en: "Arabic Grammar", ar: "النحو العربي", series: [], kw: ["grammar", "نحو", "إعراب", "syntax"] },
   { slug: "hifz", en: "Hifz & Revision", ar: "الحفظ والمراجعة", series: ["حفظ"], kw: ["hifz", "memorize", "memorisation", "حفظ", "مراجعة", "revision"] },
-  { slug: "duas", en: "Duas & Dhikr", ar: "الأدعية والأذكار", series: ["أذكار"], kw: ["dua", "duaa", "dhikr", "دعاء", "أذكار", "ذكر"] },
   { slug: "history", en: "Islamic History", ar: "التاريخ الإسلامي", series: [], kw: ["history", "تاريخ", "caliphate", "خلافة"] },
   { slug: "new-muslim", en: "New Muslim Basics", ar: "أساسيات للمسلم الجديد", series: [], kw: ["new muslim", "basics", "أساسيات", "شهادة", "shahada", "convert"] },
-  { slug: "ramadan", en: "Ramadan & Seasons", ar: "رمضان والمواسم", series: [], kw: ["ramadan", "رمضان", "eid", "عيد", "hajj", "حج", "seasons"] },
-  { slug: "grammar", en: "Arabic Grammar", ar: "النحو العربي", series: [], kw: ["grammar", "نحو", "إعراب", "syntax"] },
-  { slug: "family", en: "Family & Manners", ar: "الأسرة والآداب", series: [], kw: ["family", "أسرة", "children", "أطفال", "marriage", "زواج", "manners"] },
+  { slug: "family", en: "Family & Manners", ar: "الأسرة والآداب", series: [], kw: ["family", "أسرة", "children", "أطفال", "marriage", "زواج"] },
 ];
 
 async function allCategories(env) {
@@ -346,18 +347,53 @@ fetch('/api/items?kind=videos').then(function(r){return r.json()}).then(function
   return page({ title: "الأكاديمية بالفيديوهات", body });
 }
 
+function libraryIndexPage() {
+  const body = `<div class="page" id="lib">
+<h1>${T("Knowledge Library", "المكتبة العلمية")}</h1>
+<p class="lead">${T("Browse by topic.", "اختار القسم اللي يهمك.")}</p>
+<div class="card-grid" id="libgrid"><p class="meta">${T("Loading…", "جارٍ التحميل…")}</p></div>
+</div>
+<script>
+var ICONS={"how-to-read-quran":"📖","arabic-quran":"📘","adab":"🌿","hadith":"📜","tafsir":"🔍","aqeedah":"🕌","tajweed":"🎧","stories":"📚","seerah":"🌙","sermons":"🎙️","fiqh":"⚖️","duas":"🤲","ramadan":"🌙","arabic-language":"🔤","grammar":"✍️","hifz":"🧠","history":"🏛️","new-muslim":"🌱","family":"🏡"};
+var CATS=[];
+function renderLib(){
+  var box=document.getElementById('libgrid');
+  if(!box)return;
+  var isAr=document.documentElement.lang==='ar';
+  if(!CATS.length){box.innerHTML='<p class="meta">'+window.__t('Nothing here yet.','مفيش أقسام لسه.')+'</p>';return;}
+  box.innerHTML=CATS.map(function(c){
+    var soon=!c.count;
+    var name=isAr?c.ar:c.en;
+    var sub=soon?window.__t('Coming soon','قريبًا'):(c.count+' '+window.__t(c.count===1?'item':'items','عنصر'));
+    var inner='<div class="symbol">'+(ICONS[c.slug]||'📚')+'</div><h3>'+name+'</h3><p>'+sub+'</p>';
+    if(soon)return '<div class="card lib-card" style="opacity:.72">'+inner+'</div>';
+    return '<a class="card lib-card" href="/library/'+c.slug+'" style="text-decoration:none;color:inherit">'+inner+'</a>';
+  }).join('');
+}
+window.__afterLang=function(){renderLib();};
+fetch('/api/library').then(function(r){return r.json()}).then(function(d){CATS=(d&&d.categories)||[];renderLib();})
+.catch(function(){document.getElementById('libgrid').innerHTML='<div class="empty">'+window.__t('Could not load.','تعذر التحميل.')+'</div>';});
+</script>`;
+  return page({ title: "Library", body });
+}
+
 function libraryPage() {
   const body = `<div class="page" id="lib"><p class="meta">${T("Loading…", "جارٍ التحميل…")}</p></div>
 <script>
 var slug=decodeURIComponent(location.pathname.split('/').pop());
-fetch('/api/library?slug='+encodeURIComponent(slug)).then(function(r){return r.json()}).then(function(d){
+var CAT=null,ITEMS=[];
+function renderCat(){
   var box=document.getElementById('lib');
-  var cat=d.category;
   var isAr=document.documentElement.lang==='ar';
-  if(!cat){box.innerHTML='<div class="empty">'+window.__t('Nothing here yet.','مفيش محتوى هنا لسه.')+'</div>';return;}
-  document.title=(isAr?cat.ar:cat.en)+' | Mohamed Refaei';
-  var items=d.items||[];
-  var html='<h1>'+(isAr?cat.ar:cat.en)+'</h1><p class="lead">'+items.length+' '+window.__t('items','عنصر')+'</p><div class="card-grid">';
+  if(!CAT){box.innerHTML='<div class="empty">'+window.__t('Nothing here yet.','مفيش محتوى هنا لسه.')+'</div>';return;}
+  document.title=(isAr?CAT.ar:CAT.en)+' | Mohamed Refaei';
+  var items=ITEMS||[];
+  if(!items.length){
+    box.innerHTML='<h1>'+(isAr?CAT.ar:CAT.en)+'</h1><p class="lead">'+window.__t('Coming soon','قريبًا')+'</p>'
+      +'<div class="empty">'+window.__t('Material for this section is being prepared and will be added here soon.','بنحضّر محتوى القسم ده وهيتم إضافته هنا قريبًا.')+'</div>';
+    return;
+  }
+  var html='<h1>'+(isAr?CAT.ar:CAT.en)+'</h1><p class="lead">'+items.length+' '+window.__t(items.length===1?'item':'items','عنصر')+'</p><div class="card-grid">';
   html+=items.map(function(it){
     var href=it.kind==='article'?('/articles/'+it.slug):('https://www.youtube.com/watch?v='+it.youtube);
     var meta=(it.date||'')+(it.series?' · '+it.series:'');
@@ -366,7 +402,10 @@ fetch('/api/library?slug='+encodeURIComponent(slug)).then(function(r){return r.j
   }).join('');
   html+='</div>';
   box.innerHTML=html;
-}).catch(function(){document.getElementById('lib').innerHTML='<div class="empty">'+window.__t('Could not load.','تعذر التحميل.')+'</div>';});
+}
+window.__afterLang=function(){renderCat();};
+fetch('/api/library?slug='+encodeURIComponent(slug)).then(function(r){return r.json()}).then(function(d){CAT=d.category||null;ITEMS=d.items||[];renderCat();})
+.catch(function(){document.getElementById('lib').innerHTML='<div class="empty">'+window.__t('Could not load.','تعذر التحميل.')+'</div>';});
 </script>`;
   return page({ title: "Library", body });
 }
@@ -534,7 +573,7 @@ async function handleApi(request, env, path) {
     const out = [];
     cats.forEach(function (c) {
       const list = items.filter(function (it) { return categorySlugsFor(it, cats).indexOf(c.slug) >= 0; });
-      if (list.length || c.slug === "arabic-quran") out.push({ slug: c.slug, en: c.en, ar: c.ar, count: list.length });
+      out.push({ slug: c.slug, en: c.en, ar: c.ar, count: list.length });
     });
     return json({ categories: out });
   }
@@ -888,6 +927,7 @@ export default {
     else if (p === "/articles") resp = listPage();
     else if (p.indexOf("/articles/") === 0) resp = articlePage(decodeURIComponent(p.slice("/articles/".length)));
     else if (p === "/videos") resp = videosPage();
+    else if (p === "/library" || p === "/library/") resp = libraryIndexPage();
     else if (p.indexOf("/library/") === 0) resp = libraryPage();
     else return new Response("Not found", { status: 404 });
 

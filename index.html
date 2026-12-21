@@ -241,6 +241,7 @@ footer .brand-seal{height:116px;width:116px;display:block;margin:0 auto 14px}
 <section id="library">
 <div class="section-title"><h2 data-en="Knowledge Library" data-ar="المكتبة العلمية">Knowledge Library</h2><p data-en="Browse by topic." data-ar="اختار القسم اللي يهمك.">Browse by topic.</p></div>
 <div class="cards" id="library-cards"><p class="muted">Loading…</p></div>
+<p style="text-align:center;margin-top:26px"><a href="/library" data-en="View all categories →" data-ar="كل الأقسام ←" style="color:#d6ad58;font-weight:bold;text-decoration:none">View all categories →</a></p>
 </section>
 
 <section class="academy" id="academy">
@@ -348,7 +349,7 @@ document.getElementById("articles-teaser").hidden=false;
 (function(){
 
 var LIBCATS=null;
-var LIBICONS={"arabic-language":"🔤","tajweed":"🎧","hadith":"📜","aqeedah":"🕌","tafsir":"📖","fiqh":"⚖️","seerah":"🌙","adab":"🌿","stories":"📚","sermons":"🎙️","hifz":"🧠","duas":"🤲","history":"🏛️","new-muslim":"🌱","ramadan":"🌙","grammar":"✍️","family":"🏡"};
+var LIBICONS={"how-to-read-quran":"📖","arabic-quran":"📘","adab":"🌿","hadith":"📜","tafsir":"🔍","aqeedah":"🕌","tajweed":"🎧","stories":"📚","seerah":"🌙","sermons":"🎙️","fiqh":"⚖️","duas":"🤲","ramadan":"🌙","arabic-language":"🔤","grammar":"✍️","hifz":"🧠","history":"🏛️","new-muslim":"🌱","family":"🏡"};
 function renderLibrary(){
   if(!LIBCATS)return;
   var isAr=document.documentElement.lang==="ar";
@@ -371,6 +372,7 @@ function renderLibrary(){
     box.appendChild(a);
   });
 }
+window.renderLibrary=renderLibrary;
 fetch("/api/library").then(function(r){return r.json()}).then(function(d){LIBCATS=(d&&d.categories)||[];renderLibrary();}).catch(function(){});
 
 var FEED=null;
