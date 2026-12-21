@@ -250,13 +250,8 @@ footer .brand-seal{height:116px;width:116px;display:block;margin:0 auto 14px}
 
 
 <section id="library">
-<div class="section-title"><h2 data-en="Knowledge Library" data-ar="المكتبة العلمية">Knowledge Library</h2></div>
-<div class="cards">
-<div class="card"><div class="symbol">📚</div><h3>Islamic Books</h3><p>Useful books and educational resources.</p></div>
-<div class="card"><div class="symbol">🎙️</div><h3>Friday Sermons</h3><p>Sermons and reminders on important Islamic topics.</p></div>
-<div class="card"><div class="symbol">✍️</div><h3>Articles & Research</h3><p>Articles and educational studies.</p></div>
-<div class="card"><div class="symbol">🌙</div><h3>Quran Reflections</h3><p>Reflections and lessons from the Quran.</p></div>
-</div>
+<div class="section-title"><h2 data-en="Knowledge Library" data-ar="المكتبة العلمية">Knowledge Library</h2><p data-en="Browse by topic." data-ar="اختار القسم اللي يهمك.">Browse by topic.</p></div>
+<div class="cards" id="library-cards"><p class="muted">Loading…</p></div>
 </section>
 
 <section class="top-video" id="top-video" hidden>
@@ -349,6 +344,29 @@ document.getElementById("articles-teaser").hidden=false;
 </script>
 <script>
 (function(){
+
+var LIBCATS=null;
+var LIBICONS={"arabic-language":"🔤","tajweed":"🎧","hadith":"📜","aqeedah":"🕌","tafsir":"📖","fiqh":"⚖️","seerah":"🌙","adab":"🌿","stories":"📚","sermons":"🎙️","hifz":"🧠","duas":"🤲","history":"🏛️","new-muslim":"🌱","ramadan":"🌙","grammar":"✍️","family":"🏡"};
+function renderLibrary(){
+  if(!LIBCATS)return;
+  var isAr=document.documentElement.lang==="ar";
+  var box=document.getElementById("library-cards");
+  if(!LIBCATS.length){document.getElementById("library").hidden=true;return;}
+  box.innerHTML="";
+  LIBCATS.forEach(function(c){
+    var a=document.createElement("a");
+    a.className="card lib-card";
+    a.href="/library/"+c.slug;
+    a.style.textDecoration="none";a.style.color="inherit";
+    var ic=document.createElement("div");ic.className="symbol";ic.textContent=LIBICONS[c.slug]||"📚";
+    var h=document.createElement("h3");h.textContent=isAr?c.ar:c.en;
+    var p=document.createElement("p");p.textContent=c.count+" "+(isAr?"عنصر":"items");
+    a.appendChild(ic);a.appendChild(h);a.appendChild(p);
+    box.appendChild(a);
+  });
+}
+fetch("/api/library").then(function(r){return r.json()}).then(function(d){LIBCATS=(d&&d.categories)||[];renderLibrary();}).catch(function(){});
+
 var FEED=null;
 function arDigits(str){
   var map={"0":"٠","1":"١","2":"٢","3":"٣","4":"٤","5":"٥","6":"٦","7":"٧","8":"٨","9":"٩"};
@@ -456,6 +474,7 @@ if(typeof window.toggleLanguage==="function"&&!window.__langpatch){
     try{localStorage.setItem("mrf_lang",document.documentElement.lang);}catch(e){}
     if(typeof window.renderVideos==="function")window.renderVideos();
     if(typeof window.renderPkgs==="function")window.renderPkgs();
+    if(typeof window.renderLibrary==="function")window.renderLibrary();
   };
 }
 })();

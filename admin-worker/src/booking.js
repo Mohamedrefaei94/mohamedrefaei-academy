@@ -19,6 +19,7 @@ export const DEFAULT_SETTINGS = {
   arabicTitles: {},
   hiddenVideos: [],
   adminEmails: ["mouhamedaborefei561@gmail.com"],
+  categories: [],
   certificates: [],
   msgPackage: "Assalamu alaikum wa rahmatullahi wa barakatuh. I would like to book the {n}-lesson package (${amount}).",
   msgSingle: "Assalamu alaikum wa rahmatullahi wa barakatuh. I would like to book one single lesson (${amount}).",
@@ -527,6 +528,16 @@ export function managePage() {
 <div class="card" id="arTitles"><p class="muted">${T("Press Load first.", "اضغط تحميل الأول.")}</p></div>
 <button id="saveAr" style="margin-top:12px">${T("Save Arabic titles", "حفظ العناوين العربية")}</button>
 
+<h2>${T("Library categories", "أقسام المكتبة")}</h2>
+<p class="muted">${T("A category appears on the site only when something matches it.", "القسم بيظهر في الموقع بس لما يبقى فيه محتوى مطابق.")}</p>
+<div class="card">
+<label for="catEn">${T("English name", "الاسم بالإنجليزي")}</label><input id="catEn" type="text" placeholder="Islamic History">
+<label for="catAr">${T("Arabic name", "الاسم بالعربي")}</label><input id="catAr" type="text" placeholder="التاريخ الإسلامي">
+<label for="catKw">${T("Keywords (comma separated)", "كلمات مفتاحية (مفصولة بفاصلة)")}</label><input id="catKw" type="text" placeholder="history, تاريخ">
+<button id="addCat" style="margin-top:12px">${T("Add category", "إضافة قسم")}</button>
+</div>
+<div id="catList" class="card"><p class="muted">—</p></div>
+
 <h2>${T("Students", "الطلاب")}</h2>
 <div id="students" class="card"><p class="muted">—</p></div>
 </div>
@@ -563,8 +574,35 @@ function render(d){
   $('students').querySelectorAll('[data-admin]').forEach(function(b){
     b.addEventListener('click',function(){api('/api/admin/students',{action:'promote',email:b.dataset.admin}).then(function(r){show(r.ok?window.__t('Admin access granted','تم ترقية الحساب'):window.__t('Error','خطأ'),r.ok);load();});});
   });
+  renderCats(s.categories||[]);
   $('panel').style.display='block';
 }
+function renderCats(list){
+  var box=$('catList');
+  if(!list.length){box.innerHTML='<p class="muted">'+window.__t('No custom categories yet.','مفيش أقسام مضافة لسه.')+'</p>';return;}
+  box.innerHTML=list.map(function(c,i){
+    return '<div class="row"><span><b>'+c.en+'</b> <span class="muted">'+(c.ar||'')+'</span></span>'+
+      '<button class="danger" data-delcat="'+i+'">'+window.__t('Delete','حذف')+'</button></div>';
+  }).join('');
+  box.querySelectorAll('[data-delcat]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var idx=parseInt(b.dataset.delcat,10);
+      var next=list.slice();next.splice(idx,1);
+      api('/api/admin/settings',{settings:{categories:next}}).then(function(){load();});
+    });
+  });
+}
+$('addCat').addEventListener('click',function(){
+  var en=$('catEn').value.trim();if(!en){show(window.__t('Enter a name','اكتب الاسم'),false);return;}
+  var kw=$('catKw').value.split(',').map(function(x){return x.trim();}).filter(Boolean);
+  var cur=(window.__cats||[]).slice();
+  cur.push({en:en,ar:$('catAr').value.trim(),kw:kw});
+  api('/api/admin/settings',{settings:{categories:cur}}).then(function(d){
+    show(d.ok?window.__t('Category added','تم إضافة القسم'):window.__t('Error','خطأ'),d.ok);
+    if(d.ok){window.__cats=cur;$('catEn').value='';$('catAr').value='';$('catKw').value='';}
+    load();
+  });
+});
 function loadArTitles(){
   fetch('/api/videos-feed').then(function(r){return r.json()}).then(function(f){
     var seen={},list=[];
@@ -578,7 +616,7 @@ function loadArTitles(){
     }).join('');
   });
 }
-function load(){api('/api/admin/data').then(function(d){if(d.ok){window.__arTitles=d.settings.arabicTitles||{};render(d);loadArTitles();}else show(window.__t('Wrong password','كلمة السر غلط'),false);});}
+function load(){api('/api/admin/data').then(function(d){if(d.ok){window.__arTitles=d.settings.arabicTitles||{};window.__cats=d.settings.categories||[];render(d);loadArTitles();}else show(window.__t('Wrong password','كلمة السر غلط'),false);});}
 $('load').addEventListener('click',function(){pass=$('pass').value;load();});
 fetch('/api/admin/data',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({})}).then(function(r){return r.json()}).then(function(d){if(d&&d.ok){window.__arTitles=d.settings.arabicTitles||{};render(d);loadArTitles();}}).catch(function(){});
 $('open').addEventListener('click',function(){
@@ -822,6 +860,16 @@ export async function handleBookingApi(request, env, path) {
         next.heroVideo = m ? m[1] : (/^[A-Za-z0-9_-]{11}$/.test(s.heroVideo.trim()) ? s.heroVideo.trim() : "");
       }
       if (Array.isArray(s.certificates)) next.certificates = s.certificates.filter(Boolean).slice(0, 12);
+      if (Array.isArray(s.categories)) {
+        next.categories = s.categories.slice(0, 40).map(function (c) {
+          const en = String(c.en || "").trim().slice(0, 60);
+          const ar = String(c.ar || "").trim().slice(0, 60);
+          const slug = String(c.slug || en.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")).slice(0, 40);
+          const kw = Array.isArray(c.kw) ? c.kw.filter(Boolean).slice(0, 12) : [];
+          const series = Array.isArray(c.series) ? c.series.filter(Boolean).slice(0, 8) : [];
+          return en ? { slug: slug, en: en, ar: ar || en, kw: kw, series: series } : null;
+        }).filter(Boolean);
+      }
       if (s.arabicTitles && typeof s.arabicTitles === "object" && !Array.isArray(s.arabicTitles)) {
         const clean = {};
         Object.keys(s.arabicTitles).forEach(function (k) {

@@ -104,6 +104,46 @@ const FOOTER = `<footer>
 </footer>`;
 
 const TYPES = { fatwa: "فتوى", lesson: "درس", article: "مقالة", video: "فيديو" };
+
+const CATEGORIES = [
+  { slug: "arabic-language", en: "Arabic Language", ar: "اللغة العربية", series: ["كيف أقرأ القرآن"], kw: ["arabic", "اللغة العربية", "نحو", "قراءة"] },
+  { slug: "tajweed", en: "Tajweed", ar: "التجويد", series: ["كيف أقرأ القرآن"], kw: ["tajweed", "تجويد", "pronounce", "recitation", "تلاوة", "surah", "سورة"] },
+  { slug: "hadith", en: "Hadith", ar: "الحديث", series: ["حديث"], kw: ["hadith", "حديث"] },
+  { slug: "aqeedah", en: "Aqeedah", ar: "العقيدة", series: ["عقيدة المسلم"], kw: ["aqeedah", "aqidah", "عقيدة", "belief", "توحيد"] },
+  { slug: "tafsir", en: "Tafsir & Reflection", ar: "التفسير والتدبر", series: [], kw: ["tafsir", "تفسير", "reflection", "تدبر", "تدبير"] },
+  { slug: "fiqh", en: "Fiqh", ar: "الفقه", series: [], kw: ["fiqh", "فقه", "ruling", "أحكام"] },
+  { slug: "seerah", en: "Seerah", ar: "السيرة", series: ["حبيب الله"], kw: ["seerah", "sirah", "سيرة", "prophet muhammad", "النبي"] },
+  { slug: "adab", en: "Adab & Akhlaq", ar: "الآداب والأخلاق", series: ["موسوعة الآداب"], kw: ["adab", "akhlaq", "أدب", "أخلاق", "manners"] },
+  { slug: "stories", en: "Stories of the Prophets", ar: "قصص الأنبياء", series: ["قصص الأنبياء"], kw: ["stories of the prophets", "قصص", "story of"] },
+  { slug: "sermons", en: "Friday Sermons", ar: "خطب الجمعة", series: ["خطبه", "خطبة"], kw: ["sermon", "khutbah", "خطبة", "جمعة"] },
+  { slug: "arabic-quran", en: "Arabic through the Quran", ar: "تعلم اللغة العربية من خلال القرآن", series: ["تعلم اللغة العربية من خلال القرآن"], kw: ["arabic through the quran", "اللغة العربية من خلال القرآن", "quranic arabic"] },
+  { slug: "hifz", en: "Hifz & Revision", ar: "الحفظ والمراجعة", series: ["حفظ"], kw: ["hifz", "memorize", "memorisation", "حفظ", "مراجعة", "revision"] },
+  { slug: "duas", en: "Duas & Dhikr", ar: "الأدعية والأذكار", series: ["أذكار"], kw: ["dua", "duaa", "dhikr", "دعاء", "أذكار", "ذكر"] },
+  { slug: "history", en: "Islamic History", ar: "التاريخ الإسلامي", series: [], kw: ["history", "تاريخ", "caliphate", "خلافة"] },
+  { slug: "new-muslim", en: "New Muslim Basics", ar: "أساسيات للمسلم الجديد", series: [], kw: ["new muslim", "basics", "أساسيات", "شهادة", "shahada", "convert"] },
+  { slug: "ramadan", en: "Ramadan & Seasons", ar: "رمضان والمواسم", series: [], kw: ["ramadan", "رمضان", "eid", "عيد", "hajj", "حج", "seasons"] },
+  { slug: "grammar", en: "Arabic Grammar", ar: "النحو العربي", series: [], kw: ["grammar", "نحو", "إعراب", "syntax"] },
+  { slug: "family", en: "Family & Manners", ar: "الأسرة والآداب", series: [], kw: ["family", "أسرة", "children", "أطفال", "marriage", "زواج", "manners"] },
+];
+
+async function allCategories(env) {
+  const st = await bookingSettings(env);
+  const extra = Array.isArray(st.categories) ? st.categories : [];
+  return CATEGORIES.concat(extra);
+}
+
+function categorySlugsFor(item, cats) {
+  const list = cats || CATEGORIES;
+  const text = ((item.title || "") + " " + (item.series || "") + " " + (item.desc || "") + " " + (item.excerpt || "")).toLowerCase();
+  const out = [];
+  list.forEach(function (c) {
+    const seriesHit = (c.series || []).some(function (x) { return (item.series || "").trim() === x.trim(); });
+    const kwHit = (c.kw || []).some(function (k) { return text.indexOf(k.toLowerCase()) >= 0; });
+    if (seriesHit || kwHit) out.push(c.slug);
+  });
+  return out;
+}
+
 const T = (en, ar) => `<span data-en="${esc(en)}" data-ar="${esc(ar)}">${esc(en)}</span>`;
 
 function esc(s) {
@@ -306,6 +346,31 @@ fetch('/api/items?kind=videos').then(function(r){return r.json()}).then(function
   return page({ title: "الأكاديمية بالفيديوهات", body });
 }
 
+function libraryPage() {
+  const body = `<div class="page" id="lib"><p class="meta">${T("Loading…", "جارٍ التحميل…")}</p></div>
+<script>
+var slug=decodeURIComponent(location.pathname.split('/').pop());
+fetch('/api/library?slug='+encodeURIComponent(slug)).then(function(r){return r.json()}).then(function(d){
+  var box=document.getElementById('lib');
+  var cat=d.category;
+  var isAr=document.documentElement.lang==='ar';
+  if(!cat){box.innerHTML='<div class="empty">'+window.__t('Nothing here yet.','مفيش محتوى هنا لسه.')+'</div>';return;}
+  document.title=(isAr?cat.ar:cat.en)+' | Mohamed Refaei';
+  var items=d.items||[];
+  var html='<h1>'+(isAr?cat.ar:cat.en)+'</h1><p class="lead">'+items.length+' '+window.__t('items','عنصر')+'</p><div class="card-grid">';
+  html+=items.map(function(it){
+    var href=it.kind==='article'?('/articles/'+it.slug):('https://www.youtube.com/watch?v='+it.youtube);
+    var meta=(it.date||'')+(it.series?' · '+it.series:'');
+    var thumb=it.kind==='video'&&it.youtube?'<img src="https://i.ytimg.com/vi/'+it.youtube+'/hqdefault.jpg" alt="" loading="lazy" style="width:100%;border-radius:8px;margin-bottom:10px">':'';
+    return '<article class="card">'+thumb+'<div class="meta">'+meta+'</div><h3><a href="'+href+'"'+(it.kind==='video'?' target="_blank" rel="noopener"':'')+'>'+it.title+'</a></h3></article>';
+  }).join('');
+  html+='</div>';
+  box.innerHTML=html;
+}).catch(function(){document.getElementById('lib').innerHTML='<div class="empty">'+window.__t('Could not load.','تعذر التحميل.')+'</div>';});
+</script>`;
+  return page({ title: "Library", body });
+}
+
 function adminPage() {
   const body = `<div class="admin">
 <h1>${T("Content panel", "لوحة التحكم")}</h1>
@@ -454,6 +519,24 @@ async function handleApi(request, env, path) {
       };
     });
     return json({ items: limit > 0 ? list.slice(0, limit) : list });
+  }
+
+  if (path === "/api/library" && request.method === "GET") {
+    const items = await allLibraryItems(env);
+    const cats = await allCategories(env);
+    const wantSlug = url.searchParams.get("slug");
+    if (wantSlug) {
+      const cat = cats.filter(function (c) { return c.slug === wantSlug; })[0];
+      if (!cat) return json({ category: null, items: [] }, 404);
+      const list = items.filter(function (it) { return categorySlugsFor(it, cats).indexOf(cat.slug) >= 0; });
+      return json({ category: { slug: cat.slug, en: cat.en, ar: cat.ar, count: list.length }, items: list });
+    }
+    const out = [];
+    cats.forEach(function (c) {
+      const list = items.filter(function (it) { return categorySlugsFor(it, cats).indexOf(c.slug) >= 0; });
+      if (list.length) out.push({ slug: c.slug, en: c.en, ar: c.ar, count: list.length });
+    });
+    return json({ categories: out });
   }
 
   if (path === "/api/site" && request.method === "GET") {
@@ -675,6 +758,24 @@ async function handleApi(request, env, path) {
   return json({ error: "not found" }, 404);
 }
 
+
+async function allLibraryItems(env) {
+  const articles = await readList(env, "articles");
+  const manual = await readList(env, "videos");
+  const st = await bookingSettings(env);
+  const hidden = st.hiddenVideos || [];
+  const feed = await channelVideos(env);
+  const manualIds = {};
+  manual.forEach(function (v) { if (v.youtube) manualIds[v.youtube] = true; });
+  const auto = feed.filter(function (v) { return !manualIds[v.id] && hidden.indexOf(v.id) < 0; }).map(function (v) {
+    return { slug: "yt-" + v.id, title: v.title, date: v.published, series: "من القناة", youtube: v.id, desc: "" };
+  });
+  const items = [];
+  articles.forEach(function (a) { items.push({ kind: "article", slug: a.slug, title: a.title, date: a.date, series: a.series || "", excerpt: a.excerpt || "", desc: "" }); });
+  manual.concat(auto).forEach(function (v) { items.push({ kind: "video", slug: v.slug, title: v.title, date: v.date, series: v.series || "", youtube: v.youtube || "", desc: v.desc || "" }); });
+  return items;
+}
+
 async function channelVideos(env) {
   const cached = await env.CONTENT.get("yt:rss", { cacheTtl: 600 });
   if (cached) {
@@ -787,6 +888,7 @@ export default {
     else if (p === "/articles") resp = listPage();
     else if (p.indexOf("/articles/") === 0) resp = articlePage(decodeURIComponent(p.slice("/articles/".length)));
     else if (p === "/videos") resp = videosPage();
+    else if (p.indexOf("/library/") === 0) resp = libraryPage();
     else return new Response("Not found", { status: 404 });
 
     return new Response(resp, {
