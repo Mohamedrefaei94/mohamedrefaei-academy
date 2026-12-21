@@ -462,6 +462,10 @@ async function handleApi(request, env, path) {
         top = entries.slice().sort(function (a, b) { return (parseInt(b.views, 10) || 0) - (parseInt(a.views, 10) || 0); }).slice(0, 3);
       }
     } catch (e) { /* ignore */ }
+    const arMap = (st && st.arabicTitles) || {};
+    if (featured && arMap[featured.id]) featured.titleAr = arMap[featured.id];
+    if (latest && arMap[latest.id]) latest.titleAr = arMap[latest.id];
+    top.forEach(function (v) { if (arMap[v.id]) v.titleAr = arMap[v.id]; });
     const body = JSON.stringify({ featured: featured, latest: latest, top: top });
     if (latest || featured) await env.CONTENT.put("yt:feed", body, { expirationTtl: 21600 });
     return new Response(body, {

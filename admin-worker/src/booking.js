@@ -16,6 +16,7 @@ export const DEFAULT_SETTINGS = {
   singleLessonEnabled: true,
   heroVideo: "",
   featuredVideo: "",
+  arabicTitles: {},
   certificates: [],
   msgPackage: "Assalamu alaikum wa rahmatullahi wa barakatuh. I would like to book the {n}-lesson package (${amount}).",
   msgSingle: "Assalamu alaikum wa rahmatullahi wa barakatuh. I would like to book one single lesson (${amount}).",
@@ -496,6 +497,10 @@ export function managePage() {
 <label for="heroVideo">لينك الفيديو التعريفي (يوتيوب — سيبه فاضي لو مفيش)</label><input id="heroVideo" type="text" placeholder="https://www.youtube.com/watch?v=...">
 <label for="certs">صور الشهادات (لينك صورة في كل سطر)</label><textarea id="certs" style="min-height:80px"></textarea>
 <label for="featuredVideo">لينك الفيديو المميز (يوتيوب أو شورت — لو فاضي يظهر الأكثر مشاهدة تلقائيًا)</label><input id="featuredVideo" type="text" placeholder="https://youtu.be/... او https://www.youtube.com/shorts/...">
+<h2 style="margin-top:26px">عناوين عربية للفيديوهات</h2>
+<p class="muted">العنوان العربي بيظهر في النسخة العربية بدل عنوان يوتيوب. سيب الخانة فاضية لو مش عايز تغيير.</p>
+<div class="card" id="arTitles"><p class="muted">اضغط تحميل الأول.</p></div>
+<button id="saveAr" style="margin-top:12px">حفظ العناوين العربية</button>
 <button id="save" style="margin-top:12px">حفظ الإعدادات</button>
 </div>
 
@@ -534,7 +539,27 @@ function render(d){
   });
   $('panel').style.display='block';
 }
-function load(){api('/api/admin/data').then(function(d){if(d.ok)render(d);else show(d.error||'كلمة السر غلط',false);});}
+function loadArTitles(){
+  fetch('/api/videos-feed').then(function(r){return r.json()}).then(function(f){
+    var seen={},list=[];
+    [f.featured,f.latest].concat(f.top||[]).forEach(function(v){if(v&&v.id&&!seen[v.id]){seen[v.id]=1;list.push(v);}});
+    var box=$('arTitles');
+    if(!list.length){box.innerHTML='<div class="empty">مفيش فيديوهات متاحة دلوقتي.</div>';return;}
+    box.innerHTML=list.map(function(v){
+      var cur=(window.__arTitles&&window.__arTitles[v.id])||v.titleAr||'';
+      return '<label style="font-size:13px;color:#7b8880">'+(v.title||v.id)+'</label>'+
+        '<input data-ar-id="'+v.id+'" type="text" value="'+String(cur).replace(/"/g,'&quot;')+'" placeholder="العنوان بالعربي">';
+    }).join('');
+  });
+}
+function load(){api('/api/admin/data').then(function(d){if(d.ok){window.__arTitles=d.settings.arabicTitles||{};render(d);loadArTitles();}else show(d.error||'كلمة السر غلط',false);});}
+$('saveAr').addEventListener('click',function(){
+  var obj={};
+  document.querySelectorAll('#arTitles input[data-ar-id]').forEach(function(i){
+    var v=i.value.trim();if(v)obj[i.getAttribute('data-ar-id')]=v;
+  });
+  api('/api/admin/settings',{settings:{arabicTitles:obj}}).then(function(d){show(d.ok?'تم حفظ العناوين':'خطأ: '+(d.error||''),d.ok);load();});
+});
 $('load').addEventListener('click',function(){pass=$('pass').value;load();});
 $('open').addEventListener('click',function(){
   var times=$('times').value.split(/[\\n,]+/).map(function(t){return t.trim();}).filter(Boolean);
@@ -765,12 +790,22 @@ export async function handleBookingApi(request, env, path) {
         next.heroVideo = m ? m[1] : (/^[A-Za-z0-9_-]{11}$/.test(s.heroVideo.trim()) ? s.heroVideo.trim() : "");
       }
       if (Array.isArray(s.certificates)) next.certificates = s.certificates.filter(Boolean).slice(0, 12);
+      if (s.arabicTitles && typeof s.arabicTitles === "object" && !Array.isArray(s.arabicTitles)) {
+        const clean = {};
+        Object.keys(s.arabicTitles).forEach(function (k) {
+          if (!/^[A-Za-z0-9_-]{11}$/.test(k)) return;
+          const v = String(s.arabicTitles[k] || "").trim().slice(0, 160);
+          if (v) clean[k] = v;
+        });
+        next.arabicTitles = clean;
+      }
       if (typeof s.featuredVideo === "string") {
         const raw = s.featuredVideo.trim();
         const m = raw.match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([A-Za-z0-9_-]{11})/);
         next.featuredVideo = m ? m[1] : (/^[A-Za-z0-9_-]{11}$/.test(raw) ? raw : "");
       }
       await putJson(env, "settings", next);
+      await env.CONTENT.delete("yt:feed");
       return j({ ok: true, settings: next });
     }
 
