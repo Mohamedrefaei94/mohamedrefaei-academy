@@ -17,6 +17,7 @@ export const DEFAULT_SETTINGS = {
   heroVideo: "",
   featuredVideo: "",
   arabicTitles: {},
+  hiddenVideos: [],
   certificates: [],
   msgPackage: "Assalamu alaikum wa rahmatullahi wa barakatuh. I would like to book the {n}-lesson package (${amount}).",
   msgSingle: "Assalamu alaikum wa rahmatullahi wa barakatuh. I would like to book one single lesson (${amount}).",

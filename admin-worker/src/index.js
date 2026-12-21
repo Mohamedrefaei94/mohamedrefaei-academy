@@ -403,6 +403,26 @@ async function handleApi(request, env, path) {
       const bodyRaw = await env.CONTENT.get("body:" + slug);
       return json({ item: Object.assign({}, item, { body: bodyRaw || "", kindLabel: TYPES[item.kind] || "" }) });
     }
+    if (kind === "videos") {
+      const st = await bookingSettings(env);
+      const hidden = st.hiddenVideos || [];
+      const feed = await channelVideos(env);
+      const manualIds = {};
+      items.forEach(function (i) { if (i.youtube) manualIds[i.youtube] = true; });
+      const extra = feed.filter(function (v) { return !manualIds[v.id] && hidden.indexOf(v.id) < 0; }).map(function (v) {
+        return { slug: "yt-" + v.id, title: v.title, date: v.published, kind: "video", series: "من القناة", desc: "", youtube: v.id, auto: true };
+      });
+      const merged = items.concat(extra);
+      const limit0 = parseInt(url.searchParams.get("limit") || "0", 10);
+      const mapped = merged.map(function (i) {
+        return {
+          slug: i.slug, title: i.title, date: i.date, kind: i.kind,
+          kindLabel: TYPES[i.kind] || "", excerpt: i.excerpt || "", series: i.series || "",
+          youtube: i.youtube || "", desc: i.desc || "", image: i.image || "", auto: !!i.auto,
+        };
+      });
+      return json({ items: limit0 > 0 ? mapped.slice(0, limit0) : mapped });
+    }
     const limit = parseInt(url.searchParams.get("limit") || "0", 10);
     const list = items.map(function (i) {
       return {
@@ -467,7 +487,7 @@ async function handleApi(request, env, path) {
     if (latest && arMap[latest.id]) latest.titleAr = arMap[latest.id];
     top.forEach(function (v) { if (arMap[v.id]) v.titleAr = arMap[v.id]; });
     const body = JSON.stringify({ featured: featured, latest: latest, top: top });
-    if (latest || featured) await env.CONTENT.put("yt:feed", body, { expirationTtl: 21600 });
+    if (latest || featured) await env.CONTENT.put("yt:feed", body, { expirationTtl: 3600 });
     return new Response(body, {
       headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=600" },
     });
@@ -547,7 +567,7 @@ async function handleApi(request, env, path) {
     if (out.video) {
       out.video.kind = "top";
       const body = JSON.stringify({ video: out.video });
-      await env.CONTENT.put("yt:top:v2", body, { expirationTtl: 21600 });
+      await env.CONTENT.put("yt:top:v2", body, { expirationTtl: 3600 });
       return new Response(body, {
         headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=600" },
       });
@@ -597,6 +617,15 @@ async function handleApi(request, env, path) {
   if (path === "/api/delete") {
     const kind = body.kind === "videos" ? "videos" : "articles";
     const slug = String(body.slug || "");
+    if (kind === "videos" && slug.indexOf("yt-") === 0) {
+      const st = await bookingSettings(env);
+      const hidden = (st.hiddenVideos || []).slice();
+      const vid = slug.slice(3);
+      if (hidden.indexOf(vid) < 0) hidden.push(vid);
+      await putJson(env, "settings", Object.assign({}, st, { hiddenVideos: hidden }));
+      await env.CONTENT.delete("yt:feed");
+      return json({ ok: true });
+    }
     const items = await readList(env, kind);
     const next = items.filter(function (i) { return i.slug !== slug; });
     if (next.length === items.length) return json({ error: "غير موجود" }, 404);
@@ -606,6 +635,44 @@ async function handleApi(request, env, path) {
   }
 
   return json({ error: "not found" }, 404);
+}
+
+async function channelVideos(env) {
+  const cached = await env.CONTENT.get("yt:rss", { cacheTtl: 600 });
+  if (cached) {
+    try { return JSON.parse(cached); } catch (e) { /* fall through */ }
+  }
+  try {
+    const res = await fetch("https://www.youtube.com/feeds/videos.xml?channel_id=UCci3gM1QxKK3iSbJjwLoOfQ", {
+      headers: {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+        "Accept": "application/atom+xml,application/xml,text/xml",
+      },
+    });
+    const xml = await res.text();
+    const entries = [];
+    const re = /<entry>([\s\S]*?)<\/entry>/g;
+    let m;
+    while ((m = re.exec(xml)) !== null) {
+      const block = m[1];
+      const idM = block.match(/<yt:videoId>([^<]+)</);
+      if (!idM) continue;
+      const tM = block.match(/<title>([\s\S]*?)<\/title>/);
+      const pM = block.match(/<published>([^<]+)</);
+      const vM = block.match(/<media:statistics views="(\d+)"/);
+      entries.push({
+        id: idM[1],
+        title: tM ? tM[1].replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">") : "",
+        views: vM ? vM[1] : "",
+        published: pM ? pM[1].slice(0, 10) : "",
+        thumb: "https://i.ytimg.com/vi/" + idM[1] + "/hqdefault.jpg",
+      });
+    }
+    if (entries.length) await env.CONTENT.put("yt:rss", JSON.stringify(entries), { expirationTtl: 3600 });
+    return entries;
+  } catch (e) {
+    return [];
+  }
 }
 
 async function fetchVideoInfo(env, id) {
@@ -634,7 +701,7 @@ async function fetchVideoInfo(env, id) {
       if (vm2) views = vm2[1] + " views";
     }
     const info = { id: id, title: title, views: views, thumb: "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg", kind: "featured" };
-    if (title || views) await env.CONTENT.put(cacheKey, JSON.stringify(info), { expirationTtl: 21600 });
+    if (title || views) await env.CONTENT.put(cacheKey, JSON.stringify(info), { expirationTtl: 3600 });
     return info;
   } catch (e) {
     return { id: id, title: "", views: "", thumb: "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg", kind: "featured" };
