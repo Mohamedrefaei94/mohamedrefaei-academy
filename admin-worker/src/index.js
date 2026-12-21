@@ -439,6 +439,22 @@ async function handleApi(request, env, path) {
     return json({ heroVideo: st.heroVideo || "", featuredVideo: st.featuredVideo || "", certificates: st.certificates || [] });
   }
 
+  if (path === "/api/packages" && request.method === "GET") {
+    const st = await bookingSettings(env);
+    const price = st.pricePerLesson;
+    const num = String(st.whatsappNumber || "").replace(/[^0-9]/g, "");
+    const wa = function (text) { return "https://wa.me/" + num + "?text=" + encodeURIComponent(text); };
+    const items = [];
+    if (st.singleLessonEnabled !== false) {
+      items.push({ n: 1, label: "درس واحد", labelEn: "Single lesson", btnEn: "Request lesson", amount: price, url: wa(String(st.msgSingle || "").replace(/\{amount\}/g, price)) });
+    }
+    (st.packages || []).forEach(function (n) {
+      const msg = String(st.msgPackage || "").replace(/\{n\}/g, n).replace(/\{amount\}/g, n * price);
+      items.push({ n: n, label: n + " حصة شهريًا", labelEn: n + " lessons / month", btnEn: "Request package", amount: n * price, url: wa(msg) });
+    });
+    return json({ price: price, currency: st.currency, items: items });
+  }
+
   if (path === "/api/videos-feed" && request.method === "GET") {
     const cached = await env.CONTENT.get("yt:feed", { cacheTtl: 600 });
     if (cached) {

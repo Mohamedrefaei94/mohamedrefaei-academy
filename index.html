@@ -88,6 +88,15 @@ footer{font-size:15px}
 .tstars{color:#d6ad58;letter-spacing:2px;margin:4px 0}
 .tbody{margin-top:6px;font-size:16px;line-height:1.75;color:#26342e}
 @media(max-width:650px){.tcard{width:270px;flex:0 0 270px}}
+
+/* packages */
+.packages{background:#faf8f1}
+.pkgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;max-width:900px;margin:0 auto}
+.pkg-card{background:#fff;border:1px solid #eae5d6;border-bottom:4px solid #d6ad58;border-radius:12px;padding:18px 14px;text-align:center;box-shadow:0 4px 14px #0000000f}
+.pkg-n{font-size:26px;font-weight:bold;color:#092b24}
+.pkg-l{color:#5b6b63;font-size:14px;margin:2px 0 6px}
+.pkg-p{font-size:18px;font-weight:bold;color:#103d32;margin-bottom:12px}
+.pkg-btn{display:inline-block;background:#d6ad58;color:#092b24;text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:8px;font-size:15px}
 .articles-teaser{background:#f0eee5}
 .articles-teaser .cards{max-width:1000px;margin:0 auto}
 .article-card{display:block;text-decoration:none;color:inherit;text-align:inherit}
@@ -176,6 +185,11 @@ footer .brand-seal{height:116px;width:116px;display:block;margin:0 auto 14px}
 <div class="card"><div class="symbol">🔤</div><h3>Arabic Language</h3><p>Learn Arabic reading, writing, grammar and speaking.</p></div>
 <div class="card"><div class="symbol">🕌</div><h3>Islamic Studies</h3><p>Study Aqeedah, Hadith, Fiqh, Seerah and Islamic manners.</p></div>
 </div>
+</section>
+
+<section class="packages" id="packages" hidden>
+<div class="section-title"><h2 data-en="Lesson packages" data-ar="الباقات">Lesson packages</h2><p data-en="Pay per package, then book your times." data-ar="اختار الباقة، وبعدها احجز مواعيدك.">Pay per package, then book your times.</p></div>
+<div class="pkgs" id="pkgs-list"></div>
 </section>
 
 <section id="library">
@@ -336,12 +350,50 @@ function renderVideos(){
 }
 fetch("/api/videos-feed").then(function(r){return r.json()}).then(function(d){
   FEED=d||{};renderVideos();
-  if(typeof window.toggleLanguage==="function"&&!window.__vpatch){
-    window.__vpatch=true;
-    var orig=window.toggleLanguage;
-    window.toggleLanguage=function(){orig();renderVideos();};
-  }
 }).catch(function(){});
+})();
+</script>
+<script>
+(function(){
+var PKGS=null;
+function renderPkgs(){
+  if(!PKGS)return;
+  var isAr=document.documentElement.lang==="ar";
+  var box=document.getElementById("pkgs-list");
+  box.innerHTML="";
+  PKGS.forEach(function(p){
+    var card=document.createElement("div");card.className="pkg-card";
+    var n=document.createElement("div");n.className="pkg-n";n.textContent=p.n;
+    var l=document.createElement("div");l.className="pkg-l";l.textContent=isAr?p.label:(p.labelEn||p.label);
+    var pr=document.createElement("div");pr.className="pkg-p";pr.textContent="$"+p.amount;
+    var a=document.createElement("a");a.className="pkg-btn";a.href=p.url;a.target="_blank";a.rel="noopener";
+    a.textContent=isAr?(p.n===1?"اطلب درس":"اطلب الباقة"):(p.btnEn||(p.n===1?"Request lesson":"Request package"));
+    card.appendChild(n);card.appendChild(l);card.appendChild(pr);card.appendChild(a);
+    box.appendChild(card);
+  });
+  document.getElementById("packages").hidden=false;
+}
+fetch("/api/packages").then(function(r){return r.json()}).then(function(d){
+  PKGS=(d&&d.items)||[];renderPkgs();
+}).catch(function(){});
+})();
+</script>
+<script>
+(function(){
+try{
+  var saved=localStorage.getItem("mrf_lang");
+  if(saved==="ar"&&document.documentElement.lang!=="ar"&&typeof window.toggleLanguage==="function"){window.toggleLanguage();}
+}catch(e){}
+if(typeof window.toggleLanguage==="function"&&!window.__langpatch){
+  window.__langpatch=true;
+  var orig=window.toggleLanguage;
+  window.toggleLanguage=function(){
+    orig();
+    try{localStorage.setItem("mrf_lang",document.documentElement.lang);}catch(e){}
+    if(typeof window.renderVideos==="function")window.renderVideos();
+    if(typeof window.renderPkgs==="function")window.renderPkgs();
+  };
+}
 })();
 </script>
 </body>
