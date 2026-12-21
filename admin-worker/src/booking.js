@@ -555,10 +555,13 @@ function render(d){
   });
   $('students').innerHTML=(d.students&&d.students.length)?d.students.map(function(u){
     return '<div class="row"><span><b>'+u.name+'</b><br><span class="muted">'+u.email+' · '+window.__t('balance ','رصيد ')+u.credits+'</span></span>'+
-      '<span><button data-credit="'+u.email+'" data-n="4">+4</button> <button data-credit="'+u.email+'" data-n="8">+8</button></span></div>';
+      '<span><button data-credit="'+u.email+'" data-n="4">+4</button> <button data-credit="'+u.email+'" data-n="8">+8</button>'+(u.role==='admin'?'':' <button data-admin="'+u.email+'">'+window.__t('Make admin','ترقية admin')+'</button>')+'</span></div>';
   }).join(''):'<div class="empty">'+window.__t('No students yet.','مفيش طلاب مسجلين لسه.')+'</div>';
   $('students').querySelectorAll('[data-credit]').forEach(function(b){
     b.addEventListener('click',function(){api('/api/admin/students',{action:'credit',email:b.dataset.credit,lessons:parseInt(b.dataset.n,10)}).then(function(r){if(r.ok)load();});});
+  });
+  $('students').querySelectorAll('[data-admin]').forEach(function(b){
+    b.addEventListener('click',function(){api('/api/admin/students',{action:'promote',email:b.dataset.admin}).then(function(r){show(r.ok?window.__t('Admin access granted','تم ترقية الحساب'):window.__t('Error','خطأ'),r.ok);load();});});
   });
   $('panel').style.display='block';
 }
@@ -579,7 +582,7 @@ function load(){api('/api/admin/data').then(function(d){if(d.ok){window.__arTitl
 $('load').addEventListener('click',function(){pass=$('pass').value;load();});
 fetch('/api/admin/data',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({})}).then(function(r){return r.json()}).then(function(d){if(d&&d.ok){window.__arTitles=d.settings.arabicTitles||{};render(d);loadArTitles();}}).catch(function(){});
 $('open').addEventListener('click',function(){
-  var times=$('times').value.split(/[\n,]+/).map(function(t){return t.trim();}).filter(Boolean);
+  var times=$('times').value.split(/[\\n,]+/).map(function(t){return t.trim();}).filter(Boolean);
   if(!$('date').value||!times.length){show(window.__t('Enter a date and times','اكتب التاريخ والمواعيد'),false);return;}
   api('/api/admin/slots',{action:'open',date:$('date').value,times:times}).then(function(d){show(d.ok?window.__t('Opened ','تم فتح ')+d.opened+window.__t(' time(s)',' موعد'):window.__t('Error','خطأ'),d.ok);load();});
 });
@@ -875,6 +878,15 @@ export async function handleBookingApi(request, env, path) {
         await putJson(env, userKey(email), u);
         await putJson(env, "userid:" + u.id, u);
         return j({ ok: true, credits: u.credits });
+      }
+      if (body.action === "promote") {
+        const email = String(body.email || "").trim().toLowerCase();
+        const u = await findUser(env, email);
+        if (!u) return j({ error: "الطالب غير موجود", en: "Student not found" }, 404);
+        u.role = "admin";
+        await putJson(env, userKey(email), u);
+        await putJson(env, "userid:" + u.id, u);
+        return j({ ok: true, role: "admin" });
       }
       if (body.action === "delete") {
         const email = String(body.email || "").trim().toLowerCase();
