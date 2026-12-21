@@ -542,7 +542,7 @@ function render(d){
   var s=d.settings;
   $('price').value=s.pricePerLesson;$('minutes').value=s.lessonMinutes;$('cancelHours').value=s.cancelHours;$('packages').value=(s.packages||[]).join(', ');
   $('whatsapp').value=s.whatsappNumber||'';$('msgPackage').value=s.msgPackage||'';$('msgSingle').value=s.msgSingle||'';
-  $('heroVideo').value=s.heroVideo||'';$('certs').value=(s.certificates||[]).join('\n');$('featuredVideo').value=s.featuredVideo||'';
+  $('heroVideo').value=s.heroVideo||'';$('certs').value=(s.certificates||[]).join('\\n');$('featuredVideo').value=s.featuredVideo||'';
   var today=new Date().toISOString().slice(0,10);
   var upcoming=(d.slots||[]).filter(function(x){return x.date>=today;});
   $('slots').innerHTML=upcoming.length?upcoming.map(function(x){
