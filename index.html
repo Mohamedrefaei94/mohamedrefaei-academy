@@ -238,6 +238,11 @@ footer .brand-seal{height:116px;width:116px;display:block;margin:0 auto 14px}
 </div>
 </section>
 
+<section id="library">
+<div class="section-title"><h2 data-en="Knowledge Library" data-ar="المكتبة العلمية">Knowledge Library</h2><p data-en="Browse by topic." data-ar="اختار القسم اللي يهمك.">Browse by topic.</p></div>
+<div class="cards" id="library-cards"><p class="muted">Loading…</p></div>
+</section>
+
 <section class="academy" id="academy">
 <div class="section-title"><h2 data-en="Islamic Online Academy" data-ar="الأكاديمية الإسلامية الإلكترونية">Islamic Online Academy</h2><p>Build your knowledge step by step</p></div>
 <div class="cards">
@@ -249,10 +254,7 @@ footer .brand-seal{height:116px;width:116px;display:block;margin:0 auto 14px}
 
 
 
-<section id="library">
-<div class="section-title"><h2 data-en="Knowledge Library" data-ar="المكتبة العلمية">Knowledge Library</h2><p data-en="Browse by topic." data-ar="اختار القسم اللي يهمك.">Browse by topic.</p></div>
-<div class="cards" id="library-cards"><p class="muted">Loading…</p></div>
-</section>
+
 
 <section class="top-video" id="top-video" hidden>
 <div class="section-title"><h2 id="top-video-title" data-en="Most watched" data-ar="الأكثر مشاهدة">Most watched</h2><p id="top-video-sub" data-en="The lesson watched most on YouTube." data-ar="أكثر درس اتشاف على يوتيوب.">The most watched lesson on YouTube.</p></div>
@@ -354,13 +356,14 @@ function renderLibrary(){
   if(!LIBCATS.length){document.getElementById("library").hidden=true;return;}
   box.innerHTML="";
   LIBCATS.forEach(function(c){
-    var a=document.createElement("a");
+    var soon=!c.count;
+    var a=document.createElement(soon?"div":"a");
     a.className="card lib-card";
-    a.href="/library/"+c.slug;
-    a.style.textDecoration="none";a.style.color="inherit";
+    if(!soon){a.href="/library/"+c.slug;a.style.textDecoration="none";a.style.color="inherit";}
+    else{a.style.opacity=".72";}
     var ic=document.createElement("div");ic.className="symbol";ic.textContent=LIBICONS[c.slug]||"📚";
     var h=document.createElement("h3");h.textContent=isAr?c.ar:c.en;
-    var p=document.createElement("p");p.textContent=c.count+" "+(isAr?"عنصر":"items");
+    var p=document.createElement("p");p.textContent=soon?(isAr?"قريبًا":"Coming soon"):(c.count+" "+(isAr?"عنصر":"items"));
     a.appendChild(ic);a.appendChild(h);a.appendChild(p);
     box.appendChild(a);
   });

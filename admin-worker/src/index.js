@@ -534,7 +534,7 @@ async function handleApi(request, env, path) {
     const out = [];
     cats.forEach(function (c) {
       const list = items.filter(function (it) { return categorySlugsFor(it, cats).indexOf(c.slug) >= 0; });
-      if (list.length) out.push({ slug: c.slug, en: c.en, ar: c.ar, count: list.length });
+      if (list.length || c.slug === "arabic-quran") out.push({ slug: c.slug, en: c.en, ar: c.ar, count: list.length });
     });
     return json({ categories: out });
   }
