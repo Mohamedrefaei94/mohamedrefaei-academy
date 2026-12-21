@@ -416,48 +416,89 @@ async function handleApi(request, env, path) {
 
   if (path === "/api/site" && request.method === "GET") {
     const st = await bookingSettings(env);
-    return json({ heroVideo: st.heroVideo || "", certificates: st.certificates || [] });
+    return json({ heroVideo: st.heroVideo || "", featuredVideo: st.featuredVideo || "", certificates: st.certificates || [] });
   }
 
   if (path === "/api/top-video" && request.method === "GET") {
-    const cached = await env.CONTENT.get("yt:top", { cacheTtl: 600 });
+    const cached = await env.CONTENT.get("yt:top:v2", { cacheTtl: 600 });
     if (cached) {
       return new Response(cached, {
         headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=600" },
       });
     }
-    const key = env.YOUTUBE_API_KEY;
-    if (!key) return json({ video: null });
+    const CH = "UCci3gM1QxKK3iSbJjwLoOfQ";
+    const out = { video: null, source: "" };
+    const st = await bookingSettings(env);
+    if (st.featuredVideo) {
+      const fv = await fetchVideoInfo(env, st.featuredVideo);
+      if (fv) return json({ video: fv, kind: "featured" });
+    }
     try {
-      const CH = "UCci3gM1QxKK3iSbJjwLoOfQ";
-      const base = "https://www.googleapis.com/youtube/v3/";
-      const chRes = await fetch(base + "channels?part=contentDetails&id=" + CH + "&key=" + key);
-      const chData = await chRes.json();
-      const uploads = chData.items && chData.items[0] && chData.items[0].contentDetails
-        ? chData.items[0].contentDetails.relatedPlaylists.uploads : "";
-      if (!uploads) return json({ video: null });
-      const plRes = await fetch(base + "playlistItems?part=contentDetails&maxResults=50&playlistId=" + uploads + "&key=" + key);
-      const plData = await plRes.json();
-      const ids = (plData.items || []).map(function (i) { return i.contentDetails.videoId; }).filter(Boolean);
-      if (!ids.length) return json({ video: null });
-      const vRes = await fetch(base + "videos?part=snippet,statistics&id=" + ids.join(",") + "&key=" + key);
-      const vData = await vRes.json();
-      let best = null;
-      (vData.items || []).forEach(function (v) {
-        const views = parseInt((v.statistics && v.statistics.viewCount) || "0", 10);
-        if (!best || views > best.views) {
-          const th = (v.snippet.thumbnails && (v.snippet.thumbnails.maxres || v.snippet.thumbnails.high || v.snippet.thumbnails.medium)) || {};
-          best = { id: v.id, title: v.snippet.title, views: views, thumb: th.url || "" };
-        }
+      const url = "https://www.youtube.com/channel/" + CH + "/videos?view=0&sort=p&flow=grid&hl=en&gl=US";
+      const res = await fetch(url, {
+        headers: {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+          "Accept-Language": "en-US,en;q=0.9",
+          "Accept": "text/html,application/xhtml+xml",
+          "Cookie": "CONSENT=YES+1; SOCS=CAI",
+        },
       });
-      const body = JSON.stringify({ video: best });
-      await env.CONTENT.put("yt:top", body);
+      const html = await res.text();
+      out.status = res.status;
+      const startIdx = html.indexOf("ytInitialData");
+      if (startIdx >= 0) {
+        const braceStart = html.indexOf("{", startIdx);
+        let depth = 0, inStr = false, esc = false, endIdx = -1;
+        for (let i = braceStart; i < html.length; i++) {
+          const c = html[i];
+          if (inStr) {
+            if (esc) esc = false;
+            else if (c === "\\") esc = true;
+            else if (c === '"') inStr = false;
+          } else if (c === '"') inStr = true;
+          else if (c === "{") depth++;
+          else if (c === "}") { depth--; if (depth === 0) { endIdx = i + 1; break; } }
+        }
+        if (endIdx > braceStart) {
+          try {
+            const data = JSON.parse(html.slice(braceStart, endIdx));
+            let found = null;
+            const walk = (node) => {
+              if (found || !node || typeof node !== "object") return;
+              if (Array.isArray(node)) { for (const n of node) { if (found) return; walk(n); } return; }
+              if (node.videoRenderer && node.videoRenderer.videoId) { found = node.videoRenderer; return; }
+              for (const k in node) { if (found) return; walk(node[k]); }
+            };
+            walk(data);
+            if (found) {
+              const v = found;
+              const title = (v.title && (v.title.simpleText || (v.title.runs && v.title.runs[0] && v.title.runs[0].text))) || "";
+              const vc = (v.viewCountText && (v.viewCountText.simpleText || (v.viewCountText.runs && v.viewCountText.runs[0] && v.viewCountText.runs[0].text))) || "";
+              const thumbs = v.thumbnail && v.thumbnail.thumbnails ? v.thumbnail.thumbnails : [];
+              const thumb = thumbs.length ? thumbs[thumbs.length - 1].url : "";
+              out.video = { id: v.videoId, title: title, views: vc, thumb: thumb };
+              out.source = "page";
+            }
+          } catch (e) { out.parseError = String(e).slice(0, 120); }
+        }
+      }
+      if (!out.video) {
+        const m = html.match(/"videoId":"([A-Za-z0-9_-]{11})"[\s\S]{0,3000}?"viewCountText":\{"simpleText":"([^"]+)"/);
+        if (m) { out.video = { id: m[1], title: "", views: m[2], thumb: "" }; out.source = "regex"; }
+      }
+      if (!out.video) out.snippet = html.slice(0, 200);
+    } catch (e) {
+      out.error = String(e).slice(0, 160);
+    }
+    if (out.video) {
+      out.video.kind = "top";
+      const body = JSON.stringify({ video: out.video });
+      await env.CONTENT.put("yt:top:v2", body, { expirationTtl: 21600 });
       return new Response(body, {
         headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=600" },
       });
-    } catch (e) {
-      return json({ video: null });
     }
+    return json({ video: null, debug: { status: out.status, source: out.source, parseError: out.parseError, error: out.error, snippet: out.snippet } });
   }
 
   if (request.method !== "POST") return json({ error: "method not allowed" }, 405);
@@ -511,6 +552,39 @@ async function handleApi(request, env, path) {
   }
 
   return json({ error: "not found" }, 404);
+}
+
+async function fetchVideoInfo(env, id) {
+  const cacheKey = "yt:vid:" + id;
+  const cached = await env.CONTENT.get(cacheKey, { cacheTtl: 600 });
+  if (cached) {
+    try { return JSON.parse(cached); } catch (e) { /* fall through */ }
+  }
+  try {
+    const res = await fetch("https://www.youtube.com/watch?v=" + id + "&hl=en&gl=US", {
+      headers: {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Cookie": "CONSENT=YES+1; SOCS=CAI",
+      },
+    });
+    const html = await res.text();
+    let title = "";
+    let views = "";
+    const tm = html.match(/<meta name="title" content="([^"]+)"/) || html.match(/<title>([^<]+)<\/title>/);
+    if (tm) title = tm[1].replace(/ - YouTube$/, "");
+    const vm = html.match(/"viewCount":\{"simpleText":"([^"]+)"/) || html.match(/"shortViewCount":\{"simpleText":"([^"]+)"/);
+    if (vm) views = vm[1];
+    if (!views) {
+      const vm2 = html.match(/([0-9,]+) views/);
+      if (vm2) views = vm2[1] + " views";
+    }
+    const info = { id: id, title: title, views: views, thumb: "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg", kind: "featured" };
+    if (title || views) await env.CONTENT.put(cacheKey, JSON.stringify(info), { expirationTtl: 21600 });
+    return info;
+  } catch (e) {
+    return { id: id, title: "", views: "", thumb: "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg", kind: "featured" };
+  }
 }
 
 export default {
