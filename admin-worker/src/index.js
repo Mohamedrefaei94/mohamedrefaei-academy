@@ -1,4 +1,5 @@
 // Mohamed Refaei site worker: /admin, /articles, /videos, /api/*
+import { handleBookingApi, accountPage, bookingPage, authPages, managePage, sessionUser, bookingSettings } from "./booking.js";
 // Generated file - edit template.js in the build folder and rebuild.
 
 const PASS_HASH = "73f4d2a1bee636f8f5e90cf1613c35601b0fb66e12966f136ac67301bfd7929d";
@@ -237,6 +238,7 @@ function adminPage() {
 <h1>لوحة التحكم</h1>
 <p class="lead">اكتب المقالة أو ضع لينك فيديو يوتيوب، واضغط نشر.</p>
 <div class="note">النشر بيظهر على الموقع في أقل من دقيقة.</div>
+<p class="note"><a href="/manage">المواعيد والإعدادات والطلاب ←</a></p>
 <label for="pass">كلمة السر</label>
 <input id="pass" type="password" autocomplete="current-password" placeholder="كلمة سر اللوحة">
 <label for="kind">النوع</label>
@@ -418,7 +420,12 @@ export default {
     const url = new URL(request.url);
     const p = url.pathname.replace(/\/+$/, "") || "/";
 
-    if (p.indexOf("/api/") === 0) return handleApi(request, env, p);
+    if (p.indexOf("/api/") === 0) {
+      if (/^\/api\/(auth\/|me$|slots$|book$|cancel$|pay\/|paypal\/|admin\/)/.test(p)) {
+        return handleBookingApi(request, env, p);
+      }
+      return handleApi(request, env, p);
+    }
 
     if (request.method !== "GET" && request.method !== "HEAD") {
       return new Response("Method not allowed", { status: 405 });
@@ -426,6 +433,26 @@ export default {
 
     let resp;
     if (p === "/admin") resp = adminPage();
+    else if (p === "/manage") resp = managePage();
+    else if (p === "/signup") resp = authPages().signup;
+    else if (p === "/login") resp = authPages().login;
+    else if (p === "/account") {
+      const u = await sessionUser(request, env);
+      if (!u) return Response.redirect(url.origin + "/login", 302);
+      resp = accountPage(u, await bookingSettings(env));
+    }
+    else if (p.indexOf("/booking/") === 0) {
+      const u = await sessionUser(request, env);
+      const id = decodeURIComponent(p.slice("/booking/".length));
+      const raw = await env.CONTENT.get("booking:" + id);
+      if (!raw) resp = null;
+      else {
+        const b = JSON.parse(raw);
+        if (!u || b.studentId !== u.id) resp = null;
+        else resp = bookingPage(u, b);
+      }
+      if (!resp) return new Response("Not found", { status: 404 });
+    }
     else if (p === "/articles") resp = listPage();
     else if (p.indexOf("/articles/") === 0) resp = articlePage(decodeURIComponent(p.slice("/articles/".length)));
     else if (p === "/videos") resp = videosPage();
