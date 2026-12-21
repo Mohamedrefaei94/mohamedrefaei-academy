@@ -780,6 +780,24 @@ export async function handleBookingApi(request, env, path) {
         await putJson(env, "userid:" + u.id, u);
         return j({ ok: true, credits: u.credits });
       }
+      if (body.action === "delete") {
+        const email = String(body.email || "").trim().toLowerCase();
+        const u = await findUser(env, email);
+        if (!u) return j({ error: "الطالب غير موجود" }, 404);
+        for (const id of u.bookings || []) {
+          const b = await getJson(env, "booking:" + id, null);
+          if (!b) continue;
+          await env.CONTENT.delete("booking:" + id);
+          const sl = await getJson(env, "slot:" + b.key, null);
+          if (sl && sl.bookingId === id) {
+            sl.status = "open"; delete sl.studentId; delete sl.studentName; delete sl.bookingId;
+            await putJson(env, "slot:" + sl.key, sl);
+          }
+        }
+        await env.CONTENT.delete(userKey(email));
+        await env.CONTENT.delete("userid:" + u.id);
+        return j({ ok: true });
+      }
       return j({ error: "action غير معروف" }, 400);
     }
 
