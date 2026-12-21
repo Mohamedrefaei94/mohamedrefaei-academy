@@ -10,6 +10,7 @@
     { "pattern": "mohamedrefaei.com/api*", "zone_name": "mohamedrefaei.com" },
     { "pattern": "mohamedrefaei.com/articles*", "zone_name": "mohamedrefaei.com" },
     { "pattern": "mohamedrefaei.com/videos*", "zone_name": "mohamedrefaei.com" },
+    { "pattern": "mohamedrefaei.com/library*", "zone_name": "mohamedrefaei.com" },
     { "pattern": "mohamedrefaei.com/admin*", "zone_name": "mohamedrefaei.com" },
     { "pattern": "mohamedrefaei.com/manage*", "zone_name": "mohamedrefaei.com" },
     { "pattern": "mohamedrefaei.com/signup*", "zone_name": "mohamedrefaei.com" },
