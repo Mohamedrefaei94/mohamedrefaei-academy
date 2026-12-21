@@ -39,6 +39,13 @@ footer{background:#092b24;color:white;text-align:center;padding:25px}
 [dir=rtl] .floating-whatsapp{right:auto;left:18px}
 @media(max-width:650px){header{justify-content:center}nav{justify-content:center}.hero{padding:65px 6%}section{padding:50px 6%}}
 
+.articles-teaser{background:#f0eee5}
+.articles-teaser .cards{max-width:1000px;margin:0 auto}
+.article-card{display:block;text-decoration:none;color:inherit;text-align:inherit}
+.article-card h3{font-size:19px;margin:8px 0}
+.article-kind{color:#d6ad58;font-size:13px;font-weight:bold;letter-spacing:1px}
+.article-date{color:#5b6b63;font-size:14px}
+.teaser-more{text-align:center;margin-top:26px}
 .reviews-teaser{background:#f0eee5;padding:26px 7%}
 .teaser-inner{display:flex;justify-content:center;align-items:center;gap:18px;flex-wrap:wrap;text-align:center}
 .teaser-text{font-size:19px;color:#103d32;margin:0}
@@ -126,6 +133,12 @@ footer .brand-seal{height:116px;width:116px;display:block;margin:0 auto 14px}
 </div>
 </section>
 
+<section class="articles-teaser" id="articles-teaser" hidden>
+<div class="section-title"><h2 data-en="Latest Articles" data-ar="آخر المقالات">Latest Articles</h2><p data-en="Recent fatwas and written lessons." data-ar="أحدث الفتاوى والدروس المكتوبة.">Recent fatwas and written lessons.</p></div>
+<div class="cards" id="articles-teaser-cards"></div>
+<div class="teaser-more"><a class="btn gold" href="articles" data-en="All articles" data-ar="كل المقالات">All articles</a></div>
+</section>
+
 <section class="reviews-teaser">
 <div class="teaser-inner">
 <p class="teaser-text">5.0 <span class="stars">★</span> <span data-en="· 73 reviews" data-ar="· ٧٣ تقييمًا">· 73 reviews</span></p>
@@ -163,6 +176,31 @@ el.textContent=el.getAttribute("data-"+currentLanguage);
 });
 document.querySelector("button").textContent=currentLanguage==="en"?"العربية":"English";
 }
+</script>
+<script>
+(function(){
+fetch("/api/items?kind=articles").then(function(r){return r.json()}).then(function(d){
+var items=(d&&d.items?d.items:[]).slice(0,3);
+if(!items.length){return}
+var box=document.getElementById("articles-teaser-cards");
+items.forEach(function(it){
+var a=document.createElement("a");
+a.className="card article-card";
+a.href="articles/"+it.slug;
+var kind=document.createElement("div");
+kind.className="article-kind";
+kind.textContent=it.kindLabel||"";
+var h=document.createElement("h3");
+h.textContent=it.title||"";
+var dt=document.createElement("p");
+dt.className="article-date";
+dt.textContent=it.date||"";
+a.appendChild(kind);a.appendChild(h);a.appendChild(dt);
+box.appendChild(a);
+});
+document.getElementById("articles-teaser").hidden=false;
+}).catch(function(){});
+})();
 </script>
 </body>
 </html>
