@@ -216,7 +216,6 @@ fetch('/api/items?kind=articles').then(function(r){return r.json()}).then(functi
 </script>`;
   return page({ title: "المقالات والفتاوى", body });
 }
-}
 
 function articlePage(slug) {
   const body = `<div class="page" id="article"><p class="meta">جارٍ التحميل…</p></div>
@@ -284,7 +283,6 @@ fetch('/api/items?kind=videos').then(function(r){return r.json()}).then(function
 }).catch(function(){document.getElementById('list').innerHTML='<div class="empty">تعذر تحميل الفيديوهات.</div>';});
 </script>`;
   return page({ title: "الأكاديمية بالفيديوهات", body });
-}
 }
 
 function adminPage() {
