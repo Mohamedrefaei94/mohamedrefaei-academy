@@ -363,6 +363,47 @@ async function handleApi(request, env, path) {
     return json({ items: limit > 0 ? list.slice(0, limit) : list });
   }
 
+  if (path === "/api/top-video" && request.method === "GET") {
+    const cached = await env.CONTENT.get("yt:top", { cacheTtl: 600 });
+    if (cached) {
+      return new Response(cached, {
+        headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=600" },
+      });
+    }
+    const key = env.YOUTUBE_API_KEY;
+    if (!key) return json({ video: null });
+    try {
+      const CH = "UCci3gM1QxKK3iSbJjwLoOfQ";
+      const base = "https://www.googleapis.com/youtube/v3/";
+      const chRes = await fetch(base + "channels?part=contentDetails&id=" + CH + "&key=" + key);
+      const chData = await chRes.json();
+      const uploads = chData.items && chData.items[0] && chData.items[0].contentDetails
+        ? chData.items[0].contentDetails.relatedPlaylists.uploads : "";
+      if (!uploads) return json({ video: null });
+      const plRes = await fetch(base + "playlistItems?part=contentDetails&maxResults=50&playlistId=" + uploads + "&key=" + key);
+      const plData = await plRes.json();
+      const ids = (plData.items || []).map(function (i) { return i.contentDetails.videoId; }).filter(Boolean);
+      if (!ids.length) return json({ video: null });
+      const vRes = await fetch(base + "videos?part=snippet,statistics&id=" + ids.join(",") + "&key=" + key);
+      const vData = await vRes.json();
+      let best = null;
+      (vData.items || []).forEach(function (v) {
+        const views = parseInt((v.statistics && v.statistics.viewCount) || "0", 10);
+        if (!best || views > best.views) {
+          const th = (v.snippet.thumbnails && (v.snippet.thumbnails.maxres || v.snippet.thumbnails.high || v.snippet.thumbnails.medium)) || {};
+          best = { id: v.id, title: v.snippet.title, views: views, thumb: th.url || "" };
+        }
+      });
+      const body = JSON.stringify({ video: best });
+      await env.CONTENT.put("yt:top", body);
+      return new Response(body, {
+        headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=600" },
+      });
+    } catch (e) {
+      return json({ video: null });
+    }
+  }
+
   if (request.method !== "POST") return json({ error: "method not allowed" }, 405);
 
   let body;

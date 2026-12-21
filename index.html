@@ -39,6 +39,13 @@ footer{background:#092b24;color:white;text-align:center;padding:25px}
 [dir=rtl] .floating-whatsapp{right:auto;left:18px}
 @media(max-width:650px){header{justify-content:center}nav{justify-content:center}.hero{padding:65px 6%}section{padding:50px 6%}}
 
+.top-video{background:#faf8f1}
+.top-card{max-width:720px;margin:0 auto}
+.top-card a{display:block;background:#fff;border-radius:12px;overflow:hidden;text-decoration:none;color:inherit;border-bottom:4px solid #d6ad58;box-shadow:0 5px 20px #0000000d}
+.top-card img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.top-body{padding:16px 18px}
+.top-title{font-size:19px;font-weight:bold;color:#103d32;line-height:1.5}
+.top-views{color:#5b6b63;font-size:15px;margin-top:6px}
 .articles-teaser{background:#f0eee5}
 .articles-teaser .cards{max-width:1000px;margin:0 auto}
 .article-card{display:block;text-decoration:none;color:inherit;text-align:inherit}
@@ -134,6 +141,11 @@ footer .brand-seal{height:116px;width:116px;display:block;margin:0 auto 14px}
 </div>
 </section>
 
+<section class="top-video" id="top-video" hidden>
+<div class="section-title"><h2 data-en="Most watched" data-ar="الأكثر مشاهدة">Most watched</h2><p data-en="The lesson watched most on YouTube." data-ar="أكثر درس اتشاف على يوتيوب.">The most watched lesson on YouTube.</p></div>
+<div class="top-card" id="top-video-card"></div>
+</section>
+
 <section class="articles-teaser" id="articles-teaser" hidden>
 <div class="section-title"><h2 data-en="Latest Articles" data-ar="آخر المقالات">Latest Articles</h2><p data-en="Recent fatwas and written lessons." data-ar="أحدث الفتاوى والدروس المكتوبة.">Recent fatwas and written lessons.</p></div>
 <div class="cards" id="articles-teaser-cards"></div>
@@ -200,6 +212,29 @@ a.appendChild(kind);a.appendChild(h);a.appendChild(dt);
 box.appendChild(a);
 });
 document.getElementById("articles-teaser").hidden=false;
+}).catch(function(){});
+})();
+</script>
+<script>
+(function(){
+fetch("/api/top-video").then(function(r){return r.json()}).then(function(d){
+var v=d&&d.video;
+if(!v||!v.id){return}
+var card=document.getElementById("top-video-card");
+var a=document.createElement("a");
+a.href="https://www.youtube.com/watch?v="+v.id;
+a.target="_blank";a.rel="noopener";
+var img=document.createElement("img");
+img.src=v.thumb||("https://i.ytimg.com/vi/"+v.id+"/hqdefault.jpg");
+img.alt="";img.loading="eager";
+var body=document.createElement("div");body.className="top-body";
+var t=document.createElement("div");t.className="top-title";t.textContent=v.title;
+var n=document.createElement("div");n.className="top-views";
+n.textContent=v.views.toLocaleString("en-US")+" "+(document.documentElement.lang==="ar"?"مشاهدة":"views");
+body.appendChild(t);body.appendChild(n);
+a.appendChild(img);a.appendChild(body);
+card.appendChild(a);
+document.getElementById("top-video").hidden=false;
 }).catch(function(){});
 })();
 </script>
