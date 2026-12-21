@@ -91,6 +91,7 @@ const HEADER = `<header>
 <a href="/articles" data-en="Articles" data-ar="المقالات">المقالات</a>
 <a href="/videos" data-en="Videos" data-ar="الفيديوهات">الفيديوهات</a>
 <a href="/account" data-en="My account" data-ar="حسابي">حسابي</a>
+<button id="langBtn" type="button">العربية</button>
 <a href="/#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a>
 <div class="socials" aria-label="Mohamed Refaei on other platforms"><a class="soc" href="https://wa.me/201111941145" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a><a class="soc" href="https://www.youtube.com/channel/UCci3gM1QxKK3iSbJjwLoOfQ" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a class="soc" href="https://www.instagram.com/imammohamedrefaei/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a class="soc" href="https://www.tiktok.com/@imam.mohamed.refa" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a class="soc" href="https://x.com/mohamedrefaei94" target="_blank" rel="noopener" aria-label="X" title="X"><svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></div>
 </nav>
@@ -103,6 +104,7 @@ const FOOTER = `<footer>
 </footer>`;
 
 const TYPES = { fatwa: "فتوى", lesson: "درس", article: "مقالة", video: "فيديو" };
+const T = (en, ar) => `<span data-en="${esc(en)}" data-ar="${esc(ar)}">${esc(en)}</span>`;
 
 function esc(s) {
   return String(s == null ? "" : s)
@@ -129,7 +131,7 @@ async function checkPass(pass) {
 
 function page({ title, body, extraHead = "", extraCss = "" }) {
   return `<!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -147,6 +149,19 @@ ${extraHead}
 ${HEADER}
 <main>${body}</main>
 ${FOOTER}
+<script>
+(function(){var K="mrf_lang";
+function apply(l){document.documentElement.lang=l;document.documentElement.dir=(l==="ar"?"rtl":"ltr");
+document.querySelectorAll("[data-en]").forEach(function(e){e.textContent=e.getAttribute("data-"+l);});
+document.querySelectorAll("[data-ph-en]").forEach(function(e){e.placeholder=e.getAttribute("data-ph-"+l);});
+var b=document.getElementById("langBtn");if(b)b.textContent=(l==="ar"?"English":"العربية");window.__lang=l;}
+window.__t=function(en,ar){return window.__lang==="ar"?ar:en;};
+var s=null;try{s=localStorage.getItem(K);}catch(e){}
+apply(s||"en");
+var lb=document.getElementById("langBtn");
+if(lb)lb.addEventListener("click",function(){var l=window.__lang==="ar"?"en":"ar";try{localStorage.setItem(K,l);}catch(e){}apply(l);if(window.__afterLang)window.__afterLang(l);});
+})();
+</script>
 </body>
 </html>`;
 }
@@ -195,9 +210,9 @@ const INNER_CSS = `
 
 function listPage() {
   const body = `<div class="page">
-<h1>المقالات والفتاوى</h1>
-<p class="lead">مقالات وفتاوى ودروس مكتوبة.</p>
-<input id="q" class="search" type="search" placeholder="ابحث في المقالات…" aria-label="بحث">
+<h1>${T("Articles & fatwas", "المقالات والفتاوى")}</h1>
+<p class="lead">${T("Articles, fatwas and written lessons.", "مقالات وفتاوى ودروس مكتوبة.")}</p>
+<input id="q" class="search" type="search" placeholder="${T("Search articles…", "ابحث في المقالات…")}" aria-label="بحث">
 <div id="list" class="card-grid"><p class="meta">جارٍ التحميل…</p></div>
 </div>
 <script>
@@ -209,10 +224,10 @@ function render(){
     if(!q)return true;
     return ((it.title||'')+' '+(it.excerpt||'')+' '+(it.kindLabel||'')).toLowerCase().indexOf(q)>=0;
   });
-  if(!all.length){box.innerHTML='<div class="empty">لا توجد مقالات منشورة بعد.</div>';return;}
-  if(!items.length){box.innerHTML='<div class="empty">مفيش نتايج للبحث ده.</div>';return;}
+  if(!all.length){box.innerHTML='<div class="empty">'+window.__t('No articles published yet.','لا توجد مقالات منشورة بعد.')+'</div>';return;}
+  if(!items.length){box.innerHTML='<div class="empty">'+window.__t('No results for that search.','مفيش نتايج للبحث ده.')+'</div>';return;}
   box.innerHTML=items.map(function(it){
-    return '<article class="card"><div class="meta">'+it.date+' · '+(it.kindLabel||'')+'</div><h3><a href="/articles/'+it.slug+'">'+it.title+'</a></h3><div class="excerpt">'+(it.excerpt||'')+'</div><a class="more" href="/articles/'+it.slug+'">اقرأ المزيد</a></article>';
+    return '<article class="card"><div class="meta">'+it.date+' · '+(it.kindLabel||'')+'</div><h3><a href="/articles/'+it.slug+'">'+it.title+'</a></h3><div class="excerpt">'+(it.excerpt||'')+'</div><a class="more" href="/articles/'+it.slug+'">${T("Read more", "اقرأ المزيد")}>/a></article>';
   }).join('');
 }
 fetch('/api/items?kind=articles').then(function(r){return r.json()}).then(function(d){
@@ -229,7 +244,7 @@ function articlePage(slug) {
 var slug=${JSON.stringify(slug)};
 fetch('/api/items?kind=articles&slug='+encodeURIComponent(slug)).then(function(r){return r.json()}).then(function(d){
   var box=document.getElementById('article');
-  if(!d.item){box.innerHTML='<div class="empty">المقال غير موجود.</div>';return;}
+  if(!d.item){box.innerHTML='<div class="empty">'+window.__t('Article not found.','المقال غير موجود.')+'</div>';return;}
   var it=d.item;
   document.title=it.title+' | Mohamed Refaei';
   var html='<h1>'+it.title+'<span class="badge">'+it.kindLabel+'</span></h1><p class="lead">'+it.date+'</p>';
@@ -244,9 +259,9 @@ fetch('/api/items?kind=articles&slug='+encodeURIComponent(slug)).then(function(r
 
 function videosPage() {
   const body = `<div class="page">
-<h1>الأكاديمية بالفيديوهات</h1>
-<p class="lead">دروس مصورة مرتبة في سلاسل.</p>
-<input id="q" class="search" type="search" placeholder="ابحث في الفيديوهات…" aria-label="بحث">
+<h1>${T("Video academy", "الأكاديمية بالفيديوهات")}</h1>
+<p class="lead">${T("Recorded lessons arranged in series.", "دروس مصورة مرتبة في سلاسل.")}</p>
+<input id="q" class="search" type="search" placeholder="${T("Search videos…", "ابحث في الفيديوهات…")}" aria-label="بحث">
 <div class="chips" id="chips"></div>
 <div id="list"><p class="meta">جارٍ التحميل…</p></div>
 </div>
@@ -260,8 +275,8 @@ function render(){
     if(!q)return true;
     return ((v.title||'')+' '+(v.desc||'')+' '+(v.series||'')).toLowerCase().indexOf(q)>=0;
   });
-  if(!all.length){box.innerHTML='<div class="empty">لا توجد فيديوهات منشورة بعد.</div>';return;}
-  if(!items.length){box.innerHTML='<div class="empty">مفيش نتايج.</div>';return;}
+  if(!all.length){box.innerHTML='<div class="empty">'+window.__t('No videos published yet.','لا توجد فيديوهات منشورة بعد.')+'</div>';return;}
+  if(!items.length){box.innerHTML='<div class="empty">'+window.__t('No results.','مفيش نتايج.')+'</div>';return;}
   var groups={},order=[];
   items.forEach(function(v){var k=v.series||'فيديوهات';if(!groups[k]){groups[k]=[];order.push(k);}groups[k].push(v);});
   box.innerHTML=order.map(function(k){
@@ -274,7 +289,7 @@ function chips(){
   var set={},order=[];
   all.forEach(function(v){var k=v.series||'فيديوهات';if(!set[k]){set[k]=1;order.push(k);}});
   var box=document.getElementById('chips');
-  box.innerHTML='<button class="chip on" data-s="">الكل</button>'+order.map(function(k){return '<button class="chip" data-s="'+k+'">'+k+'</button>';}).join('');
+  box.innerHTML='<button class="chip on" data-s="">'+window.__t('All','الكل')+'</button>'+order.map(function(k){return '<button class="chip" data-s="'+k+'">'+k+'</button>';}).join('');
   box.querySelectorAll('.chip').forEach(function(b){
     b.addEventListener('click',function(){
       series=b.dataset.s;
@@ -293,40 +308,40 @@ fetch('/api/items?kind=videos').then(function(r){return r.json()}).then(function
 
 function adminPage() {
   const body = `<div class="admin">
-<h1>لوحة التحكم</h1>
-<p class="lead">اكتب المقالة أو ضع لينك فيديو يوتيوب، واضغط نشر.</p>
-<div class="note">النشر بيظهر على الموقع في أقل من دقيقة.</div>
-<p class="note"><a href="/manage">المواعيد والإعدادات والطلاب ←</a></p>
-<label for="pass">كلمة السر</label>
-<input id="pass" type="password" autocomplete="current-password" placeholder="كلمة سر اللوحة">
-<label for="kind">النوع</label>
+<h1>${T("Content panel", "لوحة التحكم")}</h1>
+<p class="lead">${T("Write an article or paste a YouTube link, then press publish.", "اكتب المقالة أو ضع لينك فيديو يوتيوب، واضغط نشر.")}</p>
+<div class="note">${T("Publishing appears on the site in under a minute.", "النشر بيظهر على الموقع في أقل من دقيقة.")}</div>
+<p class="note"><a href="/manage">${T("Times, settings and students →", "المواعيد والإعدادات والطلاب ←")}</a></p>
+<label for="pass">${T("Panel password", "كلمة السر")}</label>
+<input id="pass" type="password" autocomplete="current-password" placeholder="${T("Panel password", "كلمة سر اللوحة")}">
+<label for="kind">${T("Type", "النوع")}</label>
 <select id="kind">
-<option value="fatwa">فتوى</option>
-<option value="lesson">درس</option>
-<option value="article">مقالة</option>
-<option value="video">فيديو</option>
+<option value="fatwa">${T("Fatwa", "فتوى")}</option>
+<option value="lesson">${T("Lesson", "درس")}</option>
+<option value="article">${T("Article", "مقالة")}</option>
+<option value="video">${T("Video", "فيديو")}</option>
 </select>
-<label for="title">العنوان</label>
-<input id="title" type="text" placeholder="عنوان المقالة أو الفيديو">
+<label for="title">${T("Title", "العنوان")}</label>
+<input id="title" type="text" placeholder="${T("Article or video title", "عنوان المقالة أو الفيديو")}">
 <div id="videoFields" style="display:none">
-<label for="youtube">لينك يوتيوب</label>
+<label for="youtube">${T("YouTube link", "لينك يوتيوب")}</label>
 <input id="youtube" type="text" placeholder="https://www.youtube.com/watch?v=...">
-<label for="series">السلسلة</label>
-<input id="series" type="text" list="seriesList" placeholder="مثال: كيف أقرأ القرآن">
+<label for="series">${T("Series", "السلسلة")}</label>
+<input id="series" type="text" list="seriesList" placeholder="${T("e.g. How to read the Quran", "مثال: كيف أقرأ القرآن")}">
 <datalist id="seriesList"></datalist>
-<label for="desc">وصف قصير</label>
-<input id="desc" type="text" placeholder="سطر واحد يوصف الفيديو">
+<label for="desc">${T("Short description", "وصف قصير")}</label>
+<input id="desc" type="text" placeholder="${T("One line about the video", "سطر واحد يوصف الفيديو")}">
 </div>
 <div id="articleFields">
-<label for="text">النص</label>
-<textarea id="text" placeholder="اكتب المقالة هنا. سطر فاضي بين الفقرات."></textarea>
-<label for="image">رابط صورة (اختياري)</label>
+<label for="text">${T("Text", "النص")}</label>
+<textarea id="text" placeholder="${T("Write the article here. Blank line between paragraphs.", "اكتب المقالة هنا. سطر فاضي بين الفقرات.")}"></textarea>
+<label for="image">${T("Image link (optional)", "رابط صورة (اختياري)")}</label>
 <input id="image" type="url" placeholder="https://...">
 </div>
-<button id="publish">نشر</button>
+<button id="publish">${T("Publish", "نشر")}</button>
 <div id="msg" class="msg"></div>
-<h2 style="margin-top:44px;color:#092b24;font-size:24px">المنشور</h2>
-<div id="items"><p class="meta">جارٍ التحميل…</p></div>
+<h2 style="margin-top:44px;color:#092b24;font-size:24px">${T("Published", "المنشور")}</h2>
+<div id="items"><p class="meta">${T("Loading…", "جارٍ التحميل…")}</p></div>
 </div>
 <script>
 var $=function(id){return document.getElementById(id)};
@@ -340,17 +355,17 @@ function loadItems(){
   Promise.all([fetch('/api/items?kind=articles').then(function(r){return r.json()}),fetch('/api/items?kind=videos').then(function(r){return r.json()})]).then(function(res){
     var all=[].concat(res[0].items||[],res[1].items||[]);
     var box=$('items');
-    if(!all.length){box.innerHTML='<div class="empty">لا يوجد محتوى منشور بعد.</div>';return;}
+    if(!all.length){box.innerHTML='<div class="empty">'+window.__t('Nothing published yet.','لا يوجد محتوى منشور بعد.')+'</div>';return;}
     box.innerHTML=all.map(function(it){
-      return '<div class="list-item"><span>'+(it.kindLabel||'')+' · '+it.title+' <span style="color:#6b7a72">('+it.date+')</span></span><button data-kind="'+(it.kind==='video'?'videos':'articles')+'" data-slug="'+it.slug+'">حذف</button></div>';
+      return '<div class="list-item"><span>'+(it.kindLabel||'')+' · '+it.title+' <span style="color:#6b7a72">('+it.date+')</span></span><button data-kind="'+(it.kind==='video'?'videos':'articles')+'" data-slug="'+it.slug+'">'+window.__t('Delete','حذف')+'</button></div>';
     }).join('');
     var series={};(res[1].items||[]).forEach(function(v){if(v.series)series[v.series]=1;});
     $('seriesList').innerHTML=Object.keys(series).map(function(s){return '<option value="'+s+'">';}).join('');
     box.querySelectorAll('button').forEach(function(b){
       b.addEventListener('click',function(){
-        if(!confirm('تأكيد الحذف؟'))return;
+        if(!confirm(window.__t('Delete this item?','تأكيد الحذف؟')))return;
         fetch('/api/delete',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pass:$('pass').value,kind:b.dataset.kind,slug:b.dataset.slug})})
-          .then(function(r){return r.json()}).then(function(d){show(d.ok?'تم الحذف':'خطأ: '+(d.error||''),d.ok);loadItems();});
+          .then(function(r){return r.json()}).then(function(d){show(d.ok?window.__t('Deleted','تم الحذف'):window.__t('Error: ','خطأ: ')+(d.error||''),d.ok);loadItems();});
       });
     });
   });
@@ -361,13 +376,14 @@ $('publish').addEventListener('click',function(){
   fetch('/api/publish',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
     .then(function(r){return r.json()}).then(function(d){
       btn.disabled=false;
-      if(d.ok){show('تم النشر: '+d.url,true);$('title').value='';$('text').value='';$('youtube').value='';$('desc').value='';$('image').value='';loadItems();}
-      else show('خطأ: '+(d.error||'مش عارف'),false);
-    }).catch(function(){btn.disabled=false;show('مشكلة في الاتصال.',false);});
+      if(d.ok){show(window.__t('Published: ','تم النشر: ')+d.url,true);$('title').value='';$('text').value='';$('youtube').value='';$('desc').value='';$('image').value='';loadItems();}
+      else show(window.__t('Error: ','خطأ: ')+(d.error||''),false);
+    }).catch(function(){btn.disabled=false;show(window.__t('Connection problem.','مشكلة في الاتصال.'),false);});
 });
 loadItems();
+window.__afterLang=function(){loadItems();};
 </script>`;
-  return page({ title: "لوحة التحكم", body });
+  return page({ title: "Content panel", body });
 }
 
 function ytId(input) {
