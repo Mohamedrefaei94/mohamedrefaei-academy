@@ -11,6 +11,11 @@ export const DEFAULT_SETTINGS = {
   cancelHours: 12,
   timezone: "Africa/Cairo",
   paypalMode: "live",
+  paymentEnabled: false,
+  whatsappNumber: "201111941145",
+  singleLessonEnabled: true,
+  msgPackage: "Assalamu alaikum wa rahmatullahi wa barakatuh. I would like to book the {n}-lesson package (${amount}).",
+  msgSingle: "Assalamu alaikum wa rahmatullahi wa barakatuh. I would like to book one single lesson (${amount}).",
 };
 
 const CSS = `*{box-sizing:border-box;margin:0;padding:0}
@@ -355,10 +360,24 @@ $('go').addEventListener('click',function(){
   };
 }
 
+function money(amount, currency) {
+  return (currency === "USD" ? "$" : "") + amount + (currency === "USD" ? "" : " " + currency);
+}
+
+function waLink(settings, text) {
+  const num = String(settings.whatsappNumber || "").replace(/[^0-9]/g, "");
+  return "https://wa.me/" + num + "?text=" + encodeURIComponent(text);
+}
+
 function accountPage(user, settings) {
-  const packages = (settings.packages || []).map((n) =>
-    `<div class="pkg"><div class="n">${n}</div><div class="p">حصة شهريًا</div><div class="p">${n * settings.pricePerLesson} ${settings.currency}</div><button data-lessons="${n}">اشترِ الباقة</button></div>`
-  ).join("");
+  const price = settings.pricePerLesson;
+  const packages = (settings.packages || []).map((n) => {
+    const msg = String(settings.msgPackage || "").replace(/\{n\}/g, n).replace(/\{amount\}/g, n * price);
+    return `<div class="pkg"><div class="n">${n}</div><div class="p">حصة شهريًا</div><div class="p">${money(n * price, settings.currency)}</div><a class="btn" href="${esc(waLink(settings, msg))}" target="_blank" rel="noopener">اطلب الباقة</a></div>`;
+  }).join("");
+  const singleMsg = String(settings.msgSingle || "").replace(/\{amount\}/g, price);
+  const single = settings.singleLessonEnabled === false ? "" :
+    `<div class="pkg"><div class="n">1</div><div class="p">درس واحد</div><div class="p">${money(price, settings.currency)}</div><a class="btn" href="${esc(waLink(settings, singleMsg))}" target="_blank" rel="noopener">اطلب درس</a></div>`;
   return page({
     title: "حسابي",
     user,
@@ -367,8 +386,8 @@ function accountPage(user, settings) {
 <div id="msg" class="msg"></div>
 
 <h2>الباقات</h2>
-<p class="muted">سعر الحصة ${settings.pricePerLesson} ${settings.currency} · الباقات بتتجدد شهريًا.</p>
-<div class="grid" id="pkgs">${packages}</div>
+<p class="muted">سعر الحصة ${money(settings.pricePerLesson, settings.currency)} · الباقات بتتجدد شهريًا. اختار الباقة وهتفتح واتساب برسالة جاهزة للشيخ، وبعد ما يأكد الدفع يفعّل رصيدك ويظهر هنا.</p>
+<div class="grid" id="pkgs">${single}${packages}</div>
 
 <h2>المواعيد المتاحة</h2>
 <div id="slots"><p class="muted">جارٍ التحميل…</p></div>
@@ -417,18 +436,6 @@ function loadBookings(){
     });
   });
 }
-document.querySelectorAll('#pkgs button').forEach(function(b){
-  b.addEventListener('click',function(){
-    b.disabled=true;
-    fetch('/api/pay/create',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({lessons:parseInt(b.dataset.lessons,10)})})
-      .then(function(r){return r.json()}).then(function(d){
-        b.disabled=false;
-        if(d.approveUrl){location.href=d.approveUrl;}
-        else if(d.error==='paypal_not_configured'){show('الدفع أونلاين هيتفعّل قريبًا. كلّم الشيخ على واتساب عشان يضيف رصيد الباقة لحسابك.',false);}
-        else show(d.error||'تعذر بدء الدفع',false);
-      });
-  });
-});
 loadSlots();loadBookings();
 </script>`,
   });
@@ -480,6 +487,9 @@ export function managePage() {
 <label for="minutes">مدة الحصة (دقيقة)</label><input id="minutes" type="number" min="15" step="5">
 <label for="cancelHours">سياسة الإلغاء: عدد الساعات قبل الموعد</label><input id="cancelHours" type="number" min="0" step="1">
 <label for="packages">الباقات (أرقام مفصولة بفاصلة)</label><input id="packages" type="text">
+<label for="whatsapp">رقم واتساب (بكود الدولة بدون +)</label><input id="whatsapp" type="text" inputmode="tel">
+<label for="msgPackage">رسالة الباقة (استخدم {n} و{amount})</label><textarea id="msgPackage" style="min-height:80px"></textarea>
+<label for="msgSingle">رسالة الدرس الواحد (استخدم {amount})</label><textarea id="msgSingle" style="min-height:80px"></textarea>
 <button id="save" style="margin-top:12px">حفظ الإعدادات</button>
 </div>
 
@@ -497,6 +507,7 @@ function api(path,payload){
 function render(d){
   var s=d.settings;
   $('price').value=s.pricePerLesson;$('minutes').value=s.lessonMinutes;$('cancelHours').value=s.cancelHours;$('packages').value=(s.packages||[]).join(', ');
+  $('whatsapp').value=s.whatsappNumber||'';$('msgPackage').value=s.msgPackage||'';$('msgSingle').value=s.msgSingle||'';
   var today=new Date().toISOString().slice(0,10);
   var upcoming=(d.slots||[]).filter(function(x){return x.date>=today;});
   $('slots').innerHTML=upcoming.length?upcoming.map(function(x){
@@ -524,7 +535,7 @@ $('open').addEventListener('click',function(){
   api('/api/admin/slots',{action:'open',date:$('date').value,times:times}).then(function(d){show(d.ok?'تم فتح '+d.opened+' موعد':'خطأ: '+(d.error||''),d.ok);load();});
 });
 $('save').addEventListener('click',function(){
-  api('/api/admin/settings',{settings:{pricePerLesson:parseInt($('price').value,10)||15,lessonMinutes:parseInt($('minutes').value,10)||45,cancelHours:parseInt($('cancelHours').value,10)||0,packages:$('packages').value.split(',').map(function(x){return parseInt(x,10);}).filter(function(x){return x>0;})}})
+  api('/api/admin/settings',{settings:{pricePerLesson:parseInt($('price').value,10)||15,lessonMinutes:parseInt($('minutes').value,10)||45,cancelHours:parseInt($('cancelHours').value,10)||0,packages:$('packages').value.split(',').map(function(x){return parseInt(x,10);}).filter(function(x){return x>0;}),whatsappNumber:$('whatsapp').value.replace(/[^0-9]/g,''),msgPackage:$('msgPackage').value,msgSingle:$('msgSingle').value}})
     .then(function(d){show(d.ok?'تم حفظ الإعدادات':'خطأ: '+(d.error||''),d.ok);load();});
 });
 </script>`,
@@ -738,6 +749,10 @@ export async function handleBookingApi(request, env, path) {
       if (s.lessonMinutes >= 15) next.lessonMinutes = s.lessonMinutes;
       if (s.cancelHours >= 0) next.cancelHours = s.cancelHours;
       if (Array.isArray(s.packages) && s.packages.length) next.packages = s.packages.slice(0, 8);
+      if (typeof s.whatsappNumber === "string") next.whatsappNumber = s.whatsappNumber.replace(/[^0-9]/g, "").slice(0, 20);
+      if (typeof s.msgPackage === "string" && s.msgPackage.trim()) next.msgPackage = s.msgPackage.slice(0, 400);
+      if (typeof s.msgSingle === "string" && s.msgSingle.trim()) next.msgSingle = s.msgSingle.slice(0, 400);
+      if (typeof s.singleLessonEnabled === "boolean") next.singleLessonEnabled = s.singleLessonEnabled;
       await putJson(env, "settings", next);
       return j({ ok: true, settings: next });
     }
