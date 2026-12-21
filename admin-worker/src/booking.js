@@ -520,7 +520,7 @@ function render(d){
   var s=d.settings;
   $('price').value=s.pricePerLesson;$('minutes').value=s.lessonMinutes;$('cancelHours').value=s.cancelHours;$('packages').value=(s.packages||[]).join(', ');
   $('whatsapp').value=s.whatsappNumber||'';$('msgPackage').value=s.msgPackage||'';$('msgSingle').value=s.msgSingle||'';
-  $('heroVideo').value=s.heroVideo||'';$('certs').value=(s.certificates||[]).join('\n');$('featuredVideo').value=s.featuredVideo||'';
+  $('heroVideo').value=s.heroVideo||'';$('certs').value=(s.certificates||[]).join('\\n');$('featuredVideo').value=s.featuredVideo||'';
   var today=new Date().toISOString().slice(0,10);
   var upcoming=(d.slots||[]).filter(function(x){return x.date>=today;});
   $('slots').innerHTML=upcoming.length?upcoming.map(function(x){
@@ -568,7 +568,7 @@ $('open').addEventListener('click',function(){
   api('/api/admin/slots',{action:'open',date:$('date').value,times:times}).then(function(d){show(d.ok?'تم فتح '+d.opened+' موعد':'خطأ: '+(d.error||''),d.ok);load();});
 });
 $('save').addEventListener('click',function(){
-  api('/api/admin/settings',{settings:{pricePerLesson:parseInt($('price').value,10)||15,lessonMinutes:parseInt($('minutes').value,10)||45,cancelHours:parseInt($('cancelHours').value,10)||0,packages:$('packages').value.split(',').map(function(x){return parseInt(x,10);}).filter(function(x){return x>0;}),whatsappNumber:$('whatsapp').value.replace(/[^0-9]/g,''),msgPackage:$('msgPackage').value,msgSingle:$('msgSingle').value,heroVideo:$('heroVideo').value.trim(),featuredVideo:$('featuredVideo').value.trim(),certificates:$('certs').value.split(/\n+/).map(function(x){return x.trim();}).filter(Boolean)}})
+  api('/api/admin/settings',{settings:{pricePerLesson:parseInt($('price').value,10)||15,lessonMinutes:parseInt($('minutes').value,10)||45,cancelHours:parseInt($('cancelHours').value,10)||0,packages:$('packages').value.split(',').map(function(x){return parseInt(x,10);}).filter(function(x){return x>0;}),whatsappNumber:$('whatsapp').value.replace(/[^0-9]/g,''),msgPackage:$('msgPackage').value,msgSingle:$('msgSingle').value,heroVideo:$('heroVideo').value.trim(),featuredVideo:$('featuredVideo').value.trim(),certificates:$('certs').value.split(/\\n+/).map(function(x){return x.trim();}).filter(Boolean)}})
     .then(function(d){show(d.ok?'تم حفظ الإعدادات':'خطأ: '+(d.error||''),d.ok);load();});
 });
 </script>`,
