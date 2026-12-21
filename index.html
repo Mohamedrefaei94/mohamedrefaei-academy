@@ -91,12 +91,15 @@ footer{font-size:15px}
 
 /* packages */
 .packages{background:#faf8f1}
-.pkgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;max-width:1040px;margin:0 auto}
-.pkg-card{background:#fff;border:1px solid #eae5d6;border-bottom:4px solid #d6ad58;border-radius:12px;padding:18px 14px;text-align:center;box-shadow:0 4px 14px #0000000f}
-.pkg-n{font-size:26px;font-weight:bold;color:#092b24}
-.pkg-l{color:#5b6b63;font-size:14px;margin:2px 0 6px}
-.pkg-p{font-size:18px;font-weight:bold;color:#103d32;margin-bottom:12px}
-.pkg-btn{display:inline-block;background:#d6ad58;color:#092b24;text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:8px;font-size:15px}
+.pkgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:760px;margin:0 auto}
+@media(min-width:820px){.pkgs{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:960px}}
+.pkg-card{background:#fff;border:1px solid #eae5d6;border-bottom:4px solid #d6ad58;border-radius:16px;padding:26px 18px;text-align:center;box-shadow:0 6px 22px #00000012;display:flex;flex-direction:column;align-items:center}
+.pkg-n{font-size:38px;line-height:1;font-weight:bold;color:#092b24}
+.pkg-l{color:#5b6b63;font-size:15px;margin:8px 0 10px}
+.pkg-p{font-size:23px;font-weight:bold;color:#103d32;margin-bottom:18px}
+.pkg-btn{display:block;width:100%;background:#d6ad58;color:#092b24;text-decoration:none;font-weight:bold;padding:15px 18px;border-radius:10px;font-size:16px;margin-top:auto}
+.pkg-btn:hover{background:#c99f45}
+@media(max-width:400px){.pkg-card{padding:22px 14px}.pkg-n{font-size:32px}.pkg-p{font-size:20px}.pkg-btn{padding:13px 14px;font-size:15px}}
 
 
 .brand-row{display:flex;align-items:center;gap:14px;flex-wrap:nowrap;min-width:0}
@@ -224,10 +227,7 @@ footer .brand-seal{height:116px;width:116px;display:block;margin:0 auto 14px}
 </div>
 </section>
 
-<section class="packages" id="packages" hidden>
-<div class="section-title"><h2 data-en="Lesson packages" data-ar="الباقات">Lesson packages</h2><p data-en="Pay per package, then book your times." data-ar="اختار الباقة، وبعدها احجز مواعيدك.">Pay per package, then book your times.</p></div>
-<div class="pkgs" id="pkgs-list"></div>
-</section>
+
 
 <section id="library">
 <div class="section-title"><h2 data-en="Knowledge Library" data-ar="المكتبة العلمية">Knowledge Library</h2></div>
@@ -246,6 +246,8 @@ footer .brand-seal{height:116px;width:116px;display:block;margin:0 auto 14px}
 <div class="top-row" id="top-video-row"></div>
 </section>
 
+
+
 <section class="articles-teaser" id="articles-teaser" hidden>
 <div class="section-title"><h2 data-en="Latest Articles" data-ar="آخر المقالات">Latest Articles</h2><p data-en="Recent fatwas and written lessons." data-ar="أحدث الفتاوى والدروس المكتوبة.">Recent fatwas and written lessons.</p></div>
 <div class="cards" id="articles-teaser-cards"></div>
@@ -262,6 +264,11 @@ footer .brand-seal{height:116px;width:116px;display:block;margin:0 auto 14px}
 <section class="testimonials" id="testimonials">
 <div class="section-title"><h2 data-en="What students say" data-ar="كلام الطلاب">What students say</h2><p data-en="5.0 ★ from 73 reviews" data-ar="٥.٠ ★ من ٧٣ تقييمًا">5.0 ★ from 73 reviews</p></div>
 <div class="tstrip" tabindex="0" aria-label="Student reviews"><div class="ttrack" id="ttrack"><div class="tcard"><div class="tname">Diyako Ari</div><div class="tdate">June 22, 2023</div><div class="tstars">★★★★★</div><div class="tbody">Very good teacher and very patient and professional. Highly recommended for learning Arabic.</div></div><div class="tcard"><div class="tname">Cihan</div><div class="tdate">October 24, 2023</div><div class="tstars">★★★★★</div><div class="tbody">He is a very good teacher. I will definitely recommend him to anyone who wants to learn quran and arabic.</div></div><div class="tcard"><div class="tname">Mustapha</div><div class="tdate">August 1, 2023</div><div class="tstars">★★★★★</div><div class="tbody">Mr. Mohamed been great for my son thus far. He is very knowledgable and enthusiastic. I highly recommend him.</div></div><div class="tcard"><div class="tname">REENA</div><div class="tdate">August 9, 2023</div><div class="tstars">★★★★★</div><div class="tbody">Good teacher. He have a book to refer to for our studies. Recommended. Syukran brother for teaching me.</div></div><div class="tcard"><div class="tname">Adam Ayub</div><div class="tdate">July 20, 2023</div><div class="tstars">★★★★★</div><div class="tbody">The best Arabic teacher for both my children. Very friendly and speaks very clearly. Highly recommended.</div></div></div></div>
+</section>
+
+<section class="packages" id="packages" hidden>
+<div class="section-title"><h2 data-en="Lesson packages" data-ar="الباقات">Lesson packages</h2><p data-en="Pay per package, then book your times." data-ar="اختار الباقة، وبعدها احجز مواعيدك.">Pay per package, then book your times.</p></div>
+<div class="pkgs" id="pkgs-list"></div>
 </section>
 
 <section class="cta" id="contact">
