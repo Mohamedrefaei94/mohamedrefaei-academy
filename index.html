@@ -564,10 +564,13 @@ fetch("/api/packages"+(CCQ?"?country="+CCQ[1]:"")).then(function(r){return r.jso
 </script>
 <script>
 (function(){
-try{
-  var saved=localStorage.getItem("mrf_lang");
-  if(saved==="ar"&&document.documentElement.lang!=="ar"&&typeof window.toggleLanguage==="function"){window.toggleLanguage();}
-}catch(e){}
+function applySavedLang(){
+  try{
+    var saved=localStorage.getItem("mrf_lang");
+    if(saved==="ar"&&document.documentElement.lang!=="ar"&&typeof window.toggleLanguage==="function"){window.toggleLanguage();}
+  }catch(e){}
+}
+if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",applySavedLang);}else{applySavedLang();}
 if(typeof window.toggleLanguage==="function"&&!window.__langpatch){
   window.__langpatch=true;
   var orig=window.toggleLanguage;

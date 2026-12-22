@@ -258,10 +258,13 @@ el.textContent=el.getAttribute("data-"+currentLanguage);
 document.querySelector("button").textContent=currentLanguage==="en"?"العربية":"English";
 }
 (function(){
-try{
-  var saved=localStorage.getItem("mrf_lang");
-  if(saved==="ar"&&document.documentElement.lang!=="ar"&&typeof window.toggleLanguage==="function"){window.toggleLanguage();}
-}catch(e){}
+function applySavedLang(){
+  try{
+    var saved=localStorage.getItem("mrf_lang");
+    if(saved==="ar"&&document.documentElement.lang!=="ar"&&typeof window.toggleLanguage==="function"){window.toggleLanguage();}
+  }catch(e){}
+}
+if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",applySavedLang);}else{applySavedLang();}
 if(typeof window.toggleLanguage==="function"&&!window.__langpatch){
   window.__langpatch=true;
   var orig=window.toggleLanguage;
