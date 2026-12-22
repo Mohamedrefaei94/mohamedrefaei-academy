@@ -354,15 +354,17 @@ var overlay=document.getElementById("nlOverlay");
 if(!overlay)return;
 var form=document.getElementById("nlForm"),msg=document.getElementById("nlMsg"),email=document.getElementById("nlEmail"),btn=form.querySelector("button");
 function lang(){return document.documentElement.lang==="ar"?"ar":"en";}
-function open(){overlay.hidden=false;try{email.focus();}catch(e){}}
-function close(){overlay.hidden=true;}
+var shown=false,closed=false;
+function open(){if(shown||closed)return;shown=true;overlay.hidden=false;try{email.focus();}catch(e){}}
+function forceOpen(){overlay.hidden=false;try{email.focus();}catch(e){}}
+function close(){closed=true;overlay.hidden=true;}
 document.getElementById("nlClose").addEventListener("click",close);
 overlay.addEventListener("click",function(e){if(e.target===overlay)close();});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!overlay.hidden)close();});
 var link=document.getElementById("nlOpen");
-if(link)link.addEventListener("click",function(e){e.preventDefault();open();});
+if(link)link.addEventListener("click",function(e){e.preventDefault();forceOpen();});
 setTimeout(open,30000);
-var half=function(){var h=document.documentElement;var p=(h.scrollTop+window.innerHeight)/h.scrollHeight;if(p>=0.5)open();};
+var half=function(){if(shown||closed)return;var h=document.documentElement;var p=(h.scrollTop+window.innerHeight)/h.scrollHeight;if(p>=0.5)open();};
 window.addEventListener("scroll",half,{passive:true});
 form.addEventListener("submit",function(e){
   e.preventDefault();
