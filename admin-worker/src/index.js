@@ -103,6 +103,7 @@ footer .socials{margin:18px auto 14px}
 img{max-width:100%}
 @media(max-width:900px){section{padding:60px 6%}}
 @media(max-width:650px){section{padding:52px 6%}.cards,.card-grid,.pkgs,.top-row{gap:16px}.section-title{margin-bottom:26px}.hero{padding:58px 6%}}
+@media(max-width:650px){footer{padding-bottom:118px}.foot-mail{margin-top:10px}}
 `;
 const HEADER = `<header>
 <a class="logo" href="/#home" aria-label="Imam Mohamed Refaei - home"><img class="logo-mark" src="/assets/logo-mark.svg" alt="" width="512" height="512"><span class="logo-text">IMAM MOHAMED REFAEI</span></a>
