@@ -155,8 +155,8 @@ html[dir=rtl] .nl-close{right:auto;left:8px}
 <div class="nl-overlay" id="nlOverlay" hidden>
 <div class="nl-card" role="dialog" aria-modal="true" aria-labelledby="nlTitle">
 <button type="button" class="nl-close" id="nlClose" aria-label="Close">&times;</button>
-<h3 id="nlTitle" data-en="New lessons by email" data-ar="دروس جديدة على إيميلك">New lessons by email</h3>
-<p data-en="Once or twice a month: a new lesson, a recitation, or a short reminder. No spam, and you can stop any time." data-ar="مرة أو مرتين في الشهر: درس جديد، تلاوة، أو تذكير قصير. مفيش سبام، وتقدر تلغي الاشتراك في أي وقت.">Once or twice a month: a new lesson, a recitation, or a short reminder. No spam, and you can stop any time.</p>
+<h3 id="nlTitle" data-en="Learn something new every day from the Book of Allah" data-ar="تعلّم شيئًا جديدًا كل يوم من كتاب الله تعالى">Learn something new every day from the Book of Allah</h3>
+<p data-en="Leave your email and I'll send you what's new — unsubscribe anytime." data-ar="سيب إيميلك ويوصلك الجديد — وتقدر تلغي وقت ما تحب.">Leave your email and I'll send you what's new — unsubscribe anytime.</p>
 <form class="nl-form" id="nlForm" novalidate>
 <input id="nlEmail" type="email" name="email" required autocomplete="email" placeholder="you@example.com" aria-label="Email">
 <button type="submit" data-en="Subscribe" data-ar="اشترك">Subscribe</button>
