@@ -31,6 +31,9 @@ section{padding:70px 7%}
 .cta{background:#103d32;color:white;text-align:center}
 .cta h2{color:#d6ad58;font-size:32px;margin-bottom:15px}
 footer{background:#092b24;color:white;text-align:center;padding:25px}
+header{position:sticky;top:0;z-index:900;background:#092b24;box-shadow:0 6px 20px #0000002e}
+html{scroll-padding-top:150px}
+@media(max-width:900px){html{scroll-padding-top:210px}}
 .floating-whatsapp{position:fixed;bottom:20px;right:18px;z-index:99999;background:#20c56b;color:white;padding:15px 20px;border-radius:50px;text-decoration:none;font-weight:bold;box-shadow:0 4px 15px #0005}
 [dir=rtl] body{text-align:right}
 [dir=rtl] .floating-whatsapp{right:auto;left:18px}
