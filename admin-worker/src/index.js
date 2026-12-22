@@ -940,12 +940,6 @@ async function handleApi(request, env, path) {
     return json({ video: null, debug: { status: out.status, source: out.source, parseError: out.parseError, error: out.error, snippet: out.snippet } });
   }
 
-  if (request.method !== "POST") return json({ error: "method not allowed" }, 405);
-
-  let body;
-  try { body = await request.json(); } catch (e) { return json({ error: "bad json" }, 400); }
-  if (!(await checkPass(body.pass))) return json({ error: "كلمة السر غلط" }, 401);
-
   if (path === "/api/subscribe" && request.method === "POST") {
     let b = {};
     try { b = await request.json(); } catch (e) { b = {}; }
@@ -958,6 +952,12 @@ async function handleApi(request, env, path) {
     }
     return json({ ok: true });
   }
+
+  if (request.method !== "POST") return json({ error: "method not allowed" }, 405);
+
+  let body;
+  try { body = await request.json(); } catch (e) { return json({ error: "bad json" }, 400); }
+  if (!(await checkPass(body.pass))) return json({ error: "كلمة السر غلط" }, 401);
 
   if (path === "/api/publish") {
     const kind = ["fatwa", "lesson", "article", "video"].indexOf(body.kind) >= 0 ? body.kind : "article";
