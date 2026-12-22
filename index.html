@@ -100,6 +100,8 @@ footer{font-size:15px}
 .pkg-n{font-size:38px;line-height:1;font-weight:bold;color:#092b24}
 .pkg-l{color:#5b6b63;font-size:15px;margin:8px 0 10px}
 .pkg-p{font-size:23px;font-weight:bold;color:#103d32;margin-bottom:18px}
+.pkg-local{font-size:14px;font-weight:bold;color:#8a7a4e;margin:-12px 0 16px;direction:ltr;unicode-bidi:isolate}
+.pkg-note{max-width:660px;margin:16px auto 0;text-align:center;font-size:13px;line-height:1.75;color:#5b6b63}
 .pkg-btn{display:block;width:100%;background:#d6ad58;color:#092b24;text-decoration:none;font-weight:bold;padding:15px 18px;border-radius:10px;font-size:16px;margin-top:auto}
 .pkg-btn:hover{background:#c99f45}
 @media(max-width:400px){.pkg-card{padding:22px 14px}.pkg-n{font-size:32px}.pkg-p{font-size:20px}.pkg-btn{padding:13px 14px;font-size:15px}}
@@ -290,6 +292,7 @@ footer .brand-seal{height:116px;width:116px;display:block;margin:0 auto 14px}
 <section class="packages" id="packages" hidden>
 <div class="section-title"><h2 data-en="Lesson packages" data-ar="الباقات">Lesson packages</h2><p data-en="Pay per package, then book your times." data-ar="اختار الباقة، وبعدها احجز مواعيدك.">Pay per package, then book your times.</p></div>
 <div class="pkgs" id="pkgs-list"></div>
+<p class="pkg-note" id="pkg-note" hidden></p>
 </section>
 
 <section class="cta" id="contact">
@@ -448,7 +451,7 @@ fetch("/api/videos-feed").then(function(r){return r.json()}).then(function(d){
 </script>
 <script>
 (function(){
-var PKGS=null;
+var PKGS=null,PRICE=null;
 function renderPkgs(){
   if(!PKGS)return;
   var isAr=document.documentElement.lang==="ar";
@@ -459,15 +462,30 @@ function renderPkgs(){
     var n=document.createElement("div");n.className="pkg-n";n.textContent=p.n;
     var l=document.createElement("div");l.className="pkg-l";l.textContent=isAr?p.label:(p.labelEn||p.label);
     var pr=document.createElement("div");pr.className="pkg-p";pr.textContent="$"+p.amount;
+    card.appendChild(n);card.appendChild(l);card.appendChild(pr);
+    if(p.local){
+      var lo=document.createElement("div");lo.className="pkg-local";lo.dir="ltr";lo.textContent="\u2248 "+p.local.amount+" "+p.local.code;
+      card.appendChild(lo);
+    }
     var a=document.createElement("a");a.className="pkg-btn";a.href=p.url;a.target="_blank";a.rel="noopener";
     a.textContent=isAr?(p.n===1?"اطلب درس":"اطلب الباقة"):(p.btnEn||(p.n===1?"Request lesson":"Request package"));
-    card.appendChild(n);card.appendChild(l);card.appendChild(pr);card.appendChild(a);
+    card.appendChild(a);
     box.appendChild(card);
   });
+  var note=document.getElementById("pkg-note");
+  var hasLocal=PKGS.some(function(p){return !!p.local;});
+  if(note){
+    if(hasLocal&&PRICE){
+      note.textContent=isAr
+        ? "الأسعار بعملتك تقديرية للعرض فقط، والسداد النهائي "+PRICE+" دولار للحصة بالدولار، عن طريق واتساب."
+        : "Prices in your currency are indicative for display only. Final payment is "+"$"+PRICE+" per lesson in USD, arranged on WhatsApp.";
+      note.hidden=false;
+    } else { note.hidden=true; }
+  }
   document.getElementById("packages").hidden=false;
 }
 fetch("/api/packages").then(function(r){return r.json()}).then(function(d){
-  PKGS=(d&&d.items)||[];renderPkgs();
+  PKGS=(d&&d.items)||[];PRICE=(d&&d.price)||null;renderPkgs();
 }).catch(function(){});
 })();
 </script>

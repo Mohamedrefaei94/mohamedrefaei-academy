@@ -538,6 +538,65 @@ function json(obj, status = 200) {
   });
 }
 
+// ---- Indicative local currency (display only; payment stays USD) ----
+const COUNTRY_CCY = {
+  EG: "EGP", SA: "SAR", AE: "AED", KW: "KWD", QA: "QAR", BH: "BHD", OM: "OMR",
+  JO: "JOD", MA: "MAD", DZ: "DZD", TN: "TND", LY: "LYD", SD: "SDG", IQ: "IQD",
+  LB: "LBP", PS: "ILS", SY: "SYP", YE: "YER", TR: "TRY", IR: "IRR",
+  PK: "PKR", IN: "INR", BD: "BDT", LK: "LKR", NP: "NPR", AF: "AFN", MV: "MVR",
+  ID: "IDR", MY: "MYR", SG: "SGD", PH: "PHP", TH: "THB", VN: "VND", BN: "BND",
+  CN: "CNY", HK: "HKD", TW: "TWD", JP: "JPY", KR: "KRW", MN: "MNT",
+  AU: "AUD", NZ: "NZD", CA: "CAD", MX: "MXN", BR: "BRL", AR: "ARS", CL: "CLP",
+  CO: "COP", PE: "PEN", UY: "UYU", VE: "VES", EC: "USD", GT: "GTQ", CR: "CRC", DO: "DOP",
+  ZA: "ZAR", NG: "NGN", KE: "KES", GH: "GHS", TZ: "TZS", UG: "UGX", ET: "ETB",
+  SN: "XOF", CI: "XOF", ML: "XOF", CM: "XAF", SO: "SOS", MU: "MUR", RW: "RWF",
+  RU: "RUB", UA: "UAH", KZ: "KZT", UZ: "UZS", AZ: "AZN", GE: "GEL", AM: "AMD",
+  PL: "PLN", CZ: "CZK", HU: "HUF", RO: "RON", BG: "BGN", RS: "RSD", HR: "EUR",
+  SE: "SEK", NO: "NOK", DK: "DKK", IS: "ISK", CH: "CHF", GB: "GBP",
+  AT: "EUR", BE: "EUR", CY: "EUR", EE: "EUR", FI: "EUR", FR: "EUR", DE: "EUR",
+  GR: "EUR", IE: "EUR", IT: "EUR", LV: "EUR", LT: "EUR", LU: "EUR", MT: "EUR",
+  NL: "EUR", PT: "EUR", SI: "EUR", SK: "EUR", ES: "EUR"
+};
+
+function roundLocal(v) {
+  const n = Number(v);
+  if (!isFinite(n) || n <= 0) return null;
+  if (n >= 1000) return Math.round(n / 10) * 10;
+  if (n >= 100) return Math.round(n);
+  if (n >= 10) return Math.round(n * 2) / 2;
+  return Math.round(n * 100) / 100;
+}
+
+async function fxRate(env, code) {
+  if (!code || code === "USD") return null;
+  const day = new Date().toISOString().slice(0, 10);
+  const key = "fx:usd:" + day;
+  let raw = null;
+  try { raw = await env.CONTENT.get(key); } catch (e) { raw = null; }
+  if (!raw) {
+    try {
+      const r = await fetch("https://open.er-api.com/v6/latest/USD", { cf: { cacheTtl: 3600 } });
+      const d = await r.json();
+      if (d && d.rates && typeof d.rates[code] === "number") {
+        raw = JSON.stringify(d.rates);
+        await env.CONTENT.put(key, raw, { expirationTtl: 172800 });
+      }
+    } catch (e) { raw = null; }
+  }
+  if (!raw) {
+    try {
+      const y = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+      raw = await env.CONTENT.get("fx:usd:" + y);
+    } catch (e) { raw = null; }
+  }
+  if (!raw) return null;
+  try {
+    const rates = JSON.parse(raw);
+    const r = rates[code];
+    return (typeof r === "number" && r > 0) ? r : null;
+  } catch (e) { return null; }
+}
+
 async function readList(env, kind) {
   const raw = await env.CONTENT.get(kind);
   if (!raw) return [];
@@ -619,15 +678,27 @@ async function handleApi(request, env, path) {
     const price = st.pricePerLesson;
     const num = String(st.whatsappNumber || "").replace(/[^0-9]/g, "");
     const wa = function (text) { return "https://wa.me/" + num + "?text=" + encodeURIComponent(text); };
+    const base = String(st.currency || "USD").toUpperCase();
+    const cc = String(url.searchParams.get("country") || (request.cf && request.cf.country) || "").toUpperCase().slice(0, 2);
+    const ccy = COUNTRY_CCY[cc] || "";
+    let rate = null;
+    if (base === "USD" && ccy && ccy !== "USD") {
+      try { rate = await fxRate(env, ccy); } catch (e) { rate = null; }
+    }
+    const local = function (usd) {
+      if (!rate) return null;
+      const amount = roundLocal(usd * rate);
+      return amount ? { code: ccy, amount: amount } : null;
+    };
     const items = [];
     if (st.singleLessonEnabled !== false) {
-      items.push({ n: 1, label: "درس واحد", labelEn: "Single lesson", btnEn: "Request lesson", amount: price, url: wa(String(st.msgSingle || "").replace(/\{amount\}/g, price)) });
+      items.push({ n: 1, label: "درس واحد", labelEn: "Single lesson", btnEn: "Request lesson", amount: price, local: local(price), url: wa(String(st.msgSingle || "").replace(/\{amount\}/g, price)) });
     }
     (st.packages || []).forEach(function (n) {
       const msg = String(st.msgPackage || "").replace(/\{n\}/g, n).replace(/\{amount\}/g, n * price);
-      items.push({ n: n, label: n + " حصة شهريًا", labelEn: n + " lessons / month", btnEn: "Request package", amount: n * price, url: wa(msg) });
+      items.push({ n: n, label: n + " حصة شهريًا", labelEn: n + " lessons / month", btnEn: "Request package", amount: n * price, local: local(n * price), url: wa(msg) });
     });
-    return json({ price: price, currency: st.currency, items: items });
+    return json({ price: price, currency: base, country: cc || null, fx: rate ? { code: ccy, rate: rate } : null, items: items });
   }
 
   if (path === "/api/videos-feed" && request.method === "GET") {
