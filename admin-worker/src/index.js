@@ -923,17 +923,69 @@ export default {
       const id = decodeURIComponent(p.slice("/pdf/".length)).replace(/[^A-Za-z0-9]/g, "");
       if (!id) return new Response("Not found", { status: 404 });
       const metaRaw = await env.CONTENT.get("pdf:" + id);
-      const bin = metaRaw ? await env.CONTENT.get("pdfbin:" + id, { type: "arrayBuffer" }) : null;
-      if (!bin) return new Response("Not found", { status: 404 });
+      if (!metaRaw) return new Response("Not found", { status: 404 });
       const meta = JSON.parse(metaRaw);
+      const total = meta.size || 0;
+      const chunkSize = meta.chunkSize || (10 * 1024 * 1024);
+      const chunkCount = meta.chunks || 0;
       const fname = (meta.titleEn || meta.filename || "document").replace(/[^\w\- ]+/g, "").slice(0, 60) || "document";
-      return new Response(bin, {
-        headers: {
-          "Content-Type": "application/pdf",
-          "Content-Disposition": 'inline; filename="' + fname + '.pdf"',
-          "Cache-Control": "no-store",
+      const headers = {
+        "Content-Type": "application/pdf",
+        "Content-Disposition": 'inline; filename="' + fname + '.pdf"',
+        "Accept-Ranges": "bytes",
+        "Cache-Control": "no-store",
+      };
+
+      /* legacy single-value files */
+      if (!chunkCount) {
+        const bin = await env.CONTENT.get("pdfbin:" + id, { type: "arrayBuffer" });
+        if (!bin) return new Response("Not found", { status: 404 });
+        headers["Content-Length"] = String(bin.byteLength);
+        return new Response(request.method === "HEAD" ? null : bin, { status: 200, headers });
+      }
+
+      let startByte = 0;
+      let endByte = Math.max(0, total - 1);
+      let status = 200;
+      const range = request.headers.get("Range");
+      if (range && total) {
+        const m = /bytes=(\d*)-(\d*)/.exec(range);
+        if (m) {
+          if (m[1] === "" && m[2] !== "") {
+            startByte = Math.max(0, total - parseInt(m[2], 10));
+            endByte = total - 1;
+          } else {
+            if (m[1] !== "") startByte = parseInt(m[1], 10);
+            if (m[2] !== "") endByte = Math.min(parseInt(m[2], 10), total - 1);
+          }
+          if (startByte > endByte || startByte >= total) {
+            return new Response("Range not satisfiable", { status: 416, headers: { "Content-Range": "bytes */" + total } });
+          }
+          status = 206;
+          headers["Content-Range"] = "bytes " + startByte + "-" + endByte + "/" + total;
+        }
+      }
+      headers["Content-Length"] = String(endByte - startByte + 1);
+      if (request.method === "HEAD") return new Response(null, { status: status, headers: headers });
+
+      const firstChunk = Math.floor(startByte / chunkSize);
+      const lastChunk = Math.floor(endByte / chunkSize);
+      let ci = firstChunk;
+      const stream = new ReadableStream({
+        async pull(controller) {
+          if (ci > lastChunk) { controller.close(); return; }
+          const raw = await env.CONTENT.get("pdfc:" + id + ":" + ci, { type: "arrayBuffer" });
+          if (!raw) { controller.error(new Error("missing chunk")); return; }
+          const bytes = new Uint8Array(raw);
+          const chunkStart = ci * chunkSize;
+          const from = Math.max(0, startByte - chunkStart);
+          const to = Math.min(bytes.length, endByte - chunkStart + 1);
+          controller.enqueue(bytes.slice(from, to));
+          ci++;
+          if (ci > lastChunk) controller.close();
         },
       });
+      return new Response(stream, { status: status, headers: headers });
     }
 
     if (p.indexOf("/api/") === 0) {

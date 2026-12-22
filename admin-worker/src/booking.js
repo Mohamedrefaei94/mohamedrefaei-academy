@@ -510,6 +510,7 @@ export function managePage() {
 <div id="pdfQueue"></div>
 <button id="pdfUpload" style="margin-top:12px">${T("Upload", "ارفع")}</button>
 <div id="pdfMsg" class="msg"></div>
+<div id="pdfSpace" class="muted" style="margin-top:10px"></div>
 </div>
 <h2>${T("Uploaded PDFs", "الملفات المرفوعة")}</h2>
 <div id="pdfList" class="card"><p class="muted">—</p></div>
@@ -632,7 +633,7 @@ function loadArTitles(){
     }).join('');
   });
 }
-function load(){api('/api/admin/data').then(function(d){if(d.ok){window.__arTitles=d.settings.arabicTitles||{};window.__cats=d.settings.categories||[];render(d);loadArTitles();if(window.renderPdfs)window.renderPdfs(d.pdfs||[]);}else show(window.__t('Wrong password','كلمة السر غلط'),false);});}
+function load(){api('/api/admin/data').then(function(d){if(d.ok){window.__arTitles=d.settings.arabicTitles||{};window.__cats=d.settings.categories||[];render(d);loadArTitles();if(window.renderPdfs)window.renderPdfs(d.pdfs||[]);if(window.renderSpace)window.renderSpace(d.used,d.capacity,d.maxFileMB);}else show(window.__t('Wrong password','كلمة السر غلط'),false);});}
 $('load').addEventListener('click',function(){pass=$('pass').value;load();});
 /* ---- library PDFs ---- */
 var LIBCATS=[];
@@ -647,6 +648,17 @@ function loadLibCats(){
     }
   }).catch(function(){});
 }
+function renderSpace(used,cap,maxMB){
+  var el=$('pdfSpace');if(!el)return;
+  if(typeof used!=='number'){el.textContent='';return;}
+  var mb=used/1048576, capMb=(cap||1073741824)/1048576;
+  var pct=Math.round((used/(cap||1073741824))*100);
+  var txt=window.__t('Used ','المستخدم ')+mb.toFixed(1)+' MB '+window.__t('of ','من ')+Math.round(capMb)+' MB ('+pct+'%)';
+  if(maxMB)txt+=' · '+window.__t('max ','أقصى حجم للملف ')+maxMB+' MB';
+  el.textContent=txt;
+  el.style.color=pct>=80?'#b23b3b':'';
+}
+window.renderSpace=renderSpace;
 function renderPdfs(list){
   var box=$('pdfList');if(!box)return;
   list=list||[];
@@ -688,6 +700,7 @@ function refreshPdfs(tries){
     if(!d.ok)return;
     var files=d.files||[];
     renderPdfs(files);
+    renderSpace(d.used,d.capacity,d.maxFileMB);
     var missing=PDFLAST&&!files.some(function(f){return f.id===PDFLAST;});
     if(missing&&tries<4){return new Promise(function(r){setTimeout(r,2500);}).then(function(){return refreshPdfs(tries+1);});}
   });
@@ -710,7 +723,29 @@ function uploadAll(){
   var cat=$('pdfCat').value;
   if(!cat){pdfMsg(window.__t('Choose a section.','اختار القسم.'),false);return;}
   var btn=$('pdfUpload');btn.disabled=true;
+  var CHUNK=10*1024*1024;
   var i=0;
+  function sendFile(f,en,ar,done){
+    var total=Math.max(1,Math.ceil(f.size/CHUNK));
+    var uid='u'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+    var k=0;
+    function part(){
+      var blob=f.slice(k*CHUNK,Math.min(f.size,(k+1)*CHUNK));
+      var headers={'Content-Type':'application/octet-stream','x-panel-pass':pass,'x-upload-id':uid,
+        'x-chunk-index':String(k),'x-chunk-count':String(total),'x-size':String(f.size),
+        'x-category':cat,'x-title-en':encodeURIComponent(en),'x-title-ar':encodeURIComponent(ar),
+        'x-filename':encodeURIComponent(f.name)};
+      fetch('/api/admin/pdf-upload',{method:'POST',headers:headers,body:blob}).then(function(r){return r.json()}).then(function(d){
+        if(!d.ok){pdfMsg(window.__t('Error: ','خطأ: ')+(d.en||d.error||''),false);done(false);return;}
+        k++;
+        if(k<total){
+          pdfMsg(window.__t('Uploading ','جارٍ الرفع ')+(i+1)+' / '+PDFQ.length+' — '+(Math.round((k/total)*100))+'%',true);
+          part();
+        } else { PDFLAST=uid; done(true,d.file); }
+      }).catch(function(){pdfMsg(window.__t('Connection problem.','مشكلة في الاتصال.'),false);done(false);});
+    }
+    part();
+  }
   function next(){
     if(i>=PDFQ.length){btn.disabled=false;PDFQ=[];var inp=$('pdfFiles');if(inp)inp.value='';$('pdfQueue').innerHTML='';pdfMsg(window.__t('Uploaded.','تم الرفع.'),true);refreshPdfs();loadLibCats();return;}
     var f=PDFQ[i];
@@ -718,13 +753,8 @@ function uploadAll(){
     var arEl=document.querySelector('[data-qar="'+i+'"]');
     var en=enEl&&enEl.value?enEl.value:f.name.replace(/\.pdf$/i,'');
     var ar=arEl?arEl.value:'';
-    var fd=new FormData();fd.append('pass',pass);fd.append('category',cat);fd.append('titleEn',en);fd.append('titleAr',ar);fd.append('file',f,f.name);
     pdfMsg(window.__t('Uploading ','جارٍ الرفع ')+(i+1)+' / '+PDFQ.length+' …',true);
-    fetch('/api/admin/pdf-upload',{method:'POST',body:fd}).then(function(r){return r.json()}).then(function(d){
-      if(!d.ok){pdfMsg(window.__t('Error: ','خطأ: ')+(d.en||d.error||''),false);btn.disabled=false;return;}
-      PDFLAST=d.file&&d.file.id?d.file.id:PDFLAST;
-      i++;next();
-    }).catch(function(){pdfMsg(window.__t('Connection problem.','مشكلة في الاتصال.'),false);btn.disabled=false;});
+    sendFile(f,en,ar,function(ok){ if(!ok){btn.disabled=false;return;} i++; next(); });
   }
   next();
 }
@@ -771,6 +801,9 @@ async function adminOk(request, env, pass) {
   return Boolean(u && u.role === "admin");
 }
 const PDF_MAX_BYTES = 20 * 1024 * 1024;
+const PDF_CHUNK_BYTES = 10 * 1024 * 1024;
+const PDF_MAX_UPLOAD = 100 * 1024 * 1024;
+const PDF_CAPACITY = 1024 * 1024 * 1024;
 async function listPdfs(env) {
   const out = [];
   let cursor = null;
@@ -799,29 +832,33 @@ export async function handleBookingApi(request, env, path) {
   const url = new URL(request.url);
   const settings = await getSettings(env);
 
-  /* PDF upload is multipart: handle it before the JSON body is read */
+  /* PDF upload: the browser sends the file in chunks (10 MB each) so files over the 25 MB KV value cap work */
   if (path === "/api/admin/pdf-upload" && request.method === "POST") {
-    let form = null;
-    try { form = await request.formData(); } catch (e) { form = null; }
-    if (!form) return j({ error: "الملف مش وصل", en: "Bad upload" }, 400);
-    const pass0 = String(form.get("pass") || "");
+    const pass0 = String(request.headers.get("x-panel-pass") || "");
     if (!(await adminOk(request, env, pass0))) return j({ error: "كلمة السر غلط", en: "Wrong password" }, 401);
-    const file = form.get("file");
-    if (!file || typeof file === "string") return j({ error: "مفيش ملف", en: "No file" }, 400);
-    const name = String(file.name || "file.pdf");
-    const type = String(file.type || "");
-    if (file.size > PDF_MAX_BYTES) return j({ error: "الملف أكبر من ٢٠ ميجا", en: "File is over 20 MB" }, 413);
-    if (type && type !== "application/pdf" && !/\.pdf$/i.test(name)) return j({ error: "الملف مش PDF", en: "That is not a PDF" }, 400);
-    const category = String(form.get("category") || "").trim();
+    const upId = String(request.headers.get("x-upload-id") || "").replace(/[^A-Za-z0-9]/g, "");
+    if (!upId) return j({ error: "الرفع مش مظبوط", en: "Bad upload" }, 400);
+    const idx = parseInt(request.headers.get("x-chunk-index") || "0", 10);
+    const count = parseInt(request.headers.get("x-chunk-count") || "1", 10);
+    const size = parseInt(request.headers.get("x-size") || "0", 10);
+    if (!(count > 0) || idx < 0 || idx >= count) return j({ error: "الرفع مش مظبوط", en: "Bad upload" }, 400);
+    if (size > PDF_MAX_UPLOAD) return j({ error: "الملف أكبر من ١٠٠ ميجا", en: "File is over 100 MB" }, 413);
+    const buf = await request.arrayBuffer();
+    if (!buf.byteLength) return j({ error: "الجزء فاضي", en: "Empty chunk" }, 400);
+    await env.CONTENT.put("pdfc:" + upId + ":" + idx, buf);
+    if (idx + 1 < count) return j({ ok: true, partial: true, id: upId, next: idx + 1 });
+    const category = decodeURIComponent(String(request.headers.get("x-category") || "")).trim();
     if (!category) return j({ error: "اختار القسم", en: "Choose a section" }, 400);
-    const titleEn = String(form.get("titleEn") || "").trim() || name.replace(/\.pdf$/i, "");
-    const titleAr = String(form.get("titleAr") || "").trim();
-    const id = randomId(10);
-    const buf = await file.arrayBuffer();
+    const titleEn = decodeURIComponent(String(request.headers.get("x-title-en") || "")).trim();
+    const titleAr = decodeURIComponent(String(request.headers.get("x-title-ar") || "")).trim();
+    const filename = decodeURIComponent(String(request.headers.get("x-filename") || "")).trim() || "file.pdf";
     const existing = await listPdfs(env);
     const maxOrder = existing.length ? Math.max.apply(null, existing.map(function (x) { return x.order || 0; })) : 0;
-    const meta = { id: id, category: category, titleEn: titleEn, titleAr: titleAr, filename: name, size: buf.byteLength, createdAt: new Date().toISOString(), order: maxOrder + 1 };
-    await env.CONTENT.put("pdfbin:" + id, buf);
+    const meta = {
+      id: upId, category: category, titleEn: titleEn || filename.replace(/\.pdf$/i, ""), titleAr: titleAr,
+      filename: filename, size: size || buf.byteLength, chunks: count, chunkSize: PDF_CHUNK_BYTES,
+      createdAt: new Date().toISOString(), order: maxOrder + 1,
+    };
     await putPdfMeta(env, meta);
     const headers = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" };
     if (pass0) headers["Set-Cookie"] = await panelCookieHeader(env);
@@ -1014,11 +1051,15 @@ export async function handleBookingApi(request, env, path) {
     if (!passOk && !sessionAdmin && !cookieOk) return j({ error: "كلمة السر غلط", en: "Wrong password" }, 401);
 
     if (path === "/api/admin/data") {
+      const pdfFiles = await listPdfs(env);
       const out = {
         ok: true, settings: settings,
         slots: await listSlots(env, {}),
         students: await listUsers(env),
-        pdfs: await listPdfs(env),
+        pdfs: pdfFiles,
+        used: pdfFiles.reduce(function (a, f) { return a + (f.size || 0); }, 0),
+        capacity: PDF_CAPACITY,
+        maxFileMB: Math.round(PDF_MAX_UPLOAD / 1048576),
       };
       const headers = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" };
       if (passOk) headers["Set-Cookie"] = await panelCookieHeader(env);
@@ -1026,7 +1067,8 @@ export async function handleBookingApi(request, env, path) {
     }
 
     if (path === "/api/admin/pdfs") {
-      return j({ ok: true, files: await listPdfs(env) });
+      const files = await listPdfs(env);
+      return j({ ok: true, files: files, used: files.reduce(function (a, f) { return a + (f.size || 0); }, 0), capacity: PDF_CAPACITY, maxFileMB: Math.round(PDF_MAX_UPLOAD / 1048576) });
     }
 
     if (path === "/api/admin/pdf") {
@@ -1036,8 +1078,10 @@ export async function handleBookingApi(request, env, path) {
       if (!raw) return j({ error: "مش موجود", en: "Not found" }, 404);
       const meta = JSON.parse(raw);
       if (action === "delete") {
-        await env.CONTENT.delete("pdf:" + id);
+        const n = meta.chunks || 1;
+        for (let i = 0; i < n; i++) await env.CONTENT.delete("pdfc:" + id + ":" + i);
         await env.CONTENT.delete("pdfbin:" + id);
+        await env.CONTENT.delete("pdf:" + id);
         return j({ ok: true });
       }
       if (action === "update") {
