@@ -117,7 +117,10 @@ const CATEGORIES = [
   { slug: "aqeedah", en: "Aqeedah", ar: "عقيدة", series: ["عقيدة المسلم"], kw: ["aqeedah", "aqidah", "عقيدة", "belief", "توحيد"] },
   { slug: "tajweed", en: "Tajweed", ar: "تجويد", series: [], kw: ["tajweed", "تجويد", "pronounce", "pronunciation", "recitation", "تلاوة", "tilawah", "surah", "سورة"] },
   { slug: "stories", en: "Stories of the Prophets", ar: "قصص الأنبياء", series: ["قصص الأنبياء"], kw: ["stories of the prophets", "قصص", "story of"] },
-  { slug: "seerah", en: "The Beloved of Allah", ar: "حبيب الله", series: ["حبيب الله"], kw: ["seerah", "sirah", "سيرة", "prophet muhammad", "النبي"] },
+  { slug: "educational-stories", en: "Educational Stories", ar: "قصص تربوية", series: [], kw: ["educational stories", "قصص تربوية", "تربوية"] },
+  { slug: "righteous-stories", en: "Stories of the Righteous", ar: "قصص الصالحين", series: [], kw: ["stories of the righteous", "قصص الصالحين", "الصالحين"] },
+  { slug: "companions", en: "Lives of the Companions", ar: "حياة الصحابة", series: [], kw: ["companions", "sahaba", "الصحابة", "صحابة"] },
+  { slug: "seerah", en: "The Prophet\u2019s Biography", ar: "سيرة الرسول", series: ["حبيب الله", "سيرة الرسول"], kw: ["seerah", "sirah", "سيرة", "prophet muhammad", "النبي"] },
   { slug: "sermons", en: "Friday Sermons", ar: "خطب", series: ["خطبه", "خطبة"], kw: ["sermon", "khutbah", "خطبة", "جمعة"] },
   { slug: "fiqh", en: "Fiqh", ar: "فقه", series: [], kw: ["fiqh", "فقه", "ruling", "أحكام"] },
   { slug: "duas", en: "Duas & Dhikr", ar: "أذكار وأدعية", series: ["أذكار"], kw: ["dua", "duaa", "dhikr", "دعاء", "أذكار", "ذكر"] },
@@ -373,7 +376,7 @@ function libraryIndexPage() {
 <div class="card-grid" id="libgrid" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr))"><p class="meta">${T("Loading…", "جارٍ التحميل…")}</p></div>
 </div>
 <script>
-var ICONS={"how-to-read-quran":"📖","arabic-quran":"📘","adab":"🌿","hadith":"📜","tafsir":"🔍","aqeedah":"🕌","tajweed":"🎧","stories":"📚","seerah":"🌙","sermons":"🎙️","fiqh":"⚖️","duas":"🤲","ramadan":"🌙","arabic-language":"🔤","grammar":"✍️","hifz":"🧠","history":"🏛️","new-muslim":"🌱","family":"🏡"};
+var ICONS={"how-to-read-quran":"📖","arabic-quran":"📘","adab":"🌿","hadith":"📜","tafsir":"🔍","aqeedah":"🕌","tajweed":"🎧","stories":"📚","educational-stories":"🧸","righteous-stories":"✨","companions":"🤝","seerah":"🌙","sermons":"🎙️","fiqh":"⚖️","duas":"🤲","ramadan":"🌙","arabic-language":"🔤","grammar":"✍️","hifz":"🧠","history":"🏛️","new-muslim":"🌱","family":"🏡"};
 var CATS=[];
 function renderLib(){
   var box=document.getElementById('libgrid');

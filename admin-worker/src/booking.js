@@ -732,7 +732,7 @@ function uploadAll(){
     function part(){
       var blob=f.slice(k*CHUNK,Math.min(f.size,(k+1)*CHUNK));
       var headers={'Content-Type':'application/octet-stream','x-panel-pass':pass,'x-upload-id':uid,
-        'x-chunk-index':String(k),'x-chunk-count':String(total),'x-size':String(f.size),
+        'x-chunk-index':String(k),'x-chunk-count':String(total),'x-size':String(f.size),'x-chunk-size':String(CHUNK),
         'x-category':cat,'x-title-en':encodeURIComponent(en),'x-title-ar':encodeURIComponent(ar),
         'x-filename':encodeURIComponent(f.name)};
       fetch('/api/admin/pdf-upload',{method:'POST',headers:headers,body:blob}).then(function(r){return r.json()}).then(function(d){
@@ -841,6 +841,7 @@ export async function handleBookingApi(request, env, path) {
     const idx = parseInt(request.headers.get("x-chunk-index") || "0", 10);
     const count = parseInt(request.headers.get("x-chunk-count") || "1", 10);
     const size = parseInt(request.headers.get("x-size") || "0", 10);
+    const chunkBytes = parseInt(request.headers.get("x-chunk-size") || "0", 10) || PDF_CHUNK_BYTES;
     if (!(count > 0) || idx < 0 || idx >= count) return j({ error: "الرفع مش مظبوط", en: "Bad upload" }, 400);
     if (size > PDF_MAX_UPLOAD) return j({ error: "الملف أكبر من ١٠٠ ميجا", en: "File is over 100 MB" }, 413);
     const buf = await request.arrayBuffer();
@@ -856,7 +857,7 @@ export async function handleBookingApi(request, env, path) {
     const maxOrder = existing.length ? Math.max.apply(null, existing.map(function (x) { return x.order || 0; })) : 0;
     const meta = {
       id: upId, category: category, titleEn: titleEn || filename.replace(/\.pdf$/i, ""), titleAr: titleAr,
-      filename: filename, size: size || buf.byteLength, chunks: count, chunkSize: PDF_CHUNK_BYTES,
+      filename: filename, size: size || buf.byteLength, chunks: count, chunkSize: chunkBytes,
       createdAt: new Date().toISOString(), order: maxOrder + 1,
     };
     await putPdfMeta(env, meta);
