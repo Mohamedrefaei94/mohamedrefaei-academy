@@ -27,7 +27,9 @@ export const DEFAULT_SETTINGS = {
 
 const CSS = `*{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Arial,sans-serif;background:${C.cream};color:#26342e;line-height:1.7}
-header{background:${C.dark};color:#fff;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+header{background:${C.dark};color:#fff;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;position:sticky;top:0;z-index:900;box-shadow:0 6px 20px #0000002e}
+html{scroll-padding-top:110px}
+@media(max-width:700px){html{scroll-padding-top:170px}}
 header a{color:#fff;text-decoration:none}
 .logo{display:flex;align-items:center;gap:10px;color:${C.gold};font-weight:bold;font-size:19px}
 .logo img{height:44px;width:44px;display:block}
@@ -86,13 +88,13 @@ function page({ title, body, user }) {
 </head>
 <body>
 <header>
-<a class="logo" href="/"><img src="/assets/logo-mark.svg" alt="" width="512" height="512"><span>MOHAMED REFAEI</span></a>
+<a class="logo" href="/"><img src="/assets/logo-mark.svg" alt="" width="512" height="512"><span>IMAM MOHAMED REFAEI</span></a>
 ${nav}
 </header>
 <main class="wrap">
 ${body}
 </main>
-<footer>© 2026 Mohamed Refaei · Academy</footer>
+<footer>© 2026 Imam Mohamed Refaei · Academy</footer>
 <script>
 (function(){
 var K="mrf_lang";
