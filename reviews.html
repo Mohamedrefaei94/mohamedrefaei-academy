@@ -290,5 +290,25 @@ for(var i=0;i<els.length;i++){
 }
 })();
 </script>
+<script>
+(function(){
+var PAGE=10,shown=PAGE;
+var cards=Array.prototype.slice.call(document.querySelectorAll('#reviews .review-card'));
+if(cards.length<=PAGE)return;
+var more=document.createElement('button');
+more.className='more-reviews';
+more.style.cssText='display:block;margin:26px auto 0;background:#d6ad58;color:#092b24;border:0;border-radius:10px;padding:14px 28px;font-weight:bold;font-size:16px;cursor:pointer';
+function apply(){
+  cards.forEach(function(c,i){c.style.display=i<shown?'':'none';});
+  var left=cards.length-shown;
+  if(left>0){more.textContent=(document.documentElement.lang==='ar'?'اعرض المزيد من التقييمات ('+left+')':'Show more reviews ('+left+')');}
+  else{more.style.display='none';}
+}
+document.getElementById('reviews').appendChild(more);
+more.addEventListener('click',function(){shown=Math.min(shown+PAGE,cards.length);apply();});
+window.addEventListener('load',apply);
+apply();
+})();
+</script>
 </body>
 </html>
