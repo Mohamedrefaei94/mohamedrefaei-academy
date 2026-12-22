@@ -583,18 +583,23 @@ html[dir=rtl] .nl-close{right:auto;left:8px}
 (function(){
 var overlay=document.getElementById("nlOverlay");
 if(!overlay)return;
+var KEY="mrf_nl_ts",DAY=86400000;
 var form=document.getElementById("nlForm"),msg=document.getElementById("nlMsg"),email=document.getElementById("nlEmail"),btn=form.querySelector("button");
+var last=0;try{last=parseInt(localStorage.getItem(KEY)||"0",10)||0;}catch(e){}
+function stamp(){try{localStorage.setItem(KEY,String(Date.now()));}catch(e){}}
 function lang(){return document.documentElement.lang==="ar"?"ar":"en";}
 function open(){overlay.hidden=false;try{email.focus();}catch(e){}}
-function close(){overlay.hidden=true;}
+function close(){overlay.hidden=true;stamp();}
 document.getElementById("nlClose").addEventListener("click",close);
 overlay.addEventListener("click",function(e){if(e.target===overlay)close();});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!overlay.hidden)close();});
 var link=document.getElementById("nlOpen");
 if(link)link.addEventListener("click",function(e){e.preventDefault();open();});
-setTimeout(open,30000);
-var half=function(){var h=document.documentElement;var p=(h.scrollTop+window.innerHeight)/h.scrollHeight;if(p>=0.5)open();};
-window.addEventListener("scroll",half,{passive:true});
+if(Date.now()-last>DAY){
+  setTimeout(open,30000);
+  var half=function(){var h=document.documentElement;var p=(h.scrollTop+window.innerHeight)/h.scrollHeight;if(p>=0.5)open();};
+  window.addEventListener("scroll",half,{passive:true});
+}
 form.addEventListener("submit",function(e){
   e.preventDefault();
   var v=(email.value||"").trim();
@@ -606,7 +611,7 @@ form.addEventListener("submit",function(e){
     if(!d||!d.ok)throw new Error("bad");
     msg.hidden=false;msg.className="nl-msg";
     msg.textContent=lang()==="ar"?"تم الاشتراك. جزاك الله خيرًا.":"You are subscribed. Thank you.";
-    setTimeout(function(){overlay.hidden=true;},2200);
+    stamp();setTimeout(function(){overlay.hidden=true;},2200);
   })
   .catch(function(){msg.hidden=false;msg.className="nl-msg err";msg.textContent=lang()==="ar"?"حصلت مشكلة، جرّب تاني.":"Something went wrong. Please try again.";btn.disabled=false;});
 });
