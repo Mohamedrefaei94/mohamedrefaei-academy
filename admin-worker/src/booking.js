@@ -500,6 +500,20 @@ export function managePage() {
 </div>
 
 <div id="panel" style="display:none">
+<h2>${T("Library PDFs", "ملفات المكتبة (PDF)")}</h2>
+<div class="card">
+<p class="muted">${T("Choose the section, pick one or more PDF files from your phone, then upload.", "اختار القسم، واختار ملف أو أكتر PDF من موبايلك، وبعدين اضغط ارفع.")}</p>
+<label for="pdfCat">${T("Section", "القسم")}</label>
+<select id="pdfCat"></select>
+<label for="pdfFiles">${T("PDF files", "ملفات PDF")}</label>
+<input id="pdfFiles" type="file" accept="application/pdf,application/octet-stream" multiple>
+<div id="pdfQueue"></div>
+<button id="pdfUpload" style="margin-top:12px">${T("Upload", "ارفع")}</button>
+<div id="pdfMsg" class="msg"></div>
+</div>
+<h2>${T("Uploaded PDFs", "الملفات المرفوعة")}</h2>
+<div id="pdfList" class="card"><p class="muted">—</p></div>
+
 <h2>${T("Open times", "فتح مواعيد")}</h2>
 <div class="card">
 <label for="date">${T("Date", "التاريخ")}</label><input id="date" type="date">
@@ -618,8 +632,93 @@ function loadArTitles(){
     }).join('');
   });
 }
-function load(){api('/api/admin/data').then(function(d){if(d.ok){window.__arTitles=d.settings.arabicTitles||{};window.__cats=d.settings.categories||[];render(d);loadArTitles();}else show(window.__t('Wrong password','كلمة السر غلط'),false);});}
+function load(){api('/api/admin/data').then(function(d){if(d.ok){window.__arTitles=d.settings.arabicTitles||{};window.__cats=d.settings.categories||[];render(d);loadArTitles();if(window.renderPdfs)window.renderPdfs(d.pdfs||[]);}else show(window.__t('Wrong password','كلمة السر غلط'),false);});}
 $('load').addEventListener('click',function(){pass=$('pass').value;load();});
+/* ---- library PDFs ---- */
+var LIBCATS=[];
+function pdfMsg(t,ok){var m=$('pdfMsg');if(!m)return;m.textContent=t;m.className='msg '+(ok?'ok':'err');}
+function catName(slug){var c=LIBCATS.filter(function(x){return x.slug===slug;})[0];return c?(c.en):slug;}
+function loadLibCats(){
+  return fetch('/api/library').then(function(r){return r.json()}).then(function(d){
+    LIBCATS=(d&&d.categories)||[];
+    var sel=$('pdfCat');
+    if(sel&&!sel.options.length){
+      sel.innerHTML=LIBCATS.map(function(c){return '<option value="'+c.slug+'">'+c.en+(c.ar?' — '+c.ar:'')+'</option>';}).join('');
+    }
+  }).catch(function(){});
+}
+function renderPdfs(list){
+  var box=$('pdfList');if(!box)return;
+  list=list||[];
+  if(!list.length){box.innerHTML='<p class="muted">'+window.__t('No PDFs uploaded yet.','مفيش ملفات مرفوعة لسه.')+'</p>';return;}
+  var by={};list.forEach(function(f){(by[f.category]=by[f.category]||[]).push(f);});
+  box.innerHTML=Object.keys(by).map(function(k){
+    return '<h3 style="margin:14px 0 8px;font-size:16px;color:#103d32">'+catName(k)+'</h3>'+by[k].map(function(f){
+      return '<div class="row" style="flex-direction:column;align-items:stretch;gap:8px">'
+        +'<div class="muted" style="font-size:13px">'+f.filename+' · '+Math.round((f.size||0)/1024)+' KB</div>'
+        +'<input data-pen="'+f.id+'" type="text" value="'+String(f.titleEn||'').replace(/"/g,'&quot;')+'" placeholder="English title">'
+        +'<input data-par="'+f.id+'" type="text" value="'+String(f.titleAr||'').replace(/"/g,'&quot;')+'" placeholder="العنوان بالعربي">'
+        +'<div style="display:flex;gap:6px;flex-wrap:wrap">'
+        +'<button data-save="'+f.id+'">'+window.__t('Save','حفظ')+'</button>'
+        +'<button data-move="'+f.id+'" data-dir="up">↑</button>'
+        +'<button data-move="'+f.id+'" data-dir="down">↓</button>'
+        +'<a class="btn" style="text-decoration:none" target="_blank" rel="noopener" href="/pdf/'+f.id+'">'+window.__t('Open','فتح')+'</a>'
+        +'<button class="danger" data-del="'+f.id+'">'+window.__t('Delete','حذف')+'</button></div></div>';
+    }).join('');
+  }).join('');
+  box.querySelectorAll('[data-save]').forEach(function(b){b.addEventListener('click',function(){
+    var id=b.dataset.save;
+    var en=box.querySelector('[data-pen="'+id+'"]').value;
+    var ar=box.querySelector('[data-par="'+id+'"]').value;
+    api('/api/admin/pdf',{action:'update',id:id,titleEn:en,titleAr:ar}).then(function(d){pdfMsg(d.ok?window.__t('Saved','تم الحفظ'):window.__t('Error','خطأ'),d.ok);refreshPdfs();loadLibCats();});
+  });});
+  box.querySelectorAll('[data-move]').forEach(function(b){b.addEventListener('click',function(){
+    api('/api/admin/pdf',{action:'move',id:b.dataset.move,dir:b.dataset.dir}).then(refreshPdfs);
+  });});
+  box.querySelectorAll('[data-del]').forEach(function(b){b.addEventListener('click',function(){
+    if(!confirm(window.__t('Delete this file?','تأكيد حذف الملف؟')))return;
+    api('/api/admin/pdf',{action:'delete',id:b.dataset.del}).then(function(d){pdfMsg(d.ok?window.__t('Deleted','تم الحذف'):window.__t('Error','خطأ'),d.ok);refreshPdfs();loadLibCats();});
+  });});
+}
+window.renderPdfs=renderPdfs;
+function refreshPdfs(){return api('/api/admin/pdfs',{}).then(function(d){if(d.ok)renderPdfs(d.files||[]);});}
+var PDFQ=[];
+function queueFiles(){
+  var inp=$('pdfFiles');var files=inp&&inp.files?Array.prototype.slice.call(inp.files):[];
+  PDFQ=files;
+  var box=$('pdfQueue');
+  if(!files.length){box.innerHTML='';return;}
+  box.innerHTML=files.map(function(f,i){
+    var base=f.name.replace(/\.pdf$/i,'');
+    return '<div style="margin:10px 0"><div class="muted" style="font-size:13px">'+f.name+' · '+Math.round(f.size/1024)+' KB</div>'
+      +'<input data-qen="'+i+'" type="text" value="'+base.replace(/"/g,'&quot;')+'" placeholder="English title">'
+      +'<input data-qar="'+i+'" type="text" value="" placeholder="العنوان بالعربي (اختياري)"></div>';
+  }).join('');
+}
+function uploadAll(){
+  if(!PDFQ.length){pdfMsg(window.__t('Pick PDF files first.','اختار ملفات PDF الأول.'),false);return;}
+  var cat=$('pdfCat').value;
+  if(!cat){pdfMsg(window.__t('Choose a section.','اختار القسم.'),false);return;}
+  var btn=$('pdfUpload');btn.disabled=true;
+  var i=0;
+  function next(){
+    if(i>=PDFQ.length){btn.disabled=false;PDFQ=[];var inp=$('pdfFiles');if(inp)inp.value='';$('pdfQueue').innerHTML='';pdfMsg(window.__t('Uploaded.','تم الرفع.'),true);refreshPdfs();loadLibCats();return;}
+    var f=PDFQ[i];
+    var enEl=document.querySelector('[data-qen="'+i+'"]');
+    var arEl=document.querySelector('[data-qar="'+i+'"]');
+    var en=enEl&&enEl.value?enEl.value:f.name.replace(/\.pdf$/i,'');
+    var ar=arEl?arEl.value:'';
+    var fd=new FormData();fd.append('pass',pass);fd.append('category',cat);fd.append('titleEn',en);fd.append('titleAr',ar);fd.append('file',f,f.name);
+    pdfMsg(window.__t('Uploading ','جارٍ الرفع ')+(i+1)+' / '+PDFQ.length+' …',true);
+    fetch('/api/admin/pdf-upload',{method:'POST',body:fd}).then(function(r){return r.json()}).then(function(d){
+      if(!d.ok){pdfMsg(window.__t('Error: ','خطأ: ')+(d.en||d.error||''),false);btn.disabled=false;return;}
+      i++;next();
+    }).catch(function(){pdfMsg(window.__t('Connection problem.','مشكلة في الاتصال.'),false);btn.disabled=false;});
+  }
+  next();
+}
+if($('pdfFiles')){$('pdfFiles').addEventListener('change',queueFiles);$('pdfUpload').addEventListener('click',uploadAll);}
+loadLibCats();
 fetch('/api/admin/data',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({})}).then(function(r){return r.json()}).then(function(d){if(d&&d.ok){window.__arTitles=d.settings.arabicTitles||{};render(d);loadArTitles();}}).catch(function(){});
 $('open').addEventListener('click',function(){
   var times=$('times').value.split(/[\\n,]+/).map(function(t){return t.trim();}).filter(Boolean);
@@ -644,6 +743,40 @@ window.__afterLang=function(){if(pass)load();};
 
 /* ---------- api ---------- */
 
+/* ---- panel session cookie + PDF library storage ---- */
+async function panelToken(env) { return await hmac(sessionSecret(env), "panel-v1"); }
+async function panelCookieHeader(env) {
+  return "mrf_p=" + (await panelToken(env)) + "; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=" + (180 * 24 * 3600);
+}
+async function panelCookieOk(request, env) {
+  const v = cookieValue(request, "mrf_p");
+  if (!v) return false;
+  return v === (await panelToken(env));
+}
+async function adminOk(request, env, pass) {
+  if (pass && (await checkPanelPass(env, pass))) return true;
+  if (await panelCookieOk(request, env)) return true;
+  const u = await currentUser(request, env);
+  return Boolean(u && u.role === "admin");
+}
+const PDF_MAX_BYTES = 20 * 1024 * 1024;
+async function listPdfs(env) {
+  const out = [];
+  let cursor = null;
+  do {
+    const res = await env.CONTENT.list({ prefix: "pdf:", cursor: cursor });
+    for (const k of res.keys) {
+      const raw = await env.CONTENT.get(k.name);
+      if (!raw) continue;
+      try { const m = JSON.parse(raw); if (m && m.id) out.push(m); } catch (e) {}
+    }
+    cursor = res.list_complete ? null : res.cursor;
+  } while (cursor);
+  out.sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+  return out;
+}
+async function putPdfMeta(env, meta) { await env.CONTENT.put("pdf:" + meta.id, JSON.stringify(meta)); }
+
 function j(obj, status) {
   return new Response(JSON.stringify(obj), {
     status: status || 200,
@@ -654,6 +787,36 @@ function j(obj, status) {
 export async function handleBookingApi(request, env, path) {
   const url = new URL(request.url);
   const settings = await getSettings(env);
+
+  /* PDF upload is multipart: handle it before the JSON body is read */
+  if (path === "/api/admin/pdf-upload" && request.method === "POST") {
+    let form = null;
+    try { form = await request.formData(); } catch (e) { form = null; }
+    if (!form) return j({ error: "الملف مش وصل", en: "Bad upload" }, 400);
+    const pass0 = String(form.get("pass") || "");
+    if (!(await adminOk(request, env, pass0))) return j({ error: "كلمة السر غلط", en: "Wrong password" }, 401);
+    const file = form.get("file");
+    if (!file || typeof file === "string") return j({ error: "مفيش ملف", en: "No file" }, 400);
+    const name = String(file.name || "file.pdf");
+    const type = String(file.type || "");
+    if (file.size > PDF_MAX_BYTES) return j({ error: "الملف أكبر من ٢٠ ميجا", en: "File is over 20 MB" }, 413);
+    if (type && type !== "application/pdf" && !/\.pdf$/i.test(name)) return j({ error: "الملف مش PDF", en: "That is not a PDF" }, 400);
+    const category = String(form.get("category") || "").trim();
+    if (!category) return j({ error: "اختار القسم", en: "Choose a section" }, 400);
+    const titleEn = String(form.get("titleEn") || "").trim() || name.replace(/\.pdf$/i, "");
+    const titleAr = String(form.get("titleAr") || "").trim();
+    const id = randomId(10);
+    const buf = await file.arrayBuffer();
+    const existing = await listPdfs(env);
+    const maxOrder = existing.length ? Math.max.apply(null, existing.map(function (x) { return x.order || 0; })) : 0;
+    const meta = { id: id, category: category, titleEn: titleEn, titleAr: titleAr, filename: name, size: buf.byteLength, createdAt: new Date().toISOString(), order: maxOrder + 1 };
+    await env.CONTENT.put("pdfbin:" + id, buf);
+    await putPdfMeta(env, meta);
+    const headers = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" };
+    if (pass0) headers["Set-Cookie"] = await panelCookieHeader(env);
+    return new Response(JSON.stringify({ ok: true, file: meta }), { status: 200, headers: headers });
+  }
+
   let body = {};
   if (request.method === "POST") {
     try { body = await request.json(); } catch (e) { body = {}; }
@@ -836,14 +999,59 @@ export async function handleBookingApi(request, env, path) {
     const pass = String(body.pass || "");
     const passOk = pass ? await checkPanelPass(env, pass) : false;
     const sessionAdmin = Boolean(user && user.role === "admin");
-    if (!passOk && !sessionAdmin) return j({ error: "كلمة السر غلط", en: "Wrong password" }, 401);
+    const cookieOk = passOk || sessionAdmin ? true : await panelCookieOk(request, env);
+    if (!passOk && !sessionAdmin && !cookieOk) return j({ error: "كلمة السر غلط", en: "Wrong password" }, 401);
 
     if (path === "/api/admin/data") {
-      return j({
+      const out = {
         ok: true, settings: settings,
         slots: await listSlots(env, {}),
         students: await listUsers(env),
-      });
+        pdfs: await listPdfs(env),
+      };
+      const headers = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" };
+      if (passOk) headers["Set-Cookie"] = await panelCookieHeader(env);
+      return new Response(JSON.stringify(out), { status: 200, headers: headers });
+    }
+
+    if (path === "/api/admin/pdfs") {
+      return j({ ok: true, files: await listPdfs(env) });
+    }
+
+    if (path === "/api/admin/pdf") {
+      const action = String(body.action || "");
+      const id = String(body.id || "");
+      const raw = id ? await env.CONTENT.get("pdf:" + id) : null;
+      if (!raw) return j({ error: "مش موجود", en: "Not found" }, 404);
+      const meta = JSON.parse(raw);
+      if (action === "delete") {
+        await env.CONTENT.delete("pdf:" + id);
+        await env.CONTENT.delete("pdfbin:" + id);
+        return j({ ok: true });
+      }
+      if (action === "update") {
+        if (typeof body.titleEn === "string") meta.titleEn = body.titleEn.trim();
+        if (typeof body.titleAr === "string") meta.titleAr = body.titleAr.trim();
+        if (typeof body.category === "string" && body.category) meta.category = body.category;
+        await putPdfMeta(env, meta);
+        return j({ ok: true, file: meta });
+      }
+      if (action === "move") {
+        const all = await listPdfs(env);
+        const same = all.filter(function (x) { return x.category === meta.category; });
+        const idx = same.findIndex(function (x) { return x.id === id; });
+        const to = body.dir === "up" ? idx - 1 : idx + 1;
+        if (idx >= 0 && to >= 0 && to < same.length) {
+          const a = same[idx], b = same[to];
+          const ao = a.order || 0, bo = b.order || 0;
+          a.order = bo; b.order = ao;
+          if (a.order === b.order) a.order = bo - 0.5;
+          await putPdfMeta(env, a);
+          await putPdfMeta(env, b);
+        }
+        return j({ ok: true });
+      }
+      return j({ error: "unknown action" }, 400);
     }
 
     if (path === "/api/admin/settings") {

@@ -130,6 +130,22 @@ const CATEGORIES = [
   { slug: "family", en: "Family & Manners", ar: "الأسرة والآداب", series: [], kw: ["family", "أسرة", "children", "أطفال", "marriage", "زواج"] },
 ];
 
+async function listPdfMeta(env) {
+  const out = [];
+  let cursor = null;
+  do {
+    const res = await env.CONTENT.list({ prefix: "pdf:", cursor: cursor });
+    for (const k of res.keys) {
+      const raw = await env.CONTENT.get(k.name);
+      if (!raw) continue;
+      try { const m = JSON.parse(raw); if (m && m.id) out.push(m); } catch (e) {}
+    }
+    cursor = res.list_complete ? null : res.cursor;
+  } while (cursor);
+  out.sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+  return out;
+}
+
 async function allCategories(env) {
   const st = await bookingSettings(env);
   const extra = Array.isArray(st.categories) ? st.categories : [];
@@ -384,19 +400,25 @@ function libraryPage() {
   const body = `<div class="page" id="lib"><p class="meta">${T("Loading…", "جارٍ التحميل…")}</p></div>
 <script>
 var slug=decodeURIComponent(location.pathname.split('/').pop());
-var CAT=null,ITEMS=[];
+var CAT=null,ITEMS=[],PDFS=[];
 function renderCat(){
   var box=document.getElementById('lib');
   var isAr=document.documentElement.lang==='ar';
   if(!CAT){box.innerHTML='<div class="empty">'+window.__t('Nothing here yet.','مفيش محتوى هنا لسه.')+'</div>';return;}
   document.title=(isAr?CAT.ar:CAT.en)+' | Mohamed Refaei';
-  var items=ITEMS||[];
-  if(!items.length){
+  var items=ITEMS||[], pdfs=PDFS||[];
+  if(!items.length && !pdfs.length){
     box.innerHTML='<h1>'+(isAr?CAT.ar:CAT.en)+'</h1><p class="lead">'+window.__t('Coming soon','قريبًا')+'</p>'
       +'<div class="empty">'+window.__t('Material for this section is being prepared and will be added here soon.','بنحضّر محتوى القسم ده وهيتم إضافته هنا قريبًا.')+'</div>';
     return;
   }
-  var html='<h1>'+(isAr?CAT.ar:CAT.en)+'</h1><p class="lead">'+items.length+' '+(items.length===1?window.__t('item','عنصر'):window.__t('items','عناصر'))+'</p><div class="card-grid">';
+  var total=items.length+pdfs.length;
+  var html='<h1>'+(isAr?CAT.ar:CAT.en)+'</h1><p class="lead">'+total+' '+(total===1?window.__t('item','عنصر'):window.__t('items','عناصر'))+'</p><div class="card-grid">';
+  html+=pdfs.map(function(f){
+    var title=(isAr&&f.titleAr)?f.titleAr:(f.titleEn||f.filename||'PDF');
+    return '<article class="card"><div class="meta">PDF · '+Math.round((f.size||0)/1024)+' KB</div><h3><a href="/pdf/'+f.id+'" target="_blank" rel="noopener">'+title+'</a></h3>'
+      +'<a class="more" href="/pdf/'+f.id+'" target="_blank" rel="noopener">'+window.__t('Open PDF →','افتح الملف ←')+'</a></article>';
+  }).join('');
   html+=items.map(function(it){
     var href=it.kind==='article'?('/articles/'+it.slug):('https://www.youtube.com/watch?v='+it.youtube);
     var meta=(it.date||'')+(it.series?' · '+it.series:'');
@@ -407,7 +429,7 @@ function renderCat(){
   box.innerHTML=html;
 }
 window.__afterLang=function(){renderCat();};
-fetch('/api/library?slug='+encodeURIComponent(slug)).then(function(r){return r.json()}).then(function(d){CAT=d.category||null;ITEMS=d.items||[];renderCat();})
+fetch('/api/library?slug='+encodeURIComponent(slug)).then(function(r){return r.json()}).then(function(d){CAT=d.category||null;ITEMS=d.items||[];PDFS=d.pdfs||[];renderCat();})
 .catch(function(){document.getElementById('lib').innerHTML='<div class="empty">'+window.__t('Could not load.','تعذر التحميل.')+'</div>';});
 </script>`;
   return page({ title: "Library", body });
@@ -566,17 +588,20 @@ async function handleApi(request, env, path) {
   if (path === "/api/library" && request.method === "GET") {
     const items = await allLibraryItems(env);
     const cats = await allCategories(env);
+    const pdfs = await listPdfMeta(env);
     const wantSlug = url.searchParams.get("slug");
     if (wantSlug) {
       const cat = cats.filter(function (c) { return c.slug === wantSlug; })[0];
-      if (!cat) return json({ category: null, items: [] }, 404);
+      if (!cat) return json({ category: null, items: [], pdfs: [] }, 404);
       const list = items.filter(function (it) { return categorySlugsFor(it, cats).indexOf(cat.slug) >= 0; });
-      return json({ category: { slug: cat.slug, en: cat.en, ar: cat.ar, count: list.length }, items: list });
+      const plist = pdfs.filter(function (p) { return p.category === cat.slug; });
+      return json({ category: { slug: cat.slug, en: cat.en, ar: cat.ar, count: list.length + plist.length }, items: list, pdfs: plist });
     }
     const out = [];
     cats.forEach(function (c) {
       const list = items.filter(function (it) { return categorySlugsFor(it, cats).indexOf(c.slug) >= 0; });
-      out.push({ slug: c.slug, en: c.en, ar: c.ar, count: list.length });
+      const pc = pdfs.filter(function (p) { return p.category === c.slug; }).length;
+      out.push({ slug: c.slug, en: c.en, ar: c.ar, count: list.length + pc });
     });
     return json({ categories: out });
   }
@@ -893,6 +918,23 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const p = url.pathname.replace(/\/+$/, "") || "/";
+
+    if (p.indexOf("/pdf/") === 0) {
+      const id = decodeURIComponent(p.slice("/pdf/".length)).replace(/[^A-Za-z0-9]/g, "");
+      if (!id) return new Response("Not found", { status: 404 });
+      const metaRaw = await env.CONTENT.get("pdf:" + id);
+      const bin = metaRaw ? await env.CONTENT.get("pdfbin:" + id, { type: "arrayBuffer" }) : null;
+      if (!bin) return new Response("Not found", { status: 404 });
+      const meta = JSON.parse(metaRaw);
+      const fname = (meta.titleEn || meta.filename || "document").replace(/[^\w\- ]+/g, "").slice(0, 60) || "document";
+      return new Response(bin, {
+        headers: {
+          "Content-Type": "application/pdf",
+          "Content-Disposition": 'inline; filename="' + fname + '.pdf"',
+          "Cache-Control": "public, max-age=3600",
+        },
+      });
+    }
 
     if (p.indexOf("/api/") === 0) {
       if (/^\/api\/(auth\/|me$|slots$|book$|cancel$|pay\/|paypal\/|admin\/)/.test(p)) {
