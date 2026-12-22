@@ -484,7 +484,8 @@ function renderPkgs(){
   }
   document.getElementById("packages").hidden=false;
 }
-fetch("/api/packages").then(function(r){return r.json()}).then(function(d){
+var CCQ=/[?&]country=([A-Za-z]{2})/.exec(location.search);
+fetch("/api/packages"+(CCQ?"?country="+CCQ[1]:"")).then(function(r){return r.json()}).then(function(d){
   PKGS=(d&&d.items)||[];PRICE=(d&&d.price)||null;renderPkgs();
 }).catch(function(){});
 })();
