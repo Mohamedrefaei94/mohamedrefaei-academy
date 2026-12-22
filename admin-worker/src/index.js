@@ -304,7 +304,7 @@ function listPage() {
   const body = `<div class="page">
 <h1>${T("Articles & fatwas", "المقالات والفتاوى")}</h1>
 <p class="lead">${T("Articles, fatwas and written lessons.", "مقالات وفتاوى ودروس مكتوبة.")}</p>
-<input id="q" class="search" type="search" placeholder="${T("Search articles…", "ابحث في المقالات…")}" aria-label="بحث">
+<input id="q" class="search" type="search" placeholder="Search articles…" data-ph-en="Search articles…" data-ph-ar="ابحث في المقالات…" aria-label="بحث">
 <div id="list" class="card-grid"><p class="meta">جارٍ التحميل…</p></div>
 </div>
 <script>
@@ -353,7 +353,7 @@ function videosPage() {
   const body = `<div class="page">
 <h1>${T("Video academy", "الأكاديمية بالفيديوهات")}</h1>
 <p class="lead">${T("Recorded lessons arranged in series.", "دروس مصورة مرتبة في سلاسل.")}</p>
-<input id="q" class="search" type="search" placeholder="${T("Search videos…", "ابحث في الفيديوهات…")}" aria-label="بحث">
+<input id="q" class="search" type="search" placeholder="Search videos…" data-ph-en="Search videos…" data-ph-ar="ابحث في الفيديوهات…" aria-label="بحث">
 <div class="chips" id="chips"></div>
 <div id="list"><p class="meta">جارٍ التحميل…</p></div>
 </div>
@@ -474,7 +474,7 @@ function adminPage() {
 <div class="note">${T("Publishing appears on the site in under a minute.", "النشر بيظهر على الموقع في أقل من دقيقة.")}</div>
 <p class="note"><a href="/manage">${T("Times, settings and students →", "المواعيد والإعدادات والطلاب ←")}</a></p>
 <label for="pass">${T("Panel password", "كلمة السر")}</label>
-<input id="pass" type="password" autocomplete="current-password" placeholder="${T("Panel password", "كلمة سر اللوحة")}">
+<input id="pass" type="password" autocomplete="current-password" placeholder="Panel password" data-ph-en="Panel password" data-ph-ar="كلمة سر اللوحة">
 <label for="kind">${T("Type", "النوع")}</label>
 <select id="kind">
 <option value="fatwa">${T("Fatwa", "فتوى")}</option>
@@ -483,19 +483,19 @@ function adminPage() {
 <option value="video">${T("Video", "فيديو")}</option>
 </select>
 <label for="title">${T("Title", "العنوان")}</label>
-<input id="title" type="text" placeholder="${T("Article or video title", "عنوان المقالة أو الفيديو")}">
+<input id="title" type="text" placeholder="Article or video title" data-ph-en="Article or video title" data-ph-ar="عنوان المقالة أو الفيديو">
 <div id="videoFields" style="display:none">
 <label for="youtube">${T("YouTube link", "لينك يوتيوب")}</label>
 <input id="youtube" type="text" placeholder="https://www.youtube.com/watch?v=...">
 <label for="series">${T("Series", "السلسلة")}</label>
-<input id="series" type="text" list="seriesList" placeholder="${T("e.g. How to read the Quran", "مثال: كيف أقرأ القرآن")}">
+<input id="series" type="text" list="seriesList" placeholder="e.g. How to read the Quran" data-ph-en="e.g. How to read the Quran" data-ph-ar="مثال: كيف أقرأ القرآن">
 <datalist id="seriesList"></datalist>
 <label for="desc">${T("Short description", "وصف قصير")}</label>
-<input id="desc" type="text" placeholder="${T("One line about the video", "سطر واحد يوصف الفيديو")}">
+<input id="desc" type="text" placeholder="One line about the video" data-ph-en="One line about the video" data-ph-ar="سطر واحد يوصف الفيديو">
 </div>
 <div id="articleFields">
 <label for="text">${T("Text", "النص")}</label>
-<textarea id="text" placeholder="${T("Write the article here. Blank line between paragraphs.", "اكتب المقالة هنا. سطر فاضي بين الفقرات.")}"></textarea>
+<textarea id="text" placeholder="Write the article here. Blank line between paragraphs." data-ph-en="Write the article here. Blank line between paragraphs." data-ph-ar="اكتب المقالة هنا. سطر فاضي بين الفقرات."></textarea>
 <label for="image">${T("Image link (optional)", "رابط صورة (اختياري)")}</label>
 <input id="image" type="url" placeholder="https://...">
 </div>
