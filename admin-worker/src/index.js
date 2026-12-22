@@ -946,11 +946,37 @@ async function handleApi(request, env, path) {
     try { b = await request.json(); } catch (e) { b = {}; }
     const em = String(b.email || "").trim().toLowerCase();
     if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(em)) return json({ ok: false, error: "invalid_email" }, 400);
-    const subs = await readList(env, "subscribers");
-    if (!subs.some(function (x) { return x.email === em; })) {
-      subs.push({ email: em, lang: String(b.lang || "en").slice(0, 2), source: String(b.source || "site").slice(0, 32), date: new Date().toISOString() });
-      await env.CONTENT.put("subscribers", JSON.stringify(subs));
+    const src = String(b.source || "site").slice(0, 32);
+    const lg = String(b.lang || "en").slice(0, 2);
+    const day = new Date().toISOString().slice(0, 10);
+    let brevoOk = false, brevoStatus = 0, brevoErr = "";
+    const key = env.BREVO_API_KEY;
+    if (key) {
+      try {
+        const r = await fetch("https://api.brevo.com/v3/contacts", {
+          method: "POST",
+          headers: { "api-key": key, "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({
+            email: em,
+            attributes: { SOURCE: src, SUBSCRIBED_AT: day },
+            listIds: [Number(env.BREVO_LIST_ID || 3)],
+            updateEnabled: true,
+          }),
+        });
+        const txt = await r.text();
+        brevoStatus = r.status;
+        brevoOk = r.ok || /duplicate_parameter|already exist/i.test(txt);
+        if (!brevoOk) brevoErr = txt.slice(0, 160);
+      } catch (e) { brevoErr = String(e).slice(0, 120); }
     }
+    try {
+      const subs = await readList(env, "subscribers");
+      if (!subs.some(function (x) { return x.email === em; })) {
+        subs.push({ email: em, lang: lg, source: src, date: new Date().toISOString(), brevo: key ? (brevoOk ? "ok" : "fail") : "not_configured" });
+        await env.CONTENT.put("subscribers", JSON.stringify(subs));
+      }
+    } catch (e) {}
+    if (key && !brevoOk) return json({ ok: false, error: "brevo_failed", status: brevoStatus }, 502);
     return json({ ok: true });
   }
 
