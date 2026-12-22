@@ -581,24 +581,20 @@ html[dir=rtl] .nl-close{right:auto;left:8px}
 </div>
 <script>
 (function(){
-var KEY="mrf_nl_v1",overlay=document.getElementById("nlOverlay");
+var overlay=document.getElementById("nlOverlay");
 if(!overlay)return;
 var form=document.getElementById("nlForm"),msg=document.getElementById("nlMsg"),email=document.getElementById("nlEmail"),btn=form.querySelector("button");
-var seen=null;try{seen=localStorage.getItem(KEY);}catch(e){}
 function lang(){return document.documentElement.lang==="ar"?"ar":"en";}
-function remember(){try{localStorage.setItem(KEY,"1");}catch(e){}}
 function open(){overlay.hidden=false;try{email.focus();}catch(e){}}
-function close(){overlay.hidden=true;remember();}
+function close(){overlay.hidden=true;}
 document.getElementById("nlClose").addEventListener("click",close);
 overlay.addEventListener("click",function(e){if(e.target===overlay)close();});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!overlay.hidden)close();});
 var link=document.getElementById("nlOpen");
 if(link)link.addEventListener("click",function(e){e.preventDefault();open();});
-if(!seen){
-  setTimeout(open,30000);
-  var half=function(){var h=document.documentElement;var p=(h.scrollTop+window.innerHeight)/h.scrollHeight;if(p>=0.5)open();};
-  window.addEventListener("scroll",half,{passive:true});
-}
+setTimeout(open,30000);
+var half=function(){var h=document.documentElement;var p=(h.scrollTop+window.innerHeight)/h.scrollHeight;if(p>=0.5)open();};
+window.addEventListener("scroll",half,{passive:true});
 form.addEventListener("submit",function(e){
   e.preventDefault();
   var v=(email.value||"").trim();
@@ -610,7 +606,7 @@ form.addEventListener("submit",function(e){
     if(!d||!d.ok)throw new Error("bad");
     msg.hidden=false;msg.className="nl-msg";
     msg.textContent=lang()==="ar"?"تم الاشتراك. جزاك الله خيرًا.":"You are subscribed. Thank you.";
-    remember();setTimeout(function(){overlay.hidden=true;},2200);
+    setTimeout(function(){overlay.hidden=true;},2200);
   })
   .catch(function(){msg.hidden=false;msg.className="nl-msg err";msg.textContent=lang()==="ar"?"حصلت مشكلة، جرّب تاني.":"Something went wrong. Please try again.";btn.disabled=false;});
 });
