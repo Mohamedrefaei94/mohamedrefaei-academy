@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /manage
+Disallow: /admin
+Disallow: /api/
+Disallow: /account
+Disallow: /login
+Disallow: /signup
+Disallow: /booking/
+
+Sitemap: https://mohamedrefaei.com/sitemap.xml
