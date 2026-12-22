@@ -976,7 +976,7 @@ async function handleApi(request, env, path) {
         await env.CONTENT.put("subscribers", JSON.stringify(subs));
       }
     } catch (e) {}
-    if (key && !brevoOk) return json({ ok: false, error: "brevo_failed", status: brevoStatus }, 502);
+    // KV is the primary store: a Brevo failure must never lose a subscriber
     return json({ ok: true });
   }
 
