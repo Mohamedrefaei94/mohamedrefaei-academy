@@ -1250,3 +1250,5 @@ export default {
     });
   },
 };
+
+// deploy trigger: ensure Brevo secret is bound to the latest worker version
