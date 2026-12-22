@@ -931,7 +931,7 @@ export default {
         headers: {
           "Content-Type": "application/pdf",
           "Content-Disposition": 'inline; filename="' + fname + '.pdf"',
-          "Cache-Control": "public, max-age=3600",
+          "Cache-Control": "no-store",
         },
       });
     }

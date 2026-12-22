@@ -681,7 +681,17 @@ function renderPdfs(list){
   });});
 }
 window.renderPdfs=renderPdfs;
-function refreshPdfs(){return api('/api/admin/pdfs',{}).then(function(d){if(d.ok)renderPdfs(d.files||[]);});}
+var PDFLAST='';
+function refreshPdfs(tries){
+  tries=tries||0;
+  return api('/api/admin/pdfs',{}).then(function(d){
+    if(!d.ok)return;
+    var files=d.files||[];
+    renderPdfs(files);
+    var missing=PDFLAST&&!files.some(function(f){return f.id===PDFLAST;});
+    if(missing&&tries<4){return new Promise(function(r){setTimeout(r,2500);}).then(function(){return refreshPdfs(tries+1);});}
+  });
+}
 var PDFQ=[];
 function queueFiles(){
   var inp=$('pdfFiles');var files=inp&&inp.files?Array.prototype.slice.call(inp.files):[];
@@ -712,6 +722,7 @@ function uploadAll(){
     pdfMsg(window.__t('Uploading ','جارٍ الرفع ')+(i+1)+' / '+PDFQ.length+' …',true);
     fetch('/api/admin/pdf-upload',{method:'POST',body:fd}).then(function(r){return r.json()}).then(function(d){
       if(!d.ok){pdfMsg(window.__t('Error: ','خطأ: ')+(d.en||d.error||''),false);btn.disabled=false;return;}
+      PDFLAST=d.file&&d.file.id?d.file.id:PDFLAST;
       i++;next();
     }).catch(function(){pdfMsg(window.__t('Connection problem.','مشكلة في الاتصال.'),false);btn.disabled=false;});
   }
@@ -719,7 +730,7 @@ function uploadAll(){
 }
 if($('pdfFiles')){$('pdfFiles').addEventListener('change',queueFiles);$('pdfUpload').addEventListener('click',uploadAll);}
 loadLibCats();
-fetch('/api/admin/data',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({})}).then(function(r){return r.json()}).then(function(d){if(d&&d.ok){window.__arTitles=d.settings.arabicTitles||{};render(d);loadArTitles();}}).catch(function(){});
+fetch('/api/admin/data',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({})}).then(function(r){return r.json()}).then(function(d){if(d&&d.ok){window.__arTitles=d.settings.arabicTitles||{};render(d);loadArTitles();if(window.renderPdfs)window.renderPdfs(d.pdfs||[]);}}).catch(function(){});
 $('open').addEventListener('click',function(){
   var times=$('times').value.split(/[\\n,]+/).map(function(t){return t.trim();}).filter(Boolean);
   if(!$('date').value||!times.length){show(window.__t('Enter a date and times','اكتب التاريخ والمواعيد'),false);return;}
