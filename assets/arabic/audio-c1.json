@@ -1,0 +1,3336 @@
+{
+  "schema": "arabic-audio-list/2",
+  "generated": "2026-12-24",
+  "level": "C1",
+  "count": 416,
+  "files": [
+    {
+      "file": "c1-01-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "تَدْخِين",
+      "en": "smoking"
+    },
+    {
+      "file": "c1-01-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "سِيجَارَة",
+      "en": "a cigarette"
+    },
+    {
+      "file": "c1-01-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "نِيكُوتِين",
+      "en": "nicotine"
+    },
+    {
+      "file": "c1-01-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "سَرَطَان",
+      "en": "cancer"
+    },
+    {
+      "file": "c1-01-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "رِئَة",
+      "en": "a lung"
+    },
+    {
+      "file": "c1-01-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "تَنَفُّس",
+      "en": "breathing"
+    },
+    {
+      "file": "c1-01-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "إِدْمَان",
+      "en": "addiction"
+    },
+    {
+      "file": "c1-01-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "ضَرَر",
+      "en": "harm"
+    },
+    {
+      "file": "c1-01-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "مَنْفَعَة",
+      "en": "benefit"
+    },
+    {
+      "file": "c1-01-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "نَصِيحَة",
+      "en": "advice"
+    },
+    {
+      "file": "c1-01-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "إِقْلَاع",
+      "en": "quitting"
+    },
+    {
+      "file": "c1-01-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "صِحَّة",
+      "en": "health"
+    },
+    {
+      "file": "c1-01-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "هَوَاء",
+      "en": "air"
+    },
+    {
+      "file": "c1-01-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "نَقِيّ",
+      "en": "pure"
+    },
+    {
+      "file": "c1-01-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "تَكْلِفَة",
+      "en": "cost"
+    },
+    {
+      "file": "c1-01-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "تَوْعِيَة",
+      "en": "awareness"
+    },
+    {
+      "file": "c1-01-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "حَمْلَة",
+      "en": "a campaign"
+    },
+    {
+      "file": "c1-01-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "مَادَّة",
+      "en": "a substance"
+    },
+    {
+      "file": "c1-01-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "سُمّ",
+      "en": "poison"
+    },
+    {
+      "file": "c1-01-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "شَابّ",
+      "en": "a young man"
+    },
+    {
+      "file": "c1-01-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "مُجْتَمَع",
+      "en": "society"
+    },
+    {
+      "file": "c1-01-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "word",
+      "ar": "وِقَايَة",
+      "en": "prevention"
+    },
+    {
+      "file": "c1-01-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "sentence",
+      "ar": "المُؤْمِنُ سَبَّاقٌ إِلَى الخَيْرَاتِ.",
+      "en": "The believer races to good deeds."
+    },
+    {
+      "file": "c1-01-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "sentence",
+      "ar": "التَّدْخِينُ قَاتِلٌ لِلرِّئَتَيْنِ.",
+      "en": "Smoking is a killer of the lungs."
+    },
+    {
+      "file": "c1-01-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "sentence",
+      "ar": "اللهُ عَلِيمٌ بِمَا نَفْعَلُ.",
+      "en": "Allah is knowing of what we do."
+    },
+    {
+      "file": "c1-01-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-01",
+      "kind": "sentence",
+      "ar": "الصَّبُورُ يَبْلُغُ مَا يُرِيدُ.",
+      "en": "The patient one reaches what he wants."
+    },
+    {
+      "file": "c1-02-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "تَرْوِيح",
+      "en": "recreation"
+    },
+    {
+      "file": "c1-02-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "رَاحَة",
+      "en": "rest"
+    },
+    {
+      "file": "c1-02-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "فَرَاغ",
+      "en": "free time"
+    },
+    {
+      "file": "c1-02-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "هِوَايَة",
+      "en": "a hobby"
+    },
+    {
+      "file": "c1-02-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "نُزْهَة",
+      "en": "an outing"
+    },
+    {
+      "file": "c1-02-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "رِحْلَة",
+      "en": "a trip"
+    },
+    {
+      "file": "c1-02-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "حَدِيقَة",
+      "en": "a garden"
+    },
+    {
+      "file": "c1-02-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "مَلْعَب",
+      "en": "a playground"
+    },
+    {
+      "file": "c1-02-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "سَفَر",
+      "en": "travel"
+    },
+    {
+      "file": "c1-02-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "مُخَيَّم",
+      "en": "a camp"
+    },
+    {
+      "file": "c1-02-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "شَاطِئ",
+      "en": "a shore"
+    },
+    {
+      "file": "c1-02-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "جَبَل",
+      "en": "a mountain"
+    },
+    {
+      "file": "c1-02-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "رِيَاضَة",
+      "en": "sport"
+    },
+    {
+      "file": "c1-02-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "قِرَاءَة",
+      "en": "reading"
+    },
+    {
+      "file": "c1-02-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "جَلْسَة",
+      "en": "a sitting"
+    },
+    {
+      "file": "c1-02-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "اِسْتِرَاحَة",
+      "en": "a rest"
+    },
+    {
+      "file": "c1-02-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "نَشَاط",
+      "en": "activity"
+    },
+    {
+      "file": "c1-02-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "وَقْت",
+      "en": "time"
+    },
+    {
+      "file": "c1-02-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "بَرْنَامَج",
+      "en": "a programme"
+    },
+    {
+      "file": "c1-02-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "مَوْعِد",
+      "en": "an appointment"
+    },
+    {
+      "file": "c1-02-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "مَوْقِف",
+      "en": "a stand, a situation"
+    },
+    {
+      "file": "c1-02-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "word",
+      "ar": "مَدْرَج",
+      "en": "a track"
+    },
+    {
+      "file": "c1-02-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "sentence",
+      "ar": "المَسْجِدُ مَكَانُ الصَّلَاةِ.",
+      "en": "The mosque is the place of prayer."
+    },
+    {
+      "file": "c1-02-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "sentence",
+      "ar": "المَلْعَبُ مَكَانُ اللَّعِبِ.",
+      "en": "The playground is the place of play."
+    },
+    {
+      "file": "c1-02-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "sentence",
+      "ar": "المَوْعِدُ زَمَانُ اللِّقَاءِ.",
+      "en": "The appointment is the time of meeting."
+    },
+    {
+      "file": "c1-02-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-02",
+      "kind": "sentence",
+      "ar": "الشَّاطِئُ مَكَانُ الرَّاحَةِ فِي الصَّيْفِ.",
+      "en": "The shore is the place of rest in summer."
+    },
+    {
+      "file": "c1-03-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "اِخْتِيَار",
+      "en": "choosing"
+    },
+    {
+      "file": "c1-03-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "زَوْجَة",
+      "en": "a wife"
+    },
+    {
+      "file": "c1-03-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "زَوْج",
+      "en": "a husband"
+    },
+    {
+      "file": "c1-03-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "خِطْبَة",
+      "en": "engagement"
+    },
+    {
+      "file": "c1-03-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "مَهْر",
+      "en": "dowry"
+    },
+    {
+      "file": "c1-03-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "وَلِيمَة",
+      "en": "wedding feast"
+    },
+    {
+      "file": "c1-03-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "أَهْل",
+      "en": "family"
+    },
+    {
+      "file": "c1-03-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "نَسَب",
+      "en": "lineage"
+    },
+    {
+      "file": "c1-03-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "خُلُق",
+      "en": "character"
+    },
+    {
+      "file": "c1-03-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "دِين",
+      "en": "religion"
+    },
+    {
+      "file": "c1-03-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "تَقْوَى",
+      "en": "piety"
+    },
+    {
+      "file": "c1-03-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "جَمَال",
+      "en": "beauty"
+    },
+    {
+      "file": "c1-03-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "مَال",
+      "en": "wealth"
+    },
+    {
+      "file": "c1-03-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "عَقْل",
+      "en": "mind"
+    },
+    {
+      "file": "c1-03-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "تَعَاوُن",
+      "en": "cooperation"
+    },
+    {
+      "file": "c1-03-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "مَوَدَّة",
+      "en": "affection"
+    },
+    {
+      "file": "c1-03-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "رَحْمَة",
+      "en": "mercy"
+    },
+    {
+      "file": "c1-03-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "أَمَانَة",
+      "en": "trust"
+    },
+    {
+      "file": "c1-03-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "اِسْتِشَارَة",
+      "en": "consultation"
+    },
+    {
+      "file": "c1-03-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "قَرَار",
+      "en": "a decision"
+    },
+    {
+      "file": "c1-03-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "مُسْتَقْبَل",
+      "en": "the future"
+    },
+    {
+      "file": "c1-03-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "word",
+      "ar": "حَيَاة",
+      "en": "life"
+    },
+    {
+      "file": "c1-03-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "sentence",
+      "ar": "عَجِبْتُ مِنْ حُسْنِ خُلُقِهَا.",
+      "en": "I marvelled at the beauty of her character."
+    },
+    {
+      "file": "c1-03-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "sentence",
+      "ar": "أُحِبُّ اخْتِيَارَكَ الزَّوْجَةَ الصَّالِحَةَ.",
+      "en": "I admire your choosing a righteous wife."
+    },
+    {
+      "file": "c1-03-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "sentence",
+      "ar": "اِسْتِشَارَةُ الرَّجُلِ أَهْلَهُ فِي الزَّوَاجِ سُنَّةٌ.",
+      "en": "A man's consulting his family about marriage is a good practice."
+    },
+    {
+      "file": "c1-03-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-03",
+      "kind": "sentence",
+      "ar": "مِنْ تَعَاوُنِ الزَّوْجَيْنِ تَقُومُ الأُسْرَةُ.",
+      "en": "From the cooperation of the spouses the family stands."
+    },
+    {
+      "file": "c1-04-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "مَدِينَة",
+      "en": "a city"
+    },
+    {
+      "file": "c1-04-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "مُدُن",
+      "en": "cities"
+    },
+    {
+      "file": "c1-04-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "مُقَدَّس",
+      "en": "sacred"
+    },
+    {
+      "file": "c1-04-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "مَكَّة",
+      "en": "Makkah"
+    },
+    {
+      "file": "c1-04-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "مَدِينَة",
+      "en": "Madinah"
+    },
+    {
+      "file": "c1-04-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "قُدْس",
+      "en": "Jerusalem"
+    },
+    {
+      "file": "c1-04-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "مَسْجِد",
+      "en": "a mosque"
+    },
+    {
+      "file": "c1-04-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "حَرَم",
+      "en": "a sanctuary"
+    },
+    {
+      "file": "c1-04-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "كَعْبَة",
+      "en": "the Kaaba"
+    },
+    {
+      "file": "c1-04-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "زِيَارَة",
+      "en": "a visit"
+    },
+    {
+      "file": "c1-04-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "حَاجّ",
+      "en": "a pilgrim"
+    },
+    {
+      "file": "c1-04-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "مُعْتَمِر",
+      "en": "one performing umrah"
+    },
+    {
+      "file": "c1-04-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "طَوَاف",
+      "en": "circumambulation"
+    },
+    {
+      "file": "c1-04-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "صَلَاة",
+      "en": "prayer"
+    },
+    {
+      "file": "c1-04-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "تَارِيخ",
+      "en": "history"
+    },
+    {
+      "file": "c1-04-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "حَضَارَة",
+      "en": "civilisation"
+    },
+    {
+      "file": "c1-04-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "آثَار",
+      "en": "monuments"
+    },
+    {
+      "file": "c1-04-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "سُوق",
+      "en": "a market"
+    },
+    {
+      "file": "c1-04-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "بَاب",
+      "en": "a gate"
+    },
+    {
+      "file": "c1-04-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "جَامِعَة",
+      "en": "a university"
+    },
+    {
+      "file": "c1-04-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "عُمْرَة",
+      "en": "umrah"
+    },
+    {
+      "file": "c1-04-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "word",
+      "ar": "مُؤْمِن",
+      "en": "a believer"
+    },
+    {
+      "file": "c1-04-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "sentence",
+      "ar": "حَضَرَتْ فَاطِمَةُ إِلَى المَدِينَةِ.",
+      "en": "Fatima came to the city."
+    },
+    {
+      "file": "c1-04-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "sentence",
+      "ar": "زُرْتُ مَكَّةَ فَطَابَتْ لِي زِيَارَتُهَا.",
+      "en": "I visited Makkah and its visit was pleasant for me."
+    },
+    {
+      "file": "c1-04-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "sentence",
+      "ar": "حَضَرَ الطُّلَّابُ وَحَضَرَتِ الطَّالِبَاتُ.",
+      "en": "The male students attended and the female students attended."
+    },
+    {
+      "file": "c1-04-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-04",
+      "kind": "sentence",
+      "ar": "نَزَلَتِ الرَّحْمَةُ عَلَى المُؤْمِنِينَ.",
+      "en": "Mercy descended on the believers."
+    },
+    {
+      "file": "c1-05-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "مَدْرَسَة",
+      "en": "a school"
+    },
+    {
+      "file": "c1-05-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "مَعْهَد",
+      "en": "an institute"
+    },
+    {
+      "file": "c1-05-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "جَامِعَة",
+      "en": "a university"
+    },
+    {
+      "file": "c1-05-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "كُلِّيَّة",
+      "en": "a faculty"
+    },
+    {
+      "file": "c1-05-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "مَنْهَج",
+      "en": "a curriculum"
+    },
+    {
+      "file": "c1-05-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "دِرَاسَة",
+      "en": "study"
+    },
+    {
+      "file": "c1-05-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "شَهَادَة",
+      "en": "a certificate"
+    },
+    {
+      "file": "c1-05-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "طَالِب",
+      "en": "a student"
+    },
+    {
+      "file": "c1-05-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "أُسْتَاذ",
+      "en": "a professor"
+    },
+    {
+      "file": "c1-05-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "مُحَاضَرَة",
+      "en": "a lecture"
+    },
+    {
+      "file": "c1-05-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "مُخْتَبَر",
+      "en": "a laboratory"
+    },
+    {
+      "file": "c1-05-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "مَكْتَبَة",
+      "en": "a library"
+    },
+    {
+      "file": "c1-05-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "مِنْحَة",
+      "en": "a scholarship"
+    },
+    {
+      "file": "c1-05-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "قُبُول",
+      "en": "admission"
+    },
+    {
+      "file": "c1-05-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "تَسْجِيل",
+      "en": "registration"
+    },
+    {
+      "file": "c1-05-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "مَوْعِد",
+      "en": "an appointment"
+    },
+    {
+      "file": "c1-05-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "اِخْتِبَار",
+      "en": "a test"
+    },
+    {
+      "file": "c1-05-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "مَشْرُوع",
+      "en": "a project"
+    },
+    {
+      "file": "c1-05-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "هَيْئَة",
+      "en": "an authority"
+    },
+    {
+      "file": "c1-05-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "مُدِير",
+      "en": "a director"
+    },
+    {
+      "file": "c1-05-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "قَاعَة",
+      "en": "a hall"
+    },
+    {
+      "file": "c1-05-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "word",
+      "ar": "سَاحَة",
+      "en": "a courtyard"
+    },
+    {
+      "file": "c1-05-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "sentence",
+      "ar": "جَاءَ القَاضِي إِلَى المَدْرَسَةِ.",
+      "en": "The judge came to the school."
+    },
+    {
+      "file": "c1-05-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "sentence",
+      "ar": "رَأَيْتُ القَاضِيَ فِي المَعْهَدِ.",
+      "en": "I saw the judge in the institute."
+    },
+    {
+      "file": "c1-05-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "sentence",
+      "ar": "مَرَرْتُ بِالقَاضِي عِنْدَ المَكْتَبَةِ.",
+      "en": "I passed by the judge near the library."
+    },
+    {
+      "file": "c1-05-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-05",
+      "kind": "sentence",
+      "ar": "المُعْطِي خَيْرٌ مِنَ الآخِذِ.",
+      "en": "The giver is better than the taker."
+    },
+    {
+      "file": "c1-06-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "مِهْنَة",
+      "en": "a profession"
+    },
+    {
+      "file": "c1-06-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "اِخْتِيَار",
+      "en": "choosing"
+    },
+    {
+      "file": "c1-06-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "مَيْل",
+      "en": "an inclination"
+    },
+    {
+      "file": "c1-06-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "قُدْرَة",
+      "en": "ability"
+    },
+    {
+      "file": "c1-06-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "مَوْهِبَة",
+      "en": "talent"
+    },
+    {
+      "file": "c1-06-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "تَدْرِيب",
+      "en": "training"
+    },
+    {
+      "file": "c1-06-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "خِبْرَة",
+      "en": "experience"
+    },
+    {
+      "file": "c1-06-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "سُوقُ العَمَل",
+      "en": "the job market"
+    },
+    {
+      "file": "c1-06-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "رَاتِب",
+      "en": "a salary"
+    },
+    {
+      "file": "c1-06-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "مَسَار",
+      "en": "a path, a track"
+    },
+    {
+      "file": "c1-06-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "مُسْتَشْفَى",
+      "en": "a hospital"
+    },
+    {
+      "file": "c1-06-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "صَيْدَلِيَّة",
+      "en": "a pharmacy"
+    },
+    {
+      "file": "c1-06-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "مَهَنْدَس",
+      "en": "an engineer"
+    },
+    {
+      "file": "c1-06-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "صَحْرَاء",
+      "en": "a desert"
+    },
+    {
+      "file": "c1-06-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "دُعَاء",
+      "en": "a supplication"
+    },
+    {
+      "file": "c1-06-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "بِنَاء",
+      "en": "building"
+    },
+    {
+      "file": "c1-06-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "سَمَاء",
+      "en": "sky"
+    },
+    {
+      "file": "c1-06-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "عُلَمَاء",
+      "en": "scholars"
+    },
+    {
+      "file": "c1-06-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "أَصْدِقَاء",
+      "en": "friends"
+    },
+    {
+      "file": "c1-06-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "اِسْتِشَارَة",
+      "en": "consultation"
+    },
+    {
+      "file": "c1-06-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "مُسْتَقْبَل",
+      "en": "the future"
+    },
+    {
+      "file": "c1-06-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "word",
+      "ar": "طُمُوح",
+      "en": "ambition"
+    },
+    {
+      "file": "c1-06-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "sentence",
+      "ar": "جَاءَ الدُّعَاءُ مِنْ قَلْبٍ صَادِقٍ.",
+      "en": "The supplication came from a sincere heart."
+    },
+    {
+      "file": "c1-06-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "sentence",
+      "ar": "رَأَيْتُ السَّمَاءَ صَافِيَةً.",
+      "en": "I saw the sky clear."
+    },
+    {
+      "file": "c1-06-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "sentence",
+      "ar": "العُلَمَاءُ وَرَثَةُ الأَنْبِيَاءِ.",
+      "en": "Scholars are the heirs of the prophets."
+    },
+    {
+      "file": "c1-06-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-06",
+      "kind": "sentence",
+      "ar": "فِي السَّمَاءِ آيَاتٌ لِلْمُؤْمِنِينَ.",
+      "en": "In the sky there are signs for the believers."
+    },
+    {
+      "file": "c1-07-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "تَصْغِير",
+      "en": "making diminutive"
+    },
+    {
+      "file": "c1-07-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "قُرْآن",
+      "en": "the Quran"
+    },
+    {
+      "file": "c1-07-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "لُغَة",
+      "en": "a language"
+    },
+    {
+      "file": "c1-07-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "فَصَاحَة",
+      "en": "eloquence"
+    },
+    {
+      "file": "c1-07-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "بَلَاغَة",
+      "en": "rhetoric"
+    },
+    {
+      "file": "c1-07-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "إِعْجَاز",
+      "en": "inimitability"
+    },
+    {
+      "file": "c1-07-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "تَفْسِير",
+      "en": "exegesis"
+    },
+    {
+      "file": "c1-07-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "مُفَسِّر",
+      "en": "an exegete"
+    },
+    {
+      "file": "c1-07-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "كِتَاب",
+      "en": "a book"
+    },
+    {
+      "file": "c1-07-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "كُتَيِّب",
+      "en": "a little book"
+    },
+    {
+      "file": "c1-07-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "وَلَد",
+      "en": "a boy"
+    },
+    {
+      "file": "c1-07-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "وُلَيْد",
+      "en": "a little boy"
+    },
+    {
+      "file": "c1-07-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "بَحْر",
+      "en": "a sea"
+    },
+    {
+      "file": "c1-07-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "بُحَيْر",
+      "en": "a little sea"
+    },
+    {
+      "file": "c1-07-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "نَهْر",
+      "en": "a river"
+    },
+    {
+      "file": "c1-07-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "نُهَيْر",
+      "en": "a little river"
+    },
+    {
+      "file": "c1-07-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "شَجَرَة",
+      "en": "a tree"
+    },
+    {
+      "file": "c1-07-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "شُجَيْرَة",
+      "en": "a little tree"
+    },
+    {
+      "file": "c1-07-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "رَجُل",
+      "en": "a man"
+    },
+    {
+      "file": "c1-07-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "رُجَيْل",
+      "en": "a little man"
+    },
+    {
+      "file": "c1-07-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "قَلَم",
+      "en": "a pen"
+    },
+    {
+      "file": "c1-07-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "word",
+      "ar": "قُلَيْم",
+      "en": "a little pen"
+    },
+    {
+      "file": "c1-07-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "sentence",
+      "ar": "قَرَأْتُ كُتَيِّبًا عَنِ القُرْآنِ.",
+      "en": "I read a little book about the Quran."
+    },
+    {
+      "file": "c1-07-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "sentence",
+      "ar": "فِي الحَدِيقَةِ شُجَيْرَةٌ صَغِيرَةٌ.",
+      "en": "In the garden there is a small tree."
+    },
+    {
+      "file": "c1-07-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "sentence",
+      "ar": "رَأَيْتُ وُلَيْدًا يَلْعَبُ.",
+      "en": "I saw a little boy playing."
+    },
+    {
+      "file": "c1-07-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-07",
+      "kind": "sentence",
+      "ar": "أَعْطِنِي قُلَيْمًا.",
+      "en": "Give me a little pen."
+    },
+    {
+      "file": "c1-08-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "جَائِزَة",
+      "en": "a prize"
+    },
+    {
+      "file": "c1-08-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "عَالِم",
+      "en": "a scholar"
+    },
+    {
+      "file": "c1-08-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "عُلَمَاء",
+      "en": "scholars"
+    },
+    {
+      "file": "c1-08-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "مُؤَسَّسَة",
+      "en": "an institution"
+    },
+    {
+      "file": "c1-08-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "تَكْرِيم",
+      "en": "honouring"
+    },
+    {
+      "file": "c1-08-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "إِنْجَاز",
+      "en": "an achievement"
+    },
+    {
+      "file": "c1-08-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "بَحْث",
+      "en": "research"
+    },
+    {
+      "file": "c1-08-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "اِبْتِكَار",
+      "en": "innovation"
+    },
+    {
+      "file": "c1-08-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "مَجَال",
+      "en": "a field"
+    },
+    {
+      "file": "c1-08-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "طِبّ",
+      "en": "medicine"
+    },
+    {
+      "file": "c1-08-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "فِيزْيَاء",
+      "en": "physics"
+    },
+    {
+      "file": "c1-08-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "كِيمْيَاء",
+      "en": "chemistry"
+    },
+    {
+      "file": "c1-08-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "أَدَب",
+      "en": "literature"
+    },
+    {
+      "file": "c1-08-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "خِدْمَةُ الإِسْلَامِ",
+      "en": "service of Islam"
+    },
+    {
+      "file": "c1-08-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "مُخْتَرِع",
+      "en": "an inventor"
+    },
+    {
+      "file": "c1-08-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "اِخْتِرَاع",
+      "en": "an invention"
+    },
+    {
+      "file": "c1-08-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "جَامِعَة",
+      "en": "a university"
+    },
+    {
+      "file": "c1-08-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "مُنَح",
+      "en": "grants"
+    },
+    {
+      "file": "c1-08-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "سِيرَة",
+      "en": "a biography"
+    },
+    {
+      "file": "c1-08-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "مَكْتَبَة",
+      "en": "a library"
+    },
+    {
+      "file": "c1-08-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "لَجْنَة",
+      "en": "a committee"
+    },
+    {
+      "file": "c1-08-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "word",
+      "ar": "تَحْكِيم",
+      "en": "arbitration, judging"
+    },
+    {
+      "file": "c1-08-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "sentence",
+      "ar": "لَيْسَ العَالِمُ بِغَافِلٍ.",
+      "en": "The scholar is not unaware."
+    },
+    {
+      "file": "c1-08-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "sentence",
+      "ar": "مَا هَذَا بِكِتَابٍ.",
+      "en": "This is not a book."
+    },
+    {
+      "file": "c1-08-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "sentence",
+      "ar": "مَا زَيْدٌ بِقَائِمٍ.",
+      "en": "Zayd is not standing."
+    },
+    {
+      "file": "c1-08-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-08",
+      "kind": "sentence",
+      "ar": "لَيْسَ الإِنْجَازُ بِقَلِيلٍ.",
+      "en": "The achievement is not small."
+    },
+    {
+      "file": "c1-09-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "عَوْلَة",
+      "en": "poverty, neediness"
+    },
+    {
+      "file": "c1-09-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "فَقْر",
+      "en": "poverty"
+    },
+    {
+      "file": "c1-09-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "فَقِير",
+      "en": "poor"
+    },
+    {
+      "file": "c1-09-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "غَنِيّ",
+      "en": "rich"
+    },
+    {
+      "file": "c1-09-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "كَفَاف",
+      "en": "sufficiency"
+    },
+    {
+      "file": "c1-09-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "صَدَقَة",
+      "en": "charity"
+    },
+    {
+      "file": "c1-09-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "زَكَاة",
+      "en": "alms"
+    },
+    {
+      "file": "c1-09-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "تَبَرُّع",
+      "en": "donation"
+    },
+    {
+      "file": "c1-09-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "إِحْسَان",
+      "en": "kindness"
+    },
+    {
+      "file": "c1-09-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "جُوع",
+      "en": "hunger"
+    },
+    {
+      "file": "c1-09-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "كَسْب",
+      "en": "earning"
+    },
+    {
+      "file": "c1-09-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "عَمَل",
+      "en": "work"
+    },
+    {
+      "file": "c1-09-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "أَجْر",
+      "en": "wage"
+    },
+    {
+      "file": "c1-09-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "أُجْرَة",
+      "en": "a fee"
+    },
+    {
+      "file": "c1-09-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "مَأْكَل",
+      "en": "food"
+    },
+    {
+      "file": "c1-09-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "مَلْبَس",
+      "en": "clothing"
+    },
+    {
+      "file": "c1-09-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "مَسْكَن",
+      "en": "housing"
+    },
+    {
+      "file": "c1-09-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "دَيْن",
+      "en": "debt"
+    },
+    {
+      "file": "c1-09-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "قَرْض",
+      "en": "a loan"
+    },
+    {
+      "file": "c1-09-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "مُسَاعَدَة",
+      "en": "help"
+    },
+    {
+      "file": "c1-09-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "هَيْئَة",
+      "en": "an authority"
+    },
+    {
+      "file": "c1-09-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "word",
+      "ar": "تَكَافُل",
+      "en": "mutual support"
+    },
+    {
+      "file": "c1-09-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "sentence",
+      "ar": "هَيْهَاتَ أَنْ يَعُودَ الفَقِيرُ بِغَيْرِ عَمَلٍ.",
+      "en": "It is far off that the poor man returns without work."
+    },
+    {
+      "file": "c1-09-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "sentence",
+      "ar": "شَتَّانَ بَيْنَ الغَنِيِّ الكَرِيمِ وَالغَنِيِّ البَخِيلِ.",
+      "en": "How far apart are the generous rich and the stingy rich."
+    },
+    {
+      "file": "c1-09-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "sentence",
+      "ar": "عَلَيْكَ بِالعَمَلِ الحَلَالِ.",
+      "en": "Keep to lawful work."
+    },
+    {
+      "file": "c1-09-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-09",
+      "kind": "sentence",
+      "ar": "دُونَكَ المَأْكَلَ وَالمَلْبَسَ.",
+      "en": "Take the food and the clothing."
+    },
+    {
+      "file": "c1-10-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "نَظَافَة",
+      "en": "cleanliness"
+    },
+    {
+      "file": "c1-10-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "نَظِيف",
+      "en": "clean"
+    },
+    {
+      "file": "c1-10-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "قَذَارَة",
+      "en": "dirtiness"
+    },
+    {
+      "file": "c1-10-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "وَسِخ",
+      "en": "dirty"
+    },
+    {
+      "file": "c1-10-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "تَطْهِير",
+      "en": "purification"
+    },
+    {
+      "file": "c1-10-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "مُطَهِّر",
+      "en": "a purifier"
+    },
+    {
+      "file": "c1-10-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "جَرَاثِيم",
+      "en": "germs"
+    },
+    {
+      "file": "c1-10-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "مِيكْرُوب",
+      "en": "a microbe"
+    },
+    {
+      "file": "c1-10-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "مَرَض",
+      "en": "illness"
+    },
+    {
+      "file": "c1-10-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "وِقَايَة",
+      "en": "prevention"
+    },
+    {
+      "file": "c1-10-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "مِيَاه",
+      "en": "waters"
+    },
+    {
+      "file": "c1-10-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "صَابُون",
+      "en": "soap"
+    },
+    {
+      "file": "c1-10-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "مُطَهِّرَات",
+      "en": "disinfectants"
+    },
+    {
+      "file": "c1-10-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "نَفَايَات",
+      "en": "waste"
+    },
+    {
+      "file": "c1-10-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "مَجَارِي",
+      "en": "drains"
+    },
+    {
+      "file": "c1-10-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "حَشَرَات",
+      "en": "insects"
+    },
+    {
+      "file": "c1-10-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "طَعَام",
+      "en": "food"
+    },
+    {
+      "file": "c1-10-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "مَاء",
+      "en": "water"
+    },
+    {
+      "file": "c1-10-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "هَوَاء",
+      "en": "air"
+    },
+    {
+      "file": "c1-10-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "عَادَة",
+      "en": "a habit"
+    },
+    {
+      "file": "c1-10-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "صِحَّة",
+      "en": "health"
+    },
+    {
+      "file": "c1-10-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "word",
+      "ar": "طَهَارَة",
+      "en": "purity"
+    },
+    {
+      "file": "c1-10-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "sentence",
+      "ar": "مَا نَظَّفَ الوَلَدُ يَدَهُ.",
+      "en": "The boy did not wash his hands."
+    },
+    {
+      "file": "c1-10-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "sentence",
+      "ar": "لَا يَتَرُكُ المُسْلِمُ القَذَارَةَ فِي الطَّرِيقِ.",
+      "en": "The Muslim does not leave dirt in the road."
+    },
+    {
+      "file": "c1-10-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "sentence",
+      "ar": "لَنْ تَنْتَشِرَ الجَرَاثِيمُ مَعَ النَّظَافَةِ.",
+      "en": "Germs will not spread with cleanliness."
+    },
+    {
+      "file": "c1-10-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-10",
+      "kind": "sentence",
+      "ar": "لَيْسَ المَاءُ نَظِيفًا.",
+      "en": "The water is not clean."
+    },
+    {
+      "file": "c1-11-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "بَاحِث",
+      "en": "a researcher"
+    },
+    {
+      "file": "c1-11-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "حَقِيقَة",
+      "en": "truth, reality"
+    },
+    {
+      "file": "c1-11-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "بَحْث",
+      "en": "research"
+    },
+    {
+      "file": "c1-11-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "دَلِيل",
+      "en": "evidence"
+    },
+    {
+      "file": "c1-11-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "بُرْهَان",
+      "en": "proof"
+    },
+    {
+      "file": "c1-11-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "اِسْتِنْتَاج",
+      "en": "conclusion"
+    },
+    {
+      "file": "c1-11-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "مَصْدَر",
+      "en": "a source"
+    },
+    {
+      "file": "c1-11-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "مَعْلُومَة",
+      "en": "a piece of information"
+    },
+    {
+      "file": "c1-11-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "تَجْرِبَة",
+      "en": "an experiment"
+    },
+    {
+      "file": "c1-11-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "مُخْتَبَر",
+      "en": "a laboratory"
+    },
+    {
+      "file": "c1-11-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "فَرَضِيَّة",
+      "en": "a hypothesis"
+    },
+    {
+      "file": "c1-11-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "نَتِيجَة",
+      "en": "a result"
+    },
+    {
+      "file": "c1-11-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "مُلَاحَظَة",
+      "en": "an observation"
+    },
+    {
+      "file": "c1-11-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "تَحْلِيل",
+      "en": "analysis"
+    },
+    {
+      "file": "c1-11-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "مُقَارَنَة",
+      "en": "comparison"
+    },
+    {
+      "file": "c1-11-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "مَوْضُوعِيَّة",
+      "en": "objectivity"
+    },
+    {
+      "file": "c1-11-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "أَمَانَةٌ عِلْمِيَّة",
+      "en": "scientific honesty"
+    },
+    {
+      "file": "c1-11-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "اِفْتِرَاض",
+      "en": "assumption"
+    },
+    {
+      "file": "c1-11-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "دِقَّة",
+      "en": "precision"
+    },
+    {
+      "file": "c1-11-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "مَرْجِع",
+      "en": "a reference"
+    },
+    {
+      "file": "c1-11-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "مُؤَلَّف",
+      "en": "a book, a work"
+    },
+    {
+      "file": "c1-11-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "word",
+      "ar": "نَشْر",
+      "en": "publication"
+    },
+    {
+      "file": "c1-11-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "sentence",
+      "ar": "مَا هَذَا الدَّلِيلُ؟",
+      "en": "What is this evidence?"
+    },
+    {
+      "file": "c1-11-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "sentence",
+      "ar": "مَا تَبْحَثْ عَنْهُ تَجِدْهُ.",
+      "en": "Whatever you search for, you will find."
+    },
+    {
+      "file": "c1-11-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "sentence",
+      "ar": "مَا أَجْمَلَ الحَقِيقَةَ!",
+      "en": "How beautiful the truth is!"
+    },
+    {
+      "file": "c1-11-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-11",
+      "kind": "sentence",
+      "ar": "إِنَّمَا العِلْمُ نُورٌ.",
+      "en": "Knowledge is only light."
+    },
+    {
+      "file": "c1-12-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "طَبَقَات",
+      "en": "classes, layers"
+    },
+    {
+      "file": "c1-12-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "صَدِيق",
+      "en": "a friend"
+    },
+    {
+      "file": "c1-12-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "أَصْدِقَاء",
+      "en": "friends"
+    },
+    {
+      "file": "c1-12-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "صَدَاقَة",
+      "en": "friendship"
+    },
+    {
+      "file": "c1-12-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "رَفِيق",
+      "en": "a companion"
+    },
+    {
+      "file": "c1-12-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "زَمِيل",
+      "en": "a colleague"
+    },
+    {
+      "file": "c1-12-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "جَلِيس",
+      "en": "a sitting companion"
+    },
+    {
+      "file": "c1-12-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "وَفَاء",
+      "en": "loyalty"
+    },
+    {
+      "file": "c1-12-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "غَدْر",
+      "en": "treachery"
+    },
+    {
+      "file": "c1-12-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "ثِقَة",
+      "en": "trust"
+    },
+    {
+      "file": "c1-12-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "نُصْح",
+      "en": "sincere advice"
+    },
+    {
+      "file": "c1-12-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "أَثَر",
+      "en": "an effect"
+    },
+    {
+      "file": "c1-12-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "قُرْب",
+      "en": "nearness"
+    },
+    {
+      "file": "c1-12-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "بُعْد",
+      "en": "distance"
+    },
+    {
+      "file": "c1-12-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "كَدَر",
+      "en": "turbidity, sorrow"
+    },
+    {
+      "file": "c1-12-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "صَفَاء",
+      "en": "clarity, purity"
+    },
+    {
+      "file": "c1-12-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "عَطَاء",
+      "en": "giving"
+    },
+    {
+      "file": "c1-12-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "مَنْفَعَة",
+      "en": "benefit"
+    },
+    {
+      "file": "c1-12-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "مَضَرَّة",
+      "en": "harm"
+    },
+    {
+      "file": "c1-12-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "اِخْتِيَار",
+      "en": "choosing"
+    },
+    {
+      "file": "c1-12-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "مُوَاسَاة",
+      "en": "consolation"
+    },
+    {
+      "file": "c1-12-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "word",
+      "ar": "إِيثَار",
+      "en": "preferring others"
+    },
+    {
+      "file": "c1-12-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "sentence",
+      "ar": "كَادَ الصَّدِيقُ يَنْسَانِي.",
+      "en": "The friend almost forgot me."
+    },
+    {
+      "file": "c1-12-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "sentence",
+      "ar": "عَسَى اللهُ أَنْ يَأْتِيَ بِالفَرَجِ.",
+      "en": "Perhaps Allah will bring relief."
+    },
+    {
+      "file": "c1-12-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "sentence",
+      "ar": "طَفِقَ الرَّفِيقُ يُوَاسِينِي.",
+      "en": "The companion began consoling me."
+    },
+    {
+      "file": "c1-12-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-12",
+      "kind": "sentence",
+      "ar": "أَخَذَ الزَّمِيلُ يُنَاصِحُنِي.",
+      "en": "The colleague began advising me sincerely."
+    },
+    {
+      "file": "c1-13-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "ثَقَافَة",
+      "en": "culture"
+    },
+    {
+      "file": "c1-13-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "أَثَر",
+      "en": "an effect"
+    },
+    {
+      "file": "c1-13-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "آثَار",
+      "en": "effects"
+    },
+    {
+      "file": "c1-13-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "حَضَارَة",
+      "en": "civilisation"
+    },
+    {
+      "file": "c1-13-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "عُلُوم",
+      "en": "sciences"
+    },
+    {
+      "file": "c1-13-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "فُنُون",
+      "en": "arts"
+    },
+    {
+      "file": "c1-13-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "عِمَارَة",
+      "en": "architecture"
+    },
+    {
+      "file": "c1-13-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "خَطّ",
+      "en": "calligraphy"
+    },
+    {
+      "file": "c1-13-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "طِبّ",
+      "en": "medicine"
+    },
+    {
+      "file": "c1-13-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "كِيمْيَاء",
+      "en": "chemistry"
+    },
+    {
+      "file": "c1-13-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "رِيَاضِيَّات",
+      "en": "mathematics"
+    },
+    {
+      "file": "c1-13-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "فَلْسَفَة",
+      "en": "philosophy"
+    },
+    {
+      "file": "c1-13-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "تَرْجَمَة",
+      "en": "translation"
+    },
+    {
+      "file": "c1-13-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "مَخْطُوط",
+      "en": "a manuscript"
+    },
+    {
+      "file": "c1-13-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "مَكْتَبَة",
+      "en": "a library"
+    },
+    {
+      "file": "c1-13-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "مُؤَرِّخ",
+      "en": "a historian"
+    },
+    {
+      "file": "c1-13-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "مُتَرْجِم",
+      "en": "a translator"
+    },
+    {
+      "file": "c1-13-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "مُؤَلِّف",
+      "en": "an author"
+    },
+    {
+      "file": "c1-13-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "مَبْنَى",
+      "en": "a building"
+    },
+    {
+      "file": "c1-13-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "مُسْتَشْفَى",
+      "en": "a hospital"
+    },
+    {
+      "file": "c1-13-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "أَثَرٌ بَاقٍ",
+      "en": "a lasting effect"
+    },
+    {
+      "file": "c1-13-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "word",
+      "ar": "اِنْتِقَال",
+      "en": "transmission"
+    },
+    {
+      "file": "c1-13-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "sentence",
+      "ar": "المُؤَلِّفُ كَاتِبٌ مَشْهُورٌ.",
+      "en": "The author is a famous writer."
+    },
+    {
+      "file": "c1-13-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "sentence",
+      "ar": "المَخْطُوطَاتُ مَحْفُوظَةٌ فِي المَكْتَبَةِ.",
+      "en": "The manuscripts are preserved in the library."
+    },
+    {
+      "file": "c1-13-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "sentence",
+      "ar": "الخَطُّ العَرَبِيُّ فَنٌّ عَظِيمٌ.",
+      "en": "Arabic calligraphy is a great art."
+    },
+    {
+      "file": "c1-13-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-13",
+      "kind": "sentence",
+      "ar": "العِمَارَةُ الإِسْلَامِيَّةُ جَمِيلَةٌ.",
+      "en": "Islamic architecture is beautiful."
+    },
+    {
+      "file": "c1-14-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "أَمْن",
+      "en": "security"
+    },
+    {
+      "file": "c1-14-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "أَمَان",
+      "en": "safety"
+    },
+    {
+      "file": "c1-14-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "خَوْف",
+      "en": "fear"
+    },
+    {
+      "file": "c1-14-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "اِسْتِقْرَار",
+      "en": "stability"
+    },
+    {
+      "file": "c1-14-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "فَوْضَى",
+      "en": "chaos"
+    },
+    {
+      "file": "c1-14-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "نِظَام",
+      "en": "order"
+    },
+    {
+      "file": "c1-14-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "قَانُون",
+      "en": "law"
+    },
+    {
+      "file": "c1-14-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "عَدْل",
+      "en": "justice"
+    },
+    {
+      "file": "c1-14-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "ظُلْم",
+      "en": "injustice"
+    },
+    {
+      "file": "c1-14-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "حِمَايَة",
+      "en": "protection"
+    },
+    {
+      "file": "c1-14-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "شُرْطَة",
+      "en": "the police"
+    },
+    {
+      "file": "c1-14-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "قَضَاء",
+      "en": "the judiciary"
+    },
+    {
+      "file": "c1-14-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "مُوَاطِن",
+      "en": "a citizen"
+    },
+    {
+      "file": "c1-14-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "مَسْؤُولِيَّة",
+      "en": "responsibility"
+    },
+    {
+      "file": "c1-14-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "تَعَاوُن",
+      "en": "cooperation"
+    },
+    {
+      "file": "c1-14-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "ثِقَة",
+      "en": "trust"
+    },
+    {
+      "file": "c1-14-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "اِطْمِئْنَان",
+      "en": "tranquillity"
+    },
+    {
+      "file": "c1-14-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "حُرِّيَّة",
+      "en": "freedom"
+    },
+    {
+      "file": "c1-14-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "حُقُوق",
+      "en": "rights"
+    },
+    {
+      "file": "c1-14-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "وَاجِبَات",
+      "en": "duties"
+    },
+    {
+      "file": "c1-14-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "مُجْتَمَع",
+      "en": "society"
+    },
+    {
+      "file": "c1-14-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "word",
+      "ar": "جَرِيمَة",
+      "en": "crime"
+    },
+    {
+      "file": "c1-14-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "sentence",
+      "ar": "الأَمْنُ أَسَاسُ الاِسْتِقْرَارِ.",
+      "en": "Security is the basis of stability."
+    },
+    {
+      "file": "c1-14-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "sentence",
+      "ar": "إِنَّ المُوَاطِنَ يُحَافِظُ عَلَى النِّظَامِ.",
+      "en": "Indeed the citizen keeps order."
+    },
+    {
+      "file": "c1-14-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "sentence",
+      "ar": "لَوْ تَعَاوَنَ النَّاسُ لَانْتَشَرَ الأَمْنُ.",
+      "en": "If people cooperated, security would spread."
+    },
+    {
+      "file": "c1-14-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-14",
+      "kind": "sentence",
+      "ar": "النَّاسُ يَشْعُرُونَ بِالأَمْنِ حِينَ يَسُودُ العَدْلُ.",
+      "en": "People feel secure when justice prevails."
+    },
+    {
+      "file": "c1-15-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "تَلَوُّث",
+      "en": "pollution"
+    },
+    {
+      "file": "c1-15-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "حِمَايَة",
+      "en": "protection"
+    },
+    {
+      "file": "c1-15-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "بِيئَة",
+      "en": "environment"
+    },
+    {
+      "file": "c1-15-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "هَوَاء",
+      "en": "air"
+    },
+    {
+      "file": "c1-15-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "مَاء",
+      "en": "water"
+    },
+    {
+      "file": "c1-15-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "تُرَاب",
+      "en": "soil"
+    },
+    {
+      "file": "c1-15-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "نَفَايَات",
+      "en": "waste"
+    },
+    {
+      "file": "c1-15-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "دُخَان",
+      "en": "smoke"
+    },
+    {
+      "file": "c1-15-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "عَوَادِم",
+      "en": "fumes"
+    },
+    {
+      "file": "c1-15-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "كِيمَاوِيَّات",
+      "en": "chemicals"
+    },
+    {
+      "file": "c1-15-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "سُمّ",
+      "en": "poison"
+    },
+    {
+      "file": "c1-15-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "تَدْوِير",
+      "en": "recycling"
+    },
+    {
+      "file": "c1-15-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "تَشْجِير",
+      "en": "afforestation"
+    },
+    {
+      "file": "c1-15-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "مَصْنَع",
+      "en": "a factory"
+    },
+    {
+      "file": "c1-15-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "مُخَلَّفَات",
+      "en": "residue"
+    },
+    {
+      "file": "c1-15-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "خَطَر",
+      "en": "danger"
+    },
+    {
+      "file": "c1-15-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "وِقَايَة",
+      "en": "prevention"
+    },
+    {
+      "file": "c1-15-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "صِحَّة",
+      "en": "health"
+    },
+    {
+      "file": "c1-15-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "مَرَض",
+      "en": "illness"
+    },
+    {
+      "file": "c1-15-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "قَانُون",
+      "en": "law"
+    },
+    {
+      "file": "c1-15-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "مُخَالَفَة",
+      "en": "violation"
+    },
+    {
+      "file": "c1-15-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "word",
+      "ar": "غَرَامَة",
+      "en": "a fine"
+    },
+    {
+      "file": "c1-15-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "sentence",
+      "ar": "نَظَّفَ العَامِلُ الشَّارِعَ.",
+      "en": "The worker cleaned the street."
+    },
+    {
+      "file": "c1-15-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "sentence",
+      "ar": "خَرَجَ النَّاسُ مُتَنَفِّسِينَ الهَوَاءَ النَّقِيَّ.",
+      "en": "The people went out breathing the pure air."
+    },
+    {
+      "file": "c1-15-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "sentence",
+      "ar": "اِمْتَلَأَ الشَّارِعُ نَفَايَاتٍ.",
+      "en": "The street filled with waste."
+    },
+    {
+      "file": "c1-15-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-15",
+      "kind": "sentence",
+      "ar": "لَا تَلَوُّثَ بِلَا وِقَايَةٍ.",
+      "en": "There is no pollution without prevention."
+    },
+    {
+      "file": "c1-16-w01.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "طَاقَة",
+      "en": "energy"
+    },
+    {
+      "file": "c1-16-w02.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "نَفْط",
+      "en": "oil"
+    },
+    {
+      "file": "c1-16-w03.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "غَاز",
+      "en": "gas"
+    },
+    {
+      "file": "c1-16-w04.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "فَحْم",
+      "en": "coal"
+    },
+    {
+      "file": "c1-16-w05.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "كَهْرَبَاء",
+      "en": "electricity"
+    },
+    {
+      "file": "c1-16-w06.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "شَمْسِيّ",
+      "en": "solar"
+    },
+    {
+      "file": "c1-16-w07.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "نَوَوِيّ",
+      "en": "nuclear"
+    },
+    {
+      "file": "c1-16-w08.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "رِيَاح",
+      "en": "winds"
+    },
+    {
+      "file": "c1-16-w09.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "مَصْدَر",
+      "en": "a source"
+    },
+    {
+      "file": "c1-16-w10.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "إِنْتَاج",
+      "en": "production"
+    },
+    {
+      "file": "c1-16-w11.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "اِسْتِهْلَاك",
+      "en": "consumption"
+    },
+    {
+      "file": "c1-16-w12.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "اِحْتِيَاطِيّ",
+      "en": "reserve"
+    },
+    {
+      "file": "c1-16-w13.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "بَدِيل",
+      "en": "an alternative"
+    },
+    {
+      "file": "c1-16-w14.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "مُوَلِّد",
+      "en": "a generator"
+    },
+    {
+      "file": "c1-16-w15.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "شَبَكَة",
+      "en": "a network"
+    },
+    {
+      "file": "c1-16-w16.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "تَكْلِفَة",
+      "en": "cost"
+    },
+    {
+      "file": "c1-16-w17.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "سِعْر",
+      "en": "price"
+    },
+    {
+      "file": "c1-16-w18.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "مُسْتَهْلِك",
+      "en": "a consumer"
+    },
+    {
+      "file": "c1-16-w19.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "بَيْئَة",
+      "en": "environment"
+    },
+    {
+      "file": "c1-16-w20.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "تَنْمِيَة",
+      "en": "development"
+    },
+    {
+      "file": "c1-16-w21.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "اِقْتِصَاد",
+      "en": "the economy"
+    },
+    {
+      "file": "c1-16-w22.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "word",
+      "ar": "مُسْتَقْبَل",
+      "en": "the future"
+    },
+    {
+      "file": "c1-16-s01.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "sentence",
+      "ar": "يَنْتَجُ المَصْنَعُ الكَهْرَبَاءَ.",
+      "en": "The factory produces electricity."
+    },
+    {
+      "file": "c1-16-s02.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "sentence",
+      "ar": "أُرِيدُ أَنْ نَنْتَقِلَ إِلَى الطَّاقَةِ الشَّمْسِيَّةِ.",
+      "en": "I want us to move to solar energy."
+    },
+    {
+      "file": "c1-16-s03.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "sentence",
+      "ar": "لَا تُسْرِفْ فِي اسْتِهْلَاكِ الكَهْرَبَاءِ.",
+      "en": "Do not waste electricity consumption."
+    },
+    {
+      "file": "c1-16-s04.mp3",
+      "level": "C1",
+      "lesson": "c1-16",
+      "kind": "sentence",
+      "ar": "إِنْ تَحْفَظِ الطَّاقَةَ تَحْفَظِ البِيئَةَ.",
+      "en": "If you conserve energy, you conserve the environment."
+    }
+  ]
+}

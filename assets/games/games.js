@@ -1879,7 +1879,8 @@
           stage.appendChild(acts);
           /* one sound at the end, and the winner named on the screen with it */
           praise(null);
-          var said = h("div", "ag-hint ag-center", "\u0645\u0627 \u0634\u0627\u0621 \u0627\u0644\u0644\u0647\u060c " + winnerName + " \u0641\u0627\u0632");
+          var saidName = (mode === "cpu" && w.who === "O") ? "\u0627\u0644\u0643\u0645\u0628\u064a\u0648\u062a\u0631" : winnerName;
+          var said = h("div", "ag-hint ag-center", "\u0645\u0627 \u0634\u0627\u0621 \u0627\u0644\u0644\u0647\u060c " + saidName + " \u0641\u0627\u0632");
           said.style.cssText = "font-family:var(--ar);direction:rtl;font-size:22px;color:#0b6b52;margin-top:6px";
           stage.appendChild(said);
           return true;
