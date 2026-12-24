@@ -361,22 +361,40 @@ html[dir=rtl] .nl-close{right:auto;left:8px}
 </div>
 <script>
 (function(){
+if(/^\/(board|games|read)(\/|$)/.test(location.pathname))return;
 var overlay=document.getElementById("nlOverlay");
 if(!overlay)return;
 var form=document.getElementById("nlForm"),msg=document.getElementById("nlMsg"),email=document.getElementById("nlEmail"),btn=form.querySelector("button");
 function lang(){return document.documentElement.lang==="ar"?"ar":"en";}
-var shown=false,closed=false;
+/* once per visit: the visitor sees this popup a single time, and closing it ends it for this tab */
+var KEY="ea-nl-closed";
+var closed=false;
+try{closed=sessionStorage.getItem(KEY)==="1";}catch(e){}
+var shown=false;
+if(closed)overlay.hidden=true;
 function open(){if(shown||closed)return;shown=true;overlay.hidden=false;try{email.focus();}catch(e){}}
-function forceOpen(){overlay.hidden=false;try{email.focus();}catch(e){}}
-function close(){closed=true;overlay.hidden=true;}
+function forceOpen(){if(closed){closed=false;try{sessionStorage.removeItem(KEY);}catch(e){}}overlay.hidden=false;try{email.focus();}catch(e){}}
+function close(){closed=true;shown=true;overlay.hidden=true;try{sessionStorage.setItem(KEY,"1");}catch(e){}}
 document.getElementById("nlClose").addEventListener("click",close);
 overlay.addEventListener("click",function(e){if(e.target===overlay)close();});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!overlay.hidden)close();});
 var link=document.getElementById("nlOpen");
 if(link)link.addEventListener("click",function(e){e.preventDefault();forceOpen();});
 setTimeout(open,30000);
-var half=function(){if(shown||closed)return;var h=document.documentElement;var p=(h.scrollTop+window.innerHeight)/h.scrollHeight;if(p>=0.5)open();};
-window.addEventListener("scroll",half,{passive:true});
+/* only after the reader has settled half way down the page - never mid-scroll */
+var lastY=window.pageYOffset||0,lastT=Date.now(),settle=null;
+function maybeOpen(){
+  if(shown||closed)return;
+  var h=document.documentElement;
+  var p=(h.scrollTop+window.innerHeight)/h.scrollHeight;
+  if(p>=0.5)open();
+}
+window.addEventListener("scroll",function(){
+  lastY=window.pageYOffset||0;lastT=Date.now();
+  if(settle){clearTimeout(settle);settle=null;}
+  if(shown||closed)return;
+  settle=setTimeout(maybeOpen,900); /* only once the finger stops moving */
+},{passive:true});
 form.addEventListener("submit",function(e){
   e.preventDefault();
   var v=(email.value||"").trim();
