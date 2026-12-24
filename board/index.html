@@ -94,7 +94,10 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-acti
   .tb.small{min-width:29px;height:29px;font-size:12px}
   .sw{width:22px;height:22px}
   input[type=range]{width:56px}
-  .topbar{padding:6px 8px;gap:8px}
+  .topbar{padding:6px 8px;gap:8px;flex-wrap:nowrap;overflow:hidden}
+  .topbar .brand{font-size:12px;overflow:hidden;text-overflow:ellipsis}
+  .topbar a.back{font-size:12px;padding:4px 8px;white-space:nowrap}
+  .topbar .spacer{min-width:0}
   .topbar .brand{font-size:14px}
   .topbar a.back{font-size:12px;padding:5px 8px}
   .sz{font-size:11px;min-width:20px}
@@ -2831,9 +2834,7 @@ window.addEventListener("load",function(){
     if(!window.EAInstall)return;
     var bar=document.getElementById("boardBar");
     if(!bar)return;
-    var b=window.EAInstall.button("border:1px solid #ffffff44;border-radius:8px;background:#d6ad58;color:#092b24;min-height:34px;padding:0 10px;display:inline-flex;align-items:center;gap:6px;cursor:pointer;font:bold 13px Arial");
-    b.innerHTML+='<span style="margin-inline-start:6px">Install</span>';
-    b.style.width="auto";
+    var b=window.EAInstall.button("border:1px solid #ffffff44;border-radius:8px;background:#d6ad58;color:#092b24;width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;flex:0 0 auto");
     bar.appendChild(b);
   },400);
 });
