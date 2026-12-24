@@ -302,7 +302,7 @@
     id: "sound-match", group: "letters", title: "Letter and Sound", icon: I.letters,
     sub: "See the letter, pick the sound it makes.",
     start: function (stage, api) {
-      var pool = pick(bank("letters", D.letters), roundsFor(8)), i = 0, right = 0;
+      var pool = shuffle(bank("letters", D.letters)), i = 0, right = 0;
       var bar = progressBar(pool.length);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -401,7 +401,7 @@
     id: "word-builder", group: "words", title: "Build the Word", icon: I.word,
     sub: "Put the letters in order to make the word.",
     start: function (stage, api) {
-      var rounds = roundsFor(8), i = 0, right = 0;
+      var rounds = bank("letters", D.letters).length, i = 0, right = 0;
       var bar = progressBar(rounds);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -453,7 +453,7 @@
     id: "meaning-match", group: "words", title: "Word and Meaning", icon: I.word,
     sub: "Read the Arabic word and pick its English meaning.",
     start: function (stage, api) {
-      var rounds = roundsFor(8), i = 0, right = 0;
+      var rounds = bank("letters", D.letters).length, i = 0, right = 0;
       var bar = progressBar(rounds);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -539,7 +539,7 @@
     id: "letter-hunt", group: "words", title: "Hidden Letter", icon: I.word,
     sub: "One letter is missing from the word. Which one?",
     start: function (stage, api) {
-      var rounds = roundsFor(8), i = 0, right = 0;
+      var rounds = bank("letters", D.letters).length, i = 0, right = 0;
       var bar = progressBar(rounds);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -597,7 +597,9 @@
     id: "verse-order", group: "quran", title: "Order the Ayahs", icon: I.quran,
     sub: "Put the ayahs of a short surah back in order.",
     start: function (stage, api) {
-      var s = pick(bank("surahs", D.surahs).filter(function (x) { return x.ayahs.length >= 3 && x.ayahs.length <= 6; }), 1)[0];
+      var usable = bank("surahs", D.surahs).filter(function (x) { return x.ayahs.length >= 3 && x.ayahs.length <= 6; });
+      if (!usable.length) usable = D.surahs.filter(function (x) { return x.ayahs.length >= 3 && x.ayahs.length <= 6; });
+      var s = pick(usable, 1)[0];
       var order = s.ayahs.slice();
       var pool = shuffle(order), placed = 0, misses = 0;
       api.meta(s.name + ": " + order.length + " ayahs");
@@ -827,7 +829,7 @@
     id: "listen-pick", group: "letters", title: "Hear and Pick", icon: I.letters,
     sub: "Listen to the letter name, then tap the letter you heard.",
     start: function (stage, api) {
-      var pool = pick(bank("letters", D.letters), roundsFor(6)), i = 0, right = 0;
+      var pool = shuffle(bank("letters", D.letters)), i = 0, right = 0;
       var bar = progressBar(pool.length);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -874,7 +876,7 @@
     id: "hear-write", group: "letters", title: "Hear and Write", icon: I.grid,
     sub: "Listen to the letter name, then tap it on the whole alphabet.",
     start: function (stage, api) {
-      var pool = pick(bank("letters", D.letters), roundsFor(6)), i = 0, right = 0;
+      var pool = shuffle(bank("letters", D.letters)), i = 0, right = 0;
       var bar = progressBar(pool.length);
       stage.appendChild(bar.el);
       var body = h("div");

@@ -65,7 +65,6 @@
     { base: "name-surah",    group: "quran",   title: "Name the Surah",    sub: "Read the ayah and choose the surah it comes from.", packs: FAMOUS_PACKS, key: "famous" },
     { base: "surah-order",   group: "quran",   title: "Surah Order",       sub: "Put four surahs in the order of the mushaf.",     packs: null,          key: null },
     { base: "hajji-game",    group: "fun",     title: "Hajji Game",        sub: "X and O: two players on one screen, or the computer.", packs: null,      key: null },
-    { base: "letter-maze",   group: "fun",     title: "Letter Maze",       sub: "Walk to the letters in order, then reach the way out.", packs: null,     key: null }
   ];
 
   var list = [];
