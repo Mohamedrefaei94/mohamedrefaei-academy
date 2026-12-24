@@ -345,7 +345,9 @@
       list.forEach(function (g) {
         if (g.section) {
           var sci = g.science || "";
-          grid.appendChild(card(g.title, g.sub, I.quiz, function () { openQuestions(sci); }, g.science ? "" : "Section"));
+          var el = card(g.title, g.sub, I.quiz, function () { if (!g.off) openQuestions(sci); }, g.science ? "" : "Section");
+          if (g.off) { el.disabled = true; el.classList.add("off"); }
+          grid.appendChild(el);
           return;
         }
         grid.appendChild(card(g.title, g.sub, g.icon, function () { play(g.id, root, opts); }, curLevel === "all" && g.level ? g.level.charAt(0).toUpperCase() + g.level.slice(1) : ""));
@@ -368,16 +370,19 @@
     };
     /* one card per science, so the tab counts exactly what it shows and every science keeps its own games */
     function scienceCards() {
-      var S = window.AG_SCIENCES;
+      var S = window.AG_ISLAMIC_INDEX || window.AG_SCIENCES;
       if (!S || !S.order || !S.order.length) return [SECTION_CARD];
       return S.order.map(function (id) {
         var m = (S.meta && S.meta[id]) || {};
         var secs = (m.sections || []).length;
+        var ready = m.available !== false && m.items > 0;
         return {
           id: "__sci_" + id, group: "islamic", section: true, science: id, icon: I.quiz, level: null,
           title: m.title || id,
-          sub: (m.items || 0) + (m.items === 1 ? " question" : " questions") + ", " + secs + (secs === 1 ? " section" : " sections") + ". Every answer with its source.",
-          kind: "Islamic Questions"
+          sub: ready
+            ? (m.items || 0) + (m.items === 1 ? " question" : " questions") + ", " + (m.games || 0) + (m.games === 1 ? " game" : " games") + ". Every answer with its source."
+            : "Coming soon.",
+          kind: "Islamic Questions", off: !ready
         };
       });
     }
@@ -1776,15 +1781,20 @@
     var body = h("div");
     wrap.appendChild(body);
 
-    var SCI = window.AG_SCIENCES || { order: [], meta: {} };
+    var IDX = window.AG_ISLAMIC_INDEX || null;
 
-    function metaOf(id) { return (SCI.meta && SCI.meta[id]) || { title: id, items: 0, sections: [], counts: {} }; }
-    function bankOf(id) { return (window.AG_SCIENCE_BANK && window.AG_SCIENCE_BANK[id]) || null; }
-    function sectionsOf(id) { return (metaOf(id).sections || []).filter(function (x) { return x.counts && (x.counts.beginner || x.counts.intermediate || x.counts.advanced); }); }
+    function metaOf(id) { return (IDX && IDX.meta && IDX.meta[id]) || { title: id, items: 0, games: 0, sections: [], counts: {} }; }
+    function sectionsOf(id) { return metaOf(id).sections || []; }
     function sectionOf(id, secId) {
       var list = sectionsOf(id);
       for (var i = 0; i < list.length; i++) if (list[i].id === secId) return list[i];
       return null;
+    }
+    function loading(txt) {
+      var d = h("div", "ag-loading");
+      d.appendChild(h("span", "ag-spin", ""));
+      d.appendChild(h("span", "", txt || "Loading the questions\u2026"));
+      return d;
     }
 
     function backRow(label, fn) {
@@ -1797,19 +1807,22 @@
 
     function sciencesScreen() {
       clear(body);
-      if (!SCI.order.length) { body.appendChild(h("div", "ag-empty", "The question bank has not loaded.")); return; }
+      if (!IDX || !IDX.order || !IDX.order.length) {
+        body.appendChild(h("div", "ag-empty", "The question bank has not loaded."));
+        return;
+      }
       var grid = h("div", "ag-levels");
-      SCI.order.forEach(function (id) {
+      IDX.order.forEach(function (id) {
         var m = metaOf(id);
-        var ready = m.items > 0;
+        var ready = m.available !== false && m.items > 0;
         var c = h("div", "ag-level" + (ready ? "" : " off"));
         c.appendChild(h("h3", "", esc(m.title)));
         c.appendChild(h("p", "", ready
-          ? (m.items + (m.items === 1 ? " question" : " questions") + " in " + sectionsOf(id).length + (sectionsOf(id).length === 1 ? " section" : " sections") + ".")
-          : "Not ready yet."));
+          ? (m.items.toLocaleString ? m.items.toLocaleString("en-US") : m.items) + " questions in " + (m.games || 0) + (m.games === 1 ? " game" : " games") + ", " + sectionsOf(id).length + (sectionsOf(id).length === 1 ? " section" : " sections") + "."
+          : "Coming soon."));
         var b = h("button", "ag-btn", ready ? "Choose this science" : "Coming soon");
         b.disabled = !ready;
-        b.onclick = function () { choose(id); };
+        b.onclick = function () { sectionsScreen(id); };
         c.appendChild(b);
         grid.appendChild(c);
       });
@@ -1817,58 +1830,78 @@
       backRow("Games", function () { if (typeof opts.onBack === "function") opts.onBack(root, opts); });
     }
 
-    function choose(id) {
-      clear(body);
-      body.appendChild(h("div", "ag-note ag-center", "Loading the questions\u2026"));
-      if (bankOf(id)) { sectionsScreen(id); return; }
-      if (typeof window.AG_LOAD_SCIENCE !== "function") {
-        body.appendChild(h("div", "ag-empty", "The question bank is not available on this page."));
-        return;
-      }
-      window.AG_LOAD_SCIENCE(id, function (err) {
-        if (err) {
-          clear(body);
-          body.appendChild(h("div", "ag-empty", "Could not load the questions. Check the connection and try again."));
-          backRow("Sciences", sciencesScreen);
-          return;
-        }
-        sectionsScreen(id);
-      });
-    }
-
     function sectionsScreen(id) {
       var m = metaOf(id), list = sectionsOf(id);
       clear(body);
       body.appendChild(h("div", "ag-prompt ag-center", m.title));
       if (!list.length) { body.appendChild(h("div", "ag-empty", "No section is ready yet.")); backRow("Sciences", sciencesScreen); return; }
+      var search = h("input", "ag-search");
+      search.type = "search";
+      search.placeholder = "Search the sections";
+      search.setAttribute("aria-label", "Search the sections");
+      body.appendChild(search);
       var grid = h("div", "ag-levels");
       list.forEach(function (sec) {
-        var n = (sec.counts.beginner || 0) + (sec.counts.intermediate || 0) + (sec.counts.advanced || 0);
-        var c = h("div", "ag-level");
+        var ready = sec.items > 0;
+        var c = h("div", "ag-level" + (ready ? "" : " off"));
+        c.setAttribute("data-title", (sec.title || "").toLowerCase());
         c.appendChild(h("h3", "", esc(sec.title)));
-        c.appendChild(h("p", "", n + (n === 1 ? " question" : " questions") + "."));
-        var b = h("button", "ag-btn", "Open");
-        b.onclick = function () { levelsScreen(id, sec.id); };
+        c.appendChild(h("p", "", ready ? (sec.items + (sec.items === 1 ? " question" : " questions") + (sec.level ? " \u00b7 " + sec.level : "")) : "Not ready yet."));
+        var b = h("button", "ag-btn", ready ? "Open" : "Coming soon");
+        b.disabled = !ready;
+        b.onclick = function () { openSection(id, sec.id); };
         c.appendChild(b);
         grid.appendChild(c);
       });
       body.appendChild(grid);
+      search.addEventListener("input", function () {
+        var q = this.value.trim().toLowerCase();
+        Array.prototype.forEach.call(grid.children, function (c) {
+          var t = c.getAttribute("data-title") || "";
+          c.style.display = (!q || t.indexOf(q) >= 0) ? "" : "none";
+        });
+      });
       backRow("Sciences", sciencesScreen);
     }
 
-    function levelsScreen(id, secId) {
-      var m = metaOf(id), sec = sectionOf(id, secId);
+    function openSection(id, secId) {
       clear(body);
-      body.appendChild(h("div", "ag-prompt ag-center", m.title + (sec ? " \u00b7 " + sec.title : "")));
+      body.appendChild(loading("Loading " + (sectionOf(id, secId) || {}).title + "\u2026"));
+      if (typeof window.AG_LOAD_SECTION !== "function") { levelsScreen(id, secId, null); return; }
+      window.AG_LOAD_SECTION(id, secId, function (err, data) {
+        if (err || !data) {
+          clear(body);
+          body.appendChild(h("div", "ag-empty", "Could not load this section. Check the connection and try again."));
+          backRow("Sections", function () { sectionsScreen(id); });
+          return;
+        }
+        levelsScreen(id, secId, data);
+      });
+    }
+
+    function gamesOf(data, levelId) {
+      var out = [];
+      ((data && data.games) || []).forEach(function (g) {
+        if (g.level === levelId) out.push(g);
+      });
+      return out;
+    }
+
+    function levelsScreen(id, secId, data) {
+      var m = metaOf(id), sec = sectionOf(id, secId) || { title: secId, counts: {} };
+      clear(body);
+      body.appendChild(h("div", "ag-prompt ag-center", m.title + " \u00b7 " + sec.title));
       var grid = h("div", "ag-levels");
       LEVELS.forEach(function (lv) {
-        var n = sec ? ((sec.counts || {})[lv.id] || 0) : 0;
+        var gs = gamesOf(data, lv.id);
+        var n = 0;
+        gs.forEach(function (g) { n += (g.questions || []).length; });
         var c = h("div", "ag-level" + (n ? "" : " off"));
         c.appendChild(h("h3", "", esc(lv.title)));
         c.appendChild(h("p", "", n ? (n + (n === 1 ? " question" : " questions") + " ready.") : "Not ready yet."));
         var b = h("button", "ag-btn", n ? "Start: " + Math.min(n, PER_ROUND) + " questions" : "Coming soon");
         b.disabled = !n;
-        b.onclick = function () { round(id, secId, lv.id); };
+        b.onclick = function () { round(id, secId, lv.id, data); };
         c.appendChild(b);
         grid.appendChild(c);
       });
@@ -1876,10 +1909,22 @@
       backRow("Sections", function () { sectionsScreen(id); });
     }
 
-    function round(id, secId, levelId) {
-      var b = bankOf(id);
-      var all = (b && b.levels && b.levels[levelId]) || [];
-      var pool = orderedPick(all.filter(function (q) { return !secId || q.section === secId; }), PER_ROUND, "q-" + id + "-" + secId + "-" + levelId);
+    /* no section screen: play straight from the flat bank of one level */
+    function flatRound(levelId) {
+      var pool = orderedPick((window.AG_QUESTIONS || {})[levelId] || [], PER_ROUND, "q-flat-" + levelId);
+      play(pool, levelId, null, null);
+    }
+
+    function round(id, secId, levelId, data) {
+      var pool = [];
+      gamesOf(data, levelId).forEach(function (g) {
+        (g.questions || []).forEach(function (q) { pool.push(q); });
+      });
+      pool = orderedPick(pool, PER_ROUND, "q-" + id + "-" + secId + "-" + levelId);
+      play(pool, levelId, id, secId);
+    }
+
+    function play(pool, levelId, id, secId) {
       var i = 0, right = 0;
       var bar = progressBar(pool.length);
       clear(body);
@@ -1903,9 +1948,13 @@
           r.appendChild(st);
           var acts = h("div", "ag-actions");
           var again = h("button", "ag-btn", "Another round");
-          again.onclick = function () { round(id, secId, levelId); };
+          again.onclick = function () { play(orderedPick(pool, PER_ROUND, "again"), levelId, id, secId); };
           var other = h("button", "ag-btn ghost", "Change level");
-          other.onclick = function () { levelsScreen(id, secId); };
+          other.onclick = function () {
+            if (id && secId) {
+              window.AG_LOAD_SECTION(id, secId, function (e, d) { levelsScreen(id, secId, d); });
+            } else levelsScreen("", "", null);
+          };
           acts.appendChild(again); acts.appendChild(other);
           r.appendChild(acts);
           stage.appendChild(r);
@@ -1919,13 +1968,16 @@
         meta.textContent = "Question " + (i + 1) + " of " + pool.length;
         var q = pool[i];
         var card = h("div");
-        /* an ayah question shows the ayah itself first, in Arabic and large */
-        if (q.ar) {
+        /* an ayah question shows the ayah first, then its English line */
+        if (q.ar || q.en) {
           var ayw = h("div", "ag-ayah-wrap");
-          var ay = h("div", "ag-ayah big", esc(q.ar));
-          ay.setAttribute("dir", "rtl");
-          ay.setAttribute("lang", "ar");
-          ayw.appendChild(ay);
+          if (q.ar) {
+            var ay = h("div", "ag-ayah big", esc(q.ar));
+            ay.setAttribute("dir", "rtl");
+            ay.setAttribute("lang", "ar");
+            ayw.appendChild(ay);
+          }
+          if (q.en) ayw.appendChild(h("div", "ag-ayah-en", esc(q.en)));
           card.appendChild(ayw);
         }
         card.appendChild(h("div", "ag-q-text", esc(q.q)));
@@ -1962,16 +2014,19 @@
       step();
     }
 
-    /* deep links: /questions#quran  or  #quran/surah-112  or  #quran/surah-112/beginner */
+    /* deep links: /questions#quran  |  #quran/surah-2  |  #quran/surah-2/beginner */
     if (opts.science && metaOf(opts.science).items) {
       var sci = opts.science, sec = opts.section || "", lv = opts.level || "";
-      clear(body);
-      body.appendChild(h("div", "ag-note ag-center", "Loading the questions\u2026"));
-      window.AG_LOAD_SCIENCE ? window.AG_LOAD_SCIENCE(sci, function (err) {
-        if (err) { sciencesScreen(); return; }
-        if (sec) levelsScreen(sci, sec); else sectionsScreen(sci);
-        if (sec && lv) round(sci, sec, lv);
-      }) : sciencesScreen();
+      if (sec) {
+        clear(body);
+        body.appendChild(loading());
+        window.AG_LOAD_SECTION ? window.AG_LOAD_SECTION(sci, sec, function (err, data) {
+          if (err || !data) { sectionsScreen(sci); return; }
+          if (lv) round(sci, sec, lv, data); else levelsScreen(sci, sec, data);
+        }) : sectionsScreen(sci);
+      } else sectionsScreen(sci);
+    } else if (opts.level && (window.AG_QUESTIONS || {})[opts.level] && (window.AG_QUESTIONS[opts.level] || []).length) {
+      flatRound(opts.level);
     } else {
       sciencesScreen();
     }
