@@ -49,7 +49,7 @@
 </header>
 <div class="g-hero">
   <h1>Islamic Questions</h1>
-  <p>Three levels: Beginner, Intermediate and Advanced. Ten questions a round, with an explanation and a source for every answer.</p>
+  <p>Choose a science, then a section and a level. Ten questions a round, with an explanation and a source for every answer.</p>
 </div>
 <main class="g-wrap" style="max-width:1160px">
   <div id="ag-root"></div>
@@ -68,8 +68,11 @@
   var root=document.getElementById("ag-root");
   if(!root||!window.AcademyGames)return;
   function route(){
-    var lv=(location.hash||"").replace("#","");
-    AcademyGames.mountQuestions(root,{hideTitle:true,level:lv,onBack:function(){window.location.href="/games";}});
+    var parts=(location.hash||"").replace("#","").split("/");
+    var sci=parts[0]||"", sec=parts[1]||"", lv=parts[2]||"";
+    var qs=(location.search||"").replace(/^\?/,"").split("&");
+    qs.forEach(function(p){var kv=p.split("=");if(kv[0]==="sci")sci=decodeURIComponent(kv[1]||"");});
+    AcademyGames.mountQuestions(root,{hideTitle:true,science:sci,section:sec,level:lv,onBack:function(){window.location.href="/games";}});
   }
   window.addEventListener("hashchange",route);
   route();

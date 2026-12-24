@@ -212,3 +212,6 @@
 .ag-form{font-family:var(--ar);font-size:clamp(38px,11vw,58px);line-height:1.45;min-height:96px;color:var(--green);background:#fffdf6;border:2px solid var(--line);border-radius:14px;display:flex;align-items:center;justify-content:center}
 .ag-form.correct{border-color:var(--ok);background:var(--okbg)}
 .ag-form.wrong{border-color:var(--no);background:var(--nobg)}
+.ag-ayah.big{font-size:clamp(28px,7.4vw,42px)}
+.ag-level.off{opacity:.55}
+.ag-level.off .ag-btn{cursor:not-allowed}

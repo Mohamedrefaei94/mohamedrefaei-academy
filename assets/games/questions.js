@@ -1,107 +1,349 @@
-/* ELREFAEI ACADEMY: Islamic questions (verified, non-controversial material with its source) */
-window.AG_QUESTIONS = {
-  beginner: [
-    { q: "How many pillars does Islam have?", opts: ["Three", "Four", "Five", "Six"], a: 2,
-      why: "Islam is built on five acts of worship.", src: "Sahih al-Bukhari 8: the hadith of Ibn 'Umar" },
-    { q: "How many pillars of faith (iman) are there?", opts: ["Four", "Five", "Six", "Seven"], a: 2,
-      why: "Faith rests on six: Allah, His angels, His books, His messengers, the Last Day and His decree.", src: "Sahih Muslim 8: the hadith of Jibril" },
-    { q: "How many surahs are there in the Quran?", opts: ["100", "110", "114", "120"], a: 2,
-      why: "The Quran has 114 surahs.", src: "The standard mushaf" },
-    { q: "Which surah comes first in the Quran?", opts: ["Al-Baqarah", "Al-Fatihah", "An-Nas", "Al-Ikhlas"], a: 1,
-      why: "Al-Fatihah, the Opening, is the first surah.", src: "Quran 1:1" },
-    { q: "Which surah is the longest in the Quran?", opts: ["Al-Imran", "An-Nisa", "Al-Baqarah", "Al-Maidah"], a: 2,
-      why: "Al-Baqarah is the longest surah, with 286 ayahs.", src: "The standard mushaf" },
-    { q: "In which month do Muslims fast?", opts: ["Muharram", "Rajab", "Ramadan", "Shawwal"], a: 2,
-      why: "Fasting is prescribed in the month of Ramadan.", src: "Quran 2:185" },
-    { q: "How many daily prayers are there?", opts: ["Three", "Four", "Five", "Seven"], a: 2,
-      why: "Five prayers were made obligatory every day and night.", src: "Sahih al-Bukhari 4347: the hadith of Mu'adh" },
-    { q: "Which city do Muslims face in prayer?", opts: ["Madinah", "Jerusalem", "Makkah", "Taif"], a: 2,
-      why: "The qiblah is the Sacred Mosque, the Ka'bah in Makkah.", src: "Quran 2:144" },
-    { q: "What greeting do Muslims give each other?", opts: ["Good morning", "As-salamu alaykum", "Shukran", "Ahlan"], a: 1,
-      why: "It means 'peace be upon you'.", src: "Quran 6:54" },
-    { q: "Who is the last prophet?", opts: ["Musa", "Isa", "Muhammad (peace be upon him)", "Ibrahim"], a: 2,
-      why: "He is the seal of the prophets.", src: "Quran 33:40" },
-    { q: "Which angel brought the revelation to the Prophet?", opts: ["Mika'il", "Jibril", "Israfil", "Malik"], a: 1,
-      why: "Jibril (Gabriel) brought the Quran down to his heart.", src: "Quran 2:97" },
-    { q: "In which cave did the first revelation come?", opts: ["The cave of Hira", "The cave of Thawr", "The cave of Uhud", "The cave of Safa"], a: 0,
-      why: "The first revelation came to him in the cave of Hira.", src: "Sahih al-Bukhari 3: the hadith of 'A'ishah" },
-    { q: "Which surah was revealed first?", opts: ["Al-Fatihah", "Al-Alaq", "Al-Muddaththir", "Al-Baqarah"], a: 1,
-      why: "It begins with the word 'Read!'.", src: "Sahih al-Bukhari 3; Quran 96:1" },
-    { q: "Which book was given to Musa?", opts: ["The Injil", "The Zabur", "The Tawrah", "The Quran"], a: 2,
-      why: "Allah gave Musa the Scripture.", src: "Quran 2:87" },
-    { q: "How many juz' are there in the Quran?", opts: ["20", "30", "40", "60"], a: 1,
-      why: "The Quran is divided into 30 juz'.", src: "The standard mushaf" },
-    { q: "What is the Night of Power called?", opts: ["Laylat al-Qadr", "Laylat al-Isra", "Laylat al-Jumu'ah", "Laylat al-Eid"], a: 0,
-      why: "It is better than a thousand months.", src: "Quran 97:1-3" },
-    { q: "How many times does a pilgrim walk around the Ka'bah in tawaf?", opts: ["Three", "Five", "Seven", "Ten"], a: 2,
-      why: "Tawaf is seven circuits around the Ka'bah.", src: "The Prophet's Hajj: Sahih Muslim, Book of Hajj" },
-    { q: "Which is the first month of the Islamic year?", opts: ["Ramadan", "Muharram", "Shawwal", "Dhul-Hijjah"], a: 1,
-      why: "The Islamic year begins with Muharram.", src: "The Islamic calendar (well known)" }
-  ],
-  intermediate: [
-    { q: "Which surah is named after a woman?", opts: ["Maryam", "An-Nisa", "Al-Mujadilah", "Al-Mumtahanah"], a: 0,
-      why: "Surah 19 is named Maryam, after Mary, the mother of Isa.", src: "Quran 19:1" },
-    { q: "Which surah does not begin with the basmala?", opts: ["Al-Anfal", "At-Tawbah", "Yunus", "Hud"], a: 1,
-      why: "At-Tawbah, surah 9, is the only surah that does not open with the basmala.", src: "The standard mushaf" },
-    { q: "How many ayahs are in Al-Fatihah?", opts: ["Five", "Six", "Seven", "Eight"], a: 2,
-      why: "Al-Fatihah has seven ayahs.", src: "Quran 1:1-7" },
-    { q: "Which surah tells the story of the people of the cave?", opts: ["Al-Kahf", "Al-Anbiya", "Al-Qasas", "Al-A'raf"], a: 0,
-      why: "Surah 18 tells the story of the young men who slept in the cave.", src: "Quran 18:9-26" },
-    { q: "Which prophet is called Kalim Allah, the one Allah spoke to?", opts: ["Ibrahim", "Musa", "Isa", "Nuh"], a: 1,
-      why: "Allah spoke directly to Musa.", src: "Quran 4:164" },
-    { q: "Which surah contains Ayat al-Kursi?", opts: ["Al-Imran", "Al-Baqarah", "An-Nisa", "Al-Maidah"], a: 1,
-      why: "Ayat al-Kursi is verse 255 of Al-Baqarah.", src: "Quran 2:255" },
-    { q: "Which is the longest ayah in the Quran?", opts: ["Ayat al-Kursi", "Ayat al-Dayn", "Ayat an-Nur", "Ayat al-Qiblah"], a: 1,
-      why: "Ayat al-Dayn, about writing down a debt, is the longest ayah.", src: "Quran 2:282" },
-    { q: "Who was the first caliph after the Prophet?", opts: ["Umar ibn al-Khattab", "Abu Bakr as-Siddiq", "Uthman ibn Affan", "Ali ibn Abi Talib"], a: 1,
-      why: "Abu Bakr as-Siddiq led the Muslims after him.", src: "Agreed upon in the books of history and hadith" },
-    { q: "Which two surahs are called al-Mu'awwidhatayn?", opts: ["Al-Falaq and An-Nas", "Al-Ikhlas and Al-Kawthar", "Al-Fatihah and Al-Baqarah", "Al-Asr and Al-Qadr"], a: 0,
-      why: "They are the two surahs of seeking refuge with Allah.", src: "Quran 113-114" },
-    { q: "Which direction was the first qiblah?", opts: ["The Ka'bah", "Al-Aqsa in Jerusalem", "Madinah", "Mount Sinai"], a: 1,
-      why: "The qiblah was then changed to the Ka'bah.", src: "Quran 2:142-144" },
-    { q: "What is the sunnah prayer before Fajr?", opts: ["Two rak'ahs", "Three rak'ahs", "Four rak'ahs", "There is none"], a: 0,
-      why: "The Prophet never left two rak'ahs before Fajr.", src: "Sahih al-Bukhari 1182" },
-    { q: "Which surah is called the seven repeated verses?", opts: ["Al-Fatihah", "Al-Ikhlas", "Al-Kawthar", "Ya-Sin"], a: 0,
-      why: "Allah gave the Prophet seven of the repeated verses, and that is Al-Fatihah.", src: "Quran 15:87" },
-    { q: "In which surah is the story of Musa and al-Khidr?", opts: ["Al-Kahf", "Al-Qasas", "Taha", "Al-Anbiya"], a: 0,
-      why: "It is told in Surah Al-Kahf.", src: "Quran 18:60-82" },
-    { q: "Which rite is performed between Safa and Marwah?", opts: ["Tawaf", "Sa'i", "Wuquf", "Ihram"], a: 1,
-      why: "Sa'i is seven times between Safa and Marwah.", src: "Quran 2:158" },
-    { q: "What is the rate of zakat on silver and money?", opts: ["One tenth", "One twentieth", "One fortieth", "One hundredth"], a: 2,
-      why: "It is one fortieth, 2.5%, after a full lunar year.", src: "Sahih al-Bukhari 1454" },
-    { q: "Which companion is called Dhun-Nurayn, of the two lights?", opts: ["Uthman ibn Affan", "Talhah", "Az-Zubayr", "Sa'd ibn Abi Waqqas"], a: 0,
-      why: "Uthman married two daughters of the Prophet.", src: "Well known in the books of the companions" }
-  ],
-  advanced: [
-    { q: "Which surah is the only one named after a metal?", opts: ["Al-Hadid", "Adh-Dhahab", "Al-Fiddah", "An-Nuhas"], a: 0,
-      why: "Al-Hadid means iron.", src: "Quran 57:1" },
-    { q: "Which surah begins with the word 'Tabaraka'?", opts: ["Al-Mulk", "Al-Qalam", "Al-Haqqah", "Al-Ma'arij"], a: 0,
-      why: "Al-Mulk opens with 'Blessed is the One in whose hand is all rule'.", src: "Quran 67:1" },
-    { q: "Which prophet is named most often in the Quran?", opts: ["Ibrahim", "Musa", "Isa", "Nuh"], a: 1,
-      why: "Musa is mentioned more often than any other prophet.", src: "The Quran index of names" },
-    { q: "How many young men does the Quran say were in the cave?", opts: ["Three", "Five", "Seven", "It does not say; Allah knows best"], a: 3,
-      why: "The Quran reports the guesses and then says 'My Lord knows best their number'.", src: "Quran 18:22" },
-    { q: "In which surah is the verse 'This day I have perfected for you your religion'?", opts: ["Al-Maidah", "Al-Baqarah", "An-Nisa", "Al-An'am"], a: 0,
-      why: "It is in Surah Al-Maidah.", src: "Quran 5:3" },
-    { q: "Which surah opens with the night journey of the Prophet?", opts: ["Al-Isra", "Al-Kahf", "An-Najm", "Al-Qadr"], a: 0,
-      why: "Surah 17 opens with the journey from Makkah to Jerusalem.", src: "Quran 17:1" },
-    { q: "What share does a single daughter get when there are no sons?", opts: ["One half", "One third", "One quarter", "One eighth"], a: 0,
-      why: "A single daughter gets one half.", src: "Quran 4:11" },
-    { q: "Which surah tells the story of the people of the elephant?", opts: ["Al-Fil", "Quraysh", "Al-Ma'un", "Al-Kawthar"], a: 0,
-      why: "Surah 105 tells how Allah destroyed the army of Abrahah.", src: "Quran 105:1" },
-    { q: "Which is the last surah of the Quran?", opts: ["An-Nas", "Al-Falaq", "Al-Ikhlas", "Al-Masad"], a: 0,
-      why: "An-Nas, surah 114, is the last surah.", src: "The standard mushaf" },
-    { q: "How many surahs begin with the disjoint letters?", opts: ["14", "21", "29", "36"], a: 2,
-      why: "29 surahs open with letters such as Alif Lam Mim.", src: "The standard mushaf" },
-    { q: "How many years did the Prophet receive revelation in Makkah?", opts: ["10", "13", "20", "23"], a: 1,
-      why: "Thirteen years in Makkah, then ten in Madinah.", src: "The seerah (well established)" },
-    { q: "Which was the first mosque the Prophet built after the Hijrah?", opts: ["Masjid Quba", "Masjid an-Nabi", "Masjid al-Aqsa", "Masjid al-Qiblatayn"], a: 0,
-      why: "He built Masjid Quba before entering Madinah.", src: "The seerah (well established)" },
-    { q: "Which surah contains the verse about the changing of the qiblah?", opts: ["Al-Baqarah", "Al-Imran", "An-Nisa", "Al-Maidah"], a: 0,
-      why: "Verse 144 of Al-Baqarah announces the change toward the Ka'bah.", src: "Quran 2:144" },
-    { q: "Which surah is named 'The Ranks'?", opts: ["As-Saff", "As-Saffat", "Az-Zumar", "Al-Jumu'ah"], a: 0,
-      why: "As-Saff means the ranks.", src: "Quran 61:1" },
-    { q: "In which surah does the Quran describe itself as a Book whose verses are perfected and then explained in detail?", opts: ["Hud", "Yusuf", "Al-An'am", "Al-Kahf"], a: 0,
-      why: "Surah Hud opens with this description.", src: "Quran 11:1" }
-  ]
+/* ELREFAEI ACADEMY: the Islamic sciences, their sections and their counts.
+   The questions themselves live one file per science in /assets/games/questions/ and are
+   loaded only when that science is chosen, so the page stays light however large the bank grows.
+   A new science is one more file in that folder plus its line in AG_SCIENCES: the engine does not change. */
+window.AG_SCIENCES = {
+ "order": [
+  "quran",
+  "tafsir",
+  "hadith",
+  "fiqh"
+ ],
+ "meta": {
+  "quran": {
+   "title": "Quran",
+   "items": 10,
+   "sections": [
+    {
+     "id": "surah-1",
+     "title": "Surah Al-Fatihah (1)",
+     "level": "beginner",
+     "counts": {
+      "beginner": 3,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "surah-103",
+     "title": "Surah Al-Asr (103)",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "surah-108",
+     "title": "Surah Al-Kawthar (108)",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "surah-112",
+     "title": "Surah Al-Ikhlas (112)",
+     "level": "beginner",
+     "counts": {
+      "beginner": 2,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "surah-113",
+     "title": "Surah Al-Falaq (113)",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "surah-114",
+     "title": "Surah An-Nas (114)",
+     "level": "beginner",
+     "counts": {
+      "beginner": 2,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    }
+   ],
+   "counts": {
+    "beginner": 10,
+    "intermediate": 0,
+    "advanced": 0
+   },
+   "games": 1
+  },
+  "tafsir": {
+   "title": "Tafsir",
+   "items": 10,
+   "sections": [
+    {
+     "id": "surah-1",
+     "title": "Surah Al-Fatihah (1)",
+     "level": "beginner",
+     "counts": {
+      "beginner": 4,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "surah-103",
+     "title": "Surah Al-Asr (103)",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "surah-108",
+     "title": "Surah Al-Kawthar (108)",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "surah-109",
+     "title": "Surah Al-Kafirun (109)",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "surah-112",
+     "title": "Surah Al-Ikhlas (112)",
+     "level": "beginner",
+     "counts": {
+      "beginner": 2,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "surah-113",
+     "title": "Surah Al-Falaq (113)",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    }
+   ],
+   "counts": {
+    "beginner": 10,
+    "intermediate": 0,
+    "advanced": 0
+   },
+   "games": 1
+  },
+  "hadith": {
+   "title": "Hadith",
+   "items": 10,
+   "sections": [
+    {
+     "id": "intention",
+     "title": "Intentions",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "faith",
+     "title": "Faith and brotherhood",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "quran-virtue",
+     "title": "The virtue of the Quran",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "anger",
+     "title": "Anger and self-control",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "speech",
+     "title": "Guarding the tongue",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "prayer",
+     "title": "Prayer",
+     "level": "beginner",
+     "counts": {
+      "beginner": 2,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "fasting",
+     "title": "Fasting",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "ease",
+     "title": "Ease in teaching",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "heart",
+     "title": "The heart",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    }
+   ],
+   "counts": {
+    "beginner": 10,
+    "intermediate": 0,
+    "advanced": 0
+   },
+   "games": 1
+  },
+  "fiqh": {
+   "title": "Fiqh",
+   "items": 10,
+   "sections": [
+    {
+     "id": "tahara",
+     "title": "Purification",
+     "level": "beginner",
+     "counts": {
+      "beginner": 2,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "salah",
+     "title": "Prayer",
+     "level": "beginner",
+     "counts": {
+      "beginner": 3,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "zakat",
+     "title": "Zakat",
+     "level": "beginner",
+     "counts": {
+      "beginner": 2,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "sawm",
+     "title": "Fasting",
+     "level": "beginner",
+     "counts": {
+      "beginner": 2,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    },
+    {
+     "id": "hajj",
+     "title": "Hajj",
+     "level": "beginner",
+     "counts": {
+      "beginner": 1,
+      "intermediate": 0,
+      "advanced": 0
+     }
+    }
+   ],
+   "counts": {
+    "beginner": 10,
+    "intermediate": 0,
+    "advanced": 0
+   },
+   "games": 1
+  }
+ }
 };
+window.AG_SCIENCE_BANK = window.AG_SCIENCE_BANK || {};
+window.AG_QUESTIONS = { beginner: [], intermediate: [], advanced: [] };
+(function () {
+  var files = {};
+  AG_SCIENCES.order.forEach(function (id) { files[id] = "/assets/games/questions/" + id + ".js"; });
+  var waiting = {};
+  window.AG_SCIENCE_FILE = files;
+  window.AG_LOAD_SCIENCE = function (id, done) {
+    if (window.AG_SCIENCE_BANK[id]) { window.AG_QUESTIONS = window.AG_SCIENCE_BANK[id].levels; done && done(null); return; }
+    if (waiting[id]) { waiting[id].push(done); return; }
+    if (!files[id]) { done && done(new Error("unknown science")); return; }
+    waiting[id] = done ? [done] : [];
+    var s = document.createElement("script");
+    s.src = files[id];
+    s.async = true;
+    s.onload = function () {
+      if (window.AG_SCIENCE_BANK[id]) window.AG_QUESTIONS = window.AG_SCIENCE_BANK[id].levels;
+      (waiting[id] || []).forEach(function (f) { f && f(null); });
+      waiting[id] = [];
+    };
+    s.onerror = function () {
+      (waiting[id] || []).forEach(function (f) { f && f(new Error("could not load " + id)); });
+      waiting[id] = [];
+    };
+    document.head.appendChild(s);
+  };
+})();
