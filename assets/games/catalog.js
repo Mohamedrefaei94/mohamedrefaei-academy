@@ -45,10 +45,10 @@
   var TEMPLATES = [
     { base: "sound-match",   group: "letters", title: "Letter and Sound",  sub: "See the letter, pick the sound it makes.",        packs: LETTER_PACKS,  key: "letters" },
     { base: "missing-letter", group: "letters", title: "Missing Letter",   sub: "One letter is missing from the alphabet row.",    packs: LETTER_PACKS,  key: "letters" },
-    { base: "find-letter",   group: "letters", title: "Find the Letter",   sub: "A grid of letters. Tap the one you are asked for.", packs: LETTER_PACKS, key: "letters" },
-    { base: "letter-shapes", group: "letters", title: "Letter Shapes",     sub: "The same letter at the start, middle and end of a word.", packs: LETTER_PACKS, key: "letters" },
-    { base: "listen-pick",  group: "letters", title: "Hear and Pick",  sub: "Listen to the letter name, then tap the letter you heard.", packs: LETTER_PACKS, key: "letters" },
-    { base: "hear-write",   group: "letters", title: "Hear and Write", sub: "Listen to the letter name, then tap it on the whole alphabet.", packs: LETTER_PACKS, key: "letters" },
+    { base: "find-letter",   group: "letters", title: "Find the Letter",   sub: "A grid of letters. Tap the one you are asked for.", packs: null, key: null },
+    { base: "letter-shapes", group: "letters", title: "Letter Shapes",     sub: "The same letter at the start, middle and end of a word.", packs: null, key: null },
+    { base: "listen-pick",  group: "letters", title: "Hear and Pick",  sub: "Listen to the letter name, then tap the letter you heard.", packs: null, key: null },
+    { base: "hear-write",   group: "letters", title: "Hear and Write", sub: "Listen to the letter name, then tap it on the whole alphabet.", packs: null, key: null },
     { base: "tanween-type",   group: "words", title: "Which Tanween?", sub: "Read the word and say which tanween it ends with.", packs: null, key: null },
     { base: "madd-type",      group: "words", title: "Which Madd?",     sub: "Read the word and find the madd letter.", packs: null, key: null },
     { base: "sukun-letter",   group: "words", title: "Find the Sukun",  sub: "One letter carries a sukun. Which one?", packs: null, key: null },
@@ -74,7 +74,6 @@
     var packs = t.packs || [null];
     packs.forEach(function (pk) {
       LEVELS.forEach(function (lv) {
-        if (!t.key && lv.id !== "intermediate") return; /* games with no content packs are one game each */
         var pack = { rounds: lv.rounds };
         if (t.key) pack[t.key] = pk[t.key];
         var id = t.base + (pk ? "-" + packs.indexOf(pk) : "") + "-" + lv.id;

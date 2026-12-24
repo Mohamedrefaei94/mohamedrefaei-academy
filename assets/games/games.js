@@ -85,6 +85,18 @@
     setTimeout(then, wait);
   }
 
+  /* a letter round walks the whole alphabet and remembers where it stopped on this device */
+  function rotatedLetters(n) {
+    var base = D.letters, cur = 0;
+    try { cur = parseInt(localStorage.getItem("ag-letter-cursor") || "0", 10) || 0; } catch (e) {}
+    if (cur < 0 || cur >= base.length) cur = 0;
+    var out = [];
+    for (var i = 0; i < base.length; i++) out.push(base[(cur + i) % base.length]);
+    var take = out.slice(0, Math.min(n, base.length));
+    try { localStorage.setItem("ag-letter-cursor", String((cur + take.length) % base.length)); } catch (e) {}
+    return take;
+  }
+
   /* ---------- stars (kept on the device only) ---------- */
   function starsGet() { try { return parseInt(localStorage.getItem("ag-stars") || "0", 10) || 0; } catch (e) { return 0; } }
   function starsAdd(n) {
@@ -326,7 +338,7 @@
     id: "sound-match", group: "letters", title: "Letter and Sound", icon: I.letters,
     sub: "See the letter, pick the sound it makes.",
     start: function (stage, api) {
-      var pool = shuffle(bank("letters", D.letters)), i = 0, right = 0;
+      var pool = rotatedLetters(roundsFor(8)), i = 0, right = 0;
       var bar = progressBar(pool.length);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -384,7 +396,7 @@
           return;
         }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
-        var start = Math.floor(Math.random() * (L.length - 5));
+        var start = Math.max(0, Math.min(L.length - 5, D.letters.indexOf(rotatedLetters(1)[0])));
         var run = L.slice(start, start + 5);
         var gap = 1 + Math.floor(Math.random() * 3);
         body.appendChild(h("div", "ag-prompt ag-center", "Which letter is missing?"));
@@ -426,7 +438,7 @@
     id: "word-builder", group: "words", title: "Build the Word", icon: I.word,
     sub: "Put the letters in order to make the word.",
     start: function (stage, api) {
-      var rounds = bank("letters", D.letters).length, i = 0, right = 0;
+      var rounds = roundsFor(8), i = 0, right = 0;
       var bar = progressBar(rounds);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -478,7 +490,7 @@
     id: "meaning-match", group: "words", title: "Word and Meaning", icon: I.word,
     sub: "Read the Arabic word and pick its English meaning.",
     start: function (stage, api) {
-      var rounds = bank("letters", D.letters).length, i = 0, right = 0;
+      var rounds = roundsFor(8), i = 0, right = 0;
       var bar = progressBar(rounds);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -564,7 +576,7 @@
     id: "letter-hunt", group: "words", title: "Hidden Letter", icon: I.word,
     sub: "One letter is missing from the word. Which one?",
     start: function (stage, api) {
-      var rounds = bank("letters", D.letters).length, i = 0, right = 0;
+      var rounds = roundsFor(8), i = 0, right = 0;
       var bar = progressBar(rounds);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -854,7 +866,7 @@
     id: "listen-pick", group: "letters", title: "Hear and Pick", icon: I.letters,
     sub: "Listen to the letter name, then tap the letter you heard.",
     start: function (stage, api) {
-      var pool = shuffle(bank("letters", D.letters)), i = 0, right = 0;
+      var pool = rotatedLetters(roundsFor(8)), i = 0, right = 0;
       var bar = progressBar(pool.length);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -901,7 +913,7 @@
     id: "hear-write", group: "letters", title: "Hear and Write", icon: I.grid,
     sub: "Listen to the letter name, then tap it on the whole alphabet.",
     start: function (stage, api) {
-      var pool = shuffle(bank("letters", D.letters)), i = 0, right = 0;
+      var pool = rotatedLetters(roundsFor(8)), i = 0, right = 0;
       var bar = progressBar(pool.length);
       stage.appendChild(bar.el);
       var body = h("div");
