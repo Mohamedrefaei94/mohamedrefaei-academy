@@ -94,6 +94,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-acti
   .group{padding:3px 4px;gap:3px}
   .sw{width:20px;height:20px}
   #zoomctl{bottom:10px;left:10px}
+  #hint{bottom:72px;font-size:11px;max-width:calc(100vw - 24px);text-align:center;line-height:1.5}
 }
 body.night #bg,body.night #ink{filter:invert(1) hue-rotate(180deg)}
 body.zen .tools,body.zen .topbar,body.zen .enc{display:none!important}
@@ -1755,6 +1756,8 @@ function startRec(withCam){
     catch(err){toast("التسجيل مش مدعوم في المتصفح ده");ms.getTracks().forEach(function(t){t.stop();});return;}
     var chunks=[];
     rec.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data);};
+    rec.onerror=function(){toast("التسجيل وقف فجأة — جرّب تاني. لو الملف طلع فاضي، اقفل الصفحة وافتحها من جديد.");try{ms.getTracks().forEach(function(t){t.stop();});}catch(e){};if(pip&&pip.parentNode)pip.parentNode.removeChild(pip);recState=null;recOverlay();};
+    try{if("wakeLock" in navigator){navigator.wakeLock.request("screen").then(function(w){window.__wl=w;}).catch(function(){});}}catch(e){}
     rec.onstop=function(){
       var type=(rec.mimeType||mime||"video/webm");
       recBlob=new Blob(chunks,{type:type});
@@ -1762,14 +1765,23 @@ function startRec(withCam){
       if(pip&&pip.parentNode)pip.parentNode.removeChild(pip);
       if(recState&&recState.tick)clearInterval(recState.tick);
       recState=null;recOverlay();
+      try{if(window.__wl){window.__wl.release();window.__wl=null;}}catch(e){}
       var isMp4=type.indexOf("mp4")>=0;
       var mb=(recBlob.size/1048576).toFixed(1);
       openSheet('<h3>التسجيل خلص</h3><div style="font-size:14px;color:#3a3a2e;line-height:1.9">الحجم: '+mb+' ميجا<br>الصيغة: '+(isMp4?"MP4 — جاهز للرفع على يوتيوب من الموبايل":"WEBM — يوتيوب بيقبله كمان، ولو عايز MP4 حوّله بأي محوّل")+'</div><div class="row" style="margin-top:14px"><button id="recDl">حمّل الفيديو على جهازي</button><button class="ghost" id="recClose">تم</button></div>');
       $("recDl").onclick=function(){
-        var a=document.createElement("a");
-        a.download="saboora-"+new Date().toISOString().slice(0,16).replace(/[:T]/g,"-")+(isMp4?".mp4":".webm");
-        a.href=URL.createObjectURL(recBlob);a.click();
-        toast("الفيديو نزل على جهازك");
+        var name="saboora-"+new Date().toISOString().slice(0,16).replace(/[:T]/g,"-")+(isMp4?".mp4":".webm");
+        function dl(){
+          var a=document.createElement("a");
+          a.download=name;a.href=URL.createObjectURL(recBlob);
+          document.body.appendChild(a);a.click();
+          setTimeout(function(){try{URL.revokeObjectURL(a.href);}catch(e){}if(a.parentNode)a.parentNode.removeChild(a);},4000);
+          toast("الفيديو نزل — على الآيباد لو مفتحش، دوّر عليه في تطبيق Files ← Downloads");
+        }
+        var f=null;try{f=new File([recBlob],name,{type:recBlob.type||(isMp4?"video/mp4":"video/webm")});}catch(e){}
+        if(f&&navigator.canShare&&navigator.canShare({files:[f]})){
+          navigator.share({files:[f],title:name}).then(function(){toast("اختار «حفظ في الملفات»");}).catch(function(){dl();});
+        }else{dl();}
       };
       $("recClose").onclick=closeSheet;
     };
