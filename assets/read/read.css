@@ -1,0 +1,71 @@
+/* ELREFAEI ACADEMY — Learn to Read. Ornament is generated SVG: geometry and plants only. */
+.rd{max-width:1080px}
+.rd-wrap{max-width:1080px;margin:0 auto;padding:26px 5% 64px}
+.rd-hero{position:relative;overflow:hidden}
+.rd-hero::before{content:"";position:absolute;inset:0;opacity:.16;pointer-events:none;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><g fill='none' stroke='%23d6ad58' stroke-width='1.4'><path d='M60 6 74 32 100 46 74 60 60 86 46 60 20 46 46 32Z'/><path d='M60 22 68 38 84 46 68 54 60 70 52 54 36 46 52 38Z'/><circle cx='60' cy='46' r='4'/></g></svg>");
+  background-size:120px 120px}
+.rd-hero>*{position:relative}
+
+/* hub */
+.rd-stages{display:grid;grid-template-columns:1fr;gap:14px;margin:18px 0 8px}
+@media(min-width:760px){.rd-stages{grid-template-columns:1fr 1fr}}
+.rd-stage{display:flex;gap:14px;align-items:flex-start;text-align:left;background:#fff;border:1px solid #e6dfc9;
+  border-bottom:4px solid #d6ad58;border-radius:16px;padding:16px 18px;box-shadow:0 6px 22px #00000012;
+  transition:transform .15s ease,box-shadow .15s ease}
+.rd-stage:hover{transform:translateY(-2px);box-shadow:0 10px 26px #0000001f}
+.rd-num{flex:0 0 46px;width:46px;height:46px;border-radius:14px;background:#092b24;color:#d6ad58;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px}
+.rd-body{flex:1 1 auto;min-width:0}
+.rd-title{font-weight:800;color:#092b24;font-size:18px;line-height:1.35}
+.rd-ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro","Noto Naskh Arabic",serif;
+  font-size:1.15em;color:#0f6b52;margin-left:8px;direction:rtl;unicode-bidi:isolate}
+.rd-sub{color:#5b6b63;font-size:14px;margin-top:3px;line-height:1.5}
+.rd-meta{color:#7b8a82;font-size:13px;margin-top:6px}
+
+/* stage */
+.rd-stage-progress{height:12px;border-radius:999px;margin:10px 0 4px}
+.rd-lessons{display:grid;grid-template-columns:1fr;gap:10px;margin:16px 0 8px}
+@media(min-width:700px){.rd-lessons{grid-template-columns:1fr 1fr}}
+.rd-lesson{display:flex;gap:12px;align-items:center;text-align:left;background:#fff;border:1px solid #e6dfc9;
+  border-radius:14px;padding:12px 14px;min-height:64px}
+.rd-lesson:hover{border-color:#d6ad58}
+.rd-lesson.done{background:#f6fbf8;border-color:#bfe3d1}
+.rd-lnum{flex:0 0 34px;width:34px;height:34px;border-radius:10px;background:#f3efe2;color:#092b24;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
+.rd-lesson.done .rd-lnum{background:#1e8f5f;color:#fff}
+.rd-ltitle{font-weight:800;color:#092b24;font-size:16px}
+.rd-lsub{color:#5b6b63;font-size:13px;margin-top:2px;line-height:1.45}
+.rd-stars{flex:0 0 auto;color:#d6ad58;font-size:16px;letter-spacing:1px;animation:rd-twinkle 2.6s ease-in-out infinite}
+@keyframes rd-twinkle{0%,100%{opacity:1}50%{opacity:.55}}
+
+/* lesson */
+.rd-steps{display:flex;gap:8px;margin:8px 0 14px;flex-wrap:wrap}
+.rd-dot{font-size:13px;font-weight:700;color:#8a9a92;background:#f3efe2;border-radius:999px;padding:6px 14px}
+.rd-dot.on{background:#092b24;color:#fff}
+.rd-dot.done{background:#1e8f5f;color:#fff}
+.rd-lesson-title{font-size:clamp(22px,3vw,30px)}
+.rd-film{background:#fff;border:1px solid #e6dfc9;border-radius:16px;padding:10px;margin:14px 0 6px;
+  box-shadow:0 6px 20px #0000000f}
+.rd-film-canvas{display:block;width:100%;height:auto;border-radius:12px}
+.rd-film-row{display:flex;gap:10px;justify-content:center;margin-top:10px;flex-wrap:wrap}
+.rd-trace-canvas{display:block;width:100%;height:auto;border-radius:14px;border:2px dashed #d6ad58;
+  touch-action:none;background:#f3efe2;margin-top:8px}
+.rd-meaning{font-size:20px;color:#0f6b52;font-weight:700;text-align:center;margin:6px 0}
+.rd-line{color:#3c4a44;font-size:16px;margin:6px 0;line-height:1.6}
+.rd-label{font-weight:800;color:#092b24;margin:18px 0 4px;font-size:16px}
+.rd-pdf{margin-top:18px;padding:14px 16px;border:1px dashed #d6ad58;border-radius:14px;background:#fffdf6;text-align:center}
+.rd-pdf-note{color:#7b8a82;font-size:13px;margin-top:8px}
+
+/* option text inside a question */
+.ag-opt-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro","Noto Naskh Arabic",serif;
+  font-size:26px;line-height:1.5;color:#092b24;direction:rtl;unicode-bidi:isolate}
+.ag-opt-ar.big{font-size:34px}
+.ag-opt-sub{display:block;font-size:13px;color:#7b8a82}
+.rd .ag-ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro","Noto Naskh Arabic",serif;
+  direction:rtl;unicode-bidi:isolate;color:#092b24;font-size:30px;text-align:center;line-height:1.6;margin:8px 0}
+.rd .ag-ar.big{font-size:clamp(40px,8vw,64px)}
+.rd .ag-en{text-align:center;color:#0f6b52;font-size:16px;font-weight:700}
+.rd .ag-progress{background:#efe9d6;border-radius:999px;overflow:hidden;height:10px}
+.rd .ag-progress i{display:block;height:100%;background:linear-gradient(90deg,#1e8f5f,#d6ad58);border-radius:999px;transition:width .3s ease}
+@media(prefers-reduced-motion:reduce){.rd-stars{animation:none}}
