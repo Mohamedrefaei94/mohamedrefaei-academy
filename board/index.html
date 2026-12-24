@@ -156,6 +156,10 @@ body.zen #zenExit{display:inline-flex}
     <button class="tb" data-tool="arrow" title="سهم"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h16"/><path d="M14 7l5 5-5 5"/></svg></button>
     <button class="tb" data-tool="note" title="ملاحظة لاصقة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v11l-5 5H5z"/><path d="M19 15h-5v5"/><path d="M8 8h8M8 12h5"/></svg></button>
     <button class="tb" data-tool="stamp" title="طوابع ورموز"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></button>
+    <button class="tb" data-tool="tri" title="مثلث"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 4l8 15H4z"/></svg></button>
+    <button class="tb" data-tool="star" title="نجمة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3.6l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.8l5.9-.9z"/></svg></button>
+    <button class="tb" data-tool="rectF" title="مستطيل ممصّت"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" stroke="currentColor" stroke-width="1.6"><rect x="4" y="6" width="16" height="12" rx="2"/></svg></button>
+    <button class="tb" data-tool="circleF" title="دايرة ممصّتة"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor"><ellipse cx="12" cy="12" rx="8" ry="7"/></svg></button>
     <button class="tb" data-tool="text" title="كتابة نص"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h14"/><path d="M12 6v13"/><path d="M8.5 19h7"/></svg></button>
   </div>
   <div class="group" data-more="1">
@@ -230,7 +234,8 @@ body.zen #zenExit{display:inline-flex}
 (function(){
 "use strict";
 var PAL=["#092b24","#b23b3b","#2a6ea8","#1e8f5f","#c98a1a","#6b4fa0"];
-var TOOLS=["pen","pencil","hl","brush","eraser","line","rect","circle","arrow","text","marker","chalk","spray","eraserObj","note"];
+var TOOLS=["pen","pencil","hl","brush","eraser","line","rect","circle","arrow","text","marker","chalk","spray","eraserObj","note","rectF","circleF","tri","star"];
+var SHAPE_TOOLS=["line","rect","circle","arrow","rectF","circleF","tri","star"];
 var PAPER="#fffdf6";
 var $=function(id){return document.getElementById(id);};
 var bgC=$("bg"),inkC=$("ink"),fxC=$("fx"),stage=$("stage");
@@ -367,6 +372,17 @@ function drawShape(ctx,st){
   var x1=st[3],y1=st[4],x2=st[5],y2=st[6];
   ctx.beginPath();
   if(st[0]==="line"){ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke();}
+  else if(st[0]==="rectF"){ctx.fillRect(Math.min(x1,x2),Math.min(y1,y2),Math.abs(x2-x1),Math.abs(y2-y1));}
+  else if(st[0]==="circleF"){var cfx=(x1+x2)/2,cfy=(y1+y2)/2;ctx.ellipse(cfx,cfy,Math.abs(x2-x1)/2,Math.abs(y2-y1)/2,0,0,Math.PI*2);ctx.fill();}
+  else if(st[0]==="tri"||st[0]==="triF"){
+    var tmx=(x1+x2)/2;ctx.moveTo(tmx,Math.min(y1,y2));ctx.lineTo(Math.max(x1,x2),Math.max(y1,y2));ctx.lineTo(Math.min(x1,x2),Math.max(y1,y2));ctx.closePath();
+    if(st[0]==="triF")ctx.fill();else ctx.stroke();
+  }
+  else if(st[0]==="star"){
+    var scx=(x1+x2)/2,scy=(y1+y2)/2,R=Math.max(Math.abs(x2-x1),Math.abs(y2-y1))/2,r2=R*0.45;
+    for(var si=0;si<10;si++){var ang=-Math.PI/2+si*Math.PI/5,rr=(si%2?r2:R);var px=scx+rr*Math.cos(ang),py=scy+rr*Math.sin(ang);if(si===0)ctx.moveTo(px,py);else ctx.lineTo(px,py);}
+    ctx.closePath();ctx.stroke();
+  }
   else if(st[0]==="rect"){ctx.strokeRect(Math.min(x1,x2),Math.min(y1,y2),Math.abs(x2-x1),Math.abs(y2-y1));}
   else if(st[0]==="circle"){var cx=(x1+x2)/2,cy=(y1+y2)/2,rx=Math.abs(x2-x1)/2,ry=Math.abs(y2-y1)/2;ctx.ellipse(cx,cy,rx,ry,0,0,Math.PI*2);ctx.stroke();}
   else if(st[0]==="arrow"){
@@ -535,7 +551,7 @@ function textBBox(st){
 function strokeBBox(st){
   if(st[0]==="note")return {x:st[3],y:st[4],w:st[5],h:st[6]};
   if(st[0]==="text")return textBBox(st);
-  if(st[0]==="line"||st[0]==="rect"||st[0]==="circle"||st[0]==="arrow"){
+  if(SHAPE_TOOLS.indexOf(st[0])>=0){
     var x0=Math.min(st[3],st[5]),x1=Math.max(st[3],st[5]);
     var y0=Math.min(st[4],st[6]),y1=Math.max(st[4],st[6]);
     var pad=Math.max(6,st[2]);
@@ -562,6 +578,10 @@ function distStroke(st,wx,wy){
     return d;
   }
   if(st[0]==="line"||st[0]==="arrow")return distSeg(wx,wy,st[3],st[4],st[5],st[6]);
+  if(st[0]==="rectF"||st[0]==="circleF"||st[0]==="tri"||st[0]==="triF"||st[0]==="star"){
+    var bx0=Math.min(st[3],st[5]),bx1=Math.max(st[3],st[5]),by0=Math.min(st[4],st[6]),by1=Math.max(st[4],st[6]);
+    return (wx>=bx0&&wx<=bx1&&wy>=by0&&wy<=by1)?0:1e9;
+  }
   var best=1e9;
   if(st.length===5)return Math.hypot(wx-st[3],wy-st[4]);
   for(var i=3;i<st.length-2;i+=2)best=Math.min(best,distSeg(wx,wy,st[i],st[i+1],st[i+2],st[i+3]));
@@ -677,7 +697,7 @@ function scheduleDraw(){
   requestAnimationFrame(function(){redrawPending=false;drawInk();drawOverlay();});
 }
 function slim(st){
-  if(["line","rect","circle","arrow","text","note"].indexOf(st[0])>=0)return st;
+  if(["text","note"].indexOf(st[0])>=0||SHAPE_TOOLS.indexOf(st[0])>=0)return st;
   var out=[st[0],st[1],st[2]],lx=null,ly=null;
   for(var i=3;i<st.length;i+=2){
     var x=st[i],y=st[i+1];
@@ -709,7 +729,7 @@ function down(e){
   if(tool==="text"){askText(w);return;}
   if(tool==="note"){askNote(w);return;}
   if(tool==="stamp"){var bs=snapshot();page().s.push(["text",color,Math.max(12,Math.round(size*3)),w[0],w[1],pendingStamp]);commit(bs);drawScene();return;}
-  if(["line","rect","circle","arrow"].indexOf(tool)>=0){
+  if(SHAPE_TOOLS.indexOf(tool)>=0){
     drawing=true;curStroke=[tool,inkColor(color),size,w[0],w[1],w[0],w[1]];return;
   }
   drawing=true;
@@ -732,7 +752,7 @@ function move(e){
   if(tool==="laser"){laserPoint(ptS(e));return;}
   if(!curStroke)return;
   var w=ptW(e);
-  if(["line","rect","circle","arrow"].indexOf(curStroke[0])>=0){
+  if(SHAPE_TOOLS.indexOf(curStroke[0])>=0){
     curStroke[5]=w[0];curStroke[6]=w[1];scheduleDraw();return;
   }
   curStroke.push(w[0],w[1]);
@@ -750,7 +770,7 @@ function up(e){
   drawing=false;
   if(tool==="laser")return;
   if(curStroke){
-    if(e&&["line","rect","circle","arrow"].indexOf(curStroke[0])>=0){
+    if(e&&SHAPE_TOOLS.indexOf(curStroke[0])>=0){
       var w=ptW(e);curStroke[5]=w[0];curStroke[6]=w[1];
     }
     var before=snapshot();
@@ -1079,7 +1099,7 @@ function packBin(){
         var enc=new TextEncoder().encode(String(st[5]));
         w.v(enc.length);
         for(var i=0;i<enc.length;i++)w.b.push(enc[i]);
-      }else if(t>=5&&t<=8){
+      }else if(SHAPE_TOOLS.indexOf(st[0])>=0){
         w.z(Math.round(st[3]*10));w.z(Math.round(st[4]*10));
         w.z(Math.round(st[5]*10));w.z(Math.round(st[6]*10));
       }else{
@@ -1117,7 +1137,7 @@ function unpackBin(bytes){
         var tx=r.z()/10,ty=r.z()/10,ln=r.v(),bs=[];
         for(var i=0;i<ln;i++)bs.push(r.b[r.i++]);
         strokes.push(["text",col,sz,tx,ty,new TextDecoder().decode(new Uint8Array(bs))]);
-      }else if(["line","rect","circle","arrow"].indexOf(tool)>=0){
+      }else if(SHAPE_TOOLS.indexOf(tool)>=0){
         strokes.push([tool,col,sz,r.z()/10,r.z()/10,r.z()/10,r.z()/10]);
       }else{
         var n=r.v(),st=[tool,col,sz],px=0,py=0;
