@@ -772,6 +772,7 @@ function openBookReader(pages,title){
   html+='</div></div>';
   var el=document.getElementById("bookReader");
   if(!el){el=document.createElement("div");el.id="bookReader";document.body.appendChild(el);}
+  el.setAttribute("dir",(window.__blang==="ar")?"rtl":"ltr");
   el.innerHTML=html;el.classList.add("on");
   document.getElementById("brBack").onclick=closeBookReader;
   document.getElementById("brPrev").onclick=function(){bookGo(bookState.cur-1);};
