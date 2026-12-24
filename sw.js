@@ -1,6 +1,6 @@
 /* ELREFAEI ACADEMY service worker — offline shell for the site */
-const CACHE = "ea-v3";
-const SHELL = ["/", "/index.html", "/assets/pages.css", "/assets/pages.js", "/manifest.json", "/assets/icon-192.png", "/assets/icon-512.png", "/assets/icon-512-maskable.png", "/assets/apple-touch-icon.png"];
+const CACHE = "ea-v4";
+const SHELL = ["/", "/index.html", "/assets/pages.css", "/assets/pages.js", "/manifest.json", "/icons/ios-180.png", "/assets/icon-192.png", "/assets/icon-512.png", "/assets/icon-512-maskable.png", "/assets/apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL).catch(() => {})).then(() => self.skipWaiting()));
@@ -18,12 +18,8 @@ self.addEventListener("fetch", (e) => {
   if (url.pathname.startsWith("/api/")) return;
   // pages and data: always try the network first so updates show immediately
   if (req.mode === "navigate") {
-    e.respondWith(
-      fetch(req).then((res) => {
-        if (res && res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
-        return res;
-      }).catch(() => caches.match(req).then((hit) => hit || caches.match("/index.html")))
-    );
+    // pages change all the time: always take the network copy, never store it
+    e.respondWith(fetch(req).catch(() => caches.match("/index.html")));
     return;
   }
   e.respondWith(
