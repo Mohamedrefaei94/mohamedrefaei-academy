@@ -182,8 +182,12 @@ function render(lesson,levelData){
   if(lesson.vocab&&lesson.vocab.length){
     var wh=el("div","sec-head");
     wh.appendChild(el("h2","lsn-h2",t("Words","الكلمات")));
-    wh.appendChild(el("div","audio-note",t("Audio coming soon","التسجيل الصوتي قريبًا")));
+    var note=el("div","audio-note",t("Audio coming soon","التسجيل الصوتي قريبًا"));
+    wh.appendChild(note);
     body.appendChild(wh);
+    /* the note is only there while the recordings are missing */
+    Promise.all(lesson.vocab.map(function(w){return w.audio?hasAudio(w.audio):Promise.resolve(false);}))
+      .then(function(flags){ if(flags.some(Boolean)){ note.style.display="none"; } });
     var grid=el("div","wgrid");
     lesson.vocab.forEach(function(w){
       var c=el("div","wcard");
