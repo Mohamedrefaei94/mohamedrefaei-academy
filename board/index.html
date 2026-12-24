@@ -886,20 +886,55 @@ function openBookSheet(){
   $("bookCancel").onclick=closeSheet;
 }
 function openPdfImport(){
-  var inp=document.createElement("input");inp.type="file";inp.accept="application/pdf,.pdf";
-  inp.style.cssText="position:fixed;left:-9999px;top:0;width:1px;height:1px;opacity:0";
+  var inp=document.createElement("input");inp.type="file";inp.accept="application/pdf,.pdf,application/x-pdf";
+  inp.setAttribute("aria-label","Choose a PDF book");
+  inp.style.cssText="position:fixed;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none";
   inp.id="bookFileInput";document.body.appendChild(inp);
-  setTimeout(function(){try{if(inp.parentNode&&!inp.files.length)inp.parentNode.removeChild(inp);}catch(e){}},120000);
   inp.onchange=function(){
-    var f=inp.files&&inp.files[0];if(!f)return;
-    toast("بيفتح الملف…");
-    loadPdfJs(function(){
+    var f=inp.files&&inp.files[0];
+    if(!f){return;}
+    if(f.size===0){
+      openSheet('<h3>The file did not arrive</h3><div style="font-size:14px;line-height:1.8">The file is still in iCloud, so Safari handed over an empty copy.<br>Download it to your iPad first (Files app, tap the cloud arrow), then open it again.</div><div class="row" style="margin-top:12px"><button id="bookRetry">Choose the file again</button><button class="ghost" id="bookAlt">Use a link instead</button></div>');
+      $("bookRetry").onclick=function(){closeSheet();openPdfImport();};
+      $("bookAlt").onclick=function(){closeSheet();openBookFromLink();};
+      return;
+    }
+    if(f.size>80*1024*1024){
+      openSheet('<h3>This file is too big</h3><div style="font-size:14px;line-height:1.8">The file is '+(f.size/1048576).toFixed(0)+' MB. Safari on iPad runs out of memory above about 80 MB.<br>Split the book into smaller parts, or open a direct link instead.</div><div class="row" style="margin-top:12px"><button id="bookAlt2">Use a link instead</button><button class="ghost" id="bookClose2">Close</button></div>');
+      $("bookAlt2").onclick=function(){closeSheet();openBookFromLink();};
+      $("bookClose2").onclick=closeSheet;
+      return;
+    }
+    toast("Opening the book… ("+(f.size/1048576).toFixed(1)+" MB)");
+    var done=false;
+    function fail(err){
+      if(done)return;done=true;
+      openSheet('<h3>Could not open that PDF</h3><div style="font-size:14px;line-height:1.8">'+
+        (f.size>20*1024*1024?"The file is "+(f.size/1048576).toFixed(0)+" MB and Safari could not load it in memory.":"Safari could not read the file as a PDF.")+
+        '<br>If it is stored in iCloud, download it to the iPad first, then try again.</div>'+
+        '<div class="row" style="margin-top:12px"><button id="bookRetry2">Try another file</button><button class="ghost" id="bookAlt3">Use a link instead</button><button class="ghost" id="bookClose3">Close</button></div>');
+      $("bookRetry2").onclick=function(){closeSheet();openPdfImport();};
+      $("bookAlt3").onclick=function(){closeSheet();openBookFromLink();};
+      $("bookClose3").onclick=closeSheet;
+    }
+    function gotBuffer(buf){
+      if(!buf||!buf.byteLength){fail();return;}
+      loadPdfJs(function(){
+        try{
+          pdfjsLib.getDocument({data:new Uint8Array(buf)}).promise.then(function(pdf){done=true;insertPdfPages(pdf);}).catch(fail);
+        }catch(e){fail(e);}
+      });
+    }
+    try{
+      if(f.arrayBuffer){f.arrayBuffer().then(gotBuffer).catch(function(){legacy();});}
+      else legacy();
+    }catch(e){legacy();}
+    function legacy(){
       var fr=new FileReader();
-      fr.onload=function(){
-        pdfjsLib.getDocument({data:new Uint8Array(fr.result)}).promise.then(function(pdf){insertPdfPages(pdf);}).catch(function(){toast("Could not read that file as a PDF");});
-      };
+      fr.onload=function(){gotBuffer(fr.result);};
+      fr.onerror=fail;
       fr.readAsArrayBuffer(f);
-    });
+    }
   };
   inp.click();
 }
