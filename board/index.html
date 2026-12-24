@@ -151,6 +151,7 @@ body.zen #zenExit{display:inline-flex}
   </div>
   <div class="group" data-more="1">
     <button class="tb" data-tool="calli" title="قلم خط عربي"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.2l3.6 8.4-3.6 9.2-3.6-9.2z"/><path d="M12 3.2v17.6" stroke-width="1.2"/></svg></button>
+    <button class="tb" data-tool="magic" title="قلم سحري (يختفي)"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l9-9"/><path d="M14.5 3.5l1.2 2.6 2.6 1.2-2.6 1.2-1.2 2.6-1.2-2.6L10.7 7.3l2.6-1.2z"/><path d="M19 14l.8 1.7 1.7.8-1.7.8-.8 1.7-.8-1.7-1.7-.8 1.7-.8z"/></svg></button>
     <button class="tb" data-tool="auto" title="تعرّف تلقائي على الأشكال"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11a5 5 0 0 1 9.4-2"/><path d="M12.9 9l.6-2.6 2.6.6"/><rect x="13" y="13.5" width="7.5" height="7" rx="1.2"/></svg></button>
     <button class="tb" data-tool="line" title="خط"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L20 4"/></svg></button>
     <button class="tb" data-tool="rect" title="مستطيل"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="1.5"/></svg></button>
@@ -237,7 +238,7 @@ body.zen #zenExit{display:inline-flex}
 (function(){
 "use strict";
 var PAL=["#092b24","#b23b3b","#2a6ea8","#1e8f5f","#c98a1a","#6b4fa0"];
-var TOOLS=["pen","pencil","hl","brush","calli","auto","eraser","line","rect","circle","arrow","text","marker","chalk","spray","eraserObj","note","rectF","circleF","tri","star"];
+var TOOLS=["pen","pencil","hl","brush","calli","auto","magic","eraser","line","rect","circle","arrow","text","marker","chalk","spray","eraserObj","note","rectF","circleF","tri","star"];
 var SHAPE_TOOLS=["line","rect","circle","arrow","rectF","circleF","tri","star"];
 var PAPER="#fffdf6";
 var $=function(id){return document.getElementById(id);};
@@ -251,6 +252,7 @@ var state={pages:[{bg:"plain",s:[],undo:[],redo:[]}],cur:0};
 var tool="pen",color="#092b24",size=4,opac=1;
 function inkColor(c){if(opac>=1)return c;var h=String(c).replace("#","");if(h.length!==6)return c;var a=Math.round(opac*255).toString(16);if(a.length<2)a="0"+a;return "#"+h+a;}
 var drawing=false,curStroke=null;
+var MAGIC_MS=5000;
 var sel=null,dragMode=null,dragStart=null;
 var spaceDown=false,panning=false,panStart=null;
 var pointers=new Map();
@@ -351,6 +353,7 @@ function styleFor(ctx,st){
   else if(t==="brush"){ctx.globalAlpha=.9;ctx.strokeStyle=c;ctx.lineWidth=Math.max(1.5,w*1.9);}
   else if(t==="marker"){ctx.globalAlpha=.92;ctx.strokeStyle=c;ctx.lineWidth=Math.max(3,w*2.4);}
   else if(t==="chalk"){ctx.globalAlpha=.62;ctx.strokeStyle=c;ctx.lineWidth=Math.max(1.2,w*1.35);}
+  else if(t==="magic"){ctx.globalAlpha=(typeof st.mgA==="number"?st.mgA:1);ctx.strokeStyle=c;ctx.lineWidth=Math.max(1.5,w*1.7);}
   else if(t==="spray"){ctx.globalAlpha=1;ctx.strokeStyle=c;ctx.fillStyle=c;}
   else if(t==="eraser"){ctx.globalAlpha=1;ctx.strokeStyle="rgba(0,0,0,1)";ctx.lineWidth=w;}
   else{ctx.globalAlpha=1;ctx.strokeStyle=c;ctx.lineWidth=w;}
@@ -554,6 +557,12 @@ function drawInk(){
   setViewCtx(inkx);
   var s=page().s;
   for(var i=0;i<s.length;i++)renderStroke(inkx,s[i]);
+  var mg=page().mg||[],now=Date.now();
+  for(var m=0;m<mg.length;m++){
+    var age=now-mg[m].t, a=1-age/MAGIC_MS;
+    if(a<=0)continue;
+    mg[m].st.mgA=a;renderStroke(inkx,mg[m].st);mg[m].st.mgA=1;
+  }
   if(curStroke)renderStroke(inkx,curStroke);
 }
 function drawScene(){drawBg();drawInk();drawOverlay();}
@@ -847,6 +856,11 @@ function up(e){
       var w=ptW(e);curStroke[5]=w[0];curStroke[6]=w[1];
     }
     if(curStroke[0]==="auto")curStroke=recognizeShape(curStroke);
+    if(curStroke[0]==="magic"){
+      var pg=page();if(!pg.mg)pg.mg=[];
+      pg.mg.push({st:curStroke,t:Date.now()});curStroke=null;
+      drawInk();drawOverlay();return;
+    }
     var before=snapshot();
     page().s.push(slim(curStroke));
     curStroke=null;
@@ -854,6 +868,13 @@ function up(e){
     drawInk();drawOverlay();
   }
 }
+function sweepMagic(){
+  var p=page();if(!p.mg||!p.mg.length)return;
+  var now=Date.now(),n=p.mg.length;
+  p.mg=p.mg.filter(function(o){return now-o.t<MAGIC_MS;});
+  if(p.mg.length!==n)drawInk();
+}
+setInterval(sweepMagic,350);
 function startPinch(){
   var p=[];pointers.forEach(function(v){p.push(v);});
   if(p.length<2)return;
