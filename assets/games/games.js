@@ -1615,7 +1615,6 @@
       }
       function send(obj) {
         try {
-          if (window.__hj) window.__hj.log.push("send:" + obj.t + (obj.name ? ":" + obj.name : "") + (conn && conn.open ? "" : " (closed)"));
           if (conn && conn.open) conn.send(obj);
         } catch (e) {}
       }
@@ -1699,7 +1698,8 @@
       }
 
       function hostGame() {
-        myName = (names[0] || "").trim() || "Player 1";
+        /* the name typed on the online screen wins; names[0] is only a fallback */
+        if (!myName) myName = (names[0] || "").trim() || "Player 1";
         var code = newCode();
         roomCode = code;
         waitBox("Waiting for the other player", "Send this link. The game starts as soon as they open it.", code);
@@ -1780,7 +1780,6 @@
       }
 
       function applyRemote(msg) {
-        if (window.__hj && msg && msg.t) window.__hj.log.push("recv:" + msg.t + (msg.name ? ":" + msg.name : ""));
         if (!msg || !msg.t) return;
         if (msg.t === "hello") {
           var other = (msg.name || "").trim() || (mySide === "X" ? "Player 2" : "Player 1");
@@ -1919,7 +1918,6 @@
         if (mode === "cpu" && turn === "O") setTimeout(cpu, 320);
       }
 
-      window.__hj = { log: [], names: function () { return names.slice(); }, side: function () { return mySide; }, my: function () { return myName; } };
       var jump = (location.hash || "").match(/hajji\/([A-Za-z0-9]{4,6})/);
       if (jump) { mode = "online"; joinScreen(jump[1].toUpperCase()); }
       else setup();
