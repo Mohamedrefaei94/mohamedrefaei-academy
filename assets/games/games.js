@@ -200,7 +200,7 @@
     var left = h("div");
     if (!opts.hideTitle) {
       left.appendChild(h("div", "ag-title", esc(opts.title || "Academy Games")));
-      left.appendChild(h("div", "ag-sub", esc(opts.sub || "Pick a game. All the instructions are in English, and every Arabic word comes with its English meaning.")));
+      left.appendChild(h("div", "ag-sub", esc(opts.sub || "Pick a game and play. Every Arabic word comes with its English meaning.")));
     }
     head.appendChild(left);
     var score = h("div", "ag-score");
@@ -322,10 +322,11 @@
         body.appendChild(arBlock(t.ar, "", "big"));
         body.appendChild(h("div", "ag-hint ag-center", "Which sound does this letter make?"));
         var opts = h("div", "ag-opts");
-        var distract = shuffle(bank("letters", D.letters).filter(function (x) { return x.sound !== t.sound && x.name !== t.name; })).slice(0, 3);
-        shuffle([t].concat(distract)).forEach(function (o) {
+        var distract = shuffle(bank("letters", D.letters).filter(function (x) { return x.ar !== t.ar; })).slice(0, 3);
+        var list = shuffle([t].concat(distract));
+        list.forEach(function (o) {
           opts.appendChild(optionBtn(o.sound, o.name, function (btn) {
-            if (o.ar === t.ar) {
+            if (o.ar === t.ar && o === t) {
               btn.classList.add("correct"); right++; cue("ok");
               setFb(fb, true, "Correct: " + t.name + " makes the sound '" + t.sound + "'.");
               i++; setTimeout(step, 700);
@@ -1450,7 +1451,7 @@
         grid.appendChild(c);
       });
       body.appendChild(grid);
-      body.appendChild(h("div", "ag-note", "Ten questions a round. Your stars are kept on this device only."));
+      body.appendChild(h("div", "ag-note", ""));
       if (typeof opts.onBack === "function") {
         var back = h("div", "ag-actions");
         var b2 = h("button", "ag-btn ghost", "\u2190 Games");
