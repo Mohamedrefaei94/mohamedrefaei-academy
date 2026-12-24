@@ -31,6 +31,11 @@
 .bi-en-title{display:block;font-weight:normal;font-size:14px;color:#3d4a44;margin:2px 0 8px}
 .lsn-wrap{max-width:880px;margin:0 auto;padding:24px 5% 70px}
 h2.lsn-h2{font-size:19px;margin:28px 0 10px;color:#092b24}
+.addon-break{border:0;border-top:2px dashed #d6ad58;margin:38px 0 0}
+.addon-block{margin:18px 0 0;padding:16px 14px 8px;background:#fbf8ef;border:1px solid #e8dfc6;border-radius:18px}
+.addon-head{display:flex;align-items:center;gap:8px;margin:0 0 4px}
+h2.addon-h2{font-size:20px;margin:0;color:#092b24}
+h3.addon-h3{font-size:17px;margin:16px 0 8px;color:#092b24}
 .note{background:#f4f0e2;border-radius:12px;padding:14px 16px;color:#3d4a44;font-size:15px;line-height:1.75}
 .bi-block{margin:8px 0}
 .ctx-list .bi-block{background:#fffdf6;border:2px solid #e6dfc9;border-radius:12px;padding:10px 14px;margin-bottom:8px}
@@ -250,11 +255,6 @@ function render(lesson,levelData){
     Promise.all(lesson.vocab.map(function(w){return w.audio?hasAudio(w.audio):Promise.resolve(false);}))
       .then(function(flags){ if(flags.some(Boolean)){ note.style.display="none"; } });
   }
-  if(lesson.extra_vocab&&lesson.extra_vocab.length){
-    head("More words","كلمات إضافية");
-    body.appendChild(wordsGrid(lesson.extra_vocab,true));
-  }
-
   /* 2 letters */
   var al=lesson.alphabet;
   if(al&&al.items&&al.items.length){
@@ -288,7 +288,7 @@ function render(lesson,levelData){
     if(rx.length){ var exl=el("div","ctx-list"); rx.forEach(function(x){ exl.appendChild(biLine(x,"ar","en")); }); body.appendChild(exl); }
   }
 
-  /* 5 dialogues, 6 reading, 7 stories */
+  /* 5 dialogues, 6 reading */
   if(lesson.dialogue&&lesson.dialogue.length){
     head("Dialogues","حوارات");
     lesson.dialogue.forEach(function(d){ body.appendChild(readingBlock(d,"lines")); });
@@ -297,11 +297,6 @@ function render(lesson,levelData){
     head("Reading","قراءة");
     lesson.reading.forEach(function(d){ body.appendChild(readingBlock(d,"text")); });
   }
-  if(lesson.stories&&lesson.stories.length){
-    head("Stories","قصص");
-    lesson.stories.forEach(function(d){ body.appendChild(readingBlock(d,"lines")); });
-  }
-
   /* 8 say it out loud */
   if(lesson.sayOutLoud&&lesson.sayOutLoud.length){
     head("Say it out loud","قولها بصوت عالٍ");
@@ -320,36 +315,6 @@ function render(lesson,levelData){
   if(lesson.exercises&&lesson.exercises.length){
     head("Practise","تمرين");
     lesson.exercises.forEach(function(x,i){ body.appendChild(exercise(x,i)); });
-  }
-
-  /* 10 practice */
-  if(lesson.practice&&lesson.practice.length){
-    head("Practice","تطبيق");
-    lesson.practice.forEach(function(p){
-      var box=el("div","ex");
-      var pr=(p&&(p.task||p.prompt))||p;
-      var line=biLine(pr,"ar","en");
-      line.className="prompt bi-block";
-      box.appendChild(line);
-      var ans=p&&(p.answer||p.model||p.modelAnswer);
-      if(ans){ var ab=biLine(ans,"ar","en"); ab.className="model bi-block"; box.appendChild(ab); }
-      body.appendChild(box);
-    });
-  }
-
-  /* 11 common mistakes */
-  if(lesson.mistakes&&lesson.mistakes.length){
-    head("Common mistakes","أخطاء شائعة");
-    lesson.mistakes.forEach(function(m){
-      var box=el("div","mistake");
-      var wrong=(m&&(m.wrong||m.wrongForm))||"";
-      var right=(m&&(m.right||m.rightForm))||"";
-      if(wrong)box.appendChild(el("div","m-wrong","✕ "+wrong));
-      if(right)box.appendChild(el("div","m-right","✓ "+right));
-      var why=m&&(m.why||m.reason||m.note);
-      if(why){ var wb=biLine(why,"ar","en"); wb.className="m-why bi-block"; box.appendChild(wb); }
-      body.appendChild(box);
-    });
   }
 
   /* 12 review */
@@ -372,6 +337,62 @@ function render(lesson,levelData){
     if(cap)box2.appendChild(el("div","cap",cap));
     if(q.en)box2.appendChild(el("div","bi-en",q.en));
     body.appendChild(box2);
+  }
+
+  /* ---------- زيادة لمن أراد: everything past the core sits in one block ---------- */
+  var addon=null;
+  function addonBox(){
+    if(!addon){
+      body.appendChild(el("hr","addon-break"));
+      addon=el("div","addon-block");
+      var ah=el("div","addon-head");
+      ah.appendChild(el("h2","addon-h2",t("More, if you want it","زيادة لمن أراد")));
+      addon.appendChild(ah);
+      body.appendChild(addon);
+    }
+    return addon;
+  }
+  function aHead(titleEn,titleAr){
+    var b=addonBox();
+    var hh=el("div","sec-head");
+    hh.appendChild(el("h3","addon-h3",t(titleEn,titleAr)));
+    b.appendChild(hh);
+    return b;
+  }
+
+  if(lesson.stories&&lesson.stories.length){
+    aHead("Stories","قصص");
+    lesson.stories.forEach(function(d){ addonBox().appendChild(readingBlock(d,"lines")); });
+  }
+  if(lesson.extra_vocab&&lesson.extra_vocab.length){
+    aHead("More words","كلمات إضافية");
+    addonBox().appendChild(wordsGrid(lesson.extra_vocab,true));
+  }
+  if(lesson.practice&&lesson.practice.length){
+    aHead("Practice","تطبيق");
+    lesson.practice.forEach(function(p){
+      var box=el("div","ex");
+      var pr=(p&&(p.task||p.prompt))||p;
+      var line=biLine(pr,"ar","en");
+      line.className="prompt bi-block";
+      box.appendChild(line);
+      var ans=p&&(p.answer||p.model||p.modelAnswer);
+      if(ans){ var ab=biLine(ans,"ar","en"); ab.className="model bi-block"; box.appendChild(ab); }
+      addonBox().appendChild(box);
+    });
+  }
+  if(lesson.mistakes&&lesson.mistakes.length){
+    aHead("Common mistakes","أخطاء شائعة");
+    lesson.mistakes.forEach(function(m){
+      var box=el("div","mistake");
+      var wrong=(m&&(m.wrong||m.wrongForm))||"";
+      var right=(m&&(m.right||m.rightForm))||"";
+      if(wrong)box.appendChild(el("div","m-wrong","✕ "+wrong));
+      if(right)box.appendChild(el("div","m-right","✓ "+right));
+      var why=m&&(m.why||m.reason||m.note);
+      if(why){ var wb=biLine(why,"ar","en"); wb.className="m-why bi-block"; box.appendChild(wb); }
+      addonBox().appendChild(box);
+    });
   }
 }
 
