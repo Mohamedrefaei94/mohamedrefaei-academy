@@ -659,6 +659,7 @@
       body.appendChild(el("div", "ag-title rd-lesson-title", esc(L.title)));
       if (L.sub) body.appendChild(el("div", "ag-sub", esc(L.sub)));
       var filmHost = el("div");
+      if (L.words && L.words.length) filmHost.className = "ag-ayah-wrap";
       body.appendChild(filmHost);
       film(filmHost, L.teach.ar, L.audio);
       if (L.teach.en) body.appendChild(el("div", "ag-en rd-meaning", esc(L.teach.en)));

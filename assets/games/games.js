@@ -1032,7 +1032,7 @@
     game({
       id: def.id, group: "words", title: def.title, icon: I.word, sub: def.sub,
       start: function (stage, api) {
-        var source = def.bank ? bank(def.bank, stageBank(def.bank)) : stageBank(def.bankName);
+        var source = def.fromWords ? (D.words || []) : (def.bank ? bank(def.bank, stageBank(def.bank)) : stageBank(def.bankName));
         var pool = orderedPick(source, Math.min(roundsFor(6), source.length), "round"), i = 0, right = 0;
         var bar = progressBar(pool.length);
         stage.appendChild(bar.el);
@@ -1152,7 +1152,7 @@
 
   /* where does a letter sit in the word? */
   wordQuiz({
-    id: "letter-position", title: "First, Middle or Last", bankName: "letters-word",
+    id: "letter-position", title: "First, Middle or Last", fromWords: true,
     sub: "Find the letter and say where it sits in the word.",
     question: function (w) {
       var pos = Math.floor(Math.random() * marks(w.ar).length);
@@ -1169,7 +1169,7 @@
 
   /* join the letters into the word */
   wordQuiz({
-    id: "join-letters", title: "Join the Letters", bankName: "words",
+    id: "join-letters", title: "Join the Letters", fromWords: true,
     sub: "The letters are written apart. Which word do they make?",
     question: function () { return "Join these letters: which word do they make?"; },
     show: function (w) { return marks(w.ar).split("").join(" \u200D "); },
@@ -1847,9 +1847,7 @@
         bar.set(i); api.meta("Word " + (i + 1) + " of " + rounds);
         var w = pool[i], m = firstMark(w.ar);
         body.appendChild(h("div", "ag-prompt ag-center", "Which short vowel is on the first letter?"));
-        var art = h("div", "ag-art small");
-        art.innerHTML = window.AG_ART.svg[w.key]();
-        body.appendChild(art);
+        /* no picture here: the answer is the mark itself */
         body.appendChild(arBlock(w.ar, w.en, "big"));
         var hsrc = wordAudio(w);
         if (hsrc) {
