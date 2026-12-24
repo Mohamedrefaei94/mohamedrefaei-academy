@@ -170,6 +170,9 @@ body.zen #zenExit{display:inline-flex}
     <button class="tb" id="spotBtn" title="كشاف"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="4.5"/><path d="M11 2.5v2M11 17.5v2M2.5 11h2M17.5 11h2M5 5l1.5 1.5M15.5 15.5L17 17M17 5l-1.5 1.5M6.5 15.5L5 17"/></svg></button>
     <button class="tb" id="curtainBtn" title="ستارة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h5.5v16H4z"/><path d="M14.5 4H20v16h-5.5z"/><path d="M12 4v16" stroke-dasharray="2 2.5"/></svg></button>
     <button class="tb" id="rulerBtn" title="مسطرة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="8" width="19" height="8" rx="1.5"/><path d="M7 8v3M11 8v4M15 8v3M19 8v4"/></svg></button>
+    <button class="tb" id="protBtn" title="منقلة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a9.5 9.5 0 0 1 19 0z"/><path d="M12 17v-3M6.6 17l1.2-2.2M17.4 17l-1.2-2.2M4.8 13.4l1.9 1.3M19.2 13.4l-1.9 1.3"/></svg></button>
+    <button class="tb" id="calcBtn" title="آلة حاسبة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7.5h7"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01"/></svg></button>
+    <button class="tb" id="diceBtn" title="نرد"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.3" fill="currentColor"/><circle cx="15" cy="15" r="1.3" fill="currentColor"/><circle cx="15" cy="9" r="1.3" fill="currentColor"/><circle cx="9" cy="15" r="1.3" fill="currentColor"/></svg></button>
     <button class="tb" id="timerBtn" title="مؤقت"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2"/><path d="M9 2.5h6"/></svg></button>
   </div>
   <div class="group" data-more="1">
@@ -259,6 +262,7 @@ var pointers=new Map();
 var pinch=null;
 var laserPts=[],laserRAF=null;
 var rulerOn=false,rulerY=200,rulerDrag=false;
+var protOn=false,protX=420,protY=520,protDrag=false;
 var spotOn=false;
 var curtainH=100;
 var timerId=null,timerLeft=0;
@@ -578,6 +582,30 @@ function drawOverlay(){
       fxx.beginPath();fxx.moveTo(0,sy+.5);fxx.lineTo(W,sy+.5);fxx.stroke();
     }
   }
+  if(protOn){
+    var pc=W2S(protX,protY),R=150*view.k;
+    fxx.save();
+    fxx.beginPath();fxx.fillStyle="rgba(214,173,88,.10)";fxx.arc(pc[0],pc[1],R,Math.PI,0);fxx.fill();
+    fxx.strokeStyle="rgba(9,43,36,.6)";fxx.lineWidth=2;
+    fxx.beginPath();fxx.arc(pc[0],pc[1],R,Math.PI,0);fxx.stroke();
+    fxx.beginPath();fxx.moveTo(pc[0]-R,pc[1]);fxx.lineTo(pc[0]+R,pc[1]);fxx.stroke();
+    fxx.beginPath();fxx.strokeStyle="rgba(9,43,36,.35)";fxx.lineWidth=1;
+    for(var pa=0;pa<=180;pa+=5){
+      var rad=pa*Math.PI/180,big=(pa%30===0);
+      var l1=big?16:8;
+      var x1=pc[0]+R*Math.cos(rad),y1=pc[1]-R*Math.sin(rad);
+      var x2=pc[0]+(R-l1)*Math.cos(rad),y2=pc[1]-(R-l1)*Math.sin(rad);
+      fxx.moveTo(x1,y1);fxx.lineTo(x2,y2);
+    }
+    fxx.stroke();
+    fxx.fillStyle="rgba(9,43,36,.75)";fxx.font="11px Arial";fxx.textAlign="center";fxx.textBaseline="middle";
+    for(var pl=0;pl<=180;pl+=30){
+      var ra=pl*Math.PI/180;
+      fxx.fillText(String(pl),pc[0]+(R-30)*Math.cos(ra),pc[1]-(R-30)*Math.sin(ra));
+    }
+    fxx.beginPath();fxx.fillStyle="rgba(9,43,36,.5)";fxx.arc(pc[0],pc[1],6,0,Math.PI*2);fxx.fill();
+    fxx.restore();
+  }
   if(laserPts.length){
     var now=Date.now();
     for(var i=0;i<laserPts.length;i++){
@@ -801,6 +829,7 @@ function down(e){
   if(spaceDown||tool==="hand"||readOnly){
     panning=true;panStart={s:s,x:view.x,y:view.y};return;
   }
+  if(protOn&&Math.hypot(s[0]-W2S(protX,protY)[0],s[1]-W2S(protX,protY)[1])<70){protDrag=true;return;}
   if(tool==="select"){selectDown(s,w);return;}
   if(tool==="eraserObj"){
     var hi=hitTest(w[0],w[1]);
@@ -829,6 +858,7 @@ function move(e){
     drawScene();return;
   }
   if(spotOn)spotAt(e);
+  if(protDrag){var ps2=ptS(e);protX=view.x+ps2[0]/view.k;protY=view.y+ps2[1]/view.k;drawScene();return;}
   if(tool==="select"&&dragMode){selectMove(ptW(e));return;}
   if(!drawing)return;
   if(tool==="laser"){laserPoint(ptS(e));return;}
@@ -843,6 +873,7 @@ function move(e){
 function up(e){
   pointers.delete(e.pointerId);
   if(pointers.size<2)pinch=null;
+  if(protDrag){protDrag=false;return;}
   if(panning){panning=false;panStart=null;return;}
   if(tool==="select"){
     if(dragMode){commit(dragStart.before);dragMode=null;dragStart=null;drawScene();showSelBar();}
@@ -1052,6 +1083,56 @@ function stamp(text,cls){
   frame();
 }
 
+function toggleProt(){
+  protOn=!protOn;
+  if(protOn){protX=view.x+W/(2*view.k);protY=view.y+H/(1.55*view.k);}
+  $("protBtn").classList.toggle("on",protOn);
+  drawScene();
+}
+function calcEval(expr){
+  var e=String(expr).replace(/×/g,"*").replace(/÷/g,"/").replace(/−/g,"-").replace(/π/g,"Math.PI").replace(/√/g,"Math.sqrt").replace(/\^/g,"**");
+  if(!e.trim())return "";
+  if(/[^0-9+\-*/().\s a-zA-Z]/.test(e))return "خطأ";
+
+  if(/[a-zA-Z]/.test(e.replace(/Math\.(PI|sqrt|sin|cos|tan|log|abs|pow)/g,"").replace(/sin|cos|tan|log|sqrt|PI|E/g,"")))return "خطأ";
+  try{
+    var fn=Function('"use strict";var D=Math.PI/180;function sin(x){return Math.sin(x*D)}function cos(x){return Math.cos(x*D)}function tan(x){return Math.tan(x*D)}function log(x){return Math.log10(x)}function ln(x){return Math.log(x)}function sqrt(x){return Math.sqrt(x)}return ('+e+');');
+    var v=fn();
+    return (typeof v==="number"&&isFinite(v))?String(Math.round(v*1e10)/1e10):"خطأ";
+  }
+  catch(err){return "خطأ";}
+}
+function openCalc(){
+  openSheet('<h3>آلة حاسبة</h3><div id="calcDisp" style="background:#092b24;color:#d6ad58;font:bold 22px Arial;padding:12px 14px;border-radius:10px;text-align:left;direction:ltr;min-height:28px;margin-bottom:10px;word-break:break-all">0</div>'+
+    '<div id="calcPad" style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px"></div>'+
+    '<div class="row" style="margin-top:12px"><button class="ghost" id="calcClose">تم</button></div>');
+  var keys=["C","(",")","÷","7","8","9","×","4","5","6","−","1","2","3","+","0",".","√","=","sin","cos","tan","^","π","log","ln","⌫"];
+  var expr="",pad=$("calcPad");
+  function show(){var d=$("calcDisp");d.textContent=expr||"0";}
+  keys.forEach(function(k){
+    var b=document.createElement("button");
+    b.textContent=k;
+    if(k==="="){b.style.background="#092b24";b.style.color="#d6ad58";}
+    b.onclick=function(){
+      if(k==="C"){expr="";}
+      else if(k==="⌫"){expr=expr.slice(0,-1);}
+      else if(k==="="){expr=String(calcEval(expr));}
+      else if(k==="sin"||k==="cos"||k==="tan"||k==="log"||k==="ln"){expr+=k+"(";}
+      else if(k==="√"){expr+="√(";}
+      else expr+=k;
+      show();
+    };
+    pad.appendChild(b);
+  });
+  $("calcClose").onclick=closeSheet;
+  show();
+}
+function rollDice(){
+  var n=1+Math.floor(Math.random()*6);
+  openSheet('<h3>نرد</h3><div style="font:bold 92px Arial;text-align:center;color:#092b24;line-height:1.1">'+n+'</div><div class="row" style="justify-content:center"><button id="diceAgain">رمي تاني</button><button class="ghost" id="diceClose">تم</button></div>');
+  $("diceAgain").onclick=rollDice;
+  $("diceClose").onclick=closeSheet;
+}
 /* ---------- toast / sheet ---------- */
 function toast(msg){
   var el=$("toast");el.textContent=msg;el.classList.add("show");
@@ -1325,6 +1406,9 @@ $("spotBtn").onclick=toggleSpot;
 $("curtainBtn").onclick=toggleCurtain;
 $("rulerBtn").onclick=toggleRuler;
 $("timerBtn").onclick=askTimer;
+$("protBtn").onclick=toggleProt;
+$("calcBtn").onclick=openCalc;
+$("diceBtn").onclick=rollDice;
 $("encBtn").onclick=toggleEnc;
 $("saveBtn").onclick=saveBoard;
 $("openBtn").onclick=openBoard;
