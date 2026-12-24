@@ -1877,7 +1877,11 @@
           change.onclick = setup;
           acts.appendChild(again); acts.appendChild(change);
           stage.appendChild(acts);
-          if (w.who === "X" || mode === "two") praise(null); else cue("no");
+          /* one sound at the end, and the winner named on the screen with it */
+          praise(null);
+          var said = h("div", "ag-hint ag-center", "\u0645\u0627 \u0634\u0627\u0621 \u0627\u0644\u0644\u0647\u060c " + winnerName + " \u0641\u0627\u0632");
+          said.style.cssText = "font-family:var(--ar);direction:rtl;font-size:22px;color:#0b6b52;margin-top:6px";
+          stage.appendChild(said);
           return true;
         }
         if (board.indexOf("") < 0) {
@@ -1903,7 +1907,6 @@
         if (mode === "online" && turn !== mySide) return;
         var played = turn;
         board[i] = turn;
-        praise(null);
         turn = turn === "X" ? "O" : "X";
         paint();
         if (mode === "online") send({ t: "move", i: i, side: played });
