@@ -223,6 +223,23 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-12",
+     "title": "Short Surahs: Ash-Sharh (94), At-Tin (95)",
+     "items": 91,
+     "levels": {
+      "beginner": {
+       "questions": 46,
+       "games": 5,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 45,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "surah-96",
      "title": "Surah Al-'Alaq (96)",
      "items": 51,
@@ -230,6 +247,90 @@ window.AG_ISLAMIC_INDEX = {
       "beginner": {
        "questions": 51,
        "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-14",
+     "title": "Short Surahs: Al-Qadr (97), Al-Bayyinah (98)",
+     "items": 57,
+     "levels": {
+      "beginner": {
+       "questions": 57,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-15",
+     "title": "Short Surahs: Az-Zalzalah (99), Al-'Adiyat (100)",
+     "items": 64,
+     "levels": {
+      "beginner": {
+       "questions": 64,
+       "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-16",
+     "title": "Short Surahs: Al-Qari'ah (101), At-Takathur (102)",
+     "items": 54,
+     "levels": {
+      "beginner": {
+       "questions": 54,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-17",
+     "title": "Short Surahs: Al-'Asr (103), Al-Humazah (104)",
+     "items": 44,
+     "levels": {
+      "beginner": {
+       "questions": 44,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-18",
+     "title": "Short Surahs: Al-Fil (105), Quraysh (106)",
+     "items": 42,
+     "levels": {
+      "beginner": {
+       "questions": 42,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-19",
+     "title": "Short Surahs: Al-Ma'un (107), Al-Kawthar (108), Al-Kafirun (109)",
+     "items": 50,
+     "levels": {
+      "beginner": {
+       "questions": 50,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-20",
+     "title": "Short Surahs: An-Nasr (110), Al-Masad (111)",
+     "items": 41,
+     "levels": {
+      "beginner": {
+       "questions": 41,
+       "games": 5,
        "files": 1
       }
      }
@@ -401,6 +502,30 @@ window.AG_ISLAMIC_INDEX = {
        "questions": 213,
        "games": 22,
        "files": 3
+      }
+     }
+    },
+    {
+     "id": "mixed-31",
+     "title": "Short Surahs: Al-Ikhlas (112), Al-Falaq (113)",
+     "items": 42,
+     "levels": {
+      "beginner": {
+       "questions": 42,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-32",
+     "title": "Short Surahs: An-Nas (114), At-Tahrim (66), At-Takwir (81)",
+     "items": 91,
+     "levels": {
+      "beginner": {
+       "questions": 91,
+       "games": 10,
+       "files": 1
       }
      }
     },
@@ -1434,6 +1559,162 @@ window.AG_ISLAMIC_INDEX = {
        "files": 1
       }
      }
+    },
+    {
+     "id": "mixed-11",
+     "title": "Short Surahs: At-Tin (95), Al-'Alaq (96), Al-Qadr (97) and more",
+     "items": 46,
+     "levels": {
+      "intermediate": {
+       "questions": 46,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-13",
+     "title": "Short Surahs: Al-Fil (105), Al-Ma'un (107), Al-Kafirun (109) and more",
+     "items": 69,
+     "levels": {
+      "intermediate": {
+       "questions": 69,
+       "games": 10,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-48",
+     "title": "Short Surahs: Al-Ahqaf (46), Al-Fath (48)",
+     "items": 74,
+     "levels": {
+      "intermediate": {
+       "questions": 74,
+       "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-50",
+     "title": "Short Surahs: Al-Hujurat (49), Ar-Rahman (55)",
+     "items": 57,
+     "levels": {
+      "intermediate": {
+       "questions": 57,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-57",
+     "title": "Short Surahs: Al-Hadid (57), Al-Mujadila (58)",
+     "items": 62,
+     "levels": {
+      "intermediate": {
+       "questions": 62,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-58",
+     "title": "Short Surahs: Al-Hashr (59), Al-Mumtahanah (60)",
+     "items": 45,
+     "levels": {
+      "intermediate": {
+       "questions": 45,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-59",
+     "title": "Short Surahs: As-Saff (61), Al-Jumu'ah (62), Al-Munafiqun (63)",
+     "items": 52,
+     "levels": {
+      "intermediate": {
+       "questions": 52,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-60",
+     "title": "Short Surahs: At-Taghabun (64), At-Talaq (65)",
+     "items": 42,
+     "levels": {
+      "intermediate": {
+       "questions": 42,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-61",
+     "title": "Short Surahs: At-Tahrim (66), Al-Muzzammil (73)",
+     "items": 48,
+     "levels": {
+      "intermediate": {
+       "questions": 48,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-71",
+     "title": "Short Surahs: Al-Mursalat (77), An-Naba (78)",
+     "items": 53,
+     "levels": {
+      "intermediate": {
+       "questions": 53,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-73",
+     "title": "Short Surahs: 'Abasa (80), At-Takwir (81), Al-Infitar (82)",
+     "items": 55,
+     "levels": {
+      "intermediate": {
+       "questions": 55,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-75",
+     "title": "Short Surahs: Al-Inshiqaq (84), Al-Buruj (85)",
+     "items": 47,
+     "levels": {
+      "intermediate": {
+       "questions": 47,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-76",
+     "title": "Short Surahs: At-Tariq (86), Al-A'la (87), Al-Ghashiyah (88) and more",
+     "items": 68,
+     "levels": {
+      "intermediate": {
+       "questions": 68,
+       "games": 9,
+       "files": 1
+      }
+     }
     }
    ]
   },
@@ -1570,6 +1851,42 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-11",
+     "title": "Short Surahs: Ash-Sharh (94), At-Tin (95), Al-'Alaq (96) and more",
+     "items": 50,
+     "levels": {
+      "beginner": {
+       "questions": 50,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-12",
+     "title": "Short Surahs: Az-Zalzalah (99), Al-'Adiyat (100), Al-Qari'ah (101) and more",
+     "items": 40,
+     "levels": {
+      "beginner": {
+       "questions": 40,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-13",
+     "title": "Short Surahs: Al-'Asr (103), Al-Humazah (104), Al-Fil (105) and more",
+     "items": 43,
+     "levels": {
+      "beginner": {
+       "questions": 43,
+       "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "surah-11",
      "title": "Surah Hud (11)",
      "items": 163,
@@ -1686,6 +2003,18 @@ window.AG_ISLAMIC_INDEX = {
        "questions": 214,
        "games": 22,
        "files": 3
+      }
+     }
+    },
+    {
+     "id": "mixed-24",
+     "title": "Short Surahs: Al-Masad (111), Al-Ikhlas (112), Al-Falaq (113) and more",
+     "items": 60,
+     "levels": {
+      "beginner": {
+       "questions": 60,
+       "games": 8,
+       "files": 1
       }
      }
     },
@@ -1978,12 +2307,36 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-49",
+     "title": "Short Surahs: Al-Ahqaf (46), Al-Fath (48)",
+     "items": 65,
+     "levels": {
+      "beginner": {
+       "questions": 65,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "surah-47",
      "title": "Surah Muhammad (47)",
      "items": 55,
      "levels": {
       "beginner": {
        "questions": 55,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-51",
+     "title": "Short Surahs: Al-Hujurat (49), Al-Hadid (57)",
+     "items": 50,
+     "levels": {
+      "beginner": {
+       "questions": 50,
        "games": 6,
        "files": 1
       }
@@ -2069,6 +2422,54 @@ window.AG_ISLAMIC_INDEX = {
       "beginner": {
        "questions": 90,
        "games": 9,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-59",
+     "title": "Short Surahs: Al-Mujadila (58), Al-Hashr (59)",
+     "items": 44,
+     "levels": {
+      "beginner": {
+       "questions": 44,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-60",
+     "title": "Short Surahs: Al-Mumtahanah (60), As-Saff (61), Al-Jumu'ah (62)",
+     "items": 40,
+     "levels": {
+      "beginner": {
+       "questions": 40,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-61",
+     "title": "Short Surahs: Al-Munafiqun (63), At-Taghabun (64), At-Talaq (65)",
+     "items": 46,
+     "levels": {
+      "beginner": {
+       "questions": 46,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-62",
+     "title": "Short Surahs: At-Tahrim (66), Al-Muzzammil (73)",
+     "items": 40,
+     "levels": {
+      "beginner": {
+       "questions": 40,
+       "games": 5,
        "files": 1
       }
      }
@@ -2182,8 +2583,44 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-72",
+     "title": "Short Surahs: Al-Mursalat (77), An-Naba (78)",
+     "items": 68,
+     "levels": {
+      "beginner": {
+       "questions": 68,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "surah-79",
      "title": "Surah An-Nazi'at (79)",
+     "items": 44,
+     "levels": {
+      "beginner": {
+       "questions": 44,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-74",
+     "title": "Short Surahs: 'Abasa (80), At-Takwir (81)",
+     "items": 42,
+     "levels": {
+      "beginner": {
+       "questions": 42,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-75",
+     "title": "Short Surahs: Al-Infitar (82), Al-Inshiqaq (84)",
      "items": 44,
      "levels": {
       "beginner": {
@@ -2201,6 +2638,30 @@ window.AG_ISLAMIC_INDEX = {
       "beginner": {
        "questions": 49,
        "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-77",
+     "title": "Short Surahs: Al-Buruj (85), At-Tariq (86), Al-A'la (87)",
+     "items": 52,
+     "levels": {
+      "beginner": {
+       "questions": 52,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-78",
+     "title": "Short Surahs: Al-Ghashiyah (88), Al-Fajr (89), Al-Balad (90)",
+     "items": 80,
+     "levels": {
+      "beginner": {
+       "questions": 80,
+       "games": 9,
        "files": 1
       }
      }
@@ -2255,7 +2716,7 @@ window.AG_ISLAMIC_INDEX = {
     },
     {
      "id": "mixed-3",
-     "title": "Mixed: Sunan Abi Dawud: The Book Of The Prayer For Rain (Kitab al-Istisqa'), Sunan Abi Dawud: Prayer (Kitab Al-Salat): Detailed Rules of Law about the Prayer during Journey",
+     "title": "Hadith: Sunan Abi Dawud: The Book Of The Prayer For Rain (Kitab al-Istisqa'), Sunan Abi Dawud: Prayer (Kitab Al-Salat): Detailed Rules of Law about the Prayer during Journey",
      "items": 52,
      "levels": {
       "beginner": {
@@ -2273,6 +2734,23 @@ window.AG_ISLAMIC_INDEX = {
       "beginner": {
        "questions": 77,
        "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-5",
+     "title": "Hadith: Sunan Abi Dawud: Prayer (Kitab Al-Salat): Detailed Injunctions about Ramadan, Sunan Abi Dawud: Prayer (Kitab Al-Salat): Prostration while reciting the Qur'an, Sunan Abi Dawud: The Lost and Found Items and more",
+     "items": 125,
+     "levels": {
+      "beginner": {
+       "questions": 61,
+       "games": 7,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 64,
+       "games": 9,
        "files": 1
       }
      }
@@ -2377,6 +2855,23 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-13",
+     "title": "Hadith: Sunan Abi Dawud: Game (Kitab Al-Said), Sunan Abi Dawud: Wills (Kitab Al-Wasaya), Sunan Abi Dawud: Shares of Inheritance (Kitab Al-Fara'id)",
+     "items": 104,
+     "levels": {
+      "beginner": {
+       "questions": 61,
+       "games": 7,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 43,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "abudawud-20",
      "title": "Sunan Abi Dawud: Book of Tribute, Spoils, and Rulership (Kitab Al-Kharaj, Wal-Fai' Wal-Imarah)",
      "items": 64,
@@ -2442,6 +2937,23 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-19",
+     "title": "Hadith: Sunan Abi Dawud: The Office of the Judge (Kitab Al-Aqdiyah), Sunan Abi Dawud: Knowledge (Kitab Al-Ilm), Sunan Abi Dawud: Drinks (Kitab Al-Ashribah)",
+     "items": 105,
+     "levels": {
+      "beginner": {
+       "questions": 52,
+       "games": 7,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 53,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "abudawud-28",
      "title": "Sunan Abi Dawud: Book of Foods (Kitab Al-At'imah)",
      "items": 44,
@@ -2449,6 +2961,30 @@ window.AG_ISLAMIC_INDEX = {
       "beginner": {
        "questions": 44,
        "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-21",
+     "title": "Hadith: Sunan Abi Dawud: Medicine (Kitab Al-Tibb), Sunan Abi Dawud: Divination and Omens (Kitab Al-Kahanah Wa Al-Tatayyur), Sunan Abi Dawud: The Manumission of Slaves",
+     "items": 44,
+     "levels": {
+      "beginner": {
+       "questions": 44,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-22",
+     "title": "Hadith: Sunan Abi Dawud: Dialects and Readings of the Qur'an (Kitab Al-Huruf Wa Al-Qira'at), Sunan Abi Dawud: Hot Baths (Kitab Al-Hammam), Sunan Abi Dawud: Combing the Hair (Kitab Al-Tarajjul)",
+     "items": 62,
+     "levels": {
+      "beginner": {
+       "questions": 62,
+       "games": 8,
        "files": 1
       }
      }
@@ -2466,6 +3002,23 @@ window.AG_ISLAMIC_INDEX = {
       "intermediate": {
        "questions": 41,
        "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-24",
+     "title": "Hadith: Sunan Abi Dawud: Signet-Rings (Kitab Al-Khatam), Sunan Abi Dawud: Trials and Fierce Battles (Kitab Al-Fitan Wa Al-Malahim), Sunan Abi Dawud: The Promised Deliverer (Kitab Al-Mahdi) and more",
+     "items": 104,
+     "levels": {
+      "beginner": {
+       "questions": 54,
+       "games": 7,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 50,
+       "games": 7,
        "files": 1
       }
      }
@@ -2490,6 +3043,23 @@ window.AG_ISLAMIC_INDEX = {
       "beginner": {
        "questions": 59,
        "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-27",
+     "title": "Hadith: Sunan Abi Dawud: Model Behavior of the Prophet (Kitab Al-Sunnah), Intentions, Faith and brotherhood and more",
+     "items": 82,
+     "levels": {
+      "beginner": {
+       "questions": 40,
+       "games": 13,
+       "files": 2
+      },
+      "intermediate": {
+       "questions": 42,
+       "games": 7,
        "files": 1
       }
      }
@@ -2560,6 +3130,23 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-33",
+     "title": "Hadith: Sahih al-Bukhari: Menstrual Periods, Sahih al-Bukhari: Rubbing hands and feet with dust (Tayammum)",
+     "items": 89,
+     "levels": {
+      "beginner": {
+       "questions": 46,
+       "games": 6,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 43,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "bukhari-8",
      "title": "Sahih al-Bukhari: Book of Prayers (Salat)",
      "items": 136,
@@ -2613,6 +3200,57 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-38",
+     "title": "Hadith: Sahih al-Bukhari: Fear Prayer, Sahih al-Bukhari: The Two Festivals (Eids), Sahih al-Bukhari: Witr Prayer",
+     "items": 96,
+     "levels": {
+      "beginner": {
+       "questions": 52,
+       "games": 7,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 44,
+       "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-39",
+     "title": "Hadith: Sahih al-Bukhari: Invoking Allah for Rain (Istisqaa), Sahih al-Bukhari: Eclipses",
+     "items": 94,
+     "levels": {
+      "beginner": {
+       "questions": 50,
+       "games": 5,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 44,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-40",
+     "title": "Hadith: Sahih al-Bukhari: Prostration During Recital of Qur'an, Sahih al-Bukhari: Shortening the Prayers (At-Taqseer)",
+     "items": 93,
+     "levels": {
+      "beginner": {
+       "questions": 50,
+       "games": 6,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 43,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "bukhari-19",
      "title": "Sahih al-Bukhari: Book of Prayer at Night (Tahajjud)",
      "items": 58,
@@ -2620,6 +3258,23 @@ window.AG_ISLAMIC_INDEX = {
       "beginner": {
        "questions": 58,
        "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-42",
+     "title": "Hadith: Sahih al-Bukhari: Virtues of Prayer at Masjid Makkah and Madinah, Sahih al-Bukhari: Actions while Praying, Sahih al-Bukhari: Forgetfulness in Prayer",
+     "items": 88,
+     "levels": {
+      "beginner": {
+       "questions": 44,
+       "games": 6,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 44,
+       "games": 10,
        "files": 1
       }
      }
@@ -2661,6 +3316,18 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-46",
+     "title": "Hadith: Sahih al-Bukhari: `Umrah (Minor pilgrimage), Sahih al-Bukhari: Pilgrims Prevented from Completing the Pilgrimage, Sahih al-Bukhari: Virtues of Madinah",
+     "items": 63,
+     "levels": {
+      "beginner": {
+       "questions": 63,
+       "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "bukhari-28",
      "title": "Sahih al-Bukhari: Book of Penalty of Hunting while on Pilgrimage",
      "items": 40,
@@ -2685,6 +3352,23 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-49",
+     "title": "Hadith: Sahih al-Bukhari: Praying at Night in Ramadaan (Taraweeh), Sahih al-Bukhari: Virtues of the Night of Qadr, Sahih al-Bukhari: Retiring to a Mosque for Remembrance of Allah (I'tikaf) and more",
+     "items": 93,
+     "levels": {
+      "beginner": {
+       "questions": 46,
+       "games": 6,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 47,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "bukhari-34",
      "title": "Sahih al-Bukhari: Book of Sales and Trade",
      "items": 164,
@@ -2697,6 +3381,57 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-51",
+     "title": "Hadith: Sahih al-Bukhari: Shuf'a, Sahih al-Bukhari: Hiring, Sahih al-Bukhari: Transferance of a Debt from One Person to Another (Al-Hawaala) and more",
+     "items": 91,
+     "levels": {
+      "beginner": {
+       "questions": 50,
+       "games": 8,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 41,
+       "games": 10,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-52",
+     "title": "Hadith: Sahih al-Bukhari: Agriculture, Sahih al-Bukhari: Distribution of Water",
+     "items": 102,
+     "levels": {
+      "beginner": {
+       "questions": 52,
+       "games": 6,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 50,
+       "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-53",
+     "title": "Hadith: Sahih al-Bukhari: Loans, Payment of Loans, Freezing of Property, Bankruptcy, Sahih al-Bukhari: Khusoomaat, Sahih al-Bukhari: Lost Things Picked up by Someone (Luqatah)",
+     "items": 93,
+     "levels": {
+      "beginner": {
+       "questions": 52,
+       "games": 7,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 41,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "bukhari-46",
      "title": "Sahih al-Bukhari: Book of Oppressions",
      "items": 42,
@@ -2704,6 +3439,35 @@ window.AG_ISLAMIC_INDEX = {
       "beginner": {
        "questions": 42,
        "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-55",
+     "title": "Hadith: Sahih al-Bukhari: Partnership, Sahih al-Bukhari: Mortgaging, Sahih al-Bukhari: Manumission of Slaves",
+     "items": 108,
+     "levels": {
+      "beginner": {
+       "questions": 63,
+       "games": 7,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 45,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-56",
+     "title": "Hadith: Sahih al-Bukhari: Makaatib, Sahih al-Bukhari: Peacemaking, Sahih al-Bukhari: Conditions",
+     "items": 44,
+     "levels": {
+      "beginner": {
+       "questions": 44,
+       "games": 6,
        "files": 1
       }
      }
@@ -2764,6 +3528,18 @@ window.AG_ISLAMIC_INDEX = {
       "beginner": {
        "questions": 54,
        "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-62",
+     "title": "Hadith: Sahih al-Bukhari: Jizyah and Mawaada'ah, Sahih al-Bukhari: Supporting the Family",
+     "items": 45,
+     "levels": {
+      "beginner": {
+       "questions": 45,
+       "games": 5,
        "files": 1
       }
      }
@@ -2911,6 +3687,18 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-74",
+     "title": "Hadith: Sahih al-Bukhari: Sacrifice on Occasion of Birth (`Aqiqa), Sahih al-Bukhari: Al-Adha Festival Sacrifice (Adaahi), Sahih al-Bukhari: Patients",
+     "items": 66,
+     "levels": {
+      "beginner": {
+       "questions": 66,
+       "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "bukhari-72",
      "title": "Sahih al-Bukhari: Book of Hunting, Slaughtering",
      "items": 60,
@@ -3007,6 +3795,23 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-83",
+     "title": "Hadith: Sahih al-Bukhari: Divine Will (Al-Qadar), Sahih al-Bukhari: Expiation for Unfulfilled Oaths, Sahih al-Bukhari: Laws of Inheritance (Al-Faraa'id)",
+     "items": 136,
+     "levels": {
+      "beginner": {
+       "questions": 76,
+       "games": 9,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 60,
+       "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "bukhari-83",
      "title": "Sahih al-Bukhari: Book of Oaths and Vows",
      "items": 72,
@@ -3038,6 +3843,23 @@ window.AG_ISLAMIC_INDEX = {
       "beginner": {
        "questions": 48,
        "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-87",
+     "title": "Hadith: Sahih al-Bukhari: Apostates, Sahih al-Bukhari: (Statements made under) Coercion, Sahih al-Bukhari: Tricks",
+     "items": 94,
+     "levels": {
+      "beginner": {
+       "questions": 54,
+       "games": 7,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 40,
+       "games": 6,
        "files": 1
       }
      }
@@ -3079,6 +3901,18 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-91",
+     "title": "Hadith: Sahih al-Bukhari: Wishes, Sahih al-Bukhari: Accepting Information Given by a Truthful Person, Sahih Muslim: The Zakat and more",
+     "items": 40,
+     "levels": {
+      "beginner": {
+       "questions": 40,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "bukhari-96",
      "title": "Sahih al-Bukhari: Book of Holding Fast to the Qur'an and Sunnah",
      "items": 85,
@@ -3103,6 +3937,18 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-94",
+     "title": "Hadith: Sunan an-Nasa'i: The Fasting, Sunan an-Nasa'i: The Jihad, Jami' at-Tirmidhi: The Chapters On Judgements From The Messenger of Allah and more",
+     "items": 47,
+     "levels": {
+      "beginner": {
+       "questions": 47,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "tirmidhi-14",
      "title": "Jami' at-Tirmidhi: Book of The Book on Business",
      "items": 52,
@@ -3110,6 +3956,40 @@ window.AG_ISLAMIC_INDEX = {
       "beginner": {
        "questions": 52,
        "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-96",
+     "title": "Hadith: Jami' at-Tirmidhi: The Book on Legal Punishments (Al-Hudud), Jami' at-Tirmidhi: The Book on Hunting",
+     "items": 87,
+     "levels": {
+      "beginner": {
+       "questions": 45,
+       "games": 5,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 42,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-97",
+     "title": "Hadith: Jami' at-Tirmidhi: The Book on Sacrifices, Jami' at-Tirmidhi: The Book on Vows and Oaths, Jami' at-Tirmidhi: The Book on Virtues of Jihad",
+     "items": 119,
+     "levels": {
+      "beginner": {
+       "questions": 75,
+       "games": 8,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 44,
+       "games": 8,
        "files": 1
       }
      }
@@ -3127,6 +4007,64 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-99",
+     "title": "Hadith: Jami' at-Tirmidhi: The Book on Jihad, Jami' at-Tirmidhi: The Book on Clothing",
+     "items": 66,
+     "levels": {
+      "beginner": {
+       "questions": 66,
+       "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-100",
+     "title": "Hadith: Jami' at-Tirmidhi: The Book on Food, Jami' at-Tirmidhi: The Book on Drinks",
+     "items": 109,
+     "levels": {
+      "beginner": {
+       "questions": 60,
+       "games": 7,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 49,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-101",
+     "title": "Hadith: Jami' at-Tirmidhi: The Book on the Description of Hellfire, Jami' at-Tirmidhi: The Book on Faith, Jami' at-Tirmidhi: Chapters on Knowledge",
+     "items": 103,
+     "levels": {
+      "beginner": {
+       "questions": 61,
+       "games": 8,
+       "files": 1
+      },
+      "intermediate": {
+       "questions": 42,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-102",
+     "title": "Hadith: Jami' at-Tirmidhi: Chapters on Seeking Permission, Jami' at-Tirmidhi: Chapters on Parables",
+     "items": 45,
+     "levels": {
+      "beginner": {
+       "questions": 45,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "tirmidhi-43",
      "title": "Jami' at-Tirmidhi: Book of Chapters on Manners",
      "items": 102,
@@ -3135,6 +4073,18 @@ window.AG_ISLAMIC_INDEX = {
        "questions": 102,
        "games": 11,
        "files": 2
+      }
+     }
+    },
+    {
+     "id": "mixed-104",
+     "title": "Hadith: Jami' at-Tirmidhi: Chapters on The Virtues of the Qur'an, Jami' at-Tirmidhi: Chapters on Recitation",
+     "items": 44,
+     "levels": {
+      "beginner": {
+       "questions": 44,
+       "games": 5,
+       "files": 1
       }
      }
     },
@@ -3186,12 +4136,24 @@ window.AG_ISLAMIC_INDEX = {
     },
     {
      "id": "mixed-4",
-     "title": "Mixed: Sunan Abi Dawud: The Book Of The Prayer For Rain (Kitab al-Istisqa'), Sunan Abi Dawud: Prayer (Kitab Al-Salat): Detailed Rules of Law about the Prayer during Journey, Sunan Abi Dawud: Prayer (Kitab Al-Salat): Voluntary Prayers",
+     "title": "Hadith: Sunan Abi Dawud: The Book Of The Prayer For Rain (Kitab al-Istisqa'), Sunan Abi Dawud: Prayer (Kitab Al-Salat): Detailed Rules of Law about the Prayer during Journey, Sunan Abi Dawud: Prayer (Kitab Al-Salat): Voluntary Prayers",
      "items": 63,
      "levels": {
       "intermediate": {
        "questions": 63,
        "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-6",
+     "title": "Hadith: Sunan Abi Dawud: The Lost and Found Items, Sunan Abi Dawud: Marriage (Kitab Al-Nikah), Sunan Abi Dawud: Sacrifice (Kitab Al-Dahaya)",
+     "items": 49,
+     "levels": {
+      "intermediate": {
+       "questions": 49,
+       "games": 6,
        "files": 1
       }
      }
@@ -3204,6 +4166,78 @@ window.AG_ISLAMIC_INDEX = {
       "intermediate": {
        "questions": 45,
        "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-11",
+     "title": "Hadith: Sunan Abi Dawud: Game (Kitab Al-Said), Sunan Abi Dawud: Wills (Kitab Al-Wasaya), Sunan Abi Dawud: Shares of Inheritance (Kitab Al-Fara'id) and more",
+     "items": 44,
+     "levels": {
+      "intermediate": {
+       "questions": 44,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-14",
+     "title": "Hadith: Sunan Abi Dawud: Wages (Kitab Al-Ijarah), Sunan Abi Dawud: The Office of the Judge (Kitab Al-Aqdiyah)",
+     "items": 46,
+     "levels": {
+      "intermediate": {
+       "questions": 46,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-15",
+     "title": "Hadith: Sunan Abi Dawud: Knowledge (Kitab Al-Ilm), Sunan Abi Dawud: Drinks (Kitab Al-Ashribah), Sunan Abi Dawud: Foods (Kitab Al-At'imah)",
+     "items": 45,
+     "levels": {
+      "intermediate": {
+       "questions": 45,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-16",
+     "title": "Hadith: Sunan Abi Dawud: Medicine (Kitab Al-Tibb), Sunan Abi Dawud: Divination and Omens (Kitab Al-Kahanah Wa Al-Tatayyur), Sunan Abi Dawud: The Manumission of Slaves and more",
+     "items": 41,
+     "levels": {
+      "intermediate": {
+       "questions": 41,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-17",
+     "title": "Hadith: Sunan Abi Dawud: Hot Baths (Kitab Al-Hammam), Sunan Abi Dawud: Combing the Hair (Kitab Al-Tarajjul), Sunan Abi Dawud: Signet-Rings (Kitab Al-Khatam) and more",
+     "items": 40,
+     "levels": {
+      "intermediate": {
+       "questions": 40,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-20",
+     "title": "Hadith: Sunan Abi Dawud: Types of Blood-Wit (Kitab Al-Diyat), Sahih al-Bukhari: Revelation, Sahih al-Bukhari: Belief and more",
+     "items": 56,
+     "levels": {
+      "intermediate": {
+       "questions": 56,
+       "games": 8,
        "files": 1
       }
      }
@@ -3229,6 +4263,126 @@ window.AG_ISLAMIC_INDEX = {
        "questions": 6965,
        "games": 697,
        "files": 70
+      }
+     }
+    },
+    {
+     "id": "mixed-25",
+     "title": "Hadith: Sahih al-Bukhari: Times of the Prayers, Sahih al-Bukhari: Friday Prayer, Sahih al-Bukhari: The Two Festivals (Eids) and more",
+     "items": 45,
+     "levels": {
+      "intermediate": {
+       "questions": 45,
+       "games": 9,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-28",
+     "title": "Hadith: Sahih al-Bukhari: Hajj (Pilgrimage), Sahih al-Bukhari: `Umrah (Minor pilgrimage), Sahih al-Bukhari: Penalty of Hunting while on Pilgrimage and more",
+     "items": 49,
+     "levels": {
+      "intermediate": {
+       "questions": 49,
+       "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-29",
+     "title": "Hadith: Sahih al-Bukhari: Retiring to a Mosque for Remembrance of Allah (I'tikaf), Sahih al-Bukhari: Sales and Trade, Sahih al-Bukhari: Sales in which a Price is paid for Goods to be Delivered Later (As-Salam) and more",
+     "items": 40,
+     "levels": {
+      "intermediate": {
+       "questions": 40,
+       "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-30",
+     "title": "Hadith: Sahih al-Bukhari: Representation, Authorization, Business by Proxy, Sahih al-Bukhari: Agriculture, Sahih al-Bukhari: Distribution of Water and more",
+     "items": 47,
+     "levels": {
+      "intermediate": {
+       "questions": 47,
+       "games": 13,
+       "files": 2
+      }
+     }
+    },
+    {
+     "id": "mixed-31",
+     "title": "Hadith: Sahih al-Bukhari: Witnesses, Sahih al-Bukhari: Peacemaking, Sahih al-Bukhari: Wills and Testaments (Wasaayaa) and more",
+     "items": 48,
+     "levels": {
+      "intermediate": {
+       "questions": 48,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-32",
+     "title": "Hadith: Sahih al-Bukhari: One-fifth of Booty to the Cause of Allah (Khumus), Sahih al-Bukhari: Jizyah and Mawaada'ah, Sahih al-Bukhari: Beginning of Creation and more",
+     "items": 49,
+     "levels": {
+      "intermediate": {
+       "questions": 49,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-34",
+     "title": "Hadith: Sahih al-Bukhari: Merits of the Helpers in Madinah (Ansaar), Sahih al-Bukhari: Virtues of the Qur'an",
+     "items": 47,
+     "levels": {
+      "intermediate": {
+       "questions": 47,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-37",
+     "title": "Hadith: Sahih al-Bukhari: Wedlock, Marriage (Nikaah), Sahih al-Bukhari: Divorce, Sahih al-Bukhari: Supporting the Family and more",
+     "items": 56,
+     "levels": {
+      "intermediate": {
+       "questions": 56,
+       "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-41",
+     "title": "Hadith: Sahih al-Bukhari: Invocations, Sahih al-Bukhari: To make the Heart Tender (Ar-Riqaq), Sahih al-Bukhari: Divine Will (Al-Qadar) and more",
+     "items": 40,
+     "levels": {
+      "intermediate": {
+       "questions": 40,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-43",
+     "title": "Hadith: Sahih al-Bukhari: Judgments (Ahkaam), Sahih al-Bukhari: Wishes, Sahih al-Bukhari: Accepting Information Given by a Truthful Person and more",
+     "items": 47,
+     "levels": {
+      "intermediate": {
+       "questions": 47,
+       "games": 9,
+       "files": 1
       }
      }
     },
@@ -3269,6 +4423,18 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-47",
+     "title": "Hadith: Sunan Ibn Majah: The the Adhan and the Sunnah Regarding It, Sunan Ibn Majah: The Book On The Mosques And The Congregations, Sunan Ibn Majah: Chapters Regarding Funerals",
+     "items": 42,
+     "levels": {
+      "intermediate": {
+       "questions": 42,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "ibnmajah-5",
      "title": "Sunan Ibn Majah: Book of Establishing the Prayer and the Sunnah Regarding Them",
      "items": 67,
@@ -3287,6 +4453,18 @@ window.AG_ISLAMIC_INDEX = {
      "levels": {
       "intermediate": {
        "questions": 60,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-54",
+     "title": "Hadith: Sunan Ibn Majah: Chapters on Medicine, Sunan Ibn Majah: Chapters on Dress, Sunan Ibn Majah: Etiquette and more",
+     "items": 41,
+     "levels": {
+      "intermediate": {
+       "questions": 41,
        "games": 6,
        "files": 1
       }
@@ -3313,6 +4491,18 @@ window.AG_ISLAMIC_INDEX = {
        "questions": 114,
        "games": 12,
        "files": 2
+      }
+     }
+    },
+    {
+     "id": "mixed-58",
+     "title": "Hadith: Sahih Muslim: The Purification, Sahih Muslim: The Prayer - Friday",
+     "items": 70,
+     "levels": {
+      "intermediate": {
+       "questions": 70,
+       "games": 8,
+       "files": 1
       }
      }
     },
@@ -3365,6 +4555,18 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-63",
+     "title": "Hadith: Sahih Muslim: The Prayer - Two Eids, Sahih Muslim: The Prayer - Rain, Sahih Muslim: Introduction and more",
+     "items": 71,
+     "levels": {
+      "intermediate": {
+       "questions": 71,
+       "games": 9,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "muslim-12",
      "title": "Sahih Muslim: Book of The Book of Zakat",
      "items": 52,
@@ -3389,6 +4591,18 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-66",
+     "title": "Hadith: Sahih Muslim: The I'tikaf, Sahih Muslim: The Marriage, Sahih Muslim: The Suckling",
+     "items": 51,
+     "levels": {
+      "intermediate": {
+       "questions": 51,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "muslim-15",
      "title": "Sahih Muslim: Book of The Book of Pilgrimage",
      "items": 99,
@@ -3396,6 +4610,66 @@ window.AG_ISLAMIC_INDEX = {
       "intermediate": {
        "questions": 99,
        "games": 10,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-68",
+     "title": "Hadith: Sahih Muslim: The Divorce, Sahih Muslim: The Invoking Curses, Sahih Muslim: The Emancipating Slaves and more",
+     "items": 67,
+     "levels": {
+      "intermediate": {
+       "questions": 67,
+       "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-69",
+     "title": "Hadith: Sahih Muslim: The Musaqah, Sahih Muslim: The the Rules of Inheritance, Sahih Muslim: The Gifts",
+     "items": 49,
+     "levels": {
+      "intermediate": {
+       "questions": 49,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-70",
+     "title": "Hadith: Sahih Muslim: The Wills, Sahih Muslim: The Vows, Sahih Muslim: The Oaths",
+     "items": 41,
+     "levels": {
+      "intermediate": {
+       "questions": 41,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-71",
+     "title": "Hadith: Sahih Muslim: The Oaths, Muharibin, Qasas (Retaliation), and Diyat (Blood Money), Sahih Muslim: The Legal Punishments, Sahih Muslim: The Judicial Decisions",
+     "items": 48,
+     "levels": {
+      "intermediate": {
+       "questions": 48,
+       "games": 7,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-72",
+     "title": "Hadith: Sahih Muslim: The Lost Property, Sahih Muslim: The Hunting, Slaughter, and what may be Eaten, Sahih Muslim: The Sacrifices",
+     "items": 49,
+     "levels": {
+      "intermediate": {
+       "questions": 49,
+       "games": 6,
        "files": 1
       }
      }
@@ -3443,6 +4717,18 @@ window.AG_ISLAMIC_INDEX = {
      "levels": {
       "intermediate": {
        "questions": 71,
+       "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-77",
+     "title": "Hadith: Sahih Muslim: The Manners and Etiquette, Sahih Muslim: The Book Concerning the Use of Correct Words, Sahih Muslim: The Poetry and more",
+     "items": 50,
+     "levels": {
+      "intermediate": {
+       "questions": 50,
        "games": 8,
        "files": 1
       }
@@ -3497,6 +4783,42 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-82",
+     "title": "Hadith: Sahih Muslim: The Knowledge, Sahih Muslim: The Book Pertaining to the Remembrance of Allah, Supplication, Repentance and Seeking Forgiveness, Sahih Muslim: The Heart-Melting Traditions",
+     "items": 40,
+     "levels": {
+      "intermediate": {
+       "questions": 40,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-84",
+     "title": "Hadith: Sahih Muslim: The Tribulations and Portents of the Last Hour, Sahih Muslim: The Zuhd and Softening of Hearts",
+     "items": 59,
+     "levels": {
+      "intermediate": {
+       "questions": 59,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-85",
+     "title": "Hadith: Sahih Muslim: The Commentary on the Qur'an, Sunan an-Nasa'i: The Purification",
+     "items": 40,
+     "levels": {
+      "intermediate": {
+       "questions": 40,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "nasai-which-book",
      "title": "Which book of Sunan an-Nasa'i?",
      "items": 5097,
@@ -3505,6 +4827,42 @@ window.AG_ISLAMIC_INDEX = {
        "questions": 5097,
        "games": 510,
        "files": 51
+      }
+     }
+    },
+    {
+     "id": "mixed-88",
+     "title": "Hadith: Sunan an-Nasa'i: The the Adhan (The Call to Prayer), Sunan an-Nasa'i: The the Masjids, Sunan an-Nasa'i: The the Qiblah and more",
+     "items": 44,
+     "levels": {
+      "intermediate": {
+       "questions": 44,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-89",
+     "title": "Hadith: Sunan an-Nasa'i: The the Commencement of the Prayer, Sunan an-Nasa'i: The The At-Tatbiq (Clasping One's Hands Together), Sunan an-Nasa'i: The Forgetfulness (In Prayer)",
+     "items": 46,
+     "levels": {
+      "intermediate": {
+       "questions": 46,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-90",
+     "title": "Hadith: Sunan an-Nasa'i: The Jumu'ah (Friday Prayer), Sunan an-Nasa'i: The Shortening the Prayer When Traveling, Sunan an-Nasa'i: The Eclipses and more",
+     "items": 54,
+     "levels": {
+      "intermediate": {
+       "questions": 54,
+       "games": 9,
+       "files": 1
       }
      }
     },
@@ -3533,6 +4891,18 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-93",
+     "title": "Hadith: Sunan an-Nasa'i: The Zakah, Sunan an-Nasa'i: The Jihad",
+     "items": 44,
+     "levels": {
+      "intermediate": {
+       "questions": 44,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "nasai-24",
      "title": "Sunan an-Nasa'i: Book of The Book of Hajj",
      "items": 162,
@@ -3552,6 +4922,18 @@ window.AG_ISLAMIC_INDEX = {
       "intermediate": {
        "questions": 43,
        "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-98",
+     "title": "Hadith: Sunan an-Nasa'i: The Agriculture, Sunan an-Nasa'i: The the Kind Treatment of Women, Sunan an-Nasa'i: The Distribution of Al-Fay' and more",
+     "items": 49,
+     "levels": {
+      "intermediate": {
+       "questions": 49,
+       "games": 7,
        "files": 1
       }
      }
@@ -3577,6 +4959,18 @@ window.AG_ISLAMIC_INDEX = {
        "questions": 101,
        "games": 11,
        "files": 2
+      }
+     }
+    },
+    {
+     "id": "mixed-103",
+     "title": "Hadith: Sunan an-Nasa'i: The Cutting off the Hand of the Thief, Sunan an-Nasa'i: The Book Of Faith and its Signs, Sunan an-Nasa'i: The the Etiquette of Judges and more",
+     "items": 43,
+     "levels": {
+      "intermediate": {
+       "questions": 43,
+       "games": 6,
+       "files": 1
       }
      }
     },
@@ -3641,6 +5035,30 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-109",
+     "title": "Hadith: Jami' at-Tirmidhi: The Book on Al-Witr, Jami' at-Tirmidhi: The Book on the Day of Friday, Jami' at-Tirmidhi: The Book on the Two Eids",
+     "items": 42,
+     "levels": {
+      "intermediate": {
+       "questions": 42,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-110",
+     "title": "Hadith: Jami' at-Tirmidhi: The Book on Traveling, Jami' at-Tirmidhi: The Book on Zakat",
+     "items": 43,
+     "levels": {
+      "intermediate": {
+       "questions": 43,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "tirmidhi-8",
      "title": "Jami' at-Tirmidhi: Book of The Book on Fasting",
      "items": 42,
@@ -3677,6 +5095,54 @@ window.AG_ISLAMIC_INDEX = {
      }
     },
     {
+     "id": "mixed-114",
+     "title": "Hadith: Jami' at-Tirmidhi: The Book on Marriage, Jami' at-Tirmidhi: The Book on Suckling, Jami' at-Tirmidhi: The Book on Divorce and Li'an",
+     "items": 48,
+     "levels": {
+      "intermediate": {
+       "questions": 48,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-115",
+     "title": "Hadith: Jami' at-Tirmidhi: The Book on Business, Jami' at-Tirmidhi: The Chapters On Judgements From The Messenger of Allah, Jami' at-Tirmidhi: The Book on Blood Money and more",
+     "items": 42,
+     "levels": {
+      "intermediate": {
+       "questions": 42,
+       "games": 9,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-116",
+     "title": "Hadith: Jami' at-Tirmidhi: The Book on Virtues of Jihad, Jami' at-Tirmidhi: The Book on Jihad, Jami' at-Tirmidhi: The Book on Clothing and more",
+     "items": 47,
+     "levels": {
+      "intermediate": {
+       "questions": 47,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-117",
+     "title": "Hadith: Jami' at-Tirmidhi: The Book on Drinks, Jami' at-Tirmidhi: Chapters on Medicine, Jami' at-Tirmidhi: Chapters On Inheritance and more",
+     "items": 46,
+     "levels": {
+      "intermediate": {
+       "questions": 46,
+       "games": 8,
+       "files": 1
+      }
+     }
+    },
+    {
      "id": "tirmidhi-27",
      "title": "Jami' at-Tirmidhi: Book of Chapters on Righteousness And Maintaining Good Relations With Relatives",
      "items": 52,
@@ -3685,6 +5151,30 @@ window.AG_ISLAMIC_INDEX = {
        "questions": 52,
        "games": 6,
        "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-119",
+     "title": "Hadith: Jami' at-Tirmidhi: Chapters On Dreams, Jami' at-Tirmidhi: Chapters On Witnesses, Jami' at-Tirmidhi: Chapters On Zuhd and more",
+     "items": 41,
+     "levels": {
+      "intermediate": {
+       "questions": 41,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-120",
+     "title": "Hadith: Jami' at-Tirmidhi: Chapters on the description of Paradise, Jami' at-Tirmidhi: The Book on the Description of Hellfire, Jami' at-Tirmidhi: The Book on Faith and more",
+     "items": 67,
+     "levels": {
+      "intermediate": {
+       "questions": 67,
+       "games": 12,
+       "files": 2
       }
      }
     },
@@ -3779,22 +5269,46 @@ window.AG_ISLAMIC_INDEX = {
    "title": "Fiqh",
    "titleAr": "الفقه",
    "available": true,
-   "items": 27,
-   "games": 8,
+   "items": 132,
+   "games": 18,
    "counts": {
-    "beginner": 27,
+    "beginner": 132,
     "intermediate": 0,
     "advanced": 0
    },
    "sections": [
     {
      "id": "mixed-1",
-     "title": "Mixed: Purification, Prayer, Zakat and more",
-     "items": 27,
+     "title": "Fiqh: Purification, Prayer, Zakat",
+     "items": 45,
      "levels": {
       "beginner": {
-       "questions": 27,
-       "games": 8,
+       "questions": 45,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-2",
+     "title": "Fiqh: Fasting, Hajj, Trade and money",
+     "items": 41,
+     "levels": {
+      "beginner": {
+       "questions": 41,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-3",
+     "title": "Fiqh: Marriage, Inheritance, Crimes and penalties and more",
+     "items": 46,
+     "levels": {
+      "beginner": {
+       "questions": 46,
+       "games": 6,
        "files": 1
       }
      }
