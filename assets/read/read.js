@@ -40,6 +40,12 @@
       if (p && p.catch) p.catch(function () {});
     } catch (e) {}
   }
+  /* the same clip again with a longer gap: slower for the ear, same voice */
+  function slowPlay(url) {
+    if (!url) return;
+    play(url);
+    setTimeout(function () { play(url); }, 1100);
+  }
   function praise() {
     try {
       if (!doneClip) { doneClip = new Audio(WELL_DONE); doneClip.preload = "auto"; }
@@ -255,7 +261,7 @@
         } else {
           b.classList.add("wrong");
           fb.className = "ag-fb no";
-          fb.textContent = "Not this one. Try again.";
+          fb.textContent = q.hint || "Try again. Look at the lesson, then choose again.";
           onDone(false, true);
         }
       };
@@ -263,6 +269,83 @@
     });
     host.appendChild(opts);
     host.appendChild(fb);
+  }
+
+  /* ---------- reading a word in pieces ---------- */
+  function chunkPlayer(host, opts) {
+    var chunks = opts.chunks || [];
+    var i = 0, whole = false;
+    clear(host);
+    var panel = el("div", "rd-chunks");
+    host.appendChild(panel);
+
+    var bar = el("div", "ag-bar");
+    var back = el("button", "ag-back", "\u2190 Lesson");
+    back.type = "button";
+    back.onclick = function () { opts.onClose(); };
+    bar.appendChild(back);
+    bar.appendChild(el("div", "ag-meta", "Read it in pieces"));
+    panel.appendChild(bar);
+
+    var strip = el("div", "rd-whole");
+    panel.appendChild(strip);
+    var big = el("div", "rd-chunk-big");
+    panel.appendChild(big);
+    var meta = el("div", "rd-meta rd-center");
+    panel.appendChild(meta);
+    if (opts.en) panel.appendChild(el("div", "ag-en", esc(opts.en)));
+    var acts = el("div", "ag-actions");
+    panel.appendChild(acts);
+
+    function paint() {
+      clear(strip);
+      chunks.forEach(function (c, k) {
+        strip.appendChild(el("span", "rd-whole-part" + (!whole && k === i ? " on" : ""), esc(c)));
+      });
+      if (whole) {
+        big.textContent = chunks.join("");
+        big.classList.add("whole");
+        meta.textContent = "The whole word";
+      } else {
+        big.textContent = chunks[i];
+        big.classList.remove("whole");
+        meta.textContent = "Part " + (i + 1) + " of " + chunks.length;
+      }
+      clear(acts);
+      if (opts.audio) {
+        var hear = el("button", "ag-btn", "Hear the word");
+        hear.type = "button";
+        hear.onclick = function () { play(opts.audio); };
+        acts.appendChild(hear);
+        var slow = el("button", "ag-btn ghost", "Slower");
+        slow.type = "button";
+        slow.onclick = function () { slowPlay(opts.audio); };
+        acts.appendChild(slow);
+      }
+      var again = el("button", "ag-btn ghost", "Again");
+      again.type = "button";
+      again.onclick = function () { if (opts.audio) play(opts.audio); else { big.classList.remove("pulse"); void big.offsetWidth; big.classList.add("pulse"); } };
+      acts.appendChild(again);
+      if (!whole) {
+        var next = el("button", "ag-btn", i + 1 < chunks.length ? "Next part" : "Read the whole word");
+        next.type = "button";
+        next.onclick = function () {
+          if (i + 1 < chunks.length) { i++; paint(); }
+          else { whole = true; paint(); if (opts.audio) play(opts.audio); }
+        };
+        acts.appendChild(next);
+      } else {
+        var start = el("button", "ag-btn ghost", "Start again");
+        start.type = "button";
+        start.onclick = function () { whole = false; i = 0; paint(); };
+        acts.appendChild(start);
+        var done = el("button", "ag-btn", "Done");
+        done.type = "button";
+        done.onclick = function () { opts.onClose(); };
+        acts.appendChild(done);
+      }
+    }
+    paint();
   }
 
   /* ---------- the hub ---------- */
@@ -414,6 +497,35 @@
       if (L.teach.en) body.appendChild(el("div", "ag-en rd-meaning", esc(L.teach.en)));
       (L.teach.lines || []).forEach(function (t) { body.appendChild(el("p", "rd-line", esc(t))); });
 
+      if (L.chunks && L.chunks.length > 1) {
+        var pieceRow = el("div", "ag-actions");
+        var pb2 = el("button", "ag-btn", "Read it in pieces");
+        pb2.type = "button";
+        pb2.onclick = function () {
+          chunkPlayer(body, {
+            chunks: L.chunks, audio: L.audio, en: L.sub,
+            onClose: function () { teach(); }
+          });
+        };
+        pieceRow.appendChild(pb2);
+        body.appendChild(pieceRow);
+      }
+      if (L.words && L.words.length) {
+        body.appendChild(el("div", "rd-label", "Tap any word to read it in pieces"));
+        var wrow = el("div", "rd-words");
+        L.words.forEach(function (w) {
+          var wb = el("button", "rd-word", esc(w.ar));
+          wb.type = "button";
+          wb.onclick = function () {
+            chunkPlayer(body, {
+              chunks: w.chunks, audio: null, en: "",
+              onClose: function () { teach(); }
+            });
+          };
+          wrow.appendChild(wb);
+        });
+        body.appendChild(wrow);
+      }
       if (L.trace) {
         body.appendChild(el("div", "rd-label", "Trace the letter with your finger"));
         var traceHost = el("div");

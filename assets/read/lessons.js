@@ -45,6 +45,57 @@ window.AG_READ = (function () {
   function words(n) { return W.filter(function (w) { return n.indexOf(w.n) >= 0; }); }
   function findIndex(s, chars) { for (var i = 0; i < s.length; i++) if (chars.indexOf(s.charAt(i)) >= 0) return i; return -1; }
 
+  /* ---------- reading a word in pieces (the way a beginner is taught) ---------- */
+  var MARK = /[\u064B-\u0652\u0670\u0640]/;
+  var SHORT = /[\u064E\u0650\u064F\u064B\u064D\u064C]/;
+  function unitsOf(s) {
+    var out = [];
+    for (var i = 0; i < s.length; i++) {
+      var ch = s.charAt(i);
+      if (MARK.test(ch) && out.length) out[out.length - 1] += ch;
+      else out.push(ch);
+    }
+    var keep = [];
+    for (var k = 0; k < out.length; k++) {
+      if (out[k] === "\u0627" && out[k + 1] && out[k + 1].charAt(0) === "\u0644" && out[k + 1].length === 1) {
+        keep.push(out[k] + out[k + 1]); k++;
+      } else keep.push(out[k]);
+    }
+    return keep;
+  }
+  function isLong(u) { var b = u.charAt(0); return (b === "\u0627" || b === "\u0648" || b === "\u064A" || b === "\u0649") && u.length === 1; }
+  function splitWord(s) {
+    var units = unitsOf(s), syl = [], cur = "";
+    units.forEach(function (u) {
+      cur += u;
+      var marks = u.slice(1);
+      if (SHORT.test(marks) || isLong(u) || /\u0652/.test(marks)) { syl.push(cur); cur = ""; }
+    });
+    // a bare long vowel belongs to the part before it: بَ + ا = بَا
+    var merged = [];
+    syl.forEach(function (x) {
+      if (merged.length && isLong(x)) merged[merged.length - 1] += x;
+      else merged.push(x);
+    });
+    if (cur) { if (merged.length) merged[merged.length - 1] += cur; else merged.push(cur); }
+    var tidy = [];
+    merged.forEach(function (x) {
+      if (tidy.length && unitsOf(x).length === 1 && /\u0652/.test(x)) tidy[tidy.length - 1] += x;
+      else tidy.push(x);
+    });
+    merged = tidy;
+    if (merged.length > 3) {
+      var keep = merged.slice(0, 2).join("");
+      merged = [keep].concat(merged.slice(2));
+      while (merged.length > 3) { merged[1] = merged[1] + merged[2]; merged.splice(2, 1); }
+    }
+    if (merged.length === 1 && units.length > 2) {
+      var half = Math.ceil(units.length / 2);
+      merged = [units.slice(0, half).join(""), units.slice(half).join("")];
+    }
+    return merged;
+  }
+
   var stages = [];
   function push(s) {
     s.lessons.forEach(function (l) {
@@ -161,6 +212,7 @@ window.AG_READ = (function () {
       return {
         id: cfg.id + "-" + (i + 1), n: i + 1, title: w.ar, sub: w.en,
         audio: wordAudio(w.n), trace: null,
+        chunks: splitWord(w.ar),
         teach: { ar: w.ar, en: w.en, hi: hi, lines: [cfg.rule(w.ar), cfg.tip] },
         practice: [
           { q: "Listen. Which word did you hear?", play: wordAudio(w.n), opts: oa.opts, a: oa.a },
@@ -233,6 +285,7 @@ window.AG_READ = (function () {
       return {
         id: "reading-" + (i + 1), n: i + 1, title: a.surah + " " + a.ayah, sub: a.en,
         audio: null, trace: null,
+        words: parts.map(function (w) { return { ar: w, chunks: splitWord(w) }; }),
         teach: { ar: a.ar, en: a.en,
           lines: ["Read the ayah from right to left, word by word.", "Source: " + a.surah + " " + a.n + ":" + a.ayah + "."] },
         practice: [
@@ -249,6 +302,28 @@ window.AG_READ = (function () {
     push({ id: "reading", n: 9, title: "Connected Reading", ar: "القراءة المتصلة",
       sub: "Short ayahs read word by word, with the English meaning under each one.", lessons: lessons });
   })();
+
+
+  /* one gentle line that says what to look at, instead of a bare "try again" */
+  var HINTS = {
+    letters: "Try again. Listen to the whole name, then look for its first sound.",
+    fatha: "Try again. The fatha is the small line above the letter.",
+    kasra: "Try again. The kasra is the small line under the letter.",
+    damma: "Try again. The damma is the small curl above the letter.",
+    madd: "Try again. Look for the long vowel: alif, waw or ya.",
+    sukoon: "Try again. Look for the small circle above a letter.",
+    tanween: "Try again. Look for the double mark at the end of the word.",
+    shadda: "Try again. Look for the sign that doubles a letter.",
+    reading: "Try again. Read the ayah from right to left, and look at the word before the blank."
+  };
+
+  stages.forEach(function (st) {
+    st.lessons.forEach(function (l) {
+      (l.practice || []).concat(l.test || []).forEach(function (q) {
+        if (!q.hint) q.hint = HINTS[st.id] || "Try again. Look again at the lesson, then choose.";
+      });
+    });
+  });
 
   var all = [], count = 0;
   stages.forEach(function (s) {
