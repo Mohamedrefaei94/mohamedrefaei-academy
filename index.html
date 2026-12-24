@@ -116,8 +116,6 @@ footer{font-size:15px}
 .tbody{margin-top:6px;font-size:16px;line-height:1.75;color:#26342e}
 @media(max-width:650px){.tcard{width:270px;flex:0 0 270px}}
 
-/* packages */
-.packages{background:#faf8f1}
 .pkgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:760px;margin:0 auto}
 @media(min-width:820px){.pkgs{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:960px}}
 .pkg-card{background:#fff;border:1px solid #eae5d6;border-bottom:4px solid #d6ad58;border-radius:16px;padding:26px 18px;text-align:center;box-shadow:0 6px 22px #00000012;display:flex;flex-direction:column;align-items:center}
@@ -416,11 +414,6 @@ img{max-width:100%}
 <div class="tstrip" tabindex="0" aria-label="Student reviews"><div class="ttrack" id="ttrack"><div class="tcard"><div class="tname">Diyako Ari</div><div class="tdate">June 22, 2023</div><div class="tstars">★★★★★</div><div class="tbody">Very good teacher and very patient and professional. Highly recommended for learning Arabic.</div></div><div class="tcard"><div class="tname">Cihan</div><div class="tdate">October 24, 2023</div><div class="tstars">★★★★★</div><div class="tbody">He is a very good teacher. I will definitely recommend him to anyone who wants to learn quran and arabic.</div></div><div class="tcard"><div class="tname">Mustapha</div><div class="tdate">August 1, 2023</div><div class="tstars">★★★★★</div><div class="tbody">Mr. Mohamed been great for my son thus far. He is very knowledgable and enthusiastic. I highly recommend him.</div></div><div class="tcard"><div class="tname">REENA</div><div class="tdate">August 9, 2023</div><div class="tstars">★★★★★</div><div class="tbody">Good teacher. He have a book to refer to for our studies. Recommended. Syukran brother for teaching me.</div></div><div class="tcard"><div class="tname">Adam Ayub</div><div class="tdate">July 20, 2023</div><div class="tstars">★★★★★</div><div class="tbody">The best Arabic teacher for both my children. Very friendly and speaks very clearly. Highly recommended.</div></div></div></div>
 </section>
 
-<section class="packages" id="packages" hidden>
-<div class="section-title"><h2 data-en="Lesson packages" data-ar="الباقات">Lesson packages</h2><p data-en="Pay per package, then book your times." data-ar="اختار الباقة، وبعدها احجز مواعيدك.">Pay per package, then book your times.</p></div>
-<div class="pkgs" id="pkgs-list"></div>
-<p class="pkg-note" id="pkg-note" hidden></p>
-</section>
 
 <section class="cta" id="contact">
 <h2 data-en="Start Your Learning Journey" data-ar="ابدأ رحلتك في طلب العلم">Start Your Learning Journey</h2>
@@ -614,47 +607,6 @@ function renderVideos(){
 }
 fetch("/api/videos-feed").then(function(r){return r.json()}).then(function(d){
   FEED=d||{};renderVideos();
-}).catch(function(){});
-})();
-</script>
-<script>
-(function(){
-var PKGS=null,PRICE=null;
-function renderPkgs(){
-  if(!PKGS)return;
-  var isAr=document.documentElement.lang==="ar";
-  var box=document.getElementById("pkgs-list");
-  box.innerHTML="";
-  PKGS.forEach(function(p){
-    var card=document.createElement("div");card.className="pkg-card";
-    var n=document.createElement("div");n.className="pkg-n";n.textContent=p.n;
-    var l=document.createElement("div");l.className="pkg-l";l.textContent=isAr?p.label:(p.labelEn||p.label);
-    var pr=document.createElement("div");pr.className="pkg-p";pr.textContent="$"+p.amount;
-    card.appendChild(n);card.appendChild(l);card.appendChild(pr);
-    if(p.local){
-      var lo=document.createElement("div");lo.className="pkg-local";lo.dir="ltr";lo.textContent="\u2248 "+p.local.amount+" "+p.local.code;
-      card.appendChild(lo);
-    }
-    var a=document.createElement("a");a.className="pkg-btn";a.href=p.url;a.target="_blank";a.rel="noopener";
-    a.textContent=isAr?(p.n===1?"اطلب درس":"اطلب الباقة"):(p.btnEn||(p.n===1?"Request lesson":"Request package"));
-    card.appendChild(a);
-    box.appendChild(card);
-  });
-  var note=document.getElementById("pkg-note");
-  var hasLocal=PKGS.some(function(p){return !!p.local;});
-  if(note){
-    if(hasLocal&&PRICE){
-      note.textContent=isAr
-        ? "الأسعار بعملتك تقديرية للعرض فقط، والسداد النهائي "+PRICE+" دولار للحصة بالدولار، عن طريق واتساب."
-        : "Prices in your currency are indicative for display only. Final payment is "+"$"+PRICE+" per lesson in USD, arranged on WhatsApp.";
-      note.hidden=false;
-    } else { note.hidden=true; }
-  }
-  document.getElementById("packages").hidden=false;
-}
-var CCQ=/[?&]country=([A-Za-z]{2})/.exec(location.search);
-fetch("/api/packages"+(CCQ?"?country="+CCQ[1]:"")).then(function(r){return r.json()}).then(function(d){
-  PKGS=(d&&d.items)||[];PRICE=(d&&d.price)||null;renderPkgs();
 }).catch(function(){});
 })();
 </script>
