@@ -437,7 +437,7 @@ function renderStroke(ctx,st){
     return;
   }
   if(st[0]==="spray"){sprayStroke(ctx,st);ctx.globalAlpha=1;return;}
-  if(st[0]==="line"||st[0]==="rect"||st[0]==="circle"||st[0]==="arrow")drawShape(ctx,st);
+  if(SHAPE_TOOLS.indexOf(st[0])>=0)drawShape(ctx,st);
   else if(st[0]==="chalk"){strokePath(ctx,st);ctx.save();ctx.globalAlpha=.3;ctx.translate(.9,.8);strokePath(ctx,st);ctx.restore();}
   else strokePath(ctx,st);
   ctx.globalAlpha=1;ctx.globalCompositeOperation="source-over";
