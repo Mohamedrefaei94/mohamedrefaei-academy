@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Library | ELREFAEI ACADEMY</title>
+<meta name="description" content="The Sheikh's series shelf: Stories of the Prophets, Aqeedah, Habibullah, Adab and Akhlaq, and How to Read the Quran.">
+<link rel="canonical" href="https://mohamedrefaei.com/series/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-180-v2.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ELREFAEI">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#092b24">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+.lib-hero{background:linear-gradient(120deg,#092b24,#185443);color:#fff;padding:44px 6% 38px;text-align:center}
+.lib-hero h1{color:#d6ad58;font-size:clamp(26px,5vw,40px);margin:0 0 8px}
+.lib-hero p{max-width:640px;margin:0 auto;color:#e3eee8;font-size:17px}
+.lib-wrap{max-width:1060px;margin:0 auto;padding:26px 5% 70px}
+.lib-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.ser{background:#fff;border:1px solid #e3ddc9;border-radius:14px;padding:16px 16px 14px;box-shadow:0 2px 10px #0000000f;display:flex;flex-direction:column;gap:8px}
+.ser-top h2{margin:0;font-size:19px;color:#092b24;line-height:1.3}
+.ser-ar{color:#8a6a1f;font-size:16px;font-weight:bold}
+.ser-d{margin:0;font-size:14px;color:#3a3a2e;line-height:1.65}
+.ser-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:8px;border-top:1px dashed #e3ddc9}
+.ser-count{font-size:12.5px;color:#6b6b5e}
+.ser-go{color:#092b24;font-weight:bold;font-size:14px;text-decoration:none;border:1px solid #d6ad58;border-radius:9px;padding:7px 11px;white-space:nowrap}
+.ser-go:hover{background:#092b24;color:#faf8f1}
+@media(max-width:520px){.lib-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="/#home" aria-label="ELREFAEI ACADEMY - home">
+    <img class="logo-mark" src="/assets/logo-mark.webp" alt="" width="512" height="512">
+    <span class="logo-text"><span class="lg-academy">ELREFAEI ACADEMY</span><span class="lg-name">Imam Mohamed Refaei</span></span>
+  </a>
+  <nav>
+    <a href="/#academy" data-en="Academy" data-ar="الأكاديمية">Academy</a>
+    <a href="/board" data-en="Board" data-ar="السبورة">Board</a>
+    <a href="/games" data-en="Games" data-ar="الألعاب">Games</a>
+    <a href="/questions" data-en="Questions" data-ar="الأسئلة الإسلامية">Questions</a>
+    <a href="/#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+    <button class="lang-btn" id="langBtn" onclick="toggleLang()">العربية</button>
+  </nav>
+</header>
+<main>
+<section class="lib-hero">
+<h1 data-en="The Library" data-ar="المكتبة">The Library</h1>
+<p data-en="The Sheikh's series, one shelf. Pick a series and start from its first lesson." data-ar="سلاسل الشيخ على رف واحد. اختار سلسلة وابدأ من أول درس.">The Sheikh's series, one shelf. Pick a series and start from its first lesson.</p>
+</section>
+<div class="lib-wrap">
+<div class="lib-grid">
+<article class="ser" data-slug="stories">
+  <div class="ser-top"><h2 data-en="Stories of the Prophets" data-ar="قصص الأنبياء">Stories of the Prophets</h2><span class="ser-ar" data-en="قصص الأنبياء" data-ar="قصص الأنبياء">قصص الأنبياء</span></div>
+  <p class="ser-d" data-en="The lives of the prophets, one at a time, with the lesson each story carries." data-ar="سير الأنبياء، نبي نبي، ومع كل قصة الدرس اللي فيها.">The lives of the prophets, one at a time, with the lesson each story carries.</p>
+  <div class="ser-meta"><span class="ser-count" data-count>Lessons are being added</span><a class="ser-go" href="/series/stories-of-the-prophets.html"><span data-en="Open the series" data-ar="افتح السلسلة">Open the series</span> ←</a></div>
+  <div class="ser-slot" data-lesson-slot></div>
+</article>
+<article class="ser" data-slug="aqeedah">
+  <div class="ser-top"><h2 data-en="Aqeedah of the Muslim" data-ar="عقيدة المسلم">Aqeedah of the Muslim</h2><span class="ser-ar" data-en="عقيدة المسلم" data-ar="عقيدة المسلم">عقيدة المسلم</span></div>
+  <p class="ser-d" data-en="What every Muslim believes, explained plainly from the Quran and the Sunnah." data-ar="اللي بيعتقده المسلم، مشروح ببساطة من القرآن والسنة.">What every Muslim believes, explained plainly from the Quran and the Sunnah.</p>
+  <div class="ser-meta"><span class="ser-count" data-count>Lessons are being added</span><a class="ser-go" href="/series/aqeedah-of-the-muslim.html"><span data-en="Open the series" data-ar="افتح السلسلة">Open the series</span> ←</a></div>
+  <div class="ser-slot" data-lesson-slot></div>
+</article>
+<article class="ser" data-slug="seerah">
+  <div class="ser-top"><h2 data-en="Habibullah" data-ar="حبيب الله">Habibullah</h2><span class="ser-ar" data-en="حبيب الله" data-ar="حبيب الله">حبيب الله</span></div>
+  <p class="ser-d" data-en="The biography of the Prophet, peace be upon him, in order and in context." data-ar="سيرة النبي ﷺ بالترتيب وفي سياقها.">The biography of the Prophet, peace be upon him, in order and in context.</p>
+  <div class="ser-meta"><span class="ser-count" data-count>Lessons are being added</span><a class="ser-go" href="/series/habibullah.html"><span data-en="Open the series" data-ar="افتح السلسلة">Open the series</span> ←</a></div>
+  <div class="ser-slot" data-lesson-slot></div>
+</article>
+<article class="ser" data-slug="adab">
+  <div class="ser-top"><h2 data-en="Encyclopedia of Adab & Akhlaq" data-ar="موسوعة الآداب والأخلاق">Encyclopedia of Adab & Akhlaq</h2><span class="ser-ar" data-en="موسوعة الآداب والأخلاق" data-ar="موسوعة الآداب والأخلاق">موسوعة الآداب والأخلاق</span></div>
+  <p class="ser-d" data-en="The manners of the Muslim at home, in the mosque and in the street." data-ar="آداب المسلم في بيته وفي المسجد وفي الطريق.">The manners of the Muslim at home, in the mosque and in the street.</p>
+  <div class="ser-meta"><span class="ser-count" data-count>Lessons are being added</span><a class="ser-go" href="/series/adab-encyclopedia.html"><span data-en="Open the series" data-ar="افتح السلسلة">Open the series</span> ←</a></div>
+  <div class="ser-slot" data-lesson-slot></div>
+</article>
+<article class="ser" data-slug="how-to-read-quran">
+  <div class="ser-top"><h2 data-en="How to Read the Quran" data-ar="كيف أقرأ القرآن">How to Read the Quran</h2><span class="ser-ar" data-en="كيف أقرأ القرآن" data-ar="كيف أقرأ القرآن">كيف أقرأ القرآن</span></div>
+  <p class="ser-d" data-en="From the first letter to a full ayah: the reading rules, step by step." data-ar="من أول حرف لحد آية كاملة: أحكام القراءة خطوة خطوة.">From the first letter to a full ayah: the reading rules, step by step.</p>
+  <div class="ser-meta"><span class="ser-count" data-count>Lessons are being added</span><a class="ser-go" href="/series/how-to-read-quran.html"><span data-en="Open the series" data-ar="افتح السلسلة">Open the series</span> ←</a></div>
+  <div class="ser-slot" data-lesson-slot></div>
+</article>
+</div>
+</div>
+</main>
+<footer>
+  <p>&copy; 2026 ELREFAEI ACADEMY. All Rights Reserved.</p>
+  <p>Imam Mohamed Refaei &middot; Islamic Knowledge &amp; Education</p>
+  <p><a href="mailto:contact@mohamedrefaei.com">contact@mohamedrefaei.com</a></p>
+</footer>
+<script src="/assets/pages.js" defer></script>
+<script defer src="/assets/install-app.js"></script>
+<script defer src="/assets/header-hide.js"></script>
+<script>
+(function(){
+  fetch("/api/library").then(function(r){return r.json();}).then(function(d){
+    var bySlug={};
+    (d.categories||[]).forEach(function(c){bySlug[c.slug]=c.count;});
+    [].forEach.call(document.querySelectorAll(".ser[data-slug]"),function(card){
+      var n=bySlug[card.getAttribute("data-slug")];
+      var el=card.querySelector("[data-count]");
+      if(!el)return;
+      if(typeof n==="number"&&n>0){
+        el.textContent=(document.documentElement.lang==="ar")?(n+" درس"):(n+(n===1?" lesson":" lessons"));
+      }
+    });
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>
