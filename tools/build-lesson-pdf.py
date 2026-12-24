@@ -101,7 +101,9 @@ def pick(o, key):
         return ""
     if isinstance(o, str):
         return o
-    return o.get(key) or ""
+    if isinstance(o, dict):
+        return o.get(key) or ""
+    return ""
 
 
 def words_grid(items):
@@ -155,7 +157,9 @@ def exercise_block(x, i):
             out.append('<div class="opt">%s</div>' % esc(o))
         out.append("</div>")
     ans = x.get("answer")
-    out.append('<div class="answer"><span class="alabel">Answer</span> <span class="aval">%s</span></div>' % esc(ans if isinstance(ans, str) else pick(ans, "ar")))
+    ans_txt = ans if isinstance(ans, str) else pick(ans, "ar")
+    if ans_txt:
+        out.append('<div class="answer"><span class="alabel">Answer</span> <span class="aval">%s</span></div>' % esc(ans_txt))
     out.append("</div></div>")
     return "".join(out)
 
@@ -289,7 +293,7 @@ def build_html(lesson, level, total_words, lesson_words, lesson_no, photo=None):
             index_items.append('<li><a href="#%s"><span class="ix-ar">%s</span><span class="ix-en">%s</span><span class="ix-dots"></span><span class="ix-pg"></span></a></li>' % (sid, esc(ar), esc(en)))
 
     n_ix = len(index_items)
-    per = 15 if n_ix <= 15 else -(-n_ix // 2)
+    per = n_ix if n_ix <= 10 else 10
     chunks = [index_items[i:i + per] for i in range(0, n_ix, per)] or [[]]
     idx_sheets = ""
     for ci, ch in enumerate(chunks):
@@ -558,26 +562,37 @@ PAGINATE_JS = r"""
   });
 
   // settle: push overflowing blocks forward, split a lone block that cannot fit
-  for (var pass = 0; pass < 60; pass++) {
+  for (var pass = 0; pass < 400; pass++) {
     var list = sheets(), changed = false;
     for (var i = 0; i < list.length; i++) {
+      if (list[i].classList.contains('cover') || list[i].classList.contains('contact')) continue;
       var b = bodyOf(list[i]);
-      if (!b || !over(b)) continue;
-      if (b.children.length > 1) {
+      if (!b) continue;
+      var guard2 = 0;
+      while (over(b) && b.children.length > 1 && guard2++ < 400) {
         var el = b.lastElementChild;
         var nb = bodyAfter(i);
         nb.insertBefore(el, nb.firstChild);
-        changed = true; break;
+        changed = true;
       }
-      if (b.children.length === 1 && b.firstElementChild.children.length) {
+      guard2 = 0;
+      while (over(b) && b.children.length === 1 && b.firstElementChild.children.length && guard2++ < 40) {
         var big = b.firstElementChild;
         Array.prototype.forEach.call(Array.prototype.slice.call(big.children), function(k){ b.insertBefore(k, big); });
         b.removeChild(big);
-        changed = true; break;
+        changed = true;
       }
     }
     if (!changed) break;
   }
+
+  // cover and contact are fixed pages: shrink them to fit instead of splitting
+  ['.cover .sh-body', '.contact .sh-body'].forEach(function(sel){
+    var b = document.querySelector(sel);
+    if (!b) return;
+    var z = 1, g = 0;
+    while (over(b) && g++ < 15) { z -= 0.02; b.style.zoom = z; }
+  });
 
   if (flow.parentNode) flow.parentNode.removeChild(flow);
   holder.style.pageBreakAfter = 'always';
@@ -591,8 +606,10 @@ PAGINATE_JS = r"""
     if (p) p.textContent = String(i + 1);
   });
   var idxBodies = Array.prototype.slice.call(document.querySelectorAll('.sh-body.index'));
+  try {
   if (idxBodies.length) {
-    var lists = idxBodies.map(function(b){ return b.querySelector('ul'); });
+    var lists = idxBodies.map(function(b){ return b.querySelector('ul'); }).filter(function(u){ return !!u; });
+    if (!lists.length) { lists = []; }
     var items = [];
     lists.forEach(function(ul){ Array.prototype.forEach.call(ul.children, function(li){ items.push(li); }); });
     items.forEach(function(li, n){
@@ -616,10 +633,13 @@ PAGINATE_JS = r"""
     });
     var per = Math.ceil(items.length / lists.length);
     lists.forEach(function(ul){ ul.innerHTML = ''; });
-    items.forEach(function(li, n){
-      lists[Math.min(lists.length - 1, Math.floor(n / per))].appendChild(li);
-    });
+    if (lists.length) {
+      items.forEach(function(li, n){
+        lists[Math.min(lists.length - 1, Math.floor(n / per))].appendChild(li);
+      });
+    }
   }
+  } catch (e) { /* the index never breaks the document */ }
   var bad = [];
   all.forEach(function(sh, i){
     var b = sh.querySelector('.sh-body');
@@ -630,56 +650,80 @@ PAGINATE_JS = r"""
 """
 
 
-def print_pdf(html_path, pdf_path):
-    """Render one HTML file to PDF through headless Chrome (CDP Page.printToPDF)."""
+_SESS = {}
+
+
+def _session():
+    """One headless Chrome for the whole run; reused for every lesson."""
+    if _SESS.get("cmd"):
+        return _SESS["cmd"]
     port = 9700 + int(time.time()) % 200
     prof = tempfile.mkdtemp(prefix="pdfprof")
     chrome = subprocess.Popen(["google-chrome", "--headless=new", "--remote-debugging-port=%d" % port,
                                "--user-data-dir=" + prof, "--no-sandbox", "--disable-gpu",
                                "--font-render-hinting=none", "--hide-scrollbars", "about:blank"],
                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    try:
-        ws_url = None
-        for _ in range(80):
-            try:
-                d = json.load(urllib.request.urlopen("http://127.0.0.1:%d/json/list" % port))
-                t = [x for x in d if x["type"] == "page"]
-                if t:
-                    ws_url = t[0]["webSocketDebuggerUrl"]
-                    break
-            except Exception:
-                pass
-            time.sleep(0.25)
-        import websocket
-        ws = websocket.create_connection(ws_url, timeout=180)
-        mid = [0]
+    ws_url = None
+    for _ in range(120):
+        try:
+            d = json.load(urllib.request.urlopen("http://127.0.0.1:%d/json/list" % port))
+            t = [x for x in d if x["type"] == "page"]
+            if t:
+                ws_url = t[0]["webSocketDebuggerUrl"]
+                break
+        except Exception:
+            pass
+        time.sleep(0.25)
+    import websocket
+    ws = websocket.create_connection(ws_url, timeout=300)
+    mid = [0]
 
-        def cmd(m, p=None):
-            mid[0] += 1
-            ws.send(json.dumps({"id": mid[0], "method": m, "params": p or {}}))
-            while True:
-                r = json.loads(ws.recv())
-                if r.get("id") == mid[0]:
-                    return r.get("result", {})
+    def cmd(m, p=None):
+        mid[0] += 1
+        ws.send(json.dumps({"id": mid[0], "method": m, "params": p or {}}))
+        while True:
+            r = json.loads(ws.recv())
+            if r.get("id") == mid[0]:
+                return r.get("result", {})
 
-        cmd("Page.enable")
-        cmd("Page.navigate", {"url": "file://" + html_path})
-        time.sleep(2.5)
-        cmd("Runtime.evaluate", {"expression": "document.fonts.ready.then(()=>1)", "awaitPromise": True})
-        pg = cmd("Runtime.evaluate", {"expression": PAGINATE_JS, "returnByValue": True})
-        if pg.get("exceptionDetails"):
-            print("PAGINATE ERROR", json.dumps(pg["exceptionDetails"])[:400])
-        else:
-            print("sheets:", pg.get("result", {}).get("value"))
-        res = cmd("Page.printToPDF", {
-            "printBackground": True, "paperWidth": 8.27, "paperHeight": 11.69,
-            "marginTop": 0, "marginBottom": 0, "marginLeft": 0, "marginRight": 0,
-            "displayHeaderFooter": False, "preferCSSPageSize": True})
-        with open(pdf_path, "wb") as fh:
-            fh.write(base64.b64decode(res["data"]))
-        ws.close()
-    finally:
-        chrome.terminate()
+    cmd("Page.enable")
+    _SESS.update(chrome=chrome, ws=ws, cmd=cmd)
+    return cmd
+
+
+def close_session():
+    if _SESS.get("ws"):
+        try:
+            _SESS["ws"].close()
+        except Exception:
+            pass
+    if _SESS.get("chrome"):
+        _SESS["chrome"].terminate()
+    _SESS.clear()
+
+
+def print_pdf(html_path, pdf_path, quiet=False):
+    cmd = _session()
+    cmd("Page.navigate", {"url": "file://" + html_path})
+    time.sleep(1.2)
+    cmd("Runtime.evaluate", {"expression": "document.fonts.ready.then(()=>1)", "awaitPromise": True})
+    pg = cmd("Runtime.evaluate", {"expression": PAGINATE_JS, "returnByValue": True})
+    val = pg.get("result", {}).get("value")
+    if pg.get("exceptionDetails"):
+        print("PAGINATE ERROR", json.dumps(pg["exceptionDetails"])[:300])
+    elif not quiet:
+        print("sheets:", val)
+    if isinstance(val, str) and "OVERFLOW" in val:
+        print("  !! overflow", val)
+    res = cmd("Page.printToPDF", {
+        "printBackground": True, "paperWidth": 8.27, "paperHeight": 11.69,
+        "marginTop": 0, "marginBottom": 0, "marginLeft": 0, "marginRight": 0,
+        "displayHeaderFooter": False, "preferCSSPageSize": True})
+    with open(pdf_path, "wb") as fh:
+        fh.write(base64.b64decode(res["data"]))
+
+
+BATCH = False
 
 
 def build(lesson_id, levels):
@@ -695,8 +739,11 @@ def build(lesson_id, levels):
                 tmp = "/tmp/pdf-%s.html" % lesson_id
                 open(tmp, "w", encoding="utf-8").write(doc)
                 out = os.path.join(OUT, lesson_id + ".pdf")
-                print_pdf(tmp, out)
-                print("built", out, os.path.getsize(out), "bytes")
+                if BATCH and os.path.exists(out) and "--force" not in sys.argv:
+                    print("skip", lesson_id, flush=True)
+                    return True
+                print_pdf(tmp, out, quiet=BATCH)
+                print(("built " if not BATCH else "ok ") + lesson_id, os.path.getsize(out), flush=True)
                 return True
     print("no such lesson:", lesson_id)
     return False
@@ -705,12 +752,21 @@ def build(lesson_id, levels):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("-")]
     levels = load_levels()
+    global BATCH
     if "--all" in sys.argv:
+        BATCH = True
         ids = [ls["id"] for _, d in levels for ls in d["lessons"] if ls.get("status") == "ready"]
     else:
         ids = args
-    for i in ids:
-        build(i, levels)
+    print("lessons:", len(ids), flush=True)
+    try:
+        for n, i in enumerate(ids, 1):
+            try:
+                build(i, levels)
+            except Exception as e:
+                print("FAILED", i, repr(e)[:200], flush=True)
+    finally:
+        close_session()
 
 
 if __name__ == "__main__":
