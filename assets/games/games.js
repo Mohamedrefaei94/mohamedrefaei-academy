@@ -1614,7 +1614,10 @@
         return base + "#hajji/" + code;
       }
       function send(obj) {
-        try { if (conn && conn.open) conn.send(obj); } catch (e) {}
+        try {
+          if (window.__hj) window.__hj.log.push("send:" + obj.t + (obj.name ? ":" + obj.name : "") + (conn && conn.open ? "" : " (closed)"));
+          if (conn && conn.open) conn.send(obj);
+        } catch (e) {}
       }
       function waitBox(title, text, code) {
         clear(stage);
@@ -1777,6 +1780,7 @@
       }
 
       function applyRemote(msg) {
+        if (window.__hj && msg && msg.t) window.__hj.log.push("recv:" + msg.t + (msg.name ? ":" + msg.name : ""));
         if (!msg || !msg.t) return;
         if (msg.t === "hello") {
           var other = (msg.name || "").trim() || (mySide === "X" ? "Player 2" : "Player 1");
@@ -1915,6 +1919,7 @@
         if (mode === "cpu" && turn === "O") setTimeout(cpu, 320);
       }
 
+      window.__hj = { log: [], names: function () { return names.slice(); }, side: function () { return mySide; }, my: function () { return myName; } };
       var jump = (location.hash || "").match(/hajji\/([A-Za-z0-9]{4,6})/);
       if (jump) { mode = "online"; joinScreen(jump[1].toUpperCase()); }
       else setup();
