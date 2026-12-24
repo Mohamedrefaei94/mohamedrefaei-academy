@@ -227,6 +227,25 @@ def build_html(lesson, level, total_words, lesson_words, lesson_no, photo=None):
                             '<div class="ayah"><div class="ayah-txt">﴿ %s ﴾</div><div class="ayah-cap">%s</div>%s</div>' % (
                                 esc(q["ar"]), esc(cap), bi("", q.get("en", ""))), "ayah"))
 
+    rel = lesson.get("religious") or {}
+    if rel:
+        rel_words = rel.get("vocab") or rel.get("words") or rel.get("memorise") or []
+        if rel_words:
+            core.append(section("11", "مفردات للحفظ", "Words to memorise", words_grid(rel_words), "rel-vocab"))
+        rel_body = rel.get("lesson") or rel.get("text") or rel.get("body") or rel.get("explanation")
+        if rel_body:
+            if isinstance(rel_body, list):
+                body_html = lines_block(rel_body)
+            elif isinstance(rel_body, dict):
+                body_html = bi(pick(rel_body, "ar"), pick(rel_body, "en"))
+            else:
+                body_html = '<div class="bi"><div class="ar-line">%s</div></div>' % esc(str(rel_body))
+            core.append(section("12", "الدرس الديني", "The religious lesson", body_html, "rel-lesson"))
+        rel_q = rel.get("questions") or []
+        if rel_q:
+            core.append(section("13", "أسئلة الدرس الديني", "Religious lesson questions",
+                                "".join(exercise_block(x, i) for i, x in enumerate(rel_q)), "rel-questions"))
+
     if lesson.get("stories"):
         addon.append(section("", "قصص", "Stories", "".join(read_block(d, "lines") for d in lesson["stories"]), "stories"))
     if lesson.get("extra_vocab"):
@@ -244,7 +263,10 @@ def build_html(lesson, level, total_words, lesson_words, lesson_no, photo=None):
                         ("say", "قولها بصوت عالٍ", "Say it out loud"), ("exercises", "تمرين", "Practise"),
                         ("review", "مراجعة", "Review"), ("ayah", "من القرآن", "From the Quran"),
                         ("stories", "قصص", "Stories"), ("extra", "كلمات إضافية", "More words"),
-                        ("practice", "تطبيق", "Practice"), ("mistakes", "أخطاء شائعة", "Common mistakes")):
+                        ("practice", "تطبيق", "Practice"), ("mistakes", "أخطاء شائعة", "Common mistakes"),
+                        ("rel-vocab", "مفردات للحفظ", "Words to memorise"),
+                        ("rel-lesson", "الدرس الديني", "The religious lesson"),
+                        ("rel-questions", "أسئلة الدرس الديني", "Religious lesson questions")):
         if ('id="%s"' % sid) in have:
             index_items.append('<li><a href="#%s"><span class="ix-ar">%s</span><span class="ix-en">%s</span><span class="ix-dots"></span></a></li>' % (sid, esc(ar), esc(en)))
 
@@ -464,7 +486,7 @@ def build(lesson_id, levels):
         for ls in data["lessons"]:
             if ls["id"] == lesson_id:
                 photo = None
-                p = os.path.join(AR, "pdf-photo.png")
+                p = os.path.join(AR, "pdf-photo.jpg")
                 if os.path.exists(p):
                     photo = "file://" + p
                 doc = build_html(ls, lvl, running_total(levels, lesson_id), word_count(ls), ls.get("order") or 0, photo)
