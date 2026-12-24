@@ -154,6 +154,7 @@ body.zen #zenExit{display:inline-flex}
     <button class="tb" data-tool="rect" title="مستطيل"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="1.5"/></svg></button>
     <button class="tb" data-tool="circle" title="دايرة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="12" rx="8.5" ry="7"/></svg></button>
     <button class="tb" data-tool="arrow" title="سهم"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h16"/><path d="M14 7l5 5-5 5"/></svg></button>
+    <button class="tb" data-tool="note" title="ملاحظة لاصقة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v11l-5 5H5z"/><path d="M19 15h-5v5"/><path d="M8 8h8M8 12h5"/></svg></button>
     <button class="tb" data-tool="stamp" title="طوابع ورموز"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></button>
     <button class="tb" data-tool="text" title="كتابة نص"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h14"/><path d="M12 6v13"/><path d="M8.5 19h7"/></svg></button>
   </div>
@@ -229,7 +230,7 @@ body.zen #zenExit{display:inline-flex}
 (function(){
 "use strict";
 var PAL=["#092b24","#b23b3b","#2a6ea8","#1e8f5f","#c98a1a","#6b4fa0"];
-var TOOLS=["pen","pencil","hl","brush","eraser","line","rect","circle","arrow","text","marker","chalk","spray","eraserObj"];
+var TOOLS=["pen","pencil","hl","brush","eraser","line","rect","circle","arrow","text","marker","chalk","spray","eraserObj","note"];
 var PAPER="#fffdf6";
 var $=function(id){return document.getElementById(id);};
 var bgC=$("bg"),inkC=$("ink"),fxC=$("fx"),stage=$("stage");
@@ -379,6 +380,23 @@ function drawShape(ctx,st){
 }
 function textFont(st){return "bold "+Math.max(14,st[2]*4)+"px Arial,sans-serif";}
 function _rnd(i,k){var x=Math.sin(i*12.9898+k*78.233)*43758.5453;return x-Math.floor(x);}
+function noteDraw(ctx,st){
+  var x=st[3],y=st[4],w=st[5],h=st[6],r=10;
+  ctx.globalAlpha=1;ctx.globalCompositeOperation="source-over";
+  ctx.beginPath();
+  ctx.moveTo(x+r,y);ctx.lineTo(x+w-r,y);ctx.quadraticCurveTo(x+w,y,x+w,y+r);
+  ctx.lineTo(x+w,y+h-r);ctx.quadraticCurveTo(x+w,y+h,x+w-r,y+h);
+  ctx.lineTo(x+r,y+h);ctx.quadraticCurveTo(x,y+h,x,y+h-r);
+  ctx.lineTo(x,y+r);ctx.quadraticCurveTo(x,y,x+r,y);ctx.closePath();
+  ctx.fillStyle="#fff4b8";ctx.fill();
+  ctx.strokeStyle=st[1];ctx.lineWidth=Math.max(1.5,st[2]*.25);ctx.stroke();
+  ctx.fillStyle="#3a3320";ctx.font="bold "+Math.max(12,st[2]*2.4)+"px Arial,sans-serif";
+  ctx.textAlign="right";ctx.direction="rtl";
+  var lh=Math.max(18,st[2]*2.4*1.35),maxc=Math.max(6,Math.floor(w/(st[2]*1.35))),words=String(st[7]).split(" "),line="",lines=[];
+  words.forEach(function(wd){var t=line?line+" "+wd:wd;if(t.length>maxc&&line){lines.push(line);line=wd;}else{line=t;}});
+  if(line)lines.push(line);
+  for(var i=0;i<lines.length;i++){if(y+8+(i+1)*lh>y+h-4)break;ctx.fillText(lines[i],x+w-10,y+8+(i+1)*lh);}
+}
 function sprayStroke(ctx,st){
   var pts=st.slice(3);if(!pts.length)return;
   var rad=Math.max(6,st[2]*1.7),dot=Math.max(.7,st[2]*.18);
@@ -393,6 +411,7 @@ function sprayStroke(ctx,st){
 }
 function renderStroke(ctx,st){
   styleFor(ctx,st);
+  if(st[0]==="note"){noteDraw(ctx,st);ctx.globalAlpha=1;ctx.globalCompositeOperation="source-over";return;}
   if(st[0]==="text"){
     ctx.globalCompositeOperation="source-over";ctx.globalAlpha=1;
     ctx.fillStyle=st[1];ctx.font=textFont(st);
@@ -514,6 +533,7 @@ function textBBox(st){
   return {x:st[3]-w-2,y:st[4]-fs,w:w+4,h:lines.length*lh+2};
 }
 function strokeBBox(st){
+  if(st[0]==="note")return {x:st[3],y:st[4],w:st[5],h:st[6]};
   if(st[0]==="text")return textBBox(st);
   if(st[0]==="line"||st[0]==="rect"||st[0]==="circle"||st[0]==="arrow"){
     var x0=Math.min(st[3],st[5]),x1=Math.max(st[3],st[5]);
@@ -530,6 +550,7 @@ function strokeBBox(st){
   return {x:mnx-p2,y:mny-p2,w:(mxx-mnx)+p2*2,h:(mxy-mny)+p2*2};
 }
 function distStroke(st,wx,wy){
+  if(st[0]==="note"){return (wx>=st[3]&&wx<=st[3]+st[5]&&wy>=st[4]&&wy<=st[4]+st[6])?0:1e9;}
   if(st[0]==="text"){var b=textBBox(st);return (wx>=b.x&&wx<=b.x+b.w&&wy>=b.y&&wy<=b.y+b.h)?0:1e9;}
   if(st[0]==="rect"){
     var ax=st[3],ay=st[4],bx=st[5],by=st[6];
@@ -555,10 +576,12 @@ function hitTest(wx,wy){
   return best;
 }
 function translateStroke(st,dx,dy){
+  if(st[0]==="note"){st[3]+=dx;st[4]+=dy;return;}
   if(st[0]==="text"){st[3]+=dx;st[4]+=dy;return;}
   for(var i=3;i<st.length;i+=2){st[i]+=dx;st[i+1]+=dy;}
 }
 function scaleStroke(st,ox,oy,sx,sy){
+  if(st[0]==="note"){var nx=ox+(st[3]-ox)*sx,ny=oy+(st[4]-oy)*sy;st[5]=Math.max(60,st[5]*Math.abs(sx));st[6]=Math.max(60,st[6]*Math.abs(sy));st[3]=nx;st[4]=ny;return;}
   if(st[0]==="text"){
     st[3]=ox+(st[3]-ox)*sx;st[4]=oy+(st[4]-oy)*sy;
     st[2]=Math.max(1,st[2]*Math.min(Math.abs(sx),Math.abs(sy)));
@@ -654,7 +677,7 @@ function scheduleDraw(){
   requestAnimationFrame(function(){redrawPending=false;drawInk();drawOverlay();});
 }
 function slim(st){
-  if(["line","rect","circle","arrow","text"].indexOf(st[0])>=0)return st;
+  if(["line","rect","circle","arrow","text","note"].indexOf(st[0])>=0)return st;
   var out=[st[0],st[1],st[2]],lx=null,ly=null;
   for(var i=3;i<st.length;i+=2){
     var x=st[i],y=st[i+1];
@@ -684,6 +707,7 @@ function down(e){
   }
   if(tool==="laser"){drawing=true;laserPoint(s);return;}
   if(tool==="text"){askText(w);return;}
+  if(tool==="note"){askNote(w);return;}
   if(tool==="stamp"){var bs=snapshot();page().s.push(["text",color,Math.max(12,Math.round(size*3)),w[0],w[1],pendingStamp]);commit(bs);drawScene();return;}
   if(["line","rect","circle","arrow"].indexOf(tool)>=0){
     drawing=true;curStroke=[tool,inkColor(color),size,w[0],w[1],w[0],w[1]];return;
@@ -785,6 +809,19 @@ function askText(w){
   };
   $("txtCancel").onclick=closeSheet;
   if(inp)inp.addEventListener("keydown",function(e){if(e.key==="Enter")$("txtOk").click();});
+}
+function askNote(w){
+  openSheet('<h3>ملاحظة لاصقة</h3><div class="row"><input type="text" id="noteIn" placeholder="اكتب الملاحظة..."></div><div class="row"><button id="noteOk">إضافة</button><button class="ghost" id="noteCancel">إلغاء</button></div>');
+  var inp=$("noteIn");if(inp)inp.focus();
+  $("noteOk").onclick=function(){
+    var v=($("noteIn").value||"").trim();
+    if(v){var b0=snapshot();var lines=Math.max(1,Math.ceil(v.length/14));
+      var nw=Math.min(340,Math.max(170,90+v.length*9)),nh=Math.max(110,50+lines*34);
+      page().s.push(["note",color,Math.max(10,Math.round(size*2)),w[0],w[1],nw,nh,v]);commit(b0);drawScene();}
+    closeSheet();
+  };
+  $("noteCancel").onclick=closeSheet;
+  if(inp)inp.addEventListener("keydown",function(e){if(e.key==="Enter")$("noteOk").click();});
 }
 var STAMPS=["★","✔","✖","⚠","➜","◀","▲","▼","❶","❷","❸","♥","☺","✿","☀","⌛","☝","✍","✚","✎","☐","☑","✵","❖"];
 var pendingStamp="★";
@@ -1033,7 +1070,11 @@ function packBin(){
         w.b.push(parseInt(hex.substr(0,2),16)||0,parseInt(hex.substr(2,2),16)||0,parseInt(hex.substr(4,2),16)||0);
       }else{w.b.push(ci);}
       w.v(Math.max(1,Math.round(st[2]*100)));
-      if(st[0]==="text"){
+      if(st[0]==="note"){
+        w.z(Math.round(st[3]*10));w.z(Math.round(st[4]*10));w.z(Math.round(st[5]*10));w.z(Math.round(st[6]*10));
+        var encN=new TextEncoder().encode(String(st[7]));
+        w.v(encN.length);for(var q=0;q<encN.length;q++)w.b.push(encN[q]);
+      }else if(st[0]==="text"){
         w.z(Math.round(st[3]*10));w.z(Math.round(st[4]*10));
         var enc=new TextEncoder().encode(String(st[5]));
         w.v(enc.length);
@@ -1068,7 +1109,11 @@ function unpackBin(bytes){
       if(ci===255){col="#"+("0"+r.b[r.i++].toString(16)).slice(-2)+("0"+r.b[r.i++].toString(16)).slice(-2)+("0"+r.b[r.i++].toString(16)).slice(-2);}
       else{col=PAL[ci]||PAL[0];}
       var sz=r.v()/100;
-      if(tool==="text"){
+      if(tool==="note"){
+        var nx2=r.z()/10,ny2=r.z()/10,nw2=r.z()/10,nh2=r.z()/10,ln2=r.v(),bs2=[];
+        for(var i2=0;i2<ln2;i2++)bs2.push(r.b[r.i++]);
+        strokes.push(["note",col,sz,nx2,ny2,nw2,nh2,new TextDecoder().decode(new Uint8Array(bs2))]);
+      }else if(tool==="text"){
         var tx=r.z()/10,ty=r.z()/10,ln=r.v(),bs=[];
         for(var i=0;i<ln;i++)bs.push(r.b[r.i++]);
         strokes.push(["text",col,sz,tx,ty,new TextDecoder().decode(new Uint8Array(bs))]);
