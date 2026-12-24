@@ -3275,7 +3275,7 @@
      "en": "A preposition puts what follows it in the genitive"
     },
     "explanation": {
-     "ar": "حُرُوفُ الجَرِّ تَجُرُّ الاِسْمَ الَّذِي بَعْدَهَا، فَتَكُونُ عَلامَةُ جَرِّهِ كَسْرَةً فِي المُفْرَدِ، وَيَاءً فِي المُثَنَّى وَجَمْعِ المُذَكَّرِ السَّالِمِ: فِي البَيْتِ، عَلَى المَكْتَبِ، مِنَ المَسْجِدِ، إِلَى السُّوقِ، فِي بَيْتَيْنِ، مَعَ المُعَلِّمِينَ. وَالمُضَافُ إِلَيْهِ مَجْرُورٌ أَيْضًا: بَابُ البَيْتِ.",
+     "ar": "حُرُوفُ الجَرِّ (فِي، عَلَى، مِنْ، إِلَى، عَنْ، مَعَ) يَأْتِي بَعْدَهَا الاِسْمُ بِكَسْرَةٍ فِي آخِرِهِ: فِي البَيْتِ، عَلَى المَكْتَبِ، مِنَ المَسْجِدِ، إِلَى السُّوقِ. وَفِي المُثَنَّى وَجَمْعِ المُذَكَّرِ تَكُونُ الكَسْرَةُ يَاءً: فِي بَيْتَيْنِ، مَعَ المُعَلِّمِينَ. وَالكَلِمَةُ الثَّانِيَةُ فِي الإِضَافَةِ بِكَسْرَةٍ أَيْضًا: بَابُ البَيْتِ.",
      "en": "Prepositions put the noun after them in the genitive: a kasra in the singular, and a ya in the dual and the sound masculine plural: فِي البَيْتِ, عَلَى المَكْتَبِ, مِنَ المَسْجِدِ, إِلَى السُّوقِ, فِي بَيْتَيْنِ, مَعَ المُعَلِّمِينَ. The second term of a construct is also genitive: بَابُ البَيْتِ."
     },
     "examples": [
@@ -4794,8 +4794,8 @@
      "en": "The verb puts its object in the accusative"
     },
     "explanation": {
-     "ar": "الفِعْلُ المُتَعَدِّي لَا يَتِمُّ مَعْنَاهُ بِالفَاعِلِ وَحْدَهُ، بَلْ يَحْتَاجُ مَفْعُولًا بِهِ مَنْصُوبًا: قَرَأَ الطَّالِبُ الدَّرْسَ، فَـ«الدَّرْسَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالفَتْحَةِ. وَإِذَا كَانَ المُثَنَّى فَبِاليَاءِ: قَرَأَ الطَّالِبُ دَرْسَيْنِ، وَإِذَا كَانَ جَمْعَ مُذَكَّرٍ سَالِمًا فَبِاليَاءِ أَيْضًا: عَلَّمَ المُعَلِّمُ الطُّلَّابَ.",
-     "en": "A transitive verb is not complete with its subject alone; it needs a direct object in the accusative: قَرَأَ الطَّالِبُ الدَّرْسَ, where الدَّرْسَ is the object with a fatha. In the dual the sign is ya: قَرَأَ الطَّالِبُ دَرْسَيْنِ, and in the sound masculine plural also ya: عَلَّمَ المُعَلِّمُ الطُّلَّابَ."
+     "ar": "الفِعْلُ المُتَعَدِّي لَا يَتِمُّ مَعْنَاهُ بِصَاحِبِ الفِعْلِ وَحْدَهُ، بَلْ يَحْتَاجُ إِلَى شَيْءٍ يَقَعُ عَلَيْهِ: قَرَأَ الطَّالِبُ الدَّرْسَ، فَالدَّرْسُ هُوَ الَّذِي قُرِئَ، وَنَقُولُ آخِرَهُ بِفَتْحَةٍ. وَإِذَا كَانَ المُثَنَّى فَبِاليَاءِ: قَرَأَ الطَّالِبُ دَرْسَيْنِ، وَإِذَا كَانَ جَمْعَ مُذَكَّرٍ سَالِمًا فَبِاليَاءِ أَيْضًا: عَلَّمَ المُعَلِّمُ المُعَلِّمِينَ.",
+     "en": "A transitive verb is not complete with its subject alone; it needs a direct object in the accusative: قَرَأَ الطَّالِبُ الدَّرْسَ, where الدَّرْسَ is the object with a fatha. In the dual the sign is ya: قَرَأَ الطَّالِبُ دَرْسَيْنِ, and in the sound masculine plural also ya: عَلَّمَ المُعَلِّمُ المُعَلِّمِينَ."
     },
     "examples": [
      {
@@ -15104,11 +15104,11 @@
    ],
    "rule": {
     "title": {
-     "ar": "كَانَ تَرْفَعُ الْمُبْتَدَأَ وَتَنْصِبُ الْخَبَرَ",
-     "en": "Kāna raises the subject and sets the predicate in the accusative"
+     "ar": "كَانَ وَأَخَوَاتُهَا: مَا يَحْدُثُ لِلْجُمْلَةِ",
+     "en": "Kāna and its sisters: what happens to the sentence"
     },
     "explanation": {
-     "ar": "نَقُولُ: الجَوُّ بَارِدٌ، فَإِذَا دَخَلَتْ «كَانَ» قُلْنَا: كَانَ الجَوُّ بَارِدًا. فَـ«كَانَ» وَأَخَوَاتُهَا (أَصْبَحَ، أَمْسَى، ظَلَّ، صَارَ، لَيْسَ، مَا زَالَ) تَرْفَعُ الاِسْمَ وَتَنْصِبُ الخَبَرَ.",
+     "ar": "نَقُولُ: الجَوُّ بَارِدٌ، فَإِذَا دَخَلَتْ «كَانَ» قُلْنَا: كَانَ الجَوُّ بَارِدًا. فَـ«كَانَ» وَأَخَوَاتُهَا (أَصْبَحَ، أَمْسَى، ظَلَّ، صَارَ، لَيْسَ، مَا زَالَ) تُبْقِي أَوَّلَ الكَلَامِ كَمَا هُوَ، وَتَجْعَلُ آخِرَهُ بِفَتْحَتَيْنِ: كَانَ الجَوُّ بَارِدًا، لَيْسَ الكَسُولُ نَاجِحًا.",
      "en": "We say: the weather is cold; when «كَانَ» enters we say: the weather was cold. «كَانَ» and its sisters (أَصْبَحَ, أَمْسَى, ظَلَّ, صَارَ, لَيْسَ, مَا زَالَ) raise the subject and put the predicate in the accusative."
     },
     "examples": [
@@ -16542,11 +16542,11 @@
    ],
    "rule": {
     "title": {
-     "ar": "إِنَّ تَنْصِبُ الْمُبْتَدَأَ وَتَرْفَعُ الْخَبَرَ",
-     "en": "Inna sets the subject in the accusative and raises the predicate"
+     "ar": "إِنَّ وَأَخَوَاتُهَا: مَا يَحْدُثُ لِلْجُمْلَةِ",
+     "en": "Inna and its sisters: what happens to the sentence"
     },
     "explanation": {
-     "ar": "نَقُولُ: العِلْمُ نُورٌ، فَإِذَا دَخَلَتْ «إِنَّ» قُلْنَا: إِنَّ العِلْمَ نُورٌ. فَإِنَّ وَأَخَوَاتُهَا (أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ) تَنْصِبُ الاِسْمَ وَتَرْفَعُ الخَبَرَ، وَهَذَا عَكْسُ مَا تَفْعَلُهُ كَانَ.",
+     "ar": "نَقُولُ: العِلْمُ نُورٌ، فَإِذَا دَخَلَتْ «إِنَّ» قُلْنَا: إِنَّ العِلْمَ نُورٌ. فَإِنَّ وَأَخَوَاتُهَا (أَنَّ، كَأَنَّ، لَكِنَّ، لَيْتَ، لَعَلَّ) تَجْعَلُ آخِرَ الكَلِمَةِ الَّتِي بَعْدَهَا بِفَتْحَةٍ، وَآخِرَ الكَلِمَةِ الَّتِي تَلِيهَا بِضَمَّةٍ، وَهَذَا عَكْسُ مَا تَفْعَلُهُ كَانَ.",
      "en": "We say: knowledge is light; when «إِنَّ» enters we say: indeed knowledge is light. «إِنَّ» and its sisters (أَنَّ, كَأَنَّ, لَكِنَّ, لَيْتَ, لَعَلَّ) set the subject in the accusative and raise the predicate, the opposite of what كَانَ does."
     },
     "examples": [
@@ -25129,39 +25129,19 @@
     "lesson": [
      {
       "ar": "جَاءَ أَعْرَابِيٌّ إِلَى النَّبِيِّ ﷺ فَقَالَ: يَا رَسُولَ اللهِ، مَتَى السَّاعَةُ؟",
-      "en": "A bedouin came to the Prophet ﷺ and said: O Messenger of Allah, when is the Hour?",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6167"
-      }
+      "en": "A bedouin came to the Prophet ﷺ and said: O Messenger of Allah, when is the Hour?"
      },
      {
       "ar": "فَقَالَ ﷺ: مَاذَا أَعْدَدْتَ لَهَا؟",
-      "en": "He ﷺ said: what have you prepared for it?",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6167"
-      }
+      "en": "He ﷺ said: what have you prepared for it?"
      },
      {
       "ar": "فَقَالَ الرَّجُلُ: مَا أَعْدَدْتُ لَهَا كَثِيرَ صَلَاةٍ وَلَا صِيَامٍ، وَلَكِنِّي أُحِبُّ اللهَ وَرَسُولَهُ.",
-      "en": "The man said: I have not prepared for it much prayer or fasting, but I love Allah and His Messenger.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6167"
-      }
+      "en": "The man said: I have not prepared for it much prayer or fasting, but I love Allah and His Messenger."
      },
      {
       "ar": "فَقَالَ ﷺ: أَنْتَ مَعَ مَنْ أَحْبَبْتَ.",
-      "en": "He ﷺ said: you are with whom you love.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6167"
-      }
+      "en": "He ﷺ said: you are with whom you love."
      },
      {
       "ar": "فَالسُّؤَالُ الجَيِّدُ يَفْتَحُ بَابَ العِلْمِ، وَالسُّؤَالُ السَّيِّئُ يُتْعِبُ النَّاسَ.",
@@ -25169,12 +25149,7 @@
      },
      {
       "ar": "وَقَالَ ﷺ لِابْنِ عَبَّاسٍ: إِذَا سَأَلْتَ فَاسْأَلِ اللهَ، وَإِذَا اسْتَعَنْتَ فَاسْتَعِنْ بِاللهِ.",
-      "en": "He ﷺ said to Ibn Abbas: when you ask, ask Allah; and when you seek help, seek help from Allah.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/nawawi40:19"
-      }
+      "en": "He ﷺ said to Ibn Abbas: when you ask, ask Allah; and when you seek help, seek help from Allah."
      },
      {
       "ar": "فَنَسْأَلُ اللهَ أَوَّلًا، ثُمَّ نَسْأَلُ النَّاسَ بِأَدَبٍ.",
@@ -26711,12 +26686,7 @@
      },
      {
       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللهِ فَلَهُ بِهِ حَسَنَةٌ.",
-      "en": "The Prophet ﷺ said: whoever reads a letter of the Book of Allah has by it a good deed.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/tirmidhi:2910"
-      }
+      "en": "The Prophet ﷺ said: whoever reads a letter of the Book of Allah has by it a good deed."
      },
      {
       "ar": "فَالحَرْفُ الوَاحِدُ حَسَنَةٌ، وَالحَسَنَةُ تُضَاعَفُ عَشْرًا.",
@@ -26724,12 +26694,7 @@
      },
      {
       "ar": "وَقَالَ ﷺ: بَلِّغُوا عَنِّي وَلَوْ آيَةً.",
-      "en": "He ﷺ said: convey from me even a single verse.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:3461"
-      }
+      "en": "He ﷺ said: convey from me even a single verse."
      },
      {
       "ar": "فَالكِتَابَةُ تَحْفَظُ العِلْمَ لِلنَّاسِ، وَلَوْلَا الكِتَابَةُ لَضَاعَ عِلْمُ الأَوَّلِينَ.",
@@ -27158,7 +27123,7 @@
      "en": "The number with the counted noun"
     },
     "explanation": {
-     "ar": "نَقُولُ: لَيْلَتَانِ، غُرْفَتَانِ، فَالاِثْنَانِ يُوَافِقُ المَعْدُودَ. وَنَقُولُ: ثَلَاثُ لَيَالٍ، أَرْبَعُ غُرَفٍ، خَمْسَةُ أَيَّامٍ، فَالْعَدَدُ مِنْ ثَلَاثَةٍ إِلَى عَشَرَةَ يُخَالِفُ المَعْدُودَ، وَالمَعْدُودُ بَعْدَهُ جَمْعٌ مَجْرُورٌ.",
+     "ar": "نَقُولُ: لَيْلَتَانِ، غُرْفَتَانِ، فَالاِثْنَانِ يُوَافِقُ المَعْدُودَ. وَنَقُولُ: ثَلَاثُ لَيَالٍ، أَرْبَعُ غُرَفٍ، خَمْسَةُ أَيَّامٍ، فَالْعَدَدُ مِنْ ثَلَاثَةٍ إِلَى عَشَرَةَ يُخَالِفُ المَعْدُودَ، وَالمَعْدُودُ بَعْدَهُ جَمْعٌ بِكَسْرَةٍ فِي آخِرِهِ.",
      "en": "We say: two nights, two rooms; the number two agrees with the counted noun. We say: three nights, four rooms, five days; a number from three to ten differs from the counted noun, and the counted noun after it is a plural in the genitive."
     },
     "examples": [
@@ -28279,12 +28244,7 @@
      },
      {
       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
-      "en": "The Prophet ﷺ said: whoever deceives us is not one of us.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/muslim:101"
-      }
+      "en": "The Prophet ﷺ said: whoever deceives us is not one of us."
      },
      {
       "ar": "فَلَا يَغُشُّ التَّاجِرُ، وَلَا يَكْذِبُ فِي الثَّمَنِ، وَلَا يُخْفِي عَيْبًا فِي الغُرْفَةِ.",
@@ -28292,12 +28252,7 @@
      },
      {
       "ar": "وَقَالَ ﷺ: لَا ضَرَرَ وَلَا ضِرَارَ.",
-      "en": "He ﷺ said: there is no harm and no reciprocating of harm.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/ibnmajah:2341"
-      }
+      "en": "He ﷺ said: there is no harm and no reciprocating of harm."
      },
      {
       "ar": "فَلَا يُؤْذِي المُسَافِرُ أَهْلَ الفُنْدُوقِ، وَلَا يُؤْذِيهِمْ أَحَدٌ.",
@@ -29857,12 +29812,7 @@
      },
      {
       "ar": "وَلَكِنَّ الرِّبَا حَرَامٌ، وَقَدْ لَعَنَ النَّبِيُّ ﷺ آكِلَهُ وَمُوكِلَهُ.",
-      "en": "But interest is forbidden; the Prophet ﷺ cursed the one who takes it and the one who pays it.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/muslim:1598"
-      }
+      "en": "But interest is forbidden; the Prophet ﷺ cursed the one who takes it and the one who pays it."
      },
      {
       "ar": "فَلَا يَأْخُذُ المُسْلِمُ رِبًا، وَلَا يُعْطِيهِ، وَلَا يَكْتُبُهُ، وَلَا يَشْهَدُ عَلَيْهِ.",
@@ -29874,12 +29824,7 @@
      },
      {
       "ar": "وَقَالَ ﷺ: مَطْلُ الغَنِيِّ ظُلْمٌ.",
-      "en": "He ﷺ said: the delay of the rich is injustice.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:2400"
-      }
+      "en": "He ﷺ said: the delay of the rich is injustice."
      },
      {
       "ar": "فَمَنْ قَدَرَ عَلَى السَّدَادِ سَدَّدَ فِي الوَقْتِ، وَلَا يُؤَخِّرُ.",
@@ -31387,12 +31332,7 @@
      },
      {
       "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى.",
-      "en": "The Prophet ﷺ said: deeds are only by intentions, and every person will have only what he intended.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:1"
-      }
+      "en": "The Prophet ﷺ said: deeds are only by intentions, and every person will have only what he intended."
      },
      {
       "ar": "فَنَنْوِي بِعَمَلِنَا وَجْهَ اللهِ، وَنَحْفَظُ الوَقْتَ فَلَا نُضِيعُهُ.",

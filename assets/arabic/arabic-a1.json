@@ -611,7 +611,7 @@
       },
       {
        "ar": "مِنْ أَيْنَ",
-       "en": "from where"
+       "en": "where … from"
       },
       {
        "ar": "أَيْضًا",
@@ -640,11 +640,11 @@
        }
       },
       {
-       "ar": "مَنْ هُوَ المُعَلِّمُ؟",
-       "en": "Who is the teacher?",
+       "ar": "مَنْ أَبُوهُ مُعَلِّمٌ؟",
+       "en": "Whose father is a teacher?",
        "answer": {
-        "ar": "مُحَمَّدٌ مُعَلِّمٌ.",
-        "en": "Muhammad is the teacher."
+        "ar": "عَلِيٌّ، فَأَبُوهُ مُعَلِّمٌ.",
+        "en": "Ali, for his father is a teacher."
        }
       },
       {
@@ -683,7 +683,7 @@
      "glossary": [
       {
        "ar": "صَبَاحُ النُّورِ",
-       "en": "good morning (reply)"
+       "en": "morning of light (the reply to good morning)"
       },
       {
        "ar": "اِبْنِي",
@@ -696,11 +696,11 @@
      ],
      "questions": [
       {
-       "ar": "مَتَى التَّحِيَّةُ؟",
-       "en": "When is the greeting?",
+       "ar": "مَاذَا نَقُولُ فِي التَّحِيَّةِ؟",
+       "en": "What do we say in greeting?",
        "answer": {
-        "ar": "فِي الصَّبَاحِ.",
-        "en": "In the morning."
+        "ar": "السَّلَامُ عَلَيْكُمْ.",
+        "en": "Peace be upon you."
        }
       },
       {
@@ -1666,21 +1666,11 @@
      },
      {
       "ar": "مَرَّ رَجُلٌ عَلَى النَّبِيِّ ﷺ فَقَالَ: السَّلَامُ عَلَيْكُمْ.",
-      "en": "A man passed by the Prophet ﷺ and said: peace be upon you.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/adab:986"
-      }
+      "en": "A man passed by the Prophet ﷺ and said: peace be upon you."
      },
      {
       "ar": "فَقَالَ ﷺ: عَشْرُ حَسَنَاتٍ.",
-      "en": "He ﷺ said: ten good deeds.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/adab:986"
-      }
+      "en": "He ﷺ said: ten good deeds."
      },
      {
       "ar": "ثُمَّ مَرَّ رَجُلٌ آخَرُ فَقَالَ: السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ.",
@@ -1688,12 +1678,7 @@
      },
      {
       "ar": "فَقَالَ ﷺ: عِشْرُونَ حَسَنَةً.",
-      "en": "He ﷺ said: twenty good deeds.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/adab:986"
-      }
+      "en": "He ﷺ said: twenty good deeds."
      },
      {
       "ar": "ثُمَّ مَرَّ ثَالِثٌ فَقَالَ: السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ.",
@@ -1701,30 +1686,15 @@
      },
      {
       "ar": "فَقَالَ ﷺ: ثَلَاثُونَ حَسَنَةً.",
-      "en": "He ﷺ said: thirty good deeds.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/adab:986"
-      }
+      "en": "He ﷺ said: thirty good deeds."
      },
      {
       "ar": "وَقَالَ ﷺ: أَفْشُوا السَّلَامَ بَيْنَكُمْ.",
-      "en": "He ﷺ said: spread the greeting of peace among you.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/muslim:54a"
-      }
+      "en": "He ﷺ said: spread the greeting of peace among you."
      },
      {
       "ar": "وَيُسَلِّمُ الصَّغِيرُ عَلَى الكَبِيرِ، وَالمَارُّ عَلَى القَاعِدِ.",
-      "en": "The young one greets the elder, and the one passing greets the one sitting.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6234"
-      }
+      "en": "The young one greets the elder, and the one passing greets the one sitting."
      },
      {
       "ar": "فَإِذَا دَخَلْتَ البَيْتَ فَقُلْ: السَّلَامُ عَلَيْكُمْ، وَإِذَا خَرَجْتَ فَقُلْ مِثْلَ ذَلِكَ.",
@@ -3575,12 +3545,7 @@
      },
      {
       "ar": "قَالَ النَّبِيُّ ﷺ: الطُّهُورُ شَطْرُ الإِيمَانِ.",
-      "en": "The Prophet ﷺ said: purity is half of faith.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/muslim:223"
-      }
+      "en": "The Prophet ﷺ said: purity is half of faith."
      },
      {
       "ar": "فَنَتَوَضَّأُ قَبْلَ الصَّلَاةِ، وَنَغْسِلُ الوَجْهَ وَاليَدَيْنِ.",
@@ -3592,12 +3557,7 @@
      },
      {
       "ar": "وَقَالَ ﷺ لِلْغُلَامِ: سَمِّ اللهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ.",
-      "en": "He ﷺ said to the boy: say the name of Allah, eat with your right hand, and eat from what is near you.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:5376"
-      }
+      "en": "He ﷺ said to the boy: say the name of Allah, eat with your right hand, and eat from what is near you."
      },
      {
       "ar": "فَنَأْكُلُ بِاليَمِينِ، وَلَا نَأْكُلُ بِالشِّمَالِ.",
@@ -5452,12 +5412,7 @@
      },
      {
       "ar": "جَمَعَ زَيْدُ بْنُ ثَابِتٍ القُرْآنَ لِأَبِي بَكْرٍ.",
-      "en": "Zayd ibn Thabit collected the Quran for Abu Bakr.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:4986"
-      }
+      "en": "Zayd ibn Thabit collected the Quran for Abu Bakr."
      },
      {
       "ar": "فَكَانَ يَكْتُبُ الآيَاتِ بَعْدَ أَنْ يَتَحَقَّقَ مِنْهَا.",
@@ -7073,12 +7028,7 @@
      },
      {
       "ar": "خَدَمَ أَنَسُ بْنُ مَالِكٍ النَّبِيَّ ﷺ عَشْرَ سِنِينَ.",
-      "en": "Anas ibn Malik served the Prophet ﷺ for ten years.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6038"
-      }
+      "en": "Anas ibn Malik served the Prophet ﷺ for ten years."
      },
      {
       "ar": "وَكَانَ النَّبِيُّ ﷺ أَحْسَنَ النَّاسِ خُلُقًا.",
@@ -7086,21 +7036,11 @@
      },
      {
       "ar": "قَالَ أَنَسٌ: فَمَا قَالَ لِي أُفٍّ قَطُّ، وَلَا: لِمَ فَعَلْتَ؟",
-      "en": "Anas said: he never said to me uff, nor: why did you do that?",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6038"
-      }
+      "en": "Anas said: he never said to me uff, nor: why did you do that?"
      },
      {
       "ar": "وَجَاءَ رَجُلٌ فَأَسَاءَ فِي الكَلَامِ، فَقَالَ النَّبِيُّ ﷺ: إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ.",
-      "en": "A man came and spoke harshly, and the Prophet ﷺ said: gentleness is not in a thing but it adorns it.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/muslim:2594a"
-      }
+      "en": "A man came and spoke harshly, and the Prophet ﷺ said: gentleness is not in a thing but it adorns it."
      },
      {
       "ar": "فَالصِّفَةُ الطَّيِّبَةُ أَحْسَنُ مِنَ الصِّفَةِ الرَّدِيئَةِ.",
@@ -7502,7 +7442,7 @@
      "en": "The number and the counted word"
     },
     "explanation": {
-     "ar": "الأَعْدَادُ مِنْ ثَلَاثَةٍ إِلَى عَشَرَةٍ تَأْخُذُ تَاءً مَرْبُوطَةً مَعَ المُذَكَّرِ: «ثَلَاثَةُ كُتُبٍ»، وَتَحْذِفُ التَّاءَ مَعَ المُؤَنَّثِ: «ثَلَاثُ سَاعَاتٍ». وَالمَعْدُودُ بَعْدَهَا مَجْرُورٌ. وَمِنْ وَاحِدٍ إِلَى عَشَرَةَ يُذْكَرُ المَعْدُودُ جَمْعًا، وَمِنْ أَحَدَ عَشَرَ إِلَى تِسْعَةٍ وَتِسْعِينَ يُذْكَرُ مُفْرَدًا مَنْصُوبًا: «عِشْرُونَ سَنَةً».",
+     "ar": "الأَعْدَادُ مِنْ ثَلَاثَةٍ إِلَى عَشَرَةٍ تَأْخُذُ تَاءً مَرْبُوطَةً مَعَ المُذَكَّرِ: «ثَلَاثَةُ كُتُبٍ»، وَتَحْذِفُ التَّاءَ مَعَ المُؤَنَّثِ: «ثَلَاثُ سَاعَاتٍ». وَالمَعْدُودُ بَعْدَهَا يَأْتِي جَمْعًا بِكَسْرَةٍ فِي آخِرِهِ. وَمِنْ أَحَدَ عَشَرَ إِلَى تِسْعَةٍ وَتِسْعِينَ يَأْتِي المَعْدُودُ مُفْرَدًا بِفَتْحَتَيْنِ: «عِشْرُونَ سَنَةً».",
      "en": "The numbers three to ten take a round tāʾ with a masculine word, «ثَلَاثَةُ كُتُبٍ», and drop it with a feminine word, «ثَلَاثُ سَاعَاتٍ». The counted word after them is in the genitive. From one to ten the counted word is plural, and from eleven to ninety-nine it is singular and accusative: «عِشْرُونَ سَنَةً»."
     },
     "examples": [
@@ -8679,12 +8619,7 @@
      },
      {
       "ar": "كَانَ أَصْحَابُ النَّبِيِّ ﷺ فِي غَزْوَةِ بَدْرٍ ثَلَاثَ مِئَةٍ وَثَلَاثَةَ عَشَرَ رَجُلًا.",
-      "en": "The companions of the Prophet ﷺ at the battle of Badr were three hundred and thirteen men.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/tirmidhi:1598"
-      }
+      "en": "The companions of the Prophet ﷺ at the battle of Badr were three hundred and thirteen men."
      },
      {
       "ar": "وَنَصَرَهُمُ اللهُ عَلَى أَلْفٍ مِنْ عَدُوِّهِمْ.",
@@ -10291,12 +10226,7 @@
      },
      {
       "ar": "وَقَالَ النَّبِيُّ ﷺ يَوْمَ حُنَيْنٍ وَهُوَ عَلَى بَغْلَتِهِ: أَنَا النَّبِيُّ لَا كَذِبَ، أَنَا ابْنُ عَبْدِ المُطَّلِبِ.",
-      "en": "The Prophet ﷺ said on the day of Hunayn while on his mule: I am the Prophet, no lie; I am the son of Abd al-Muttalib.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:2874"
-      }
+      "en": "The Prophet ﷺ said on the day of Hunayn while on his mule: I am the Prophet, no lie; I am the son of Abd al-Muttalib."
      },
      {
       "ar": "فَثَبَتَ النَّاسُ بِكَلِمَتِهِ.",
@@ -10304,12 +10234,7 @@
      },
      {
       "ar": "وَقَالَ ﷺ لِرَجُلٍ مِنْ أَصْحَابِهِ: أَنْتَ مِنِّي وَأَنَا مِنْكَ.",
-      "en": "He ﷺ said to a man of his companions: you are from me and I am from you.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/tirmidhi:3716"
-      }
+      "en": "He ﷺ said to a man of his companions: you are from me and I am from you."
      },
      {
       "ar": "فَفَرِحَ الرَّجُلُ بِهَذِهِ الكَلِمَةِ فَرَحًا شَدِيدًا.",
@@ -10524,13 +10449,13 @@
      "audio": "a1-07-w04.mp3"
     },
     {
-     "ar": "مُبْتَدَأ",
+     "ar": "الاِسْمُ الأَوَّل",
      "en": "the subject of a nominal sentence",
      "pron": "mubtadaʾ",
      "audio": "a1-07-w05.mp3"
     },
     {
-     "ar": "خَبَر",
+     "ar": "مَا نَقُولُهُ عَنْهُ",
      "en": "the predicate",
      "pron": "khabar",
      "audio": "a1-07-w06.mp3"
@@ -10702,11 +10627,11 @@
    ],
    "rule": {
     "title": {
-     "ar": "المُبْتَدَأُ وَالخَبَر",
+     "ar": "الاِسْمُ الأَوَّلُ وَمَا نَقُولُهُ عَنْهُ",
      "en": "The subject and the predicate"
     },
     "explanation": {
-     "ar": "الجُمْلَةُ الاِسْمِيَّةُ تَبْدَأُ بِاسْمٍ: «البَيْتُ كَبِيرٌ». وَالأَوَّلُ مُبْتَدَأٌ مَرْفُوعٌ، وَالثَّانِي خَبَرٌ مَرْفُوعٌ. وَالخَبَرُ يَكُونُ مُفْرَدًا مِثْلَ «كَبِيرٌ»، أَوْ شِبْهَ جُمْلَةٍ مِثْلَ «فِي البَيْتِ»، أَوْ جُمْلَةً فِعْلِيَّةً مِثْلَ «يَقْرَأُ». وَفِي الجُمْلَةِ الفِعْلِيَّةِ نَبْدَأُ بِالفِعْلِ: «يَقْرَأُ الطَّالِبُ».",
+     "ar": "الجُمْلَةُ الاِسْمِيَّةُ تَبْدَأُ بِاسْمٍ: «البَيْتُ كَبِيرٌ». الاِسْمُ الأَوَّلُ هُوَ الَّذِي نَتَحَدَّثُ عَنْهُ، وَالثَّانِي هُوَ مَا نَقُولُهُ عَنْهُ. وَمَا نَقُولُهُ عَنْهُ يَكُونُ مُفْرَدًا مِثْلَ «كَبِيرٌ»، أَوْ شِبْهَ جُمْلَةٍ مِثْلَ «فِي البَيْتِ»، أَوْ جُمْلَةً فِعْلِيَّةً مِثْلَ «يَقْرَأُ». وَفِي الجُمْلَةِ الفِعْلِيَّةِ نَبْدَأُ بِالفِعْلِ: «يَقْرَأُ الطَّالِبُ».",
      "en": "A nominal sentence begins with a noun: «البَيْتُ كَبِيرٌ». The first word is the subject, in the nominative, and the second is the predicate, also in the nominative. The predicate may be a single word like «كَبِيرٌ», a phrase like «فِي البَيْتِ», or a verbal sentence like «يَقْرَأُ». In a verbal sentence we begin with the verb: «يَقْرَأُ الطَّالِبُ»."
     },
     "examples": [
@@ -10786,7 +10711,7 @@
     {
      "type": "choose",
      "prompt": {
-      "ar": "أَيْنَ المُبْتَدَأُ فِي «البَيْتُ كَبِيرٌ»؟",
+      "ar": "أَيْنَ الاِسْمُ الأَوَّلُ فِي «البَيْتُ كَبِيرٌ»؟",
       "en": "Where is the subject in «البَيْتُ كَبِيرٌ»?"
      },
      "options": [
@@ -10799,7 +10724,7 @@
     {
      "type": "choose",
      "prompt": {
-      "ar": "أَيْنَ الخَبَرُ فِي «الغُرْفَةُ نَظِيفَةٌ»؟",
+      "ar": "أَيْنَ مَا نَقُولُهُ عَنْهُ فِي «الغُرْفَةُ نَظِيفَةٌ»؟",
       "en": "Where is the predicate in «الغُرْفَةُ نَظِيفَةٌ»?"
      },
      "options": [
@@ -10830,11 +10755,11 @@
       "en": "In «الكِتَابُ فِي الحَقِيبَةِ» the phrase «فِي الحَقِيبَةِ» is:"
      },
      "options": [
-      "خَبَرٌ",
-      "مُبْتَدَأٌ",
+      "مَا نَقُولُهُ عَنْهُ",
+      "اسْمٌ أَوَّلُ",
       "فِعْلٌ"
      ],
-     "answer": "خَبَرٌ",
+     "answer": "مَا نَقُولُهُ عَنْهُ",
      "stage": "new"
     },
     {
@@ -10990,7 +10915,7 @@
     {
      "type": "truefalse",
      "statement": {
-      "ar": "المُبْتَدَأُ مَرْفُوعٌ.",
+      "ar": "نَقُولُ: البَيْتُ كَبِيرٌ، وَنَضُمُّ آخِرَ الكَلِمَتَيْنِ.",
       "en": "The subject is in the nominative."
      },
      "answer": true,
@@ -10999,7 +10924,7 @@
     {
      "type": "truefalse",
      "statement": {
-      "ar": "الخَبَرُ يَكُونُ مَرْفُوعًا أَيْضًا.",
+      "ar": "مَا نَقُولُهُ عَنْهُ يَكُونُ مَرْفُوعًا أَيْضًا.",
       "en": "The predicate is also in the nominative."
      },
      "answer": true,
@@ -11340,7 +11265,7 @@
        "en": "«العِلْمُ نُورٌ» is a complete nominal sentence."
       },
       {
-       "ar": "فِيهَا مُبْتَدَأٌ وَخَبَرٌ فَقَطْ.",
+       "ar": "فِيهَا اسْمٌ أَوَّلُ وَمَا نَقُولُهُ عَنْهُ فَقَطْ.",
        "en": "In it there are only a subject and a predicate."
       },
       {
@@ -11375,7 +11300,7 @@
        "ar": "مَاذَا فِي «العِلْمُ نُورٌ»؟",
        "en": "What is in «العِلْمُ نُورٌ»?",
        "answer": {
-        "ar": "مُبْتَدَأٌ وَخَبَرٌ.",
+        "ar": "اسْمٌ أَوَّلُ وَمَا نَقُولُهُ عَنْهُ.",
         "en": "A subject and a predicate."
        }
       },
@@ -11401,14 +11326,14 @@
     },
     "memorize": [
      {
-      "ar": "مُبْتَدَأ",
-      "en": "the subject",
-      "pron": "mubtadaʾ"
+      "ar": "الاِسْمُ الأَوَّل",
+      "en": "the first noun",
+      "pron": "al-ism al-awwal"
      },
      {
-      "ar": "خَبَر",
-      "en": "the predicate",
-      "pron": "khabar"
+      "ar": "مَا نَقُولُهُ عَنْهُ",
+      "en": "what we say about it",
+      "pron": "mā naqūluhu ʿanhu"
      },
      {
       "ar": "لَبِن",
@@ -11454,19 +11379,19 @@
     "kind": "article",
     "text": [
      {
-      "ar": "الجُمْلَةُ الاِسْمِيَّةُ تَبْدَأُ بِاسْمٍ، وَلَهَا مُبْتَدَأٌ وَخَبَرٌ.",
+      "ar": "الجُمْلَةُ الاِسْمِيَّةُ تَبْدَأُ بِاسْمٍ، وَلَهَا اسْمٌ أَوَّلُ وَمَا نَقُولُهُ عَنْهُ.",
       "en": "The nominal sentence begins with a noun, and it has a subject and a predicate."
      },
      {
-      "ar": "نَقُولُ: البَيْتُ كَبِيرٌ. فَالبَيْتُ مُبْتَدَأٌ، وَكَبِيرٌ خَبَرٌ.",
+      "ar": "نَقُولُ: البَيْتُ كَبِيرٌ. فَالبَيْتُ اسْمٌ أَوَّلُ، وَكَبِيرٌ مَا نَقُولُهُ عَنْهُ.",
       "en": "We say: the house is big. البيت is the subject, and كبير is the predicate."
      },
      {
-      "ar": "وَالخَبَرُ يُتِمُّ المَعْنَى: الطَّالِبُ مُجْتَهِدٌ، وَالمُعَلِّمُ حَاضِرٌ.",
+      "ar": "وَمَا نَقُولُهُ عَنْهُ يُتِمُّ المَعْنَى: الطَّالِبُ مُجْتَهِدٌ، وَالمُعَلِّمُ حَاضِرٌ.",
       "en": "The predicate completes the meaning: the student is diligent, and the teacher is present."
      },
      {
-      "ar": "وَإِذَا كَانَ المُبْتَدَأُ جَمْعًا قُلْنَا: الطُّلَّابُ مُجْتَهِدُونَ.",
+      "ar": "وَإِذَا كَانَ الالاِسْمُ الأَوَّلُ جَمْعًا قُلْنَا: الطُّلَّابُ مُجْتَهِدُونَ.",
       "en": "If the subject is plural we say: the students are diligent."
      },
      {
@@ -11516,17 +11441,17 @@
       "en": "The heart finds rest in the remembrance of Allah."
      },
      {
-      "ar": "فَاجْعَلْ لِكُلِّ جُمْلَةٍ مُبْتَدَأً وَاضِحًا وَخَبَرًا صَحِيحًا.",
+      "ar": "فَاجْعَلْ لِكُلِّ جُمْلَةٍ اسْمًا أَوَّلَ وَاضِحًا وَمَا نَقُولُهُ عَنْهُ صَحِيحًا.",
       "en": "Give every sentence a clear subject and a correct predicate."
      }
     ],
     "glossary": [
      {
-      "ar": "مُبْتَدَأ",
+      "ar": "الاِسْمُ الأَوَّل",
       "en": "the subject"
      },
      {
-      "ar": "خَبَر",
+      "ar": "مَا نَقُولُهُ عَنْهُ",
       "en": "the predicate"
      },
      {
@@ -11592,23 +11517,23 @@
       }
      },
      {
-      "ar": "مَا مَعْنَى «مُبْتَدَأ»؟",
-      "en": "What does «مُبْتَدَأ» mean?",
+      "ar": "مَا مَعْنَى «الاِسْمُ الأَوَّل»؟",
+      "en": "What does «الاِسْمُ الأَوَّل» mean?",
       "answer": {
        "ar": "الاِسْمُ الَّذِي نَبْدَأُ بِهِ الجُمْلَةَ.",
        "en": "The noun we begin the sentence with."
       }
      },
      {
-      "ar": "مَا مَعْنَى «خَبَر»؟",
-      "en": "What does «خَبَر» mean?",
+      "ar": "مَا مَعْنَى «مَا نَقُولُهُ عَنْهُ»؟",
+      "en": "What does «مَا نَقُولُهُ عَنْهُ» mean?",
       "answer": {
-       "ar": "مَا يُتِمُّ مَعْنَى المُبْتَدَأِ.",
+       "ar": "مَا يُتِمُّ مَعْنَى الالاِسْمُ الأَوَّلِ.",
        "en": "What completes the meaning of the subject."
       }
      },
      {
-      "ar": "أَيْنَ المُبْتَدَأُ فِي «البَيْتُ كَبِيرٌ»؟",
+      "ar": "أَيْنَ الالاِسْمُ الأَوَّلُ فِي «البَيْتُ كَبِيرٌ»؟",
       "en": "Where is the subject in «البَيْتُ كَبِيرٌ»?",
       "answer": {
        "ar": "البَيْتُ.",
@@ -11616,7 +11541,7 @@
       }
      },
      {
-      "ar": "أَيْنَ الخَبَرُ فِي «المَاءُ بَارِدٌ»؟",
+      "ar": "أَيْنَ مَا نَقُولُهُ عَنْهُ فِي «المَاءُ بَارِدٌ»؟",
       "en": "Where is the predicate in «المَاءُ بَارِدٌ»?",
       "answer": {
        "ar": "بَارِدٌ.",
@@ -11701,11 +11626,11 @@
      },
      {
       "prompt": {
-       "ar": "بَيِّنِ المُبْتَدَأَ وَالخَبَرَ فِي جُمْلَتِكَ.",
+       "ar": "بَيِّنِ الالاِسْمُ الأَوَّلَ وَمَا نَقُولُهُ عَنْهَُ فِي جُمْلَتِكَ.",
        "en": "Point out the subject and the predicate in your sentence."
       },
       "answer": {
-       "ar": "المُبْتَدَأُ: بَيْتِي، وَالخَبَرُ: كَبِيرٌ.",
+       "ar": "الالاِسْمُ الأَوَّلُ: بَيْتِي، وَمَا نَقُولُهُ عَنْهُ: كَبِيرٌ.",
        "en": "The subject is بَيْتِي, and the predicate is كَبِيرٌ."
       }
      }
@@ -11715,16 +11640,16 @@
       "wrong": "البَيْتُ كَبِيرَةٌ",
       "right": "البَيْتُ كَبِيرٌ",
       "note": {
-       "ar": "نَقُولُ: البَيْتُ كَبِيرٌ، لِأَنَّ البَيْتَ مُذَكَّرٌ.",
-       "en": "We say: the house is big, because the house is masculine."
+       "ar": "الاِسْمُ الأَوَّلُ مُذَكَّرٌ فَمَا نَقُولُهُ عَنْهُ مُذَكَّرٌ.",
+       "en": "The subject is masculine, so the predicate is masculine."
       }
      },
      {
       "wrong": "الغُرْفَةُ نَظِيفٌ",
       "right": "الغُرْفَةُ نَظِيفَةٌ",
       "note": {
-       "ar": "نَقُولُ: الغُرْفَةُ نَظِيفَةٌ، لِأَنَّ الغُرْفَةَ مُؤَنَّثَةٌ.",
-       "en": "We say: the room is clean, because the room is feminine."
+       "ar": "الاِسْمُ الأَوَّلُ مُؤَنَّثٌ فَمَا نَقُولُهُ عَنْهُ مُؤَنَّثٌ.",
+       "en": "The subject is feminine, so the predicate is feminine."
       }
      },
      {
@@ -11740,7 +11665,7 @@
       "right": "البَابُ مَفْتُوحٌ",
       "note": {
        "ar": "نَقُولُ: البَابُ مَفْتُوحٌ، وَلَا نَقُولُ: مَفْتُوحًا.",
-       "en": "We say: the door is open, and we do not say: maftūḥan."
+       "en": "The predicate is nominative, not accusative."
       }
      }
     ]
@@ -11792,14 +11717,14 @@
    "religious": {
     "vocab": [
      {
-      "ar": "مُبْتَدَأ",
-      "en": "the subject",
-      "pron": "mubtadaʾ"
+      "ar": "الاِسْمُ الأَوَّل",
+      "en": "the first noun",
+      "pron": "al-ism al-awwal"
      },
      {
-      "ar": "خَبَر",
-      "en": "the predicate",
-      "pron": "khabar"
+      "ar": "مَا نَقُولُهُ عَنْهُ",
+      "en": "what we say about it",
+      "pron": "mā naqūluhu ʿanhu"
      },
      {
       "ar": "لَبِن",
@@ -11844,19 +11769,19 @@
     ],
     "lesson": [
      {
-      "ar": "الجُمْلَةُ الاِسْمِيَّةُ تَبْدَأُ بِاسْمٍ، وَلَهَا مُبْتَدَأٌ وَخَبَرٌ.",
+      "ar": "الجُمْلَةُ الاِسْمِيَّةُ تَبْدَأُ بِاسْمٍ، وَلَهَا اسْمٌ أَوَّلُ وَمَا نَقُولُهُ عَنْهُ.",
       "en": "The nominal sentence begins with a noun, and it has a subject and a predicate."
      },
      {
-      "ar": "نَقُولُ: البَيْتُ كَبِيرٌ. فَالبَيْتُ مُبْتَدَأٌ، وَكَبِيرٌ خَبَرٌ.",
+      "ar": "نَقُولُ: البَيْتُ كَبِيرٌ. فَالبَيْتُ اسْمٌ أَوَّلُ، وَكَبِيرٌ مَا نَقُولُهُ عَنْهُ.",
       "en": "We say: the house is big. البيت is the subject, and كبير is the predicate."
      },
      {
-      "ar": "وَالخَبَرُ يُتِمُّ المَعْنَى: الطَّالِبُ مُجْتَهِدٌ، وَالمُعَلِّمُ حَاضِرٌ.",
+      "ar": "وَمَا نَقُولُهُ عَنْهُ يُتِمُّ المَعْنَى: الطَّالِبُ مُجْتَهِدٌ، وَالمُعَلِّمُ حَاضِرٌ.",
       "en": "The predicate completes the meaning: the student is diligent, and the teacher is present."
      },
      {
-      "ar": "وَإِذَا كَانَ المُبْتَدَأُ جَمْعًا قُلْنَا: الطُّلَّابُ مُجْتَهِدُونَ.",
+      "ar": "وَإِذَا كَانَ الالاِسْمُ الأَوَّلُ جَمْعًا قُلْنَا: الطُّلَّابُ مُجْتَهِدُونَ.",
       "en": "If the subject is plural we say: the students are diligent."
      },
      {
@@ -11873,21 +11798,11 @@
      },
      {
       "ar": "وَقَالَ النَّبِيُّ ﷺ: أَحَبُّ البِقَاعِ إِلَى اللهِ المَسَاجِدُ.",
-      "en": "The Prophet ﷺ said: the most beloved places to Allah are the mosques.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/muslim:671"
-      }
+      "en": "The Prophet ﷺ said: the most beloved places to Allah are the mosques."
      },
      {
       "ar": "وَقَالَ ﷺ عَنْ أُحُدٍ: أُحُدٌ جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ.",
-      "en": "He ﷺ said of Uhud: Uhud is a mountain that loves us and we love it.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:4083"
-      }
+      "en": "He ﷺ said of Uhud: Uhud is a mountain that loves us and we love it."
      },
      {
       "ar": "فَالجُمْلَةُ الاِسْمِيَّةُ تَقُولُ: هَذَا كَذَا.",
@@ -11906,7 +11821,7 @@
       "en": "The heart finds rest in the remembrance of Allah."
      },
      {
-      "ar": "فَاجْعَلْ لِكُلِّ جُمْلَةٍ مُبْتَدَأً وَاضِحًا وَخَبَرًا صَحِيحًا.",
+      "ar": "فَاجْعَلْ لِكُلِّ جُمْلَةٍ اسْمًا أَوَّلَ وَاضِحًا وَمَا نَقُولُهُ عَنْهُ صَحِيحًا.",
       "en": "Give every sentence a clear subject and a correct predicate."
      }
     ],
@@ -11979,8 +11894,8 @@
      },
      {
       "prompt": {
-       "ar": "مَا مَعْنَى «مُبْتَدَأ»؟",
-       "en": "What does «مُبْتَدَأ» mean?"
+       "ar": "مَا مَعْنَى «الاِسْمُ الأَوَّل»؟",
+       "en": "What does «الاِسْمُ الأَوَّل» mean?"
       },
       "options": [],
       "answer": {
@@ -11990,18 +11905,18 @@
      },
      {
       "prompt": {
-       "ar": "مَا مَعْنَى «خَبَر»؟",
-       "en": "What does «خَبَر» mean?"
+       "ar": "مَا مَعْنَى «مَا نَقُولُهُ عَنْهُ»؟",
+       "en": "What does «مَا نَقُولُهُ عَنْهُ» mean?"
       },
       "options": [],
       "answer": {
-       "ar": "مَا يُتِمُّ مَعْنَى المُبْتَدَأِ.",
+       "ar": "مَا يُتِمُّ مَعْنَى الالاِسْمُ الأَوَّلِ.",
        "en": "What completes the meaning of the subject."
       }
      },
      {
       "prompt": {
-       "ar": "أَيْنَ المُبْتَدَأُ فِي «البَيْتُ كَبِيرٌ»؟",
+       "ar": "أَيْنَ الالاِسْمُ الأَوَّلُ فِي «البَيْتُ كَبِيرٌ»؟",
        "en": "Where is the subject in «البَيْتُ كَبِيرٌ»?"
       },
       "options": [],
@@ -12012,7 +11927,7 @@
      },
      {
       "prompt": {
-       "ar": "أَيْنَ الخَبَرُ فِي «المَاءُ بَارِدٌ»؟",
+       "ar": "أَيْنَ مَا نَقُولُهُ عَنْهُ فِي «المَاءُ بَارِدٌ»؟",
        "en": "Where is the predicate in «المَاءُ بَارِدٌ»?"
       },
       "options": [],
@@ -13338,11 +13253,11 @@
       "en": "a sentence"
      },
      {
-      "ar": "مُبْتَدَأ",
+      "ar": "الاِسْمُ الأَوَّل",
       "en": "the subject"
      },
      {
-      "ar": "خَبَر",
+      "ar": "مَا نَقُولُهُ عَنْهُ",
       "en": "the predicate"
      },
      {
@@ -13447,12 +13362,7 @@
      },
      {
       "ar": "فَقَالَ ﷺ: مَا أَعْدَدْتَ لَهَا؟",
-      "en": "He ﷺ said: what have you prepared for it?",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6167"
-      }
+      "en": "He ﷺ said: what have you prepared for it?"
      },
      {
       "ar": "قَالَ الرَّجُلُ: حُبُّ اللهِ وَرَسُولِهِ.",
@@ -13468,12 +13378,7 @@
      },
      {
       "ar": "فَقَالَ ﷺ: الصَّلَاةُ عَلَى وَقْتِهَا.",
-      "en": "He ﷺ said: the prayer at its time.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:527"
-      }
+      "en": "He ﷺ said: the prayer at its time."
      },
      {
       "ar": "فَأَدَوَاتُ الاِسْتِفْهَامِ تَفْتَحُ بَابَ العِلْمِ.",
@@ -15047,12 +14952,7 @@
      },
      {
       "ar": "وَقَالَ النَّبِيُّ ﷺ: الْبَسُوا مِنْ ثِيَابِكُمُ الْبَيَاضَ، فَإِنَّهَا مِنْ خَيْرِ ثِيَابِكُمْ.",
-      "en": "The Prophet ﷺ said: wear white from your clothes, for it is among the best of your clothes.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/abudawud:4061"
-      }
+      "en": "The Prophet ﷺ said: wear white from your clothes, for it is among the best of your clothes."
      },
      {
       "ar": "فَالثَّوْبُ الأَبْيَضُ نَظِيفٌ جَمِيلٌ، وَنَلْبَسُهُ فِي الصَّلَاةِ وَفِي الجُمُعَةِ.",
@@ -15072,12 +14972,7 @@
      },
      {
       "ar": "وَقَالَ ﷺ: إِنَّ اللهُ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ.",
-      "en": "He ﷺ said: Allah does not look at your forms and your wealth, but He looks at your hearts and your deeds.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/muslim:2564c"
-      }
+      "en": "He ﷺ said: Allah does not look at your forms and your wealth, but He looks at your hearts and your deeds."
      },
      {
       "ar": "فَنَنْظُرُ إِلَى القَلْبِ لَا إِلَى اللَّوْنِ.",
@@ -16613,12 +16508,7 @@
      },
      {
       "ar": "وَقَالَ النَّبِيُّ ﷺ: عَيْنَانِ لَا تَمَسُّهُمَا النَّارُ: عَيْنٌ بَكَتْ مِنْ خَشْيَةِ اللهِ، وَعَيْنٌ بَاتَتْ تَحْرُسُ فِي سَبِيلِ اللهِ.",
-      "en": "The Prophet ﷺ said: two eyes the Fire does not touch: an eye that wept from the fear of Allah, and an eye that stayed awake guarding in the way of Allah.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/tirmidhi:1639"
-      }
+      "en": "The Prophet ﷺ said: two eyes the Fire does not touch: an eye that wept from the fear of Allah, and an eye that stayed awake guarding in the way of Allah."
      },
      {
       "ar": "فَالعَيْنُ الَّتِي تَبْكِي مِنْ خَشْيَةِ اللهِ لَا تَمَسُّهَا النَّارُ.",
@@ -16626,12 +16516,7 @@
      },
      {
       "ar": "وَقَالَ ﷺ: اليَدُ العُلْيَا خَيْرٌ مِنَ اليَدِ السُّفْلَى.",
-      "en": "He ﷺ said: the upper hand is better than the lower hand.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:1429"
-      }
+      "en": "He ﷺ said: the upper hand is better than the lower hand."
      },
      {
       "ar": "فَاليَدُ العُلْيَا هِيَ الَّتِي تُعْطِي، وَالسُّفْلَى هِيَ الَّتِي تَأْخُذُ.",
@@ -18049,8 +17934,8 @@
       "wrong": "أَبِي طَبِيبَةٌ",
       "right": "أَبِي طَبِيبٌ",
       "note": {
-       "ar": "نَقُولُ: أَبِي طَبِيبٌ، لِأَنَّ الأَبَ رَجُلٌ.",
-       "en": "We say: my father is a doctor, because the father is a man."
+       "ar": "«أَبِي» مُذَكَّرٌ فَمَا نَقُولُهُ عَنْهُ مُذَكَّرٌ.",
+       "en": "«أَبِي» is masculine, so the predicate is masculine."
       }
      },
      {
@@ -18183,12 +18068,7 @@
      },
      {
       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ أَحَبَّ أَنْ يُبْسَطَ لَهُ فِي رِزْقِهِ وَيُنْسَأَ لَهُ فِي أَثَرِهِ فَلْيَصِلْ رَحِمَهُ.",
-      "en": "The Prophet ﷺ said: whoever loves that his provision be widened for him and his life lengthened, let him keep ties with his kin.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:5986"
-      }
+      "en": "The Prophet ﷺ said: whoever loves that his provision be widened for him and his life lengthened, let him keep ties with his kin."
      },
      {
       "ar": "فَصِلَةُ الأَقَارِبِ تُوَسِّعُ الرِّزْقَ وَتُطِيلُ العُمْرَ.",
@@ -18196,12 +18076,7 @@
      },
      {
       "ar": "وَجَاءَ رَجُلٌ فَقَالَ: يَا رَسُولَ اللهِ، مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟",
-      "en": "A man came and said: messenger of Allah, who deserves most my good company?",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:5971"
-      }
+      "en": "A man came and said: messenger of Allah, who deserves most my good company?"
      },
      {
       "ar": "قَالَ: أُمُّكَ.",
@@ -18632,11 +18507,11 @@
    ],
    "rule": {
     "title": {
-     "ar": "المَفْعُولُ بَعْدَ «أُرِيدُ» وَ«أُحِبُّ»",
+     "ar": "مَا يَأْتِي بَعْدَ «أُرِيدُ» وَ«أُحِبُّ»",
      "en": "The object after «أُرِيدُ» and «أُحِبُّ»"
     },
     "explanation": {
-     "ar": "«أُرِيدُ» وَ«أُحِبُّ» تَحْتَاجَانِ إِلَى مَفْعُولٍ بِهِ مَنْصُوبٍ: أُرِيدُ مَاءً، أُحِبُّ التَّمْرَ. وَإِذَا كَانَ الاِسْمُ نَكِرَةً أَخَذَ تَنْوِينَ الفَتْحِ: مَاءً بَارِدًا، خُبْزًا طَازَجًا. وَإِذَا كَانَ مُعَرَّفًا بِـ«ال» نُصِبَ بِالفَتْحَةِ الظَّاهِرَةِ: التَّمْرَ، اللَّحْمَ، الخُبْزَ. وَلِلنَّفْيِ نَقُولُ: لَا أُرِيدُ لَحْمًا.",
+     "ar": "«أُرِيدُ» وَ«أُحِبُّ» تَحْتَاجَانِ إِلَى شَيْءٍ نَذْكُرُهُ بَعْدَهُمَا: أُرِيدُ مَاءً، أُحِبُّ التَّمْرَ. فَإِذَا كَانَ الشَّيْءُ بِلَا «ال» أَخَذَ فَتْحَتَيْنِ فِي آخِرِهِ: مَاءً بَارِدًا، خُبْزًا طَازَجًا. وَإِذَا كَانَ فِيهِ «ال» أَخَذَ فَتْحَةً وَاحِدَةً: التَّمْرَ، اللَّحْمَ، الخُبْزَ. وَلِلنَّفْيِ نَقُولُ: لَا أُرِيدُ لَحْمًا.",
      "en": "«أُرِيدُ» and «أُحِبُّ» need a direct object in the accusative: أُرِيدُ مَاءً, أُحِبُّ التَّمْرَ. If the noun is indefinite it takes the accusative tanween: مَاءً بَارِدًا, خُبْزًا طَازَجًا. If it has the article it takes a visible fatha: التَّمْرَ, اللَّحْمَ, الخُبْزَ. For negation we say: لَا أُرِيدُ لَحْمًا."
     },
     "examples": [
@@ -18931,7 +18806,7 @@
     {
      "type": "truefalse",
      "statement": {
-      "ar": "«أُحِبُّ العَسَلَ» فِيهَا مَفْعُولٌ بِهِ مَنْصُوبٌ.",
+      "ar": "«أُحِبُّ العَسَلَ» فِيهَا الشَّيْءُ الَّذِي نُحِبُّهُ.",
       "en": "In «أُحِبُّ العَسَلَ» there is a direct object in the accusative."
      },
      "answer": true,
@@ -19784,12 +19659,7 @@
      },
      {
       "ar": "وَمَا عَابَ النَّبِيُّ ﷺ طَعَامًا قَطُّ.",
-      "en": "The Prophet ﷺ never criticised food at all.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:5409"
-      }
+      "en": "The Prophet ﷺ never criticised food at all."
      },
      {
       "ar": "إِنِ اشْتَهَاهُ أَكَلَهُ، وَإِنْ كَرِهَهُ تَرَكَهُ وَلَمْ يَعِبْهُ.",
@@ -20216,7 +20086,7 @@
      "en": "Words of place"
     },
     "explanation": {
-     "ar": "«فِي» لِلدُّخُولِ: فِي البَيْتِ. «عَلَى» لِلْاِرْتِفَاعِ: عَلَى الطَّاوِلَةِ. «تَحْتَ» لِمَا هُوَ أَسْفَلُ: تَحْتَ السَّرِيرِ. «فَوْقَ» لِمَا هُوَ أَعْلَى: فَوْقَ الطَّاوِلَةِ. «أَمَامَ» لِلْجِهَةِ الأُولَى: أَمَامَ البَابِ. «خَلْفَ» لِلْجِهَةِ الخَلْفِيَّةِ: خَلْفَ البَيْتِ. «بِجَانِبِ» لِلْقُرْبِ: بِجَانِبِ المَسْجِدِ. وَالاِسْمُ بَعْدَهَا مَجْرُورٌ دَائِمًا.",
+     "ar": "«فِي» لِلدُّخُولِ: فِي البَيْتِ. «عَلَى» لِلْاِرْتِفَاعِ: عَلَى الطَّاوِلَةِ. «تَحْتَ» لِمَا هُوَ أَسْفَلُ: تَحْتَ السَّرِيرِ. «فَوْقَ» لِمَا هُوَ أَعْلَى: فَوْقَ الطَّاوِلَةِ. «أَمَامَ» لِلْجِهَةِ الأُولَى: أَمَامَ البَابِ. «خَلْفَ» لِلْجِهَةِ الخَلْفِيَّةِ: خَلْفَ البَيْتِ. «بِجَانِبِ» لِلْقُرْبِ: بِجَانِبِ المَسْجِدِ. وَالاِسْمُ بَعْدَهَا يَأْتِي بِكَسْرَةٍ فِي آخِرِهِ دَائِمًا.",
      "en": "«فِي» is for being inside: فِي البَيْتِ. «عَلَى» is for being on top: عَلَى الطَّاوِلَةِ. «تَحْتَ» is for what is below: تَحْتَ السَّرِيرِ. «فَوْقَ» is for what is above: فَوْقَ الطَّاوِلَةِ. «أَمَامَ» is for the front: أَمَامَ البَابِ. «خَلْفَ» is for the back: خَلْفَ البَيْتِ. «بِجَانِبِ» is for nearness: بِجَانِبِ المَسْجِدِ. The noun after them is always in the genitive."
     },
     "examples": [
@@ -21374,12 +21244,7 @@
      },
      {
       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَثَلُ البَيْتِ الَّذِي يُذْكَرُ اللهُ فِيهِ وَالبَيْتِ الَّذِي لَا يُذْكَرُ اللهُ فِيهِ كَمَثَلِ الحَيِّ وَالمَيِّتِ.",
-      "en": "The Prophet ﷺ said: the house in which Allah is remembered and the house in which Allah is not remembered are like the living and the dead.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/muslim:779"
-      }
+      "en": "The Prophet ﷺ said: the house in which Allah is remembered and the house in which Allah is not remembered are like the living and the dead."
      },
      {
       "ar": "فَنُصَلِّي فِي البَيْتِ، وَنَقْرَأُ القُرْآنَ، وَنُسَبِّحُ.",
@@ -21387,12 +21252,7 @@
      },
      {
       "ar": "وَقَالَ ﷺ: مَا زَالَ جِبْرِيلُ يُوصِينِي بِالجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ.",
-      "en": "He ﷺ said: Jibril kept advising me about the neighbour until I thought he would make him an heir.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6014"
-      }
+      "en": "He ﷺ said: Jibril kept advising me about the neighbour until I thought he would make him an heir."
      },
      {
       "ar": "فَنُحْسِنُ إِلَى جَارِنَا، وَنُهْدِي لَهُ، وَنَسْأَلُ عَنْهُ إِذَا مَرِضَ.",
@@ -22871,7 +22731,7 @@
       "right": "اليَوْمُ يَوْمُ الأَحَدِ",
       "note": {
        "ar": "نَقُولُ: اليَوْمُ يَوْمُ الأَحَدِ، فَاليَوْمُ هُوَ الَّذِي نَتَحَدَّثُ عَنْهُ.",
-       "en": "We say: the day is Sunday, because the day is what we are talking about."
+       "en": "The subject is nominative, and «اليَوْمَ» in the accusative is an adverb, not a subject."
       }
      },
      {
@@ -23008,30 +22868,15 @@
      },
      {
       "ar": "وَجَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ فَقَالَ: إِنِّي رَأَيْتُ الهِلَالَ.",
-      "en": "A man came to the Prophet ﷺ and said: I have seen the crescent.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/abudawud:2340"
-      }
+      "en": "A man came to the Prophet ﷺ and said: I have seen the crescent."
      },
      {
       "ar": "فَشَهِدَ أَنَّهُ رَأَى الهِلَالَ، فَأَمَرَ النَّبِيُّ ﷺ النَّاسَ بِالصِّيَامِ.",
-      "en": "He testified that he had seen the crescent, and the Prophet ﷺ ordered the people to fast.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/abudawud:2340"
-      }
+      "en": "He testified that he had seen the crescent, and the Prophet ﷺ ordered the people to fast."
      },
      {
       "ar": "وَقَالَ ﷺ: خَيْرُ يَوْمٍ طَلَعَتْ عَلَيْهِ الشَّمْسُ يَوْمُ الجُمُعَةِ.",
-      "en": "He ﷺ said: the best day on which the sun has risen is Friday.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/muslim:854a"
-      }
+      "en": "He ﷺ said: the best day on which the sun has risen is Friday."
      },
      {
       "ar": "فِي الجُمُعَةِ نَغْتَسِلُ، وَنَلْبَسُ أَحْسَنَ ثِيَابِنَا، وَنَذْهَبُ إِلَى الصَّلَاةِ.",
@@ -24603,12 +24448,7 @@
      },
      {
       "ar": "وَقَالَ النَّبِيُّ ﷺ: بُورِكَ لِأُمَّتِي فِي بُكُورِهَا.",
-      "en": "The Prophet ﷺ said: blessing has been placed for my nation in its early rising.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/tirmidhi:1212"
-      }
+      "en": "The Prophet ﷺ said: blessing has been placed for my nation in its early rising."
      },
      {
       "ar": "فَالبُكُورُ بَرَكَةٌ فِي الرِّزْقِ وَالعَمَلِ.",
@@ -24616,12 +24456,7 @@
      },
      {
       "ar": "وَقَالَ ﷺ: نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالفَرَاغُ.",
-      "en": "He ﷺ said: two blessings many people are cheated of: health and free time.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6412"
-      }
+      "en": "He ﷺ said: two blessings many people are cheated of: health and free time."
      },
      {
       "ar": "فَالصِّحَّةُ قَبْلَ السَّقَمِ، وَالفَرَاغُ قَبْلَ الشُّغْلِ، وَالشَّبَابُ قَبْلَ الهَرَمِ.",
@@ -26185,12 +26020,7 @@
      },
      {
       "ar": "وَقَالَ النَّبِيُّ ﷺ: أَرَأَيْتُمْ لَوْ أَنَّ نَهْرًا بِبَابِ أَحَدِكُمْ يَغْتَسِلُ مِنْهُ كُلَّ يَوْمٍ خَمْسَ مَرَّاتٍ، هَلْ يَبْقَى مِنْ دَرَنِهِ شَيْءٌ؟",
-      "en": "The Prophet ﷺ said: what do you think, if there were a river at the door of one of you in which he washed five times a day, would any dirt remain on him?",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:528"
-      }
+      "en": "The Prophet ﷺ said: what do you think, if there were a river at the door of one of you in which he washed five times a day, would any dirt remain on him?"
      },
      {
       "ar": "قَالُوا: لَا يَبْقَى مِنْ دَرَنِهِ شَيْءٌ.",
@@ -26198,12 +26028,7 @@
      },
      {
       "ar": "قَالَ: فَذَلِكَ مَثَلُ الصَّلَوَاتِ الخَمْسِ، يَمْحُو اللهُ بِهِنَّ الخَطَايَا.",
-      "en": "He said: that is the likeness of the five prayers, by which Allah erases sins.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:528"
-      }
+      "en": "He said: that is the likeness of the five prayers, by which Allah erases sins."
      },
      {
       "ar": "فَالصَّلَاةُ تَغْسِلُ الذُّنُوبَ كَمَا يَغْسِلُ النَّهْرُ الدَّرَنَ.",
@@ -26211,21 +26036,11 @@
      },
      {
       "ar": "وَجَاءَ رَجُلٌ فَصَلَّى سَرِيعًا، فَقَالَ لَهُ النَّبِيُّ ﷺ: ارْجِعْ فَصَلِّ، فَإِنَّكَ لَمْ تُصَلِّ.",
-      "en": "A man came and prayed quickly, and the Prophet ﷺ said to him: go back and pray, for you have not prayed.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:757"
-      }
+      "en": "A man came and prayed quickly, and the Prophet ﷺ said to him: go back and pray, for you have not prayed."
      },
      {
       "ar": "فَعَلَ ذَلِكَ ثَلَاثَ مَرَّاتٍ، ثُمَّ قَالَ: وَالَّذِي بَعَثَكَ بِالحَقِّ مَا أُحْسِنُ غَيْرَ هَذَا.",
-      "en": "He did that three times, then said: by the One who sent you with the truth, I do not know better than this.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:757"
-      }
+      "en": "He did that three times, then said: by the One who sent you with the truth, I do not know better than this."
      },
      {
       "ar": "فَعَلَّمَهُ النَّبِيُّ ﷺ: إِذَا قُمْتَ إِلَى الصَّلَاةِ فَكَبِّرْ، ثُمَّ اقْرَأْ، ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ، ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ.",
@@ -26241,12 +26056,7 @@
      },
      {
       "ar": "وَالصَّلَاةُ رَاحَةٌ لِلْقَلْبِ، وَقَالَ ﷺ: أَرِحْنَا بِالصَّلَاةِ.",
-      "en": "The prayer is rest for the heart, and he ﷺ said: give us rest with the prayer.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/abudawud:4985"
-      }
+      "en": "The prayer is rest for the heart, and he ﷺ said: give us rest with the prayer."
      },
      {
       "ar": "فَحَافِظْ عَلَى صَلَاتِكَ، فَهِيَ أَوَّلُ مَا يُحَاسَبُ عَلَيْهِ العَبْدُ.",
@@ -27832,12 +27642,7 @@
      },
      {
       "ar": "وَقَالَ ﷺ: أَحَبُّ الأَعْمَالِ إِلَى اللهِ أَدْوَمُهَا وَإِنْ قَلَّ.",
-      "en": "He ﷺ said: the most beloved deeds to Allah are the most constant, even if few.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6464"
-      }
+      "en": "He ﷺ said: the most beloved deeds to Allah are the most constant, even if few."
      },
      {
       "ar": "فَالقَلِيلُ الدَّائِمُ أَحَبُّ مِنَ الكَثِيرِ المُنْقَطِعِ.",
@@ -28250,11 +28055,11 @@
    ],
    "rule": {
     "title": {
-     "ar": "الفِعْلُ المَاضِي وَتَاءُ الفَاعِلِ",
+     "ar": "الفِعْلُ المَاضِي وَتَاءُ الَّذِي فَعَلَ",
      "en": "The past verb and the doer's tāʾ"
     },
     "explanation": {
-     "ar": "الفِعْلُ المَاضِي يَدُلُّ عَلَى مَا مَضَى: ذَهَبَ، كَتَبَ، قَرَأَ. وَنُضِيفُ إِلَيْهِ تَاءً لِنَدُلَّ عَلَى الفَاعِلِ: ذَهَبْتُ (I went)، ذَهَبْنَا (we went)، ذَهَبْتَ (you went, to a man)، ذَهَبْتِ (to a woman)، ذَهَبَتْ (she went). وَنَقُولُ: ذَهَبَ أَمْسِ، وَسَافَرَ قَبْلَ أُسْبُوعٍ.",
+     "ar": "الفِعْلُ المَاضِي يَدُلُّ عَلَى مَا مَضَى: ذَهَبَ، كَتَبَ، قَرَأَ. وَنُضِيفُ إِلَيْهِ تَاءً لِنَدُلَّ عَلَى مَنْ فَعَلَ الفِعْلَ: ذَهَبْتُ (I went)، ذَهَبْنَا (we went)، ذَهَبْتَ (you went, to a man)، ذَهَبْتِ (to a woman)، ذَهَبَتْ (she went). وَنَقُولُ: ذَهَبَ أَمْسِ، وَسَافَرَ قَبْلَ أُسْبُوعٍ.",
      "en": "The past verb points to what has passed: he went, he wrote, he read. We add a tāʾ to show the doer: I went, we went, you went to a man, you went to a woman, she went. We say: he went yesterday, and he travelled a week ago."
     },
     "examples": [
@@ -29417,21 +29222,11 @@
      },
      {
       "ar": "نَزَلَ عَلَى النَّبِيِّ ﷺ فِي غَارِ حِرَاءٍ.",
-      "en": "It came down on the Prophet ﷺ in the cave of Hira.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:3"
-      }
+      "en": "It came down on the Prophet ﷺ in the cave of Hira."
      },
      {
       "ar": "فَرَجَعَ إِلَى خَدِيجَةَ يَرْجُفُ فُؤَادُهُ، فَقَالَ: زَمِّلُونِي، زَمِّلُونِي.",
-      "en": "He returned to Khadijah with his heart trembling, and said: wrap me up, wrap me up.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:3"
-      }
+      "en": "He returned to Khadijah with his heart trembling, and said: wrap me up, wrap me up."
      },
      {
       "ar": "ثُمَّ خَرَجَ النَّبِيُّ ﷺ مِنْ مَكَّةَ مُهَاجِرًا إِلَى المَدِينَةِ.",
@@ -29447,12 +29242,7 @@
      },
      {
       "ar": "فَقَالَ النَّبِيُّ ﷺ مُطْمَئِنًّا: إِنَّ اللهَ مَعَنَا.",
-      "en": "The Prophet ﷺ said, at peace: Allah is with us.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:3653"
-      }
+      "en": "The Prophet ﷺ said, at peace: Allah is with us."
      },
      {
       "ar": "وَدَخَلَ المَدِينَةَ، فَاسْتَقْبَلَهُ الأَنْصَارُ فَرِحِينَ.",
@@ -31052,12 +30842,7 @@
      },
      {
       "ar": "فَقَالَ ﷺ: قُلْ آمَنْتُ بِاللهِ، ثُمَّ اسْتَقِمْ.",
-      "en": "He ﷺ said: say I believe in Allah, then be upright.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/muslim:38"
-      }
+      "en": "He ﷺ said: say I believe in Allah, then be upright."
      },
      {
       "ar": "فَالأَمْرُ بِالِاسْتِقَامَةِ جَامِعٌ لِكُلِّ خَيْرٍ.",
@@ -31065,12 +30850,7 @@
      },
      {
       "ar": "وَقَالَ ﷺ: إِذَا أَمَرْتُكُمْ بِأَمْرٍ فَأْتُوا مِنْهُ مَا تَسْتَطِيعُونَ، وَإِذَا نَهَيْتُكُمْ عَنْ شَيْءٍ فَدَعُوهُ.",
-      "en": "He ﷺ said: when I command you with a matter, do of it what you are able; and when I forbid you a thing, leave it.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:7288"
-      }
+      "en": "He ﷺ said: when I command you with a matter, do of it what you are able; and when I forbid you a thing, leave it."
      },
      {
       "ar": "فَالأَمْرُ فِيهِ سَعَةٌ بِحَسَبِ القُدْرَةِ، وَالنَّهْيُ يُتْرَكُ كُلُّهُ.",
@@ -31078,21 +30858,11 @@
      },
      {
       "ar": "وَقَالَ ﷺ لِرَجُلٍ: لَا تَغْضَبْ.",
-      "en": "He ﷺ said to a man: do not become angry.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6116"
-      }
+      "en": "He ﷺ said to a man: do not become angry."
      },
      {
       "ar": "فَرَدَّدَ الرَّجُلُ مِرَارًا، وَالنَّبِيُّ ﷺ يَقُولُ: لَا تَغْضَبْ.",
-      "en": "The man repeated it several times, and the Prophet ﷺ kept saying: do not become angry.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6116"
-      }
+      "en": "The man repeated it several times, and the Prophet ﷺ kept saying: do not become angry."
      },
      {
       "ar": "فَالغَضَبُ بَابٌ لِلشَّرِّ، وَمَنْ مَلَكَ نَفْسَهُ عِنْدَ الغَضَبِ فَهُوَ القَوِيُّ.",
@@ -32676,12 +32446,7 @@
      },
      {
       "ar": "فَقَالَ: مَا أَطْيَبَكِ مِنْ بَلَدٍ، وَأَحَبَّكِ إِلَيَّ.",
-      "en": "He said: how good a land you are, and the dearest to me.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/tirmidhi:3926"
-      }
+      "en": "He said: how good a land you are, and the dearest to me."
      },
      {
       "ar": "وَلَوْلَا أَنَّ أَهْلَكِ أَخْرَجُونِي مَا خَرَجْتُ.",
@@ -32697,12 +32462,7 @@
      },
      {
       "ar": "وَقَالَ: هَؤُلَاءِ أَهْلُ بَيْتِي.",
-      "en": "He said: these are the people of my house.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/muslim:2424"
-      }
+      "en": "He said: these are the people of my house."
      },
      {
       "ar": "فَنُحِبُّ أَهْلَ بَيْتِهِ وَنُوَالِيهِمْ.",
@@ -34264,21 +34024,11 @@
      },
      {
       "ar": "فَجَاءَ الجَمَلُ إِلَى النَّبِيِّ ﷺ فَشَكَا إِلَيْهِ.",
-      "en": "The camel came to the Prophet ﷺ and complained to him.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/abudawud:2549"
-      }
+      "en": "The camel came to the Prophet ﷺ and complained to him."
      },
      {
       "ar": "فَدَعَا النَّبِيُّ ﷺ صَاحِبَهُ وَقَالَ: أَفَلَا تَتَّقِي اللهَ فِي هَذِهِ البَهِيمَةِ الَّتِي مَلَّكَكَ اللهُ إِيَّاهَا؟ فَإِنَّهُ شَكَا إِلَيَّ أَنَّكَ تُجِيعُهُ وَتُدْئِبُهُ.",
-      "en": "The Prophet ﷺ called its owner and said: will you not fear Allah in this animal that Allah has given you to own? It has complained to me that you starve it and tire it out.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/abudawud:2549"
-      }
+      "en": "The Prophet ﷺ called its owner and said: will you not fear Allah in this animal that Allah has given you to own? It has complained to me that you starve it and tire it out."
      },
      {
       "ar": "فَهَذَا الجَمَلُ مِلْكُ الرَّجُلِ، وَلَكِنَّهُ أَمَانَةٌ فِي يَدِهِ.",
@@ -34286,12 +34036,7 @@
      },
      {
       "ar": "وَقَالَ النَّبِيُّ ﷺ: كُلُّكُمْ رَاعٍ، وَكُلُّكُمْ مَسْؤُولٌ عَنْ رَعِيَّتِهِ.",
-      "en": "The Prophet ﷺ said: every one of you is a shepherd, and every one of you is responsible for his flock.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:5188"
-      }
+      "en": "The Prophet ﷺ said: every one of you is a shepherd, and every one of you is responsible for his flock."
      },
      {
       "ar": "فَالأَبُ رَاعٍ فِي بَيْتِهِ، وَالمُعَلِّمُ رَاعٍ فِي مَدْرَسَتِهِ، وَكُلُّ وَاحِدٍ مَسْؤُولٌ عَمَّا عِنْدَهُ.",
@@ -34299,12 +34044,7 @@
      },
      {
       "ar": "وَقَالَ ﷺ لِأَصْحَابِهِ: أَيُّكُمْ مَالُ وَارِثِهِ أَحَبُّ إِلَيْهِ مِنْ مَالِهِ؟",
-      "en": "He ﷺ said to his companions: which of you loves the wealth of his heir more than his own wealth?",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6442"
-      }
+      "en": "He ﷺ said to his companions: which of you loves the wealth of his heir more than his own wealth?"
      },
      {
       "ar": "قَالُوا: مَا مِنَّا أَحَدٌ إِلَّا مَالُهُ أَحَبُّ إِلَيْهِ.",
@@ -34312,12 +34052,7 @@
      },
      {
       "ar": "قَالَ: فَإِنَّ مَالَهُ مَا قَدَّمَ، وَمَالُ وَارِثِهِ مَا أَخَّرَ.",
-      "en": "He said: his wealth is what he sent ahead, and the wealth of his heir is what he left behind.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6442"
-      }
+      "en": "He said: his wealth is what he sent ahead, and the wealth of his heir is what he left behind."
      },
      {
       "ar": "فَالمَالُ الَّذِي نُعْطِيهِ لِلْفَقِيرِ، وَنُعْطِي مِنْهُ لِأَهْلِنَا، هُوَ الَّذِي يَبْقَى لَنَا.",
@@ -34707,7 +34442,7 @@
      "en": "How much is this?"
     },
     "explanation": {
-     "ar": "نَسْأَلُ عَنِ السِّعْرِ: بِكَمْ هَذَا؟ وَنُجِيبُ: بِعِشْرِينَ جُنَيْهًا. وَلِلطَّلَبِ: أَعْطِنِي كِيلُو تَمْرٍ، مِنْ فَضْلِكَ. وَالسِّعْرُ بَعْدَ «بِ» مَجْرُورٌ.",
+     "ar": "نَسْأَلُ عَنِ السِّعْرِ: بِكَمْ هَذَا؟ وَنُجِيبُ: بِعِشْرِينَ جُنَيْهًا. وَلِلطَّلَبِ: أَعْطِنِي كِيلُو تَمْرٍ، مِنْ فَضْلِكَ. وَالسِّعْرُ بَعْدَ «بِ» يَأْتِي بِكَسْرَةٍ فِي آخِرِهِ.",
      "en": "We ask the price: بِكَمْ هَذَا؟ and answer: بِعِشْرِينَ جُنَيْهًا. To order: أَعْطِنِي كِيلُو تَمْرٍ، مِنْ فَضْلِكَ. The price after «بِ» is in the genitive."
     },
     "examples": [
@@ -35667,7 +35402,7 @@
       "right": "بِكَمْ هَذَا التَّمْرُ؟",
       "note": {
        "ar": "نَقُولُ: بِكَمْ هَذَا التَّمْرُ؟ وَنَضُمُّ آخِرَ الكَلِمَةِ.",
-       "en": "We say: how much is this dates? and we give the last letter a damma."
+       "en": "«هَذَا» is the subject and التَّمْرُ is its predicate in the nominative."
       }
      },
      {
@@ -35800,21 +35535,11 @@
      },
      {
       "ar": "مَرَّ النَّبِيُّ ﷺ عَلَى صُبْرَةِ طَعَامٍ، فَأَدْخَلَ يَدَهُ فِيهَا فَنَالَتْ أَصَابِعُهُ بَلَلًا.",
-      "en": "The Prophet ﷺ passed by a heap of food, and put his hand into it, and his fingers felt wetness.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/riyadussalihin:1579"
-      }
+      "en": "The Prophet ﷺ passed by a heap of food, and put his hand into it, and his fingers felt wetness."
      },
      {
       "ar": "فَقَالَ: مَا هَذَا يَا صَاحِبَ الطَّعَامِ؟",
-      "en": "He said: what is this, owner of the food?",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/riyadussalihin:1579"
-      }
+      "en": "He said: what is this, owner of the food?"
      },
      {
       "ar": "قَالَ: أَصَابَتْهُ السَّمَاءُ يَا رَسُولَ اللهِ.",
@@ -35822,12 +35547,7 @@
      },
      {
       "ar": "فَقَالَ ﷺ: أَفَلَا جَعَلْتَهُ فَوْقَ الطَّعَامِ لِيَرَاهُ النَّاسُ؟ مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
-      "en": "He ﷺ said: why did you not put it on top of the food so that people could see it? Whoever deceives us is not one of us.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/riyadussalihin:1579"
-      }
+      "en": "He ﷺ said: why did you not put it on top of the food so that people could see it? Whoever deceives us is not one of us."
      },
      {
       "ar": "وَكَانَ رَجُلٌ يُخْدَعُ فِي البَيْعِ، فَشَكَا ذَلِكَ إِلَى النَّبِيِّ ﷺ.",
@@ -35835,12 +35555,7 @@
      },
      {
       "ar": "فَقَالَ لَهُ: إِذَا بَايَعْتَ فَقُلْ: لَا خِلَابَةَ، أَيْ لَا خِدَاعَ فِي بَيْعِي.",
-      "en": "He said to him: when you trade, say: no deceit, that is, no cheating in my sale.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:2407"
-      }
+      "en": "He said to him: when you trade, say: no deceit, that is, no cheating in my sale."
      },
      {
       "ar": "فَالبَيْعُ يَكُونُ بِرِضَا الطَّرَفَيْنِ: يَرْضَى البَائِعُ بِالسِّعْرِ، وَيَرْضَى المُشْتَرِي بِالسِّلْعَةِ.",
@@ -37309,12 +37024,7 @@
      },
      {
       "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى.",
-      "en": "The Prophet ﷺ said: deeds are only by intentions, and every person will have only what he intended.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:1"
-      }
+      "en": "The Prophet ﷺ said: deeds are only by intentions, and every person will have only what he intended."
      },
      {
       "ar": "فَنَنْوِي بِتَعَلُّمِ العَرَبِيَّةِ أَنْ نَقْرَأَ القُرْآنَ وَنَفْهَمَهُ.",
