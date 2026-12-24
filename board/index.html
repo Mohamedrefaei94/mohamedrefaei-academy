@@ -2052,7 +2052,7 @@ function startRec(withCam){
   var CW=cvs.width,CH=cvs.height;
   var c=cvs.getContext("2d");
   c.setTransform(CW/1280,0,0,CH/720,0,0);
-  var stream=cvs.captureStream(25);
+  var stream=cvs.captureStream(30);
   if(withCam&&window.__camBusy){toast("The camera request is already running - one moment");return;}
   if(withCam)window.__camBusy=1;
   var ask=withCam?navigator.mediaDevices.getUserMedia({video:{width:640,height:480,frameRate:24},audio:true}):navigator.mediaDevices.getUserMedia({audio:true});
@@ -2101,7 +2101,7 @@ function startRec(withCam){
     ms.getAudioTracks().forEach(function(t){try{stream.addTrack(t);}catch(e){}});
     var mime=pickMime();
     var rec;
-    try{rec=new MediaRecorder(stream,mime?{mimeType:mime,videoBitsPerSecond:(RQ==="1080")?8000000:4000000}:undefined);}
+    try{rec=new MediaRecorder(stream,mime?{mimeType:mime,videoBitsPerSecond:(RQ==="1080")?12000000:6000000,audioBitsPerSecond:128000}:{audioBitsPerSecond:128000});}
     catch(err){toast(L("Recording is not supported in this browser","التسجيل مش مدعوم في المتصفح ده"));ms.getTracks().forEach(function(t){t.stop();});return;}
     var chunks=[];
     rec.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data);};
