@@ -14,11 +14,13 @@
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#092b24">
 <link rel="stylesheet" href="/assets/pages.css">
+<style>@font-face{font-family:"Noto Naskh Arabic";src:url("/assets/fonts/noto-naskh-arabic-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+</style>
 <style>
 .lsn-hero{background:linear-gradient(120deg,#092b24,#185443);color:#fff;padding:32px 6% 28px}
 .lsn-hero a{color:#d6ad58;text-decoration:none;font-weight:bold;font-size:14px}
 .lsn-hero h1{color:#d6ad58;font-size:clamp(24px,4.6vw,36px);margin:10px 0 6px}
-.lsn-hero .ar{font-family:"Traditional Arabic","Amiri",serif;font-size:clamp(26px,5.4vw,40px);color:#fff;direction:rtl;margin:4px 0}
+.lsn-hero .ar{font-family:"Noto Naskh Arabic","Scheherazade New","Amiri","Traditional Arabic","Geeza Pro","Noto Naskh Arabic",serif;font-size:clamp(26px,5.4vw,40px);color:#fff;direction:rtl;margin:4px 0}
 .lsn-hero p{color:#e3eee8;margin:6px 0 0;font-size:15px;line-height:1.7}
 .lsn-wrap{max-width:880px;margin:0 auto;padding:24px 5% 70px}
 h2.lsn-h2{font-size:19px;margin:28px 0 10px;color:#092b24}
@@ -26,18 +28,18 @@ h2.lsn-h2{font-size:19px;margin:28px 0 10px;color:#092b24}
 table.words{width:100%;border-collapse:collapse;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;overflow:hidden}
 table.words th{background:#092b24;color:#d6ad58;text-align:left;font-size:13px;padding:10px 14px}
 table.words td{padding:12px 14px;border-top:1px solid #eee6d2;vertical-align:middle;font-size:15px}
-table.words td.ar{font-family:"Traditional Arabic","Amiri",serif;font-size:26px;direction:rtl;text-align:right;color:#092b24;white-space:nowrap}
+table.words td.ar{font-family:"Noto Naskh Arabic","Scheherazade New","Amiri","Traditional Arabic","Geeza Pro","Noto Naskh Arabic",serif;font-size:26px;direction:rtl;text-align:right;color:#092b24;white-space:nowrap}
 table.words td.pr{color:#6b7a72;font-size:14px;white-space:nowrap}
-.alphabet{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:8px;margin-top:10px}
+.alphabet{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:8px;margin-top:10px;direction:rtl}
 .alphabet div{background:#fffdf6;border:2px solid #e6dfc9;border-radius:12px;text-align:center;padding:8px 4px}
-.alphabet .h{font-family:"Traditional Arabic","Amiri",serif;font-size:26px;color:#092b24;line-height:1.4}
+.alphabet .h{font-family:"Noto Naskh Arabic","Scheherazade New","Amiri","Traditional Arabic","Geeza Pro","Noto Naskh Arabic",serif;font-size:28px;color:#092b24;line-height:1.6;padding-bottom:2px}
 .alphabet .nm{font-size:11px;color:#6b7a72}
 .rule{background:#eaf5ef;border-left:5px solid #0b6b52;border-radius:12px;padding:16px 18px;font-size:16px;line-height:1.8;color:#123}
 .rule b{display:block;margin-bottom:6px;color:#0b6b52}
 .say{background:#fffdf6;border:2px solid #d6ad58;border-radius:16px;padding:18px}
 .say .line{padding:12px 0;border-bottom:1px dashed #e6dfc9}
 .say .line:last-child{border-bottom:0}
-.say .big{font-family:"Traditional Arabic","Amiri",serif;font-size:clamp(26px,6.4vw,38px);line-height:1.7;color:#092b24;direction:rtl}
+.say .big{font-family:"Noto Naskh Arabic","Scheherazade New","Amiri","Traditional Arabic","Geeza Pro","Noto Naskh Arabic",serif;font-size:clamp(26px,6.4vw,38px);line-height:1.7;color:#092b24;direction:rtl}
 .say .en{font-size:14px;color:#6b7a72;margin-top:2px}
 .audio-row{margin-top:6px}
 .chk-btn{min-height:44px;padding:10px 18px;border:0;border-radius:10px;background:#d6ad58;color:#092b24;font-weight:bold;font-size:15px;cursor:pointer}
@@ -45,18 +47,18 @@ table.words td.pr{color:#6b7a72;font-size:14px;white-space:nowrap}
 .soon-audio{display:inline-block;font-size:13px;color:#8a7a4e;background:#f6efd9;border-radius:999px;padding:6px 12px}
 .ex{background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;padding:16px 18px;margin-bottom:12px}
 .ex p.prompt{margin:0 0 10px;font-weight:bold;color:#092b24;font-size:16px}
-.ex p.prompt .ar{font-family:"Traditional Arabic","Amiri",serif;font-size:21px;display:block;direction:rtl;margin-top:4px}
+.ex p.prompt .ar{font-family:"Noto Naskh Arabic","Scheherazade New","Amiri","Traditional Arabic","Geeza Pro","Noto Naskh Arabic",serif;font-size:21px;display:block;direction:rtl;margin-top:4px}
 .ex button.opt{display:block;width:100%;text-align:left;min-height:48px;margin-bottom:8px;padding:12px 14px;border:2px solid #e6dfc9;border-radius:10px;background:#fff;font-size:17px;cursor:pointer}
 .ex button.opt.ok{border-color:#0b6b52;background:#eaf5ef}
 .ex button.opt.no{border-color:#a33;background:#fdeeee}
 .ex .fb{margin-top:8px;font-size:14px;color:#3d4a44}
 .match{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .match button{min-height:48px;padding:10px;border:2px solid #e6dfc9;border-radius:10px;background:#fff;font-size:17px;cursor:pointer}
-.match .ar{font-family:"Traditional Arabic","Amiri",serif;font-size:23px;direction:rtl}
+.match .ar{font-family:"Noto Naskh Arabic","Scheherazade New","Amiri","Traditional Arabic","Geeza Pro","Noto Naskh Arabic",serif;font-size:23px;direction:rtl}
 .match button.ok{border-color:#0b6b52;background:#eaf5ef}
 .match button.sel{border-color:#d6ad58;background:#fdf6e6}
-.order-line{min-height:56px;border:2px dashed #e6dfc9;border-radius:12px;padding:10px;font-family:"Traditional Arabic","Amiri",serif;font-size:26px;direction:rtl;color:#092b24;margin-bottom:10px}
-.order .w{min-height:44px;margin:4px;padding:8px 14px;border:2px solid #e6dfc9;border-radius:10px;background:#fff;font-family:"Traditional Arabic","Amiri",serif;font-size:22px;cursor:pointer}
+.order-line{min-height:56px;border:2px dashed #e6dfc9;border-radius:12px;padding:10px;font-family:"Noto Naskh Arabic","Scheherazade New","Amiri","Traditional Arabic","Geeza Pro","Noto Naskh Arabic",serif;font-size:26px;direction:rtl;color:#092b24;margin-bottom:10px}
+.order .w{min-height:44px;margin:4px;padding:8px 14px;border:2px solid #e6dfc9;border-radius:10px;background:#fff;font-family:"Noto Naskh Arabic","Scheherazade New","Amiri","Traditional Arabic","Geeza Pro","Noto Naskh Arabic",serif;font-size:22px;cursor:pointer}
 .order .w.used{opacity:.35}
 </style>
 <script defer src="/assets/pages.js"></script>
