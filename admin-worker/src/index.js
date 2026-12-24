@@ -334,6 +334,7 @@ document.querySelectorAll("[data-en]").forEach(function(e){e.textContent=e.getAt
 document.querySelectorAll("[data-ph-en]").forEach(function(e){e.placeholder=e.getAttribute("data-ph-"+l);});
 var b=document.getElementById("langBtn");if(b)b.textContent=(l==="ar"?"English":"العربية");window.__lang=l;}
 window.__t=function(en,ar){return window.__lang==="ar"?ar:en;};
+window.__sl=function(k){if(!k)return k;if(k==="\u0645\u0646 \u0627\u0644\u0642\u0646\u0627\u0629")return window.__t("From the channel","\u0645\u0646 \u0627\u0644\u0642\u0646\u0627\u0629");if(k==="\u0641\u064a\u062f\u064a\u0648\u0647\u0627\u062a")return window.__t("Videos","\u0641\u064a\u062f\u064a\u0648\u0647\u0627\u062a");return k;};
 var s=null;try{s=localStorage.getItem(K);}catch(e){}
 apply(s||"en");
 var lb=document.getElementById("langBtn");
@@ -464,7 +465,7 @@ function render(){
   var groups={},order=[];
   items.forEach(function(v){var k=v.series||'فيديوهات';if(!groups[k]){groups[k]=[];order.push(k);}groups[k].push(v);});
   box.innerHTML=order.map(function(k){
-    return '<section class="series"><h2>'+k+'</h2><div class="card-grid">'+groups[k].map(function(v){
+    return '<section class="series"><h2>'+window.__sl(k)+'</h2><div class="card-grid">'+groups[k].map(function(v){
       return '<a class="vcard" href="https://www.youtube.com/watch?v='+v.youtube+'" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/'+v.youtube+'/hqdefault.jpg" alt="" loading="lazy"><div class="vc-body"><h3>'+v.title+'</h3><p>'+(v.desc||'')+'</p></div></a>';
     }).join('')+'</div></section>';
   }).join('');
@@ -473,7 +474,7 @@ function chips(){
   var set={},order=[];
   all.forEach(function(v){var k=v.series||'فيديوهات';if(!set[k]){set[k]=1;order.push(k);}});
   var box=document.getElementById('chips');
-  box.innerHTML='<button class="chip on" data-s="">'+window.__t('All','الكل')+'</button>'+order.map(function(k){return '<button class="chip" data-s="'+k+'">'+k+'</button>';}).join('');
+  box.innerHTML='<button class="chip on" data-s="">'+window.__t('All','الكل')+'</button>'+order.map(function(k){return '<button class="chip" data-s="'+k+'">'+window.__sl(k)+'</button>';}).join('');
   box.querySelectorAll('.chip').forEach(function(b){
     b.addEventListener('click',function(){
       series=b.dataset.s;
@@ -587,7 +588,7 @@ function renderCat(){
   }).join('');
   html+=items.map(function(it){
     var href=it.kind==='article'?('/articles/'+it.slug):('https://www.youtube.com/watch?v='+it.youtube);
-    var meta=(it.date||'')+(it.series?' · '+it.series:'');
+    var meta=(it.date||'')+(it.series?' · '+window.__sl(it.series):'');
     var thumb=it.kind==='video'&&it.youtube?'<img src="https://i.ytimg.com/vi/'+it.youtube+'/hqdefault.jpg" alt="" loading="lazy" style="width:100%;border-radius:8px;margin-bottom:10px">':'';
     return '<article class="card">'+thumb+'<div class="meta">'+meta+'</div><h3><a href="'+href+'"'+(it.kind==='video'?' target="_blank" rel="noopener"':'')+'>'+it.title+'</a></h3></article>';
   }).join('');

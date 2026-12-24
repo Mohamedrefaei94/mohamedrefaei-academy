@@ -35,7 +35,10 @@
     fetch("/api/packages").then(function(r){return r.json();}).then(function(d){
       if(d&&d.items&&d.items.length){
         var single=d.items[0],pkg=d.items[1]||d.items[0];
-        p.textContent="\u062f\u0631\u0633 \u0648\u0627\u062d\u062f "+d.currency+" "+single.amount+" \u00b7 \u0628\u0627\u0642\u0627\u062a \u0645\u0646 "+d.currency+" "+pkg.amount+" \u0644\u0640"+pkg.n+" \u062d\u0635\u0635 \u0634\u0647\u0631\u064a\u064b\u0627";
+        var arTxt="\u062f\u0631\u0633 \u0648\u0627\u062d\u062f "+d.currency+" "+single.amount+" \u00b7 \u0628\u0627\u0642\u0627\u062a \u0645\u0646 "+d.currency+" "+pkg.amount+" \u0644\u0640"+pkg.n+" \u062d\u0635\u0635 \u0634\u0647\u0631\u064a\u064b\u0627";
+        var enTxt="One lesson is "+d.currency+" "+single.amount+", and monthly packages start at "+d.currency+" "+pkg.amount+" for "+pkg.n+" lessons.";
+        p.setAttribute("data-en",enTxt);p.setAttribute("data-ar",arTxt);
+        p.textContent=(document.documentElement.lang==="ar")?arTxt:enTxt;
       }
     }).catch(function(){});
   }
