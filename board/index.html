@@ -821,7 +821,6 @@ $("shareBtn").onclick=shareBoard;
 document.addEventListener("keydown",function(e){
   if(e.target.tagName==="INPUT"||e.target.tagName==="TEXTAREA")return;
   if((e.ctrlKey||e.metaKey)&&e.key==="z"){e.preventDefault();e.shiftKey?redo():undo();}
-  else if(e.key==="Delete"){page().s=[];redrawInk();updateUndo();}
   else if(e.key==="ArrowLeft"){goPage(1);}
   else if(e.key==="ArrowRight"){goPage(-1);}
 });
