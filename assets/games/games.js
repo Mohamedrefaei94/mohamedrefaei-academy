@@ -331,6 +331,11 @@
       if (curQ && (g.title + " " + (g.sub || "") + " " + (g.kind || "")).toLowerCase().indexOf(curQ) < 0) return false;
       return true;
     }
+    function openQuestions(sci) {
+      if (typeof opts.onQuestions === "function") { opts.onQuestions(root, opts, sci || ""); return; }
+      if (opts.questionsInline) { mountQuestions(root, { science: sci || "" }); return; }
+      window.location.href = "/questions" + (sci ? "#" + sci : "");
+    }
     function draw(grpId) {
       current = grpId;
       var grid = grids[grpId];
@@ -338,6 +343,13 @@
       clear(grid);
       var list = lists[grpId].filter(match);
       list.forEach(function (g) {
+        if (g.section) {
+          var sci = g.science || "";
+          var el = card(g.title, g.sub, I.quiz, function () { if (!g.off) openQuestions(sci); }, g.science ? "" : "Section");
+          if (g.off) { el.disabled = true; el.classList.add("off"); }
+          grid.appendChild(el);
+          return;
+        }
         grid.appendChild(card(g.title, g.sub, g.icon, function () { play(g.id, root, opts); }, curLevel === "all" && g.level ? g.level.charAt(0).toUpperCase() + g.level.slice(1) : ""));
       });
       if (!list.length) grid.appendChild(h("div", "ag-empty", "No game matches. Try another word or level."));
@@ -350,27 +362,44 @@
       draw(GROUPS[i].id);
     }
 
+    var SECTION_CARD = {
+      id: "__questions", group: "islamic", section: true, icon: I.quiz, level: null,
+      title: "Islamic Questions",
+      sub: "Beginner, Intermediate and Advanced. 10 questions a round, every answer with its source.",
+      kind: "Islamic Questions"
+    };
+    /* one card per science, so the tab counts exactly what it shows and every science keeps its own games */
+    function scienceCards() {
+      var S = window.AG_ISLAMIC_INDEX || window.AG_SCIENCES;
+      if (!S || !S.order || !S.order.length) return [SECTION_CARD];
+      return S.order.map(function (id) {
+        var m = (S.meta && S.meta[id]) || {};
+        var secs = (m.sections || []).length;
+        var ready = m.available !== false && m.items > 0;
+        return {
+          id: "__sci_" + id, group: "islamic", section: true, science: id, icon: I.quiz, level: null,
+          title: m.title || id,
+          sub: ready
+            ? (m.items || 0) + (m.items === 1 ? " question" : " questions") + ", " + (m.games || 0) + (m.games === 1 ? " game" : " games") + ". Every answer with its source."
+            : "Coming soon.",
+          kind: "Islamic Questions", off: !ready
+        };
+      });
+    }
     GROUPS.forEach(function (grp, gi) {
       var list = GAMES.filter(function (g) { return g.group === grp.id; });
+      if (grp.id === "islamic") list = scienceCards().concat(list);
       var tab = h("button", "ag-tab", esc(grp.title));
       tab.type = "button";
       tab.setAttribute("role", "tab");
-      tab.appendChild(h("span", "ag-n", String(list.length + (grp.id === "islamic" ? 1 : 0))));
+      tab.setAttribute("data-grp", grp.id);
+      tab.appendChild(h("span", "ag-n", String(list.length)));
       tab.onclick = function () { select(gi); };
       tabs.appendChild(tab);
 
       var panel = h("div", "ag-group");
       var grid = h("div", "ag-grid");
       panel.appendChild(grid);
-      if (grp.id === "islamic") {
-        var ig = h("div", "ag-grid");
-        ig.appendChild(card("Islamic Questions", "Beginner, Intermediate and Advanced. 10 questions a round, every answer with its source.", I.quiz, function () {
-          if (typeof opts.onQuestions === "function") opts.onQuestions(root, opts);
-          else if (opts.questionsInline) mountQuestions(root, opts);
-          else window.location.href = "/questions";
-        }, "Section"));
-        panel.appendChild(ig);
-      }
       panels[grp.id] = panel;
       grids[grp.id] = grid;
       lists[grp.id] = list;
@@ -387,6 +416,33 @@
      A round asks the letter with a short vowel (fatha, kasra, damma) or a long one
      (alif, ya or waw madd). The level decides how many of the six are mixed in. */
   var LETTER28 = (D.letters || []).slice(0, 28);
+  /* the Sheikh sent two recordings for every letter: the short one
+     /assets/audio/letters/letter-NN.mp3 and the long one with madd
+     /assets/audio/letters-long/letter-NN.mp3, same number in both banks. */
+  function letterAudioLong(l) {
+    var i = D.letters.indexOf(l) + 1;
+    if (i < 1 || i > 28) return null;
+    return "/assets/audio/letters-long/letter-" + (i < 10 ? "0" : "") + i + ".mp3";
+  }
+  function levelIs() {
+    var lv = (PACK && PACK.level) || "";
+    if (lv) return lv;
+    var r = (PACK && PACK.rounds) || 10;
+    return r <= 6 ? "beginner" : (r <= 8 ? "intermediate" : "advanced");
+  }
+  function formText(l, long) {
+    if (!long) return l.ar + "\u064E";
+    if (l.ar === "\u0627") return "\u0622";
+    return l.ar + "\u064E\u0627";
+  }
+  function formOffset() {
+    var n = 0;
+    try { n = parseInt(localStorage.getItem("ag-form-cursor") || "0", 10) || 0; } catch (e) {}
+    return n;
+  }
+  function bumpForm() {
+    try { localStorage.setItem("ag-form-cursor", String((formOffset() + 1) % 2)); } catch (e) {}
+  }
   var VOWELS = [
     { id: "fatha", mark: "\u064E", say: "a", label: "short a" },
     { id: "kasra", mark: "\u0650", say: "i", label: "short i" },
@@ -416,8 +472,20 @@
   }
   var MADD_SELF = { "\u0627": "madd-alif", "\u0648": "madd-waw", "\u064A": "madd-ya" };
   var NON_JOIN = { "\u0627": 1, "\u062F": 1, "\u0630": 1, "\u0631": 1, "\u0632": 1, "\u0648": 1 };
-  function roundFor(i) {
+  /* The Sheikh recorded the 29 letters again, short and without madd, so the
+     sound a child hears is the letter on its own. Until he sends the separate
+     madd recordings, no round adds a long vowel: the letter is shown alone and
+     the recording is played as it is, once, with nothing added between the
+     letter and its vowel. Set MARK_ON to true (and put the vowel sets in
+     /assets/audio/syllables/) to ask the short and long forms again. */
+  var MARK_ON = false;
+  function roundFor(i, withLength) {
     var letter = LETTER28[i % LETTER28.length];
+    var long = !!withLength && levelIs() === "advanced" && ((i + formOffset()) % 2 === 1);
+    var clip = long ? (letterAudioLong(letter) || letterAudio(letter)) : letterAudio(letter);
+    if (!MARK_ON) {
+      return { letter: letter, vowel: null, syllable: letter.ar, reading: letter.sound, long: long, audio: clip, nameAudio: clip };
+    }
     var mix = vowelMix().filter(function (v) { return MADD_SELF[letter.ar] !== v.id; });
     if (!mix.length) mix = VOWELS.slice(0, 3);
     var vowel = mix[(i + vowelOffset()) % mix.length];
@@ -427,7 +495,7 @@
       syllable: letter.ar + vowel.mark + (vowel.add || ""),
       reading: letter.sound + vowel.say,
       audio: "/assets/audio/syllables/l" + pad2(i % LETTER28.length + 1) + "-" + vowel.id + ".mp3",
-      nameAudio: letterAudio(letter)
+      nameAudio: clip
     };
   }
   /* the Sheikh's short-vowel and madd recordings, once they are in the repo:
@@ -471,6 +539,25 @@
     b.onclick = function () { sayRound(r); };
     return b;
   }
+  function pickForm(r, onPick) {
+    if (levelIs() !== "advanced") {
+      return letterGrid("", function (btn, l) { onPick(btn, l.ar === r.letter.ar); });
+    }
+    var idx = LETTER28.indexOf(r.letter);
+    var other = LETTER28[(idx + 7) % LETTER28.length];
+    var items = [
+      { l: r.letter, long: false }, { l: r.letter, long: true },
+      { l: other, long: false }, { l: other, long: true }
+    ];
+    var wrap = h("div", "ag-opts ag-forms");
+    ordered(items, "forms").forEach(function (it) {
+      var b = h("button", "ag-opt ag-form", esc(formText(it.l, it.long)));
+      b.type = "button";
+      b.onclick = function () { onPick(b, it.l.ar === r.letter.ar && it.long === r.long); };
+      wrap.appendChild(b);
+    });
+    return wrap;
+  }
   function letterGrid(marked, onPick) {
     var grid = h("div", "ag-letters ag-grid28");
     LETTER28.forEach(function (l) {
@@ -500,18 +587,30 @@
         if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You read every letter with its vowel.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
         var r = roundFor(i);
-        body.appendChild(arBlock(r.syllable, r.vowel.label, "big"));
+        body.appendChild(arBlock(r.syllable, r.vowel ? r.vowel.label : "", "huge"));
         body.appendChild(h("div", "ag-hint ag-center", "How do you read this?"));
         var opts = h("div", "ag-opts");
-        var wrongs = VOWELS.filter(function (v) { return v.id !== r.vowel.id; }).slice(0, 3).map(function (v) {
-          return { t: r.letter.sound + v.say, sub: v.label, ok: false };
-        });
-        var all = ordered([{ t: r.reading, sub: r.vowel.label, ok: true }].concat(wrongs), "opts");
+        var all;
+        if (r.vowel) {
+          var wrongs = VOWELS.filter(function (v) { return v.id !== r.vowel.id; }).slice(0, 3).map(function (v) {
+            return { t: r.letter.sound + v.say, sub: v.label, ok: false };
+          });
+          all = ordered([{ t: r.reading, sub: r.vowel.label, ok: true }].concat(wrongs), "opts");
+        } else {
+          /* two letters can share a sound in English (Ta and Ta heavy, Sin and Sad),
+             so a wrong option is never another letter with the same reading */
+          var seen = {};
+          seen[r.letter.sound] = 1;
+          var others = ordered(LETTER28.filter(function (x) { return x.ar !== r.letter.ar && !seen[x.sound]; }), "distr")
+            .filter(function (x) { if (seen[x.sound]) return false; seen[x.sound] = 1; return true; })
+            .slice(0, 3).map(function (x) { return { t: x.sound, sub: x.name, ok: false }; });
+          all = ordered([{ t: r.letter.sound, sub: r.letter.name, ok: true }].concat(others), "opts");
+        }
         all.forEach(function (o) {
           opts.appendChild(optionBtn(o.t, o.sub, function (btn) {
             if (o.ok) {
               btn.classList.add("correct"); right++; praiseRound(r); i++;
-              setFb(fb, true, "Correct: " + r.syllable + " is read \"" + r.reading + "\".");
+              setFb(fb, true, "Correct: " + r.letter.name + " makes the sound \"" + r.reading + "\".");
               setTimeout(step, 700);
             } else {
               btn.classList.add("wrong"); cue("no");
@@ -591,7 +690,7 @@
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
         var r = roundFor(i);
         body.appendChild(h("div", "ag-prompt ag-center", "Find this letter"));
-        body.appendChild(arBlock(r.syllable, "", "big"));
+        body.appendChild(arBlock(r.syllable, "", "huge"));
         var grid = letterGrid("", function (btn, l) {
           if (l.ar === r.letter.ar) {
             btn.classList.add("correct"); right++; praiseRound(r); i++;
@@ -658,10 +757,10 @@
   /* 5. hear the letter with its vowel, tap it in the alphabet */
   game({
     id: "listen-pick", group: "letters", title: "Hear and Pick", icon: I.letters,
-    sub: "Listen to the letter with its vowel, then tap it in the alphabet.",
+    sub: "Listen to the letter, then tap it: short or long on the advanced level.",
     start: function (stage, api) {
       var TOTAL = LETTER28.length, i = 0, right = 0;
-      bumpVowel();
+      bumpVowel(); bumpForm();
       var bar = progressBar(TOTAL);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -672,23 +771,23 @@
         clear(body); fb.className = "ag-fb";
         if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You know every letter by ear.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
-        var r = roundFor(i);
-        body.appendChild(h("div", "ag-prompt ag-center", "Which letter do you hear?"));
+        var r = roundFor(i, true);
+        var advanced = levelIs() === "advanced";
+        body.appendChild(h("div", "ag-prompt ag-center", advanced ? "Which one do you hear: short or long?" : "Which letter do you hear?"));
         var acts = h("div", "ag-actions");
         acts.appendChild(listenRoundBtn(r));
         body.appendChild(acts);
         sayRound(r);
-        var grid = letterGrid(r.vowel.mark + (r.vowel.add || ""), function (btn, l) {
-          if (l.ar === r.letter.ar) {
+        body.appendChild(pickForm(r, function (btn, ok) {
+          if (ok) {
             btn.classList.add("correct"); right++; praiseRound(r); i++;
-            setFb(fb, true, "Correct: " + r.syllable + " — " + r.reading + ".");
-            setTimeout(step, 700);
+            setFb(fb, true, "Correct: " + formText(r.letter, r.long) + " — " + r.letter.name + ", " + (r.long ? "long" : "short") + ".");
+            setTimeout(step, 750);
           } else {
             btn.classList.add("wrong"); cue("no");
-            setFb(fb, false, "Try again. Listen for the first sound.");
+            setFb(fb, false, advanced ? "Try again. Is the vowel short or long?" : "Try again. Listen for the first sound.");
           }
-        });
-        body.appendChild(grid);
+        }));
       }
       step();
     }
@@ -1660,6 +1759,7 @@
   ];
   var PER_ROUND = 10;
 
+  /* ---------- the Islamic questions: a science, a section, a level, then ten questions ---------- */
   function mountQuestions(root, opts) {
     opts = opts || {};
     clear(root);
@@ -1670,7 +1770,7 @@
     var left = h("div");
     if (!opts.hideTitle) {
       left.appendChild(h("div", "ag-title", "Islamic Questions"));
-      left.appendChild(h("div", "ag-sub", "Choose a level. Each round is ten questions, and every answer comes with a short explanation and its source."));
+      left.appendChild(h("div", "ag-sub", "Choose a science, then a section and a level. Each round is ten questions, and every answer comes with a short explanation and its source."));
     }
     head.appendChild(left);
     var score = h("div", "ag-score");
@@ -1681,34 +1781,150 @@
     var body = h("div");
     wrap.appendChild(body);
 
-    function levels() {
+    var IDX = window.AG_ISLAMIC_INDEX || null;
+
+    function metaOf(id) { return (IDX && IDX.meta && IDX.meta[id]) || { title: id, items: 0, games: 0, sections: [], counts: {} }; }
+    function sectionsOf(id) { return metaOf(id).sections || []; }
+    function sectionOf(id, secId) {
+      var list = sectionsOf(id);
+      for (var i = 0; i < list.length; i++) if (list[i].id === secId) return list[i];
+      return null;
+    }
+    function loading(txt) {
+      var d = h("div", "ag-loading");
+      d.appendChild(h("span", "ag-spin", ""));
+      d.appendChild(h("span", "", txt || "Loading the questions\u2026"));
+      return d;
+    }
+
+    function backRow(label, fn) {
+      var acts = h("div", "ag-actions");
+      var b = h("button", "ag-btn ghost", "\u2190 " + label);
+      b.onclick = fn;
+      acts.appendChild(b);
+      body.appendChild(acts);
+    }
+
+    function sciencesScreen() {
       clear(body);
+      if (!IDX || !IDX.order || !IDX.order.length) {
+        body.appendChild(h("div", "ag-empty", "The question bank has not loaded."));
+        return;
+      }
       var grid = h("div", "ag-levels");
-      LEVELS.forEach(function (lv) {
-        var pool = QB[lv.id] || [];
-        var c = h("div", "ag-level");
-        c.appendChild(h("h3", "", esc(lv.title)));
-        c.appendChild(h("p", "", esc(lv.sub)));
-        var b = h("button", "ag-btn", "Start: 10 questions");
-        b.onclick = function () { round(lv.id); };
+      IDX.order.forEach(function (id) {
+        var m = metaOf(id);
+        var ready = m.available !== false && m.items > 0;
+        var c = h("div", "ag-level" + (ready ? "" : " off"));
+        c.appendChild(h("h3", "", esc(m.title)));
+        c.appendChild(h("p", "", ready
+          ? (m.items.toLocaleString ? m.items.toLocaleString("en-US") : m.items) + " questions in " + (m.games || 0) + (m.games === 1 ? " game" : " games") + ", " + sectionsOf(id).length + (sectionsOf(id).length === 1 ? " section" : " sections") + "."
+          : "Coming soon."));
+        var b = h("button", "ag-btn", ready ? "Choose this science" : "Coming soon");
+        b.disabled = !ready;
+        b.onclick = function () { sectionsScreen(id); };
         c.appendChild(b);
         grid.appendChild(c);
       });
       body.appendChild(grid);
-      body.appendChild(h("div", "ag-note", ""));
-      if (typeof opts.onBack === "function") {
-        var back = h("div", "ag-actions");
-        var b2 = h("button", "ag-btn ghost", "\u2190 Games");
-        b2.onclick = function () { opts.onBack(root, opts); };
-        back.appendChild(b2);
-        body.appendChild(back);
-      }
+      backRow("Games", function () { if (typeof opts.onBack === "function") opts.onBack(root, opts); });
     }
-    levels();
-    if (opts.level && QB[opts.level]) round(opts.level);
 
-    function round(levelId) {
-      var pool = orderedPick(QB[levelId] || [], PER_ROUND, "q-" + levelId);
+    function sectionsScreen(id) {
+      var m = metaOf(id), list = sectionsOf(id);
+      clear(body);
+      body.appendChild(h("div", "ag-prompt ag-center", m.title));
+      if (!list.length) { body.appendChild(h("div", "ag-empty", "No section is ready yet.")); backRow("Sciences", sciencesScreen); return; }
+      var search = h("input", "ag-search");
+      search.type = "search";
+      search.placeholder = "Search the sections";
+      search.setAttribute("aria-label", "Search the sections");
+      body.appendChild(search);
+      var grid = h("div", "ag-levels");
+      list.forEach(function (sec) {
+        var ready = sec.items > 0;
+        var c = h("div", "ag-level" + (ready ? "" : " off"));
+        c.setAttribute("data-title", (sec.title || "").toLowerCase());
+        c.appendChild(h("h3", "", esc(sec.title)));
+        c.appendChild(h("p", "", ready ? (sec.items + (sec.items === 1 ? " question" : " questions") + (sec.level ? " \u00b7 " + sec.level : "")) : "Not ready yet."));
+        var b = h("button", "ag-btn", ready ? "Open" : "Coming soon");
+        b.disabled = !ready;
+        b.onclick = function () { openSection(id, sec.id); };
+        c.appendChild(b);
+        grid.appendChild(c);
+      });
+      body.appendChild(grid);
+      search.addEventListener("input", function () {
+        var q = this.value.trim().toLowerCase();
+        Array.prototype.forEach.call(grid.children, function (c) {
+          var t = c.getAttribute("data-title") || "";
+          c.style.display = (!q || t.indexOf(q) >= 0) ? "" : "none";
+        });
+      });
+      backRow("Sciences", sciencesScreen);
+    }
+
+    function openSection(id, secId) {
+      clear(body);
+      body.appendChild(loading("Loading " + (sectionOf(id, secId) || {}).title + "\u2026"));
+      if (typeof window.AG_LOAD_SECTION !== "function") { levelsScreen(id, secId, null); return; }
+      window.AG_LOAD_SECTION(id, secId, function (err, data) {
+        if (err || !data) {
+          clear(body);
+          body.appendChild(h("div", "ag-empty", "Could not load this section. Check the connection and try again."));
+          backRow("Sections", function () { sectionsScreen(id); });
+          return;
+        }
+        levelsScreen(id, secId, data);
+      });
+    }
+
+    function gamesOf(data, levelId) {
+      var out = [];
+      ((data && data.games) || []).forEach(function (g) {
+        if (g.level === levelId) out.push(g);
+      });
+      return out;
+    }
+
+    function levelsScreen(id, secId, data) {
+      var m = metaOf(id), sec = sectionOf(id, secId) || { title: secId, counts: {} };
+      clear(body);
+      body.appendChild(h("div", "ag-prompt ag-center", m.title + " \u00b7 " + sec.title));
+      var grid = h("div", "ag-levels");
+      LEVELS.forEach(function (lv) {
+        var gs = gamesOf(data, lv.id);
+        var n = 0;
+        gs.forEach(function (g) { n += (g.questions || []).length; });
+        var c = h("div", "ag-level" + (n ? "" : " off"));
+        c.appendChild(h("h3", "", esc(lv.title)));
+        c.appendChild(h("p", "", n ? (n + (n === 1 ? " question" : " questions") + " ready.") : "Not ready yet."));
+        var b = h("button", "ag-btn", n ? "Start: " + Math.min(n, PER_ROUND) + " questions" : "Coming soon");
+        b.disabled = !n;
+        b.onclick = function () { round(id, secId, lv.id, data); };
+        c.appendChild(b);
+        grid.appendChild(c);
+      });
+      body.appendChild(grid);
+      backRow("Sections", function () { sectionsScreen(id); });
+    }
+
+    /* no section screen: play straight from the flat bank of one level */
+    function flatRound(levelId) {
+      var pool = orderedPick((window.AG_QUESTIONS || {})[levelId] || [], PER_ROUND, "q-flat-" + levelId);
+      play(pool, levelId, null, null);
+    }
+
+    function round(id, secId, levelId, data) {
+      var pool = [];
+      gamesOf(data, levelId).forEach(function (g) {
+        (g.questions || []).forEach(function (q) { pool.push(q); });
+      });
+      pool = orderedPick(pool, PER_ROUND, "q-" + id + "-" + secId + "-" + levelId);
+      play(pool, levelId, id, secId);
+    }
+
+    function play(pool, levelId, id, secId) {
       var i = 0, right = 0;
       var bar = progressBar(pool.length);
       clear(body);
@@ -1732,9 +1948,13 @@
           r.appendChild(st);
           var acts = h("div", "ag-actions");
           var again = h("button", "ag-btn", "Another round");
-          again.onclick = function () { round(levelId); };
+          again.onclick = function () { play(orderedPick(pool, PER_ROUND, "again"), levelId, id, secId); };
           var other = h("button", "ag-btn ghost", "Change level");
-          other.onclick = levels;
+          other.onclick = function () {
+            if (id && secId) {
+              window.AG_LOAD_SECTION(id, secId, function (e, d) { levelsScreen(id, secId, d); });
+            } else levelsScreen("", "", null);
+          };
           acts.appendChild(again); acts.appendChild(other);
           r.appendChild(acts);
           stage.appendChild(r);
@@ -1748,13 +1968,25 @@
         meta.textContent = "Question " + (i + 1) + " of " + pool.length;
         var q = pool[i];
         var card = h("div");
+        /* an ayah question shows the ayah first, then its English line */
+        if (q.ar || q.en) {
+          var ayw = h("div", "ag-ayah-wrap");
+          if (q.ar) {
+            var ay = h("div", "ag-ayah big", esc(q.ar));
+            ay.setAttribute("dir", "rtl");
+            ay.setAttribute("lang", "ar");
+            ayw.appendChild(ay);
+          }
+          if (q.en) ayw.appendChild(h("div", "ag-ayah-en", esc(q.en)));
+          card.appendChild(ayw);
+        }
         card.appendChild(h("div", "ag-q-text", esc(q.q)));
         stage.appendChild(card);
         var opts2 = h("div", "ag-opts");
         var fb = fbBox();
         var idx = ordered(q.opts.map(function (o, k) { return { t: o, k: k }; }), "qopts");
         idx.forEach(function (o) {
-          opts2.appendChild(optionBtn(o.t, null, function (btn) {
+          var ob = optionBtn(o.t, null, function (btn) {
             if (stage.dataset.answered) return;
             stage.dataset.answered = "1";
             var good = o.k === q.a;
@@ -1772,12 +2004,31 @@
             next.appendChild(nb);
             stage.appendChild(next);
             nb.focus();
-          }));
+          });
+          ob.setAttribute("dir", "auto");
+          opts2.appendChild(ob);
         });
         stage.appendChild(opts2);
         stage.appendChild(fb);
       }
       step();
+    }
+
+    /* deep links: /questions#quran  |  #quran/surah-2  |  #quran/surah-2/beginner */
+    if (opts.science && metaOf(opts.science).items) {
+      var sci = opts.science, sec = opts.section || "", lv = opts.level || "";
+      if (sec) {
+        clear(body);
+        body.appendChild(loading());
+        window.AG_LOAD_SECTION ? window.AG_LOAD_SECTION(sci, sec, function (err, data) {
+          if (err || !data) { sectionsScreen(sci); return; }
+          if (lv) round(sci, sec, lv, data); else levelsScreen(sci, sec, data);
+        }) : sectionsScreen(sci);
+      } else sectionsScreen(sci);
+    } else if (opts.level && (window.AG_QUESTIONS || {})[opts.level] && (window.AG_QUESTIONS[opts.level] || []).length) {
+      flatRound(opts.level);
+    } else {
+      sciencesScreen();
     }
   }
 
