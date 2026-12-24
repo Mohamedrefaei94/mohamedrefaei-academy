@@ -1,0 +1,816 @@
+{
+  "schema": "arabic-audio-list/2",
+  "generated": "2026-12-24",
+  "level": "A1",
+  "count": 101,
+  "files": [
+    {
+      "file": "a1-01-alphabet.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "alphabet",
+      "ar": "أَلِف، بَاء، تَاء، ثَاء، جِيم، حَاء، خَاء، دَال، ذَال، رَاء، زَاي، سِين، شِين، صَاد، ضَاد، طَاء، ظَاء، عَيْن، غَيْن، فَاء، قَاف، كَاف، لَام، مِيم، نُون، هَاء، وَاو، يَاء",
+      "en": "The twenty-eight letters in order, by their names."
+    },
+    {
+      "file": "a1-01-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "السَّلَامُ عَلَيْكُمْ",
+      "en": "peace be upon you"
+    },
+    {
+      "file": "a1-01-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "وَعَلَيْكُمُ السَّلَامُ",
+      "en": "and upon you peace"
+    },
+    {
+      "file": "a1-01-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "أَهْلًا وَسَهْلًا",
+      "en": "welcome"
+    },
+    {
+      "file": "a1-01-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "مَرْحَبًا",
+      "en": "hello"
+    },
+    {
+      "file": "a1-01-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "صَبَاحُ الخَيْرِ",
+      "en": "good morning"
+    },
+    {
+      "file": "a1-01-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "مَسَاءُ الخَيْرِ",
+      "en": "good evening"
+    },
+    {
+      "file": "a1-01-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "كَيْفَ حَالُكَ",
+      "en": "how are you"
+    },
+    {
+      "file": "a1-01-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "بِخَيْرٍ",
+      "en": "well"
+    },
+    {
+      "file": "a1-01-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "اِسْمِي",
+      "en": "my name is"
+    },
+    {
+      "file": "a1-01-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "أَنَا",
+      "en": "I"
+    },
+    {
+      "file": "a1-01-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "أَنْتَ",
+      "en": "you (to a man)"
+    },
+    {
+      "file": "a1-01-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "أَنْتِ",
+      "en": "you (to a woman)"
+    },
+    {
+      "file": "a1-01-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "هُوَ",
+      "en": "he"
+    },
+    {
+      "file": "a1-01-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "هِيَ",
+      "en": "she"
+    },
+    {
+      "file": "a1-01-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "مِنْ",
+      "en": "from"
+    },
+    {
+      "file": "a1-01-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "مِصْر",
+      "en": "Egypt"
+    },
+    {
+      "file": "a1-01-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "طَالِب",
+      "en": "a student"
+    },
+    {
+      "file": "a1-01-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "مُعَلِّم",
+      "en": "a teacher"
+    },
+    {
+      "file": "a1-01-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "أَب",
+      "en": "a father"
+    },
+    {
+      "file": "a1-01-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "أُمّ",
+      "en": "a mother"
+    },
+    {
+      "file": "a1-01-w21.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "أَخ",
+      "en": "a brother"
+    },
+    {
+      "file": "a1-01-w22.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "أُخْت",
+      "en": "a sister"
+    },
+    {
+      "file": "a1-01-w23.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "بَيْت",
+      "en": "a house"
+    },
+    {
+      "file": "a1-01-w24.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "مَسْجِد",
+      "en": "a mosque"
+    },
+    {
+      "file": "a1-01-w25.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "أُسْرَة",
+      "en": "a family"
+    },
+    {
+      "file": "a1-01-w26.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "مَعَ السَّلَامَةِ",
+      "en": "goodbye"
+    },
+    {
+      "file": "a1-01-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "sentence",
+      "ar": "السَّلَامُ عَلَيْكُمْ.",
+      "en": "Peace be upon you."
+    },
+    {
+      "file": "a1-01-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "sentence",
+      "ar": "اِسْمِي مُحَمَّدٌ، وَأَنَا مِنْ مِصْرَ.",
+      "en": "My name is Muhammad, and I am from Egypt."
+    },
+    {
+      "file": "a1-01-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "sentence",
+      "ar": "كَيْفَ حَالُكَ؟ أَنَا بِخَيْرٍ.",
+      "en": "How are you? I am well."
+    },
+    {
+      "file": "a1-01-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "sentence",
+      "ar": "مَعَ السَّلَامَةِ.",
+      "en": "Goodbye."
+    },
+    {
+      "file": "a1-01-c01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "context",
+      "ar": "السَّلَامُ عَلَيْكُمْ يَا أُسْتَاذُ.",
+      "en": "Peace be upon you, teacher."
+    },
+    {
+      "file": "a1-01-c02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "context",
+      "ar": "وَعَلَيْكُمُ السَّلَامُ يَا مُحَمَّدُ.",
+      "en": "And upon you peace, Muhammad."
+    },
+    {
+      "file": "a1-01-c03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "context",
+      "ar": "أَنَا مِنْ مِصْرَ، وَأَنْتَ مِنْ أَيْنَ؟",
+      "en": "I am from Egypt, and where are you from?"
+    },
+    {
+      "file": "a1-01-c04.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "context",
+      "ar": "اِسْمِي عَلِيٌّ، وَأَنَا طَالِبٌ.",
+      "en": "My name is Ali, and I am a student."
+    },
+    {
+      "file": "a1-01-c05.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "context",
+      "ar": "أَبِي مُعَلِّمٌ، وَأُمِّي فِي البَيْتِ.",
+      "en": "My father is a teacher, and my mother is in the house."
+    },
+    {
+      "file": "a1-01-c06.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "context",
+      "ar": "أَخِي فِي المَسْجِدِ.",
+      "en": "My brother is in the mosque."
+    },
+    {
+      "file": "a1-01-c07.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "context",
+      "ar": "أُخْتِي فِي البَيْتِ.",
+      "en": "My sister is in the house."
+    },
+    {
+      "file": "a1-01-c08.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "context",
+      "ar": "أُسْرَتِي مِنْ مِصْرَ.",
+      "en": "My family is from Egypt."
+    },
+    {
+      "file": "a1-01-d01-01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "السَّلَامُ عَلَيْكُمْ.",
+      "en": "Peace be upon you."
+    },
+    {
+      "file": "a1-01-d01-02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "وَعَلَيْكُمُ السَّلَامُ، أَهْلًا وَسَهْلًا.",
+      "en": "And upon you peace, welcome."
+    },
+    {
+      "file": "a1-01-d01-03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "مَا اِسْمُكَ؟",
+      "en": "What is your name?"
+    },
+    {
+      "file": "a1-01-d01-04.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "اِسْمِي عَلِيٌّ. وَأَنْتَ؟",
+      "en": "My name is Ali. And you?"
+    },
+    {
+      "file": "a1-01-d01-05.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "اِسْمِي مُحَمَّدٌ.",
+      "en": "My name is Muhammad."
+    },
+    {
+      "file": "a1-01-d01-06.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "مِنْ أَيْنَ أَنْتَ؟",
+      "en": "Where are you from?"
+    },
+    {
+      "file": "a1-01-d01-07.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "أَنَا مِنْ مِصْرَ. وَأَنْتَ؟",
+      "en": "I am from Egypt. And you?"
+    },
+    {
+      "file": "a1-01-d01-08.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "أَنَا مِنْ مِصْرَ أَيْضًا.",
+      "en": "I am from Egypt too."
+    },
+    {
+      "file": "a1-01-d01-09.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "كَيْفَ حَالُكَ؟",
+      "en": "How are you?"
+    },
+    {
+      "file": "a1-01-d01-10.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "بِخَيْرٍ، وَالحَمْدُ لِلَّهِ.",
+      "en": "Well, praise be to Allah."
+    },
+    {
+      "file": "a1-01-d01-11.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "أَنْتَ طَالِبٌ؟",
+      "en": "Are you a student?"
+    },
+    {
+      "file": "a1-01-d01-12.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "نَعَمْ، أَنَا طَالِبٌ. وَأَنْتَ؟",
+      "en": "Yes, I am a student. And you?"
+    },
+    {
+      "file": "a1-01-d01-13.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "أَنَا مُعَلِّمٌ.",
+      "en": "I am a teacher."
+    },
+    {
+      "file": "a1-01-d01-14.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "مَعَ السَّلَامَةِ.",
+      "en": "Goodbye."
+    },
+    {
+      "file": "a1-01-d02-01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "صَبَاحُ الخَيْرِ يَا أَبِي.",
+      "en": "Good morning, father."
+    },
+    {
+      "file": "a1-01-d02-02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "صَبَاحُ النُّورِ يَا اِبْنِي.",
+      "en": "Good morning, my son."
+    },
+    {
+      "file": "a1-01-d02-03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "كَيْفَ حَالُكَ؟",
+      "en": "How are you?"
+    },
+    {
+      "file": "a1-01-d02-04.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "بِخَيْرٍ، وَالحَمْدُ لِلَّهِ.",
+      "en": "Well, praise be to Allah."
+    },
+    {
+      "file": "a1-01-d03-01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "مَنْ هَذَا؟",
+      "en": "Who is this?"
+    },
+    {
+      "file": "a1-01-d03-02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "هَذَا أَخِي.",
+      "en": "This is my brother."
+    },
+    {
+      "file": "a1-01-d03-03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "وَمَنْ هَذِهِ؟",
+      "en": "And who is this?"
+    },
+    {
+      "file": "a1-01-d03-04.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "dialogue",
+      "ar": "هَذِهِ أُخْتِي.",
+      "en": "This is my sister."
+    },
+    {
+      "file": "a1-01-t01-01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "reading",
+      "ar": "أَنَا مُحَمَّدٌ.",
+      "en": "I am Muhammad."
+    },
+    {
+      "file": "a1-01-t01-02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "reading",
+      "ar": "أَنَا مِنْ مِصْرَ.",
+      "en": "I am from Egypt."
+    },
+    {
+      "file": "a1-01-t01-03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "reading",
+      "ar": "أَبِي مُعَلِّمٌ.",
+      "en": "My father is a teacher."
+    },
+    {
+      "file": "a1-01-t01-04.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "reading",
+      "ar": "أُمِّي فِي البَيْتِ.",
+      "en": "My mother is in the house."
+    },
+    {
+      "file": "a1-01-t01-05.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "reading",
+      "ar": "أَخِي طَالِبٌ فِي المَدْرَسَةِ.",
+      "en": "My brother is a student at school."
+    },
+    {
+      "file": "a1-01-t01-06.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "reading",
+      "ar": "أُخْتِي صَغِيرَةٌ.",
+      "en": "My sister is small."
+    },
+    {
+      "file": "a1-01-t01-07.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "reading",
+      "ar": "بَيْتُنَا قَرِيبٌ مِنَ المَسْجِدِ.",
+      "en": "Our house is near the mosque."
+    },
+    {
+      "file": "a1-01-t01-08.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "reading",
+      "ar": "أَنَا أُحِبُّ أُسْرَتِي.",
+      "en": "I love my family."
+    },
+    {
+      "file": "a1-01-t02-01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "reading",
+      "ar": "أَنَا فِي المَسْجِدِ.",
+      "en": "I am in the mosque."
+    },
+    {
+      "file": "a1-01-t02-02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "reading",
+      "ar": "هَذَا أَخِي، وَهُوَ مَعِي.",
+      "en": "This is my brother, and he is with me."
+    },
+    {
+      "file": "a1-01-t02-03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "reading",
+      "ar": "المَسْجِدُ قَرِيبٌ مِنَ البَيْتِ.",
+      "en": "The mosque is near the house."
+    },
+    {
+      "file": "a1-01-t02-04.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "reading",
+      "ar": "نَقُولُ: السَّلَامُ عَلَيْكُمْ.",
+      "en": "We say: peace be upon you."
+    },
+    {
+      "file": "a1-01-h01-01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "story",
+      "ar": "قَالَ النَّبِيُّ ﷺ: أَفْشُوا السَّلَامَ بَيْنَكُمْ.",
+      "en": "The Prophet ﷺ said: spread the greeting among you."
+    },
+    {
+      "file": "a1-01-h01-02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "story",
+      "ar": "فَالسَّلَامُ كَلِمَةٌ صَغِيرَةٌ، وَلَكِنَّهَا تُحِبُّ النَّاسَ بَعْضَهُمْ فِي بَعْضٍ.",
+      "en": "The greeting is a small word, but it makes people love one another."
+    },
+    {
+      "file": "a1-01-h01-03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "story",
+      "ar": "وَنَقُولُ لِلْمُسْلِمِ: السَّلَامُ عَلَيْكُمْ.",
+      "en": "We say to the Muslim: peace be upon you."
+    },
+    {
+      "file": "a1-01-h01-04.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "story",
+      "ar": "وَيَقُولُ لَنَا: وَعَلَيْكُمُ السَّلَامُ.",
+      "en": "And he says to us: and upon you peace."
+    },
+    {
+      "file": "a1-01-h02-01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "story",
+      "ar": "عَلَّمَنَا النَّبِيُّ ﷺ أَنَّنَا إِذَا دَخَلْنَا البَيْتَ سَلَّمْنَا.",
+      "en": "The Prophet ﷺ taught us that when we enter the house we greet."
+    },
+    {
+      "file": "a1-01-h02-02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "story",
+      "ar": "وَنَقُولُ: السَّلَامُ عَلَيْكُمْ.",
+      "en": "And we say: peace be upon you."
+    },
+    {
+      "file": "a1-01-h02-03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "story",
+      "ar": "فَيَقُولُ أَهْلُ البَيْتِ: وَعَلَيْكُمُ السَّلَامُ.",
+      "en": "The people of the house say: and upon you peace."
+    },
+    {
+      "file": "a1-01-h02-04.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "story",
+      "ar": "وَهَذَا أَدَبٌ صَغِيرٌ، وَأَجْرُهُ عَظِيمٌ.",
+      "en": "This is a small courtesy, and its reward is great."
+    },
+    {
+      "file": "a1-01-e01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "اِبْن",
+      "en": "a son"
+    },
+    {
+      "file": "a1-01-e02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "صَغِير",
+      "en": "small"
+    },
+    {
+      "file": "a1-01-e03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "قَرِيب",
+      "en": "near"
+    },
+    {
+      "file": "a1-01-e04.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "أُحِبُّ",
+      "en": "I love"
+    },
+    {
+      "file": "a1-01-e05.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "هَذَا",
+      "en": "this (m)"
+    },
+    {
+      "file": "a1-01-e06.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "هَذِهِ",
+      "en": "this (f)"
+    },
+    {
+      "file": "a1-01-e07.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "مَنْ",
+      "en": "who"
+    },
+    {
+      "file": "a1-01-e08.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "أَيْضًا",
+      "en": "also"
+    },
+    {
+      "file": "a1-01-r01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "example",
+      "ar": "أَنَا مُحَمَّدٌ.",
+      "en": "I am Muhammad."
+    },
+    {
+      "file": "a1-01-r02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "example",
+      "ar": "أَنَا طَالِبٌ.",
+      "en": "I am a student."
+    },
+    {
+      "file": "a1-01-r03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "example",
+      "ar": "أَنَا مِنْ مِصْرَ.",
+      "en": "I am from Egypt."
+    },
+    {
+      "file": "a1-01-r04.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "example",
+      "ar": "أَنْتَ مُعَلِّمٌ.",
+      "en": "You are a teacher."
+    },
+    {
+      "file": "a1-01-r05.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "example",
+      "ar": "أَنْتِ طَالِبَةٌ.",
+      "en": "You are a student (to a woman)."
+    },
+    {
+      "file": "a1-01-r06.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "example",
+      "ar": "هُوَ أَخِي.",
+      "en": "He is my brother."
+    },
+    {
+      "file": "a1-01-r07.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "example",
+      "ar": "هِيَ أُخْتِي.",
+      "en": "She is my sister."
+    },
+    {
+      "file": "a1-01-r08.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "example",
+      "ar": "أَنَا فِي البَيْتِ.",
+      "en": "I am in the house."
+    },
+    {
+      "file": "a1-01-r09.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "example",
+      "ar": "هُوَ فِي المَسْجِدِ.",
+      "en": "He is in the mosque."
+    },
+    {
+      "file": "a1-01-r10.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "example",
+      "ar": "أَنَا أَبٌ، وَأَنْتَ اِبْنٌ.",
+      "en": "I am a father, and you are a son."
+    },
+    {
+      "file": "a1-01-r11.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "example",
+      "ar": "أُمِّي فِي البَيْتِ.",
+      "en": "My mother is in the house."
+    },
+    {
+      "file": "a1-01-r12.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "example",
+      "ar": "أُسْرَتِي مِنْ مِصْرَ.",
+      "en": "My family is from Egypt."
+    }
+  ]
+}

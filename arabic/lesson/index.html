@@ -40,6 +40,16 @@ h2.lsn-h2{font-size:19px;margin:28px 0 10px;color:#092b24}
 .m-wrong{font-family:"Scheherazade New","Amiri",serif;direction:rtl;font-size:24px;color:#a33;line-height:1.9}
 .m-right{font-family:"Scheherazade New","Amiri",serif;direction:rtl;font-size:24px;color:#0b6b52;line-height:1.9}
 .m-why{margin-top:6px}
+.read-block{background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.read-title{font-size:17px;font-weight:bold;color:#092b24;margin-bottom:8px}
+.takeaway{margin-top:8px;padding:10px 12px;background:#eaf5ef;border-radius:10px}
+.gloss-head{margin:12px 0 6px;font-size:13px;font-weight:bold;color:#0b6b52}
+.gloss{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(min-width:700px){.gloss{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.gloss-item{background:#fffdf6;border:1px solid #e6dfc9;border-radius:10px;padding:8px 10px;text-align:center}
+.gi-ar{display:block;font-family:"Scheherazade New","Amiri",serif;direction:rtl;font-size:24px;color:#092b24}
+.gi-en{display:block;font-size:13px;color:#5f6d66}
+.q-item{margin-bottom:10px}
 .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .audio-note{font-size:12px;color:#8a7a4e;background:#f6efd9;border-radius:999px;padding:4px 10px;margin-bottom:10px}
 .wgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -162,7 +172,6 @@ function render(lesson,levelData){
   var enTitle=document.getElementById("lsnTitle");
   enTitle.textContent=T.en||"";
   enTitle.style.display=T.en?"":"none";
-  /* the lesson itself always shows both languages, like the Sheikh's own material */
   var g=lesson.goal||{};
   var goalBox=document.getElementById("lsnGoal");
   goalBox.innerHTML="";
@@ -176,109 +185,121 @@ function render(lesson,levelData){
     box.appendChild(document.createTextNode(pick(lesson.focus)||""));
     body.appendChild(box); return;
   }
-  var al=lesson.alphabet;
-  if(al&&al.items&&al.items.length){
-    body.appendChild(el("h2","lsn-h2",t("The letters","الحروف")));
-    if(al.note){var n=el("div","note");if(al.note.ar){var na=el("div","bi-ar",al.note.ar);n.appendChild(na);}if(al.note.en){var ne=el("div","bi-en",al.note.en);n.appendChild(ne);}body.appendChild(n);}
-    var grid=el("div","alphabet");
-    al.items.forEach(function(x){
-      var d=el("div"); d.appendChild(el("div","h",x.ar)); d.appendChild(el("div","nm",x.pron||x.name||"")); grid.appendChild(d);
-    });
-    body.appendChild(grid);
-    body.appendChild(audioSlot(al.audio,"alphabet"));
+
+  function head(titleEn,titleAr){
+    var hh=el("div","sec-head");
+    hh.appendChild(el("h2","lsn-h2",t(titleEn,titleAr)));
+    body.appendChild(hh);
+    return hh;
   }
-  if(lesson.vocab&&lesson.vocab.length){
-    var wh=el("div","sec-head");
-    wh.appendChild(el("h2","lsn-h2",t("Words","الكلمات")));
-    var note=el("div","audio-note",t("Audio coming soon","التسجيل الصوتي قريبًا"));
-    wh.appendChild(note);
-    body.appendChild(wh);
-    /* the note is only there while the recordings are missing */
-    Promise.all(lesson.vocab.map(function(w){return w.audio?hasAudio(w.audio):Promise.resolve(false);}))
-      .then(function(flags){ if(flags.some(Boolean)){ note.style.display="none"; } });
-    var grid=el("div","wgrid");
-    lesson.vocab.forEach(function(w){
-      var c=el("div","wcard");
-      c.appendChild(el("div","w-ar",w.ar));
-      if(w.pron)c.appendChild(el("div","w-pr",w.pron));
-      if(w.en)c.appendChild(el("div","w-en",w.en));
-      var slot=audioSlot(w.audio,true);
-      if(slot)c.appendChild(slot);
-      grid.appendChild(c);
-    });
-    body.appendChild(grid);
-  }
-  if(lesson.rule&&(lesson.rule.explanation||lesson.rule.title)){
-    body.appendChild(el("h2","lsn-h2",t("The rule","القاعدة")));
-    var r=el("div","rule");
-    var rt=lesson.rule.title||{}, re=lesson.rule.explanation||{};
-    if(rt.ar){r.appendChild(el("b",null,rt.ar));}
-    if(rt.en){r.appendChild(el("span","bi-en-title",rt.en));}
-    if(re.ar){r.appendChild(el("div","bi-ar",re.ar));}
-    if(re.en){r.appendChild(el("div","bi-en",re.en));}
-    body.appendChild(r);
-  }
-  if(lesson.quran&&lesson.quran.ar){
-    body.appendChild(el("h2","lsn-h2",t("From the Quran","من القرآن")));
-    var q=lesson.quran;
-    var box=el("div","ayah");
-    var line=el("div","txt");
-    var o1=el("span","orn","\uFD3F"), o2=el("span","orn","\uFD3E");
-    line.appendChild(o1); line.appendChild(document.createTextNode(" "+q.ar+" ")); line.appendChild(o2);
-    box.appendChild(line);
-    var cap=(q.surah||"")+(q.ref?" \u00b7 "+q.ref:"");
-    if(cap)box.appendChild(el("div","cap",cap));
-    if(q.en)box.appendChild(el("div","bi-en",q.en));
-    body.appendChild(box);
-  }
-  /* the richer lesson shape: words in sentences, practice, then common mistakes */
   function biLine(item, arKey, enKey){
     var ar="", en="";
     if(typeof item==="string"){ ar=item; }
     else if(item){ ar=(item[arKey]||item.ar||""); en=(item[enKey]||item.en||""); }
-    var box=el("div","bi-block");
-    if(ar)box.appendChild(el("div","bi-ar",ar));
-    if(en)box.appendChild(el("div","bi-en",en));
+    var b=el("div","bi-block");
+    if(ar)b.appendChild(el("div","bi-ar",ar));
+    if(en)b.appendChild(el("div","bi-en",en));
+    return b;
+  }
+  function wordsGrid(list,withAudio){
+    var gr=el("div","wgrid");
+    list.forEach(function(w){
+      var c=el("div","wcard");
+      c.appendChild(el("div","w-ar",w.ar));
+      if(w.pron)c.appendChild(el("div","w-pr",w.pron));
+      if(w.en)c.appendChild(el("div","w-en",w.en));
+      var slot=withAudio?audioSlot(w.audio):null;
+      if(slot)c.appendChild(slot);
+      gr.appendChild(c);
+    });
+    return gr;
+  }
+  function readingBlock(item, linesKey){
+    var box=el("div","read-block");
+    if(item.title)box.appendChild(el("div","read-title",pick(item.title)));
+    var lines=item[linesKey]||item.text||item.lines||[];
+    lines.forEach(function(l){ box.appendChild(biLine(l,"ar","en")); });
+    if(item.takeaway){ var tk=el("div","takeaway"); tk.appendChild(biLine(item.takeaway,"ar","en")); box.appendChild(tk); }
+    if(item.glossary&&item.glossary.length){
+      box.appendChild(el("div","gloss-head",t("Glossary","المفردات")));
+      var gl=el("div","gloss");
+      item.glossary.forEach(function(g2){ var c=el("div","gloss-item"); c.appendChild(el("span","gi-ar",g2.ar||"")); c.appendChild(el("span","gi-en",g2.en||"")); gl.appendChild(c); });
+      box.appendChild(gl);
+    }
+    if(item.questions&&item.questions.length){
+      box.appendChild(el("div","gloss-head",t("Questions","أسئلة")));
+      item.questions.forEach(function(q){
+        var qb=el("div","q-item");
+        qb.appendChild(biLine(q,"ar","en"));
+        if(q.answer){ var ab=biLine(q.answer,"ar","en"); ab.className="model bi-block"; qb.appendChild(ab); }
+        box.appendChild(qb);
+      });
+    }
     return box;
   }
+
+  /* 1 words */
+  if(lesson.vocab&&lesson.vocab.length){
+    var wh=head("Words","الكلمات");
+    var note=el("div","audio-note",t("Audio coming soon","التسجيل الصوتي قريبًا"));
+    wh.appendChild(note);
+    body.appendChild(wordsGrid(lesson.vocab,true));
+    Promise.all(lesson.vocab.map(function(w){return w.audio?hasAudio(w.audio):Promise.resolve(false);}))
+      .then(function(flags){ if(flags.some(Boolean)){ note.style.display="none"; } });
+  }
+  if(lesson.extra_vocab&&lesson.extra_vocab.length){
+    head("More words","كلمات إضافية");
+    body.appendChild(wordsGrid(lesson.extra_vocab,true));
+  }
+
+  /* 2 letters */
+  var al=lesson.alphabet;
+  if(al&&al.items&&al.items.length){
+    head("The letters","الحروف");
+    if(al.note){var n=el("div","note");if(al.note.ar)n.appendChild(el("div","bi-ar",al.note.ar));if(al.note.en)n.appendChild(el("div","bi-en",al.note.en));body.appendChild(n);}
+    var grid=el("div","alphabet");
+    al.items.forEach(function(x){ var d=el("div"); d.appendChild(el("div","h",x.ar)); d.appendChild(el("div","nm",x.pron||x.name||"")); grid.appendChild(d); });
+    body.appendChild(grid);
+    var alSlot=audioSlot(al.audio); if(alSlot)body.appendChild(alSlot);
+  }
+
+  /* 3 words in sentences */
   if(lesson.context&&lesson.context.length){
-    body.appendChild(el("h2","lsn-h2",t("The words in sentences","الكلمات في جُمل")));
+    head("The words in sentences","الكلمات في جُمل");
     var ctx=el("div","ctx-list");
     lesson.context.forEach(function(c){ ctx.appendChild(biLine(c,"ar","en")); });
     body.appendChild(ctx);
   }
-  if(lesson.practice&&lesson.practice.length){
-    body.appendChild(el("h2","lsn-h2",t("Practice","تطبيق")));
-    lesson.practice.forEach(function(p,i){
-      var box=el("div","ex");
-      var pr=(p&&(p.task||p.prompt))||p;
-      var line=biLine(pr,"ar","en");
-      line.className="prompt bi-block";
-      box.appendChild(line);
-      var ans=p&&(p.answer||p.model||p.modelAnswer);
-      if(ans){
-        var ab=biLine(ans,"ar","en");
-        ab.className="model bi-block";
-        box.appendChild(ab);
-      }
-      body.appendChild(box);
-    });
+
+  /* 4 the rule */
+  if(lesson.rule&&(lesson.rule.explanation||lesson.rule.title)){
+    head("The rule","القاعدة");
+    var r=el("div","rule");
+    var rt=lesson.rule.title||{}, re=lesson.rule.explanation||{};
+    if(rt.ar)r.appendChild(el("b",null,rt.ar));
+    if(rt.en)r.appendChild(el("span","bi-en-title",rt.en));
+    if(re.ar)r.appendChild(el("div","bi-ar",re.ar));
+    if(re.en)r.appendChild(el("div","bi-en",re.en));
+    body.appendChild(r);
   }
-  if(lesson.mistakes&&lesson.mistakes.length){
-    body.appendChild(el("h2","lsn-h2",t("Common mistakes","أخطاء شائعة")));
-    lesson.mistakes.forEach(function(m){
-      var box=el("div","mistake");
-      var wrong=(m&&(m.wrong||m.wrongForm))||"";
-      var right=(m&&(m.right||m.rightForm))||"";
-      if(wrong)box.appendChild(el("div","m-wrong","✕ "+wrong));
-      if(right)box.appendChild(el("div","m-right","✓ "+right));
-      var why=m&&(m.why||m.reason);
-      if(why){ var wb=biLine(why,"ar","en"); wb.className="m-why bi-block"; box.appendChild(wb); }
-      body.appendChild(box);
-    });
+
+  /* 5 dialogues, 6 reading, 7 stories */
+  if(lesson.dialogue&&lesson.dialogue.length){
+    head("Dialogues","حوارات");
+    lesson.dialogue.forEach(function(d){ body.appendChild(readingBlock(d,"lines")); });
   }
+  if(lesson.reading&&lesson.reading.length){
+    head("Reading","قراءة");
+    lesson.reading.forEach(function(d){ body.appendChild(readingBlock(d,"text")); });
+  }
+  if(lesson.stories&&lesson.stories.length){
+    head("Stories","قصص");
+    lesson.stories.forEach(function(d){ body.appendChild(readingBlock(d,"lines")); });
+  }
+
+  /* 8 say it out loud */
   if(lesson.sayOutLoud&&lesson.sayOutLoud.length){
-    body.appendChild(el("h2","lsn-h2",t("Say it out loud","قولها بصوت عالٍ")));
+    head("Say it out loud","قولها بصوت عالٍ");
     var say=el("div","say");
     lesson.sayOutLoud.forEach(function(s){
       var line=el("div","line");
@@ -289,21 +310,63 @@ function render(lesson,levelData){
     });
     body.appendChild(say);
   }
+
+  /* 9 exercises */
   if(lesson.exercises&&lesson.exercises.length){
-    body.appendChild(el("h2","lsn-h2",t("Practise","تمرين")));
+    head("Practise","تمرين");
     lesson.exercises.forEach(function(x,i){ body.appendChild(exercise(x,i)); });
   }
+
+  /* 10 practice */
+  if(lesson.practice&&lesson.practice.length){
+    head("Practice","تطبيق");
+    lesson.practice.forEach(function(p){
+      var box=el("div","ex");
+      var pr=(p&&(p.task||p.prompt))||p;
+      var line=biLine(pr,"ar","en");
+      line.className="prompt bi-block";
+      box.appendChild(line);
+      var ans=p&&(p.answer||p.model||p.modelAnswer);
+      if(ans){ var ab=biLine(ans,"ar","en"); ab.className="model bi-block"; box.appendChild(ab); }
+      body.appendChild(box);
+    });
+  }
+
+  /* 11 common mistakes */
+  if(lesson.mistakes&&lesson.mistakes.length){
+    head("Common mistakes","أخطاء شائعة");
+    lesson.mistakes.forEach(function(m){
+      var box=el("div","mistake");
+      var wrong=(m&&(m.wrong||m.wrongForm))||"";
+      var right=(m&&(m.right||m.rightForm))||"";
+      if(wrong)box.appendChild(el("div","m-wrong","✕ "+wrong));
+      if(right)box.appendChild(el("div","m-right","✓ "+right));
+      var why=m&&(m.why||m.reason||m.note);
+      if(why){ var wb=biLine(why,"ar","en"); wb.className="m-why bi-block"; box.appendChild(wb); }
+      body.appendChild(box);
+    });
+  }
+
+  /* 12 review */
   var rw=(lesson.review&&lesson.review.words)||[];
   if(rw.length){
-    body.appendChild(el("h2","lsn-h2",t("Review","مراجعة")));
-    var rgrid=el("div","wgrid");
-    rw.forEach(function(w){
-      var c=el("div","wcard");
-      c.appendChild(el("div","w-ar",w.ar));
-      if(w.en)c.appendChild(el("div","w-en",w.en));
-      rgrid.appendChild(c);
-    });
-    body.appendChild(rgrid);
+    head("Review","مراجعة");
+    body.appendChild(wordsGrid(rw,false));
+  }
+
+  /* 13 the ayah */
+  if(lesson.quran&&lesson.quran.ar){
+    head("From the Quran","من القرآن");
+    var q=lesson.quran;
+    var box2=el("div","ayah");
+    var line2=el("div","txt");
+    var o1=el("span","orn","\uFD3F"), o2=el("span","orn","\uFD3E");
+    line2.appendChild(o1); line2.appendChild(document.createTextNode(" "+q.ar+" ")); line2.appendChild(o2);
+    box2.appendChild(line2);
+    var cap=(q.surah||"")+(q.ref?" \u00b7 "+q.ref:"");
+    if(cap)box2.appendChild(el("div","cap",cap));
+    if(q.en)box2.appendChild(el("div","bi-en",q.en));
+    body.appendChild(box2);
   }
 }
 
