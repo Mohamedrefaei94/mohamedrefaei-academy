@@ -1871,7 +1871,16 @@
       window.AG_LOAD_SECTION(id, secId, function (err, data) {
         if (err || !data) {
           clear(body);
-          body.appendChild(h("div", "ag-empty", "Could not load this section. Check the connection and try again."));
+          body.appendChild(h("div", "ag-empty", "This section could not be loaded. Check the connection and try again."));
+          /* the section files may not be uploaded yet: the general bank still works */
+          var flat = (window.AG_QUESTIONS || {}).beginner || [];
+          if (flat.length) {
+            var acts = h("div", "ag-actions");
+            var alt = h("button", "ag-btn", "Play ten questions from the general bank");
+            alt.onclick = function () { flatRound("beginner"); };
+            acts.appendChild(alt);
+            body.appendChild(acts);
+          }
           backRow("Sections", function () { sectionsScreen(id); });
           return;
         }
@@ -2021,7 +2030,20 @@
         clear(body);
         body.appendChild(loading());
         window.AG_LOAD_SECTION ? window.AG_LOAD_SECTION(sci, sec, function (err, data) {
-          if (err || !data) { sectionsScreen(sci); return; }
+          if (err || !data) {
+            clear(body);
+            body.appendChild(h("div", "ag-empty", "This section could not be loaded. Check the connection and try again."));
+            var flat = (window.AG_QUESTIONS || {}).beginner || [];
+            if (flat.length) {
+              var acts = h("div", "ag-actions");
+              var alt = h("button", "ag-btn", "Play ten questions from the general bank");
+              alt.onclick = function () { flatRound("beginner"); };
+              acts.appendChild(alt);
+              body.appendChild(acts);
+            }
+            backRow("Sections", function () { sectionsScreen(sci); });
+            return;
+          }
           if (lv) round(sci, sec, lv, data); else levelsScreen(sci, sec, data);
         }) : sectionsScreen(sci);
       } else sectionsScreen(sci);
