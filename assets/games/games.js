@@ -125,6 +125,25 @@
     return v;
   }
 
+  /* ---------- pictures (drawn by /assets/games/art.js) ---------- */
+  function artHTML(word) {
+    var A = window.AG_ART;
+    if (!A || !word) return "";
+    try { return A.forWord(typeof word === "string" ? word : word.ar); } catch (e) { return ""; }
+  }
+  function artBlock(word, cls) {
+    var html = artHTML(word);
+    if (!html) return null;
+    var d = h("div", cls || "ag-art");
+    d.innerHTML = html;
+    return d;
+  }
+  function addArt(host, word, cls) {
+    var d = artBlock(word, cls);
+    if (d && host) host.appendChild(d);
+    return d;
+  }
+
   /* ---------- icons ---------- */
   var I = {
     letters: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 18V9m4 9V6m4 12v-7m4 7V7m4 11v-5"/></svg>',
@@ -484,6 +503,7 @@
         var letters = marks(w.ar).split("");
         var built = [];
         body.appendChild(h("div", "ag-prompt ag-center", "Build the word that means: " + w.en));
+        addArt(body, w, "ag-art");
         var shown = h("div", "ag-built", "");
         body.appendChild(shown);
         var tiles = h("div", "ag-tiles");
@@ -533,6 +553,7 @@
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
         var w = orderedPick(bank("words", D.words), 1, "word")[0];
         body.appendChild(h("div", "ag-prompt ag-center", "What does this word mean?"));
+        addArt(body, w, "ag-art");
         body.appendChild(arBlock(w.ar, "", "big"));
         var opts = h("div", "ag-opts");
         var others = ordered(bank("words", D.words).filter(function (x) { return x.en !== w.en; }), "distr").slice(0, 3);
@@ -623,6 +644,7 @@
         var answer = letters[pos];
         body.appendChild(h("div", "ag-prompt ag-center", "Which letter is missing?"));
         body.appendChild(h("div", "ag-hint ag-center", w.en));
+        addArt(body, w, "ag-art small");
         var row = h("div", "ag-tiles");
         letters.forEach(function (ch, k) {
           if (k === pos) {
@@ -1028,6 +1050,7 @@
           var w = pool[i];
           body.appendChild(h("div", "ag-prompt ag-center", def.question(w)));
           var wrap = h("div", "ag-ayah-wrap");
+          addArt(body, w, "ag-art small");
           wrap.appendChild(h("div", "ag-ayah", esc(def.show ? def.show(w) : w.ar)));
           wrap.appendChild(h("div", "ag-src", w.en));
           body.appendChild(wrap);
@@ -1184,6 +1207,7 @@
         var built = [];
         body.appendChild(h("div", "ag-prompt ag-center", "Listen, then build the word"));
         body.appendChild(h("div", "ag-hint ag-center", w.en));
+        addArt(body, w, "ag-art small");
         var acts = h("div", "ag-actions");
         var lb = listenButton(wordAudio(w), "Listen again");
         if (lb) acts.appendChild(lb);
@@ -1599,6 +1623,286 @@
       step();
     }
   }
+
+  /* ================= PICTURE GAMES ================= */
+  /* the words that have a real picture: an object, a plant, the sky or a place */
+  function picturePool() {
+    var out = [], seen = {};
+    (D.stages || []).concat(D.words || []).forEach(function (w) {
+      var k = window.AG_ART ? window.AG_ART.keyFor(w.ar) : "ornament";
+      if (k === "ornament") return;
+      var b = marks(w.ar);
+      if (seen[k] || seen[b]) return;
+      seen[k] = 1; seen[b] = 1;
+      out.push({ ar: w.ar, en: w.en, key: k, n: w.n, bare: b });
+    });
+    return out;
+  }
+  function bareWord(s) { return marks(String(s || "")); }
+  function picButton(word, onPick, small) {
+    var b = h("button", "ag-opt ag-picopt");
+    b.type = "button";
+    var art = h("div", "ag-art" + (small ? " small" : ""));
+    art.innerHTML = window.AG_ART ? window.AG_ART.svg[word.key]() : "";
+    b.appendChild(art);
+    b.appendChild(h("span", "ag-opt-en", esc(word.en)));
+    b.onclick = function () { onPick(b); };
+    return b;
+  }
+  function firstMark(ar) {
+    for (var i = 1; i < ar.length; i++) {
+      var c = ar.charAt(i);
+      if ("\u064E\u0650\u064F".indexOf(c) >= 0) return c;
+      if (!/[\u064B-\u0652\u0670]/.test(c)) break;
+    }
+    return "";
+  }
+  function chunksOf(ar) {
+    if (window.AG_READ && window.AG_READ.splitWord) return window.AG_READ.splitWord(ar);
+    return [ar];
+  }
+
+  /* hear the word, pick its picture */
+  game({
+    id: "listen-picture", group: "words", title: "Hear and Pick the Picture", icon: I.word,
+    sub: "Listen to the word, then tap its picture.",
+    start: function (stage, api) {
+      var pool = ordered(picturePool(), "picpool");
+      var rounds = Math.min(roundsFor(6), pool.length), i = 0, right = 0;
+      var bar = progressBar(rounds);
+      stage.appendChild(bar.el);
+      var body = h("div");
+      stage.appendChild(body);
+      var fb = fbBox();
+      stage.appendChild(fb);
+      function step() {
+        clear(body); fb.className = "ag-fb";
+        if (i >= rounds) { api.win("Well done: " + right + " of " + rounds, "You know these words by ear.", right === rounds ? 3 : 2); return; }
+        bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
+        var w = pool[i];
+        var others = pool.filter(function (x) { return x.bare !== w.bare && x.key !== w.key; });
+        var opts = ordered([w].concat(ordered(others, "picdistr").slice(0, 2)), "picopts");
+        body.appendChild(h("div", "ag-prompt ag-center", "Which picture is this word?"));
+        if (w.n) {
+          var acts = h("div", "ag-actions");
+          var lb = listenButton(wordAudio(w), "Listen");
+          if (lb) acts.appendChild(lb);
+          body.appendChild(acts);
+          setTimeout(function () { playFile(wordAudio(w)); }, 260);
+        }
+        var grid = h("div", "ag-opts ag-picgrid");
+        opts.forEach(function (o) {
+          grid.appendChild(picButton(o, function (btn) {
+            if (o.bare === w.bare) {
+              btn.classList.add("correct"); right++; praise(wordAudio(w)); i++;
+              setFb(fb, true, "Correct: " + w.ar + " \u2014 " + w.en + ".");
+              setTimeout(step, 700);
+            } else {
+              btn.classList.add("wrong"); cue("no");
+              setFb(fb, false, "Try again. Listen for the whole word, then look at the pictures.");
+            }
+          }, true));
+        });
+        body.appendChild(grid);
+      }
+      step();
+    }
+  });
+
+  /* match the word with its picture */
+  game({
+    id: "word-picture-memory", group: "words", title: "Word and Picture Memory", icon: I.word,
+    sub: "Turn two cards: match each word with its picture.",
+    start: function (stage, api) {
+      var pool = ordered(picturePool(), "mem").slice(0, roundsFor(4));
+      var cards = [];
+      pool.forEach(function (w, k) {
+        cards.push({ id: k, kind: "word", w: w });
+        cards.push({ id: k, kind: "pic", w: w });
+      });
+      cards = ordered(cards, "memcards");
+      var first = null, lock = false, matched = 0, tries = 0;
+      var grid = h("div", "ag-pairs");
+      var fb = fbBox();
+      api.meta("Find " + pool.length + " pairs");
+      stage.appendChild(h("div", "ag-prompt ag-center", "Match every word with its picture"));
+      stage.appendChild(grid);
+      stage.appendChild(fb);
+
+      function face(b, c) {
+        clear(b);
+        if (c.kind === "word") b.appendChild(h("div", "ag-ar", esc(c.w.ar)));
+        else { var a = h("div", "ag-art small"); a.innerHTML = window.AG_ART.svg[c.w.key](); b.appendChild(a); }
+        b.classList.add("up");
+      }
+      function hide(b) { clear(b); b.classList.remove("up"); }
+
+      cards.forEach(function (c) {
+        var b = h("button", "ag-pair ag-pcard");
+        b.type = "button";
+        b.onclick = function () {
+          if (lock || b.classList.contains("done") || b.classList.contains("up")) return;
+          face(b, c);
+          if (!first) { first = { c: c, b: b }; return; }
+          if (first.b === b) return;
+          tries++;
+          if (first.c.id === c.id && first.c.kind !== c.kind) {
+            b.classList.add("done"); first.b.classList.add("done"); matched++;
+            praise(null);
+            setFb(fb, true, "A pair: " + c.w.ar + " \u2014 " + c.w.en + ".");
+            first = null;
+            if (matched === pool.length) {
+              api.win("Well done: " + tries + " tries", "You matched every word with its picture.", tries <= pool.length + 2 ? 3 : 2);
+            }
+          } else {
+            cue("no");
+            setFb(fb, false, "Not a pair. Try again.");
+            lock = true;
+            var a = first.b;
+            first = null;
+            setTimeout(function () { hide(a); hide(b); lock = false; }, 650);
+          }
+        };
+        grid.appendChild(b);
+      });
+    }
+  });
+
+  /* build the word from its parts */
+  game({
+    id: "chunk-train", group: "words", title: "Chunk Train", icon: I.word,
+    sub: "Tap the parts of the word in the right order.",
+    start: function (stage, api) {
+      var pool = picturePool().filter(function (w) { return chunksOf(w.ar).length > 1; });
+      pool = ordered(pool, "chunkpool");
+      var rounds = Math.min(roundsFor(5), pool.length), i = 0, right = 0;
+      var bar = progressBar(rounds);
+      stage.appendChild(bar.el);
+      var body = h("div");
+      stage.appendChild(body);
+      var fb = fbBox();
+      stage.appendChild(fb);
+      function step() {
+        clear(body); fb.className = "ag-fb";
+        if (i >= rounds) { api.win("Well done: " + right + " of " + rounds, "You can read a word in parts.", right === rounds ? 3 : 2); return; }
+        bar.set(i); api.meta("Word " + (i + 1) + " of " + rounds);
+        var w = pool[i];
+        var chunks = chunksOf(w.ar);
+        var built = [];
+        body.appendChild(h("div", "ag-prompt ag-center", "Build the word that means: " + w.en));
+        var art = h("div", "ag-art");
+        art.innerHTML = window.AG_ART.svg[w.key]();
+        body.appendChild(art);
+        var shown = h("div", "ag-built", "");
+        body.appendChild(shown);
+        var tiles = h("div", "ag-tiles");
+        ordered(chunks.map(function (c, k) { return { c: c, k: k }; }), "chunktiles").forEach(function (o) {
+          var b = h("button", "ag-tile", esc(o.c));
+          b.type = "button";
+          b.onclick = function () {
+            if (o.k === built.length) {
+              built.push(o.c); b.classList.add("used"); b.disabled = true;
+              shown.textContent = built.join("");
+              if (built.length === chunks.length) {
+                right++; praise(wordAudio(w)); i++;
+                setFb(fb, true, "Correct: " + w.ar + " \u2014 " + w.en + ".");
+                setTimeout(step, 800);
+              }
+            } else { cue("no"); setFb(fb, false, "Not this part yet. Which part comes first?"); }
+          };
+          tiles.appendChild(b);
+        });
+        body.appendChild(tiles);
+      }
+      step();
+    }
+  });
+
+  /* which short vowel is on the first letter */
+  game({
+    id: "which-haraka", group: "words", title: "Which Haraka?", icon: I.word,
+    sub: "Look at the word: which short vowel is on its first letter?",
+    start: function (stage, api) {
+      var pool = ordered(picturePool().filter(function (w) { return firstMark(w.ar); }), "haraka");
+      var rounds = Math.min(roundsFor(6), pool.length), i = 0, right = 0;
+      var bar = progressBar(rounds);
+      stage.appendChild(bar.el);
+      var body = h("div");
+      stage.appendChild(body);
+      var fb = fbBox();
+      stage.appendChild(fb);
+      var NAMES = { "\u064E": "Fatha", "\u0650": "Kasra", "\u064F": "Damma" };
+      function step() {
+        clear(body); fb.className = "ag-fb";
+        if (i >= rounds) { api.win("Well done: " + right + " of " + rounds, "You can see the short vowels.", right === rounds ? 3 : 2); return; }
+        bar.set(i); api.meta("Word " + (i + 1) + " of " + rounds);
+        var w = pool[i], m = firstMark(w.ar);
+        body.appendChild(h("div", "ag-prompt ag-center", "Which short vowel is on the first letter?"));
+        var art = h("div", "ag-art small");
+        art.innerHTML = window.AG_ART.svg[w.key]();
+        body.appendChild(art);
+        body.appendChild(arBlock(w.ar, w.en, "big"));
+        var opts = h("div", "ag-opts");
+        ordered([m, m === "\u064E" ? "\u0650" : "\u064E", m === "\u064F" ? "\u0650" : "\u064F"], "harakaopts").forEach(function (mark) {
+          opts.appendChild(optionBtn(NAMES[mark], null, function (btn) {
+            if (mark === m) {
+              btn.classList.add("correct"); right++; praise(wordAudio(w)); i++;
+              setFb(fb, true, "Correct: the first letter carries a " + NAMES[m] + ".");
+              setTimeout(step, 750);
+            } else {
+              btn.classList.add("wrong"); cue("no");
+              setFb(fb, false, "Try again. Look at the mark on the first letter: above, below, or a small curl?");
+            }
+          }));
+        });
+        body.appendChild(opts);
+      }
+      step();
+    }
+  });
+
+  /* which picture starts with this letter */
+  game({
+    id: "first-letter", group: "words", title: "First Letter Hunt", icon: I.word,
+    sub: "Which picture starts with this letter?",
+    start: function (stage, api) {
+      var pool = picturePool();
+      var rounds = Math.min(roundsFor(6), pool.length), i = 0, right = 0;
+      var bar = progressBar(rounds);
+      stage.appendChild(bar.el);
+      var body = h("div");
+      stage.appendChild(body);
+      var fb = fbBox();
+      stage.appendChild(fb);
+      var shuffled = ordered(pool, "firstletter");
+      function step() {
+        clear(body); fb.className = "ag-fb";
+        if (i >= rounds) { api.win("Well done: " + right + " of " + rounds, "You hear the first letter of a word.", right === rounds ? 3 : 2); return; }
+        bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
+        var w = shuffled[i % shuffled.length];
+        var letter = bareWord(w.ar).charAt(0);
+        var others = pool.filter(function (x) { return bareWord(x.ar).charAt(0) !== letter && x.bare !== w.bare && x.key !== w.key; });
+        var picks = ordered([w].concat(ordered(others, "fldistr").slice(0, 3)), "flopts");
+        body.appendChild(h("div", "ag-prompt ag-center", "Which picture starts with this letter?"));
+        body.appendChild(h("div", "ag-ar big", esc(letter)));
+        var grid = h("div", "ag-opts ag-picgrid");
+        picks.forEach(function (o) {
+          grid.appendChild(picButton(o, function (btn) {
+            if (o.bare === w.bare) {
+              btn.classList.add("correct"); right++; praise(wordAudio(w)); i++;
+              setFb(fb, true, "Correct: " + w.ar + " \u2014 " + w.en + ".");
+              setTimeout(step, 750);
+            } else {
+              btn.classList.add("wrong"); cue("no");
+              setFb(fb, false, "Try again. Say the first sound of each picture's name.");
+            }
+          }, true));
+        });
+        body.appendChild(grid);
+      }
+      step();
+    }
+  });
 
   /* ---------- ordering and export ---------- */
   var ORDER = ["sound-match", "missing-letter", "find-letter", "letter-shapes", "word-builder", "meaning-match", "quran-memory", "letter-hunt", "verse-order", "complete-ayah", "name-surah", "surah-order", "hajji-game", "letter-maze"];

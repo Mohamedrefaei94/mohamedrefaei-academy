@@ -1,0 +1,36 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">run</pre>
+<iframe id="f" src="/games/" style="width:420px;height:900px"></iframe>
+<script>
+setTimeout(async function(){
+  var out=document.getElementById("out"), L=[];
+  var d=document.getElementById("f").contentDocument,w=document.getElementById("f").contentWindow;
+  var AG=w.AcademyGames, ost=w.setTimeout;
+  w.setTimeout=function(fn,ms){return ost(fn,0);};
+  w.addEventListener("error",function(e){ L.push("ERROR:"+e.message); });
+  var tick=function(){return new Promise(function(r){ost(r,1);});};
+  var root=d.getElementById("ag-root");
+  L.push("games:"+AG.games.length);
+  var mine=AG.games.filter(function(g){return /listen-picture|word-picture-memory|chunk-train|which-haraka|first-letter/.test(g.id);});
+  L.push("new games:"+mine.length+" | "+mine.map(function(g){return g.id;}).join(","));
+  var ok=0, bad=[];
+  for(var i=0;i<mine.length;i++){
+    var g=mine[i];
+    try{
+      AG.play(g.id, root, {scroll:false});
+      await tick();
+      var pics=d.querySelectorAll(".ag-picopt, .ag-pcard").length;
+      for(var s=0;s<400;s++){
+        if(d.querySelector(".ag-result"))break;
+        var btns=[].slice.call(d.querySelectorAll(".ag-stage button")).filter(function(b){return !/^(\u2190 Games|Listen|Play|Hear)/.test(b.textContent.trim());});
+        if(!btns.length)break;
+        btns[Math.floor(Math.random()*btns.length)].click();
+        await tick(); await tick();
+      }
+      if(d.querySelector(".ag-result")) ok++; else bad.push(g.id+"(cards:"+pics+")");
+    }catch(e){ bad.push(g.id+":"+e.message); }
+  }
+  L.push("finished:"+ok+"/"+mine.length);
+  L.push("bad:"+(bad.length?bad.join(" "):"none"));
+  out.textContent=L.join("\n");
+},2500);
+</script></body></html>

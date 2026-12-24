@@ -1,0 +1,42 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">run</pre>
+<iframe id="f" src="/games/" style="width:420px;height:900px"></iframe>
+<script>
+setTimeout(async function(){
+  var out=document.getElementById("out"), L=[];
+  var d=document.getElementById("f").contentDocument,w=document.getElementById("f").contentWindow;
+  var AG=w.AcademyGames, ost=w.setTimeout;
+  w.setTimeout=function(fn,ms){return ost(fn,0);};
+  w.addEventListener("error",function(e){ L.push("ERROR:"+e.message); });
+  var tick=function(){return new Promise(function(r){ost(r,1);});};
+  var root=d.getElementById("ag-root");
+  function sig(){ var m=d.querySelector(".ag-meta"); var p=d.querySelector(".ag-prompt"); return (m?m.textContent:"")+"|"+(p?p.textContent:""); }
+  async function playSmart(id){
+    AG.play(id, root, {scroll:false});
+    await tick();
+    for(var s=0;s<400;s++){
+      if(d.querySelector(".ag-result")) return true;
+      var before=sig();
+      var btns=[].slice.call(d.querySelectorAll(".ag-stage button")).filter(function(b){return !/^(\u2190 Games|Listen|Play|Hear)/.test(b.textContent.trim());});
+      if(!btns.length) break;
+      var advanced=false;
+      for(var k=0;k<btns.length;k++){
+        btns[k].click(); await tick();
+        if(sig()!==before){ advanced=true; break; }
+      }
+      if(!advanced) break;
+      await tick();
+    }
+    return !!d.querySelector(".ag-result");
+  }
+  var ids=["listen-picture-beginner","listen-picture-intermediate","listen-picture-advanced",
+           "word-picture-memory-beginner","word-picture-memory-intermediate","word-picture-memory-advanced",
+           "chunk-train-beginner","chunk-train-intermediate","chunk-train-advanced",
+           "which-haraka-beginner","which-haraka-intermediate","which-haraka-advanced",
+           "first-letter-beginner","first-letter-intermediate","first-letter-advanced"];
+  var ok=0, bad=[];
+  for(var i=0;i<ids.length;i++){ var r=await playSmart(ids[i]); if(r) ok++; else bad.push(ids[i]); }
+  L.push("picture games finished:"+ok+"/"+ids.length);
+  L.push("bad:"+(bad.length?bad.join(" "):"none"));
+  out.textContent=L.join("\n");
+},2500);
+</script></body></html>

@@ -64,6 +64,11 @@
     { base: "complete-ayah", group: "quran",   title: "Complete the Ayah", sub: "One word is missing from the ayah. Choose it.",   packs: null,          key: null , read: "reading" },
     { base: "name-surah",    group: "quran",   title: "Name the Surah",    sub: "Read the ayah and choose the surah it comes from.", packs: FAMOUS_PACKS, key: "famous" , read: "reading" },
     { base: "surah-order",   group: "quran",   title: "Surah Order",       sub: "Put four surahs in the order of the mushaf.",     packs: null,          key: null , read: "reading" },
+    { base: "listen-picture", group: "words", title: "Hear and Pick the Picture", sub: "Listen to the word, then tap the picture that shows it.", packs: null, key: null, read: "letters" },
+    { base: "word-picture-memory", group: "words", title: "Word and Picture Memory", sub: "Turn two cards and match each word with its picture.", packs: null, key: null, read: "letters" },
+    { base: "chunk-train", group: "words", title: "Chunk Train", sub: "Tap the parts of the word in the right order, part by part.", packs: null, key: null, read: "madd" },
+    { base: "which-haraka", group: "words", title: "Which Haraka?", sub: "Read the word and say which short vowel is on its first letter.", packs: null, key: null, read: "fatha" },
+    { base: "first-letter", group: "words", title: "First Letter Hunt", sub: "Find the picture whose name starts with the letter shown.", packs: null, key: null, read: "letters" },
     { base: "hajji-game",    group: "fun",     title: "Hajji Game",        sub: "X and O: two players on one screen, or the computer.", packs: null,      key: null , read: "letters" },
   ];
 

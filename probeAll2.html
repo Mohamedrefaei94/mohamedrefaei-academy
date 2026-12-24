@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">run</pre>
+<iframe id="f" src="/games/" style="width:420px;height:900px"></iframe>
+<script>
+setTimeout(async function(){
+  var out=document.getElementById("out"), L=[];
+  var d=document.getElementById("f").contentDocument,w=document.getElementById("f").contentWindow;
+  var AG=w.AcademyGames, ost=w.setTimeout;
+  w.setTimeout=function(fn,ms){return ost(fn,0);};
+  w.addEventListener("error",function(e){ L.push("ERROR:"+e.message); });
+  var tick=function(){return new Promise(function(r){ost(r,1);});};
+  var root=d.getElementById("ag-root");
+  var ok=0, skipped=[], errs=[], art=0;
+  for(var i=0;i<AG.games.length;i++){
+    var g=AG.games[i];
+    try{
+      AG.play(g.id, root, {scroll:false});
+      await tick();
+      if(d.querySelector(".ag-art")) art++;
+      for(var s=0;s<700;s++){
+        if(d.querySelector(".ag-result"))break;
+        var btns=[].slice.call(d.querySelectorAll(".ag-stage button")).filter(function(b){return !/^(\u2190 Games|Listen|Play|Hear)/.test(b.textContent.trim());});
+        if(!btns.length)break;
+        btns[Math.floor(Math.random()*btns.length)].click();
+        await tick(); await tick();
+      }
+      if(d.querySelector(".ag-result")) ok++; else skipped.push(g.id);
+    }catch(e){ errs.push(g.id+":"+e.message); }
+  }
+  L.push("games:"+AG.games.length+" | played-to-result:"+ok);
+  L.push("screens-with-a-picture:"+art);
+  L.push("not-finished:"+skipped.length+" ["+skipped.join(" ")+"]");
+  L.push("errors:"+errs.length+(errs.length?" ["+errs.slice(0,4).join(" ; ")+"]":""));
+  out.textContent=L.join("\n");
+},2500);
+</script></body></html>

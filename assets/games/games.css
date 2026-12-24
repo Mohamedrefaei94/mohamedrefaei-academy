@@ -178,3 +178,9 @@
 .ag-chip.on{background:#092b24;border-color:#092b24;color:#fff}
 .ag-count{color:#5b6b63;font-size:14px;font-weight:bold;margin:6px 0 0}
 .ag-empty{grid-column:1/-1;text-align:center;color:#5b6b63;padding:26px 10px;font-size:15px}
+
+/* pictures inside the games */
+.ag-art{display:flex;justify-content:center;margin:6px 0 2px}
+.ag-art svg{width:118px;height:118px;border-radius:16px;box-shadow:0 6px 16px #00000012}
+.ag-art.small svg{width:84px;height:84px}
+@media(min-width:700px){.ag-art svg{width:132px;height:132px}.ag-art.small svg{width:92px;height:92px}}
