@@ -2142,20 +2142,63 @@ function startRec(withCam){
       window.__recFrames=(window.__recFrames||0)+1;
       c.fillStyle="#faf8f1";c.fillRect(0,0,1280,720);
       var rd=document.getElementById("bookReader");
-      var inBook=!!(rd&&rd.classList.contains("on")&&bookState&&bookState.imgs);
+      var scr=document.getElementById("brScroll");
+      var inBook=!!(rd&&rd.classList.contains("on")&&scr&&bookState);
+      var drewBook=false;
       if(inBook){
-        var im=bookState.imgs[bookState.cur];
-        if(im&&im.complete&&im.naturalWidth){
-          var k=Math.min(1280/im.naturalWidth,720/im.naturalHeight);
-          var iw=im.naturalWidth*k,ih=im.naturalHeight*k,ix=(1280-iw)/2,iy=(720-ih)/2;
-          c.fillStyle="#ffffff";c.fillRect(ix,iy,iw,ih);
-          c.drawImage(im,ix,iy,iw,ih);
-          var strokes=bookState.ink[bookState.cur]||[];
-          c.save();c.strokeStyle="#c0392b";c.lineWidth=Math.max(2,iw/380);c.lineCap="round";c.lineJoin="round";
-          strokes.forEach(function(st){if(!st.length)return;c.beginPath();st.forEach(function(pt,i){var x=ix+pt[0]*iw,y=iy+pt[1]*ih;i?c.lineTo(x,y):c.moveTo(x,y);});c.stroke();});
-          c.restore();
+        try{
+          var srect=scr.getBoundingClientRect();
+          var vTop=Math.max(srect.top,0), vBot=Math.min(srect.bottom,window.innerHeight);
+          var pagesEl=rd.querySelectorAll(".br-page"), best=null, bestOv=0;
+          for(var pi=0;pi<pagesEl.length;pi++){
+            var pr=pagesEl[pi].getBoundingClientRect();
+            var ov=Math.min(pr.bottom,vBot)-Math.max(pr.top,vTop);
+            if(ov>bestOv){bestOv=ov;best=pagesEl[pi];}
+          }
+          if(best&&bestOv>8){
+            var im=best.querySelector("img");
+            if(im&&im.complete&&im.naturalWidth){
+              var r2=im.getBoundingClientRect();
+              var x0=Math.max(r2.left,srect.left), x1=Math.min(r2.right,srect.right);
+              var y0=Math.max(r2.top,vTop), y1=Math.min(r2.bottom,vBot);
+              if(x1-x0>8&&y1-y0>8){
+                var sx=(x0-r2.left)/r2.width*im.naturalWidth, sy=(y0-r2.top)/r2.height*im.naturalHeight;
+                var sw=(x1-x0)/r2.width*im.naturalWidth, sh=(y1-y0)/r2.height*im.naturalHeight;
+                var sc2=Math.max(1280/(x1-x0),720/(y1-y0));
+                var dw=(x1-x0)*sc2, dh=(y1-y0)*sc2, dx=(1280-dw)/2, dy=(720-dh)/2;
+                c.fillStyle="#faf8f1";c.fillRect(0,0,1280,720);
+                c.drawImage(im,sx,sy,sw,sh,dx,dy,dw,dh);
+                var idx=parseInt(best.getAttribute("data-i"),10)||0;
+                var strokes=(bookState.ink&&bookState.ink[idx])||[];
+                if(strokes.length){
+                  var fullW=r2.width*sc2, fullH=r2.height*sc2;
+                  var ox=dx-(x0-r2.left)*sc2, oy=dy-(y0-r2.top)*sc2;
+                  c.save();c.strokeStyle="#c0392b";c.lineWidth=Math.max(2,fullW/380);c.lineCap="round";c.lineJoin="round";
+                  strokes.forEach(function(st){if(!st.length)return;c.beginPath();st.forEach(function(pt,i2){var X=ox+pt[0]*fullW,Y=oy+pt[1]*fullH;i2?c.lineTo(X,Y):c.moveTo(X,Y);});c.stroke();});
+                  c.restore();
+                }
+                drewBook=true;
+              }
+            }
+          }
+        }catch(e){}
+        if(!drewBook){
+          var im2=bookState.imgs&&bookState.imgs[bookState.cur];
+          if(im2&&im2.complete&&im2.naturalWidth){
+            var k2=Math.min(1280/im2.naturalWidth,720/im2.naturalHeight);
+            var iw2=im2.naturalWidth*k2, ih2=im2.naturalHeight*k2, ix2=(1280-iw2)/2, iy2=(720-ih2)/2;
+            c.fillStyle="#ffffff";c.fillRect(ix2,iy2,iw2,ih2);
+            c.drawImage(im2,ix2,iy2,iw2,ih2);
+            var st2=(bookState.ink&&bookState.ink[bookState.cur])||[];
+            c.save();c.strokeStyle="#c0392b";c.lineWidth=Math.max(2,iw2/380);c.lineCap="round";c.lineJoin="round";
+            st2.forEach(function(st){if(!st.length)return;c.beginPath();st.forEach(function(pt,i2){var X=ix2+pt[0]*iw2,Y=iy2+pt[1]*ih2;i2?c.lineTo(X,Y):c.moveTo(X,Y);});c.stroke();});
+            c.restore();
+            drewBook=true;
+          }
         }
-      }else{
+      }
+      if(!inBook){
+
         var bw=bgC.width||1,bh=bgC.height||1,sc=Math.min(1280/bw,720/bh);
         var dw=bw*sc,dh=bh*sc,dx=(1280-dw)/2,dy=(720-dh)/2;
         try{c.drawImage(bgC,dx,dy,dw,dh);c.drawImage(inkC,dx,dy,dw,dh);}catch(e){}
