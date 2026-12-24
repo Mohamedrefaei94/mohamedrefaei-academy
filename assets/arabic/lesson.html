@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson | Learn Arabic | ELREFAEI ACADEMY</title>
+<link rel="canonical" href="https://mohamedrefaei.com/arabic">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-180-v2.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ELREFAEI">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#092b24">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+.lsn-hero{background:linear-gradient(120deg,#092b24,#185443);color:#fff;padding:32px 6% 28px}
+.lsn-hero a{color:#d6ad58;text-decoration:none;font-weight:bold;font-size:14px}
+.lsn-hero h1{color:#d6ad58;font-size:clamp(24px,4.6vw,36px);margin:10px 0 6px}
+.lsn-hero .ar{font-family:"Traditional Arabic","Amiri",serif;font-size:clamp(26px,5.4vw,40px);color:#fff;direction:rtl;margin:4px 0}
+.lsn-hero p{color:#e3eee8;margin:6px 0 0;font-size:15px;line-height:1.7}
+.lsn-wrap{max-width:880px;margin:0 auto;padding:24px 5% 70px}
+h2.lsn-h2{font-size:19px;margin:28px 0 10px;color:#092b24}
+.note{background:#f4f0e2;border-radius:12px;padding:14px 16px;color:#3d4a44;font-size:15px;line-height:1.75}
+table.words{width:100%;border-collapse:collapse;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;overflow:hidden}
+table.words th{background:#092b24;color:#d6ad58;text-align:left;font-size:13px;padding:10px 14px}
+table.words td{padding:12px 14px;border-top:1px solid #eee6d2;vertical-align:middle;font-size:15px}
+table.words td.ar{font-family:"Traditional Arabic","Amiri",serif;font-size:26px;direction:rtl;text-align:right;color:#092b24;white-space:nowrap}
+table.words td.pr{color:#6b7a72;font-size:14px;white-space:nowrap}
+.alphabet{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:8px;margin-top:10px}
+.alphabet div{background:#fffdf6;border:2px solid #e6dfc9;border-radius:12px;text-align:center;padding:8px 4px}
+.alphabet .h{font-family:"Traditional Arabic","Amiri",serif;font-size:26px;color:#092b24;line-height:1.4}
+.alphabet .nm{font-size:11px;color:#6b7a72}
+.rule{background:#eaf5ef;border-left:5px solid #0b6b52;border-radius:12px;padding:16px 18px;font-size:16px;line-height:1.8;color:#123}
+.rule b{display:block;margin-bottom:6px;color:#0b6b52}
+.say{background:#fffdf6;border:2px solid #d6ad58;border-radius:16px;padding:18px}
+.say .line{padding:12px 0;border-bottom:1px dashed #e6dfc9}
+.say .line:last-child{border-bottom:0}
+.say .big{font-family:"Traditional Arabic","Amiri",serif;font-size:clamp(26px,6.4vw,38px);line-height:1.7;color:#092b24;direction:rtl}
+.say .en{font-size:14px;color:#6b7a72;margin-top:2px}
+.audio-row{margin-top:6px}
+.audio-btn{min-height:44px;padding:10px 16px;border:2px solid #092b24;border-radius:10px;background:#092b24;color:#faf8f1;font-weight:bold;font-size:15px;cursor:pointer}
+.soon-audio{display:inline-block;font-size:13px;color:#8a7a4e;background:#f6efd9;border-radius:999px;padding:6px 12px}
+.ex{background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;padding:16px 18px;margin-bottom:12px}
+.ex p.prompt{margin:0 0 10px;font-weight:bold;color:#092b24;font-size:16px}
+.ex p.prompt .ar{font-family:"Traditional Arabic","Amiri",serif;font-size:21px;display:block;direction:rtl;margin-top:4px}
+.ex button.opt{display:block;width:100%;text-align:left;min-height:48px;margin-bottom:8px;padding:12px 14px;border:2px solid #e6dfc9;border-radius:10px;background:#fff;font-size:17px;cursor:pointer}
+.ex button.opt.ok{border-color:#0b6b52;background:#eaf5ef}
+.ex button.opt.no{border-color:#a33;background:#fdeeee}
+.ex .fb{margin-top:8px;font-size:14px;color:#3d4a44}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.match button{min-height:48px;padding:10px;border:2px solid #e6dfc9;border-radius:10px;background:#fff;font-size:17px;cursor:pointer}
+.match .ar{font-family:"Traditional Arabic","Amiri",serif;font-size:23px;direction:rtl}
+.match button.ok{border-color:#0b6b52;background:#eaf5ef}
+.match button.sel{border-color:#d6ad58;background:#fdf6e6}
+.order-line{min-height:56px;border:2px dashed #e6dfc9;border-radius:12px;padding:10px;font-family:"Traditional Arabic","Amiri",serif;font-size:26px;direction:rtl;color:#092b24;margin-bottom:10px}
+.order .w{min-height:44px;margin:4px;padding:8px 14px;border:2px solid #e6dfc9;border-radius:10px;background:#fff;font-family:"Traditional Arabic","Amiri",serif;font-size:22px;cursor:pointer}
+.order .w.used{opacity:.35}
+</style>
+<script defer src="/assets/pages.js"></script>
+</head>
+<body>
+<header>
+  <a class="logo" href="/#home" aria-label="ELREFAEI ACADEMY - home">
+    <img class="logo-mark" src="/assets/logo-mark.webp" alt="" width="512" height="512">
+    <span class="logo-text"><span class="lg-academy">ELREFAEI ACADEMY</span><span class="lg-name">Imam Mohamed Refaei</span></span>
+  </a>
+  <nav>
+    <a href="/#academy" data-en="Academy" data-ar="الأكاديمية">Academy</a>
+    <a href="/board" data-en="Board" data-ar="السبورة">Board</a>
+    <a href="/read" data-en="Learn to Read" data-ar="تعلّم القراءة">Learn to Read</a>
+    <a href="/games" data-en="Games" data-ar="الألعاب">Games</a>
+    <a href="/questions" data-en="Questions" data-ar="الأسئلة الإسلامية">Questions</a>
+    <a href="/#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+    <button class="lang-btn" id="langBtn" onclick="toggleLang()">العربية</button>
+  </nav>
+</header>
+<div class="lsn-hero">
+  <a href="/arabic" data-en="← All levels" data-ar="→ كل المستويات">← All levels</a>
+  <h1 id="lsnTitle"></h1>
+  <div class="ar" id="lsnTitleAr"></div>
+  <p id="lsnGoal"></p>
+</div>
+<main class="lsn-wrap" id="lsnBody"></main>
+<script>
+function lang(){return document.documentElement.lang==="ar"?"ar":"en";}
+function t(en,ar){return lang()==="ar"?ar:en;}
+function pick(o){if(!o)return "";return (typeof o==="string")?o:(o[lang()]||o.en||o.ar||"");}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+var AUDIO="/assets/arabic/audio/";
+var exists={};
+function hasAudio(file){
+  if(!file)return Promise.resolve(false);
+  if(exists[file]!=null)return Promise.resolve(exists[file]);
+  return fetch(AUDIO+file,{method:"HEAD",cache:"no-store"}).then(function(r){exists[file]=r.ok;return r.ok;}).catch(function(){exists[file]=false;return false;});
+}
+/* a recording is played only when the file is really there; otherwise the line says it is coming */
+function audioSlot(file,label){
+  var s=el("span","audio-row");
+  if(!file){s.appendChild(el("span","soon-audio",t("Recording coming soon","التسجيل الصوتي قريبًا")));return s;}
+  hasAudio(file).then(function(ok){
+    s.innerHTML="";
+    if(!ok){s.appendChild(el("span","soon-audio",t("Recording coming soon","التسجيل الصوتي قريبًا")));return;}
+    var b=el("button","audio-btn","▶ "+t("Listen","اسمع"));
+    b.type="button";
+    b.onclick=function(){try{var a=new Audio(AUDIO+file);a.play();}catch(e){}};
+    s.appendChild(b);
+  });
+  return s;
+}
+var q={}; (location.search||"").replace(/^\?/,"").split("&").forEach(function(p){var kv=p.split("=");if(kv[0])q[decodeURIComponent(kv[0])]=decodeURIComponent(kv[1]||"");});
+var seg=location.pathname.replace(/\/+$/,"").split("/");
+var last=seg[seg.length-1]||"";
+if(last==="lesson"||last==="index.html"||last==="lesson.html")last="";
+var id=(q.id||last||"").toLowerCase();
+var body=document.getElementById("lsnBody");
+
+function fail(msg){body.innerHTML="";var d=el("div","ar-empty",msg);body.appendChild(d);}
+
+function render(lesson,levelData){
+  document.title=pick(lesson.title)+" | "+t("Learn Arabic","تعلّم العربية")+" | ELREFAEI ACADEMY";
+  document.getElementById("lsnTitle").textContent=(lang()==="ar"?"":pick(lesson.title));
+  var arEl=document.getElementById("lsnTitleAr");
+  if(lesson.title&&lesson.title.ar){arEl.textContent=lesson.title.ar;}else{arEl.style.display="none";}
+  document.getElementById("lsnGoal").textContent=pick(lesson.goal)||"";
+  body.innerHTML="";
+  if(lesson.status!=="ready"){
+    var box=el("div","note");
+    box.appendChild(el("b",null,t("This lesson is coming soon. ","الدرس ده قريبًا. ")));
+    box.appendChild(document.createTextNode(pick(lesson.focus)||""));
+    body.appendChild(box); return;
+  }
+  var al=lesson.alphabet;
+  if(al&&al.items&&al.items.length){
+    body.appendChild(el("h2","lsn-h2",t("The letters","الحروف")));
+    if(al.note){var n=el("div","note");n.textContent=pick(al.note);body.appendChild(n);}
+    var grid=el("div","alphabet");
+    al.items.forEach(function(x){
+      var d=el("div"); d.appendChild(el("div","h",x.ar)); d.appendChild(el("div","nm",x.pron||x.name||"")); grid.appendChild(d);
+    });
+    body.appendChild(grid);
+    body.appendChild(audioSlot(al.audio,"alphabet"));
+  }
+  if(lesson.vocab&&lesson.vocab.length){
+    body.appendChild(el("h2","lsn-h2",t("Words","الكلمات")));
+    var tb=el("table","words");
+    var hr=el("tr"); hr.appendChild(el("th",null,t("Arabic","العربي"))); hr.appendChild(el("th",null,t("Pronounced","النطق"))); hr.appendChild(el("th",null,t("English","الإنجليزي"))); hr.appendChild(el("th",null,t("Sound","الصوت")));
+    tb.appendChild(hr);
+    lesson.vocab.forEach(function(w){
+      var tr=el("tr");
+      tr.appendChild(el("td","ar",w.ar));
+      tr.appendChild(el("td","pr",w.pron||""));
+      tr.appendChild(el("td",null,w.en||""));
+      var td=el("td"); td.appendChild(audioSlot(w.audio)); tr.appendChild(td);
+      tb.appendChild(tr);
+    });
+    body.appendChild(tb);
+  }
+  if(lesson.rule&&(lesson.rule.explanation||lesson.rule.title)){
+    body.appendChild(el("h2","lsn-h2",t("The rule","القاعدة")));
+    var r=el("div","rule");
+    if(lesson.rule.title)r.appendChild(el("b",null,pick(lesson.rule.title)));
+    r.appendChild(document.createTextNode(pick(lesson.rule.explanation)||""));
+    body.appendChild(r);
+  }
+  if(lesson.sayOutLoud&&lesson.sayOutLoud.length){
+    body.appendChild(el("h2","lsn-h2",t("Say it out loud","قولها بصوت عالٍ")));
+    var say=el("div","say");
+    lesson.sayOutLoud.forEach(function(s){
+      var line=el("div","line");
+      line.appendChild(el("div","big",s.ar));
+      if(s.en)line.appendChild(el("div","en",s.en));
+      line.appendChild(audioSlot(s.audio));
+      say.appendChild(line);
+    });
+    body.appendChild(say);
+  }
+  if(lesson.exercises&&lesson.exercises.length){
+    body.appendChild(el("h2","lsn-h2",t("Practise","تمرين")));
+    lesson.exercises.forEach(function(x,i){ body.appendChild(exercise(x,i)); });
+  }
+}
+
+function exercise(x,i){
+  var box=el("div","ex");
+  var p=el("p","prompt"); p.appendChild(document.createTextNode((i+1)+". "+pick(x.prompt)));
+  if(x.prompt&&x.prompt.ar&&lang()!=="ar"){var a=el("span","ar",x.prompt.ar);p.appendChild(a);}
+  box.appendChild(p);
+  if(x.type==="choose"){
+    (x.options||[]).forEach(function(o){
+      var b=el("button","opt",o); b.type="button";
+      b.onclick=function(){
+        var ok=(o===x.answer);
+        b.className="opt "+(ok?"ok":"no");
+        if(ok){box.querySelectorAll("button.opt").forEach(function(s){if(s!==b)s.disabled=true;});}
+        var fb=box.querySelector(".fb");
+        if(!fb){fb=el("div","fb");box.appendChild(fb);}
+        fb.textContent=ok?(pick(x.note)||t("Correct.","صح.")):(t("Not quite. ","مش صح. ")+(pick(x.note)||""));
+      };
+      box.appendChild(b);
+    });
+  } else if(x.type==="match"){
+    var wrap=el("div","match");
+    var left=el("div"), right=el("div");
+    var pairs=(x.pairs||[]).slice();
+    pairs.forEach(function(pr){
+      var b=el("button","ar",pr.ar); b.type="button"; b.dataset.k=pr.ar; left.appendChild(b);
+    });
+    pairs.slice().sort(function(){return Math.random()-0.5;}).forEach(function(pr){
+      var b=el("button",null,pr.en); b.type="button"; b.dataset.k=pr.ar; right.appendChild(b);
+    });
+    wrap.appendChild(left); wrap.appendChild(right); box.appendChild(wrap);
+    var sel=null;
+    box.querySelectorAll(".match button").forEach(function(b){
+      b.onclick=function(){
+        if(b.classList.contains("ok"))return;
+        if(b.parentNode===left){
+          box.querySelectorAll(".match .sel").forEach(function(s){s.classList.remove("sel");});
+          b.classList.add("sel"); sel=b; return;
+        }
+        if(!sel)return;
+        if(sel.dataset.k===b.dataset.k){sel.classList.remove("sel");sel.classList.add("ok");b.classList.add("ok");sel=null;}
+        else{b.classList.add("no");setTimeout(function(){b.classList.remove("no");},700);}
+      };
+    });
+  } else if(x.type==="order"){
+    var line=el("div","order-line");
+    var holder=el("div","order");
+    var built=[];
+    (x.words||[]).slice().sort(function(){return Math.random()-0.5;}).forEach(function(w){
+      var b=el("button","w",w); b.type="button";
+      b.onclick=function(){ if(b.classList.contains("used"))return; b.classList.add("used"); built.push(w); line.textContent=built.join(" "); };
+      holder.appendChild(b);
+    });
+    var chk=el("button","audio-btn",t("Check","تحقق")); chk.type="button";
+    chk.onclick=function(){
+      var ok=(built.join(" ")===x.answer);
+      var fb=box.querySelector(".fb");
+      if(!fb){fb=el("div","fb");box.appendChild(fb);}
+      fb.textContent=ok?t("Correct.","صح."):(t("Not yet. The sentence is: ","لسه. الجملة هي: ")+x.answer);
+    };
+    box.appendChild(line); box.appendChild(holder); box.appendChild(chk);
+  }
+  return box;
+}
+
+function start(){
+  if(!id){fail(t("No lesson was chosen.","مفيش درس متحدد."));return;}
+  fetch("/assets/arabic/index.json",{credentials:"same-origin"}).then(function(r){return r.json();}).then(function(ix){
+    var lv=(id.split("-")[0]||"").toLowerCase();
+    var entry=(ix.levels||[]).filter(function(l){return String(l.level).toLowerCase()===lv;})[0];
+    if(!entry)throw new Error("level");
+    return fetch("/assets/arabic/"+entry.file,{credentials:"same-origin"}).then(function(r){return r.json();});
+  }).then(function(d){
+    var lesson=(d.lessons||[]).filter(function(x){return String(x.id).toLowerCase()===id;})[0];
+    if(!lesson){fail(t("This lesson is not here yet.","الدرس ده لسه مش موجود."));return;}
+    render(lesson,d);
+  }).catch(function(){fail(t("Could not load this lesson.","تعذر تحميل الدرس."));});
+}
+window.addEventListener("load",function(){
+  start();
+  new MutationObserver(function(){start();}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+});
+</script>
+<script defer src="/assets/header-hide.js"></script>
+</body>
+</html>
+<footer>
+  <p>&copy; 2026 ELREFAEI ACADEMY. All Rights Reserved.</p>
+  <p>Imam Mohamed Refaei &middot; Islamic Knowledge &amp; Education</p>
+  <p><a href="mailto:contact@mohamedrefaei.com">contact@mohamedrefaei.com</a></p>
+</footer>
+</html>

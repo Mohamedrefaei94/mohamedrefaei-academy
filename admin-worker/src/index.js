@@ -1343,6 +1343,12 @@ export default {
     else if (p === "/articles") resp = listPage();
     else if (p.indexOf("/articles/") === 0) resp = articlePage(decodeURIComponent(p.slice("/articles/".length)));
     else if (p === "/videos") resp = videosPage();
+    else if (p.indexOf("/arabic/lesson") === 0) {
+      /* a clean /arabic/lesson/<id> URL: serve the lesson page itself, never a redirect */
+      const pageRes = await fetch(new URL("/assets/arabic/lesson.html", url).toString(), { headers: { "Accept": "text/html" } });
+      if (!pageRes.ok) return new Response("Not found", { status: 404 });
+      return new Response(pageRes.body, { status: 200, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-cache" } });
+    }
     else if (p === "/library" || p === "/library/") resp = libraryIndexPage();
     else if (p.indexOf("/library/") === 0) resp = libraryPage();
     else return new Response("Not found", { status: 404 });

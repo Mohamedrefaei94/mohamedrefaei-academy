@@ -1,0 +1,213 @@
+{
+  "schema": "arabic-course/1",
+  "version": "1.0",
+  "generated": "2026-12-24",
+  "level": "C2",
+  "levelTitle": {
+    "ar": "المُسْتَوَى السَّادِس: الإِتْقَان",
+    "en": "Level C2: Mastery"
+  },
+  "levelGoal": {
+    "ar": "أَنْ تَقْرَأَ النُّصُوصَ الأَصْلِيَّةَ بِلَا تَبْسِيطٍ، وَأَنْ تَنْقُدَ وَتُحَرِّرَ، وَأَنْ تَعْرِفَ الفُرُوقَ الدَّقِيقَةَ بَيْنَ الكَلِمَاتِ، وَأَنْ تَتَحَدَّثَ وَتَكْتُبَ بِلُغَةٍ عَرَبِيَّةٍ مُتْقَنَةٍ.",
+    "en": "Read original texts without simplification, criticise and edit, know the fine differences between words, and speak and write in accomplished Arabic."
+  },
+  "lessonCount": 15,
+  "readyCount": 0,
+  "lessons": [
+    {
+      "id": "c2-01",
+      "order": 1,
+      "level": "C2",
+      "status": "planned",
+      "title": {
+        "ar": "النَّقْدُ وَالتَّقْيِيم",
+        "en": "Criticism and Evaluation"
+      },
+      "focus": {
+        "en": "نقد نص: ما قوته وما ضعفه، ولماذا، بلغة عادلة."
+      }
+    },
+    {
+      "id": "c2-02",
+      "order": 2,
+      "level": "C2",
+      "status": "planned",
+      "title": {
+        "ar": "التَّحْرِيرُ وَالصِّيَاغَة",
+        "en": "Editing and Rewriting"
+      },
+      "focus": {
+        "en": "إعادة صياغة فقرة ركيكة إلى فصحى محكمة، والمعنى محفوظ."
+      }
+    },
+    {
+      "id": "c2-03",
+      "order": 3,
+      "level": "C2",
+      "status": "planned",
+      "title": {
+        "ar": "الفُرُوقُ الدَّقِيقَةُ بَيْنَ الكَلِمَات (١)",
+        "en": "Fine Differences Between Words I"
+      },
+      "focus": {
+        "en": "علم/معرفة، ظنّ/حسب، رغب/أراد."
+      }
+    },
+    {
+      "id": "c2-04",
+      "order": 4,
+      "level": "C2",
+      "status": "planned",
+      "title": {
+        "ar": "الفُرُوقُ الدَّقِيقَةُ بَيْنَ الكَلِمَات (٢)",
+        "en": "Fine Differences Between Words II"
+      },
+      "focus": {
+        "en": "مدح/أثنى، عاب/انتقد، أصلح/قوّم."
+      }
+    },
+    {
+      "id": "c2-05",
+      "order": 5,
+      "level": "C2",
+      "status": "planned",
+      "title": {
+        "ar": "القَصْرُ وَالتَّوْكِيد",
+        "en": "Restriction and Emphasis"
+      },
+      "focus": {
+        "en": "ما زيد إلا قائم، إنما، والقصر بطرقه."
+      }
+    },
+    {
+      "id": "c2-06",
+      "order": 6,
+      "level": "C2",
+      "status": "planned",
+      "title": {
+        "ar": "الإِيجَازُ وَالإِطْنَاب",
+        "en": "Brevity and Amplification"
+      },
+      "focus": {
+        "en": "متى يُوجز الكاتب ومتى يُطنب، وأثر ذلك في المعنى."
+      }
+    },
+    {
+      "id": "c2-07",
+      "order": 7,
+      "level": "C2",
+      "status": "planned",
+      "title": {
+        "ar": "الخَبَرُ وَالإِنْشَاء",
+        "en": "Statement and Non-Statement"
+      },
+      "focus": {
+        "en": "أغراض الخبر، وأغراض الأمر والنهي والاستفهام."
+      }
+    },
+    {
+      "id": "c2-08",
+      "order": 8,
+      "level": "C2",
+      "status": "planned",
+      "title": {
+        "ar": "نَصٌّ أَصْلِيٌّ: شِعْرٌ قَدِيم",
+        "en": "An Original Text: Classical Poetry"
+      },
+      "focus": {
+        "en": "أبيات من الشعر القديم بلا تبسيط، مع شرح الألفاظ والإعراب."
+      }
+    },
+    {
+      "id": "c2-09",
+      "order": 9,
+      "level": "C2",
+      "status": "planned",
+      "title": {
+        "ar": "نَصٌّ أَصْلِيٌّ: نَثْرٌ تُرَاثِيّ",
+        "en": "An Original Text: Classical Prose"
+      },
+      "focus": {
+        "en": "فقرة نثرية تراثية كما هي، مع تحليل أسلوبها."
+      }
+    },
+    {
+      "id": "c2-10",
+      "order": 10,
+      "level": "C2",
+      "status": "planned",
+      "title": {
+        "ar": "نَصٌّ أَصْلِيٌّ: نَثْرٌ مُعَاصِر",
+        "en": "An Original Text: Modern Prose"
+      },
+      "focus": {
+        "en": "فقرة معاصرة بالفصحى، ومقارنة أسلوبها بالتراثي."
+      }
+    },
+    {
+      "id": "c2-11",
+      "order": 11,
+      "level": "C2",
+      "status": "planned",
+      "title": {
+        "ar": "التَّعْبِيرُ الشَّفَوِيُّ المُتَقَدِّم",
+        "en": "Advanced Speaking"
+      },
+      "focus": {
+        "en": "الحديث دقائق في موضوع واحد بلا عامية ولا تلعثم."
+      }
+    },
+    {
+      "id": "c2-12",
+      "order": 12,
+      "level": "C2",
+      "status": "planned",
+      "title": {
+        "ar": "كِتَابَةٌ: مَقَالٌ بِحُجَج",
+        "en": "Writing an Argumentative Essay"
+      },
+      "focus": {
+        "en": "دعوى، وحجة، وشاهد، وردّ على المخالف."
+      }
+    },
+    {
+      "id": "c2-13",
+      "order": 13,
+      "level": "C2",
+      "status": "planned",
+      "title": {
+        "ar": "الإِعْرَابُ وَالتَّحْلِيلُ النَّحْوِيُّ",
+        "en": "I'rab and Grammatical Analysis"
+      },
+      "focus": {
+        "en": "إعراب نص كامل: المرفوعات والمنصوبات والمجرورات."
+      }
+    },
+    {
+      "id": "c2-14",
+      "order": 14,
+      "level": "C2",
+      "status": "planned",
+      "title": {
+        "ar": "مُرَاجَعَةُ المُسْتَوَى السَّادِس",
+        "en": "Review of Level C2"
+      },
+      "focus": {
+        "en": "تمارين مختلطة على المستوى كله."
+      }
+    },
+    {
+      "id": "c2-15",
+      "order": 15,
+      "level": "C2",
+      "status": "planned",
+      "title": {
+        "ar": "الاِمْتِحَانُ النِّهَائِيّ",
+        "en": "Final Test"
+      },
+      "focus": {
+        "en": "قراءة ونقد وكتابة وحديث، في صفحة واحدة."
+      }
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "schema": "arabic-course/1",
+  "version": "1.0",
+  "generated": "2026-12-24",
+  "level": "A1",
+  "levelTitle": {
+    "ar": "المُسْتَوَى الأَوَّل: المُبْتَدِئ",
+    "en": "Level A1: Beginner"
+  },
+  "levelGoal": {
+    "ar": "أَنْ تَقْرَأَ الحُرُوفَ وَتَنْطِقَهَا، وَأَنْ تُحَيِّيَ وَتُعَرِّفَ بِنَفْسِكَ، وَأَنْ تَقُولَ جُمَلًا اسْمِيَّةً بَسِيطَةً عَنْ نَفْسِكَ وَعَنْ أَشْيَاءَ حَوْلَكَ.",
+    "en": "Read and pronounce the Arabic letters, greet people and introduce yourself, and say simple nominal sentences about yourself and the things around you."
+  },
+  "lessonCount": 20,
+  "readyCount": 1,
+  "lessons": [
+    {
+      "id": "a1-01",
+      "order": 1,
+      "level": "A1",
+      "status": "ready",
+      "title": {
+        "ar": "الحُرُوفُ وَأَصْوَاتُهَا",
+        "en": "The Letters and Their Sounds"
+      },
+      "goal": {
+        "ar": "تَقْرَأُ حُرُوفَ اللُّغَةِ العَرَبِيَّةِ كُلَّهَا، وَتَنْطِقُ عَشْرَ كَلِمَاتٍ جَدِيدَةٍ، وَتَقُولُ ثَلَاثَ جُمَلٍ بِنَفْسِكَ.",
+        "en": "Read all the letters of the Arabic language, pronounce ten new words, and say three sentences on your own."
+      },
+      "vocab": [
+        {
+          "ar": "بَاب",
+          "en": "door",
+          "pron": "bāb",
+          "audio": "a1-01-w01.mp3"
+        },
+        {
+          "ar": "بَيْت",
+          "en": "house",
+          "pron": "bayt",
+          "audio": "a1-01-w02.mp3"
+        },
+        {
+          "ar": "كِتَاب",
+          "en": "book",
+          "pron": "kitāb",
+          "audio": "a1-01-w03.mp3"
+        },
+        {
+          "ar": "قَلَم",
+          "en": "pen",
+          "pron": "qalam",
+          "audio": "a1-01-w04.mp3"
+        },
+        {
+          "ar": "مَاء",
+          "en": "water",
+          "pron": "māʾ",
+          "audio": "a1-01-w05.mp3"
+        },
+        {
+          "ar": "وَلَد",
+          "en": "boy",
+          "pron": "walad",
+          "audio": "a1-01-w06.mp3"
+        },
+        {
+          "ar": "بِنْت",
+          "en": "girl",
+          "pron": "bint",
+          "audio": "a1-01-w07.mp3"
+        },
+        {
+          "ar": "يَد",
+          "en": "hand",
+          "pron": "yad",
+          "audio": "a1-01-w08.mp3"
+        },
+        {
+          "ar": "شَمْس",
+          "en": "sun",
+          "pron": "shams",
+          "audio": "a1-01-w09.mp3"
+        },
+        {
+          "ar": "قَمَر",
+          "en": "moon",
+          "pron": "qamar",
+          "audio": "a1-01-w10.mp3"
+        }
+      ],
+      "alphabet": {
+        "note": {
+          "ar": "اللُّغَةُ العَرَبِيَّةُ فِيهَا ثَمَانِيَةٌ وَعِشْرُونَ حَرْفًا. وَالهَمْزَةُ (ء) تُكْتَبُ عَلَى الأَلِفِ وَلَا تُعَدُّ حَرْفًا جَدِيدًا. وَالحُرُوفُ تُكْتَبُ مِنَ اليَمِينِ إِلَى اليَسَارِ، وَتَتَّصِلُ بَعْضُهَا بِبَعْضٍ.",
+          "en": "The Arabic language has twenty-eight letters. The hamza (ء) is written on the alif and is not counted as a separate letter. Arabic is written from right to left, and the letters join to one another."
+        },
+        "items": [
+          {
+            "ar": "ا",
+            "name": "أَلِف",
+            "pron": "alif",
+            "sound": "ā",
+            "audio": "a1-01-alphabet.mp3"
+          },
+          {
+            "ar": "ب",
+            "name": "بَاء",
+            "pron": "bāʾ",
+            "sound": "b",
+            "audio": "a1-01-alphabet.mp3"
+          },
+          {
+            "ar": "ت",
+            "name": "تَاء",
+            "pron": "tāʾ",
+            "sound": "t",
+            "audio": "a1-01-alphabet.mp3"
+          },
+          {
+            "ar": "ث",
+            "name": "ثَاء",
+            "pron": "thāʾ",
+            "sound": "th",
+            "audio": "a1-01-alphabet.mp3",
+            "hint": "Like th in 'think'."
+          },
+          {
+            "ar": "ج",
+            "name": "جِيم",
+            "pron": "jīm",
+            "sound": "j",
+            "audio": "a1-01-alphabet.mp3",
+            "hint": "Like j in 'jam'."
+          },
+          {
+            "ar": "ح",
+            "name": "حَاء",
+            "pron": "ḥāʾ",
+            "sound": "ḥ",
+            "audio": "a1-01-alphabet.mp3",
+            "hint": "A breathy h from the middle of the throat, not the English h."
+          },
+          {
+            "ar": "خ",
+            "name": "خَاء",
+            "pron": "khāʾ",
+            "sound": "kh",
+            "audio": "a1-01-alphabet.mp3",
+            "hint": "Like the ch in Scottish 'loch', from the back of the throat."
+          },
+          {
+            "ar": "د",
+            "name": "دَال",
+            "pron": "dāl",
+            "sound": "d",
+            "audio": "a1-01-alphabet.mp3"
+          },
+          {
+            "ar": "ذ",
+            "name": "ذَال",
+            "pron": "dhāl",
+            "sound": "dh",
+            "audio": "a1-01-alphabet.mp3",
+            "hint": "Like th in 'this'."
+          },
+          {
+            "ar": "ر",
+            "name": "رَاء",
+            "pron": "rāʾ",
+            "sound": "r",
+            "audio": "a1-01-alphabet.mp3"
+          },
+          {
+            "ar": "ز",
+            "name": "زَاي",
+            "pron": "zāy",
+            "sound": "z",
+            "audio": "a1-01-alphabet.mp3"
+          },
+          {
+            "ar": "س",
+            "name": "سِين",
+            "pron": "sīn",
+            "sound": "s",
+            "audio": "a1-01-alphabet.mp3"
+          },
+          {
+            "ar": "ش",
+            "name": "شِين",
+            "pron": "shīn",
+            "sound": "sh",
+            "audio": "a1-01-alphabet.mp3",
+            "hint": "Like sh in 'ship'."
+          },
+          {
+            "ar": "ص",
+            "name": "صَاد",
+            "pron": "ṣād",
+            "sound": "ṣ",
+            "audio": "a1-01-alphabet.mp3",
+            "hint": "A heavy s, said with the mouth full."
+          },
+          {
+            "ar": "ض",
+            "name": "ضَاد",
+            "pron": "ḍād",
+            "sound": "ḍ",
+            "audio": "a1-01-alphabet.mp3",
+            "hint": "A heavy d, said with the side of the tongue against the upper back teeth."
+          },
+          {
+            "ar": "ط",
+            "name": "طَاء",
+            "pron": "ṭāʾ",
+            "sound": "ṭ",
+            "audio": "a1-01-alphabet.mp3",
+            "hint": "A heavy t, said with the tongue flat and the mouth full."
+          },
+          {
+            "ar": "ظ",
+            "name": "ظَاء",
+            "pron": "ẓāʾ",
+            "sound": "ẓ",
+            "audio": "a1-01-alphabet.mp3",
+            "hint": "A heavy th, as in 'this', said with the mouth full."
+          },
+          {
+            "ar": "ع",
+            "name": "عَيْن",
+            "pron": "ʿayn",
+            "sound": "ʿ",
+            "audio": "a1-01-alphabet.mp3",
+            "hint": "A sound from the middle of the throat; English has nothing like it."
+          },
+          {
+            "ar": "غ",
+            "name": "غَيْن",
+            "pron": "ghayn",
+            "sound": "gh",
+            "audio": "a1-01-alphabet.mp3",
+            "hint": "Like a gargled French r, from the back of the throat."
+          },
+          {
+            "ar": "ف",
+            "name": "فَاء",
+            "pron": "fāʾ",
+            "sound": "f",
+            "audio": "a1-01-alphabet.mp3"
+          },
+          {
+            "ar": "ق",
+            "name": "قَاف",
+            "pron": "qāf",
+            "sound": "q",
+            "audio": "a1-01-alphabet.mp3",
+            "hint": "A k made deep in the back of the throat."
+          },
+          {
+            "ar": "ك",
+            "name": "كَاف",
+            "pron": "kāf",
+            "sound": "k",
+            "audio": "a1-01-alphabet.mp3"
+          },
+          {
+            "ar": "ل",
+            "name": "لَام",
+            "pron": "lām",
+            "sound": "l",
+            "audio": "a1-01-alphabet.mp3"
+          },
+          {
+            "ar": "م",
+            "name": "مِيم",
+            "pron": "mīm",
+            "sound": "m",
+            "audio": "a1-01-alphabet.mp3"
+          },
+          {
+            "ar": "ن",
+            "name": "نُون",
+            "pron": "nūn",
+            "sound": "n",
+            "audio": "a1-01-alphabet.mp3"
+          },
+          {
+            "ar": "ه",
+            "name": "هَاء",
+            "pron": "hāʾ",
+            "sound": "h",
+            "audio": "a1-01-alphabet.mp3",
+            "hint": "A light h, like the h in 'hello'."
+          },
+          {
+            "ar": "و",
+            "name": "وَاو",
+            "pron": "wāw",
+            "sound": "w",
+            "audio": "a1-01-alphabet.mp3"
+          },
+          {
+            "ar": "ي",
+            "name": "يَاء",
+            "pron": "yāʾ",
+            "sound": "y",
+            "audio": "a1-01-alphabet.mp3"
+          }
+        ],
+        "audio": "a1-01-alphabet.mp3"
+      },
+      "rule": {
+        "title": {
+          "ar": "هَذَا وَهَذِهِ",
+          "en": "This: masculine and feminine"
+        },
+        "explanation": {
+          "ar": "نَقُولُ «هَذَا» لِلْمُذَكَّرِ، وَ«هَذِهِ» لِلْمُؤَنَّثِ. وَالكَلِمَةُ المُؤَنَّثَةُ غَالِبًا تَنْتَهِي بِتَاءٍ مَرْبُوطَةٍ (ة) مِثْلَ: بِنْت، أَوْ تُحْفَظُ حِفْظًا مِثْلَ: يَد، شَمْس. وَالأَمْثِلَةُ الأَرْبَعَةُ الَّتِي بَعْدَ القَاعِدَةِ تُبَيِّنُ ذَلِكَ.",
+          "en": "We say «هَذَا» (hādhā, this) with a masculine word, and «هَذِهِ» (hādhihi, this) with a feminine word. A feminine word usually ends in a round tāʾ (ة), like بِنْت, or it is learned by memory, like يَد and شَمْس. The four examples below show the rule at work."
+        },
+        "examples": [
+          {
+            "ar": "هَذَا بَابٌ.",
+            "en": "This is a door."
+          },
+          {
+            "ar": "هَذَا كِتَابٌ.",
+            "en": "This is a book."
+          },
+          {
+            "ar": "هَذِهِ يَدٌ.",
+            "en": "This is a hand."
+          },
+          {
+            "ar": "هَذِهِ بِنْتٌ.",
+            "en": "This is a girl."
+          }
+        ]
+      },
+      "sayOutLoud": [
+        {
+          "ar": "هَذَا بَابٌ.",
+          "en": "This is a door.",
+          "audio": "a1-01-s01.mp3"
+        },
+        {
+          "ar": "هَذَا كِتَابٌ.",
+          "en": "This is a book.",
+          "audio": "a1-01-s02.mp3"
+        },
+        {
+          "ar": "هَذِهِ يَدٌ.",
+          "en": "This is a hand.",
+          "audio": "a1-01-s03.mp3"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choose",
+          "prompt": {
+            "ar": "أَيُّ كَلِمَةٍ صَحِيحَةٌ مَعَ «كِتَابٌ»؟",
+            "en": "Which word is correct with «كِتَابٌ»?"
+          },
+          "options": [
+            "هَذَا",
+            "هَذِهِ"
+          ],
+          "answer": "هَذَا",
+          "note": {
+            "ar": "كِتَاب مُذَكَّرٌ، فَنَقُولُ: هَذَا.",
+            "en": "كِتَاب is masculine, so we say هَذَا."
+          }
+        },
+        {
+          "type": "choose",
+          "prompt": {
+            "ar": "أَيُّ كَلِمَةٍ صَحِيحَةٌ مَعَ «بِنْتٌ»؟",
+            "en": "Which word is correct with «بِنْتٌ»?"
+          },
+          "options": [
+            "هَذَا",
+            "هَذِهِ"
+          ],
+          "answer": "هَذِهِ",
+          "note": {
+            "ar": "بِنْت تَنْتَهِي بِتَاءٍ مَرْبُوطَةٍ، فَهِيَ مُؤَنَّثَةٌ.",
+            "en": "بِنْت ends in a round tāʾ (ة), so it is feminine."
+          }
+        },
+        {
+          "type": "choose",
+          "prompt": {
+            "ar": "أَيُّ كَلِمَةٍ مُؤَنَّثَةٌ؟",
+            "en": "Which word is feminine?"
+          },
+          "options": [
+            "يَد",
+            "بَاب",
+            "قَلَم",
+            "بَيْت"
+          ],
+          "answer": "يَد",
+          "note": {
+            "ar": "يَد مُؤَنَّثَةٌ وَإِنْ لَمْ تَنْتَهِ بِتَاءٍ مَرْبُوطَةٍ.",
+            "en": "يَد is feminine even though it does not end in ة."
+          }
+        },
+        {
+          "type": "match",
+          "prompt": {
+            "ar": "صِلِ الكَلِمَةَ بِمَعْنَاهَا",
+            "en": "Match each word with its meaning"
+          },
+          "pairs": [
+            {
+              "ar": "بَاب",
+              "en": "door"
+            },
+            {
+              "ar": "قَلَم",
+              "en": "pen"
+            },
+            {
+              "ar": "مَاء",
+              "en": "water"
+            },
+            {
+              "ar": "شَمْس",
+              "en": "sun"
+            }
+          ]
+        },
+        {
+          "type": "order",
+          "prompt": {
+            "ar": "رَتِّبِ الكَلِمَاتِ لِتَكُونَ جُمْلَةً",
+            "en": "Put the words in order to make a sentence"
+          },
+          "words": [
+            "بَابٌ",
+            "هَذَا"
+          ],
+          "answer": "هَذَا بَابٌ"
+        }
+      ]
+    },
+    {
+      "id": "a1-02",
+      "order": 2,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "التَّحِيَّاتُ وَالتَّعْرِيفُ بِالنَّفْس",
+        "en": "Greetings and Introducing Yourself"
+      },
+      "focus": {
+        "en": "السلام عليكم، صباح الخير، ما اسمك؟ اسمي…، كيف حالك؟"
+      }
+    },
+    {
+      "id": "a1-03",
+      "order": 3,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "الأَرْقَامُ مِنْ وَاحِدٍ إِلَى عَشَرَة",
+        "en": "Numbers One to Ten"
+      },
+      "focus": {
+        "en": "١–١٠ with counted nouns, and saying your phone number slowly."
+      }
+    },
+    {
+      "id": "a1-04",
+      "order": 4,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "الضَّمَائِرُ المُنْفَصِلَة",
+        "en": "Separate Pronouns"
+      },
+      "focus": {
+        "en": "أنا، أنت، أنتِ، هو، هي، نحن، أنتم، هم، هنّ."
+      }
+    },
+    {
+      "id": "a1-05",
+      "order": 5,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "الجُمْلَةُ الاِسْمِيَّة",
+        "en": "The Nominal Sentence"
+      },
+      "focus": {
+        "en": "مبتدأ + خبر: الطالبُ مجتهدٌ. Making a statement about someone."
+      }
+    },
+    {
+      "id": "a1-06",
+      "order": 6,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "أَدَوَاتُ الاِسْتِفْهَام",
+        "en": "Question Words"
+      },
+      "focus": {
+        "en": "ما، مَن، أين، كيف، متى، لماذا، كم."
+      }
+    },
+    {
+      "id": "a1-07",
+      "order": 7,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "الأَلْوَان",
+        "en": "Colours"
+      },
+      "focus": {
+        "en": "Masculine and feminine colour words, and describing an object."
+      }
+    },
+    {
+      "id": "a1-08",
+      "order": 8,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "أَعْضَاءُ الجِسْم",
+        "en": "Parts of the Body"
+      },
+      "focus": {
+        "en": "رأس، عين، أنف، فم، أذن، يد، رِجل. With the possessive endings."
+      }
+    },
+    {
+      "id": "a1-09",
+      "order": 9,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "الأُسْرَة",
+        "en": "The Family"
+      },
+      "focus": {
+        "en": "أب، أم، ابن، بنت، أخ، أخت، جد، جدة."
+      }
+    },
+    {
+      "id": "a1-10",
+      "order": 10,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "الطَّعَامُ وَالشَّرَاب",
+        "en": "Food and Drink"
+      },
+      "focus": {
+        "en": "خبز، ماء، لبن، تمر، لحم، أرز. أريد / لا أريد."
+      }
+    },
+    {
+      "id": "a1-11",
+      "order": 11,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "فِي البَيْت",
+        "en": "At Home"
+      },
+      "focus": {
+        "en": "بيت، غرفة، باب، نافذة، سرير، كرسي، مفتاح."
+      }
+    },
+    {
+      "id": "a1-12",
+      "order": 12,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "الأَيَّامُ وَالشُّهُور",
+        "en": "Days and Months"
+      },
+      "focus": {
+        "en": "أيام الأسبوع والشهور الهجرية والميلادية، واليوم والأمس وغدًا."
+      }
+    },
+    {
+      "id": "a1-13",
+      "order": 13,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "الوَقْتُ وَالسَّاعَة",
+        "en": "Time and the Clock"
+      },
+      "focus": {
+        "en": "الساعة الواحدة، والنصف، والربع. كم الساعة؟"
+      }
+    },
+    {
+      "id": "a1-14",
+      "order": 14,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "فِي المَسْجِد",
+        "en": "At the Mosque"
+      },
+      "focus": {
+        "en": "مسجد، صلاة، وضوء، إمام، أذان، قبلة. كلمات فقط، بلا أحكام."
+      }
+    },
+    {
+      "id": "a1-15",
+      "order": 15,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "الفِعْلُ المُضَارِع",
+        "en": "The Present Tense"
+      },
+      "focus": {
+        "en": "أَذْهَبُ، تَذْهَبُ، يَذْهَبُ. Present tense with the pronouns."
+      }
+    },
+    {
+      "id": "a1-16",
+      "order": 16,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "الفِعْلُ المَاضِي",
+        "en": "The Past Tense"
+      },
+      "focus": {
+        "en": "ذَهَبْتُ، ذَهَبَ، ذَهَبَتْ. Past tense with the pronouns."
+      }
+    },
+    {
+      "id": "a1-17",
+      "order": 17,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "الأَمْرُ وَالنَّهْي",
+        "en": "Command and Prohibition"
+      },
+      "focus": {
+        "en": "اِذْهَبْ، اِجْلِسْ، لَا تَذْهَبْ. Asking someone to do or not do."
+      }
+    },
+    {
+      "id": "a1-18",
+      "order": 18,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "أَسْمَاءُ الإِشَارَة",
+        "en": "Demonstratives"
+      },
+      "focus": {
+        "en": "هَذَا، هَذِهِ، ذَلِكَ، تِلْكَ. Near and far."
+      }
+    },
+    {
+      "id": "a1-19",
+      "order": 19,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "المِلْكِيَّة",
+        "en": "Saying What You Have"
+      },
+      "focus": {
+        "en": "كِتَابِي، كِتَابُكَ، عِنْدِي، لِي. Possession."
+      }
+    },
+    {
+      "id": "a1-20",
+      "order": 20,
+      "level": "A1",
+      "status": "planned",
+      "title": {
+        "ar": "حِوَارٌ: فِي السُّوق",
+        "en": "Dialogue: At the Market"
+      },
+      "focus": {
+        "en": "Review of A1 inside one short dialogue: asking a price, buying, thanking."
+      }
+    }
+  ]
+}

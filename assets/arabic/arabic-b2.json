@@ -1,0 +1,226 @@
+{
+  "schema": "arabic-course/1",
+  "version": "1.0",
+  "generated": "2026-12-24",
+  "level": "B2",
+  "levelTitle": {
+    "ar": "المُسْتَوَى الرَّابِع: فَوْقَ المُتَوَسِّط",
+    "en": "Level B2: Upper Intermediate"
+  },
+  "levelGoal": {
+    "ar": "أَنْ تَقْرَأَ النُّصُوصَ العَرَبِيَّةَ وَتَفْهَمَهَا، وَأَنْ تَتَحَدَّثَ فِي مَوْضُوعٍ وَاحِدٍ عِدَّةَ دَقَائِقَ، وَأَنْ تَكْتُبَ رِسَالَةً وَفِقْرَةً بِفُصْحَى صَحِيحَةٍ.",
+    "en": "Read Arabic texts and understand them, speak for a few minutes on one topic, and write a letter and a paragraph in correct Fusha."
+  },
+  "lessonCount": 16,
+  "readyCount": 0,
+  "lessons": [
+    {
+      "id": "b2-01",
+      "order": 1,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "المَبْنِيُّ لِلْمَجْهُول",
+        "en": "The Passive Voice"
+      },
+      "focus": {
+        "en": "كُتِبَ، يُكْتَبُ. And when Fusha uses it."
+      }
+    },
+    {
+      "id": "b2-02",
+      "order": 2,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "الجُمْلَةُ الشَّرْطِيَّة",
+        "en": "The Conditional Sentence"
+      },
+      "focus": {
+        "en": "إنْ تدرسْ تنجحْ. The three parts of a condition."
+      }
+    },
+    {
+      "id": "b2-03",
+      "order": 3,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "أَدَوَاتُ الشَّرْطِ الجَازِمَة",
+        "en": "Jussive Conditional Particles"
+      },
+      "focus": {
+        "en": "إنْ، مَنْ، ما، متى. And the jussive endings."
+      }
+    },
+    {
+      "id": "b2-04",
+      "order": 4,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "الأُسْلُوبُ: التَّعَجُّبُ وَالمَدْحُ وَالذَّمّ",
+        "en": "Exclamation, Praise and Blame"
+      },
+      "focus": {
+        "en": "ما أجملَ، نِعمَ، بِئسَ."
+      }
+    },
+    {
+      "id": "b2-05",
+      "order": 5,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "المَفْعُولُ لِأَجْلِهِ",
+        "en": "The Object of Purpose"
+      },
+      "focus": {
+        "en": "جئتُ طلبًا للعلمِ."
+      }
+    },
+    {
+      "id": "b2-06",
+      "order": 6,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "التَّمْيِيز",
+        "en": "The Accusative of Specification"
+      },
+      "focus": {
+        "en": "عندي عشرون كتابًا."
+      }
+    },
+    {
+      "id": "b2-07",
+      "order": 7,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "الاِسْتِثْنَاء",
+        "en": "Exception"
+      },
+      "focus": {
+        "en": "إلا، غير، سوى. With the full and the omitted exception."
+      }
+    },
+    {
+      "id": "b2-08",
+      "order": 8,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "الأَسْمَاءُ الخَمْسَة",
+        "en": "The Five Nouns"
+      },
+      "focus": {
+        "en": "أب، أخ، حم، فو، ذو. And their endings."
+      }
+    },
+    {
+      "id": "b2-09",
+      "order": 9,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "المَمْنُوعُ مِنَ الصَّرْف",
+        "en": "Diptotes"
+      },
+      "focus": {
+        "en": "أحمد، مكة، مساجد. Why they take one ending."
+      }
+    },
+    {
+      "id": "b2-10",
+      "order": 10,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "نَصٌّ أَدَبِيّ",
+        "en": "A Literary Text"
+      },
+      "focus": {
+        "en": "A short passage of Fusha prose, read and explained."
+      }
+    },
+    {
+      "id": "b2-11",
+      "order": 11,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "نَصٌّ شَرْعِيّ: قِرَاءَةُ حَدِيث",
+        "en": "A Hadith Text"
+      },
+      "focus": {
+        "en": "A short hadith read word by word, with its vocabulary."
+      }
+    },
+    {
+      "id": "b2-12",
+      "order": 12,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "كِتَابَةٌ: رِسَالَةٌ وَفِقْرَة",
+        "en": "Writing a Letter and a Paragraph"
+      },
+      "focus": {
+        "en": "A formal letter in Fusha and a paragraph of opinion."
+      }
+    },
+    {
+      "id": "b2-13",
+      "order": 13,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "الحِوَارُ المُوَسَّع",
+        "en": "Extended Conversation"
+      },
+      "focus": {
+        "en": "A long dialogue: agreeing, disagreeing, giving a reason."
+      }
+    },
+    {
+      "id": "b2-14",
+      "order": 14,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "التَّعْبِيرُ الشَّفَوِيّ",
+        "en": "Speaking at Length"
+      },
+      "focus": {
+        "en": "Two minutes of speech on a familiar topic, in Fusha."
+      }
+    },
+    {
+      "id": "b2-15",
+      "order": 15,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "مُرَاجَعَةُ المُسْتَوَى الرَّابِع",
+        "en": "Review of Level B2"
+      },
+      "focus": {
+        "en": "Mixed exercises on the whole level."
+      }
+    },
+    {
+      "id": "b2-16",
+      "order": 16,
+      "level": "B2",
+      "status": "planned",
+      "title": {
+        "ar": "اِمْتِحَانُ المُسْتَوَى الرَّابِع",
+        "en": "Level B2 Test"
+      },
+      "focus": {
+        "en": "Reading, writing and speaking, one page."
+      }
+    }
+  ]
+}

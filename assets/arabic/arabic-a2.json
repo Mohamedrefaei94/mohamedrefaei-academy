@@ -1,0 +1,278 @@
+{
+  "schema": "arabic-course/1",
+  "version": "1.0",
+  "generated": "2026-12-24",
+  "level": "A2",
+  "levelTitle": {
+    "ar": "المُسْتَوَى الثَّانِي: مَا قَبْلَ المُتَوَسِّط",
+    "en": "Level A2: Elementary"
+  },
+  "levelGoal": {
+    "ar": "أَنْ تَتَكَلَّمَ عَنِ المَاضِي وَالمُسْتَقْبَلِ، وَأَنْ تَصِفَ شَيْئًا وَشَخْصًا، وَأَنْ تَتَعَامَلَ فِي المَوَاقِفِ اليَوْمِيَّةِ: السُّوقُ وَالطَّبِيبُ وَالسَّفَرُ.",
+    "en": "Talk about the past and the future, describe a thing and a person, and handle everyday situations: the market, the doctor and travel."
+  },
+  "lessonCount": 20,
+  "readyCount": 0,
+  "lessons": [
+    {
+      "id": "a2-01",
+      "order": 1,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "المُثَنَّى وَالجَمْع",
+        "en": "Dual and Plural"
+      },
+      "focus": {
+        "en": "كتابان، كتب، مسلمون، مسلمات. And the pronoun that goes with each."
+      }
+    },
+    {
+      "id": "a2-02",
+      "order": 2,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "الصِّفَةُ وَالمَوْصُوف",
+        "en": "Adjective and Noun"
+      },
+      "focus": {
+        "en": "Agreement in gender, number and case: بيتٌ كبيرٌ، بيتٌ كبيرٌ جديدٌ."
+      }
+    },
+    {
+      "id": "a2-03",
+      "order": 3,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "حُرُوفُ الجَرّ",
+        "en": "Prepositions"
+      },
+      "focus": {
+        "en": "في، على، مِن، إلى، عَن، بِ، لِ. And what they do to the word after them."
+      }
+    },
+    {
+      "id": "a2-04",
+      "order": 4,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "المَفْعُولُ بِهِ",
+        "en": "The Direct Object"
+      },
+      "focus": {
+        "en": "قرأتُ الكتابَ. The object and its ending."
+      }
+    },
+    {
+      "id": "a2-05",
+      "order": 5,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "السَّاعَةُ وَالمَوَاعِيد",
+        "en": "Times and Appointments"
+      },
+      "focus": {
+        "en": "الموعد الساعة…، هل أنت متفرغ؟، أتأخر."
+      }
+    },
+    {
+      "id": "a2-06",
+      "order": 6,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "فِي المَطَار",
+        "en": "At the Airport"
+      },
+      "focus": {
+        "en": "جواز، حقيبة، رحلة، بوابة، متأخر، في الموعد."
+      }
+    },
+    {
+      "id": "a2-07",
+      "order": 7,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "عِنْدَ الطَّبِيب",
+        "en": "At the Doctor"
+      },
+      "focus": {
+        "en": "ألم، حرارة، دواء، صيدلية. Describing what hurts."
+      }
+    },
+    {
+      "id": "a2-08",
+      "order": 8,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "العَمَلُ وَالمِهَن",
+        "en": "Work and Professions"
+      },
+      "focus": {
+        "en": "معلّم، طبيب، مهندس، طالب. ما عملك؟"
+      }
+    },
+    {
+      "id": "a2-09",
+      "order": 9,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "الهِوَايَات",
+        "en": "Hobbies"
+      },
+      "focus": {
+        "en": "أحبّ، أقرأ، أكتب، ألعب، أستمع. Talking about free time."
+      }
+    },
+    {
+      "id": "a2-10",
+      "order": 10,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "الحَاضِرُ المُسْتَمِر",
+        "en": "The Continuous Present"
+      },
+      "focus": {
+        "en": "هو جالسٌ يقرأ. Describing what is happening now."
+      }
+    },
+    {
+      "id": "a2-11",
+      "order": 11,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "كَانَ وَأَخَوَاتُهَا",
+        "en": "Kāna and Its Sisters"
+      },
+      "focus": {
+        "en": "كان، أصبح، ظلّ. The nominal sentence in the past."
+      }
+    },
+    {
+      "id": "a2-12",
+      "order": 12,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "إِنَّ وَأَخَوَاتُهَا",
+        "en": "Inna and Its Sisters"
+      },
+      "focus": {
+        "en": "إنّ، أنّ، لكنّ. Emphasis, kept simple."
+      }
+    },
+    {
+      "id": "a2-13",
+      "order": 13,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "الطَّلَبُ المُؤَدَّب",
+        "en": "Polite Requests"
+      },
+      "focus": {
+        "en": "من فضلك، لو سمحت، هل يمكن أن…، أرجو."
+      }
+    },
+    {
+      "id": "a2-14",
+      "order": 14,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "المُسْتَقْبَل",
+        "en": "The Future"
+      },
+      "focus": {
+        "en": "سَأَذْهَبُ، سوف أذهب، غدًا، بعد أسبوع."
+      }
+    },
+    {
+      "id": "a2-15",
+      "order": 15,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "الاِسْمُ المَوْصُول",
+        "en": "The Relative Pronoun"
+      },
+      "focus": {
+        "en": "الذي، التي، الذين. Joining two sentences into one."
+      }
+    },
+    {
+      "id": "a2-16",
+      "order": 16,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "حُرُوفُ العَطْف",
+        "en": "Conjunctions"
+      },
+      "focus": {
+        "en": "و، ثم، أو، لكن، لأنّ."
+      }
+    },
+    {
+      "id": "a2-17",
+      "order": 17,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "الحِوَارُ اليَوْمِيّ",
+        "en": "Everyday Conversation"
+      },
+      "focus": {
+        "en": "A full day: morning, work, home, evening, in one dialogue."
+      }
+    },
+    {
+      "id": "a2-18",
+      "order": 18,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "قِرَاءَةٌ: قِصَةٌ قَصِيرَة",
+        "en": "Reading: A Short Story"
+      },
+      "focus": {
+        "en": "A short story of ten lines with the vocabulary of A2."
+      }
+    },
+    {
+      "id": "a2-19",
+      "order": 19,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "كِتَابَةٌ: جُمَلٌ مُتِمَّة",
+        "en": "Writing Complete Sentences"
+      },
+      "focus": {
+        "en": "Writing five sentences about yourself, correct endings."
+      }
+    },
+    {
+      "id": "a2-20",
+      "order": 20,
+      "level": "A2",
+      "status": "planned",
+      "title": {
+        "ar": "مُرَاجَعَةُ المُسْتَوَى الثَّانِي",
+        "en": "Review of Level A2"
+      },
+      "focus": {
+        "en": "Mixed exercises on the whole level."
+      }
+    }
+  ]
+}

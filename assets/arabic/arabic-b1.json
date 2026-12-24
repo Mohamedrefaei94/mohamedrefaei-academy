@@ -1,0 +1,252 @@
+{
+  "schema": "arabic-course/1",
+  "version": "1.0",
+  "generated": "2026-12-24",
+  "level": "B1",
+  "levelTitle": {
+    "ar": "المُسْتَوَى الثَّالِث: المُتَوَسِّط",
+    "en": "Level B1: Intermediate"
+  },
+  "levelGoal": {
+    "ar": "أَنْ تَبْنِيَ جُمَلًا أَطْوَلَ، وَأَنْ تَتَحَدَّثَ فِي الحَيَاةِ اليَوْمِيَّةِ وَالعَمَلِ، وَأَنْ تَقْرَأَ نَصًّا قَصِيرًا وَتَفْهَمَهُ.",
+    "en": "Build longer sentences, speak in daily life and at work, and read a short text and understand it."
+  },
+  "lessonCount": 18,
+  "readyCount": 0,
+  "lessons": [
+    {
+      "id": "b1-01",
+      "order": 1,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "الإِضَافَة",
+        "en": "The Construct Phrase"
+      },
+      "focus": {
+        "en": "كتابُ الطالبِ، بابُ البيتِ. Possession by joining two nouns."
+      }
+    },
+    {
+      "id": "b1-02",
+      "order": 2,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "الضَّمَائِرُ المُتَّصِلَة",
+        "en": "Attached Pronouns"
+      },
+      "focus": {
+        "en": "كتابي، كتابك، كتابه، كتابنا. And the endings they take."
+      }
+    },
+    {
+      "id": "b1-03",
+      "order": 3,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "الحَال",
+        "en": "The Circumstantial Accusative"
+      },
+      "focus": {
+        "en": "جاء الطالبُ مسرورًا. Describing how someone was."
+      }
+    },
+    {
+      "id": "b1-04",
+      "order": 4,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "المَفْعُولُ بِهِ وَالمَفْعُولُ المُطْلَق",
+        "en": "Objects"
+      },
+      "focus": {
+        "en": "قرأتُ الكتابَ قراءةً حسنةً."
+      }
+    },
+    {
+      "id": "b1-05",
+      "order": 5,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "ظَرْفُ الزَّمَانِ وَالمَكَان",
+        "en": "Adverbs of Time and Place"
+      },
+      "focus": {
+        "en": "اليومَ، صباحًا، أمامَ، خلفَ، تحتَ."
+      }
+    },
+    {
+      "id": "b1-06",
+      "order": 6,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "اسْمُ الفَاعِلِ وَاسْمُ المَفْعُول",
+        "en": "Active and Passive Participles"
+      },
+      "focus": {
+        "en": "كاتب، مكتوب، عالم، معلوم."
+      }
+    },
+    {
+      "id": "b1-07",
+      "order": 7,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "الجُذُورُ وَالأَوْزَان",
+        "en": "Roots and Patterns"
+      },
+      "focus": {
+        "en": "ك-ت-ب: كتب، كاتب، مكتوب، كتاب، مكتبة."
+      }
+    },
+    {
+      "id": "b1-08",
+      "order": 8,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "الأَعْدَادُ وَالمَعْدُود",
+        "en": "Numbers with Counted Nouns"
+      },
+      "focus": {
+        "en": "ثلاثة كتب، ثلاثة عشر كتابًا، مئة، ألف."
+      }
+    },
+    {
+      "id": "b1-09",
+      "order": 9,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "أَدَوَاتُ الرَّبْط",
+        "en": "Linking Words"
+      },
+      "focus": {
+        "en": "بسبب، لذلك، بالإضافة إلى، على الرغم من، في الحقيقة."
+      }
+    },
+    {
+      "id": "b1-10",
+      "order": 10,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "الشَّرْطُ بِإِذَا",
+        "en": "The Conditional with Idhā"
+      },
+      "focus": {
+        "en": "إذا درستَ نجحتَ."
+      }
+    },
+    {
+      "id": "b1-11",
+      "order": 11,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "حِوَارٌ: فِي العَمَل",
+        "en": "Dialogue: At Work"
+      },
+      "focus": {
+        "en": "A meeting, a request, an apology, a deadline."
+      }
+    },
+    {
+      "id": "b1-12",
+      "order": 12,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "حِوَارٌ: فِي المَطْعَم",
+        "en": "Dialogue: At the Restaurant"
+      },
+      "focus": {
+        "en": "Ordering, asking about the food, paying."
+      }
+    },
+    {
+      "id": "b1-13",
+      "order": 13,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "حِوَارٌ: عَلَى الهَاتِف",
+        "en": "Dialogue: On the Phone"
+      },
+      "focus": {
+        "en": "من المتكلم؟، لحظة من فضلك، أعيد من فضلك."
+      }
+    },
+    {
+      "id": "b1-14",
+      "order": 14,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "قِرَاءَةٌ: نَصٌّ قَصِير",
+        "en": "Reading: A Short Text"
+      },
+      "focus": {
+        "en": "A page of simple Fusha prose with questions on it."
+      }
+    },
+    {
+      "id": "b1-15",
+      "order": 15,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "كِتَابَةٌ: فِقْرَةٌ مُتِمَّة",
+        "en": "Writing a Full Paragraph"
+      },
+      "focus": {
+        "en": "A paragraph of five sentences with linking words."
+      }
+    },
+    {
+      "id": "b1-16",
+      "order": 16,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "الاِسْتِمَاعُ وَالنُّطْق",
+        "en": "Listening and Pronunciation"
+      },
+      "focus": {
+        "en": "Hearing a short passage and repeating it sentence by sentence."
+      }
+    },
+    {
+      "id": "b1-17",
+      "order": 17,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "المُفْرَدَاتُ فِي السِّيَاق",
+        "en": "Vocabulary in Context"
+      },
+      "focus": {
+        "en": "One root, many uses, inside real sentences."
+      }
+    },
+    {
+      "id": "b1-18",
+      "order": 18,
+      "level": "B1",
+      "status": "planned",
+      "title": {
+        "ar": "مُرَاجَعَةُ المُسْتَوَى الثَّالِث",
+        "en": "Review of Level B1"
+      },
+      "focus": {
+        "en": "Mixed exercises on the whole level."
+      }
+    }
+  ]
+}

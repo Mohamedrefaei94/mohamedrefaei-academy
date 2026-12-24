@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Learn Arabic | ELREFAEI ACADEMY</title>
-<meta name="description" content="Learn Modern Standard Arabic from the letters to B2: short lessons, a word table, one clear rule, and a sentence to say out loud in every lesson.">
+<meta name="description" content="Fusha Arabic from the alphabet to C2: short lessons, a word table, one rule, and sentences you say out loud.">
 <link rel="canonical" href="https://mohamedrefaei.com/arabic">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-180-v2.png">
@@ -16,23 +16,26 @@
 <meta name="theme-color" content="#092b24">
 <link rel="stylesheet" href="/assets/pages.css">
 <style>
-.ar-hero{background:linear-gradient(120deg,#092b24,#185443);color:#fff;padding:44px 6% 40px;text-align:center}
-.ar-hero h1{color:#d6ad58;font-size:clamp(28px,5vw,42px);margin:0 0 8px}
-.ar-hero p{max-width:680px;margin:0 auto;color:#e3eee8;font-size:17px}
-.ar-wrap{max-width:1040px;margin:0 auto;padding:26px 5% 60px}
-.ar-lv{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:18px 0 26px}
-.ar-card{display:block;background:#fffdf6;border:2px solid #e6dfc9;border-radius:16px;padding:18px 20px;text-decoration:none;color:#092b24;box-shadow:0 2px 0 rgba(9,43,36,.08)}
-.ar-card b{display:block;font-size:22px;color:#092b24;margin-bottom:4px}
-.ar-card span{font-size:14px;color:#6b7a72;line-height:1.5;display:block}
-.ar-card .ar-n{display:inline-block;margin-top:10px;font-size:13px;font-weight:bold;color:#0b6b52;background:#eaf5ef;border-radius:999px;padding:4px 10px}
-.ar-card.on{border-color:#092b24;box-shadow:0 3px 0 rgba(9,43,36,.18)}
-.ar-lessons{margin-top:8px}
+.ar-hero{background:linear-gradient(120deg,#092b24,#185443);color:#fff;padding:44px 6% 38px;text-align:center}
+.ar-hero h1{color:#d6ad58;font-size:clamp(28px,5vw,42px);margin:0 0 10px}
+.ar-hero p{max-width:720px;margin:0 auto;color:#e3eee8;font-size:16px;line-height:1.7}
+.ar-hero .policy{max-width:720px;margin:12px auto 0;font-size:14px;color:#d6ad58}
+.ar-wrap{max-width:1060px;margin:0 auto;padding:26px 5% 70px}
+.ar-lv{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:16px 0 26px}
+.ar-card{background:#fffdf6;border:2px solid #e6dfc9;border-radius:16px;padding:18px 20px;text-decoration:none;color:#092b24;box-shadow:0 2px 0 rgba(9,43,36,.08);cursor:pointer;display:block}
+.ar-card b{display:block;font-size:20px;margin-bottom:2px}
+.ar-card .lv-ar{font-family:"Traditional Arabic","Amiri",serif;font-size:20px;color:#0b6b52;direction:rtl}
+.ar-card span.goal{display:block;font-size:14px;color:#5f6d66;line-height:1.6;margin-top:8px}
+.ar-card .ar-n{display:inline-block;margin-top:12px;font-size:13px;font-weight:bold;color:#0b6b52;background:#eaf5ef;border-radius:999px;padding:4px 10px}
+.ar-card.on{border-color:#092b24;box-shadow:0 3px 0 rgba(9,43,36,.2)}
 .ar-row{display:flex;align-items:center;gap:14px;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;padding:14px 16px;margin-bottom:10px;text-decoration:none;color:#092b24;min-height:64px}
-.ar-row b{font-size:17px;display:block}
-.ar-row span{font-size:14px;color:#6b7a72}
+.ar-row .ttl{font-size:17px;font-weight:bold;display:block}
+.ar-row .ttl-ar{font-family:"Traditional Arabic","Amiri",serif;font-size:20px;display:block;direction:rtl}
+.ar-row .sub{font-size:13px;color:#6b7a72;display:block;margin-top:2px}
 .ar-row .go{margin-left:auto;color:#d6ad58;font-weight:bold;font-size:20px}
+.ar-row.soon{opacity:.62;cursor:default}
+.ar-row .soon-tag{margin-left:auto;font-size:13px;font-weight:bold;color:#8a7a4e;background:#f6efd9;border-radius:999px;padding:5px 12px}
 .ar-empty{color:#6b7a72;background:#fffdf6;border:2px dashed #e6dfc9;border-radius:14px;padding:18px;text-align:center}
-@media(min-width:760px){.ar-lessons{max-width:760px}}
 </style>
 <script defer src="/assets/pages.js"></script>
 </head>
@@ -53,58 +56,82 @@
   </nav>
 </header>
 <div class="ar-hero">
-  <h1>Learn Arabic</h1>
-  <p data-en="Modern Standard Arabic, from the first letters to B2. Short lessons: a word table, one clear rule, and a sentence you say out loud." data-ar="الفصحى من أول الحروف لحد B2. دروس قصيرة: جدول كلمات، قاعدة واحدة واضحة، وجملة تقولها بصوت عالٍ.">Modern Standard Arabic, from the first letters to B2. Short lessons: a word table, one clear rule, and a sentence you say out loud.</p>
+  <h1 id="arTitle" data-en="Learn Arabic" data-ar="تعلّم العربية">Learn Arabic</h1>
+  <p id="arSub" data-en="Fusha Arabic from the alphabet to C2. Short lessons, and every lesson asks you to say it out loud." data-ar="الفصحى من الحروف إلى مستوى C2. دروس قصيرة، وفي كل درس جمل تقولها بصوت عالٍ.">Fusha Arabic from the alphabet to C2. Short lessons, and every lesson asks you to say it out loud.</p>
+  <p class="policy" id="arPolicy"></p>
 </div>
 <main class="ar-wrap">
-  <h2 style="margin:0 0 6px;font-size:20px" data-en="Choose your level" data-ar="اختار مستواك">Choose your level</h2>
   <div class="ar-lv" id="arLevels"></div>
-  <div class="ar-lessons" id="arLessons"><div class="ar-empty" data-en="Pick a level to see its lessons." data-ar="اختار مستوى علشان تشوف دروسه.">Pick a level to see its lessons.</div></div>
+  <div id="arLessons"><div class="ar-empty" data-en="Pick a level to see its lessons." data-ar="اختار مستوى علشان تشوف دروسه.">Pick a level to see its lessons.</div></div>
 </main>
 <script>
-var LEVELS=[
- {id:"a1",name:"A1",en:"The first steps: greetings, names, numbers, simple sentences.",ar:"الخطوات الأولى: السلام، الأسماء، الأرقام، جمل بسيطة."},
- {id:"a2",name:"A2",en:"Everyday life: shopping, family, time, travel.",ar:"الحياة اليومية: السوق، العيلة، الوقت، السفر."},
- {id:"b1",name:"B1",en:"Longer texts and conversation on familiar topics.",ar:"نصوص أطول ومحادثة في مواضيع مألوفة."},
- {id:"b2",name:"B2",en:"Fluent reading and discussion, with grammar in depth.",ar:"قراءة ومناقشة بطلاقة، ونحو بعمق."}
-];
-var CACHE={};
-function t(en,ar){return (document.documentElement.lang==="ar")?ar:en;}
+var INDEX=null, OPEN=null, CACHE={};
+function lang(){return document.documentElement.lang==="ar"?"ar":"en";}
+function pick(o){if(!o)return "";return (typeof o==="string")?o:(o[lang()]||o.en||o.ar||"");}
+function t(en,ar){return lang()==="ar"?ar:en;}
 function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+function drawHead(){
+  if(!INDEX)return;
+  var s=INDEX.section||{};
+  document.getElementById("arTitle").textContent=pick(s.title)||t("Learn Arabic","تعلّم العربية");
+  document.getElementById("arSub").textContent=pick(s.subtitle)||"";
+  document.getElementById("arPolicy").textContent=pick(s.policy)||"";
+}
 function drawLevels(){
-  var box=document.getElementById("arLevels"); box.innerHTML="";
-  LEVELS.forEach(function(l){
-    var a=el("a","ar-card"); a.href="#"+l.id;
-    a.appendChild(el("b",null,l.name));
-    a.appendChild(el("span",null,t(l.en,l.ar)));
-    var n=CACHE[l.id]?CACHE[l.id].lessons.length:null;
-    if(n!=null)a.appendChild(el("span","ar-n",n+(n===1?t(" lesson"," درس"):t(" lessons"," درس"))));
-    a.onclick=function(e){e.preventDefault();open(l.id);};
-    box.appendChild(a);
+  var box=document.getElementById("arLevels"); if(!box||!INDEX)return; box.innerHTML="";
+  (INDEX.levels||[]).forEach(function(l){
+    var c=el("div","ar-card"+(OPEN===l.level?" on":""));
+    c.appendChild(el("b",null,l.level+" — "+pick(l.title)));
+    if(lang()==="ar")c.appendChild(el("div","lv-ar",pick(l.title)));
+    c.appendChild(el("span","goal",pick(l.goal)));
+    var ready=l.readyCount||0, total=l.lessonCount||0;
+    c.appendChild(el("span","ar-n",total+" "+t("lessons","درس")+" · "+ready+" "+t("ready","جاهز")));
+    c.onclick=function(){openLevel(l.level);};
+    box.appendChild(c);
   });
 }
-function open(id){
+function openLevel(level){
+  OPEN=level;
   var box=document.getElementById("arLessons");
   box.innerHTML='<div class="ar-empty">'+t("Loading…","جارٍ التحميل…")+'</div>';
-  document.querySelectorAll(".ar-card").forEach(function(c){c.classList.remove("on");});
-  var idx=LEVELS.map(function(l){return l.id;}).indexOf(id);
-  var cards=document.querySelectorAll(".ar-card"); if(cards[idx])cards[idx].classList.add("on");
-  function show(d){
-    box.innerHTML="";
-    if(!d.lessons.length){box.appendChild(el("div","ar-empty",t("The lessons for this level are being added.","دروس المستوى ده بتتضاف.")));return;}
-    d.lessons.forEach(function(ls){
-      var a=el("a","ar-row"); a.href="/arabic/lesson/?level="+encodeURIComponent(id)+"&id="+encodeURIComponent(ls.id);
-      var w=el("div"); w.appendChild(el("b",null,ls.title)); if(ls.sub)w.appendChild(el("span",null,ls.sub));
-      a.appendChild(w); a.appendChild(el("span","go","→")); box.appendChild(a);
-    });
-  }
-  if(CACHE[id]){show(CACHE[id]);return;}
-  fetch("/assets/arabic/"+id+".json",{credentials:"same-origin"}).then(function(r){return r.json();}).then(function(d){
-    CACHE[id]=d; drawLevels(); show(d);
-  }).catch(function(){box.innerHTML='<div class="ar-empty">'+t("Could not load this level.","تعذر تحميل المستوى.")+'</div>';});
+  drawLevels();
+  var entry=(INDEX.levels||[]).filter(function(l){return l.level===level;})[0];
+  if(!entry){box.innerHTML='<div class="ar-empty">'+t("This level is not here yet.","المستوى ده لسه مش موجود.")+'</div>';return;}
+  function show(d){ renderLessons(d); }
+  if(CACHE[level]){show(CACHE[level]);return;}
+  fetch("/assets/arabic/"+entry.file,{credentials:"same-origin"}).then(function(r){return r.json();}).then(function(d){CACHE[level]=d;show(d);})
+  .catch(function(){box.innerHTML='<div class="ar-empty">'+t("Could not load this level.","تعذر تحميل المستوى.")+'</div>';});
 }
-window.__afterLang=function(){drawLevels();};
-drawLevels();
+function renderLessons(d){
+  var box=document.getElementById("arLessons"); box.innerHTML="";
+  var lv=el("div"); lv.style.cssText="display:flex;align-items:center;gap:10px;margin:6px 0 14px";
+  lv.appendChild(el("h2",null,d.level+" — "+pick(d.levelTitle)));
+  box.appendChild(lv);
+  var goal=el("p",null,pick(d.levelGoal)); goal.style.cssText="color:#5f6d66;font-size:15px;line-height:1.7;margin:0 0 16px";
+  box.appendChild(goal);
+  (d.lessons||[]).forEach(function(ls){
+    var ready=(ls.status==="ready");
+    var row=el(ready?"a":"div","ar-row"+(ready?"":" soon"));
+    if(ready)row.href="/arabic/lesson/"+encodeURIComponent(ls.id);
+    var w=el("div");
+    if(lang()==="ar"&&ls.title&&ls.title.ar)w.appendChild(el("span","ttl-ar",ls.title.ar));
+    else w.appendChild(el("span","ttl",pick(ls.title)));
+    var sub=ls.focus?pick(ls.focus):(ls.goal?pick(ls.goal):"");
+    if(sub)w.appendChild(el("span","sub",sub));
+    row.appendChild(w);
+    row.appendChild(ready?el("span","go","→"):el("span","soon-tag",t("Coming soon","قريبًا")));
+    box.appendChild(row);
+  });
+}
+window.addEventListener("load",function(){
+  fetch("/assets/arabic/index.json",{credentials:"same-origin"}).then(function(r){return r.json();}).then(function(d){
+    INDEX=d; drawHead(); drawLevels();
+    if(OPEN)openLevel(OPEN);
+  }).catch(function(){
+    document.getElementById("arLessons").innerHTML='<div class="ar-empty">'+t("Could not load the section.","تعذر تحميل القسم.")+'</div>';
+  });
+  new MutationObserver(function(){drawHead();drawLevels();if(OPEN&&CACHE[OPEN])renderLessons(CACHE[OPEN]);}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+});
 </script>
 <script defer src="/assets/header-hide.js"></script>
 </body>

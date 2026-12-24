@@ -1,0 +1,123 @@
+{
+  "schema": "arabic-audio-list/1",
+  "generated": "2026-12-24",
+  "note": {
+    "ar": "كُلُّ مِلَفٍّ يُقْرَأُ مَرَّةً وَاحِدَةً، بِصَوْتٍ وَاضِحٍ وَعَلَى مَهْلٍ، بِلَا مُوسِيقَى وَلَا خَلْفِيَّةٍ.",
+    "en": "Each file is read once, clearly and slowly, with no music and no background sound."
+  },
+  "count": 14,
+  "files": [
+    {
+      "file": "a1-01-alphabet.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "alphabet",
+      "ar": "أَلِف، بَاء، تَاء، ثَاء، جِيم، حَاء، خَاء، دَال، ذَال، رَاء، زَاي، سِين، شِين، صَاد، ضَاد، طَاء، ظَاء، عَيْن، غَيْن، فَاء، قَاف، كَاف، لَام، مِيم، نُون، هَاء، وَاو، يَاء",
+      "en": "The twenty-eight letters in order, by their names."
+    },
+    {
+      "file": "a1-01-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "بَاب",
+      "en": "door"
+    },
+    {
+      "file": "a1-01-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "بَيْت",
+      "en": "house"
+    },
+    {
+      "file": "a1-01-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "كِتَاب",
+      "en": "book"
+    },
+    {
+      "file": "a1-01-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "قَلَم",
+      "en": "pen"
+    },
+    {
+      "file": "a1-01-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "مَاء",
+      "en": "water"
+    },
+    {
+      "file": "a1-01-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "وَلَد",
+      "en": "boy"
+    },
+    {
+      "file": "a1-01-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "بِنْت",
+      "en": "girl"
+    },
+    {
+      "file": "a1-01-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "يَد",
+      "en": "hand"
+    },
+    {
+      "file": "a1-01-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "شَمْس",
+      "en": "sun"
+    },
+    {
+      "file": "a1-01-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "قَمَر",
+      "en": "moon"
+    },
+    {
+      "file": "a1-01-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "sentence",
+      "ar": "هَذَا بَابٌ.",
+      "en": "This is a door."
+    },
+    {
+      "file": "a1-01-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "sentence",
+      "ar": "هَذَا كِتَابٌ.",
+      "en": "This is a book."
+    },
+    {
+      "file": "a1-01-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "sentence",
+      "ar": "هَذِهِ يَدٌ.",
+      "en": "This is a hand."
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "schema": "arabic-course/1",
+  "version": "1.0",
+  "generated": "2026-12-24",
+  "level": "C1",
+  "levelTitle": {
+    "ar": "المُسْتَوَى الخَامِس: المُتَقَدِّم",
+    "en": "Level C1: Advanced"
+  },
+  "levelGoal": {
+    "ar": "أَنْ تَقْرَأَ النُّصُوصَ الأَدَبِيَّةَ وَالتُّرَاثِيَّةَ، وَأَنْ تَعْرِفَ أَسَالِيبَ البَلَاغَةِ، وَأَنْ تُفَرِّقَ بَيْنَ المُتَرَادِفَاتِ، وَأَنْ تَكْتُبَ مَقَالَةً قَصِيرَةً بِفُصْحَى سَلِيمَةٍ.",
+    "en": "Read literary and classical texts, know the figures of Arabic rhetoric, tell synonyms apart, and write a short essay in sound Fusha."
+  },
+  "lessonCount": 16,
+  "readyCount": 0,
+  "lessons": [
+    {
+      "id": "c1-01",
+      "order": 1,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "التَّشْبِيه",
+        "en": "Simile"
+      },
+      "focus": {
+        "en": "أركان التشبيه الأربعة: المشبَّه، المشبَّه به، أداة التشبيه، وجه الشبه."
+      }
+    },
+    {
+      "id": "c1-02",
+      "order": 2,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "الاِسْتِعَارَة",
+        "en": "Metaphor"
+      },
+      "focus": {
+        "en": "الاستعارة التصريحية والمكنية، وكيف تُقرأ في نص."
+      }
+    },
+    {
+      "id": "c1-03",
+      "order": 3,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "الكِنَايَةُ وَالمَجَاز",
+        "en": "Metonymy and Figurative Speech"
+      },
+      "focus": {
+        "en": "كناية عن صفة، وكناية عن نسبة، والمجاز المرسل."
+      }
+    },
+    {
+      "id": "c1-04",
+      "order": 4,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "الفُرُوقُ بَيْنَ المُتَرَادِفَات: الأَفْعَال",
+        "en": "Nuances Between Synonyms: Verbs"
+      },
+      "focus": {
+        "en": "جلس/قعد، نظر/رأى/أبصر، قال/تكلم/نطق."
+      }
+    },
+    {
+      "id": "c1-05",
+      "order": 5,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "الفُرُوقُ بَيْنَ المُتَرَادِفَات: الأَسْمَاءُ وَالصِّفَات",
+        "en": "Nuances Between Synonyms: Nouns and Adjectives"
+      },
+      "focus": {
+        "en": "حزن/كمد/غم، بخيل/شحيح/ضنين."
+      }
+    },
+    {
+      "id": "c1-06",
+      "order": 6,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "التَّعْبِيرَاتُ الاِصْطِلَاحِيَّةُ الفُصْحَى",
+        "en": "Fusha Idioms"
+      },
+      "focus": {
+        "en": "على قدم وساق، في ذمته، أخذ عليه، بذل وسعه. بمعناها لا حرفيًّا."
+      }
+    },
+    {
+      "id": "c1-07",
+      "order": 7,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "الأَمْثَالُ العَرَبِيَّة",
+        "en": "Arabic Proverbs"
+      },
+      "focus": {
+        "en": "أمثال الفصحى ومعانيها ومناسباتها."
+      }
+    },
+    {
+      "id": "c1-08",
+      "order": 8,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "الأُسْلُوبُ الأَدَبِيُّ: الوَصْف",
+        "en": "Literary Style: Description"
+      },
+      "focus": {
+        "en": "وصف المكان والشخص بإيجاز بليغ."
+      }
+    },
+    {
+      "id": "c1-09",
+      "order": 9,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "الأُسْلُوبُ الأَدَبِيُّ: السَّرْد",
+        "en": "Literary Style: Narration"
+      },
+      "focus": {
+        "en": "السرد بضمير الغائب والأول، وترتيب الحدث."
+      }
+    },
+    {
+      "id": "c1-10",
+      "order": 10,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "نَصٌّ تُرَاثِيٌّ مُبَسَّط (١)",
+        "en": "A Simplified Classical Text I"
+      },
+      "focus": {
+        "en": "نص من الأدب القديم مبسَّط اللغة، مشروح كلمة كلمة."
+      }
+    },
+    {
+      "id": "c1-11",
+      "order": 11,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "نَصٌّ تُرَاثِيٌّ مُبَسَّط (٢)",
+        "en": "A Simplified Classical Text II"
+      },
+      "focus": {
+        "en": "نص تراثي ثانٍ، مع أسئلة فهم واستخراج."
+      }
+    },
+    {
+      "id": "c1-12",
+      "order": 12,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "الاِشْتِقَاق",
+        "en": "Word Derivation"
+      },
+      "focus": {
+        "en": "من الجذر إلى الفعل والمصدر واسم الفاعل والمفعول."
+      }
+    },
+    {
+      "id": "c1-13",
+      "order": 13,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "الأَخْطَاءُ الشَّائِعَةُ فِي الفُصْحَى",
+        "en": "Common Mistakes in Fusha"
+      },
+      "focus": {
+        "en": "أخطاء شائعة في الإعراب والضمائر وحروف الجر."
+      }
+    },
+    {
+      "id": "c1-14",
+      "order": 14,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "كِتَابَةٌ: المَقَالَةُ القَصِيرَة",
+        "en": "Writing a Short Essay"
+      },
+      "focus": {
+        "en": "مقدمة وثلاث فقرات وخاتمة، بلغة فصحى."
+      }
+    },
+    {
+      "id": "c1-15",
+      "order": 15,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "المُنَاظَرَةُ المُؤَدَّبَة",
+        "en": "Polite Debate"
+      },
+      "focus": {
+        "en": "إقامة الحجة، والاعتراض بأدب، والتراجع عند الظهور."
+      }
+    },
+    {
+      "id": "c1-16",
+      "order": 16,
+      "level": "C1",
+      "status": "planned",
+      "title": {
+        "ar": "مُرَاجَعَةُ المُسْتَوَى الخَامِس",
+        "en": "Review of Level C1"
+      },
+      "focus": {
+        "en": "تمارين مختلطة على المستوى كله."
+      }
+    }
+  ]
+}
