@@ -147,7 +147,12 @@ body.compact .tb[data-tool="brush"],body.compact .tb[data-tool="chalk"],body.com
 @media(max-width:560px){
   #sheet{align-items:flex-start!important}
   .tpcard{max-height:none!important;padding-bottom:26px!important}
-  body #zoomctl{background:#fff!important;color:#1d4ed8!important;border:1.5px solid #cddcf7;box-shadow:0 6px 18px #0b25451f}
+  @media(max-width:600px){
+  .tools{max-height:25vh;overflow-y:auto}
+  body.compact .tools .group[data-more]{display:none}
+  body.compact .tools.moreOff .group[data-more]{display:none}
+}
+body #zoomctl{background:#fff!important;color:#1d4ed8!important;border:1.5px solid #cddcf7;box-shadow:0 6px 18px #0b25451f}
   body #zoomctl button{color:#1d4ed8!important}
   body #zoomctl .lvl{color:#1d4ed8!important}
   #hint{max-width:70vw;font-size:11px}
@@ -182,7 +187,6 @@ body{background:#eef3fb}
 #zoomctl button{color:#fff}
 #hint{background:#1d4ed8ee}
 .tools.moreOff .group:has(#recBtn){display:inline-flex!important}
-.tools.moreOff .group:has(#pdfOpenBtn){display:inline-flex!important}
 #pdfOpenBtn{background:#fff5fa;border-color:#f7b8d8}
 body.compact #recBtn{background:#dc2626;border-color:#dc2626;color:#fff!important}
 /* --- touch & responsive hardening (iPad first) --- */
