@@ -765,7 +765,8 @@
         fin.appendChild(cbtn);
         body.appendChild(fin);
       }
-      if (L.pdf) {
+      /* the Sheikh decided no lesson PDFs on the site for now - the row stays out until he asks for it */
+      if (false && L.pdf) {
         var pdfRow = el("div", "rd-pdf");
         var a = el("a", "ag-btn ghost", "Full lesson file");
         a.href = L.pdf;
