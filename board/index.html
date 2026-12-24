@@ -140,6 +140,10 @@ body.compact .tb[data-tool="brush"],body.compact .tb[data-tool="chalk"],body.com
 .tp-grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .tp-grp .tp-h{flex:1 0 100%}
 .tp-grp .lbl{display:none!important}
+.tp-cell{display:flex;flex-direction:column;align-items:center;gap:4px;width:66px}
+.tp-cell .cap{font-size:10.5px;line-height:1.15;color:#334155;text-align:center;max-width:66px;word-break:break-word;font-weight:600}
+.tp-cell.book .cap{color:#be123c;font-size:11px}
+.tp-cell.book .tb{background:#fff1f6!important;border-color:#f472b6!important;box-shadow:0 0 0 2px #fbcfe8}
 .tpcard[dir="ltr"]{text-align:left}
 .tpcard[dir="ltr"] h3{text-align:left}
 .tpcard[dir="ltr"] .tp-h{text-align:left}
@@ -689,6 +693,82 @@ function loadPdfJs(cb){
   sc.onload=function(){try{pdfjsLib.GlobalWorkerOptions.workerSrc="/assets/pdfjs/pdf.worker.min.js";}catch(e){}cb();};
   sc.onerror=function(){toast("مش قادر أحمّل قارئ PDF");};
   document.head.appendChild(sc);
+}
+function insertPdfPages(pdf){
+  var count=Math.min(pdf.numPages,40),base=state.cur+1,i=0;
+  var targetW=Math.min(1400,Math.max(900,Math.round(W*1.1)));
+  (function nextPage(){
+    if(i>=count){state.cur=base;updatePages();drawScene();toast("Opened "+count+" pages - write over them with any tool");return;}
+    pdf.getPage(i+1).then(function(page){
+      var vp=page.getViewport({scale:1});
+      var v2=page.getViewport({scale:targetW/vp.width});
+      var cv=document.createElement("canvas");
+      cv.width=Math.round(v2.width);cv.height=Math.round(v2.height);
+      page.render({canvasContext:cv.getContext("2d"),viewport:v2}).promise.then(function(){
+        var pg=newPage("plain");
+        pg.s.push(["img",cv.toDataURL("image/jpeg",0.85),0,0,cv.width,cv.height]);
+        state.pages.splice(base+i,0,pg);i++;nextPage();
+      }).catch(function(){i++;nextPage();});
+    }).catch(function(){i++;nextPage();});
+  })();
+}
+function insertPhotoAsPage(dataUrl,w0,h0){
+  var im=new Image();
+  im.onload=function(){
+    var targetW=Math.min(1400,Math.max(900,Math.round(W*1.1)));
+    var sc2=Math.min(targetW/im.width,1400/im.height);
+    var pg=newPage("plain");
+    pg.s.push(["img",dataUrl,0,0,Math.round(im.width*sc2),Math.round(im.height*sc2)]);
+    state.cur=state.pages.length-1;updatePages();drawScene();
+    toast("Page added - write over it with any tool");
+  };
+  im.src=dataUrl;
+}
+function openBookFromLink(){
+  openSheet('<h3>Open a book from a link</h3><div style="font-size:13px;color:#3a3a2e;line-height:1.7">Paste a direct PDF link (it must end with .pdf and allow downloading).</div>'+
+    '<div class="row" style="margin-top:8px"><input type="text" id="bookUrl" placeholder="https://…/book.pdf"></div>'+
+    '<div class="row"><button id="bookGo">Open</button><button class="ghost" id="bookBack">Back</button></div>');
+  $("bookBack").onclick=openBookSheet;
+  $("bookGo").onclick=function(){
+    var u=($("bookUrl").value||"").trim();
+    if(!/^https?:\/\//i.test(u)){toast("That does not look like a link");return;}
+    toast("Opening the file…");
+    loadPdfJs(function(){
+      pdfjsLib.getDocument({url:u}).promise.then(function(pdf){insertPdfPages(pdf);}).catch(function(){toast("Could not open that link - download the PDF and use From device instead");});
+    });
+  };
+}
+function openBookFromCamera(){
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){toast("This browser does not support the camera");return;}
+  openSheet('<h3>Photograph a page</h3><div style="font-size:13px;color:#3a3a2e">Point the camera at the page, then tap Capture.</div>'+
+    '<div style="margin:10px 0;border-radius:12px;overflow:hidden;background:#000"><video id="bookCam" playsinline muted style="width:100%;display:block"></video></div>'+
+    '<div class="row"><button id="bookShot">Capture</button><button class="ghost" id="bookCamOff">Cancel</button></div>');
+  var v=$("bookCam"),st=null;
+  navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:"environment"},width:{ideal:1920}}}).then(function(ms){
+    st=ms;v.srcObject=ms;v.play().catch(function(){});
+  }).catch(function(){toast("The camera permission was refused");closeSheet();});
+  $("bookCamOff").onclick=function(){try{if(st)st.getTracks().forEach(function(t){t.stop();});}catch(e){}closeSheet();};
+  $("bookShot").onclick=function(){
+    try{
+      var cv=document.createElement("canvas");cv.width=v.videoWidth||1280;cv.height=v.videoHeight||960;
+      cv.getContext("2d").drawImage(v,0,0,cv.width,cv.height);
+      var url=cv.toDataURL("image/jpeg",0.9);
+      if(st)st.getTracks().forEach(function(t){t.stop();});
+      closeSheet();insertPhotoAsPage(url,cv.width,cv.height);
+    }catch(e){toast("Could not take the photo - try again");}
+  };
+}
+function openBookSheet(){
+  openSheet('<h3>Open a book</h3><div style="font-size:13px;color:#3a3a2e;line-height:1.8">Choose where the book comes from:</div>'+
+    '<div class="row" style="margin-top:10px;flex-direction:column;align-items:stretch">'+
+    '<button id="bookDev">From my device (PDF)</button>'+
+    '<button id="bookLink">From a link</button>'+
+    '<button id="bookCam2">Take a photo of a page</button>'+
+    '<button class="ghost" id="bookCancel">Cancel</button></div>');
+  $("bookDev").onclick=function(){closeSheet();openPdfImport();};
+  $("bookLink").onclick=openBookFromLink;
+  $("bookCam2").onclick=openBookFromCamera;
+  $("bookCancel").onclick=closeSheet;
 }
 function openPdfImport(){
   var inp=document.createElement("input");inp.type="file";inp.accept="application/pdf,.pdf";
@@ -2284,7 +2364,7 @@ $("pngBtn").onclick=exportPNG;
 $("pdfBtn").onclick=exportPDF;
 $("lettersBtn").onclick=openLetters;
 $("imgBtn").onclick=askImage;
-$("pdfOpenBtn").onclick=openPdfImport;
+$("pdfOpenBtn").onclick=openBookSheet;
 $("keysBtn").onclick=openKeys;
 $("lensBtn").onclick=function(){lensOn=!lensOn;this.classList.toggle("on",lensOn);if(!lensOn)lensPt=null;drawOverlay();toast(lensOn?"العدسة شغالة — حرّك إصبعك":"العدسة اتقفلت");};
 $("counterBtn").onclick=openCounter;
@@ -2320,6 +2400,20 @@ function openToolPanel(){
     html+='<div class="tp-grp"><div class="tp-h">'+t+'</div>'+g.innerHTML+'</div>';
   });
   openSheet('<h3>كل الأدوات</h3><div id="tpBody">'+html+'</div><div class="row" style="justify-content:center;margin-top:12px"><button class="ghost" id="tpClose">تم</button></div>');
+  var body2=document.getElementById("tpBody");
+  if(body2){
+    [].forEach.call(body2.querySelectorAll(".tb,.sw"),function(b){
+      if(b.parentNode&&b.parentNode.classList&&b.parentNode.classList.contains("tp-cell"))return;
+      var cap=b.getAttribute("title")||b.id||"";
+      cap=(window.__blang==="ar")?cap:(window.__tr?window.__tr(cap):cap);
+      cap=cap.split("(")[0].split(":")[0].split(" — ")[0].split(" - ")[0].trim();
+      if(cap.length>20)cap=cap.slice(0,19)+"…";
+      if(b.id==="pdfOpenBtn")cap="Open book";
+      var cell=document.createElement("div");cell.className="tp-cell"+(b.id==="pdfOpenBtn"?" book":"");
+      b.parentNode.insertBefore(cell,b);cell.appendChild(b);
+      var sp=document.createElement("div");sp.className="cap";sp.textContent=cap;cell.appendChild(sp);
+    });
+  }
   var card=document.querySelector(".sheet .card");if(card){card.classList.add("tpcard");card.setAttribute("dir",(window.__blang==="ar")?"rtl":"ltr");}
   var c=$("tpClose");if(c)c.onclick=closeSheet;
 }
