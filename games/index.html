@@ -75,6 +75,7 @@
       var qs=(id.indexOf("questions/")===0?id.split("/")[1]:"").split(":");
       AcademyGames.mountQuestions(root,{science:qs[0]||"",section:qs[1]||"",level:qs[2]||"",onBack:function(){location.hash="";}});return;
     }
+    if(id.indexOf("hajji/")===0){AcademyGames.play("hajji-game",root,{});return;}
     var known=AcademyGames.games.some(function(g){return g.id===id;});
     if(known){AcademyGames.play(id,root,{});return;}
     AcademyGames.mountHub(root,{hideTitle:true});

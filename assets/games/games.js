@@ -1566,16 +1566,191 @@
         };
         var cpu = h("button", "ag-btn ghost", "Play against the computer");
         cpu.onclick = function () { mode = "cpu"; names = [(inX.value || "").trim() || "You", "Computer"]; newRound(); };
-        acts.appendChild(go); acts.appendChild(cpu);
+        var online = h("button", "ag-btn ghost", "Play with a link (two phones)");
+        online.onclick = function () { names[0] = (inX.value || "").trim() || "Player 1"; saveNames(names); onlineScreen(); };
+        acts.appendChild(go); acts.appendChild(cpu); acts.appendChild(online);
         stage.appendChild(acts);
         try { inX.focus(); } catch (e) {}
       }
 
       function who(side) { return side === "X" ? names[0] : names[1]; }
 
-      function newRound() {
+      /* ---------- two phones, one board: a free WebRTC link, no account and no payment ----------
+         The first player opens a room and sends the link; the other opens it. The two browsers
+         talk to each other directly (PeerJS only introduces them). If the link cannot be made,
+         the game says so and two players can still share one screen. */
+      var conn = null, mySide = "X", online = false, roomCode = "", myName = "";
+
+      function loadPeer(cb) {
+        if (window.Peer) { cb(null); return; }
+        var sc = document.createElement("script");
+        sc.src = "/assets/games/peerjs.min.js";
+        sc.onload = function () { cb(window.Peer ? null : new Error("no Peer")); };
+        sc.onerror = function () { cb(new Error("could not load")); };
+        document.head.appendChild(sc);
+      }
+      function newCode() {
+        var A = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", out = "";
+        for (var i = 0; i < 5; i++) out += A.charAt(Math.floor(Math.random() * A.length));
+        return out;
+      }
+      function linkFor(code) {
+        var base = location.origin + location.pathname;
+        return base + "#hajji/" + code;
+      }
+      function send(obj) {
+        try { if (conn && conn.open) conn.send(obj); } catch (e) {}
+      }
+      function waitBox(title, text, code) {
+        clear(stage);
+        api.meta("Online");
+        stage.appendChild(h("div", "ag-prompt ag-center", title));
+        stage.appendChild(h("div", "ag-hint ag-center", text));
+        if (code) {
+          var box = h("div", "ag-ayah-wrap");
+          var link = linkFor(code);
+          var l = h("div", "ag-en", esc(link));
+          l.style.cssText = "word-break:break-all;font-size:14px;text-align:center";
+          box.appendChild(h("div", "ag-ayah", esc(code)));
+          box.appendChild(l);
+          stage.appendChild(box);
+          var acts = h("div", "ag-actions");
+          var copy = h("button", "ag-btn", "Copy the link");
+          copy.onclick = function () {
+            var done = function () { copy.textContent = "Copied"; };
+            try {
+              if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(link).then(done, done); }
+              else { var t = document.createElement("textarea"); t.value = link; document.body.appendChild(t); t.select(); document.execCommand("copy"); document.body.removeChild(t); done(); }
+            } catch (e) { done(); }
+          };
+          acts.appendChild(copy);
+          stage.appendChild(acts);
+        }
+        var back = h("div", "ag-actions");
+        var b = h("button", "ag-btn ghost", "\u2190 Back");
+        b.onclick = function () { if (conn) { try { conn.close(); } catch (e) {} conn = null; } setup(); };
+        back.appendChild(b);
+        stage.appendChild(back);
+      }
+
+      function onlineScreen() {
+        clear(stage);
+        api.meta("Online");
+        stage.appendChild(h("div", "ag-prompt ag-center", "Play with a link"));
+        stage.appendChild(h("div", "ag-hint ag-center", "Open a game and send the link, or type the code your friend sent you. Nothing to install and nothing to pay."));
+        var acts = h("div", "ag-actions");
+        var create = h("button", "ag-btn", "Open a game");
+        create.onclick = function () { hostGame(); };
+        acts.appendChild(create);
+        stage.appendChild(acts);
+
+        var box = h("div", "ag-ayah-wrap");
+        box.appendChild(h("div", "ag-en", "Or join with a code"));
+        var inp = h("input", "");
+        inp.type = "text";
+        inp.maxLength = 5;
+        inp.placeholder = "ABC12";
+        inp.setAttribute("aria-label", "Game code");
+        inp.style.cssText = "width:100%;padding:12px 14px;border:2px solid #e6dfc9;border-radius:10px;font-size:22px;letter-spacing:4px;text-align:center;text-transform:uppercase;margin:6px 0 12px;background:#fff;color:#092b24;font-family:Arial";
+        box.appendChild(inp);
+        var join = h("button", "ag-btn", "Join the game");
+        join.onclick = function () {
+          var code = (inp.value || "").trim().toUpperCase();
+          if (code.length < 4) { setFb(fb, false, "Type the five letters of the code."); return; }
+          joinGame(code);
+        };
+        box.appendChild(join);
+        stage.appendChild(box);
+        var back = h("div", "ag-actions");
+        var b = h("button", "ag-btn ghost", "\u2190 Back");
+        b.onclick = setup;
+        back.appendChild(b);
+        stage.appendChild(back);
+        var m = (location.hash || "").match(/hajji\/([A-Za-z0-9]{4,6})/);
+        if (m) { inp.value = m[1].toUpperCase(); }
+      }
+
+      function hostGame() {
+        myName = (names[0] || "").trim() || "Player 1";
+        var code = newCode();
+        roomCode = code;
+        waitBox("Waiting for the other player", "Send this link. The game starts as soon as they open it.", code);
+        loadPeer(function (err) {
+          if (err) { waitBox("The link is not available", "Could not load the connection. Two players can still share one screen.", ""); return; }
+          var peer = new Peer("hajji-" + code, { debug: 0 });
+          peer.on("open", function () {});
+          peer.on("error", function () {
+            waitBox("The link is not available", "Could not open the game right now. Two players can still share one screen.", code);
+          });
+          peer.on("connection", function (c) {
+            conn = c;
+            c.on("open", function () {
+              mySide = "X";
+              names = [myName || "Player 1", "Player 2"];
+              send({ t: "hello", name: myName });
+              startOnline();
+            });
+            c.on("data", applyRemote);
+            c.on("close", function () { if (online) setFb(fb, false, "The other player left the game."); });
+          });
+        });
+      }
+
+      function joinGame(code) {
+        myName = (names[0] || "").trim();
+        if (!myName || myName === "Player 1") myName = "Player 2";
+        roomCode = code;
+        waitBox("Joining " + code, "One moment, connecting\u2026", "");
+        loadPeer(function (err) {
+          if (err) { waitBox("The link is not available", "Could not load the connection. Two players can still share one screen.", ""); return; }
+          var peer = new Peer({ debug: 0 });
+          peer.on("open", function () {
+            conn = peer.connect("hajji-" + code, { reliable: true });
+            conn.on("open", function () {
+              mySide = "O";
+              names = ["Player 1", myName || "Player 2"];
+              send({ t: "hello", name: myName });
+              startOnline();
+            });
+            conn.on("data", applyRemote);
+            conn.on("close", function () { if (online) setFb(fb, false, "The other player left the game."); });
+          });
+          peer.on("error", function () {
+            waitBox("Could not join", "Check the code, or ask for a new link.", "");
+          });
+          setTimeout(function () {
+            if (!online) waitBox("Could not join", "No answer from that code. Ask your friend to open the game again.", "");
+          }, 12000);
+        });
+      }
+
+      function startOnline() {
+        online = true; mode = "online"; starter = "X";
+        newRound();
+      }
+
+      function applyRemote(msg) {
+        if (!msg || !msg.t) return;
+        if (msg.t === "hello") {
+          var other = (msg.name || "").trim() || (mySide === "X" ? "Player 2" : "Player 1");
+          names = mySide === "X" ? [myName || "Player 1", other] : [other, myName || "Player 2"];
+          saveNames(names); paint(); return;
+        }
+        if (msg.t === "move" && typeof msg.i === "number") {
+          if (board[msg.i]) return;
+          board[msg.i] = msg.side === "X" ? "X" : "O";
+          turn = board[msg.i] === "X" ? "O" : "X";
+          paint();
+          finish();
+          return;
+        }
+        if (msg.t === "reset") { starter = msg.starter || "X"; newRound(true); }
+      }
+
+      function newRound(remote) {
         board = ["", "", "", "", "", "", "", "", ""];
         turn = starter; over = false;
+        if (mode === "online" && !remote) send({ t: "reset", starter: starter });
         clear(stage);
         var bar = h("div", "ag-bar");
         bar.style.marginBottom = "6px";
@@ -1629,7 +1804,11 @@
         var w = winner(board);
         if (w) w.line.forEach(function (i) { grid.children[i].classList.add("win"); });
         if (over) turnEl.textContent = "";
-        else turnEl.innerHTML = esc(who(turn)) + " to play <span style=\"font-weight:800\">(" + turn + ")</span>";
+        else if (mode === "online") {
+          turnEl.innerHTML = turn === mySide
+            ? "Your turn <span style=\"font-weight:800\">(" + turn + ")</span>"
+            : "Waiting for " + esc(who(turn)) + " <span style=\"font-weight:800\">(" + turn + ")</span>";
+        } else turnEl.innerHTML = esc(who(turn)) + " to play <span style=\"font-weight:800\">(" + turn + ")</span>";
       }
       function finish() {
         var w = winner(board);
@@ -1670,15 +1849,20 @@
       function tap(i) {
         if (over || board[i]) return;
         if (mode === "cpu" && turn === "O") return;
+        if (mode === "online" && turn !== mySide) return;
+        var played = turn;
         board[i] = turn;
         praise(null);
         turn = turn === "X" ? "O" : "X";
         paint();
+        if (mode === "online") send({ t: "move", i: i, side: played });
         if (finish()) return;
         if (mode === "cpu" && turn === "O") setTimeout(cpu, 320);
       }
 
-      setup();
+      var jump = (location.hash || "").match(/hajji\/([A-Za-z0-9]{4,6})/);
+      if (jump) { mode = "online"; onlineScreen(); var ci = stage.querySelector("input"); if (ci) ci.value = jump[1].toUpperCase(); joinGame(jump[1].toUpperCase()); }
+      else setup();
     }
   });
 
