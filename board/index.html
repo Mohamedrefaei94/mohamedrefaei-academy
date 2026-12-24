@@ -1969,6 +1969,7 @@ function recOverlay(){
   }
   el.style.display=recState?"flex":"none";
   document.body.classList.toggle("recording",!!recState);
+  el.setAttribute("dir",(window.__blang==="ar")?"rtl":"ltr");
   var fr=document.getElementById("recFrame");
   if(!fr){fr=document.createElement("div");fr.id="recFrame";document.body.appendChild(fr);}
   if(recState){
