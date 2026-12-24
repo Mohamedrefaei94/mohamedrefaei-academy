@@ -2248,5 +2248,19 @@ async function init(){
 init();
 })();
 </script>
+<script>
+(function(){
+  var K="ea-board-lang";
+  function apply(l){
+    document.querySelectorAll("[data-en]").forEach(function(e){var v=e.getAttribute("data-"+l);if(v!==null)e.textContent=v;});
+    var b=document.getElementById("boardLangBtn");if(b)b.textContent=(l==="ar")?"English":"العربية";
+    window.__blang=l;
+  }
+  var s="en";try{s=localStorage.getItem(K)||"en";}catch(e){}
+  apply(s);
+  var lb=document.getElementById("boardLangBtn");
+  if(lb)lb.addEventListener("click",function(){var l=window.__blang==="ar"?"en":"ar";try{localStorage.setItem(K,l);}catch(e){}apply(l);});
+})();
+</script>
 </body>
 </html>
