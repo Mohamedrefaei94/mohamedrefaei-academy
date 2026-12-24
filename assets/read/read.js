@@ -348,6 +348,139 @@
     paint();
   }
 
+  /* ---------- progress and the certificate ---------- */
+  function stageDone(s) { return s.lessons.every(function (l) { return starsOf(l.id) > 0; }); }
+  function childName() { try { return localStorage.getItem("read-name") || ""; } catch (e) { return ""; } }
+  function setChildName(n) { try { localStorage.setItem("read-name", n); } catch (e) {} }
+  function todayText() {
+    try { return new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }); }
+    catch (e) { return ""; }
+  }
+
+  function certificateHTML(stage, name) {
+    var who = name || "The student";
+    return "<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><title>Certificate</title>" +
+      "<style>@page{size:A4 landscape;margin:0}" +
+      "body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#faf8f1;color:#26342e}" +
+      ".c{width:96%;max-width:1000px;margin:16px auto;border:3px solid #d6ad58;border-radius:18px;padding:44px 40px;text-align:center;position:relative;background:#fffdf6}" +
+      ".c h1{font-size:15px;letter-spacing:3px;color:#0f6b52;text-transform:uppercase;margin:0 0 18px}" +
+      ".c h2{font-size:34px;color:#092b24;margin:0 0 6px}" +
+      ".c .n{font-size:40px;color:#092b24;font-weight:800;margin:18px 0 6px;border-bottom:2px solid #e6dfc9;display:inline-block;padding:0 24px 6px}" +
+      ".c p{font-size:17px;line-height:1.7;margin:6px 0;color:#3c4a44}" +
+      ".c .s{font-size:26px;color:#0f6b52;font-weight:800;margin:10px 0}" +
+      ".c .f{margin-top:26px;font-size:13px;color:#7b8a82}" +
+      ".c .o{position:absolute;inset:0;opacity:.07;background-image:url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><g fill='none' stroke='%23092b24' stroke-width='1.4'><path d='M60 6 74 32 100 46 74 60 60 86 46 60 20 46 46 32Z'/></g></svg>\");background-size:120px 120px}" +
+      ".c>*{position:relative}" +
+      "</style></head><body><div class='c'><div class='o'></div>" +
+      "<h1>ELREFAEI ACADEMY &middot; Learn to Read</h1>" +
+      "<h2>Reading Progress Certificate</h2>" +
+      "<p>This records the lessons completed in the Learn to Read section.</p>" +
+      "<div class='n'>" + esc(who) + "</div>" +
+      "<p>completed</p><div class='s'>" + esc(stage.title) + "</div>" +
+      "<p>" + stage.lessons.length + " lessons, with practice and a test for each one.</p>" +
+      "<p>" + todayText() + "</p>" +
+      "<div class='f'>Teacher: Imam Mohamed Refaei &middot; mohamedrefaei.com/read</div>" +
+      "</div></body></html>";
+  }
+  function openCertificate(stage) {
+    var w = window.open("", "_blank");
+    if (!w) return;
+    w.document.open(); w.document.write(certificateHTML(stage, childName())); w.document.close();
+    setTimeout(function () { try { w.focus(); w.print(); } catch (e) {} }, 400);
+  }
+  function saveCertificateImage(stage) {
+    var W = 1400, H = 990;
+    var c = document.createElement("canvas");
+    c.width = W; c.height = H;
+    var x = c.getContext("2d");
+    x.fillStyle = "#fffdf6"; x.fillRect(0, 0, W, H);
+    x.strokeStyle = "#d6ad58"; x.lineWidth = 8; x.strokeRect(24, 24, W - 48, H - 48);
+    x.textAlign = "center";
+    x.fillStyle = "#0f6b52"; x.font = "600 26px Arial"; x.fillText("ELREFAEI ACADEMY · LEARN TO READ", W / 2, 150);
+    x.fillStyle = "#092b24"; x.font = "800 52px Arial"; x.fillText("Reading Progress Certificate", W / 2, 230);
+    x.fillStyle = "#3c4a44"; x.font = "400 24px Arial";
+    x.fillText("This records the lessons completed in the Learn to Read section.", W / 2, 290);
+    x.fillStyle = "#092b24"; x.font = "800 56px Arial";
+    x.fillText(childName() || "The student", W / 2, 400);
+    x.strokeStyle = "#e6dfc9"; x.lineWidth = 2;
+    x.beginPath(); x.moveTo(W / 2 - 260, 430); x.lineTo(W / 2 + 260, 430); x.stroke();
+    x.fillStyle = "#3c4a44"; x.font = "400 24px Arial"; x.fillText("completed", W / 2, 480);
+    x.fillStyle = "#0f6b52"; x.font = "800 44px Arial"; x.fillText(stage.title, W / 2, 540);
+    x.fillStyle = "#3c4a44"; x.font = "400 22px Arial";
+    x.fillText(stage.lessons.length + " lessons, with practice and a test for each one.", W / 2, 590);
+    x.fillText(todayText(), W / 2, 640);
+    x.fillStyle = "#7b8a82"; x.font = "400 18px Arial";
+    x.fillText("Teacher: Imam Mohamed Refaei · mohamedrefaei.com/read", W / 2, H - 80);
+    try {
+      var a = document.createElement("a");
+      a.download = "learn-to-read-" + stage.id + ".png";
+      a.href = c.toDataURL("image/png");
+      a.click();
+    } catch (e) {}
+  }
+
+  function progressScreen(root, opts) {
+    opts = opts || {};
+    clear(root);
+    var wrap = el("div", "ag rd");
+    root.appendChild(wrap);
+    var bar = el("div", "ag-bar");
+    var back = el("button", "ag-back", "\u2190 Learn to Read");
+    back.type = "button";
+    back.onclick = function () { mount(root, opts); };
+    bar.appendChild(back);
+    bar.appendChild(el("div", "ag-meta", "My progress"));
+    wrap.appendChild(bar);
+
+    var head = el("div", "ag-head");
+    var left = el("div");
+    left.appendChild(el("div", "ag-title", "My progress"));
+    left.appendChild(el("div", "ag-sub", "Kept on this device. No account and no sign-up."));
+    head.appendChild(left);
+    head.appendChild(el("div", "ag-score", "Stars <b>" + totalStars() + "</b>"));
+    wrap.appendChild(head);
+
+    var nameRow = el("div", "rd-name");
+    nameRow.appendChild(el("label", "", "Name on the certificate"));
+    var inp = document.createElement("input");
+    inp.type = "text"; inp.value = childName(); inp.placeholder = "Your name";
+    inp.className = "ag-search rd-name-input";
+    inp.oninput = function () { setChildName(inp.value.trim()); };
+    nameRow.appendChild(inp);
+    wrap.appendChild(nameRow);
+
+    var list = el("div", "rd-stages");
+    wrap.appendChild(list);
+    R.stages.forEach(function (s) {
+      var done = doneCount(s), all = stageDone(s);
+      var card = el("div", "rd-stage" + (all ? " done" : ""));
+      card.appendChild(el("div", "rd-num", String(s.n)));
+      var body = el("div", "rd-body");
+      body.appendChild(el("div", "rd-title", esc(s.title) + ' <span class="rd-ar">' + esc(s.ar) + "</span>"));
+      var p = el("div", "ag-progress");
+      var fill = el("i");
+      fill.style.width = Math.round(done / s.lessons.length * 100) + "%";
+      p.appendChild(fill);
+      body.appendChild(p);
+      body.appendChild(el("div", "rd-meta", done + " of " + s.lessons.length + " lessons done · " + (s.lessons.length - done) + " left · " + stageStars(s) + " stars"));
+      if (all) {
+        var acts = el("div", "ag-actions");
+        var pr = el("button", "ag-btn", "Print the certificate");
+        pr.type = "button";
+        pr.onclick = function () { openCertificate(s); };
+        acts.appendChild(pr);
+        var sv = el("button", "ag-btn ghost", "Save as image");
+        sv.type = "button";
+        sv.onclick = function () { saveCertificateImage(s); };
+        acts.appendChild(sv);
+        body.appendChild(acts);
+        body.appendChild(el("div", "rd-done", "You finished " + esc(s.title) + "."));
+      }
+      card.appendChild(body);
+      list.appendChild(card);
+    });
+  }
+
   /* ---------- the hub ---------- */
   function mount(root, opts) {
     opts = opts || {};
@@ -365,6 +498,12 @@
     var score = el("div", "ag-score", "Stars <b>" + totalStars() + "</b>");
     head.appendChild(score);
     wrap.appendChild(head);
+    var topRow = el("div", "ag-actions rd-toprow");
+    var prg = el("button", "ag-btn ghost", "My progress");
+    prg.type = "button";
+    prg.onclick = function () { progressScreen(root, opts); };
+    topRow.appendChild(prg);
+    wrap.appendChild(topRow);
 
     var list = el("div", "rd-stages");
     wrap.appendChild(list);
@@ -617,6 +756,15 @@
       acts.appendChild(backS);
       body.appendChild(acts);
 
+      if (stageDone(s)) {
+        var fin = el("div", "rd-finished");
+        fin.appendChild(el("div", "rd-finished-t", "You finished " + esc(s.title) + "."));
+        var cbtn = el("button", "ag-btn", "Certificate");
+        cbtn.type = "button";
+        cbtn.onclick = function () { progressScreen(root, opts); };
+        fin.appendChild(cbtn);
+        body.appendChild(fin);
+      }
       if (L.pdf) {
         var pdfRow = el("div", "rd-pdf");
         var a = el("a", "ag-btn ghost", "Full lesson file");
@@ -635,6 +783,7 @@
 
   window.AcademyRead = {
     mount: mount,
+    progress: progressScreen,
     openStage: openStage,
     openLesson: openLesson,
     stages: R.stages,

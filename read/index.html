@@ -64,6 +64,7 @@
   function route(){
     var id=(location.hash||"").replace("#","");
     if(!id){AcademyRead.mount(root,{hideTitle:true});return;}
+    if(id==="progress"){AcademyRead.progress(root,{hideTitle:true});return;}
     var lesson=AcademyRead.lessons.filter(function(l){return l.id===id;})[0];
     if(lesson){AcademyRead.openLesson(root,id,{});return;}
     if(AcademyRead.stages.some(function(s){return s.id===id;})){AcademyRead.openStage(root,id,{});return;}

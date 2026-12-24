@@ -88,3 +88,13 @@
   font-size:28px;color:#092b24;background:#fff;border:1px solid #e6dfc9;border-bottom:3px solid #d6ad58;
   border-radius:12px;padding:4px 14px;min-height:48px}
 .rd-word:hover{background:#fffdf6}
+
+/* progress and certificate */
+.rd-toprow{justify-content:flex-start;margin:2px 0 6px}
+.rd-name{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:#fff;border:1px solid #e6dfc9;
+  border-radius:14px;padding:12px 16px;margin:10px 0}
+.rd-name label{font-weight:800;color:#092b24}
+.rd-name-input{flex:1 1 220px;min-height:44px;border:1px solid #e6dfc9;border-radius:10px;padding:8px 12px;font-size:16px}
+.rd-done{color:#1e8f5f;font-weight:800;margin-top:8px}
+.rd-finished{margin-top:16px;padding:14px;border:2px solid #1e8f5f;border-radius:14px;background:#f2fbf6;text-align:center}
+.rd-finished-t{font-weight:800;color:#0f6b52;font-size:18px;margin-bottom:10px}
