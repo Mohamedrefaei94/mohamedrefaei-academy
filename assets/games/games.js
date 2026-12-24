@@ -271,7 +271,9 @@
     b.onclick = onClick;
     return b;
   }
+  var syllablesProbed = false;
   function mountHub(root, opts) {
+    if (!syllablesProbed) { syllablesProbed = true; detectSyllables(function () {}); }
     opts = opts || {};
     PACK = null;
     clear(root);
@@ -380,12 +382,114 @@
     select(0);
   }
 
+  /* ================= LETTER GAMES: the 28 letters, short and long vowels ================= */
+  /* Every letter game walks the whole alphabet once: 28 rounds, one letter each.
+     A round asks the letter with a short vowel (fatha, kasra, damma) or a long one
+     (alif, ya or waw madd). The level decides how many of the six are mixed in. */
+  var LETTER28 = (D.letters || []).slice(0, 28);
+  var VOWELS = [
+    { id: "fatha", mark: "\u064E", say: "a", label: "short a" },
+    { id: "kasra", mark: "\u0650", say: "i", label: "short i" },
+    { id: "damma", mark: "\u064F", say: "u", label: "short u" },
+    { id: "madd-alif", mark: "\u064E", add: "\u0627", say: "aa", label: "long aa" },
+    { id: "madd-ya", mark: "\u0650", add: "\u064A", say: "ii", label: "long ii" },
+    { id: "madd-waw", mark: "\u064F", add: "\u0648", say: "uu", label: "long uu" }
+  ];
+  function pad2(n) { return n < 10 ? "0" + n : "" + n; }
+  /* every level asks short vowels and long ones; the higher the level, the more
+     of the six forms are mixed in. Beginner: three short + alif madd.
+     Intermediate: those + ya madd. Advanced: all six. */
+  function vowelMix() {
+    var r = (PACK && PACK.rounds) || 10;
+    if (r <= 6) return [VOWELS[0], VOWELS[1], VOWELS[2], VOWELS[3]];
+    if (r <= 8) return [VOWELS[0], VOWELS[1], VOWELS[2], VOWELS[3], VOWELS[4]];
+    return VOWELS.slice(0, 6);
+  }
+  function vowelOffset() {
+    var n = 0;
+    try { n = parseInt(localStorage.getItem("ag-letter-vowel") || "0", 10) || 0; } catch (e) {}
+    return n;
+  }
+  function bumpVowel() {
+    var n = (vowelOffset() + 1) % 6;
+    try { localStorage.setItem("ag-letter-vowel", String(n)); } catch (e) {}
+  }
+  var MADD_SELF = { "\u0627": "madd-alif", "\u0648": "madd-waw", "\u064A": "madd-ya" };
+  var NON_JOIN = { "\u0627": 1, "\u062F": 1, "\u0630": 1, "\u0631": 1, "\u0632": 1, "\u0648": 1 };
+  function roundFor(i) {
+    var letter = LETTER28[i % LETTER28.length];
+    var mix = vowelMix().filter(function (v) { return MADD_SELF[letter.ar] !== v.id; });
+    if (!mix.length) mix = VOWELS.slice(0, 3);
+    var vowel = mix[(i + vowelOffset()) % mix.length];
+    return {
+      letter: letter,
+      vowel: vowel,
+      syllable: letter.ar + vowel.mark + (vowel.add || ""),
+      reading: letter.sound + vowel.say,
+      audio: "/assets/audio/syllables/l" + pad2(i % LETTER28.length + 1) + "-" + vowel.id + ".mp3",
+      nameAudio: letterAudio(letter)
+    };
+  }
+  /* the Sheikh's short-vowel and madd recordings, once they are in the repo:
+     /assets/audio/syllables/l01-fatha.mp3 ... l28-madd-waw.mp3.
+     Until they exist the game says the letter name instead, and the reading is
+     always written on the screen, so the child is never asked to guess. */
+  var SYLLABLE_AUDIO = false;
+  function playClip(src) {
+    try {
+      var a = clips[src];
+      if (!a) { a = clips[src] = new Audio(src); a.preload = "auto"; }
+      a.currentTime = 0; a.volume = 1;
+      var p = a.play(); if (p && p.catch) p.catch(function () {});
+    } catch (e) {}
+  }
+  function sayRound(r) {
+    if (!SYLLABLE_AUDIO) { playClip(r.nameAudio); return; }
+    try {
+      var a = new Audio();
+      a.onerror = function () { playClip(r.nameAudio); };
+      a.src = r.audio;
+      var p = a.play();
+      if (p && p.catch) p.catch(function () { playClip(r.nameAudio); });
+    } catch (e) { playClip(r.nameAudio); }
+  }
+  function praiseRound(r) { praise(SYLLABLE_AUDIO ? r.audio : r.nameAudio); }
+  /* is the syllable set in the repo? one probe at start-up decides it */
+  function detectSyllables(done) {
+    try {
+      var probe = new Audio();
+      probe.oncanplaythrough = function () { SYLLABLE_AUDIO = true; done(); };
+      probe.onerror = function () { SYLLABLE_AUDIO = false; done(); };
+      probe.src = "/assets/audio/syllables/l01-fatha.mp3";
+      probe.load();
+      setTimeout(done, 1200);
+    } catch (e) { done(); }
+  }
+  function listenRoundBtn(r) {
+    var b = h("button", "ag-btn ag-listen-big", "\u25B6 Listen");
+    b.type = "button";
+    b.onclick = function () { sayRound(r); };
+    return b;
+  }
+  function letterGrid(marked, onPick) {
+    var grid = h("div", "ag-letters ag-grid28");
+    LETTER28.forEach(function (l) {
+      var b = h("button", "ag-letter", esc(marked ? l.ar + marked : l.ar));
+      b.type = "button";
+      b.onclick = function () { onPick(b, l); };
+      grid.appendChild(b);
+    });
+    return grid;
+  }
+
+  /* 1. the letter with its vowel, and how it is read */
   game({
     id: "sound-match", group: "letters", title: "Letter and Sound", icon: I.letters,
-    sub: "See the letter, pick the sound it makes.",
+    sub: "See the letter with its vowel, then pick how it is read.",
     start: function (stage, api) {
-      var pool = rotatedLetters(roundsFor(8)), i = 0, right = 0;
-      var bar = progressBar(pool.length);
+      var TOTAL = LETTER28.length, i = 0, right = 0;
+      bumpVowel();
+      var bar = progressBar(TOTAL);
       stage.appendChild(bar.el);
       var body = h("div");
       stage.appendChild(body);
@@ -393,28 +497,25 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= pool.length) {
-          api.win(right === pool.length ? "Perfect: " + right + " of " + pool.length : "Well done: " + right + " of " + pool.length,
-            "Every letter has its own sound.", right === pool.length ? 3 : 2);
-          return;
-        }
-        bar.set(i);
-        api.meta("Letter " + (i + 1) + " of " + pool.length);
-        var t = pool[i];
-        body.appendChild(arBlock(t.ar, "", "big"));
-        body.appendChild(h("div", "ag-hint ag-center", "Which sound does this letter make?"));
+        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You read every letter with its vowel.", right === TOTAL ? 3 : 2); return; }
+        bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
+        var r = roundFor(i);
+        body.appendChild(arBlock(r.syllable, r.vowel.label, "big"));
+        body.appendChild(h("div", "ag-hint ag-center", "How do you read this?"));
         var opts = h("div", "ag-opts");
-        var distract = ordered(bank("letters", D.letters).filter(function (x) { return x.ar !== t.ar; }), "distr").slice(0, 3);
-        var list = ordered([t].concat(distract), "opts");
-        list.forEach(function (o) {
-          opts.appendChild(optionBtn(o.sound, o.name, function (btn) {
-            if (o.ar === t.ar && o === t) {
-              btn.classList.add("correct"); right++; praise(letterAudio(t));
-              setFb(fb, true, "Correct: " + t.name + " makes the sound '" + t.sound + "'.");
-              i++; setTimeout(step, 700);
+        var wrongs = VOWELS.filter(function (v) { return v.id !== r.vowel.id; }).slice(0, 3).map(function (v) {
+          return { t: r.letter.sound + v.say, sub: v.label, ok: false };
+        });
+        var all = ordered([{ t: r.reading, sub: r.vowel.label, ok: true }].concat(wrongs), "opts");
+        all.forEach(function (o) {
+          opts.appendChild(optionBtn(o.t, o.sub, function (btn) {
+            if (o.ok) {
+              btn.classList.add("correct"); right++; praiseRound(r); i++;
+              setFb(fb, true, "Correct: " + r.syllable + " is read \"" + r.reading + "\".");
+              setTimeout(step, 700);
             } else {
               btn.classList.add("wrong"); cue("no");
-              setFb(fb, false, "Try again. Look at the shape of the letter.");
+              setFb(fb, false, "Try again. Look at the mark on the letter: short or long?");
             }
           }));
         });
@@ -424,12 +525,13 @@
     }
   });
 
+  /* 2. one letter missing from the alphabet row */
   game({
     id: "missing-letter", group: "letters", title: "Missing Letter", icon: I.letters,
     sub: "One letter is missing from the alphabet row.",
     start: function (stage, api) {
-      var L = bank("letters", D.letters), rounds = 8, i = 0, right = 0;
-      var bar = progressBar(rounds);
+      var TOTAL = LETTER28.length, i = 0, right = 0;
+      var bar = progressBar(TOTAL);
       stage.appendChild(bar.el);
       var body = h("div");
       stage.appendChild(body);
@@ -437,30 +539,22 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= rounds) {
-          api.win("Well done: " + right + " of " + rounds, "You know the order of the letters.", right === rounds ? 3 : 2);
-          return;
-        }
-        bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
-        var start = Math.max(0, Math.min(L.length - 5, D.letters.indexOf(rotatedLetters(1)[0])));
-        var run = L.slice(start, start + 5);
-        var gap = 1 + Math.floor(Math.random() * 3);
+        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You know the order of the letters.", right === TOTAL ? 3 : 2); return; }
+        bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
+        var answer = LETTER28[i];
         body.appendChild(h("div", "ag-prompt ag-center", "Which letter is missing?"));
-        var row = h("div", "ag-tiles");
-        run.forEach(function (l, k) {
-          if (k === gap) {
-            var q = h("div", "ag-tile");
-            q.style.borderStyle = "dashed";
-            q.innerHTML = '<span style="font-family:Arial;font-size:26px;color:#b9b2a0">?</span>';
+        var row = h("div", "ag-letters ag-row28");
+        LETTER28.forEach(function (l, k) {
+          if (k === i) {
+            var q = h("div", "ag-letter gap", "?");
             row.appendChild(q);
           } else {
-            row.appendChild(h("div", "ag-tile", esc(l.ar) + '<span class="ag-tile-en">' + esc(l.name) + "</span>"));
+            row.appendChild(h("div", "ag-letter", esc(l.ar)));
           }
         });
         body.appendChild(row);
-        var answer = run[gap];
         var opts = h("div", "ag-opts");
-        var others = ordered(L.filter(function (x) { return x.ar !== answer.ar; }), "distr").slice(0, 3);
+        var others = ordered(LETTER28.filter(function (x) { return x.ar !== answer.ar; }), "distr").slice(0, 3);
         ordered([answer].concat(others), "opts").forEach(function (o) {
           opts.appendChild(optionBtn(o.ar, o.name, function (btn) {
             if (o.ar === answer.ar) {
@@ -474,6 +568,165 @@
           }, true));
         });
         body.appendChild(opts);
+      }
+      step();
+    }
+  });
+
+  /* 3. find the letter in the whole alphabet */
+  game({
+    id: "find-letter", group: "letters", title: "Find the Letter", icon: I.grid,
+    sub: "Tap the letter you are asked for, in the whole alphabet.",
+    start: function (stage, api) {
+      var TOTAL = LETTER28.length, i = 0, right = 0;
+      var bar = progressBar(TOTAL);
+      stage.appendChild(bar.el);
+      var body = h("div");
+      stage.appendChild(body);
+      var fb = fbBox();
+      stage.appendChild(fb);
+      function step() {
+        clear(body); fb.className = "ag-fb";
+        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You can find any letter in the alphabet.", right === TOTAL ? 3 : 2); return; }
+        bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
+        var r = roundFor(i);
+        body.appendChild(h("div", "ag-prompt ag-center", "Find this letter"));
+        body.appendChild(arBlock(r.syllable, "", "big"));
+        var grid = letterGrid("", function (btn, l) {
+          if (l.ar === r.letter.ar) {
+            btn.classList.add("correct"); right++; praiseRound(r); i++;
+            setFb(fb, true, "Correct: " + r.letter.name + ".");
+            setTimeout(step, 650);
+          } else {
+            btn.classList.add("wrong"); cue("no");
+            setFb(fb, false, "Try again. Look for the shape of " + r.letter.name + ".");
+          }
+        });
+        body.appendChild(grid);
+      }
+      step();
+    }
+  });
+
+  /* 4. the same letter at the start, in the middle and at the end */
+  game({
+    id: "letter-shapes", group: "letters", title: "Letter Shapes", icon: I.letters,
+    sub: "The same letter at the start, in the middle and at the end.",
+    start: function (stage, api) {
+      var TOTAL = LETTER28.length, i = 0, right = 0;
+      var bar = progressBar(TOTAL);
+      stage.appendChild(bar.el);
+      var body = h("div");
+      stage.appendChild(body);
+      var fb = fbBox();
+      stage.appendChild(fb);
+      function step() {
+        clear(body); fb.className = "ag-fb";
+        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You know how a letter changes its shape.", right === TOTAL ? 3 : 2); return; }
+        bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
+        var r = roundFor(i);
+        body.appendChild(h("div", "ag-prompt ag-center", "Which letter is this?"));
+        var shapes = h("div", "ag-shapes");
+        if (NON_JOIN[r.letter.ar]) {
+          shapes.appendChild(h("span", "ag-shape", esc(r.letter.ar)));
+          shapes.appendChild(h("span", "ag-shape", esc(r.letter.ar)));
+          shapes.appendChild(h("span", "ag-shape", esc(r.letter.ar)));
+          body.appendChild(shapes);
+          body.appendChild(h("div", "ag-hint ag-center", "This letter keeps its shape wherever it sits."));
+        } else {
+          shapes.appendChild(h("span", "ag-shape", esc(r.letter.ar + "\u0640")));
+          shapes.appendChild(h("span", "ag-shape", esc("\u0640" + r.letter.ar + "\u0640")));
+          shapes.appendChild(h("span", "ag-shape", esc("\u0640" + r.letter.ar)));
+          body.appendChild(shapes);
+        }
+        var grid = letterGrid("", function (btn, l) {
+          if (l.ar === r.letter.ar) {
+            btn.classList.add("correct"); right++; praise(letterAudio(l)); i++;
+            setFb(fb, true, "Correct: " + r.letter.name + ".");
+            setTimeout(step, 650);
+          } else {
+            btn.classList.add("wrong"); cue("no");
+            setFb(fb, false, "Try again. Compare the dots and the shape.");
+          }
+        });
+        body.appendChild(grid);
+      }
+      step();
+    }
+  });
+
+  /* 5. hear the letter with its vowel, tap it in the alphabet */
+  game({
+    id: "listen-pick", group: "letters", title: "Hear and Pick", icon: I.letters,
+    sub: "Listen to the letter with its vowel, then tap it in the alphabet.",
+    start: function (stage, api) {
+      var TOTAL = LETTER28.length, i = 0, right = 0;
+      bumpVowel();
+      var bar = progressBar(TOTAL);
+      stage.appendChild(bar.el);
+      var body = h("div");
+      stage.appendChild(body);
+      var fb = fbBox();
+      stage.appendChild(fb);
+      function step() {
+        clear(body); fb.className = "ag-fb";
+        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You know every letter by ear.", right === TOTAL ? 3 : 2); return; }
+        bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
+        var r = roundFor(i);
+        body.appendChild(h("div", "ag-prompt ag-center", "Which letter do you hear?"));
+        var acts = h("div", "ag-actions");
+        acts.appendChild(listenRoundBtn(r));
+        body.appendChild(acts);
+        sayRound(r);
+        var grid = letterGrid(r.vowel.mark + (r.vowel.add || ""), function (btn, l) {
+          if (l.ar === r.letter.ar) {
+            btn.classList.add("correct"); right++; praiseRound(r); i++;
+            setFb(fb, true, "Correct: " + r.syllable + " — " + r.reading + ".");
+            setTimeout(step, 700);
+          } else {
+            btn.classList.add("wrong"); cue("no");
+            setFb(fb, false, "Try again. Listen for the first sound.");
+          }
+        });
+        body.appendChild(grid);
+      }
+      step();
+    }
+  });
+
+  /* 6. hear the letter, tap it on the plain alphabet */
+  game({
+    id: "hear-write", group: "letters", title: "Hear and Write", icon: I.grid,
+    sub: "Listen to the letter with its vowel, then tap it on the whole alphabet.",
+    start: function (stage, api) {
+      var TOTAL = LETTER28.length, i = 0, right = 0;
+      var bar = progressBar(TOTAL);
+      stage.appendChild(bar.el);
+      var body = h("div");
+      stage.appendChild(body);
+      var fb = fbBox();
+      stage.appendChild(fb);
+      function step() {
+        clear(body); fb.className = "ag-fb";
+        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You can hear a letter and find it.", right === TOTAL ? 3 : 2); return; }
+        bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
+        var r = roundFor(i);
+        body.appendChild(h("div", "ag-prompt ag-center", "Listen, then tap the letter you heard"));
+        var acts = h("div", "ag-actions");
+        acts.appendChild(listenRoundBtn(r));
+        body.appendChild(acts);
+        sayRound(r);
+        var grid = letterGrid("", function (btn, l) {
+          if (l.ar === r.letter.ar) {
+            btn.classList.add("correct"); right++; praiseRound(r); i++;
+            setFb(fb, true, "Correct: " + r.syllable + " — " + r.reading + ".");
+            setTimeout(step, 700);
+          } else {
+            btn.classList.add("wrong"); cue("no");
+            setFb(fb, false, "Try again. Listen once more, then look at the shapes.");
+          }
+        });
+        body.appendChild(grid);
       }
       step();
     }
@@ -910,102 +1163,6 @@
     b.onclick = function () { playFile(src); };
     return b;
   }
-
-  game({
-    id: "listen-pick", group: "letters", title: "Hear and Pick", icon: I.letters,
-    sub: "Listen to the letter name, then tap the letter you heard.",
-    start: function (stage, api) {
-      var pool = rotatedLetters(roundsFor(8)), i = 0, right = 0;
-      var bar = progressBar(pool.length);
-      stage.appendChild(bar.el);
-      var body = h("div");
-      stage.appendChild(body);
-      var fb = fbBox();
-      stage.appendChild(fb);
-      function step() {
-        clear(body); fb.className = "ag-fb";
-        if (i >= pool.length) {
-          api.win("Well done: " + right + " of " + pool.length, "You know these letter names by ear.", right === pool.length ? 3 : 2);
-          return;
-        }
-        bar.set(i);
-        api.meta("Letter " + (i + 1) + " of " + pool.length);
-        var t = pool[i];
-        var src = letterAudio(t);
-        body.appendChild(h("div", "ag-prompt ag-center", "Which letter do you hear?"));
-        var acts = h("div", "ag-actions");
-        var lb = listenButton(src, "Listen again");
-        if (lb) acts.appendChild(lb);
-        body.appendChild(acts);
-        playFile(src);
-        var opts = h("div", "ag-opts");
-        var others = ordered(bank("letters", D.letters).filter(function (x) { return x.ar !== t.ar; }), "distr").slice(0, 3);
-        ordered([t].concat(others), "opts").forEach(function (o) {
-          opts.appendChild(optionBtn(o.ar, o.name, function (btn) {
-            if (o.ar === t.ar) {
-              btn.classList.add("correct"); right++; praise(letterAudio(t)); i++;
-              setFb(fb, true, "Yes, that is " + t.name + ".");
-              setTimeout(step, 700);
-            } else {
-              btn.classList.add("wrong"); cue("no");
-              setFb(fb, false, "Try again. Listen once more.");
-            }
-          }, true));
-        });
-        body.appendChild(opts);
-      }
-      step();
-    }
-  });
-
-  game({
-    id: "hear-write", group: "letters", title: "Hear and Write", icon: I.grid,
-    sub: "Listen to the letter name, then tap it on the whole alphabet.",
-    start: function (stage, api) {
-      var pool = rotatedLetters(roundsFor(8)), i = 0, right = 0;
-      var bar = progressBar(pool.length);
-      stage.appendChild(bar.el);
-      var body = h("div");
-      stage.appendChild(body);
-      var fb = fbBox();
-      stage.appendChild(fb);
-      function step() {
-        clear(body); fb.className = "ag-fb";
-        if (i >= pool.length) {
-          api.win("Well done: " + right + " of " + pool.length, "You can find any letter you hear.", right === pool.length ? 3 : 2);
-          return;
-        }
-        bar.set(i);
-        api.meta("Letter " + (i + 1) + " of " + pool.length);
-        var t = pool[i];
-        var src = letterAudio(t);
-        body.appendChild(h("div", "ag-prompt ag-center", "Tap the letter you hear"));
-        var acts = h("div", "ag-actions");
-        var lb = listenButton(src, "Listen again");
-        if (lb) acts.appendChild(lb);
-        body.appendChild(acts);
-        playFile(src);
-        var grid = h("div", "ag-letters");
-        D.letters.forEach(function (l) {
-          var b = h("button", "ag-letter", esc(l.ar) + '<span class="ag-letter-en">' + esc(l.name) + "</span>");
-          b.type = "button";
-          b.onclick = function () {
-            if (l.ar === t.ar) {
-              b.classList.add("hit"); right++; praise(letterAudio(t)); i++;
-              setFb(fb, true, "Yes, that is " + t.name + ".");
-              setTimeout(step, 650);
-            } else {
-              b.classList.add("miss"); cue("no");
-              setFb(fb, false, "Not that one. Listen again and look at the shape.");
-            }
-          };
-          grid.appendChild(b);
-        });
-        body.appendChild(grid);
-      }
-      step();
-    }
-  });
 
   /* ================= READING AND WRITING (Nur al-Bayan order) ================= */
   /* every word carries the number of its recording: /assets/audio/words/word-NN.mp3 */
