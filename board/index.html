@@ -28,9 +28,10 @@ body{font-family:Arial,sans-serif;background:#faf8f1;color:#26342e;overflow:hidd
 .sw.on{box-shadow:0 0 0 2px #092b24}
 input[type=range]{width:90px}
 .sz{font-size:12px;color:#4a5b53;min-width:28px;text-align:center}
+#moreBtn{display:none;margin-inline-start:auto}
 
-.stage{position:relative;flex:1 1 auto;min-height:0;overflow:hidden;background:#e9e4d5}
-canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.stage{position:relative;flex:1 1 auto;min-height:0;overflow:hidden;background:#e9e4d5;touch-action:none;-webkit-user-select:none;user-select:none}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
 #fx{pointer-events:none}
 #curtain{position:absolute;left:0;right:0;top:0;height:100%;background:linear-gradient(#fffdf6,#f3eee0);box-shadow:0 6px 18px #0000001f;transition:height .18s;display:none}
 #curtain .handle{position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);background:#092b24;color:#d6ad58;border-radius:0 0 12px 12px;padding:6px 22px;font-size:12px;cursor:grab;user-select:none;white-space:nowrap}
@@ -41,6 +42,9 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .enc{position:absolute;top:10px;right:10px;display:none;flex-direction:column;gap:8px;z-index:12}
 .enc button{border:0;border-radius:12px;padding:10px 16px;font-size:15px;font-weight:bold;cursor:pointer;box-shadow:0 4px 14px #00000026;color:#fff}
 .enc .g{background:#1e8f5f}.enc .r{background:#b23b3b}.enc .y{background:#c98a1a}.enc .b{background:#2a6ea8}
+.ropager{position:absolute;bottom:14px;left:14px;display:flex;align-items:center;gap:6px;background:#092b24e6;border-radius:20px;padding:6px 10px;z-index:15}
+.ropager button{border:0;background:#ffffff1f;color:#fff;font-size:18px;line-height:1;width:32px;height:32px;border-radius:50%;cursor:pointer}
+.ropager span{color:#d6ad58;font-size:13px;font-weight:bold;min-width:34px;text-align:center}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#092b24;color:#fff;padding:10px 18px;border-radius:24px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:9999}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 .sheet{position:fixed;inset:0;background:#092b2480;display:none;align-items:center;justify-content:center;z-index:500;padding:16px}
@@ -53,10 +57,32 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .sheet button.ghost{background:#eee7d3}
 .saves{list-style:none;display:flex;flex-direction:column;gap:8px}
 .saves li{display:flex;gap:8px;align-items:center;justify-content:space-between;background:#f6f2e4;border-radius:8px;padding:8px 10px;font-size:14px}
+@media(max-width:1150px){
+  .tools{gap:5px;padding:6px 8px}
+  .group{padding:4px 5px;gap:4px;border-radius:10px}
+  .group>span.lbl{display:none}
+  .tb{min-width:34px;height:34px;font-size:14px}
+  .tb.small{min-width:30px;height:30px;font-size:13px}
+  .sw{width:24px;height:24px}
+  input[type=range]{width:66px}
+}
 @media(max-width:760px){
-  .tb{min-width:40px;height:40px;font-size:16px}
-  .group{padding:4px 6px}
+  .tools.moreOff .group[data-more]{display:none}
+  #moreBtn{display:inline-flex}
+  .tb{min-width:32px;height:32px;font-size:13px}
+  .tb.small{min-width:29px;height:29px;font-size:12px}
+  .sw{width:22px;height:22px}
+  input[type=range]{width:56px}
+  .topbar{padding:6px 8px;gap:8px}
   .topbar .brand{font-size:14px}
+  .topbar a.back{font-size:12px;padding:5px 8px}
+  .sz{font-size:11px;min-width:20px}
+  .enc{top:auto;bottom:64px;right:8px;left:8px;flex-direction:row;flex-wrap:wrap;justify-content:center}
+  .enc button{padding:8px 12px;font-size:13px}
+  #moreBtn{margin-inline-start:0}
+  .tools{gap:4px;padding:5px 6px}
+  .group{padding:3px 4px;gap:3px}
+  .sw{width:20px;height:20px}
 }
 </style>
 </head>
@@ -70,11 +96,11 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 
 <div class="tools" id="tools">
   <div class="group" id="toolGroup">
-    <button class="tb on" data-tool="pen" title="قلم حبر">✒️</button>
-    <button class="tb" data-tool="pencil" title="رصاص">✏️</button>
-    <button class="tb" data-tool="hl" title="تمييز">🖍️</button>
-    <button class="tb" data-tool="brush" title="فرشاة">🖌️</button>
-    <button class="tb" data-tool="eraser" title="ممحاة">🧽</button>
+    <button class="tb on" data-tool="pen" title="قلم حبر"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1-4.5L16.6 3.9a2.2 2.2 0 0 1 3.1 3.1L7 19.6 3 21z"/><path d="M14.5 6l3.5 3.5"/></svg></button>
+    <button class="tb" data-tool="pencil" title="رصاص"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L20.3 7.7a2 2 0 0 0 0-2.8l-1.2-1.2a2 2 0 0 0-2.8 0L4 16v4z"/><path d="M15 4.5l4.5 4.5"/></svg></button>
+    <button class="tb" data-tool="hl" title="تمييز"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16l-3.5 3.5H9l2-2"/><path d="M13.5 3.5l7 7-6 6-7-7z"/><path d="M6.5 13.5l4 4"/></svg></button>
+    <button class="tb" data-tool="brush" title="فرشاة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 15.5C4 16 3 18 3 21c3 0 5-1 5.5-3.5"/><path d="M10 14.5L19 4.5a1.8 1.8 0 0 1 2.6 2.6L11.5 16"/></svg></button>
+    <button class="tb" data-tool="eraser" title="ممحاة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 20h11"/><path d="M3.8 15.8l6.6-6.6a2.2 2.2 0 0 1 3.1 0l3.9 3.9a2.2 2.2 0 0 1 0 3.1L14.2 20H8.6l-4.8-4.2z"/><path d="M9.5 9.5l5.5 5.5"/></svg></button>
   </div>
   <div class="group">
     <span class="lbl">لون</span>
@@ -85,51 +111,52 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
     <span class="sw" data-color="#c98a1a" style="background:#c98a1a"></span>
     <span class="sw" data-color="#6b4fa0" style="background:#6b4fa0"></span>
   </div>
-  <div class="group">
+  <div class="group" data-more="1">
     <span class="lbl">حجم</span>
     <input type="range" id="size" min="1" max="40" value="4">
     <span class="sz" id="sizeVal">4</span>
   </div>
-  <div class="group">
-    <button class="tb" data-tool="line" title="خط">╱</button>
-    <button class="tb" data-tool="rect" title="مستطيل">▭</button>
-    <button class="tb" data-tool="circle" title="دائرة">◯</button>
-    <button class="tb" data-tool="arrow" title="سهم">→</button>
-    <button class="tb" data-tool="text" title="كتابة نص">T</button>
+  <div class="group" data-more="1">
+    <button class="tb" data-tool="line" title="خط"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L20 4"/></svg></button>
+    <button class="tb" data-tool="rect" title="مستطيل"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="1.5"/></svg></button>
+    <button class="tb" data-tool="circle" title="دائرة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="12" rx="8.5" ry="7"/></svg></button>
+    <button class="tb" data-tool="arrow" title="سهم"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h16"/><path d="M14 7l5 5-5 5"/></svg></button>
+    <button class="tb" data-tool="text" title="كتابة نص"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h14"/><path d="M12 6v13"/><path d="M8.5 19h7"/></svg></button>
   </div>
-  <div class="group">
-    <button class="tb" data-tool="laser" title="ليزر مؤقت">🔴</button>
-    <button class="tb" id="spotBtn" title="كشاف">🔦</button>
-    <button class="tb" id="curtainBtn" title="ستارة">🪟</button>
-    <button class="tb" id="rulerBtn" title="مسطرة">📏</button>
-    <button class="tb" id="timerBtn" title="مؤقت">⏱️</button>
+  <div class="group" data-more="1">
+    <button class="tb" data-tool="laser" title="ليزر مؤقت"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="8"/></svg></button>
+    <button class="tb" id="spotBtn" title="كشاف"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="4.5"/><path d="M11 2.5v2M11 17.5v2M2.5 11h2M17.5 11h2M5 5l1.5 1.5M15.5 15.5L17 17M17 5l-1.5 1.5M6.5 15.5L5 17"/></svg></button>
+    <button class="tb" id="curtainBtn" title="ستارة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h5.5v16H4z"/><path d="M14.5 4H20v16h-5.5z"/><path d="M12 4v16" stroke-dasharray="2 2.5"/></svg></button>
+    <button class="tb" id="rulerBtn" title="مسطرة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="8" width="19" height="8" rx="1.5"/><path d="M7 8v3M11 8v4M15 8v3M19 8v4"/></svg></button>
+    <button class="tb" id="timerBtn" title="مؤقت"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2"/><path d="M9 2.5h6"/></svg></button>
   </div>
-  <div class="group">
-    <button class="tb small" id="undo" title="تراجع">↶</button>
-    <button class="tb small" id="redo" title="إعادة">↷</button>
-    <button class="tb small" id="clearPage" title="مسح الصفحة">🗑️</button>
+  <div class="group" data-more="1">
+    <button class="tb small" id="undo" title="تراجع"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8H4V4"/><path d="M4.6 8.2A8 8 0 1 1 4 15"/></svg></button>
+    <button class="tb small" id="redo" title="إعادة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8h4V4"/><path d="M19.4 8.2A8 8 0 1 0 20 15"/></svg></button>
+    <button class="tb small" id="clearPage" title="مسح الصفحة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M9.5 7V4.5h5V7"/><path d="M6.5 7l1 13h9l1-13"/><path d="M10.5 11v5M13.5 11v5"/></svg></button>
   </div>
-  <div class="group">
+  <div class="group" data-more="1">
     <span class="lbl">صفحة</span>
-    <button class="tb small" id="prevPage" title="السابقة">›</button>
+    <button class="tb small" id="prevPage" title="السابقة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 6l6 6-6 6"/></svg></button>
     <span class="sz" id="pageLabel">1/1</span>
-    <button class="tb small" id="nextPage" title="التالية">‹</button>
-    <button class="tb small" id="addPage" title="صفحة جديدة">＋</button>
-    <button class="tb small" id="delPage" title="حذف الصفحة">－</button>
+    <button class="tb small" id="nextPage" title="التالية"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg></button>
+    <button class="tb small" id="addPage" title="صفحة جديدة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+    <button class="tb small" id="delPage" title="حذف الصفحة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
   </div>
-  <div class="group">
+  <div class="group" data-more="1">
     <span class="lbl">خلفية</span>
-    <button class="tb small" data-bg="plain" title="سادة">▢</button>
-    <button class="tb small" data-bg="lined" title="مسطر">☰</button>
-    <button class="tb small" data-bg="grid" title="مربعات">▦</button>
+    <button class="tb small" data-bg="plain" title="سادة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="1.5"/></svg></button>
+    <button class="tb small" data-bg="lined" title="مسطر"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="1.5"/><path d="M7 9.5h10M7 12.5h10M7 15.5h10"/></svg></button>
+    <button class="tb small" data-bg="grid" title="مربعات"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="1.5"/><path d="M4 9.5h16M4 14.5h16M9.5 5v14M14.5 5v14"/></svg></button>
   </div>
-  <div class="group">
-    <button class="tb small" id="saveBtn" title="حفظ">💾</button>
-    <button class="tb small" id="openBtn" title="فتح محفوظ">📂</button>
-    <button class="tb small" id="pngBtn" title="تصدير صورة">🖼️</button>
-    <button class="tb small" id="shareBtn" title="رابط مشاركة">🔗</button>
-    <button class="tb small" id="encBtn" title="أزرار التشجيع">💬</button>
+  <div class="group" data-more="1">
+    <button class="tb small" id="saveBtn" title="حفظ"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8.5 4v5h7V4"/><rect x="8.5" y="13" width="7" height="7"/></svg></button>
+    <button class="tb small" id="openBtn" title="فتح محفوظ"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h6l2 2h10v10H3z"/><path d="M3 9h18"/></svg></button>
+    <button class="tb small" id="pngBtn" title="تصدير صورة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="M4 17l5-5 4 4 3-2.5 4 3.5"/></svg></button>
+    <button class="tb small" id="shareBtn" title="رابط مشاركة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13.5a4.5 4.5 0 0 0 6.4 0l2-2a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10.5a4.5 4.5 0 0 0-6.4 0l-2 2a4.5 4.5 0 0 0 6.4 6.4l1-1"/></svg></button>
+    <button class="tb small" id="encBtn" title="أزرار التشجيع"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9.5L4 20z"/></svg></button>
   </div>
+  <button class="tb" id="moreBtn" title="أدوات أكتر"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="18" cy="12" r="1.6" fill="currentColor" stroke="none"/></svg></button>
 </div>
 
 <div class="stage" id="stage">
@@ -174,9 +201,20 @@ var drawing=false, curStroke=null, startPt=null, snapShot=null;
 function page(){return state.pages[state.cur];}
 
 /* ---------- sizing ---------- */
+function scaleStrokes(sx,sy){
+  if(sx===1&&sy===1)return;
+  state.pages.forEach(function(p){
+    p.s.forEach(function(st){
+      if(st[0]==="text"){st[3]=Math.round(st[3]*sx);st[4]=Math.round(st[4]*sy);st[2]=Math.max(1,Math.round(st[2]*Math.min(sx,sy)));return;}
+      for(var i=3;i<st.length;i+=2){st[i]=Math.round(st[i]*sx);st[i+1]=Math.round(st[i+1]*sy);}
+    });
+  });
+}
 function resize(){
   var r=stage.getBoundingClientRect();
+  var oldW=W, oldH=H;
   W=Math.max(320,Math.round(r.width)); H=Math.max(240,Math.round(r.height));
+  if(oldW>0&&oldH>0&&(oldW!==W||oldH!==H)){var k=Math.min(W/oldW,H/oldH);scaleStrokes(k,k);}
   [bgC,inkC,fxC].forEach(function(c){c.width=Math.round(W*DPR);c.height=Math.round(H*DPR);});
   [bgx,inkx,fxx].forEach(function(x){x.setTransform(DPR,0,0,DPR,0,0);});
   drawBg(); redrawInk();
@@ -309,12 +347,25 @@ function move(e){
     renderStroke(inkx,curStroke);
   }
 }
+function slim(st){
+  if(["line","rect","circle","arrow","text"].indexOf(st[0])>=0)return st;
+  var out=[st[0],st[1],st[2]], lx=null, ly=null;
+  for(var i=3;i<st.length;i+=2){
+    var x=st[i], y=st[i+1];
+    if(lx!==null&&Math.abs(x-lx)<2&&Math.abs(y-ly)<2)continue;
+    out.push(x,y); lx=x; ly=y;
+  }
+  return out.length>5?out:st;
+}
 function up(e){
   if(!drawing)return;
   drawing=false;
   if(tool==="laser"){return;}
   if(curStroke){
-    page().s.push(curStroke);
+    if(e&&["line","rect","circle","arrow"].indexOf(curStroke[0])>=0){
+      var pe=snap(pt(e));curStroke[5]=pe[0];curStroke[6]=pe[1];
+    }
+    page().s.push(slim(curStroke));
     page().redo=[];
     curStroke=null;
     redrawInk(); updateUndo();
@@ -478,6 +529,7 @@ function stamp(text,cls){
 /* ---------- pages ---------- */
 function updatePages(){
   $("pageLabel").textContent=(state.cur+1)+"/"+state.pages.length;
+  if($("roLbl"))$("roLbl").textContent=(state.cur+1)+"/"+state.pages.length;
   drawBg();redrawInk();updateUndo();
   document.querySelectorAll("[data-bg]").forEach(function(b){
     b.classList.toggle("on",b.getAttribute("data-bg")===page().bg);
@@ -527,13 +579,13 @@ $("sheet").addEventListener("click",function(e){if(e.target===$("sheet"))closeSh
 
 /* ---------- save / load ---------- */
 function pack(){
-  return {v:1,pages:state.pages.map(function(p){return {bg:p.bg,s:p.s};})};
+  return {v:1,w:W,h:H,pages:state.pages.map(function(p){return {bg:p.bg,s:p.s};})};
 }
 function unpack(o){
   var pages=(o&&o.pages&&o.pages.length)?o.pages.map(function(p){
     return {bg:p.bg||"plain", s:(p.s||[]).map(function(st){return st;}), redo:[]};
   }):[newPage()];
-  state={pages:pages,cur:0};
+  state={pages:pages,cur:0,origW:(o&&o.w)||0,origH:(o&&o.h)||0};
 }
 function savesAll(){
   try{return JSON.parse(localStorage.getItem("mrfboard_saves")||"[]");}catch(e){return [];}
@@ -582,7 +634,9 @@ function exportPNG(){
   toast("الصفحة اتصدّرت كصورة");
 }
 
-/* ---------- share ---------- */
+/* ---------- share (compact binary state in the URL hash) ---------- */
+var PAL=["#092b24","#b23b3b","#2a6ea8","#1e8f5f","#c98a1a","#6b4fa0"];
+var TOOLS=["pen","pencil","hl","brush","eraser","line","rect","circle","arrow","text"];
 function b64u(bytes){
   var s="";for(var i=0;i<bytes.length;i++){s+=String.fromCharCode(bytes[i]);}
   return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
@@ -595,34 +649,123 @@ function unb64u(str){
   for(var i=0;i<bin.length;i++){out[i]=bin.charCodeAt(i);}
   return out;
 }
-async function encodeState(){
-  var json=JSON.stringify(pack());
-  var bytes=new TextEncoder().encode(json);
-  if(window.CompressionStream){
-    try{
-      var cs=new CompressionStream("deflate-raw");
-      var stream=new Blob([bytes]).stream().pipeThrough(cs);
-      var buf=await new Response(stream).arrayBuffer();
-      return "d"+b64u(new Uint8Array(buf));
-    }catch(e){}
+function BW(){this.b=[];}
+BW.prototype.v=function(n){
+  n=n>>>0;
+  while(n>127){this.b.push((n&127)|128);n=n>>>7;}
+  this.b.push(n);
+};
+BW.prototype.z=function(n){
+  n=n|0;
+  this.v(((n<<1)^(n>>31))>>>0);
+};
+BW.prototype.out=function(){return new Uint8Array(this.b);};
+function BR(bytes){this.b=bytes;this.i=0;}
+BR.prototype.v=function(){
+  var n=0,sh=0,c;
+  do{c=this.b[this.i++];n+=(c&127)*Math.pow(2,sh);sh+=7;}while(c>127);
+  return n;
+};
+BR.prototype.z=function(){
+  var n=this.v();
+  return (n%2)?-((n+1)/2):n/2;
+};
+BR.prototype.eof=function(){return this.i>=this.b.length;};
+function packBin(){
+  var w=new BW();
+  w.b.push(66,49);            /* "B1" */
+  w.v(W);w.v(H);
+  w.v(state.pages.length);
+  state.pages.forEach(function(p){
+    w.b.push(p.bg==="lined"?1:(p.bg==="grid"?2:0));
+    w.v(p.s.length);
+    p.s.forEach(function(st){
+      var t=TOOLS.indexOf(st[0]); if(t<0)t=0;
+      w.b.push(t);
+      var ci=PAL.indexOf(st[1]);
+      if(ci<0){
+        w.b.push(255);
+        var hex=String(st[1]).replace("#","");
+        w.b.push(parseInt(hex.substr(0,2),16)||0,parseInt(hex.substr(2,2),16)||0,parseInt(hex.substr(4,2),16)||0);
+      }else{w.b.push(ci);}
+      w.v(Math.round(st[2]));
+      if(st[0]==="text"){
+        w.z(st[3]);w.z(st[4]);
+        var enc=new TextEncoder().encode(String(st[5]));
+        w.v(enc.length);
+        for(var i=0;i<enc.length;i++)w.b.push(enc[i]);
+      }else if(t>=5&&t<=8){
+        w.z(st[3]);w.z(st[4]);w.z(st[5]);w.z(st[6]);
+      }else{
+        var n=(st.length-3)/2;
+        w.v(n);
+        var px=0,py=0;
+        for(var j=0;j<n;j++){
+          var x=st[3+j*2],y=st[4+j*2];
+          w.z(x-px);w.z(y-py);px=x;py=y;
+        }
+      }
+    });
+  });
+  return w.out();
+}
+function unpackBin(bytes){
+  var r=new BR(bytes);
+  if(r.b[0]!==66||r.b[1]!==49)throw new Error("bad header");
+  r.i=2;
+  var ow=r.v(), oh=r.v(), np=r.v(), pages=[];
+  for(var p=0;p<np;p++){
+    var bgc=r.b[r.i++], bg=bgc===1?"lined":(bgc===2?"grid":"plain");
+    var ns=r.v(), strokes=[];
+    for(var k=0;k<ns;k++){
+      var tool=TOOLS[r.b[r.i++]]||"pen";
+      var ci=r.b[r.i++], col;
+      if(ci===255){col="#"+("0"+r.b[r.i++].toString(16)).slice(-2)+("0"+r.b[r.i++].toString(16)).slice(-2)+("0"+r.b[r.i++].toString(16)).slice(-2);}
+      else{col=PAL[ci]||PAL[0];}
+      var sz=r.v();
+      if(tool==="text"){
+        var tx=r.z(), ty=r.z(), ln=r.v(), bs=[];
+        for(var i=0;i<ln;i++)bs.push(r.b[r.i++]);
+        strokes.push(["text",col,sz,tx,ty,new TextDecoder().decode(new Uint8Array(bs))]);
+      }else if(["line","rect","circle","arrow"].indexOf(tool)>=0){
+        strokes.push([tool,col,sz,r.z(),r.z(),r.z(),r.z()]);
+      }else{
+        var n=r.v(), st=[tool,col,sz], px=0, py=0;
+        for(var j=0;j<n;j++){px+=r.z();py+=r.z();st.push(px,py);}
+        strokes.push(st);
+      }
+    }
+    pages.push({bg:bg,s:strokes,redo:[]});
   }
-  return "r"+b64u(bytes);
+  return {v:1,w:ow,h:oh,pages:pages};
+}
+async function squeeze(bytes){
+  if(!window.CompressionStream)return null;
+  try{
+    var cs=new CompressionStream("deflate-raw");
+    var stream=new Blob([bytes]).stream().pipeThrough(cs);
+    return new Uint8Array(await new Response(stream).arrayBuffer());
+  }catch(e){return null;}
+}
+async function encodeState(){
+  var raw=packBin(), z=await squeeze(raw);
+  if(z&&z.length<raw.length)return "z"+b64u(z);
+  return "b"+b64u(raw);
 }
 async function decodeState(code){
   var mode=code[0], data=unb64u(code.slice(1));
-  if(mode==="d"&&window.DecompressionStream){
+  if(mode==="z"){
     var ds=new DecompressionStream("deflate-raw");
     var stream=new Blob([data]).stream().pipeThrough(ds);
-    var buf=await new Response(stream).arrayBuffer();
-    return JSON.parse(new TextDecoder().decode(buf));
+    data=new Uint8Array(await new Response(stream).arrayBuffer());
   }
-  return JSON.parse(new TextDecoder().decode(data));
+  return unpackBin(data);
 }
 async function shareBoard(){
   toast("بجهّز الرابط...");
   var code=await encodeState();
   var url=location.origin+"/board/#v="+code;
-  if(url.length>7500){
+  if(url.length>16000){
     toast("السبورة كبيرة على رابط مباشر — اصدّرها صورة أو احفظها");
   }
   openSheet('<h3>رابط المشاركة (عرض فقط)</h3><p style="font-size:13px;color:#4a5b53;margin-bottom:10px">الطالب يفتح الرابط ويشوف السبورة من غير ما يقدر يكتب فيها. الرابط طويل شوية، فانسخه بالزرار.</p><div class="row"><input type="text" id="shareUrl" readonly value="'+url.replace(/"/g,"&quot;")+'"></div><div class="row"><button id="copyUrl">انسخ الرابط</button><button class="ghost" id="closeShare">إغلاق</button></div>');
@@ -665,6 +808,11 @@ $("curtainBtn").onclick=toggleCurtain;
 $("rulerBtn").onclick=toggleRuler;
 $("timerBtn").onclick=askTimer;
 $("encBtn").onclick=toggleEnc;
+$("moreBtn").onclick=function(){
+  var on=$("tools").classList.toggle("moreOff");
+  this.classList.toggle("on",!on);
+};
+if(window.innerWidth<=760)$("tools").classList.add("moreOff");
 $("saveBtn").onclick=saveBoard;
 $("openBtn").onclick=openBoard;
 $("pngBtn").onclick=exportPNG;
@@ -690,8 +838,20 @@ async function init(){
     $("tools").style.display="none";
     $("modeBadge").textContent="عرض فقط";
     stage.style.cursor="default";
+    if(state.pages.length>1){
+      var nav=document.createElement("div");nav.className="ropager";
+      nav.innerHTML='<button id="roPrev" title="السابقة">›</button><span id="roLbl">1/'+state.pages.length+'</span><button id="roNext" title="التالية">‹</button>';
+      stage.appendChild(nav);
+      $("roPrev").onclick=function(){goPage(-1);};
+      $("roNext").onclick=function(){goPage(1);};
+    }
   }
-  resize();updatePages();
+  resize();
+  if(readOnly&&state.origW&&state.origH&&(state.origW!==W||state.origH!==H)){
+    var kk=Math.min(W/state.origW,H/state.origH);
+    scaleStrokes(kk,kk);state.origW=W;state.origH=H;
+  }
+  updatePages();
   if(!readOnly){
     var seen=false;
     try{seen=localStorage.getItem("mrfboard_seen")==="1";}catch(e){}
