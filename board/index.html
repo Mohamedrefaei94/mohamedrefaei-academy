@@ -99,6 +99,25 @@ body.night #bg,body.night #ink{filter:invert(1) hue-rotate(180deg)}
 body.zen .tools,body.zen .topbar,body.zen .enc{display:none!important}
 #zenExit{position:fixed;right:14px;bottom:14px;z-index:9998;display:none;align-items:center;gap:8px;background:#092b24;color:#d6ad58;border:0;border-radius:24px;padding:10px 16px;font-size:13px;font-weight:bold;cursor:pointer;box-shadow:0 6px 18px #00000040}
 body.zen #zenExit{display:inline-flex}
+/* --- touch & responsive hardening (iPad first) --- */
+.group{flex-wrap:wrap;max-width:100%}
+#tools{max-width:100vw}
+.tools.moreOff .group[data-more]{display:none}
+.tools.moreOff #moreBtn{display:inline-flex}
+@media(pointer:coarse){
+  .group:has(.sw){flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .group:has(.sw)::-webkit-scrollbar{display:none}
+  .tb{min-width:44px;height:44px;font-size:17px}
+  .tb.small{min-width:44px;height:44px;font-size:15px}
+  .sw{width:28px;height:28px}
+  .group{gap:6px;padding:5px 6px}
+  input[type=range]{height:28px}
+  .sheet button{min-height:44px;padding:12px 16px;font-size:15px}
+  .sheet input[type=text],.sheet input[type=number]{min-height:44px;font-size:16px}
+  #moreBtn{margin-inline-start:0}
+  .enc button{min-height:44px}
+  #zoomctl button{min-width:44px;height:44px;font-size:16px}
+}
 </style>
 </head>
 <body>
@@ -2123,7 +2142,7 @@ $("moreBtn").onclick=function(){
   var on=$("tools").classList.toggle("moreOff");
   this.classList.toggle("on",!on);
 };
-if(window.innerWidth<=760)$("tools").classList.add("moreOff");
+if(window.innerWidth<=1100||(window.matchMedia&&window.matchMedia("(pointer:coarse)").matches))$("tools").classList.add("moreOff");
 
 document.addEventListener("keydown",function(e){
   var t=e.target.tagName;
