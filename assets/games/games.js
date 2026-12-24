@@ -5,7 +5,9 @@
 (function () {
   var D = window.AG_DATA || { letters: [], words: [], surahs: [], famous: [], surahOrder: [] };
   var QB = window.AG_QUESTIONS || { beginner: [], intermediate: [], advanced: [] };
-  var SOUND = { ok: "/assets/audio/masha-allah.mp3", no: "/assets/audio/try-again.mp3" };
+  /* English clips; the Sheikh's Arabic recordings are kept beside them as *-ar.mp3 and are not used.
+     If a clip is missing the game plays a soft two-note tone instead. */
+  var SOUND = { ok: "/assets/audio/games-well-done.mp3", no: "/assets/audio/games-try-again.mp3" };
 
   /* ---------- small helpers ---------- */
   function h(tag, cls, html) {
