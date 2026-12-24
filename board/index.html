@@ -1779,6 +1779,7 @@ function openLetters(){
   $("ltClose").onclick=closeSheet;
 }
 var recState=null,recBlob=null;
+function L(en,ar){return (window.__blang==="ar")?ar:en;}
 function pickMime(){
   var cands=["video/mp4;codecs=avc1.42E01E,mp4a.40.2","video/mp4","video/webm;codecs=vp9,opus","video/webm;codecs=vp8,opus","video/webm"];
   for(var i=0;i<cands.length;i++){try{if(window.MediaRecorder&&MediaRecorder.isTypeSupported(cands[i]))return cands[i];}catch(e){}}
@@ -1794,16 +1795,18 @@ function recOverlay(){
   el.style.display=recState?"flex":"none";
   if(recState){
     var secs=Math.floor((Date.now()-recState.start)/1000);
-    el.innerHTML='<span style="width:9px;height:9px;border-radius:50%;background:#fff;display:inline-block"></span> جاري التسجيل '+String(Math.floor(secs/60)).padStart(2,"0")+":"+String(secs%60).padStart(2,"0");
+    el.innerHTML='<span style="width:9px;height:9px;border-radius:50%;background:#fff;display:inline-block"></span> '+L("Recording","جاري التسجيل")+' '+String(Math.floor(secs/60)).padStart(2,"0")+":"+String(secs%60).padStart(2,"0");
     if(!recState.tick)recState.tick=setInterval(recOverlay,1000);
   }else if(window.__recTick){clearInterval(window.__recTick);}
 }
 function startRec(withCam){
-  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){toast("المتصفح مش بيدعم التسجيل");return;}
-  if(!window.MediaRecorder){toast("المتصفح مش بيدعم التسجيل");return;}
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){toast(L("This browser does not support recording","المتصفح مش بيدعم التسجيل"));return;}
+  if(!window.MediaRecorder){toast(L("This browser does not support recording","المتصفح مش بيدعم التسجيل"));return;}
   var RQ="1080";try{RQ=localStorage.getItem("ea-recq")||"1080";}catch(e){}
   var cvs=document.createElement("canvas");cvs.width=(RQ==="1080")?1920:1280;cvs.height=(RQ==="1080")?1080:720;
+  var CW=cvs.width,CH=cvs.height;
   var c=cvs.getContext("2d");
+  c.setTransform(CW/1280,0,0,CH/720,0,0);
   var stream=cvs.captureStream(25);
   var ask=withCam?navigator.mediaDevices.getUserMedia({video:{width:640,height:480,frameRate:24},audio:true}):navigator.mediaDevices.getUserMedia({audio:true});
   ask.then(function(ms){
@@ -1832,10 +1835,10 @@ function startRec(withCam){
     var mime=pickMime();
     var rec;
     try{rec=new MediaRecorder(stream,mime?{mimeType:mime,videoBitsPerSecond:(RQ==="1080")?8000000:4000000}:undefined);}
-    catch(err){toast("التسجيل مش مدعوم في المتصفح ده");ms.getTracks().forEach(function(t){t.stop();});return;}
+    catch(err){toast(L("Recording is not supported in this browser","التسجيل مش مدعوم في المتصفح ده"));ms.getTracks().forEach(function(t){t.stop();});return;}
     var chunks=[];
     rec.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data);};
-    rec.onerror=function(){toast("التسجيل وقف فجأة — جرّب تاني. لو الملف طلع فاضي، اقفل الصفحة وافتحها من جديد.");try{ms.getTracks().forEach(function(t){t.stop();});}catch(e){};if(pip&&pip.parentNode)pip.parentNode.removeChild(pip);recState=null;recOverlay();};
+    rec.onerror=function(){toast(L("Recording stopped unexpectedly - try again. If the file comes out empty, close the page and open it again.","التسجيل وقف فجأة — جرّب تاني. لو الملف طلع فاضي، اقفل الصفحة وافتحها من جديد."));try{ms.getTracks().forEach(function(t){t.stop();});}catch(e){};if(pip&&pip.parentNode)pip.parentNode.removeChild(pip);recState=null;recOverlay();};
     try{if("wakeLock" in navigator){navigator.wakeLock.request("screen").then(function(w){window.__wl=w;}).catch(function(){});}}catch(e){}
     rec.onstop=function(){
       var type=(rec.mimeType||mime||"video/webm");
@@ -1847,7 +1850,7 @@ function startRec(withCam){
       try{if(window.__wl){window.__wl.release();window.__wl=null;}}catch(e){}
       var isMp4=type.indexOf("mp4")>=0;
       var mb=(recBlob.size/1048576).toFixed(1);
-      openSheet('<h3>التسجيل خلص</h3><div style="font-size:14px;color:#3a3a2e;line-height:1.9">الحجم: '+mb+' ميجا<br>الصيغة: '+(isMp4?"MP4 — جاهز للرفع على يوتيوب من الموبايل":"WEBM — يوتيوب بيقبله كمان، ولو عايز MP4 حوّله بأي محوّل")+'</div><div class="row" style="margin-top:14px"><button id="recDl">حمّل الفيديو على جهازي</button><button class="ghost" id="recClose">تم</button></div>');
+      openSheet('<h3>'+L("Recording finished","التسجيل خلص")+'</h3><div style="font-size:14px;color:#3a3a2e;line-height:1.9">'+L("Size","الحجم")+': '+mb+' '+L("MB","ميجا")+'<br>'+L("Format","الصيغة")+': '+(isMp4?L("MP4 - ready to upload to YouTube from your phone","MP4 — جاهز للرفع على يوتيوب من الموبايل"):L("WEBM - YouTube accepts it too; convert it to MP4 with any converter if you prefer","WEBM — يوتيوب بيقبله كمان، ولو عايز MP4 حوّله بأي محوّل"))+'</div><div class="row" style="margin-top:14px"><button id="recDl">'+L("Download the video to my device","حمّل الفيديو على جهازي")+'</button><button class="ghost" id="recClose">'+L("Done","تم")+'</button></div>');
       $("recDl").onclick=function(){
         var name="saboora-"+new Date().toISOString().slice(0,16).replace(/[:T]/g,"-")+(isMp4?".mp4":".webm");
         function dl(){
@@ -1855,11 +1858,11 @@ function startRec(withCam){
           a.download=name;a.href=URL.createObjectURL(recBlob);
           document.body.appendChild(a);a.click();
           setTimeout(function(){try{URL.revokeObjectURL(a.href);}catch(e){}if(a.parentNode)a.parentNode.removeChild(a);},4000);
-          toast("الفيديو نزل — على الآيباد لو مفتحش، دوّر عليه في تطبيق Files ← Downloads");
+          toast(L("Video downloaded - on iPad, if it does not open, look for it in the Files app under Downloads","الفيديو نزل — على الآيباد لو مفتحش، دوّر عليه في تطبيق Files ← Downloads"));
         }
         var f=null;try{f=new File([recBlob],name,{type:recBlob.type||(isMp4?"video/mp4":"video/webm")});}catch(e){}
         if(f&&navigator.canShare&&navigator.canShare({files:[f]})){
-          navigator.share({files:[f],title:name}).then(function(){toast("اختار «حفظ في الملفات»");}).catch(function(){dl();});
+          navigator.share({files:[f],title:name}).then(function(){toast(L("Choose Save to Files","اختار «حفظ في الملفات»"));}).catch(function(){dl();});
         }else{dl();}
       };
       $("recClose").onclick=closeSheet;
@@ -1890,24 +1893,26 @@ function startRec(withCam){
       requestAnimationFrame(frame);
     })();
     closeSheet();
-    toast("التسجيل بدأ — بيتسجل السبورة"+(withCam?" والكاميرا":"")+" والصوت");
+    toast(L("Recording started - capturing the board"+(withCam?" and the camera":"")+" and your voice","التسجيل بدأ — بيتسجل السبورة"+(withCam?" والكاميرا":"")+" والصوت"));
   }).catch(function(err){
-    openSheet('<h3>مش قادر أبدأ التسجيل</h3><div style="font-size:14px;line-height:1.8">المتصفح رفض إذن الكاميرا أو المايك.<br>لازم تسمح بالإذن من إعدادات المتصفح للصفحة دي وبعدين تحاول تاني.</div><div class="row" style="margin-top:12px"><button class="ghost" id="recErrClose">تم</button></div>');
+    openSheet('<h3>'+L("Could not start recording","مش قادر أبدأ التسجيل")+'</h3><div style="font-size:14px;line-height:1.8">'+L("The browser refused camera or microphone permission.<br>Allow it in your browser settings for this page, then try again.","المتصفح رفض إذن الكاميرا أو المايك.<br>لازم تسمح بالإذن من إعدادات المتصفح للصفحة دي وبعدين تحاول تاني.")+'</div><div class="row" style="margin-top:12px"><button class="ghost" id="recErrClose">'+L("Done","تم")+'</button></div>');
     $("recErrClose").onclick=closeSheet;
   });
 }
 function openRec(){
   if(recState){
-    openSheet('<h3>تسجيل شغال</h3><div style="font-size:14px;line-height:1.8">اقفل التسجيل وسيب الملف ينزل على جهازك.</div><div class="row" style="margin-top:12px"><button id="recStop">اقفل التسجيل</button><button class="ghost" id="recCancel2">رجوع</button></div>');
+    openSheet('<h3>'+L("Recording in progress","تسجيل شغال")+'</h3><div style="font-size:14px;line-height:1.8">'+L("Stop the recording and let the file download to your device.","اقفل التسجيل وسيب الملف ينزل على جهازك.")+'</div><div class="row" style="margin-top:12px"><button id="recStop">'+L("Stop recording","اقفل التسجيل")+'</button><button class="ghost" id="recCancel2">'+L("Back","رجوع")+'</button></div>');
     $("recStop").onclick=function(){var r=recState;if(r){r.rec.stop();}closeSheet();};
     $("recCancel2").onclick=closeSheet;
     return;
   }
-  openSheet('<h3>تسجيل الحلقة</h3><div style="font-size:14px;color:#3a3a2e;line-height:1.9">هيتسجل: السبورة زي ما هي ظاهرة + صوتك'+
-    '<br>وممكن كمان صورتك من الكاميرا في ركن صغير تحت (زي فيديوهات يوتيوب).<br>بعد ما تقفل، زرار تحميل بينزّل الملف على جهازك.</div>'+
-    '<div class="row" style="margin-top:10px;justify-content:center;gap:8px"><span style="font-size:13px;color:#3a3a2e">الجودة / Quality:</span><button class="ghost" id="recQ720">720p</button><button class="ghost" id="recQ1080">1080p</button></div>'+
-    '<div class="row" style="margin-top:10px"><button id="recWithCam">ابدأ بالكاميرا والصوت</button><button id="recNoCam">ابدأ بالصوت بس</button></div>'+
-    '<div class="row"><button class="ghost" id="recCancel">إلغاء</button></div>');
+  openSheet('<h3>'+L("Record the lesson","تسجيل الحلقة")+'</h3><div style="font-size:14px;color:#3a3a2e;line-height:1.9">'+
+    L("This records the board exactly as it appears, plus your voice.","هيتسجل: السبورة زي ما هي ظاهرة + صوتك")+
+    '<br>'+L("You can also show your camera in a small corner (like YouTube videos).","وممكن كمان صورتك من الكاميرا في ركن صغير تحت (زي فيديوهات يوتيوب).")+
+    '<br>'+L("When you stop, a download button saves the file to your device.","بعد ما تقفل، زرار تحميل بينزّل الملف على جهازك.")+'</div>'+
+    '<div class="row" style="margin-top:10px;justify-content:center;gap:8px"><span style="font-size:13px;color:#3a3a2e">'+L("Quality","الجودة")+':</span><button class="ghost" id="recQ720">720p</button><button class="ghost" id="recQ1080">1080p</button></div>'+
+    '<div class="row" style="margin-top:10px"><button id="recWithCam">'+L("Start with camera and mic","ابدأ بالكاميرا والصوت")+'</button><button id="recNoCam">'+L("Start with mic only","ابدأ بالصوت بس")+'</button></div>'+
+    '<div class="row"><button class="ghost" id="recCancel">'+L("Cancel","إلغاء")+'</button></div>');
   function paintQ(){var q=(localStorage.getItem("ea-recq")||"1080");var a=$("recQ720"),b=$("recQ1080");if(a&&b){a.className=(q==="720")?"":"ghost";b.className=(q==="1080")?"":"ghost";}}
   paintQ();
   $("recQ720").onclick=function(){try{localStorage.setItem("ea-recq","720");}catch(e){}paintQ();};
