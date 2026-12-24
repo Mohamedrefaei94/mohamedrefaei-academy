@@ -11,8 +11,8 @@
   "ar": "أَنْ تَقْرَأَ الحُرُوفَ وَالحَرَكَاتِ، وَأَنْ تُحَيِّيَ وَتُعَرِّفَ بِنَفْسِكَ، وَأَنْ تَقُولَ جُمَلًا اسْمِيَّةً وَفِعْلِيَّةً بَسِيطَةً عَنْ نَفْسِكَ وَعَنْ أَشْيَاءَ حَوْلَكَ.",
   "en": "Read the letters and the vowel marks, greet people and introduce yourself, and say simple nominal and verbal sentences about yourself and the things around you."
  },
- "lessonCount": 22,
- "readyCount": 22,
+ "lessonCount": 23,
+ "readyCount": 23,
  "lessons": [
   {
    "id": "a1-01",
@@ -8866,8 +8866,7 @@
     "total": 132,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 132 كَلِمَةً.",
     "en": "You have learned 26 new words in this lesson, and your total is now 132."
-   },
-   "pdf": "pdf/a1-05.pdf"
+   }
   },
   {
    "id": "a1-06",
@@ -19988,8 +19987,7 @@
     "total": 327,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 30 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 327 كَلِمَةً.",
     "en": "You have learned 30 new words in this lesson, and your total is now 327."
-   },
-   "pdf": "pdf/a1-12.pdf"
+   }
   },
   {
    "id": "a1-13",
@@ -24809,8 +24807,7 @@
     "total": 414,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 414 كَلِمَةً.",
     "en": "You have learned 26 new words in this lesson, and your total is now 414."
-   },
-   "pdf": "pdf/a1-15.pdf"
+   }
   },
   {
    "id": "a1-16",
@@ -31284,8 +31281,7 @@
     "total": 530,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 30 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 530 كَلِمَةً.",
     "en": "You have learned 30 new words in this lesson, and your total is now 530."
-   },
-   "pdf": "pdf/a1-19.pdf"
+   }
   },
   {
    "id": "a1-20",
@@ -34502,8 +34498,7 @@
     "total": 588,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 30 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 588 كَلِمَةً.",
     "en": "You have learned 30 new words in this lesson, and your total is now 588."
-   },
-   "pdf": "pdf/a1-21.pdf"
+   }
   },
   {
    "id": "a1-22",
@@ -36015,6 +36010,1523 @@
     "total": 614,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 614 كَلِمَةً.",
     "en": "You have learned 26 new words in this lesson, and your total is now 614."
+   }
+  },
+  {
+   "id": "a1-23",
+   "order": 23,
+   "level": "A1",
+   "status": "ready",
+   "title": {
+    "ar": "مُرَاجَعَةُ المُسْتَوَى الأَوَّل",
+    "en": "Review of Level A1"
+   },
+   "vocab": [
+    {
+     "ar": "حَرَكَة",
+     "en": "a vowel mark",
+     "pron": "ḥaraka",
+     "audio": "a1-23-w01.mp3"
+    },
+    {
+     "ar": "سُكُون",
+     "en": "sukūn",
+     "pron": "sukūn",
+     "audio": "a1-23-w02.mp3"
+    },
+    {
+     "ar": "شَدَّة",
+     "en": "shadda",
+     "pron": "shadda",
+     "audio": "a1-23-w03.mp3"
+    },
+    {
+     "ar": "تَنْوِين",
+     "en": "tanwīn",
+     "pron": "tanwīn",
+     "audio": "a1-23-w04.mp3"
+    },
+    {
+     "ar": "اِسْم",
+     "en": "a noun",
+     "pron": "ism",
+     "audio": "a1-23-w05.mp3"
+    },
+    {
+     "ar": "فِعْل",
+     "en": "a verb",
+     "pron": "fiʿl",
+     "audio": "a1-23-w06.mp3"
+    },
+    {
+     "ar": "حَرْف",
+     "en": "a particle",
+     "pron": "ḥarf",
+     "audio": "a1-23-w07.mp3"
+    },
+    {
+     "ar": "جُمْلَة",
+     "en": "a sentence",
+     "pron": "jumla",
+     "audio": "a1-23-w08.mp3"
+    },
+    {
+     "ar": "مُذَكَّر",
+     "en": "masculine",
+     "pron": "mudhakkar",
+     "audio": "a1-23-w09.mp3"
+    },
+    {
+     "ar": "مُؤَنَّث",
+     "en": "feminine",
+     "pron": "muʾannath",
+     "audio": "a1-23-w10.mp3"
+    },
+    {
+     "ar": "مُفْرَد",
+     "en": "singular",
+     "pron": "mufrad",
+     "audio": "a1-23-w11.mp3"
+    },
+    {
+     "ar": "جَمْع",
+     "en": "plural",
+     "pron": "jamʿ",
+     "audio": "a1-23-w12.mp3"
+    },
+    {
+     "ar": "ضَمِير",
+     "en": "a pronoun",
+     "pron": "ḍamīr",
+     "audio": "a1-23-w13.mp3"
+    },
+    {
+     "ar": "مِلْكِيَّة",
+     "en": "possession",
+     "pron": "milkiyya",
+     "audio": "a1-23-w14.mp3"
+    },
+    {
+     "ar": "عَدَد",
+     "en": "a number",
+     "pron": "ʿadad",
+     "audio": "a1-23-w15.mp3"
+    },
+    {
+     "ar": "اِسْتِفْهَام",
+     "en": "questioning",
+     "pron": "istifhām",
+     "audio": "a1-23-w16.mp3"
+    },
+    {
+     "ar": "أَمْر",
+     "en": "a command",
+     "pron": "amr",
+     "audio": "a1-23-w17.mp3"
+    },
+    {
+     "ar": "نَهْي",
+     "en": "a prohibition",
+     "pron": "nahy",
+     "audio": "a1-23-w18.mp3"
+    },
+    {
+     "ar": "إِشَارَة",
+     "en": "pointing",
+     "pron": "ishāra",
+     "audio": "a1-23-w19.mp3"
+    },
+    {
+     "ar": "صِفَة",
+     "en": "a describing word",
+     "pron": "ṣifa",
+     "audio": "a1-23-w20.mp3"
+    },
+    {
+     "ar": "مَكَان",
+     "en": "a place",
+     "pron": "makān",
+     "audio": "a1-23-w21.mp3"
+    },
+    {
+     "ar": "زَمَان",
+     "en": "a time",
+     "pron": "zamān",
+     "audio": "a1-23-w22.mp3"
+    },
+    {
+     "ar": "مُرَاجَعَة",
+     "en": "review",
+     "pron": "murājaʿa",
+     "audio": "a1-23-w23.mp3"
+    },
+    {
+     "ar": "حِوَار",
+     "en": "a dialogue",
+     "pron": "ḥiwār",
+     "audio": "a1-23-w24.mp3"
+    }
+   ],
+   "context": [
+    {
+     "ar": "أَنَا أَتَعَلَّمُ العَرَبِيَّةَ كُلَّ يَوْمٍ.",
+     "en": "I learn Arabic every day."
+    },
+    {
+     "ar": "أَقْرَأُ، وَأَكْتُبُ، وَأَسْمَعُ، وَأَتَكَلَّمُ.",
+     "en": "I read, I write, I listen, and I speak."
+    },
+    {
+     "ar": "المُعَلِّمُ يَشْرَحُ، وَالطُّلَّابُ يَسْأَلُونَ.",
+     "en": "The teacher explains, and the students ask."
+    },
+    {
+     "ar": "أَحْفَظُ خَمْسَ كَلِمَاتٍ فِي اليَوْمِ.",
+     "en": "I memorise five words a day."
+    },
+    {
+     "ar": "أُحِبُّ لُغَةَ القُرْآنِ.",
+     "en": "I love the language of the Quran."
+    },
+    {
+     "ar": "مَنْ تَعَلَّمَ صَبَرَ، وَمَنْ صَبَرَ نَجَحَ.",
+     "en": "Whoever learns is patient, and whoever is patient succeeds."
+    },
+    {
+     "ar": "أُسْرَتِي تُشَجِّعُنِي عَلَى الدَّرْسِ.",
+     "en": "My family encourages me in the lesson."
+    },
+    {
+     "ar": "الحَمْدُ لِلَّهِ، ثُمَّ أَشْكُرُ مُعَلِّمِي.",
+     "en": "Praise be to Allah, then I thank my teacher."
+    }
+   ],
+   "rule": {
+    "title": {
+     "ar": "خُلَاصَةُ المُسْتَوَى الأَوَّل",
+     "en": "The summary of level A1"
+    },
+    "explanation": {
+     "ar": "فِي هَذَا المُسْتَوَى تَعَلَّمْنَا: الحُرُوفَ وَالحَرَكَاتِ، وَالجُمْلَةَ الَّتِي تَبْدَأُ بِاسْمٍ، وَالجُمْلَةَ الَّتِي تَبْدَأُ بِفِعْلٍ، وَأَدَوَاتِ الاِسْتِفْهَامِ، وَأَسْمَاءَ الإِشَارَةِ، وَالضَّمَائِرَ، وَالمِلْكِيَّةَ، وَالعَدَدَ، وَالأَمْرَ وَالنَّهْيَ، وَأَيَّامَ الأُسْبُوعِ وَالسَّاعَةَ، وَالحِوَارَ فِي السُّوقِ.",
+     "en": "In this level we learned: the letters and the vowel marks, the sentence that begins with a noun, the sentence that begins with a verb, the question words, the demonstratives, the pronouns, possession, numbers, the command and the prohibition, the days of the week and the clock, and the dialogue in the market."
+    },
+    "examples": [
+     {
+      "ar": "بَ، بِ، بُ",
+      "en": "ba, bi, bu"
+     },
+     {
+      "ar": "كِتَابٌ جَدِيدٌ.",
+      "en": "A new book."
+     },
+     {
+      "ar": "ذَهَبَ الوَلَدُ إِلَى المَدْرَسَةِ.",
+      "en": "The boy went to the school."
+     },
+     {
+      "ar": "مَنْ أَنْتَ؟ أَنَا مُحَمَّدٌ.",
+      "en": "Who are you? I am Muhammad."
+     },
+     {
+      "ar": "هَذَا بَيْتِي، وَتِلْكَ مَدْرَسَتِي.",
+      "en": "This is my house, and that is my school."
+     },
+     {
+      "ar": "عِنْدِي ثَلَاثَةُ كُتُبٍ.",
+      "en": "I have three books."
+     },
+     {
+      "ar": "اِجْلِسْ هُنَا، وَلَا تَجْلِسْ هُنَاكَ.",
+      "en": "Sit here, and do not sit there."
+     },
+     {
+      "ar": "اليَوْمُ الأَحَدُ، وَغَدًا الاِثْنَيْنِ.",
+      "en": "Today is Sunday, and tomorrow is Monday."
+     },
+     {
+      "ar": "كَمِ السَّاعَةُ؟ الثَّالِثَةُ عَصْرًا.",
+      "en": "What time is it? Three in the afternoon."
+     },
+     {
+      "ar": "بِكَمْ هَذَا التَّمْرُ؟ بِعِشْرِينَ جُنَيْهًا.",
+      "en": "How much are these dates? Twenty pounds."
+     },
+     {
+      "ar": "الفَصْلُ نَظِيفٌ، وَالطُّلَّابُ مُجْتَهِدُونَ.",
+      "en": "The classroom is clean, and the students are diligent."
+     },
+     {
+      "ar": "المُسْلِمُ أَخُو المُسْلِمِ.",
+      "en": "The Muslim is the brother of the Muslim."
+     }
+    ]
+   },
+   "sayOutLoud": [
+    {
+     "ar": "أَنَا طَالِبٌ، وَأُحِبُّ العَرَبِيَّةَ.",
+     "en": "I am a student, and I love Arabic.",
+     "audio": "a1-23-s01.mp3"
+    },
+    {
+     "ar": "أَقْرَأُ كُلَّ يَوْمٍ صَفْحَةً مِنَ القُرْآنِ.",
+     "en": "I read a page of the Quran every day.",
+     "audio": "a1-23-s02.mp3"
+    },
+    {
+     "ar": "أَذْهَبُ إِلَى المَسْجِدِ، ثُمَّ أَرْجِعُ إِلَى بَيْتِي.",
+     "en": "I go to the mosque, then I return to my house.",
+     "audio": "a1-23-s03.mp3"
+    },
+    {
+     "ar": "الحَمْدُ لِلَّهِ عَلَى نِعْمَةِ اللُّغَةِ العَرَبِيَّةِ.",
+     "en": "Praise be to Allah for the blessing of the Arabic language.",
+     "audio": "a1-23-s04.mp3"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": {
+      "ar": "كَيْفَ نَسْأَلُ عَنِ الاِسْمِ؟",
+      "en": "How do we ask about a name?"
+     },
+     "options": [
+      "مَا اسْمُكَ؟",
+      "كَمِ السَّاعَةُ؟",
+      "أَيْنَ البَيْتُ؟"
+     ],
+     "answer": "مَا اسْمُكَ؟",
+     "stage": "new"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "ar": "مَا ضِدُّ «كَبِير»؟",
+      "en": "What is the opposite of «كَبِير»?"
+     },
+     "options": [
+      "صَغِير",
+      "جَمِيل",
+      "نَظِيف"
+     ],
+     "answer": "صَغِير",
+     "stage": "new"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "ar": "بِأَيِّ شَيْءٍ نُشِيرُ إِلَى البَعِيدِ؟",
+      "en": "With what do we point to something far?"
+     },
+     "options": [
+      "ذَلِكَ",
+      "هَذَا",
+      "هُنَا"
+     ],
+     "answer": "ذَلِكَ",
+     "stage": "new"
+    },
+    {
+     "type": "choose",
+     "prompt": {
+      "ar": "مَا ضِدُّ الأَمْرِ؟",
+      "en": "What is the opposite of a command?"
+     },
+     "options": [
+      "النَّهْيُ",
+      "السُّؤَالُ",
+      "الجَوَابُ"
+     ],
+     "answer": "النَّهْيُ",
+     "stage": "new"
+    },
+    {
+     "type": "match",
+     "prompt": {
+      "ar": "صِلِ الكَلِمَةَ بِمَعْنَاهَا",
+      "en": "Match each word with its meaning"
+     },
+     "stage": "new",
+     "pairs": [
+      {
+       "ar": "اِسْم",
+       "en": "a noun"
+      },
+      {
+       "ar": "فِعْل",
+       "en": "a verb"
+      },
+      {
+       "ar": "حَرْف",
+       "en": "a particle"
+      },
+      {
+       "ar": "جُمْلَة",
+       "en": "a sentence"
+      },
+      {
+       "ar": "ضَمِير",
+       "en": "a pronoun"
+      },
+      {
+       "ar": "صِفَة",
+       "en": "a describing word"
+      }
+     ]
+    },
+    {
+     "type": "match",
+     "prompt": {
+      "ar": "صِلِ الكَلِمَةَ بِمَعْنَاهَا",
+      "en": "Match each word with its meaning"
+     },
+     "stage": "new",
+     "pairs": [
+      {
+       "ar": "مُذَكَّر",
+       "en": "masculine"
+      },
+      {
+       "ar": "مُؤَنَّث",
+       "en": "feminine"
+      },
+      {
+       "ar": "مُفْرَد",
+       "en": "singular"
+      },
+      {
+       "ar": "جَمْع",
+       "en": "plural"
+      },
+      {
+       "ar": "عَدَد",
+       "en": "a number"
+      },
+      {
+       "ar": "مَكَان",
+       "en": "a place"
+      }
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": {
+      "ar": "أَكْمِلْ: «… البَيْتُ؟»",
+      "en": "Complete: «… البَيْتُ؟»"
+     },
+     "answer": "أَيْنَ",
+     "stage": "new",
+     "options": [
+      "أَيْنَ",
+      "مَتَى",
+      "كَيْفَ"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": {
+      "ar": "أَكْمِلْ: «عِنْدِي … كُتُبٍ»",
+      "en": "Complete: «عِنْدِي … كُتُبٍ»"
+     },
+     "answer": "ثَلَاثَةُ",
+     "stage": "new",
+     "options": [
+      "ثَلَاثَةُ",
+      "ثَلَاثَةً",
+      "ثَلَاثَةٍ"
+     ]
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "ar": "رَتِّبِ الكَلِمَاتِ لِتَكُونَ جُمْلَةً",
+      "en": "Put the words in order to make a sentence"
+     },
+     "words": [
+      "المَدْرَسَةِ",
+      "ذَهَبَ",
+      "إِلَى",
+      "الوَلَدُ"
+     ],
+     "answer": "ذَهَبَ الوَلَدُ إِلَى المَدْرَسَةِ",
+     "stage": "new"
+    },
+    {
+     "type": "order",
+     "prompt": {
+      "ar": "رَتِّبِ الكَلِمَاتِ لِتَكُونَ جُمْلَةً",
+      "en": "Put the words in order to make a sentence"
+     },
+     "words": [
+      "بَيْتِي",
+      "هَذَا"
+     ],
+     "answer": "هَذَا بَيْتِي",
+     "stage": "new"
+    },
+    {
+     "type": "truefalse",
+     "statement": {
+      "ar": "«هَذَا» لِلْقَرِيبِ وَ«ذَلِكَ» لِلْبَعِيدِ.",
+      "en": "«هَذَا» is for the near and «ذَلِكَ» for the far."
+     },
+     "answer": true,
+     "stage": "new"
+    },
+    {
+     "type": "truefalse",
+     "statement": {
+      "ar": "نَقُولُ: «لَا تَجْلِسُ هُنَا» فِي النَّهْيِ.",
+      "en": "We say «لَا تَجْلِسُ هُنَا» in a prohibition."
+     },
+     "answer": false,
+     "stage": "new",
+     "note": {
+      "ar": "الصَّوَابُ: لَا تَجْلِسْ هُنَا، وَنَسْكُنُ آخِرَ الفِعْلِ.",
+      "en": "The right form is: لَا تَجْلِسْ هُنَا, with a sukun on the last letter."
+     }
+    }
+   ],
+   "dialogue": [
+    {
+     "title": {
+      "ar": "فِي الفَصْلِ",
+      "en": "In the classroom"
+     },
+     "lines": [
+      {
+       "ar": "السَّلَامُ عَلَيْكُمْ.",
+       "en": "Peace be upon you."
+      },
+      {
+       "ar": "وَعَلَيْكُمُ السَّلَامُ، اِجْلِسُوا.",
+       "en": "And upon you peace, sit down."
+      },
+      {
+       "ar": "مَا اسْمُكَ يَا وَلَدُ؟",
+       "en": "What is your name, boy?"
+      },
+      {
+       "ar": "اِسْمِي أَحْمَدُ، وَأَنَا مِنْ مِصْرَ.",
+       "en": "My name is Ahmad, and I am from Egypt."
+      },
+      {
+       "ar": "كَمْ سَنَةً عُمْرُكَ؟",
+       "en": "How old are you?"
+      },
+      {
+       "ar": "عُمْرِي عَشْرُ سِنِينَ.",
+       "en": "I am ten years old."
+      },
+      {
+       "ar": "مَاذَا تَعَلَّمْتَ فِي هَذَا المُسْتَوَى؟",
+       "en": "What did you learn in this level?"
+      },
+      {
+       "ar": "تَعَلَّمْتُ الحُرُوفَ وَالحَرَكَاتِ وَالجُمَلَ.",
+       "en": "I learned the letters, the vowel marks and the sentences."
+      },
+      {
+       "ar": "أَحْسَنْتَ، اِقْرَأْ هَذِهِ الجُمْلَةَ.",
+       "en": "Well done, read this sentence."
+      },
+      {
+       "ar": "الطَّالِبُ المُجْتَهِدُ يُحِبُّ العِلْمَ.",
+       "en": "The diligent student loves knowledge."
+      },
+      {
+       "ar": "أَحْسَنْتَ، وَإِلَى اللِّقَاءِ.",
+       "en": "Well done, and see you later."
+      },
+      {
+       "ar": "مَعَ السَّلَامَةِ يَا أُسْتَاذُ.",
+       "en": "Goodbye, teacher."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "عُمْر",
+       "en": "age"
+      },
+      {
+       "ar": "أَحْسَنْتَ",
+       "en": "well done"
+      },
+      {
+       "ar": "إِلَى اللِّقَاءِ",
+       "en": "see you later"
+      },
+      {
+       "ar": "أُسْتَاذ",
+       "en": "teacher"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَا اسْمُ الوَلَدِ؟",
+       "en": "What is the boy's name?",
+       "answer": {
+        "ar": "أَحْمَدُ.",
+        "en": "Ahmad."
+       }
+      },
+      {
+       "ar": "كَمْ عُمْرُهُ؟",
+       "en": "How old is he?",
+       "answer": {
+        "ar": "عَشْرُ سِنِينَ.",
+        "en": "Ten years old."
+       }
+      },
+      {
+       "ar": "مَاذَا تَعَلَّمَ؟",
+       "en": "What did he learn?",
+       "answer": {
+        "ar": "الحُرُوفَ وَالحَرَكَاتِ وَالجُمَلَ.",
+        "en": "The letters, the vowel marks and the sentences."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "مَعَ الجَارِ",
+      "en": "With the neighbour"
+     },
+     "lines": [
+      {
+       "ar": "كَيْفَ حَالُكَ يَا جَارِي؟",
+       "en": "How are you, my neighbour?"
+      },
+      {
+       "ar": "بِخَيْرٍ، وَالحَمْدُ لِلَّهِ.",
+       "en": "Well, praise be to Allah."
+      },
+      {
+       "ar": "مَاذَا تَفْعَلُ اليَوْمَ؟",
+       "en": "What are you doing today?"
+      },
+      {
+       "ar": "أَقْرَأُ دَرْسِي، ثُمَّ أَذْهَبُ إِلَى المَسْجِدِ.",
+       "en": "I read my lesson, then I go to the mosque."
+      },
+      {
+       "ar": "بَارَكَ اللهُ فِيكَ.",
+       "en": "May Allah bless you."
+      },
+      {
+       "ar": "وَفِيكَ بَارَكَ اللهُ.",
+       "en": "And may Allah bless you."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "كَيْفَ حَالُكَ",
+       "en": "how are you"
+      },
+      {
+       "ar": "بِخَيْرٍ",
+       "en": "well"
+      },
+      {
+       "ar": "بَارَكَ اللهُ فِيكَ",
+       "en": "may Allah bless you"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "كَيْفَ حَالُ الجَارِ؟",
+       "en": "How is the neighbour?",
+       "answer": {
+        "ar": "بِخَيْرٍ.",
+        "en": "Well."
+       }
+      },
+      {
+       "ar": "مَاذَا يَفْعَلُ بَعْدَ الدَّرْسِ؟",
+       "en": "What does he do after the lesson?",
+       "answer": {
+        "ar": "يَذْهَبُ إِلَى المَسْجِدِ.",
+        "en": "He goes to the mosque."
+       }
+      },
+      {
+       "ar": "مَاذَا قَالَ لَهُ جَارُهُ؟",
+       "en": "What did his neighbour say to him?",
+       "answer": {
+        "ar": "بَارَكَ اللهُ فِيكَ.",
+        "en": "May Allah bless you."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "فِي الطَّرِيقِ إِلَى البَيْتِ",
+      "en": "On the way home"
+     },
+     "lines": [
+      {
+       "ar": "أَيْنَ بَيْتُكَ؟",
+       "en": "Where is your house?"
+      },
+      {
+       "ar": "بَيْتِي قَرِيبٌ مِنَ المَسْجِدِ.",
+       "en": "My house is near the mosque."
+      },
+      {
+       "ar": "أَمَامَ البَيْتِ شَجَرَةٌ.",
+       "en": "In front of the house is a tree."
+      },
+      {
+       "ar": "وَبِجَانِبِهِ دُكَّانٌ صَغِيرٌ.",
+       "en": "And beside it is a small shop."
+      },
+      {
+       "ar": "هَذَا حَيٌّ جَمِيلٌ.",
+       "en": "This is a beautiful neighbourhood."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "قَرِيب",
+       "en": "near"
+      },
+      {
+       "ar": "شَجَرَة",
+       "en": "a tree"
+      },
+      {
+       "ar": "دُكَّان",
+       "en": "a shop"
+      },
+      {
+       "ar": "حَيّ",
+       "en": "a neighbourhood"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "أَيْنَ بَيْتُهُ؟",
+       "en": "Where is his house?",
+       "answer": {
+        "ar": "قَرِيبٌ مِنَ المَسْجِدِ.",
+        "en": "Near the mosque."
+       }
+      },
+      {
+       "ar": "مَاذَا أَمَامَ البَيْتِ؟",
+       "en": "What is in front of the house?",
+       "answer": {
+        "ar": "شَجَرَةٌ.",
+        "en": "A tree."
+       }
+      },
+      {
+       "ar": "مَاذَا بِجَانِبِهِ؟",
+       "en": "What is beside it?",
+       "answer": {
+        "ar": "دُكَّانٌ صَغِيرٌ.",
+        "en": "A small shop."
+       }
+      }
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "title": {
+      "ar": "قِرَاءَةٌ: يَوْمِي",
+      "en": "Reading: my day"
+     },
+     "text": [
+      {
+       "ar": "أَسْتَيْقِظُ قَبْلَ الفَجْرِ، وَأَتَوَضَّأُ، وَأُصَلِّي.",
+       "en": "I wake before dawn, perform ablution, and pray."
+      },
+      {
+       "ar": "ثُمَّ أَقْرَأُ صَفْحَةً مِنَ القُرْآنِ.",
+       "en": "Then I read a page of the Quran."
+      },
+      {
+       "ar": "أَذْهَبُ إِلَى العَمَلِ، وَأَرْجِعُ بَعْدَ العَصْرِ.",
+       "en": "I go to work, and I return after the afternoon prayer."
+      },
+      {
+       "ar": "أَجْلِسُ مَعَ أَوْلَادِي سَاعَةً، ثُمَّ أَقْرَأُ دَرْسِي.",
+       "en": "I sit with my children for an hour, then I read my lesson."
+      },
+      {
+       "ar": "أَنَامُ بَعْدَ العِشَاءِ، وَأَحْمَدُ اللهَ عَلَى يَوْمِي.",
+       "en": "I sleep after the evening prayer, and I praise Allah for my day."
+      },
+      {
+       "ar": "أَحْفَظُ كُلَّ يَوْمٍ خَمْسَ كَلِمَاتٍ جَدِيدَةٍ.",
+       "en": "I memorise five new words every day."
+      },
+      {
+       "ar": "أَكْتُبُ جُمْلَةً وَاحِدَةً بِكُلِّ كَلِمَةٍ.",
+       "en": "I write one sentence with every word."
+      },
+      {
+       "ar": "أَسْمَعُ الدَّرْسَ، ثُمَّ أُعِيدُهُ بِصَوْتٍ وَاضِحٍ.",
+       "en": "I listen to the lesson, then I repeat it in a clear voice."
+      },
+      {
+       "ar": "أَسْأَلُ مُعَلِّمِي عَنْ كُلِّ مَا لَا أَفْهَمُهُ.",
+       "en": "I ask my teacher about everything I do not understand."
+      },
+      {
+       "ar": "وَأَشْكُرُ اللهَ فِي آخِرِ اليَوْمِ عَلَى التَّوْفِيقِ.",
+       "en": "And I thank Allah at the end of the day for success."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "أَتَوَضَّأُ",
+       "en": "I perform ablution"
+      },
+      {
+       "ar": "أَسْتَيْقِظُ",
+       "en": "I wake up"
+      },
+      {
+       "ar": "أَنَامُ",
+       "en": "I sleep"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَتَى يَسْتَيْقِظُ؟",
+       "en": "When does he wake?",
+       "answer": {
+        "ar": "قَبْلَ الفَجْرِ.",
+        "en": "Before dawn."
+       }
+      },
+      {
+       "ar": "مَاذَا يَفْعَلُ بَعْدَ الصَّلَاةِ؟",
+       "en": "What does he do after the prayer?",
+       "answer": {
+        "ar": "يَقْرَأُ صَفْحَةً مِنَ القُرْآنِ.",
+        "en": "He reads a page of the Quran."
+       }
+      },
+      {
+       "ar": "مَتَى يَنَامُ؟",
+       "en": "When does he sleep?",
+       "answer": {
+        "ar": "بَعْدَ العِشَاءِ.",
+        "en": "After the evening prayer."
+       }
+      }
+     ]
+    }
+   ],
+   "extra": {
+    "title": {
+     "ar": "الدَّرْسُ الدِّينِيّ",
+     "en": "The religious lesson"
+    },
+    "label": {
+     "ar": "دَرْسٌ دِينِيٌّ إِضَافِيٌّ",
+     "en": "An additional religious lesson"
+    },
+    "memorize": [
+     {
+      "ar": "نِيَّة",
+      "en": "intention",
+      "pron": "niyya"
+     },
+     {
+      "ar": "عَمَل",
+      "en": "a deed",
+      "pron": "ʿamal"
+     },
+     {
+      "ar": "صِدْق",
+      "en": "truthfulness",
+      "pron": "ṣidq"
+     },
+     {
+      "ar": "بِرّ",
+      "en": "kindness to parents",
+      "pron": "birr"
+     },
+     {
+      "ar": "شُكْر",
+      "en": "thankfulness",
+      "pron": "shukr"
+     },
+     {
+      "ar": "عِلْم",
+      "en": "knowledge",
+      "pron": "ʿilm"
+     },
+     {
+      "ar": "مُرَاجَعَة",
+      "en": "review",
+      "pron": "murājaʿa"
+     },
+     {
+      "ar": "خُلُق",
+      "en": "character",
+      "pron": "khuluq"
+     },
+     {
+      "ar": "وَصِيَّة",
+      "en": "counsel",
+      "pron": "waṣiyya"
+     },
+     {
+      "ar": "نُور",
+      "en": "light",
+      "pron": "nūr"
+     }
+    ],
+    "kind": "article",
+    "text": [
+     {
+      "ar": "نُرَاجِعُ فِي هَذَا الدَّرْسِ مَا تَعَلَّمْنَاهُ: النِّيَّةَ، وَالصَّلَاةَ، وَبِرَّ الوَالِدَيْنِ، وَالصِّدْقَ، وَالنَّظَافَةَ، وَالشُّكْرَ.",
+      "en": "In this lesson we review what we learned: intention, prayer, kindness to parents, truthfulness, cleanliness and thankfulness."
+     },
+     {
+      "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى.",
+      "en": "The Prophet ﷺ said: deeds are only by intentions, and every person will have only what he intended.",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:1"
+      }
+     },
+     {
+      "ar": "فَنَنْوِي بِتَعَلُّمِ العَرَبِيَّةِ أَنْ نَقْرَأَ القُرْآنَ وَنَفْهَمَهُ.",
+      "en": "So we intend by learning Arabic to read the Quran and understand it."
+     },
+     {
+      "ar": "وَنُصَلِّي الصَّلَوَاتِ الخَمْسَ فِي وَقْتِهَا، وَلَا نُؤَخِّرُهَا.",
+      "en": "We pray the five prayers at their times, and we do not delay them."
+     },
+     {
+      "ar": "وَنُحْسِنُ إِلَى أُمِّنَا وَأَبِينَا، وَنَقُولُ لَهُمَا كَلِمَةً طَيِّبَةً.",
+      "en": "We are kind to our mother and father, and we say a kind word to them."
+     },
+     {
+      "ar": "وَنَصْدُقُ فِي كَلَامِنَا، وَلَا نَكْذِبُ وَلَوْ كَانَ الكَذِبُ سَهْلًا.",
+      "en": "We are truthful in our speech, and we do not lie even if lying is easy."
+     },
+     {
+      "ar": "وَنَغْسِلُ أَيْدِيَنَا قَبْلَ الطَّعَامِ، وَنُنَظِّفُ بُيُوتَنَا.",
+      "en": "We wash our hands before food, and we clean our houses."
+     },
+     {
+      "ar": "وَنَشْكُرُ اللهَ عَلَى نِعَمِهِ: الصِّحَّةِ، وَالسَّمْعِ، وَالبَصَرِ، وَاللِّسَانِ.",
+      "en": "We thank Allah for His blessings: health, hearing, sight and tongue."
+     },
+     {
+      "ar": "وَنَتَعَلَّمُ خَمْسَ كَلِمَاتٍ كُلَّ يَوْمٍ، وَنُرَاجِعُهَا قَبْلَ النَّوْمِ.",
+      "en": "We learn five words every day, and we review them before sleep."
+     },
+     {
+      "ar": "وَمَنْ نَسِيَ رَجَعَ إِلَى دَرْسِهِ، وَلَمْ يَسْتَحِ مِنَ السُّؤَالِ.",
+      "en": "Whoever forgets returns to his lesson, and is not ashamed to ask."
+     },
+     {
+      "ar": "وَنُحِبُّ لِأَخِينَا مَا نُحِبُّ لِأَنْفُسِنَا، وَنُعِينُ مَنْ يَحْتَاجُ إِلَى العَوْنِ.",
+      "en": "We love for our brother what we love for ourselves, and we help whoever needs help."
+     },
+     {
+      "ar": "فَهَذِهِ وَصِيَّةٌ قَصِيرَةٌ: نِيَّةٌ صَادِقَةٌ، وَعَمَلٌ قَلِيلٌ دَائِمٌ، وَخُلُقٌ حَسَنٌ.",
+      "en": "So this is a short counsel: a sincere intention, a little work done constantly, and good character."
+     },
+     {
+      "ar": "وَالعِلْمُ نُورٌ، وَمَنْ سَارَ عَلَى الطَّرِيقِ وَصَلَ.",
+      "en": "Knowledge is light, and whoever walks on the road arrives."
+     },
+     {
+      "ar": "فَاحْمَدِ اللهَ أَنَّهُ جَعَلَكَ مِنَ المُتَعَلِّمِينَ.",
+      "en": "So praise Allah that He made you among those who learn."
+     }
+    ],
+    "glossary": [
+     {
+      "ar": "نِيَّة",
+      "en": "intention"
+     },
+     {
+      "ar": "بِرّ",
+      "en": "kindness, dutifulness"
+     },
+     {
+      "ar": "صِدْق",
+      "en": "truthfulness"
+     },
+     {
+      "ar": "شُكْر",
+      "en": "thankfulness"
+     },
+     {
+      "ar": "وَصِيَّة",
+      "en": "counsel"
+     },
+     {
+      "ar": "خُلُق",
+      "en": "character"
+     }
+    ],
+    "questions": [
+     {
+      "ar": "مَاذَا نُرَاجِعُ فِي هَذَا الدَّرْسِ؟",
+      "en": "What do we review in this lesson?",
+      "answer": {
+       "ar": "النِّيَّةَ، وَالصَّلَاةَ، وَبِرَّ الوَالِدَيْنِ، وَالصِّدْقَ، وَالنَّظَافَةَ، وَالشُّكْرَ.",
+       "en": "Intention, prayer, kindness to parents, truthfulness, cleanliness and thankfulness."
+      }
+     },
+     {
+      "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ عَنِ الأَعْمَالِ؟",
+      "en": "What did the Prophet ﷺ say about deeds?",
+      "answer": {
+       "ar": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ.",
+       "en": "Deeds are only by intentions."
+      }
+     },
+     {
+      "ar": "لِمَاذَا نَتَعَلَّمُ العَرَبِيَّةَ؟",
+      "en": "Why do we learn Arabic?",
+      "answer": {
+       "ar": "لِنَقْرَأَ القُرْآنَ وَنَفْهَمَهُ.",
+       "en": "To read the Quran and understand it."
+      }
+     },
+     {
+      "ar": "كَيْفَ نُصَلِّي الصَّلَوَاتِ الخَمْسَ؟",
+      "en": "How do we pray the five prayers?",
+      "answer": {
+       "ar": "فِي وَقْتِهَا بِلَا تَأْخِيرٍ.",
+       "en": "At their times without delay."
+      }
+     },
+     {
+      "ar": "كَيْفَ نُعَامِلُ أُمَّنَا وَأَبَانَا؟",
+      "en": "How do we treat our mother and father?",
+      "answer": {
+       "ar": "بِالإِحْسَانِ وَالكَلِمَةِ الطَّيِّبَةِ.",
+       "en": "With kindness and a good word."
+      }
+     },
+     {
+      "ar": "هَلْ نَكْذِبُ وَلَوْ كَانَ الكَذِبُ سَهْلًا؟",
+      "en": "Do we lie even if lying is easy?",
+      "answer": {
+       "ar": "لَا، نَصْدُقُ دَائِمًا.",
+       "en": "No, we are always truthful."
+      }
+     },
+     {
+      "ar": "مَتَى نَغْسِلُ أَيْدِيَنَا؟",
+      "en": "When do we wash our hands?",
+      "answer": {
+       "ar": "قَبْلَ الطَّعَامِ.",
+       "en": "Before food."
+      }
+     },
+     {
+      "ar": "عَلَى أَيِّ نِعَمٍ نَشْكُرُ اللهَ؟",
+      "en": "For which blessings do we thank Allah?",
+      "answer": {
+       "ar": "الصِّحَّةِ، وَالسَّمْعِ، وَالبَصَرِ، وَاللِّسَانِ.",
+       "en": "Health, hearing, sight and tongue."
+      }
+     },
+     {
+      "ar": "كَمْ كَلِمَةً نَتَعَلَّمُ كُلَّ يَوْمٍ؟",
+      "en": "How many words do we learn every day?",
+      "answer": {
+       "ar": "خَمْسَ كَلِمَاتٍ.",
+       "en": "Five words."
+      }
+     },
+     {
+      "ar": "مَتَى نُرَاجِعُ الكَلِمَاتِ؟",
+      "en": "When do we review the words?",
+      "answer": {
+       "ar": "قَبْلَ النَّوْمِ.",
+       "en": "Before sleep."
+      }
+     },
+     {
+      "ar": "مَاذَا يَفْعَلُ مَنْ نَسِيَ؟",
+      "en": "What does one who forgets do?",
+      "answer": {
+       "ar": "يَرْجِعُ إِلَى دَرْسِهِ، وَلَا يَسْتَحِي مِنَ السُّؤَالِ.",
+       "en": "He returns to his lesson and is not ashamed to ask."
+      }
+     },
+     {
+      "ar": "كَيْفَ نُحِبُّ لِأَخِينَا؟",
+      "en": "How do we love for our brother?",
+      "answer": {
+       "ar": "كَمَا نُحِبُّ لِأَنْفُسِنَا.",
+       "en": "As we love for ourselves."
+      }
+     },
+     {
+      "ar": "مَا الوَصِيَّةُ القَصِيرَةُ فِي الدَّرْسِ؟",
+      "en": "What is the short counsel in the lesson?",
+      "answer": {
+       "ar": "نِيَّةٌ صَادِقَةٌ، وَعَمَلٌ قَلِيلٌ دَائِمٌ، وَخُلُقٌ حَسَنٌ.",
+       "en": "A sincere intention, a little work done constantly, and good character."
+      }
+     },
+     {
+      "ar": "مَا العِلْمُ فِي الدَّرْسِ؟",
+      "en": "What is knowledge in the lesson?",
+      "answer": {
+       "ar": "نُورٌ، وَمَنْ سَارَ عَلَى الطَّرِيقِ وَصَلَ.",
+       "en": "Light, and whoever walks on the road arrives."
+      }
+     }
+    ],
+    "practice": [
+     {
+      "prompt": {
+       "ar": "قُلْ نِيَّتَكَ فِي تَعَلُّمِ العَرَبِيَّةِ.",
+       "en": "Say your intention in learning Arabic."
+      },
+      "answer": {
+       "ar": "أَنْوِي أَنْ أَقْرَأَ القُرْآنَ وَأَفْهَمَهُ.",
+       "en": "I intend to read the Quran and understand it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "اذْكُرْ ثَلَاثَ نِعَمٍ وَاشْكُرِ اللهَ عَلَيْهَا.",
+       "en": "Mention three blessings and thank Allah for them."
+      },
+      "answer": {
+       "ar": "الصِّحَّةُ وَالسَّمْعُ وَالبَصَرُ، الحَمْدُ لِلَّهِ.",
+       "en": "Health, hearing and sight, praise be to Allah."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "قُلْ كَيْفَ تُحْسِنُ إِلَى أُمِّكَ.",
+       "en": "Say how you are kind to your mother."
+      },
+      "answer": {
+       "ar": "أُسَلِّمُ عَلَيْهَا، وَأُسَاعِدُهَا فِي البَيْتِ.",
+       "en": "I greet her, and I help her in the house."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "قُلْ خَمْسَ كَلِمَاتٍ حَفِظْتَهَا فِي هَذَا المُسْتَوَى.",
+       "en": "Say five words you memorised in this level."
+      },
+      "answer": {
+       "ar": "كِتَابٌ، بَيْتٌ، مَسْجِدٌ، سُوقٌ، مَاءٌ.",
+       "en": "A book, a house, a mosque, a market, water."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "اسْأَلْ مُعَلِّمَكَ عَنْ كَلِمَةٍ نَسِيتَهَا.",
+       "en": "Ask your teacher about a word you forgot."
+      },
+      "answer": {
+       "ar": "مَا مَعْنَى «مُرَاجَعَة» يَا أُسْتَاذُ؟",
+       "en": "What does «مراجعة» mean, teacher?"
+      }
+     },
+     {
+      "prompt": {
+       "ar": "قُلْ كَيْفَ تُرَاجِعُ دَرْسَكَ قَبْلَ النَّوْمِ.",
+       "en": "Say how you review your lesson before sleep."
+      },
+      "answer": {
+       "ar": "أَقْرَأُ الكَلِمَاتِ ثَلَاثَ مَرَّاتٍ.",
+       "en": "I read the words three times."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "قُلْ كَلِمَةً طَيِّبَةً لِأَخِيكَ.",
+       "en": "Say a kind word to your brother."
+      },
+      "answer": {
+       "ar": "بَارَكَ اللهُ فِيكَ، أَحْسَنْتَ.",
+       "en": "May Allah bless you, well done."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "اعْزِمْ عَلَى عَمَلٍ قَلِيلٍ دَائِمٍ.",
+       "en": "Resolve on a little work done constantly."
+      },
+      "answer": {
+       "ar": "أَقْرَأُ صَفْحَةً كُلَّ يَوْمٍ.",
+       "en": "I read a page every day."
+      }
+     }
+    ],
+    "mistakes": [
+     {
+      "wrong": "نَقُولُ: العَمَلُ بِلَا نِيَّةٍ كَافٍ.",
+      "right": "نَقُولُ: الأَعْمَالُ بِالنِّيَّاتِ.",
+      "note": {
+       "ar": "النِّيَّةُ تُصْلِحُ العَمَلَ.",
+       "en": "The intention makes the deed sound."
+      }
+     },
+     {
+      "wrong": "نَقُولُ: أُؤَخِّرُ الصَّلَاةَ إِلَى الغَدِ.",
+      "right": "نَقُولُ: أُصَلِّي فِي وَقْتِهَا.",
+      "note": {
+       "ar": "الصَّلَاةُ لَا تُؤَخَّرُ عَنْ وَقْتِهَا.",
+       "en": "The prayer is not delayed past its time."
+      }
+     },
+     {
+      "wrong": "نَقُولُ: الكَذِبُ الصَّغِيرُ لَا شَيْءَ فِيهِ.",
+      "right": "نَقُولُ: الصِّدْقُ فِي كُلِّ حَالٍ.",
+      "note": {
+       "ar": "الكَذِبُ لَا يَكُونُ صَغِيرًا.",
+       "en": "A lie is never small."
+      }
+     },
+     {
+      "wrong": "نَقُولُ: أَسْتَحِي أَنْ أَسْأَلَ فَأَبْقَى جَاهِلًا.",
+      "right": "نَقُولُ: أَسْأَلُ وَأَتَعَلَّمُ.",
+      "note": {
+       "ar": "السُّؤَالُ نِصْفُ العِلْمِ.",
+       "en": "Asking is half of knowledge."
+      }
+     }
+    ]
+   },
+   "quran": {
+    "ref": "94:5",
+    "surah": "Ash-Sharh",
+    "surahAr": "سُورَةُ الشَّرۡحِ",
+    "ayah": 5,
+    "ar": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+    "en": "For indeed, with hardship comes ease."
+   },
+   "review": {
+    "words": [
+     {
+      "ar": "اِسْم",
+      "en": "a noun"
+     },
+     {
+      "ar": "فِعْل",
+      "en": "a verb"
+     },
+     {
+      "ar": "حَرْف",
+      "en": "a particle"
+     },
+     {
+      "ar": "جُمْلَة",
+      "en": "a sentence"
+     },
+     {
+      "ar": "ضَمِير",
+      "en": "a pronoun"
+     },
+     {
+      "ar": "عَدَد",
+      "en": "a number"
+     },
+     {
+      "ar": "أَمْر",
+      "en": "a command"
+     },
+     {
+      "ar": "نَهْي",
+      "en": "a prohibition"
+     }
+    ]
+   },
+   "religious": {
+    "vocab": [
+     {
+      "ar": "نِيَّة",
+      "en": "intention",
+      "pron": "niyya"
+     },
+     {
+      "ar": "عَمَل",
+      "en": "a deed",
+      "pron": "ʿamal"
+     },
+     {
+      "ar": "صِدْق",
+      "en": "truthfulness",
+      "pron": "ṣidq"
+     },
+     {
+      "ar": "بِرّ",
+      "en": "kindness to parents",
+      "pron": "birr"
+     },
+     {
+      "ar": "شُكْر",
+      "en": "thankfulness",
+      "pron": "shukr"
+     },
+     {
+      "ar": "عِلْم",
+      "en": "knowledge",
+      "pron": "ʿilm"
+     },
+     {
+      "ar": "مُرَاجَعَة",
+      "en": "review",
+      "pron": "murājaʿa"
+     },
+     {
+      "ar": "خُلُق",
+      "en": "character",
+      "pron": "khuluq"
+     },
+     {
+      "ar": "وَصِيَّة",
+      "en": "counsel",
+      "pron": "waṣiyya"
+     },
+     {
+      "ar": "نُور",
+      "en": "light",
+      "pron": "nūr"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "نُرَاجِعُ فِي هَذَا الدَّرْسِ مَا تَعَلَّمْنَاهُ: النِّيَّةَ، وَالصَّلَاةَ، وَبِرَّ الوَالِدَيْنِ، وَالصِّدْقَ، وَالنَّظَافَةَ، وَالشُّكْرَ.",
+      "en": "In this lesson we review what we learned: intention, prayer, kindness to parents, truthfulness, cleanliness and thankfulness."
+     },
+     {
+      "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى.",
+      "en": "The Prophet ﷺ said: deeds are only by intentions, and every person will have only what he intended.",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:1"
+      }
+     },
+     {
+      "ar": "فَنَنْوِي بِتَعَلُّمِ العَرَبِيَّةِ أَنْ نَقْرَأَ القُرْآنَ وَنَفْهَمَهُ.",
+      "en": "So we intend by learning Arabic to read the Quran and understand it."
+     },
+     {
+      "ar": "وَنُصَلِّي الصَّلَوَاتِ الخَمْسَ فِي وَقْتِهَا، وَلَا نُؤَخِّرُهَا.",
+      "en": "We pray the five prayers at their times, and we do not delay them."
+     },
+     {
+      "ar": "وَنُحْسِنُ إِلَى أُمِّنَا وَأَبِينَا، وَنَقُولُ لَهُمَا كَلِمَةً طَيِّبَةً.",
+      "en": "We are kind to our mother and father, and we say a kind word to them."
+     },
+     {
+      "ar": "وَنَصْدُقُ فِي كَلَامِنَا، وَلَا نَكْذِبُ وَلَوْ كَانَ الكَذِبُ سَهْلًا.",
+      "en": "We are truthful in our speech, and we do not lie even if lying is easy."
+     },
+     {
+      "ar": "وَنَغْسِلُ أَيْدِيَنَا قَبْلَ الطَّعَامِ، وَنُنَظِّفُ بُيُوتَنَا.",
+      "en": "We wash our hands before food, and we clean our houses."
+     },
+     {
+      "ar": "وَنَشْكُرُ اللهَ عَلَى نِعَمِهِ: الصِّحَّةِ، وَالسَّمْعِ، وَالبَصَرِ، وَاللِّسَانِ.",
+      "en": "We thank Allah for His blessings: health, hearing, sight and tongue."
+     },
+     {
+      "ar": "وَنَتَعَلَّمُ خَمْسَ كَلِمَاتٍ كُلَّ يَوْمٍ، وَنُرَاجِعُهَا قَبْلَ النَّوْمِ.",
+      "en": "We learn five words every day, and we review them before sleep."
+     },
+     {
+      "ar": "وَمَنْ نَسِيَ رَجَعَ إِلَى دَرْسِهِ، وَلَمْ يَسْتَحِ مِنَ السُّؤَالِ.",
+      "en": "Whoever forgets returns to his lesson, and is not ashamed to ask."
+     },
+     {
+      "ar": "وَنُحِبُّ لِأَخِينَا مَا نُحِبُّ لِأَنْفُسِنَا، وَنُعِينُ مَنْ يَحْتَاجُ إِلَى العَوْنِ.",
+      "en": "We love for our brother what we love for ourselves, and we help whoever needs help."
+     },
+     {
+      "ar": "فَهَذِهِ وَصِيَّةٌ قَصِيرَةٌ: نِيَّةٌ صَادِقَةٌ، وَعَمَلٌ قَلِيلٌ دَائِمٌ، وَخُلُقٌ حَسَنٌ.",
+      "en": "So this is a short counsel: a sincere intention, a little work done constantly, and good character."
+     },
+     {
+      "ar": "وَالعِلْمُ نُورٌ، وَمَنْ سَارَ عَلَى الطَّرِيقِ وَصَلَ.",
+      "en": "Knowledge is light, and whoever walks on the road arrives."
+     },
+     {
+      "ar": "فَاحْمَدِ اللهَ أَنَّهُ جَعَلَكَ مِنَ المُتَعَلِّمِينَ.",
+      "en": "So praise Allah that He made you among those who learn."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَاذَا نُرَاجِعُ فِي هَذَا الدَّرْسِ؟",
+       "en": "What do we review in this lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "النِّيَّةَ، وَالصَّلَاةَ، وَبِرَّ الوَالِدَيْنِ، وَالصِّدْقَ، وَالنَّظَافَةَ، وَالشُّكْرَ.",
+       "en": "Intention, prayer, kindness to parents, truthfulness, cleanliness and thankfulness."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ عَنِ الأَعْمَالِ؟",
+       "en": "What did the Prophet ﷺ say about deeds?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ.",
+       "en": "Deeds are only by intentions."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا نَتَعَلَّمُ العَرَبِيَّةَ؟",
+       "en": "Why do we learn Arabic?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِنَقْرَأَ القُرْآنَ وَنَفْهَمَهُ.",
+       "en": "To read the Quran and understand it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ نُصَلِّي الصَّلَوَاتِ الخَمْسَ؟",
+       "en": "How do we pray the five prayers?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "فِي وَقْتِهَا بِلَا تَأْخِيرٍ.",
+       "en": "At their times without delay."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ نُعَامِلُ أُمَّنَا وَأَبَانَا؟",
+       "en": "How do we treat our mother and father?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِالإِحْسَانِ وَالكَلِمَةِ الطَّيِّبَةِ.",
+       "en": "With kindness and a good word."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ نَكْذِبُ وَلَوْ كَانَ الكَذِبُ سَهْلًا؟",
+       "en": "Do we lie even if lying is easy?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، نَصْدُقُ دَائِمًا.",
+       "en": "No, we are always truthful."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَتَى نَغْسِلُ أَيْدِيَنَا؟",
+       "en": "When do we wash our hands?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "قَبْلَ الطَّعَامِ.",
+       "en": "Before food."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "عَلَى أَيِّ نِعَمٍ نَشْكُرُ اللهَ؟",
+       "en": "For which blessings do we thank Allah?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الصِّحَّةِ، وَالسَّمْعِ، وَالبَصَرِ، وَاللِّسَانِ.",
+       "en": "Health, hearing, sight and tongue."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَمْ كَلِمَةً نَتَعَلَّمُ كُلَّ يَوْمٍ؟",
+       "en": "How many words do we learn every day?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "خَمْسَ كَلِمَاتٍ.",
+       "en": "Five words."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَتَى نُرَاجِعُ الكَلِمَاتِ؟",
+       "en": "When do we review the words?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "قَبْلَ النَّوْمِ.",
+       "en": "Before sleep."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يَفْعَلُ مَنْ نَسِيَ؟",
+       "en": "What does one who forgets do?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَرْجِعُ إِلَى دَرْسِهِ، وَلَا يَسْتَحِي مِنَ السُّؤَالِ.",
+       "en": "He returns to his lesson and is not ashamed to ask."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ نُحِبُّ لِأَخِينَا؟",
+       "en": "How do we love for our brother?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "كَمَا نُحِبُّ لِأَنْفُسِنَا.",
+       "en": "As we love for ourselves."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الوَصِيَّةُ القَصِيرَةُ فِي الدَّرْسِ؟",
+       "en": "What is the short counsel in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نِيَّةٌ صَادِقَةٌ، وَعَمَلٌ قَلِيلٌ دَائِمٌ، وَخُلُقٌ حَسَنٌ.",
+       "en": "A sincere intention, a little work done constantly, and good character."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا العِلْمُ فِي الدَّرْسِ؟",
+       "en": "What is knowledge in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نُورٌ، وَمَنْ سَارَ عَلَى الطَّرِيقِ وَصَلَ.",
+       "en": "Light, and whoever walks on the road arrives."
+      }
+     }
+    ]
+   },
+   "vocabStat": {
+    "new": 24,
+    "total": 638,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 24 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 638 كَلِمَةً.",
+    "en": "You have learned 24 new words in this lesson, and your total is now 638."
    }
   }
  ]
