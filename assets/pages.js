@@ -18,12 +18,16 @@
   var saved="en";
   try{saved=localStorage.getItem(KEY)||"en";}catch(e){}
   setLang(saved);
-  var c=document.getElementById("seriesCount");
+  var c=document.getElementById("onlineLine");
   if(c){
+    var apiSlug=c.getAttribute("data-slug");
     fetch("/api/library").then(function(r){return r.json();}).then(function(d){
-      var slug=c.getAttribute("data-slug");
-      var cat=(d.categories||[]).filter(function(x){return x.slug===slug;})[0];
-      if(cat&&typeof cat.count==="number"){c.textContent=cat.count;}
+      var cat=(d.categories||[]).filter(function(x){return x.slug===apiSlug;})[0];
+      var n=cat&&typeof cat.count==="number"?cat.count:0;
+      if(n>0){
+        c.textContent=(document.documentElement.lang==="ar"?("المتاح أونلاين دلوقتي: "+n+" درس"):(n+" lessons available online now"));
+        c.hidden=false;
+      }
     }).catch(function(){});
   }
   var p=document.getElementById("priceLine");
