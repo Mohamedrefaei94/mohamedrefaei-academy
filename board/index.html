@@ -2232,7 +2232,7 @@ document.addEventListener("click",function(e){
   if(orig){orig.click();if(tool||col)closeSheet();}
 },true);
 $("moreBtn").onclick=openToolPanel;
-if(window.innerWidth<=900||(window.matchMedia&&window.matchMedia("(pointer:coarse)").matches&&window.innerWidth<=1100))document.body.classList.add("compact");
+if(window.innerWidth<=560||(window.matchMedia&&window.matchMedia("(pointer:coarse)").matches&&window.innerWidth<=700))document.body.classList.add("compact");
 if(window.innerWidth<=1100||(window.matchMedia&&window.matchMedia("(pointer:coarse)").matches))$("tools").classList.add("moreOff");
 
 document.addEventListener("keydown",function(e){
