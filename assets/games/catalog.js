@@ -47,6 +47,8 @@
     { base: "missing-letter", group: "letters", title: "Missing Letter",   sub: "One letter is missing from the alphabet row.",    packs: LETTER_PACKS,  key: "letters" },
     { base: "find-letter",   group: "letters", title: "Find the Letter",   sub: "A grid of letters. Tap the one you are asked for.", packs: LETTER_PACKS, key: "letters" },
     { base: "letter-shapes", group: "letters", title: "Letter Shapes",     sub: "The same letter at the start, middle and end of a word.", packs: LETTER_PACKS, key: "letters" },
+    { base: "listen-pick",  group: "letters", title: "Hear and Pick",  sub: "Listen to the letter name, then tap the letter you heard.", packs: LETTER_PACKS, key: "letters" },
+    { base: "hear-write",   group: "letters", title: "Hear and Write", sub: "Listen to the letter name, then tap it on the whole alphabet.", packs: LETTER_PACKS, key: "letters" },
     { base: "word-builder",  group: "words",   title: "Build the Word",    sub: "Put the letters in order to make the word.",      packs: WORD_PACKS,    key: "words" },
     { base: "meaning-match", group: "words",   title: "Word and Meaning",  sub: "Read the Arabic word and pick its English meaning.", packs: WORD_PACKS, key: "words" },
     { base: "quran-memory",  group: "words",   title: "Quran Word Pairs",  sub: "Pair each Quran word with its meaning.",          packs: WORD_PACKS,    key: "words" },

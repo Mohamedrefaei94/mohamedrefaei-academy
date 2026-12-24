@@ -798,6 +798,127 @@
     }
   });
 
+  /* ---- letter audio: fixed file per letter, so the Sheikh's own recordings can replace them ---- */
+  function letterAudio(l) {
+    var i = D.letters.indexOf(l) + 1;
+    if (i < 1) return null;
+    return "/assets/audio/letters/letter-" + (i < 10 ? "0" : "") + i + ".mp3";
+  }
+  function playFile(src) {
+    if (!src) return false;
+    try {
+      var a = clips[src];
+      if (!a) { a = clips[src] = new Audio(src); a.preload = "auto"; }
+      a.currentTime = 0; a.volume = 1;
+      var p = a.play();
+      if (p && p.catch) p.catch(function () {});
+      return true;
+    } catch (e) { return false; }
+  }
+  function listenButton(src, text) {
+    if (!src) return null;
+    var b = h("button", "ag-btn", "\u25B6 " + (text || "Listen"));
+    b.type = "button";
+    b.onclick = function () { playFile(src); };
+    return b;
+  }
+
+  game({
+    id: "listen-pick", group: "letters", title: "Hear and Pick", icon: I.letters,
+    sub: "Listen to the letter name, then tap the letter you heard.",
+    start: function (stage, api) {
+      var pool = pick(bank("letters", D.letters), roundsFor(6)), i = 0, right = 0;
+      var bar = progressBar(pool.length);
+      stage.appendChild(bar.el);
+      var body = h("div");
+      stage.appendChild(body);
+      var fb = fbBox();
+      stage.appendChild(fb);
+      function step() {
+        clear(body); fb.className = "ag-fb";
+        if (i >= pool.length) {
+          api.win("Well done: " + right + " of " + pool.length, "You know these letter names by ear.", right === pool.length ? 3 : 2);
+          return;
+        }
+        bar.set(i);
+        api.meta("Letter " + (i + 1) + " of " + pool.length);
+        var t = pool[i];
+        var src = letterAudio(t);
+        body.appendChild(h("div", "ag-prompt ag-center", "Which letter do you hear?"));
+        var acts = h("div", "ag-actions");
+        var lb = listenButton(src, "Listen again");
+        if (lb) acts.appendChild(lb);
+        body.appendChild(acts);
+        playFile(src);
+        var opts = h("div", "ag-opts");
+        var others = shuffle(bank("letters", D.letters).filter(function (x) { return x.ar !== t.ar; })).slice(0, 3);
+        shuffle([t].concat(others)).forEach(function (o) {
+          opts.appendChild(optionBtn(o.ar, o.name, function (btn) {
+            if (o.ar === t.ar) {
+              btn.classList.add("correct"); right++; cue("ok"); i++;
+              setFb(fb, true, "Yes, that is " + t.name + ".");
+              setTimeout(step, 700);
+            } else {
+              btn.classList.add("wrong"); cue("no");
+              setFb(fb, false, "Try again. Listen once more.");
+            }
+          }, true));
+        });
+        body.appendChild(opts);
+      }
+      step();
+    }
+  });
+
+  game({
+    id: "hear-write", group: "letters", title: "Hear and Write", icon: I.grid,
+    sub: "Listen to the letter name, then tap it on the whole alphabet.",
+    start: function (stage, api) {
+      var pool = pick(bank("letters", D.letters), roundsFor(6)), i = 0, right = 0;
+      var bar = progressBar(pool.length);
+      stage.appendChild(bar.el);
+      var body = h("div");
+      stage.appendChild(body);
+      var fb = fbBox();
+      stage.appendChild(fb);
+      function step() {
+        clear(body); fb.className = "ag-fb";
+        if (i >= pool.length) {
+          api.win("Well done: " + right + " of " + pool.length, "You can find any letter you hear.", right === pool.length ? 3 : 2);
+          return;
+        }
+        bar.set(i);
+        api.meta("Letter " + (i + 1) + " of " + pool.length);
+        var t = pool[i];
+        var src = letterAudio(t);
+        body.appendChild(h("div", "ag-prompt ag-center", "Tap the letter you hear"));
+        var acts = h("div", "ag-actions");
+        var lb = listenButton(src, "Listen again");
+        if (lb) acts.appendChild(lb);
+        body.appendChild(acts);
+        playFile(src);
+        var grid = h("div", "ag-letters");
+        D.letters.forEach(function (l) {
+          var b = h("button", "ag-letter", esc(l.ar) + '<span class="ag-letter-en">' + esc(l.name) + "</span>");
+          b.type = "button";
+          b.onclick = function () {
+            if (l.ar === t.ar) {
+              b.classList.add("hit"); right++; cue("ok"); i++;
+              setFb(fb, true, "Yes, that is " + t.name + ".");
+              setTimeout(step, 650);
+            } else {
+              b.classList.add("miss"); cue("no");
+              setFb(fb, false, "Not that one. Listen again and look at the shape.");
+            }
+          };
+          grid.appendChild(b);
+        });
+        body.appendChild(grid);
+      }
+      step();
+    }
+  });
+
   /* ================= FUN ================= */
   game({
     id: "hajji-game", group: "fun", title: "Hajji Game", icon: I.xo,
