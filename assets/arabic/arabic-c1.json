@@ -245,7 +245,7 @@
      "en": "The intensive forms"
     },
     "explanation": {
-     "ar": "صِيَغُ المُبَالَغَةِ أَوْزَانٌ تَدُلُّ عَلَى كَثْرَةِ الفِعْلِ وَشِدَّتِهِ، وَأَشْهَرُهَا: فَعَّال (سَبَّاق، عَلَّام)، مِفْعَال (مِقْدَام، مِعْطَاء)، فَعُول (صَبُور، شَكُور)، فَعِيل (عَلِيم، سَمِيع)، فَعِل (حَذِر، فَطِن)، وَفَعُولَة (حَسُودَة). وَتُعْمَلُ عَمَلَ اسْمِ الفَاعِلِ فَتَرْفَعُ فَاعِلًا وَتَنْصِبُ مَفْعُولًا.",
+     "ar": "صِيَغُ المُبَالَغَةِ أَوْزَانٌ تَدُلُّ عَلَى كَثْرَةِ الفِعْلِ وَشِدَّتِهِ، وَأَشْهَرُهَا: فَعَّال (سَبَّاق، عَلَّام)، مِفْعَال (مِقْدَام، مِعْطَاء)، فَعُول (صَبُور، شَكُور)، فَعِيل (عَلِيم، سَمِيع)، فَعِل (حَذِر، فَطِن)، وَفَعُولَة (حَسُودَة). وَتَأْتِي فِي الجُمْلَةِ خَبَرًا عَنْ صَاحِبِهَا: هَذَا الرَّجُلُ عَلِيمٌ، وَتِلْكَ الأُمُّ صَبُورٌ، وَهَذَا الشَّابُّ قَتَّالٌ لِنَفْسِهِ بِتَدْخِينِهِ.",
      "en": "The intensive forms are patterns showing that the action is frequent and strong. The most common are: فَعَّال (سَبَّاق, عَلَّام), مِفْعَال (مِقْدَام, مِعْطَاء), فَعُول (صَبُور, شَكُور), فَعِيل (عَلِيم, سَمِيع), فَعِل (حَذِر, فَطِن), and فَعُولَة (حَسُودَة). They work like the active participle, taking a doer and an object."
     },
     "examples": [
@@ -574,14 +574,6 @@
        "en": "Walk half an hour daily, drink plenty of water, and keep away from smokers."
       },
       {
-       "ar": "إِنَّ التَّكْلِفَةَ أَيْضًا كَبِيرَةٌ عَلَى أُسْرَتِي.",
-       "en": "The cost is also heavy on my family."
-      },
-      {
-       "ar": "فَاحْسِبْ مَا تُنْفِقُهُ فِي السَّنَةِ، وَاجْعَلْهُ لِصِحَّةِ أَوْلَادِكَ.",
-       "en": "Then count what you spend in a year and give it to your children's health."
-      },
-      {
        "ar": "سَأُحَاوِلُ مِنَ الغَدِ، وَأَسْأَلُ اللهَ أَنْ يُعِينَنِي.",
        "en": "I will try from tomorrow, and I ask Allah to help me."
       },
@@ -799,7 +791,7 @@
       },
       {
        "ar": "نَعَمْ، فَالمُجْتَمَعُ المُوَاعِي أَقَلُّ مَرَضًا وَأَقَلُّ خَسَارَةً.",
-       "en": "Yes, an aware society is less ill and and less of what illness costs a society."
+       "en": "Yes: an aware society falls ill less often, and loses less to illness."
       }
      ],
      "glossary": [
@@ -947,33 +939,13 @@
     },
     {
      "title": {
-      "ar": "نَصِيحَةُ طَبِيبٍ",
-      "en": "A doctor's advice"
+      "ar": "خُلَاصَةُ نَصِيحَةِ الطَّبِيبِ",
+      "en": "The doctor's advice in one line"
      },
      "text": [
       {
-       "ar": "جَاءَنِي رَجُلٌ يَشْكُو ضِيقَ التَّنَفُّسِ.",
-       "en": "A man came to me complaining of tightness in breathing."
-      },
-      {
-       "ar": "فَسَأَلْتُهُ: كَمْ سِيجَارَةً فِي اليَوْمِ؟",
-       "en": "So I asked him: how many cigarettes a day?"
-      },
-      {
-       "ar": "قَالَ: عُلْبَةً، وَقَدْ دَخَّنْتُ عِشْرِينَ سَنَةً.",
-       "en": "He said: a pack, and I have smoked for twenty years."
-      },
-      {
-       "ar": "فَقُلْتُ لَهُ: اِقْلِلْ كُلَّ أُسْبُوعٍ سِيجَارَةً، وَامْشِ يَوْمِيًّا.",
-       "en": "I said to him: reduce one cigarette a week, and walk daily."
-      },
-      {
-       "ar": "وَلَا تَجْلِسْ مَعَ المُدَخِّنِينَ فِي مَكَانٍ مُغْلَقٍ.",
-       "en": "And do not sit with smokers in a closed place."
-      },
-      {
-       "ar": "فَعَادَ بَعْدَ سَنَةٍ وَهُوَ يَقُولُ: الحَمْدُ لِلَّهِ، تَرَكْتُهُ.",
-       "en": "He returned after a year saying: praise be to Allah, I have left it."
+       "ar": "نَصِيحَةُ الطَّبِيبِ فِي سَطْرٍ: قَلِّلِ السَّجَائِرَ، وَامْشِ يَوْمِيًّا، وَلَا تَجْلِسْ فِي مَكَانٍ مُغْلَقٍ مَعَ المُدَخِّنِينَ.",
+       "en": "The doctor's advice in one line: cut down the cigarettes, walk daily, and do not sit in a closed place with smokers."
       }
      ],
      "glossary": [
@@ -992,27 +964,27 @@
      ],
      "questions": [
       {
-       "ar": "مَاذَا كَانَ يَشْكُو الرَّجُلُ؟",
-       "en": "What was the man complaining of?",
+       "ar": "بِمَ نَصَحَ الطَّبِيبُ المُدَخِّنَ؟",
+       "en": "With what did the doctor advise the smoker?",
        "answer": {
-        "ar": "ضِيقَ التَّنَفُّسِ.",
-        "en": "Tightness in breathing."
+        "ar": "بِتَقْلِيلِ السَّجَائِرِ وَالمَشْيِ اليَوْمِيِّ.",
+        "en": "With cutting down cigarettes and walking daily."
        }
       },
       {
-       "ar": "كَمْ سَنَةً دَخَّنَ؟",
-       "en": "How many years had he smoked?",
+       "ar": "أَيْنَ لَا يَجْلِسُ المُدَخِّنُ؟",
+       "en": "Where does the smoker not sit?",
        "answer": {
-        "ar": "عِشْرِينَ سَنَةً.",
-        "en": "Twenty years."
+        "ar": "فِي مَكَانٍ مُغْلَقٍ مَعَ المُدَخِّنِينَ.",
+        "en": "In a closed place with smokers."
        }
       },
       {
-       "ar": "بِمَ نَصَحَهُ الطَّبِيبُ؟",
-       "en": "With what did the doctor advise him?",
+       "ar": "مَاذَا يَفْعَلُ كُلَّ يَوْمٍ؟",
+       "en": "What does he do every day?",
        "answer": {
-        "ar": "بِتَقْلِيلِ السَّجَائِرِ وَالمَشْيِ وَالاِبْتِعَادِ عَنِ المُدَخِّنِينَ.",
-        "en": "Reducing cigarettes, walking, and keeping away from smokers."
+        "ar": "يَمْشِي يَوْمِيًّا.",
+        "en": "He walks daily."
        }
       }
      ]
@@ -1186,63 +1158,11 @@
      }
     }
    ],
-   "extra_vocab": [
-    {
-     "ar": "كَحَّة",
-     "en": "a cough",
-     "pron": "kaḥḥa"
-    },
-    {
-     "ar": "عُلْبَة",
-     "en": "a pack, a tin",
-     "pron": "ʿulba"
-    },
-    {
-     "ar": "ضِيق",
-     "en": "tightness",
-     "pron": "ḍīq"
-    },
-    {
-     "ar": "أُسْبُوع",
-     "en": "a week",
-     "pron": "usbūʿ"
-    },
-    {
-     "ar": "رَائِحَة",
-     "en": "a smell",
-     "pron": "rāʾiḥa"
-    },
-    {
-     "ar": "ثِيَاب",
-     "en": "clothes",
-     "pron": "thiyāb"
-    },
-    {
-     "ar": "لَطِيف",
-     "en": "gentle",
-     "pron": "laṭīf"
-    },
-    {
-     "ar": "جُهْد",
-     "en": "an effort",
-     "pron": "juhd"
-    },
-    {
-     "ar": "مُوَاعِي",
-     "en": "aware",
-     "pron": "muwāʿī"
-    },
-    {
-     "ar": "خَسَارَة",
-     "en": "loss",
-     "pron": "khasāra"
-    }
-   ],
    "stories": [
     {
      "title": {
       "ar": "الجَلِيسُ الصَّالِحُ وَالجَلِيسُ السَّوْءُ",
-      "en": "The good companion and the bad one"
+      "en": "The good companion and the bad companion"
      },
      "lines": [
       {
@@ -1255,16 +1175,16 @@
       },
       {
        "ar": "وَمَثَلُ الجَلِيسِ السَّوْءِ كَمَثَلِ صَاحِبِ النَّارِ.",
-       "en": "And the bad companion is like the owner of the fire."
+       "en": "And the bad companion is like the one who blows the fire."
       },
       {
        "ar": "إِنْ لَمْ يُحْرِقْ ثِيَابَكَ أَصَابَكَ مِنْ دُخَانِهِ.",
-       "en": "If he does not burn your clothes, his smoke reaches you."
+       "en": "If he does not burn your clothes, its smoke reaches you."
       }
      ],
      "takeaway": {
-      "ar": "مَنْ جَالَسَ المُدَخِّنِينَ أَصَابَهُ دُخَانُهُمْ، وَمَنْ جَالَسَ الصَّالِحِينَ أَصَابَهُ خَيْرُهُمْ.",
-      "en": "Whoever sits with smokers is touched by their smoke, and whoever sits with the righteous is touched by their good."
+      "ar": "فَاخْتَرْ جَلِيسًا يُذَكِّرُكَ بِاللهِ، وَابْتَعِدْ عَنْ جَلِيسِ الدُّخَانِ فَإِنَّ دُخَانَهُ يُصِيبُكَ.",
+      "en": "So choose a companion who reminds you of Allah, and keep away from the companion of smoke, for his smoke reaches you."
      },
      "glossary": [
       {
@@ -1313,16 +1233,16 @@
     {
      "title": {
       "ar": "لَا يُؤْذِي المُسْلِمُ إِخْوَانَهُ",
-      "en": "The Muslim does not harm his brothers"
+      "en": "A Muslim does not harm his brothers"
      },
      "lines": [
       {
        "ar": "كَانَ النَّبِيُّ ﷺ إِذَا شَمَّ الرَّائِحَةَ الكَرِيهَةَ فِي المَسْجِدِ أَنْكَرَهَا.",
-       "en": "When the Prophet ﷺ smelt an unpleasant smell in the mosque he disapproved of it."
+       "en": "When the Prophet ﷺ smelled a bad smell in the mosque, he disapproved of it."
       },
       {
        "ar": "وَقَالَ لِمَنْ أَكَلَ مِمَّا لَهُ رَائِحَةٌ: لَا تَقْرَبَنَّ المَسْجِدَ (وَهَذَا فِي الثُّومِ وَالبَصَلِ).",
-       "en": "He said to one who had eaten something with a smell: do not come near the mosque."
+       "en": "He said to one who ate something with a smell: do not come near the mosque (and this was about garlic and onion)."
       },
       {
        "ar": "فَالنَّظَافَةُ وَالرَّائِحَةُ الطَّيِّبَةُ مِنْ أَخْلَاقِ المُسْلِمِ.",
@@ -1330,12 +1250,12 @@
       },
       {
        "ar": "وَمَنْ أَذَى إِخْوَانَهُ بِرِيحٍ أَوْ دُخَانٍ فَقَدْ تَرَكَ مَا أُمِرَ بِهِ.",
-       "en": "Whoever harms his brothers with a smell or smoke has left what he was commanded."
+       "en": "Whoever harms his brothers with a smell or smoke has left what he was commanded to do."
       }
      ],
      "takeaway": {
-      "ar": "حِفْظُ رَاحَةِ النَّاسِ عِبَادَةٌ، وَالدُّخَانُ يُؤْذِيهِمْ فِي بُيُوتِهِمْ وَمَسَاجِدِهِمْ.",
-      "en": "Guarding people's ease is worship, and smoke harms them in their homes and mosques."
+      "ar": "فَالدُّخَانُ أَذًى لِلْمُصَلِّينَ وَلِلْأَطْفَالِ، وَالمُسْلِمُ لَا يُؤْذِي جَارَهُ وَلَا أَخَاهُ.",
+      "en": "Smoke is a harm to those who pray and to children, and a Muslim does not harm his neighbour or his brother."
      },
      "glossary": [
       {
@@ -1401,12 +1321,12 @@
       },
       {
        "ar": "فَأَمَرَ عُمَرُ أَنْ يُبَاعَ دَارُهُ وَيُخْرَجَ مِنَ الحَيِّ.",
-       "en": "So Umar ordered that his house be sold and he be taken out of the quarter."
+       "en": "So Umar ordered that his house be sold and that he leave the neighbourhood."
       }
      ],
      "takeaway": {
-      "ar": "فَالضَّرَرُ الَّذِي يَلْحَقُ الجَارَ مِنْ دُخَانٍ أَوْ أَذًى هُوَ مِمَّا أَنْكَرَهُ عُمَرُ، وَالأَذَى لِلْجِيرَانِ لَا يُقَرُّ عَلَيْهِ فِي مُجْتَمَعِ المُسْلِمِينَ، وَالصِّحَّةُ أَمَانَةٌ.",
-      "en": "Harm to neighbours is not tolerated in a Muslim society, and health is a trust."
+      "ar": "فَالضَّرَرُ الَّذِي يَلْحَقُ الجَارَ مِنْ دُخَانٍ أَوْ أَذًى هُوَ مِمَّا أَنْكَرَهُ عُمَرُ، وَالأَذَى لِلْجِيرَانِ لَا يُقَرُّ عَلَيْهِ فِي مُجْتَمَعِ المُسْلِمِينَ.",
+      "en": "So the harm that reaches the neighbour from smoke or otherwise is what Umar rejected, and harm to neighbours is not tolerated in a Muslim society."
      },
      "glossary": [
       {
@@ -1460,10 +1380,62 @@
    },
    "vocabStat": {
     "new": 30,
-    "total": 2617,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 30 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2617 كَلِمَةً.",
-    "en": "You have learned 30 new words in this lesson, and your total is now 2617."
-   }
+    "total": 2629,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 30 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2629 كَلِمَةً.",
+    "en": "You have learned 30 new words in this lesson, and your total is now 2629."
+   },
+   "extra_vocab": [
+    {
+     "ar": "كَحَّة",
+     "en": "a cough",
+     "pron": "kaḥḥa"
+    },
+    {
+     "ar": "عُلْبَة",
+     "en": "a pack, a tin",
+     "pron": "ʿulba"
+    },
+    {
+     "ar": "ضِيق",
+     "en": "tightness",
+     "pron": "ḍīq"
+    },
+    {
+     "ar": "أُسْبُوع",
+     "en": "a week",
+     "pron": "usbūʿ"
+    },
+    {
+     "ar": "رَائِحَة",
+     "en": "a smell",
+     "pron": "rāʾiḥa"
+    },
+    {
+     "ar": "ثِيَاب",
+     "en": "clothes",
+     "pron": "thiyāb"
+    },
+    {
+     "ar": "لَطِيف",
+     "en": "gentle",
+     "pron": "laṭīf"
+    },
+    {
+     "ar": "جُهْد",
+     "en": "an effort",
+     "pron": "juhd"
+    },
+    {
+     "ar": "مُوَاعِي",
+     "en": "aware",
+     "pron": "muwāʿī"
+    },
+    {
+     "ar": "خَسَارَة",
+     "en": "loss",
+     "pron": "khasāra"
+    }
+   ]
   },
   {
    "id": "c1-02",
@@ -1961,65 +1933,25 @@
    "dialogue": [
     {
      "title": {
-      "ar": "بَرْنَامَجُ يَوْمِ الجُمُعَةِ",
-      "en": "The Friday programme"
+      "ar": "الأُمُّ وَابْنَتُهَا فِي المَطْبَخِ",
+      "en": "A mother and her daughter in the kitchen"
      },
      "lines": [
       {
-       "ar": "مَاذَا نَفْعَلُ غَدًا فِي الفَرَاغِ؟",
-       "en": "What shall we do tomorrow in our free time?"
+       "ar": "يَا أُمِّي، مَاذَا نَطْبُخُ اليَوْمَ؟",
+       "en": "Mother, what shall we cook today?"
       },
       {
-       "ar": "أَقْتَرِحُ نُزْهَةً فِي الحَدِيقَةِ بَعْدَ الصَّلَاةِ.",
-       "en": "I suggest an outing in the garden after the prayer."
+       "ar": "شُورْبَةً وَأَرُزًّا، فَالطَّعَامُ الخَفِيفُ أَنْفَعُ لِلْجِسْمِ.",
+       "en": "Soup and rice, for light food is better for the body."
       },
       {
-       "ar": "وَالأَوْلَادُ؟ إِنَّهُمْ يُحِبُّونَ المَلْعَبَ.",
-       "en": "And the children? They love the playground."
+       "ar": "وَهَلْ نُعِدُّ حَلْوَى؟",
+       "en": "And shall we make a sweet?"
       },
       {
-       "ar": "نَأْخُذُهُمْ إِلَى المَلْعَبِ أَوَّلًا ثُمَّ نَجْلِسُ فِي الحَدِيقَةِ.",
-       "en": "We take them to the playground first, then sit in the garden."
-      },
-      {
-       "ar": "وَهَلْ نَحْمِلُ طَعَامًا مَعَنَا؟",
-       "en": "And do we carry food with us?"
-      },
-      {
-       "ar": "نَعَمْ، فَالمَطْعَمُ بَعِيدٌ وَالأَسْعَارُ مُرْتَفِعَةٌ.",
-       "en": "Yes, the restaurant is far and the prices are high."
-      },
-      {
-       "ar": "وَمَا مَوْعِدُ الرِّحْلَةِ إِلَى الشَّاطِئِ؟",
-       "en": "And when is the trip to the shore?"
-      },
-      {
-       "ar": "فِي الشَّهْرِ القَادِمِ إِنْ شَاءَ اللهُ، فَالمَوْعِدُ لَمْ يُثْبَتْ بَعْدُ.",
-       "en": "Next month, God willing, for the appointment is not yet fixed."
-      },
-      {
-       "ar": "أَحْبَبْتُ فِكْرَةَ المُخَيَّمِ فِي الجَبَلِ.",
-       "en": "I liked the idea of the camp in the mountain."
-      },
-      {
-       "ar": "المُخَيَّمُ نَشَاطٌ لِلشَّبَابِ، وَفِيهِ رِيَاضَةٌ وَقِرَاءَةٌ.",
-       "en": "The camp is an activity for the young, with sport and reading."
-      },
-      {
-       "ar": "وَمَنْ يَقُومُ عَلَى تَنْظِيمِ البَرْنَامَجِ؟",
-       "en": "And who takes charge of organising the programme?"
-      },
-      {
-       "ar": "أَنَا أَكْتُبُ البَرْنَامَجَ، وَأَنْتَ تَجْمَعُ الأَسْمَاءَ.",
-       "en": "I write the programme, and you gather the names."
-      },
-      {
-       "ar": "اِتَّفَقْنَا، وَالمَوْقِفُ مُنَاسِبٌ لِلرَّاحَةِ بَعْدَ أُسْبُوعٍ طَوِيلٍ.",
-       "en": "Agreed, and the place suits rest after a long week."
-      },
-      {
-       "ar": "فَلْنَبْدَأْ بِالجَدْوَلِ مِنَ الآنَ حَتَّى لَا يَضِيعَ الوَقْتُ.",
-       "en": "Let us begin the schedule now so the time is not lost."
+       "ar": "قَلِيلًا، فَالإِكْثَارُ مِنَ السُّكَّرِ ضَارٌّ.",
+       "en": "A little, for too much sugar is harmful."
       }
      ],
      "glossary": [
@@ -2870,9 +2802,9 @@
    },
    "vocabStat": {
     "new": 26,
-    "total": 2643,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2643 كَلِمَةً.",
-    "en": "You have learned 26 new words in this lesson, and your total is now 2643."
+    "total": 2655,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2655 كَلِمَةً.",
+    "en": "You have learned 26 new words in this lesson, and your total is now 2655."
    }
   },
   {
@@ -4276,9 +4208,9 @@
    },
    "vocabStat": {
     "new": 26,
-    "total": 2669,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2669 كَلِمَةً.",
-    "en": "You have learned 26 new words in this lesson, and your total is now 2669."
+    "total": 2681,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2681 كَلِمَةً.",
+    "en": "You have learned 26 new words in this lesson, and your total is now 2681."
    }
   },
   {
@@ -5674,9 +5606,9 @@
    },
    "vocabStat": {
     "new": 26,
-    "total": 2695,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2695 كَلِمَةً.",
-    "en": "You have learned 26 new words in this lesson, and your total is now 2695."
+    "total": 2707,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2707 كَلِمَةً.",
+    "en": "You have learned 26 new words in this lesson, and your total is now 2707."
    }
   },
   {
@@ -7068,9 +7000,9 @@
    },
    "vocabStat": {
     "new": 26,
-    "total": 2721,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2721 كَلِمَةً.",
-    "en": "You have learned 26 new words in this lesson, and your total is now 2721."
+    "total": 2733,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2733 كَلِمَةً.",
+    "en": "You have learned 26 new words in this lesson, and your total is now 2733."
    }
   },
   {
@@ -8460,9 +8392,9 @@
    },
    "vocabStat": {
     "new": 26,
-    "total": 2747,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2747 كَلِمَةً.",
-    "en": "You have learned 26 new words in this lesson, and your total is now 2747."
+    "total": 2759,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2759 كَلِمَةً.",
+    "en": "You have learned 26 new words in this lesson, and your total is now 2759."
    }
   },
   {
@@ -9721,9 +9653,9 @@
    },
    "vocabStat": {
     "new": 26,
-    "total": 2773,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2773 كَلِمَةً.",
-    "en": "You have learned 26 new words in this lesson, and your total is now 2773."
+    "total": 2785,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2785 كَلِمَةً.",
+    "en": "You have learned 26 new words in this lesson, and your total is now 2785."
    }
   },
   {
@@ -10982,9 +10914,9 @@
    },
    "vocabStat": {
     "new": 26,
-    "total": 2799,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2799 كَلِمَةً.",
-    "en": "You have learned 26 new words in this lesson, and your total is now 2799."
+    "total": 2811,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2811 كَلِمَةً.",
+    "en": "You have learned 26 new words in this lesson, and your total is now 2811."
    }
   },
   {
@@ -11450,9 +11382,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2821,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2821 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2821."
+    "total": 2833,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2833 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2833."
    }
   },
   {
@@ -11915,9 +11847,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2843,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2843 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2843."
+    "total": 2855,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2855 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2855."
    }
   },
   {
@@ -12379,9 +12311,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2865,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2865 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2865."
+    "total": 2877,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2877 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2877."
    }
   },
   {
@@ -12843,9 +12775,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2887,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2887 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2887."
+    "total": 2899,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2899 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2899."
    }
   },
   {
@@ -13312,9 +13244,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2909,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2909 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2909."
+    "total": 2921,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2921 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2921."
    }
   },
   {
@@ -13774,9 +13706,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2931,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2931 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2931."
+    "total": 2943,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2943 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2943."
    }
   },
   {
@@ -14243,9 +14175,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2953,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2953 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2953."
+    "total": 2965,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2965 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2965."
    }
   },
   {
@@ -14713,9 +14645,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2975,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2975 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2975."
+    "total": 2987,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2987 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2987."
    }
   }
  ]
