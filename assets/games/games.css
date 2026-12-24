@@ -185,3 +185,15 @@
 .ag-art.small svg{width:84px;height:84px}
 @media(min-width:700px){.ag-art svg{width:132px;height:132px}.ag-art.small svg{width:92px;height:92px}}
 .ag-listen-big{font-size:19px;min-height:54px;padding:12px 26px}
+
+/* an ayah sits inside an ornamental frame: geometry only, no figures */
+.ag-ayah-wrap{position:relative;background:#fffdf6;border:2px solid var(--gold);border-radius:16px;
+  padding:22px 18px;margin:10px 0;box-shadow:0 6px 20px #00000010;
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40'><g fill='none' stroke='%23d6ad58' stroke-width='1.6' opacity='.55'><path d='M20 4 26 14 36 20 26 26 20 36 14 26 4 20 14 14Z'/></g></svg>"),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40'><g fill='none' stroke='%23d6ad58' stroke-width='1.6' opacity='.55'><path d='M20 4 26 14 36 20 26 26 20 36 14 26 4 20 14 14Z'/></g></svg>");
+  background-repeat:no-repeat,no-repeat;background-position:8px 8px,right 8px bottom 8px;background-size:26px 26px}
+.ag-ayah-wrap::before,.ag-ayah-wrap::after{content:"";position:absolute;left:50%;transform:translateX(-50%);width:56px;height:2px;background:var(--gold);opacity:.6}
+.ag-ayah-wrap::before{top:8px}
+.ag-ayah-wrap::after{bottom:8px}
+.ag-line{background:#fffdf6;border:1px solid var(--line);border-radius:12px}
