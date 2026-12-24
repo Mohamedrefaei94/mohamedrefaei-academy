@@ -1778,8 +1778,9 @@
           var other = (msg.name || "").trim() || (mySide === "X" ? "Player 2" : "Player 1");
           names = mySide === "X" ? [myName || "Player 1", other] : [other, myName || "Player 2"];
           saveNames(names);
-          /* the two hellos can cross: answer once so each side learns the other's name */
-          if (!sentHello) { sentHello = true; send({ t: "hello", name: myName }); }
+          /* the first hello can arrive before the other side is listening: answer it once,
+             so both boards always end up with both names */
+          if (!msg.re) send({ t: "hello", name: myName, re: true });
           paint(); return;
         }
         if (msg.t === "move" && typeof msg.i === "number") {
