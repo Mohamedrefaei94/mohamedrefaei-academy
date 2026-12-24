@@ -2182,7 +2182,7 @@ function startRec(withCam){
               }
             }
           }
-        }catch(e){window.__bookErr=String(e&&e.message||e);}
+        }catch(e){}
         if(!drewBook){
           var im2=bookState.imgs&&bookState.imgs[bookState.cur];
           if(im2&&im2.complete&&im2.naturalWidth){
@@ -2198,7 +2198,6 @@ function startRec(withCam){
           }
         }
       }
-      window.__bookDbg={inBook:inBook,drew:drewBook,rd:!!rd,scr:!!scr,bs:!!bookState};
       if(!inBook){
 
         var bw=bgC.width||1,bh=bgC.height||1,sc=Math.min(1280/bw,720/bh);
