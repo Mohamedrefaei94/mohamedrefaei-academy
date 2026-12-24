@@ -1,6 +1,6 @@
 /* ELREFAEI ACADEMY service worker — offline shell for the site */
-const CACHE = "ea-v2";
-const SHELL = ["/", "/index.html", "/assets/pages.css", "/assets/pages.js", "/manifest.webmanifest", "/assets/icon-192.png", "/assets/icon-512.png"];
+const CACHE = "ea-v3";
+const SHELL = ["/", "/index.html", "/assets/pages.css", "/assets/pages.js", "/manifest.json", "/assets/icon-192.png", "/assets/icon-512.png", "/assets/icon-512-maskable.png", "/assets/apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL).catch(() => {})).then(() => self.skipWaiting()));

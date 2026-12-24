@@ -10,6 +10,7 @@
   var st=document.createElement("style");
   st.textContent=[
   "#mhPanel,#mhCore,#mhBtn,#mhLang{display:none}",
+  "#mhInstall{display:none}",
   "@media(max-width:1024px){",
   "header{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:flex-start!important;gap:8px!important;padding:7px 10px!important;min-height:0!important;transition:transform .28s ease;will-change:transform}",
   "header.hdr-hide{transform:translateY(-105%)}",
@@ -23,6 +24,7 @@
   "#mhCore{display:none;align-items:center;gap:12px;margin-inline-start:auto}",
   "#mhCore a{color:#faf8f1;text-decoration:none;font-size:13px;white-space:nowrap;display:inline-flex;align-items:center;gap:5px}",
   "#mhLang{display:inline-block;border:0;border-radius:8px;background:#d6ad58;color:#092b24;font:bold 12px Arial;padding:7px 9px;min-height:34px;cursor:pointer}",
+  "#mhInstall{border:1px solid #ffffff33;border-radius:8px;background:#d6ad58;color:#092b24;width:38px;height:34px;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}",
   "#mhBtn{border:1px solid #ffffff33;border-radius:8px;background:#0f3b31;color:#faf8f1;width:38px;height:34px;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}",
   "#mhPanel{display:none;position:absolute;top:100%;left:0;right:0;background:#092b24;border-top:1px solid #ffffff1f;box-shadow:0 14px 30px #00000055;padding:12px 14px 16px;z-index:950;max-height:calc(100vh - 56px);overflow:auto}",
   "body.mh-open #mhPanel{display:block}",
@@ -66,7 +68,70 @@
   if(nav){nav.querySelectorAll("a").forEach(function(a){links.appendChild(a.cloneNode(true));});}
   panel.appendChild(socRow);panel.appendChild(links);
 
-  hd.appendChild(core);hd.appendChild(lang);hd.appendChild(btn);hd.appendChild(panel);
+  /* ---- install (add to home screen) ---- */
+  var installBtn=document.createElement("button");
+  installBtn.id="mhInstall";installBtn.type="button";
+  installBtn.setAttribute("aria-label","Install the app");
+  installBtn.innerHTML='<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4 17.5V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1.5"/></svg>';
+  var deferredPrompt=null;
+  function isStandalone(){
+    try{
+      if(window.navigator.standalone)return true;
+      if(window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches)return true;
+      if(window.matchMedia&&window.matchMedia("(display-mode: minimal-ui)").matches)return true;
+    }catch(e){}
+    return false;
+  }
+  function hideInstall(){if(installBtn.parentNode)installBtn.style.display="none";}
+  function isIOS(){
+    var ua=navigator.userAgent||"";
+    return /iPad|iPhone|iPod/.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+  }
+  function shareSheet(){
+    var old=document.getElementById("mhInstallSheet");if(old)old.remove();
+    var wrap=document.createElement("div");
+    wrap.id="mhInstallSheet";
+    wrap.style.cssText="position:fixed;inset:0;background:#00000080;z-index:1200;display:flex;align-items:flex-end;justify-content:center";
+    var ar=document.documentElement.lang==="ar";
+    var box=document.createElement("div");
+    box.style.cssText="background:#faf8f1;color:#092b24;width:100%;max-width:520px;border-radius:16px 16px 0 0;padding:18px 18px 84px;box-shadow:0 -10px 40px #0006;font:15px/1.7 Arial;direction:"+(ar?"rtl":"ltr");
+    box.innerHTML=
+      '<div style="display:flex;align-items:center;gap:10px;margin-bottom:10px">'+
+      '<span style="width:34px;height:34px;border-radius:9px;background:#092b24;display:inline-flex;align-items:center;justify-content:center">'+
+      '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#d6ad58" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M8 8l4-4 4 4"/><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span>'+
+      '<b style="font-size:17px">'+(ar?"ثبّت التطبيق على شاشتك":"Add the app to your home screen")+'</b></div>'+
+      '<div style="margin-bottom:12px">'+(ar?"على الآيفون والآيباد، التثبيت بيتم من متصفح سفاري:":"On iPhone and iPad you install it from Safari:")+'</div>'+
+      '<div style="display:flex;align-items:center;gap:10px;background:#efe9d8;border-radius:10px;padding:10px 12px;margin-bottom:8px">'+
+      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#092b24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>'+
+      '<span>'+(ar?"١. دوس زرار المشاركة (المربع اللي فيه سهم طالع) في شريط سفاري.":"1. Tap the Share button (the square with the arrow) in Safari.")+'</span></div>'+
+      '<div style="display:flex;align-items:center;gap:10px;background:#efe9d8;border-radius:10px;padding:10px 12px;margin-bottom:8px">'+
+      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#092b24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>'+
+      '<span>'+(ar?"٢. اختار «إضافة إلى الشاشة الرئيسية» (Add to Home Screen).":"2. Choose \u201cAdd to Home Screen\u201d.")+'</span></div>'+
+      '<div style="display:flex;align-items:center;gap:10px;background:#efe9d8;border-radius:10px;padding:10px 12px;margin-bottom:14px">'+
+      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#092b24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>'+
+      '<span>'+(ar?"٣. دوس «إضافة»، وهتلاقي أيقونة الأكاديمية على الشاشة تفتح على طول من غير شريط المتصفح.":"3. Tap \u201cAdd\u201d, and the academy icon appears on your screen and opens without the browser bar.")+'</span></div>'+
+      '<button id="mhInstallClose" style="width:100%;border:0;border-radius:10px;background:#092b24;color:#faf8f1;font:bold 16px Arial;padding:13px;cursor:pointer">'+(ar?"تمام":"Got it")+'</button>';
+    wrap.appendChild(box);
+    document.body.appendChild(wrap);
+    wrap.addEventListener("click",function(e){if(e.target===wrap)wrap.remove();});
+    document.getElementById("mhInstallClose").onclick=function(){wrap.remove();};
+  }
+  installBtn.addEventListener("click",function(){
+    if(deferredPrompt&&deferredPrompt.prompt){
+      deferredPrompt.prompt();
+      deferredPrompt.userChoice.then(function(){deferredPrompt=null;}).catch(function(){});
+      return;
+    }
+    shareSheet();
+  });
+  window.addEventListener("beforeinstallprompt",function(e){
+    e.preventDefault();deferredPrompt=e;
+    if(!isStandalone())installBtn.style.display="";
+  });
+  window.addEventListener("appinstalled",hideInstall);
+  if(isStandalone())installBtn.style.display="none";
+
+  hd.appendChild(core);hd.appendChild(installBtn);hd.appendChild(lang);hd.appendChild(btn);hd.appendChild(panel);
 
   function setOpen(v){
     document.body.classList.toggle("mh-open",v);
