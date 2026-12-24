@@ -501,7 +501,32 @@ function libraryIndexPage() {
 <div class="card-grid" id="libgrid" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr))"><p class="meta">${T("Loading…", "جارٍ التحميل…")}</p></div>
 </div>
 <script>
-var ICONS={"how-to-read-quran":"📖","arabic-quran":"📘","adab":"🌿","hadith":"📜","tafsir":"🔍","aqeedah":"🕌","tajweed":"🎧","stories":"📚","educational-stories":"🧸","righteous-stories":"✨","companions":"🤝","seerah":"🌙","sermons":"🎙️","fiqh":"⚖️","duas":"🤲","ramadan":"🌙","arabic-language":"🔤","grammar":"✍️","hifz":"🧠","history":"🏛️","new-muslim":"🌱","family":"🏡"};
+var ICONS={
+ "book":"M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5zM19 18v3H6.5",
+ "quran":"M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5zM12 6.5v7M9.5 8.5h5",
+ "audio":"M4 13a8 8 0 0 1 16 0M7 13a5 5 0 0 1 10 0M9.5 13a2.5 2.5 0 0 1 5 0M4 15v3M20 15v3",
+ "mosque":"M12 3c2 2.5 4 3.5 4 6H8c0-2.5 2-3.5 4-6zM6 21v-6a6 6 0 0 1 12 0v6M3 21h18M10 21v-3a2 2 0 0 1 4 0v3",
+ "scroll":"M6 3h11a2 2 0 0 1 2 2v14H8a2 2 0 0 1-2-2zM6 3a2 2 0 0 0 0 4h2M19 19a2 2 0 0 0 0-4H9",
+ "search":"M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16 16l4.5 4.5",
+ "star":"M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z",
+ "hands":"M7 12V6.5a1.5 1.5 0 0 1 3 0V11M10 11V5.5a1.5 1.5 0 0 1 3 0V11M13 11V6.5a1.5 1.5 0 0 1 3 0V13M16 13v-1.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1.5a6 6 0 0 1-6-6v-1",
+ "moon":"M20 14.5A8 8 0 0 1 9.5 4a8.2 8.2 0 1 0 10.5 10.5z",
+ "balance":"M12 4v16M6 20h12M4 9h6l-3 6a3 3 0 0 0 6 0L10 9M14 9h6l-3 6a3 3 0 0 0 6 0L17 9M12 4l6 5M12 4L6 9",
+ "globe":"M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.5 3.8 5.6 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.6-3.8-9S9.5 5.5 12 3z",
+ "people":"M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.5a3.5 3.5 0 0 1 0 7M17 14.2c2.6.5 4.5 2.7 4.5 5.8",
+ "pen":"M4 20l4-1 10-10-3-3L5 16zM14.5 5.5l3 3",
+ "leaf":"M20 4C10 4 4 9 4 16c0 2 1 4 1 4s2-1 4-1c7 0 11-6 11-15zM6 20c2-6 6-9 11-11",
+ "cap":"M3 9l9-4 9 4-9 4zM7 11.5V17c0 1.5 2.2 2.5 5 2.5s5-1 5-2.5v-5.5M21 9v5",
+ "home":"M4 11l8-6 8 6v9h-6v-5h-4v5H4z",
+ "clock":"M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 8v4.5l3 2",
+ "chart":"M4 20V9M10 20V4M16 20v-7M22 20H2"
+};
+var CATICON={"how-to-read-quran":"quran","arabic-quran":"pen","adab":"leaf","hadith":"scroll","tafsir":"search","aqeedah":"mosque","tajweed":"audio","stories":"book","educational-stories":"book","righteous-stories":"star","companions":"people","seerah":"moon","sermons":"home","fiqh":"balance","duas":"hands","ramadan":"moon","arabic-language":"pen","grammar":"pen","hifz":"chart","history":"clock","new-muslim":"cap","family":"people"};
+function libIcon(slug){
+  var k=CATICON[slug]||"book";
+  var d=ICONS[k]||ICONS.book;
+  return '<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#092b24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"/></svg>';
+}
 var CATS=[];
 function libQuery(){
   var el=document.getElementById('libq');
@@ -523,7 +548,7 @@ function renderLib(){
     var soon=!c.count;
     var name=isAr?c.ar:c.en;
     var sub=soon?window.__t('Coming soon','قريبًا'):(c.count+' '+(c.count===1?window.__t('item','عنصر'):window.__t('items','عناصر')));
-    var inner='<div class="symbol">'+(ICONS[c.slug]||'📚')+'</div><h3>'+name+'</h3><p>'+sub+'</p>';
+    var inner='<div class="symbol">'+libIcon(c.slug)+'</div><h3>'+name+'</h3><p>'+sub+'</p>';
     if(soon)return '<div class="card lib-card" style="opacity:.72">'+inner+'</div>';
     return '<a class="card lib-card" href="/library/'+c.slug+'" style="text-decoration:none;color:inherit">'+inner+'</a>';
   }).join('');
