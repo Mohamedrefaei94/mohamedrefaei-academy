@@ -1,5 +1,5 @@
 /* ELREFAEI ACADEMY service worker — offline shell for the site */
-const CACHE = "ea-v6";
+const CACHE = "ea-v7";
 const PAGES = ["/", "/index.html", "/read/", "/games/", "/questions/", "/board/"];
 const SHELL = ["/", "/index.html", "/assets/pages.css", "/assets/pages.js", "/manifest.json", "/icons/ios-180.png", "/assets/icon-192.png", "/assets/icon-512-v2.png", "/assets/icon-512-maskable-v2.png", "/assets/apple-touch-180-v2.png"];
 
@@ -23,6 +23,7 @@ self.addEventListener("fetch", (e) => {
     // the five main pages: always the network copy, kept only as an offline fallback
     e.respondWith(
       fetch(req).then((res) => {
+        if (res && res.redirected) return res; /* a redirect is never cached */
         if (res && res.ok && PAGES.indexOf(url.pathname) !== -1) {
           const copy = res.clone();
           caches.open(CACHE).then((c) => c.put(url.pathname, copy)).catch(() => {});
@@ -39,6 +40,7 @@ self.addEventListener("fetch", (e) => {
         return hit;
       }
       return fetch(req).then((res) => {
+        if (res && (res.redirected || res.type === "opaqueredirect")) return res; /* never store a redirect */
         if (res && res.ok && (req.destination === "document" || /\.(css|js|png|webp|woff2|ico|svg)$/.test(url.pathname))) {
           const copy = res.clone();
           caches.open(CACHE).then((c) => c.put(req, copy));
@@ -48,3 +50,5 @@ self.addEventListener("fetch", (e) => {
     })
   );
 });
+
+self.addEventListener("message",(e)=>{if(e.data&&e.data.type==="skipWaiting")self.skipWaiting();});

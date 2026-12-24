@@ -18,7 +18,12 @@
   if("serviceWorker" in navigator&&!window.__eaSW){
     window.__eaSW=1;
     window.addEventListener("load",function(){
-      navigator.serviceWorker.register("/sw.js",{updateViaCache:"none"}).catch(function(){});
+      navigator.serviceWorker.register("/sw.js",{updateViaCache:"none"}).then(function(reg){
+        /* a new worker takes over at once, so an old cache never serves a stale redirect */
+        try{reg.update();}catch(e){}
+        if(reg.waiting){try{reg.waiting.postMessage({type:"skipWaiting"});}catch(e){}}
+        navigator.serviceWorker.addEventListener("controllerchange",function(){window.__eaNewSW=1;});
+      }).catch(function(){});
     });
   }
   var saved="en";
