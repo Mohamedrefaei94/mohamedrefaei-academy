@@ -184,6 +184,15 @@ body{background:#eef3fb}
 #undo,#redo,#prevPage,#nextPage{color:#0891b2;border-color:#c5e9f2}
 #bgBtn,#nightBtn,#zenBtn,#bgPick{color:#b45309;border-color:#f7e0bd}
 #recBtn{color:#dc2626;border-color:#fbd5d5}
+body.recording #recBtn{background:#dc2626!important;border-color:#dc2626!important;color:#fff!important;animation:recPulse 1.2s infinite}
+@keyframes recPulse{0%,100%{box-shadow:0 0 0 0 #dc262655}50%{box-shadow:0 0 0 8px #dc262600}}
+#recFrame{position:fixed;inset:0;border:4px solid #dc2626;pointer-events:none;z-index:940;display:none}
+body.recording #recFrame{display:block;animation:recFramePulse 1.6s infinite}
+@keyframes recFramePulse{0%,100%{border-color:#dc2626}50%{border-color:#dc2626aa}}
+#recPill{z-index:950!important;top:10px!important;left:50%!important;transform:translateX(-50%)!important;font-size:15px!important;padding:9px 16px!important;box-shadow:0 8px 24px #0006!important}
+#recPill .rec-dot{width:12px;height:12px;border-radius:50%;background:#fff;animation:recDot 1s infinite}
+@keyframes recDot{0%,100%{opacity:1}50%{opacity:.15}}
+#recPill .rec-t{font-variant-numeric:tabular-nums;font-weight:bold}
 .sw{box-shadow:0 0 0 1.5px #ffffff,0 0 0 3px #dbe6fb}
 .sw.on{box-shadow:0 0 0 2px #ffffff,0 0 0 4.5px #1d4ed8}
 .sheet .card{border-top:5px solid #2f6fed}
@@ -1959,9 +1968,12 @@ function recOverlay(){
     document.body.appendChild(el);
   }
   el.style.display=recState?"flex":"none";
+  document.body.classList.toggle("recording",!!recState);
+  var fr=document.getElementById("recFrame");
+  if(!fr){fr=document.createElement("div");fr.id="recFrame";document.body.appendChild(fr);}
   if(recState){
     var secs=Math.floor((Date.now()-recState.start)/1000);
-    el.innerHTML='<span style="width:9px;height:9px;border-radius:50%;background:#fff;display:inline-block"></span> '+L("Recording","جاري التسجيل")+' '+String(Math.floor(secs/60)).padStart(2,"0")+":"+String(secs%60).padStart(2,"0");
+    el.innerHTML='<span class="rec-dot"></span><span>'+L("REC","تسجيل")+'</span><span class="rec-t">'+String(Math.floor(secs/60)).padStart(2,"0")+":"+String(secs%60).padStart(2,"0")+'</span><span style="opacity:.8;font-size:12px">'+L("tap the red button to stop","دوس الزرار الأحمر للإيقاف")+'</span>';
     if(!recState.tick)recState.tick=setInterval(recOverlay,1000);
   }else if(window.__recTick){clearInterval(window.__recTick);}
 }
@@ -1984,7 +1996,12 @@ function finalizeRec(st){
   if(!keep){toast("Recording cancelled - the camera is off");return;}
   recBlob=blob;
   var type=blob.type||"",isMp4=type.indexOf("mp4")>=0,mb=(blob.size/1048576).toFixed(1);
-  openSheet('<h3>'+L("Recording finished","التسجيل خلص")+'</h3><div style="font-size:14px;color:#3a3a2e;line-height:1.9">'+L("Size","الحجم")+': '+mb+' '+L("MB","ميجا")+'<br>'+L("Format","الصيغة")+': '+(isMp4?"MP4":type)+'</div><div class="row" style="margin-top:14px"><button id="recDl">'+L("Download the video to my device","حمّل الفيديو على جهازي")+'</button><button class="ghost" id="recClose">'+L("Done","تم")+'</button></div>');
+  var dur=Math.max(1,Math.round((Date.now()-(st.start||Date.now()))/1000));
+  var url=URL.createObjectURL(blob);
+  openSheet('<h3>'+L("Recording finished","التسجيل خلص")+'</h3>'+
+    '<video id="recPrev" controls playsinline src="'+url+'" style="width:100%;max-height:38vh;border-radius:12px;background:#000"></video>'+
+    '<div style="font-size:14px;color:#3a3a2e;line-height:1.9;margin-top:8px">'+L("Size","الحجم")+': '+mb+' '+L("MB","ميجا")+' · '+L("Length","المدة")+': '+String(Math.floor(dur/60)).padStart(2,"0")+':'+String(dur%60).padStart(2,"0")+'<br>'+L("Format","الصيغة")+': '+(isMp4?"MP4":type)+'</div>'+
+    '<div class="row" style="margin-top:12px"><button id="recDl">'+L("Download","تحميل")+'</button><button class="ghost" id="recClose">'+L("Done","تم")+'</button></div>');
   var name="saboora-"+new Date().toISOString().slice(0,16).replace(/[:T]/g,"-")+(isMp4?".mp4":".webm");
   $("recClose").onclick=closeSheet;
   $("recDl").onclick=function(){
@@ -2446,7 +2463,7 @@ $("timerBtn").onclick=askTimer;
 $("protBtn").onclick=toggleProt;
 $("setBtn").onclick=toggleSet;
 $("sfxBtn").onclick=openSfx;
-$("recBtn").onclick=openRec;
+$("recBtn").onclick=function(){if(recState){stopRec(true);}else{openRec();}};
 $("wheelBtn").onclick=openWheel;
 $("gamesBtn").onclick=openGames;
 if($("questionsBtn"))$("questionsBtn").onclick=openQuestions;
