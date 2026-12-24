@@ -242,7 +242,7 @@ function render(lesson,levelData){
     var box=el("div","read-block");
     if(item.title)box.appendChild(el("div","read-title",pick(item.title)));
     var lines=item[linesKey]||item.text||item.lines||[];
-    lines.forEach(function(l){ box.appendChild(biLine(l,"ar","en")); });
+    lines.forEach(function(l){ box.appendChild(biLine(l,"ar","en")); var ls=sourceLine(l); if(ls)box.appendChild(ls); });
     if(item.takeaway){ var tk=el("div","takeaway"); tk.appendChild(biLine(item.takeaway,"ar","en")); box.appendChild(tk); }
     var srcline=sourceLine(item); if(srcline)box.appendChild(srcline);
     if(item.glossary&&item.glossary.length){
@@ -355,6 +355,28 @@ function render(lesson,levelData){
     if(q.en)box2.appendChild(el("div","bi-en",q.en));
     var qsrc=sourceLine(q); if(qsrc)box2.appendChild(qsrc);
     body.appendChild(box2);
+  }
+
+  /* 14 the religious lesson */
+  if(lesson.religious){
+    var rel=lesson.religious;
+    if(rel.vocab&&rel.vocab.length){
+      head("Words to memorise","مفردات للحفظ");
+      body.appendChild(wordsGrid(rel.vocab,false));
+    }
+    if(rel.lesson&&rel.lesson.length){
+      head("The religious lesson","الدرس الديني");
+      var rb=el("div","read-block");
+      rel.lesson.forEach(function(l){
+        rb.appendChild(biLine(l,"ar","en"));
+        var s1=sourceLine(l); if(s1)rb.appendChild(s1);
+      });
+      body.appendChild(rb);
+    }
+    if(rel.questions&&rel.questions.length){
+      head("Religious lesson questions","أسئلة الدرس الديني");
+      body.appendChild(readingBlock({questions:rel.questions}));
+    }
   }
 
   /* ---------- زيادة لمن أراد: everything past the core sits in one block ---------- */

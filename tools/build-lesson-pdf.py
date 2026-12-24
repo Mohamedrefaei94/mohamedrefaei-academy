@@ -122,6 +122,8 @@ def lines_block(lines):
     out = ['<div class="lines">']
     for l in lines or []:
         out.append(bi(pick(l, "ar"), pick(l, "en")))
+        if isinstance(l, dict) and l.get("source"):
+            out.append(source_line(l))
     out.append("</div>")
     return "".join(out)
 
@@ -476,7 +478,7 @@ h2{font-size:20pt;color:%(navy)s;margin:0 0 4mm}
 
 PAGINATE_JS = r"""
 (function(){
-  var ATOMIC = ['sec-head','wrow','card','qbox','bi','alphabet','ayah','addon-head','mistake','takeaway','rule-title','rule-sub','note'];
+  var ATOMIC = ['sec-head','wrow','card','qbox','bi','alphabet','ayah','addon-head','mistake','takeaway','rule-title','rule-sub','note','src'];
   function isAtom(el){
     for (var i=0;i<ATOMIC.length;i++) if (el.classList.contains(ATOMIC[i])) return true;
     return false;
