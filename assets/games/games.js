@@ -919,6 +919,235 @@
     }
   });
 
+  /* ================= READING AND WRITING (Nur al-Bayan order) ================= */
+  /* every word carries the number of its recording: /assets/audio/words/word-NN.mp3 */
+  function wordAudio(w) {
+    if (!w || !w.n) return null;
+    var n = String(w.n);
+    return "/assets/audio/words/word-" + (n.length < 2 ? "0" + n : n) + ".mp3";
+  }
+  function stageBank(tag) {
+    return (D.stages || []).filter(function (w) { return w.stage === tag; });
+  }
+  function marksOf(s) { return String(s); }
+  function harakaOf(ch) {
+    return /[\u064B]/.test(ch) ? "fathatan" : /[\u064C]/.test(ch) ? "dammatan" : /[\u064D]/.test(ch) ? "kasratan" : "";
+  }
+  /* the letter that carries a given mark in a word */
+  function carrier(word, mark) {
+    for (var i = 0; i < word.length - 1; i++) if (word.charAt(i + 1) === mark) return word.charAt(i);
+    return "";
+  }
+
+  /* a small quiz engine: each round shows one word and asks one question about it */
+  function wordQuiz(def) {
+    game({
+      id: def.id, group: "words", title: def.title, icon: I.word, sub: def.sub,
+      start: function (stage, api) {
+        var source = def.bank ? bank(def.bank, stageBank(def.bank)) : stageBank(def.bankName);
+        var pool = pick(source, Math.min(roundsFor(6), source.length)), i = 0, right = 0;
+        var bar = progressBar(pool.length);
+        stage.appendChild(bar.el);
+        var body = h("div");
+        stage.appendChild(body);
+        var fb = fbBox();
+        stage.appendChild(fb);
+        function step() {
+          clear(body); fb.className = "ag-fb";
+          if (i >= pool.length) {
+            api.win("Well done: " + right + " of " + pool.length, def.done || "You can hear it and read it.", right === pool.length ? 3 : 2);
+            return;
+          }
+          bar.set(i); api.meta("Word " + (i + 1) + " of " + pool.length);
+          var w = pool[i];
+          body.appendChild(h("div", "ag-prompt ag-center", def.question(w)));
+          var wrap = h("div", "ag-ayah-wrap");
+          wrap.appendChild(h("div", "ag-ayah", esc(def.show ? def.show(w) : w.ar)));
+          wrap.appendChild(h("div", "ag-src", w.en));
+          body.appendChild(wrap);
+          var src = wordAudio(w);
+          if (src) {
+            var acts = h("div", "ag-actions");
+            var lb = listenButton(src, "Listen");
+            if (lb) acts.appendChild(lb);
+            body.appendChild(acts);
+          }
+          var opts = h("div", "ag-opts");
+          shuffle(def.options(w)).forEach(function (o) {
+            opts.appendChild(optionBtn(o.t, o.sub, function (btn) {
+              if (o.ok) {
+                btn.classList.add("correct"); right++; cue("ok"); i++;
+                setFb(fb, true, "Correct: " + w.ar + " (" + w.en + ").");
+                setTimeout(step, 800);
+              } else {
+                btn.classList.add("wrong"); cue("no");
+                setFb(fb, false, "Try again. Look at the marks on the letters.");
+              }
+            }, o.ar !== false));
+          });
+          body.appendChild(opts);
+        }
+        step();
+      }
+    });
+  }
+
+  var TANWEEN_NAME = { "\u064B": "fathatan", "\u064C": "dammatan", "\u064D": "kasratan" };
+
+  /* which tanween does this word carry? */
+  wordQuiz({
+    id: "tanween-type", title: "Which Tanween?", bankName: "tanween",
+    sub: "Read the word and say which tanween it ends with.",
+    question: function () { return "Which tanween is on the last letter?"; },
+    done: "You can tell the three tanween apart.",
+    options: function (w) {
+      var last = w.ar.charAt(w.ar.length - 1);
+      var mine = TANWEEN_NAME[last] || TANWEEN_NAME[w.ar.charAt(w.ar.length - 2)];
+      var all = [
+        { key: "fathatan", t: "\u064B fathatan", sub: "an" },
+        { key: "kasratan", t: "\u064D kasratan", sub: "in" },
+        { key: "dammatan", t: "\u064C dammatan", sub: "un" }
+      ];
+      return all.map(function (o) { return { t: o.t, sub: o.sub, ok: o.key === mine, ar: false }; });
+    }
+  });
+
+  /* which madd letter is in the word? */
+  wordQuiz({
+    id: "madd-type", title: "Which Madd?", bankName: "madd",
+    sub: "Read the word and find the madd letter.",
+    question: function () { return "Which madd letter is in this word?"; },
+    done: "You know the three madd letters.",
+    options: function (w) {
+      var has = function (ch) { return w.ar.indexOf(ch) >= 0; };
+      var mine = has("\u0627") ? "alif" : has("\u0648") ? "waw" : "ya";
+      return [
+        { t: "\u0627 alif", sub: "aa", ok: mine === "alif" },
+        { t: "\u064A ya", sub: "ee", ok: mine === "ya" },
+        { t: "\u0648 waw", sub: "oo", ok: mine === "waw" }
+      ];
+    }
+  });
+
+  /* which letter carries the sukun? */
+  wordQuiz({
+    id: "sukun-letter", title: "Find the Sukun", bankName: "sukun",
+    sub: "One letter carries a sukun. Which one?",
+    question: function () { return "Which letter carries the sukun?"; },
+    done: "You can see the sukun.",
+    options: function (w) {
+      var mine = carrier(w.ar, "\u0652");
+      var letters = marks(w.ar).split("");
+      var others = shuffle(letters.filter(function (c) { return c !== mine; })).slice(0, 2);
+      return shuffle([mine].concat(others)).map(function (c) {
+        return { t: c, sub: "", ok: c === mine };
+      });
+    }
+  });
+
+  /* which letter carries the shadda? */
+  wordQuiz({
+    id: "shadda-letter", title: "Find the Shadda", bankName: "shadda",
+    sub: "One letter is doubled with a shadda. Which one?",
+    question: function () { return "Which letter carries the shadda?"; },
+    done: "You can see the shadda.",
+    options: function (w) {
+      var mine = carrier(w.ar, "\u0651");
+      var letters = marks(w.ar).split("");
+      var others = shuffle(letters.filter(function (c) { return c !== mine; })).slice(0, 2);
+      return shuffle([mine].concat(others)).map(function (c) {
+        return { t: c, sub: "", ok: c === mine };
+      });
+    }
+  });
+
+  /* where does a letter sit in the word? */
+  wordQuiz({
+    id: "letter-position", title: "First, Middle or Last", bankName: "letters-word",
+    sub: "Find the letter and say where it sits in the word.",
+    question: function (w) {
+      var pos = Math.floor(Math.random() * marks(w.ar).length);
+      w._pos = pos;
+      return "Where is " + marks(w.ar).charAt(pos) + " in this word?";
+    },
+    done: "You can place a letter inside a word.",
+    options: function (w) {
+      var n = marks(w.ar).length, p = w._pos || 0;
+      var mine = p === 0 ? "first" : (p === n - 1 ? "last" : "middle");
+      return ["first", "middle", "last"].map(function (k) { return { t: k, sub: "", ok: k === mine }; });
+    }
+  });
+
+  /* join the letters into the word */
+  wordQuiz({
+    id: "join-letters", title: "Join the Letters", bankName: "words",
+    sub: "The letters are written apart. Which word do they make?",
+    question: function () { return "Join these letters: which word do they make?"; },
+    show: function (w) { return marks(w.ar).split("").join(" \u200D "); },
+    done: "You can join letters into a word.",
+    options: function (w) {
+      var others = shuffle((D.words || []).filter(function (x) { return x.ar !== w.ar; })).slice(0, 3);
+      return shuffle([w].concat(others)).map(function (o) {
+        return { t: o.ar, sub: o.en, ok: o.ar === w.ar };
+      });
+    }
+  });
+
+  /* hear the word, then build it from its letters */
+  game({
+    id: "hear-word", group: "words", title: "Hear and Build", icon: I.word,
+    sub: "Listen to the word, then put its letters in order.",
+    start: function (stage, api) {
+      var source = bank("words", (D.stages || []).filter(function (w) { return w.stage !== "tanween"; }));
+      var pool = pick(source, Math.min(roundsFor(6), source.length)), i = 0, right = 0;
+      var bar = progressBar(pool.length);
+      stage.appendChild(bar.el);
+      var body = h("div");
+      stage.appendChild(body);
+      var fb = fbBox();
+      stage.appendChild(fb);
+      function step() {
+        clear(body); fb.className = "ag-fb";
+        if (i >= pool.length) {
+          api.win("Well done: " + right + " of " + pool.length, "You can write what you hear.", right === pool.length ? 3 : 2);
+          return;
+        }
+        bar.set(i); api.meta("Word " + (i + 1) + " of " + pool.length);
+        var w = pool[i];
+        var letters = marks(w.ar).split("");
+        var built = [];
+        body.appendChild(h("div", "ag-prompt ag-center", "Listen, then build the word"));
+        body.appendChild(h("div", "ag-hint ag-center", w.en));
+        var acts = h("div", "ag-actions");
+        var lb = listenButton(wordAudio(w), "Listen again");
+        if (lb) acts.appendChild(lb);
+        body.appendChild(acts);
+        playFile(wordAudio(w));
+        var shown = h("div", "ag-built", "");
+        body.appendChild(shown);
+        var tiles = h("div", "ag-tiles");
+        shuffle(letters.map(function (c) { return c; })).forEach(function (c) {
+          var b = h("button", "ag-tile", esc(c));
+          b.type = "button";
+          b.onclick = function () {
+            if (c === letters[built.length]) {
+              built.push(c); b.classList.add("used");
+              shown.textContent = built.join("");
+              if (built.length === letters.length) {
+                right++; cue("ok"); i++;
+                setFb(fb, true, "Yes: " + w.ar + " (" + w.en + ").");
+                setTimeout(step, 900);
+              }
+            } else { cue("no"); setFb(fb, false, "Not yet. Listen again and start with the first letter."); }
+          };
+          tiles.appendChild(b);
+        });
+        body.appendChild(tiles);
+      }
+      step();
+    }
+  });
+
   /* ================= FUN ================= */
   game({
     id: "hajji-game", group: "fun", title: "Hajji Game", icon: I.xo,
