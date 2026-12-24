@@ -885,30 +885,7 @@ function openPdfImport(){
     loadPdfJs(function(){
       var fr=new FileReader();
       fr.onload=function(){
-        pdfjsLib.getDocument({data:new Uint8Array(fr.result)}).promise.then(function(pdf){
-          var count=Math.min(pdf.numPages,40),base=state.cur+1,i=0;
-          var targetW=Math.min(1400,Math.max(900,Math.round(W*1.1)));
-          (function nextPage(){
-            if(i>=count){
-              state.cur=base;
-              updatePages();drawScene();
-              toast("اتفتح "+count+" صفحة — تقدر ترسم فوقها بأي أداة");
-              return;
-            }
-            pdf.getPage(i+1).then(function(page){
-              var vp=page.getViewport({scale:1});
-              var v2=page.getViewport({scale:targetW/vp.width});
-              var cv=document.createElement("canvas");
-              cv.width=Math.round(v2.width);cv.height=Math.round(v2.height);
-              page.render({canvasContext:cv.getContext("2d"),viewport:v2}).promise.then(function(){
-                var pg=newPage("plain");
-                pg.s.push(["img",cv.toDataURL("image/jpeg",0.85),0,0,cv.width,cv.height]);
-                state.pages.splice(base+i,0,pg);
-                i++;nextPage();
-              }).catch(function(){i++;nextPage();});
-            }).catch(function(){i++;nextPage();});
-          })();
-        }).catch(function(){toast("الملف مش مقروء كـPDF");});
+        pdfjsLib.getDocument({data:new Uint8Array(fr.result)}).promise.then(function(pdf){insertPdfPages(pdf);}).catch(function(){toast("Could not read that file as a PDF");});
       };
       fr.readAsArrayBuffer(f);
     });
