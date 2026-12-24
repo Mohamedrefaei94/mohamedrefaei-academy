@@ -85,7 +85,18 @@
     setTimeout(then, wait);
   }
 
-  /* a letter round walks the whole alphabet and remembers where it stopped on this device */
+  /* a letter round walks the whole alphabet, remembers where it stopped on this device,
+     and never repeats the same order twice in a row */
+  function varyOrder(list, key) {
+    var last = "";
+    try { last = localStorage.getItem(key) || ""; } catch (e) {}
+    var out = shuffle(list);
+    for (var tries = 0; tries < 6 && out.map(function (x) { return x.ar || x.en || x.n; }).join("|") === last; tries++) {
+      out = shuffle(list);
+    }
+    try { localStorage.setItem(key, out.map(function (x) { return x.ar || x.en || x.n; }).join("|")); } catch (e) {}
+    return out;
+  }
   function rotatedLetters(n) {
     var base = D.letters, cur = 0;
     try { cur = parseInt(localStorage.getItem("ag-letter-cursor") || "0", 10) || 0; } catch (e) {}
@@ -94,8 +105,9 @@
     for (var i = 0; i < base.length; i++) out.push(base[(cur + i) % base.length]);
     var take = out.slice(0, Math.min(n, base.length));
     try { localStorage.setItem("ag-letter-cursor", String((cur + take.length) % base.length)); } catch (e) {}
-    return take;
+    return varyOrder(take, "ag-letter-order");
   }
+
 
   /* ---------- stars (kept on the device only) ---------- */
   function starsGet() { try { return parseInt(localStorage.getItem("ag-stars") || "0", 10) || 0; } catch (e) { return 0; } }
