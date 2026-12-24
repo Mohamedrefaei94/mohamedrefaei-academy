@@ -1579,7 +1579,7 @@
          The first player opens a room and sends the link; the other opens it. The two browsers
          talk to each other directly (PeerJS only introduces them). If the link cannot be made,
          the game says so and two players can still share one screen. */
-      var conn = null, mySide = "X", online = false, roomCode = "", myName = "";
+      var conn = null, mySide = "X", online = false, roomCode = "", myName = "", sentHello = false;
       var NAME_KEY = "ea-xo-name";
       function savedName() { try { return (localStorage.getItem(NAME_KEY) || "").trim(); } catch (e) { return ""; } }
       function saveMyName(n) { myName = (n || "").trim(); try { if (myName) localStorage.setItem(NAME_KEY, myName); } catch (e) {} }
@@ -1777,7 +1777,10 @@
         if (msg.t === "hello") {
           var other = (msg.name || "").trim() || (mySide === "X" ? "Player 2" : "Player 1");
           names = mySide === "X" ? [myName || "Player 1", other] : [other, myName || "Player 2"];
-          saveNames(names); paint(); return;
+          saveNames(names);
+          /* the two hellos can cross: answer once so each side learns the other's name */
+          if (!sentHello) { sentHello = true; send({ t: "hello", name: myName }); }
+          paint(); return;
         }
         if (msg.t === "move" && typeof msg.i === "number") {
           if (board[msg.i]) return;
