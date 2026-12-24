@@ -4,6 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>السبورة التفاعلية | الإمام محمد رفاعي</title>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0b3d2e">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/ios-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ELREFAEI">
+<meta name="mobile-web-app-capable" content="yes">
+
 <meta name="description" content="سبورة تفاعلية للمعلّم: لوحة لا نهائية، أقلام وأشكال ونص، تحديد وتحريك العناصر، ليزر وكشاف وستارة، صفحات وخلفيات، وحفظ ورابط مشاركة للطالب.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -2802,5 +2810,19 @@ init();
 .sheet label.btnlike{display:inline-block;text-align:center;border:0;border-radius:8px;padding:10px 14px;background:#2f6fed;color:#fff;font-weight:bold;cursor:pointer;font-size:14px;min-height:44px;line-height:24px;box-sizing:border-box}
 .sheet label.btnlike.ghost{background:#e8eefb;color:#1e3a8a}
 </style>
+<script defer src="/assets/install-app.js"></script>
+<script>
+window.addEventListener("load",function(){
+  setTimeout(function(){
+    if(!window.EAInstall)return;
+    var bar=document.getElementById("boardBar");
+    if(!bar)return;
+    var b=window.EAInstall.button("border:1px solid #ffffff44;border-radius:8px;background:#d6ad58;color:#092b24;min-height:34px;padding:0 10px;display:inline-flex;align-items:center;gap:6px;cursor:pointer;font:bold 13px Arial");
+    b.innerHTML+='<span style="margin-inline-start:6px">Install</span>';
+    b.style.width="auto";
+    bar.appendChild(b);
+  },400);
+});
+</script>
 </body>
 </html>

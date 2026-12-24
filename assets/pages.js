@@ -15,6 +15,12 @@
     var cur=document.documentElement.lang==="ar"?"ar":"en";
     setLang(cur==="ar"?"en":"ar");
   };
+  if("serviceWorker" in navigator&&!window.__eaSW){
+    window.__eaSW=1;
+    window.addEventListener("load",function(){
+      navigator.serviceWorker.register("/sw.js",{updateViaCache:"none"}).catch(function(){});
+    });
+  }
   var saved="en";
   try{saved=localStorage.getItem(KEY)||"en";}catch(e){}
   setLang(saved);

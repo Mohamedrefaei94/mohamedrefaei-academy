@@ -1,5 +1,6 @@
 /* ELREFAEI ACADEMY service worker — offline shell for the site */
-const CACHE = "ea-v4";
+const CACHE = "ea-v5";
+const PAGES = ["/", "/index.html", "/read/", "/games/", "/questions/", "/board/"];
 const SHELL = ["/", "/index.html", "/assets/pages.css", "/assets/pages.js", "/manifest.json", "/icons/ios-180.png", "/assets/icon-192.png", "/assets/icon-512.png", "/assets/icon-512-maskable.png", "/assets/apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
@@ -17,9 +18,18 @@ self.addEventListener("fetch", (e) => {
   if (url.origin !== location.origin) return;
   if (url.pathname.startsWith("/api/")) return;
   // pages and data: always try the network first so updates show immediately
+  if (/\.(mp3|m4a|wav|ogg)$/i.test(url.pathname)) return; // audio stays on the network
   if (req.mode === "navigate") {
-    // pages change all the time: always take the network copy, never store it
-    e.respondWith(fetch(req).catch(() => caches.match("/index.html")));
+    // the five main pages: always the network copy, kept only as an offline fallback
+    e.respondWith(
+      fetch(req).then((res) => {
+        if (res && res.ok && PAGES.indexOf(url.pathname) !== -1) {
+          const copy = res.clone();
+          caches.open(CACHE).then((c) => c.put(url.pathname, copy)).catch(() => {});
+        }
+        return res;
+      }).catch(() => caches.match(url.pathname).then((hit) => hit || caches.match("/index.html")))
+    );
     return;
   }
   e.respondWith(
