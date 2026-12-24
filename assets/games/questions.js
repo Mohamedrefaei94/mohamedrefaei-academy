@@ -19085,14 +19085,36 @@ window.AG_QUESTIONS = {
   window.AG_LOAD_SECTION = function (sci, sec, done) {
     var key = sci + "/" + sec;
     if (cache[key]) { done && done(null, cache[key]); return; }
-    var url = window.AG_SECTION_FILE + sci + "/" + sec + ".json";
     if (typeof fetch !== "function") { done && done(new Error("no fetch"), null); return; }
-    fetch(url, { credentials: "same-origin" }).then(function (r) {
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return r.json();
-    }).then(function (data) {
-      cache[key] = data;
-      done && done(null, data);
-    }).catch(function (e) { done && done(e, null); });
+    var meta = (window.AG_ISLAMIC_INDEX && window.AG_ISLAMIC_INDEX.meta) || {};
+    var sciMeta = meta[sci] || {};
+    var section = (sciMeta.sections || []).filter(function (s) { return s.id === sec; })[0];
+    var urls = [];
+    if (section && section.levels) {
+      Object.keys(section.levels).forEach(function (lv) {
+        var files = (section.levels[lv] && section.levels[lv].files) || 1;
+        for (var i = 1; i <= files; i++) {
+          urls.push(window.AG_SECTION_FILE + sci + "/" + sec + "/" + lv + "-" + i + ".json");
+        }
+      });
+    }
+    if (!urls.length) urls = [window.AG_SECTION_FILE + sci + "/" + sec + ".json"];
+    var games = [], left = urls.length;
+    urls.forEach(function (url) {
+      fetch(url, { credentials: "same-origin" })
+        .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+        .then(function (d) {
+          var g = (d && d.games) || [];
+          for (var i = 0; i < g.length; i++) games.push(g[i]);
+        })
+        .catch(function () { /* one file missing must not sink the section */ })
+        .then(function () {
+          if (--left > 0) return;
+          if (!games.length) { done && done(new Error("empty section"), null); return; }
+          var out = { games: games };
+          cache[key] = out;
+          done && done(null, out);
+        });
+    });
   };
 })();
