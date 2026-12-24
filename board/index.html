@@ -311,7 +311,7 @@ var rulerOn=false, rulerY=200;
 function down(e){
   if(readOnly)return;
   if(e.button!==undefined && e.button!==0 && e.pointerType==="mouse")return;
-  stage.setPointerCapture && stage.setPointerCapture(e.pointerId);
+  try{stage.setPointerCapture(e.pointerId);}catch(err){}
   var p=snap(pt(e));
   if(tool==="laser"){drawing=true;laserPoint(p);return;}
   if(tool==="text"){askText(p);return;}
@@ -371,6 +371,7 @@ function up(e){
     redrawInk(); updateUndo();
   }
 }
+stage.addEventListener("contextmenu",function(e){e.preventDefault();});
 stage.addEventListener("pointerdown",down);
 stage.addEventListener("pointermove",move);
 stage.addEventListener("pointerup",up);
@@ -460,7 +461,7 @@ function toggleCurtain(){
 }
 (function(){
   var c=$("curtain"),h=$("curtainHandle"),drag=false;
-  h.addEventListener("pointerdown",function(e){drag=true;h.setPointerCapture(e.pointerId);e.stopPropagation();});
+  h.addEventListener("pointerdown",function(e){drag=true;try{h.setPointerCapture(e.pointerId);}catch(err){}e.stopPropagation();});
   h.addEventListener("pointermove",function(e){
     if(!drag)return;
     var r=stage.getBoundingClientRect();
