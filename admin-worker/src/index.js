@@ -488,17 +488,32 @@ function libraryIndexPage() {
   const body = `<div class="page" id="lib">
 <h1>${T("Knowledge Library", "المكتبة العلمية")}</h1>
 <p class="lead">${T("Browse by topic.", "اختار القسم اللي يهمك.")}</p>
+<div style="margin:18px 0 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+<input id="libq" type="search" autocomplete="off" placeholder="${T("Search the library…", "ابحث في المكتبة…")}" aria-label="${T("Search the library", "ابحث في المكتبة")}" style="flex:1;min-width:240px;padding:14px 16px;font-size:18px;border:1px solid #cfc7b0;border-radius:10px;background:#fff">
+<span id="libcount" class="meta"></span>
+</div>
 <div class="card-grid" id="libgrid" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr))"><p class="meta">${T("Loading…", "جارٍ التحميل…")}</p></div>
 </div>
 <script>
 var ICONS={"how-to-read-quran":"📖","arabic-quran":"📘","adab":"🌿","hadith":"📜","tafsir":"🔍","aqeedah":"🕌","tajweed":"🎧","stories":"📚","educational-stories":"🧸","righteous-stories":"✨","companions":"🤝","seerah":"🌙","sermons":"🎙️","fiqh":"⚖️","duas":"🤲","ramadan":"🌙","arabic-language":"🔤","grammar":"✍️","hifz":"🧠","history":"🏛️","new-muslim":"🌱","family":"🏡"};
 var CATS=[];
+function libQuery(){
+  var el=document.getElementById('libq');
+  return el?String(el.value||'').trim().toLowerCase():'';
+}
 function renderLib(){
   var box=document.getElementById('libgrid');
   if(!box)return;
   var isAr=document.documentElement.lang==='ar';
   if(!CATS.length){box.innerHTML='<p class="meta">'+window.__t('Nothing here yet.','مفيش أقسام لسه.')+'</p>';return;}
-  box.innerHTML=CATS.map(function(c){
+  var q=libQuery();
+  var list=q?CATS.filter(function(c){
+    return String(c.en||'').toLowerCase().indexOf(q)>=0||String(c.ar||'').indexOf(q)>=0||String(c.slug||'').toLowerCase().indexOf(q)>=0;
+  }):CATS;
+  var cnt=document.getElementById('libcount');
+  if(cnt)cnt.textContent=q?(list.length+' '+window.__t('result(s)','نتيجة')):'';
+  if(!list.length){box.innerHTML='<p class="meta">'+window.__t('Nothing matched your search.','مفيش نتائج مطابقة لبحثك.')+'</p>';return;}
+  box.innerHTML=list.map(function(c){
     var soon=!c.count;
     var name=isAr?c.ar:c.en;
     var sub=soon?window.__t('Coming soon','قريبًا'):(c.count+' '+(c.count===1?window.__t('item','عنصر'):window.__t('items','عناصر')));
@@ -508,6 +523,8 @@ function renderLib(){
   }).join('');
 }
 window.__afterLang=function(){renderLib();};
+var qEl=document.getElementById('libq');
+if(qEl){qEl.addEventListener('input',renderLib);qEl.addEventListener('search',renderLib);}
 fetch('/api/library').then(function(r){return r.json()}).then(function(d){CATS=(d&&d.categories)||[];renderLib();})
 .catch(function(){document.getElementById('libgrid').innerHTML='<div class="empty">'+window.__t('Could not load.','تعذر التحميل.')+'</div>';});
 </script>`;
@@ -523,7 +540,7 @@ function renderCat(){
   var box=document.getElementById('lib');
   var isAr=document.documentElement.lang==='ar';
   if(!CAT){box.innerHTML='<div class="empty">'+window.__t('Nothing here yet.','مفيش محتوى هنا لسه.')+'</div>';return;}
-  document.title=(isAr?CAT.ar:CAT.en)+' | Mohamed Refaei';
+  document.title=(isAr?CAT.ar:CAT.en)+' | ELREFAEI ACADEMY';
   var items=ITEMS||[], pdfs=PDFS||[];
   if(!items.length && !pdfs.length){
     box.innerHTML='<h1>'+(isAr?CAT.ar:CAT.en)+'</h1><p class="lead">'+window.__t('Coming soon','قريبًا')+'</p>'
