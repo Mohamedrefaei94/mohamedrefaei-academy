@@ -2453,11 +2453,12 @@ document.addEventListener("click",function(e){
   var b=e.target.closest(".tb,button,.sw");
   if(!b||b.id==="tpClose")return;
   var src=$("tools");
-  var tool=b.getAttribute("data-tool"),col=b.getAttribute("data-color"),bid=b.id,orig=null;
+  var tool=b.getAttribute("data-tool"),col=b.getAttribute("data-color"),bg=b.getAttribute("data-bg"),bid=b.id,orig=null;
   if(tool)orig=src.querySelector('[data-tool="'+tool+'"]');
   else if(col)orig=src.querySelector('[data-color="'+col+'"]');
+  else if(bg)orig=src.querySelector('[data-bg="'+bg+'"]');
   else if(bid)orig=document.getElementById(bid);
-  if(orig){orig.click();if(tool||col)closeSheet();}
+  if(orig){orig.click();if(tool||col||bg)closeSheet();}
 },true);
 $("moreBtn").onclick=openToolPanel;
 if(window.innerWidth<=560||(window.matchMedia&&window.matchMedia("(pointer:coarse)").matches&&window.innerWidth<=700))document.body.classList.add("compact");
