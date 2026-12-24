@@ -284,7 +284,7 @@
     var left = h("div");
     if (!opts.hideTitle) {
       left.appendChild(h("div", "ag-title", esc(opts.title || "Academy Games")));
-      left.appendChild(h("div", "ag-sub", esc(opts.sub || "")));
+      left.appendChild(h("div", "ag-sub", esc(opts.sub || "Pick a game and play. Every Arabic word comes with its English meaning.")));
     }
     head.appendChild(left);
     var score = h("div", "ag-score");
@@ -296,8 +296,8 @@
     var controls = h("div", "ag-controls");
     var search = h("input", "ag-search");
     search.type = "search";
-    search.placeholder = "Search";
-    search.setAttribute("aria-label", "Search");
+    search.placeholder = "Search the games";
+    search.setAttribute("aria-label", "Search the games");
     var levels = h("div", "ag-levels-row");
     var curLevel = "all";
     var curQ = "";
@@ -331,11 +331,6 @@
       if (curQ && (g.title + " " + (g.sub || "") + " " + (g.kind || "")).toLowerCase().indexOf(curQ) < 0) return false;
       return true;
     }
-    function openQuestions(sci) {
-      if (typeof opts.onQuestions === "function") { opts.onQuestions(root, opts, sci || ""); return; }
-      if (opts.questionsInline) { mountQuestions(root, { science: sci || "" }); return; }
-      window.location.href = "/questions" + (sci ? "#" + sci : "");
-    }
     function draw(grpId) {
       current = grpId;
       var grid = grids[grpId];
@@ -343,13 +338,6 @@
       clear(grid);
       var list = lists[grpId].filter(match);
       list.forEach(function (g) {
-        if (g.section) {
-          var sci = g.science || "";
-          var el = card(g.title, g.sub, I.quiz, function () { if (!g.off) openQuestions(sci); }, g.science ? "" : "Section");
-          if (g.off) { el.disabled = true; el.classList.add("off"); }
-          grid.appendChild(el);
-          return;
-        }
         grid.appendChild(card(g.title, g.sub, g.icon, function () { play(g.id, root, opts); }, curLevel === "all" && g.level ? g.level.charAt(0).toUpperCase() + g.level.slice(1) : ""));
       });
       if (!list.length) grid.appendChild(h("div", "ag-empty", "No game matches. Try another word or level."));
@@ -362,44 +350,27 @@
       draw(GROUPS[i].id);
     }
 
-    var SECTION_CARD = {
-      id: "__questions", group: "islamic", section: true, icon: I.quiz, level: null,
-      title: "Islamic Questions",
-      sub: "",
-      kind: "Islamic Questions"
-    };
-    /* one card per science, so the tab counts exactly what it shows and every science keeps its own games */
-    function scienceCards() {
-      var S = window.AG_ISLAMIC_INDEX || window.AG_SCIENCES;
-      if (!S || !S.order || !S.order.length) return [SECTION_CARD];
-      return S.order.map(function (id) {
-        var m = (S.meta && S.meta[id]) || {};
-        var secs = (m.sections || []).length;
-        var ready = m.available !== false && m.items > 0;
-        return {
-          id: "__sci_" + id, group: "islamic", section: true, science: id, icon: I.quiz, level: null,
-          title: m.title || id,
-          sub: ready
-            ? (m.items || 0) + (m.items === 1 ? " question" : " questions") + ", " + (m.games || 0) + (m.games === 1 ? " game" : " games") + ". Every answer with its source."
-            : "Coming soon.",
-          kind: "Islamic Questions", off: !ready
-        };
-      });
-    }
     GROUPS.forEach(function (grp, gi) {
       var list = GAMES.filter(function (g) { return g.group === grp.id; });
-      if (grp.id === "islamic") list = scienceCards().concat(list);
       var tab = h("button", "ag-tab", esc(grp.title));
       tab.type = "button";
       tab.setAttribute("role", "tab");
-      tab.setAttribute("data-grp", grp.id);
-      tab.appendChild(h("span", "ag-n", String(list.length)));
+      tab.appendChild(h("span", "ag-n", String(list.length + (grp.id === "islamic" ? 1 : 0))));
       tab.onclick = function () { select(gi); };
       tabs.appendChild(tab);
 
       var panel = h("div", "ag-group");
       var grid = h("div", "ag-grid");
       panel.appendChild(grid);
+      if (grp.id === "islamic") {
+        var ig = h("div", "ag-grid");
+        ig.appendChild(card("Islamic Questions", "Beginner, Intermediate and Advanced. 10 questions a round, every answer with its source.", I.quiz, function () {
+          if (typeof opts.onQuestions === "function") opts.onQuestions(root, opts);
+          else if (opts.questionsInline) mountQuestions(root, opts);
+          else window.location.href = "/questions";
+        }, "Section"));
+        panel.appendChild(ig);
+      }
       panels[grp.id] = panel;
       grids[grp.id] = grid;
       lists[grp.id] = list;
@@ -411,59 +382,11 @@
     select(0);
   }
 
-  /* an ayah is framed the way a mushaf frames it: ornaments on both sides, then its surah and number */
-  function ayahFrame(text, src) {
-    var box = h("div", "ag-ayah ag-ayah-mushaf");
-    box.appendChild(h("span", "ag-orn", "\uFD3F"));
-    box.appendChild(h("span", "ag-ayah-text", text));
-    box.appendChild(h("span", "ag-orn", "\uFD3E"));
-    var cap = h("div", "ag-ayah-cap");
-    var m = /(\d+)\s*:\s*(\d+)/.exec(String(src || ""));
-    if (m) {
-      var names = window.AG_SURAH || [];
-      var nm = names[parseInt(m[1], 10) - 1] || "";
-      cap.textContent = (nm ? nm + " \u00b7 " : "") + m[1] + ":" + m[2];
-    } else if (src) {
-      cap.textContent = src;
-    }
-    var wrap = h("div", "ag-ayah-wrap");
-    wrap.appendChild(box);
-    if (cap.textContent) wrap.appendChild(cap);
-    return wrap;
-  }
-
   /* ================= LETTER GAMES: the 28 letters, short and long vowels ================= */
   /* Every letter game walks the whole alphabet once: 28 rounds, one letter each.
      A round asks the letter with a short vowel (fatha, kasra, damma) or a long one
      (alif, ya or waw madd). The level decides how many of the six are mixed in. */
   var LETTER28 = (D.letters || []).slice(0, 28);
-  /* the Sheikh sent two recordings for every letter: the short one
-     /assets/audio/letters/letter-NN.mp3 and the long one with madd
-     /assets/audio/letters-long/letter-NN.mp3, same number in both banks. */
-  function letterAudioLong(l) {
-    var i = D.letters.indexOf(l) + 1;
-    if (i < 1 || i > 28) return null;
-    return "/assets/audio/letters-long/letter-" + (i < 10 ? "0" : "") + i + ".mp3";
-  }
-  function levelIs() {
-    var lv = (PACK && PACK.level) || "";
-    if (lv) return lv;
-    var r = (PACK && PACK.rounds) || 10;
-    return r <= 6 ? "beginner" : (r <= 8 ? "intermediate" : "advanced");
-  }
-  function formText(l, long) {
-    if (!long) return l.ar + "\u064E";
-    if (l.ar === "\u0627") return "\u0622";
-    return l.ar + "\u064E\u0627";
-  }
-  function formOffset() {
-    var n = 0;
-    try { n = parseInt(localStorage.getItem("ag-form-cursor") || "0", 10) || 0; } catch (e) {}
-    return n;
-  }
-  function bumpForm() {
-    try { localStorage.setItem("ag-form-cursor", String((formOffset() + 1) % 2)); } catch (e) {}
-  }
   var VOWELS = [
     { id: "fatha", mark: "\u064E", say: "a", label: "short a" },
     { id: "kasra", mark: "\u0650", say: "i", label: "short i" },
@@ -493,20 +416,8 @@
   }
   var MADD_SELF = { "\u0627": "madd-alif", "\u0648": "madd-waw", "\u064A": "madd-ya" };
   var NON_JOIN = { "\u0627": 1, "\u062F": 1, "\u0630": 1, "\u0631": 1, "\u0632": 1, "\u0648": 1 };
-  /* The Sheikh recorded the 29 letters again, short and without madd, so the
-     sound a child hears is the letter on its own. Until he sends the separate
-     madd recordings, no round adds a long vowel: the letter is shown alone and
-     the recording is played as it is, once, with nothing added between the
-     letter and its vowel. Set MARK_ON to true (and put the vowel sets in
-     /assets/audio/syllables/) to ask the short and long forms again. */
-  var MARK_ON = false;
-  function roundFor(i, withLength) {
+  function roundFor(i) {
     var letter = LETTER28[i % LETTER28.length];
-    var long = !!withLength && levelIs() === "advanced" && ((i + formOffset()) % 2 === 1);
-    var clip = long ? (letterAudioLong(letter) || letterAudio(letter)) : letterAudio(letter);
-    if (!MARK_ON) {
-      return { letter: letter, vowel: null, syllable: letter.ar, reading: letter.sound, long: long, audio: clip, nameAudio: clip };
-    }
     var mix = vowelMix().filter(function (v) { return MADD_SELF[letter.ar] !== v.id; });
     if (!mix.length) mix = VOWELS.slice(0, 3);
     var vowel = mix[(i + vowelOffset()) % mix.length];
@@ -516,7 +427,7 @@
       syllable: letter.ar + vowel.mark + (vowel.add || ""),
       reading: letter.sound + vowel.say,
       audio: "/assets/audio/syllables/l" + pad2(i % LETTER28.length + 1) + "-" + vowel.id + ".mp3",
-      nameAudio: clip
+      nameAudio: letterAudio(letter)
     };
   }
   /* the Sheikh's short-vowel and madd recordings, once they are in the repo:
@@ -560,25 +471,6 @@
     b.onclick = function () { sayRound(r); };
     return b;
   }
-  function pickForm(r, onPick) {
-    if (levelIs() !== "advanced") {
-      return letterGrid("", function (btn, l) { onPick(btn, l.ar === r.letter.ar); });
-    }
-    var idx = LETTER28.indexOf(r.letter);
-    var other = LETTER28[(idx + 7) % LETTER28.length];
-    var items = [
-      { l: r.letter, long: false }, { l: r.letter, long: true },
-      { l: other, long: false }, { l: other, long: true }
-    ];
-    var wrap = h("div", "ag-opts ag-forms");
-    ordered(items, "forms").forEach(function (it) {
-      var b = h("button", "ag-opt ag-form", esc(formText(it.l, it.long)));
-      b.type = "button";
-      b.onclick = function () { onPick(b, it.l.ar === r.letter.ar && it.long === r.long); };
-      wrap.appendChild(b);
-    });
-    return wrap;
-  }
   function letterGrid(marked, onPick) {
     var grid = h("div", "ag-letters ag-grid28");
     LETTER28.forEach(function (l) {
@@ -605,33 +497,21 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= TOTAL) { api.win(right + " / " + pool.length + ": " + right + " of " + TOTAL, "You read every letter with its vowel.", right === TOTAL ? 3 : 2); return; }
+        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You read every letter with its vowel.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
         var r = roundFor(i);
-        body.appendChild(arBlock(r.syllable, r.vowel ? r.vowel.label : "", "huge"));
+        body.appendChild(arBlock(r.syllable, r.vowel.label, "big"));
         body.appendChild(h("div", "ag-hint ag-center", "How do you read this?"));
         var opts = h("div", "ag-opts");
-        var all;
-        if (r.vowel) {
-          var wrongs = VOWELS.filter(function (v) { return v.id !== r.vowel.id; }).slice(0, 3).map(function (v) {
-            return { t: r.letter.sound + v.say, sub: v.label, ok: false };
-          });
-          all = ordered([{ t: r.reading, sub: r.vowel.label, ok: true }].concat(wrongs), "opts");
-        } else {
-          /* two letters can share a sound in English (Ta and Ta heavy, Sin and Sad),
-             so a wrong option is never another letter with the same reading */
-          var seen = {};
-          seen[r.letter.sound] = 1;
-          var others = ordered(LETTER28.filter(function (x) { return x.ar !== r.letter.ar && !seen[x.sound]; }), "distr")
-            .filter(function (x) { if (seen[x.sound]) return false; seen[x.sound] = 1; return true; })
-            .slice(0, 3).map(function (x) { return { t: x.sound, sub: x.name, ok: false }; });
-          all = ordered([{ t: r.letter.sound, sub: r.letter.name, ok: true }].concat(others), "opts");
-        }
+        var wrongs = VOWELS.filter(function (v) { return v.id !== r.vowel.id; }).slice(0, 3).map(function (v) {
+          return { t: r.letter.sound + v.say, sub: v.label, ok: false };
+        });
+        var all = ordered([{ t: r.reading, sub: r.vowel.label, ok: true }].concat(wrongs), "opts");
         all.forEach(function (o) {
           opts.appendChild(optionBtn(o.t, o.sub, function (btn) {
             if (o.ok) {
               btn.classList.add("correct"); right++; praiseRound(r); i++;
-              setFb(fb, true, "Correct: " + r.letter.name + " makes the sound \"" + r.reading + "\".");
+              setFb(fb, true, "Correct: " + r.syllable + " is read \"" + r.reading + "\".");
               setTimeout(step, 700);
             } else {
               btn.classList.add("wrong"); cue("no");
@@ -659,7 +539,7 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= TOTAL) { api.win(right + " / " + pool.length + ": " + right + " of " + TOTAL, "You know the order of the letters.", right === TOTAL ? 3 : 2); return; }
+        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You know the order of the letters.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
         var answer = LETTER28[i];
         body.appendChild(h("div", "ag-prompt ag-center", "Which letter is missing?"));
@@ -707,11 +587,11 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= TOTAL) { api.win(right + " / " + pool.length + ": " + right + " of " + TOTAL, "You can find any letter in the alphabet.", right === TOTAL ? 3 : 2); return; }
+        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You can find any letter in the alphabet.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
         var r = roundFor(i);
         body.appendChild(h("div", "ag-prompt ag-center", "Find this letter"));
-        body.appendChild(arBlock(r.syllable, "", "huge"));
+        body.appendChild(arBlock(r.syllable, "", "big"));
         var grid = letterGrid("", function (btn, l) {
           if (l.ar === r.letter.ar) {
             btn.classList.add("correct"); right++; praiseRound(r); i++;
@@ -742,7 +622,7 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= TOTAL) { api.win(right + " / " + pool.length + ": " + right + " of " + TOTAL, "You know how a letter changes its shape.", right === TOTAL ? 3 : 2); return; }
+        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You know how a letter changes its shape.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
         var r = roundFor(i);
         body.appendChild(h("div", "ag-prompt ag-center", "Which letter is this?"));
@@ -766,7 +646,7 @@
             setTimeout(step, 650);
           } else {
             btn.classList.add("wrong"); cue("no");
-            setFb(fb, false, "Try again");
+            setFb(fb, false, "Try again. Compare the dots and the shape.");
           }
         });
         body.appendChild(grid);
@@ -778,10 +658,10 @@
   /* 5. hear the letter with its vowel, tap it in the alphabet */
   game({
     id: "listen-pick", group: "letters", title: "Hear and Pick", icon: I.letters,
-    sub: "Listen to the letter, then tap it: short or long on the advanced level.",
+    sub: "Listen to the letter with its vowel, then tap it in the alphabet.",
     start: function (stage, api) {
       var TOTAL = LETTER28.length, i = 0, right = 0;
-      bumpVowel(); bumpForm();
+      bumpVowel();
       var bar = progressBar(TOTAL);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -790,25 +670,25 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= TOTAL) { api.win(right + " / " + pool.length + ": " + right + " of " + TOTAL, "You know every letter by ear.", right === TOTAL ? 3 : 2); return; }
+        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You know every letter by ear.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
-        var r = roundFor(i, true);
-        var advanced = levelIs() === "advanced";
-        body.appendChild(h("div", "ag-prompt ag-center", advanced ? "Which one do you hear: short or long?" : "Which letter do you hear?"));
+        var r = roundFor(i);
+        body.appendChild(h("div", "ag-prompt ag-center", "Which letter do you hear?"));
         var acts = h("div", "ag-actions");
         acts.appendChild(listenRoundBtn(r));
         body.appendChild(acts);
         sayRound(r);
-        body.appendChild(pickForm(r, function (btn, ok) {
-          if (ok) {
+        var grid = letterGrid(r.vowel.mark + (r.vowel.add || ""), function (btn, l) {
+          if (l.ar === r.letter.ar) {
             btn.classList.add("correct"); right++; praiseRound(r); i++;
-            setFb(fb, true, "Correct: " + formText(r.letter, r.long) + " — " + r.letter.name + ", " + (r.long ? "long" : "short") + ".");
-            setTimeout(step, 750);
+            setFb(fb, true, "Correct: " + r.syllable + " — " + r.reading + ".");
+            setTimeout(step, 700);
           } else {
             btn.classList.add("wrong"); cue("no");
-            setFb(fb, false, advanced ? "Try again" : "Try again. Listen for the first sound.");
+            setFb(fb, false, "Try again. Listen for the first sound.");
           }
-        }));
+        });
+        body.appendChild(grid);
       }
       step();
     }
@@ -828,7 +708,7 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= TOTAL) { api.win(right + " / " + pool.length + ": " + right + " of " + TOTAL, "You can hear a letter and find it.", right === TOTAL ? 3 : 2); return; }
+        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You can hear a letter and find it.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
         var r = roundFor(i);
         body.appendChild(h("div", "ag-prompt ag-center", "Listen, then tap the letter you heard"));
@@ -867,7 +747,7 @@
       function step() {
         clear(body); fb.className = "ag-fb";
         if (i >= rounds) {
-          api.win(right + " / " + pool.length + ": " + right + " of " + rounds, "You built the words letter by letter.", right === rounds ? 3 : 2);
+          api.win("Well done: " + right + " of " + rounds, "You built the words letter by letter.", right === rounds ? 3 : 2);
           return;
         }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
@@ -920,7 +800,7 @@
       function step() {
         clear(body); fb.className = "ag-fb";
         if (i >= rounds) {
-          api.win(right + " / " + pool.length + ": " + right + " of " + rounds, "You know these words.", right === rounds ? 3 : 2);
+          api.win("Well done: " + right + " of " + rounds, "You know these words.", right === rounds ? 3 : 2);
           return;
         }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
@@ -1007,7 +887,7 @@
       function step() {
         clear(body); fb.className = "ag-fb";
         if (i >= rounds) {
-          api.win(right + " / " + pool.length + ": " + right + " of " + rounds, "You found the hidden letters.", right === rounds ? 3 : 2);
+          api.win("Well done: " + right + " of " + rounds, "You found the hidden letters.", right === rounds ? 3 : 2);
           return;
         }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
@@ -1130,14 +1010,14 @@
       function step() {
         clear(body); fb.className = "ag-fb";
         if (i >= pool.length) {
-          api.win(right + " / " + pool.length, "", right === pool.length ? 3 : 2);
+          api.win("Well done: " + right + " of " + pool.length, "You know these ayahs.", right === pool.length ? 3 : 2);
           return;
         }
         bar.set(i); api.meta("Ayah " + (i + 1) + " of " + pool.length);
         var it = pool[i];
         body.appendChild(h("div", "ag-prompt ag-center", "Complete the ayah"));
         var wrap = h("div", "ag-ayah-wrap");
-        wrap.appendChild(h("div", "ag-ayah ag-ayah-mushaf", esc(it.show)));
+        wrap.appendChild(h("div", "ag-ayah", esc(it.show)));
         wrap.appendChild(h("div", "ag-src", it.src));
         body.appendChild(wrap);
         var opts = h("div", "ag-opts");
@@ -1176,14 +1056,14 @@
       function step() {
         clear(body); fb.className = "ag-fb";
         if (i >= pool.length) {
-          api.win(right + " / " + pool.length, "", right === pool.length ? 3 : 2);
+          api.win("Well done: " + right + " of " + pool.length, "You can place these ayahs.", right === pool.length ? 3 : 2);
           return;
         }
         bar.set(i); api.meta("Ayah " + (i + 1) + " of " + pool.length);
         var it = pool[i];
         body.appendChild(h("div", "ag-prompt ag-center", "Which surah is this ayah from?"));
         var wrap = h("div", "ag-ayah-wrap");
-        wrap.appendChild(h("div", "ag-ayah ag-ayah-mushaf", esc(it.ar)));
+        wrap.appendChild(h("div", "ag-ayah", esc(it.ar)));
         wrap.appendChild(h("div", "ag-en ag-center", esc(it.en)));
         body.appendChild(wrap);
         var opts = h("div", "ag-opts");
@@ -1320,7 +1200,7 @@
         function step() {
           clear(body); fb.className = "ag-fb";
           if (i >= pool.length) {
-            api.win(right + " / " + pool.length, def.done || "", right === pool.length ? 3 : 2);
+            api.win("Well done: " + right + " of " + pool.length, def.done || "You can hear it and read it.", right === pool.length ? 3 : 2);
             return;
           }
           bar.set(i); api.meta("Word " + (i + 1) + " of " + pool.length);
@@ -1475,7 +1355,7 @@
       function step() {
         clear(body); fb.className = "ag-fb";
         if (i >= pool.length) {
-          api.win(right + " / " + pool.length, "You can write what you hear.", right === pool.length ? 3 : 2);
+          api.win("Well done: " + right + " of " + pool.length, "You can write what you hear.", right === pool.length ? 3 : 2);
           return;
         }
         bar.set(i); api.meta("Word " + (i + 1) + " of " + pool.length);
@@ -1505,7 +1385,7 @@
                 setFb(fb, true, "Yes: " + w.ar + " (" + w.en + ").");
                 setTimeout(step, 900);
               }
-            } else { cue("no"); setFb(fb, false, "Try again"); }
+            } else { cue("no"); setFb(fb, false, "Not yet. Listen again and start with the first letter."); }
           };
           tiles.appendChild(b);
         });
@@ -1566,245 +1446,16 @@
         };
         var cpu = h("button", "ag-btn ghost", "Play against the computer");
         cpu.onclick = function () { mode = "cpu"; names = [(inX.value || "").trim() || "You", "Computer"]; newRound(); };
-        var online = h("button", "ag-btn ghost", "Play with a link (two phones)");
-        online.onclick = function () { names[0] = (inX.value || "").trim() || "Player 1"; saveNames(names); onlineScreen(); };
-        acts.appendChild(go); acts.appendChild(cpu); acts.appendChild(online);
+        acts.appendChild(go); acts.appendChild(cpu);
         stage.appendChild(acts);
         try { inX.focus(); } catch (e) {}
       }
 
       function who(side) { return side === "X" ? names[0] : names[1]; }
 
-      /* ---------- two phones, one board: a free WebRTC link, no account and no payment ----------
-         The first player opens a room and sends the link; the other opens it. The two browsers
-         talk to each other directly (PeerJS only introduces them). If the link cannot be made,
-         the game says so and two players can still share one screen. */
-      var conn = null, mySide = "X", online = false, roomCode = "", myName = "", sentHello = false;
-      var NAME_KEY = "ea-xo-name";
-      function savedName() { try { return (localStorage.getItem(NAME_KEY) || "").trim(); } catch (e) { return ""; } }
-      function saveMyName(n) { myName = (n || "").trim(); try { if (myName) localStorage.setItem(NAME_KEY, myName); } catch (e) {} }
-      function nameField(value) {
-        var wrap = h("div", "ag-ayah-wrap");
-        wrap.appendChild(h("div", "ag-en", "Your name"));
-        var inp = h("input", "");
-        inp.type = "text";
-        inp.maxLength = 18;
-        inp.value = value || "";
-        inp.setAttribute("aria-label", "Your name");
-        inp.style.cssText = "width:100%;padding:12px 14px;border:2px solid #e6dfc9;border-radius:10px;font-size:18px;margin:6px 0 10px;background:#fff;color:#092b24;text-align:center";
-        wrap.appendChild(inp);
-        return { box: wrap, input: inp };
-      }
-
-      function loadPeer(cb) {
-        if (window.Peer) { cb(null); return; }
-        var sc = document.createElement("script");
-        sc.src = "/assets/games/peerjs.min.js";
-        sc.onload = function () { cb(window.Peer ? null : new Error("no Peer")); };
-        sc.onerror = function () { cb(new Error("could not load")); };
-        document.head.appendChild(sc);
-      }
-      function newCode() {
-        var A = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", out = "";
-        for (var i = 0; i < 5; i++) out += A.charAt(Math.floor(Math.random() * A.length));
-        return out;
-      }
-      function linkFor(code) {
-        var base = location.origin + location.pathname;
-        return base + "#hajji/" + code;
-      }
-      function send(obj) {
-        try {
-          if (conn && conn.open) conn.send(obj);
-        } catch (e) {}
-      }
-      function waitBox(title, text, code) {
-        clear(stage);
-        api.meta("Online");
-        stage.appendChild(h("div", "ag-prompt ag-center", title));
-        stage.appendChild(h("div", "ag-hint ag-center", text));
-        if (code) {
-          var box = h("div", "ag-ayah-wrap");
-          var link = linkFor(code);
-          var l = h("div", "ag-en", esc(link));
-          l.style.cssText = "word-break:break-all;font-size:14px;text-align:center";
-          box.appendChild(h("div", "ag-ayah", esc(code)));
-          box.appendChild(l);
-          stage.appendChild(box);
-          var acts = h("div", "ag-actions");
-          var copy = h("button", "ag-btn", "Copy the link");
-          copy.onclick = function () {
-            var done = function () { copy.textContent = "Copied"; };
-            try {
-              if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(link).then(done, done); }
-              else { var t = document.createElement("textarea"); t.value = link; document.body.appendChild(t); t.select(); document.execCommand("copy"); document.body.removeChild(t); done(); }
-            } catch (e) { done(); }
-          };
-          acts.appendChild(copy);
-          stage.appendChild(acts);
-        }
-        var back = h("div", "ag-actions");
-        var b = h("button", "ag-btn ghost", "\u2190 Back");
-        b.onclick = function () { if (conn) { try { conn.close(); } catch (e) {} conn = null; } setup(); };
-        back.appendChild(b);
-        stage.appendChild(back);
-      }
-
-      function onlineScreen() {
-        clear(stage);
-        api.meta("Online");
-        stage.appendChild(h("div", "ag-prompt ag-center", "Play with a link"));
-        stage.appendChild(h("div", "ag-hint ag-center", "Send the link, or type the code you were sent."));
-        var nf = nameField(savedName());
-        stage.appendChild(nf.box);
-        var acts = h("div", "ag-actions");
-        var create = h("button", "ag-btn", "Open a game");
-        create.onclick = function () {
-          var n = (nf.input.value || "").trim();
-          if (!n) { setFb(fb, false, "Type your name."); try { nf.input.focus(); } catch (e) {} return; }
-          saveMyName(n); hostGame();
-        };
-        acts.appendChild(create);
-        stage.appendChild(acts);
-
-        var box = h("div", "ag-ayah-wrap");
-        box.appendChild(h("div", "ag-en", "Or join with a code"));
-        var inp = h("input", "");
-        inp.type = "text";
-        inp.maxLength = 5;
-        inp.placeholder = "ABC12";
-        inp.setAttribute("aria-label", "Game code");
-        inp.style.cssText = "width:100%;padding:12px 14px;border:2px solid #e6dfc9;border-radius:10px;font-size:22px;letter-spacing:4px;text-align:center;text-transform:uppercase;margin:6px 0 12px;background:#fff;color:#092b24;font-family:Arial";
-        box.appendChild(inp);
-        var jn = nameField(savedName());
-        box.appendChild(jn.box);
-        var join = h("button", "ag-btn", "Join the game");
-        join.onclick = function () {
-          var code = (inp.value || "").trim().toUpperCase();
-          var n = (jn.input.value || "").trim();
-          if (!n) { setFb(fb, false, "Type your name."); try { jn.input.focus(); } catch (e) {} return; }
-          if (code.length < 4) { setFb(fb, false, "Type the five letters of the code."); return; }
-          saveMyName(n); joinGame(code);
-        };
-        box.appendChild(join);
-        stage.appendChild(box);
-        var back = h("div", "ag-actions");
-        var b = h("button", "ag-btn ghost", "\u2190 Back");
-        b.onclick = setup;
-        back.appendChild(b);
-        stage.appendChild(back);
-        var m = (location.hash || "").match(/hajji\/([A-Za-z0-9]{4,6})/);
-        if (m) { inp.value = m[1].toUpperCase(); }
-      }
-
-      function hostGame() {
-        /* the name typed on the online screen wins; names[0] is only a fallback */
-        if (!myName) myName = (names[0] || "").trim() || "Player 1";
-        var code = newCode();
-        roomCode = code;
-        waitBox("Waiting for the other player", "Send this link. The game starts as soon as they open it.", code);
-        loadPeer(function (err) {
-          if (err) { waitBox("The link is not available", "Could not load the connection. Two players can still share one screen.", ""); return; }
-          var peer = new Peer("hajji-" + code, { debug: 0 });
-          peer.on("open", function () {});
-          peer.on("error", function () {
-            waitBox("The link is not available", "Could not open the game right now. Two players can still share one screen.", code);
-          });
-          peer.on("connection", function (c) {
-            conn = c;
-            c.on("open", function () {
-              mySide = "X";
-              names = [myName || "Player 1", "Player 2"]; /* replaced by the guest's name on hello */
-              /* the first message can be lost while the other side is still wiring up,
-                 so the name is sent a few times and each side keeps the last one */
-              [0, 400, 1200, 2500].forEach(function (ms) {
-                setTimeout(function () { send({ t: "hello", name: myName }); }, ms);
-              });
-              startOnline();
-            });
-            c.on("data", applyRemote);
-            c.on("close", function () { if (online) setFb(fb, false, "The other player left the game."); });
-          });
-        });
-      }
-
-      function joinGame(code) {
-        if (!myName) saveMyName(savedName() || "Player 2");
-        roomCode = code;
-        waitBox("Joining " + code, "One moment, connecting\u2026", "");
-        loadPeer(function (err) {
-          if (err) { waitBox("The link is not available", "Could not load the connection. Two players can still share one screen.", ""); return; }
-          var peer = new Peer({ debug: 0 });
-          peer.on("open", function () {
-            conn = peer.connect("hajji-" + code, { reliable: true });
-            conn.on("open", function () {
-              mySide = "O";
-              names = ["Player 1", myName || "Player 2"];
-              send({ t: "hello", name: myName });
-              startOnline();
-            });
-            conn.on("data", applyRemote);
-            conn.on("close", function () { if (online) setFb(fb, false, "The other player left the game."); });
-          });
-          peer.on("error", function () {
-            waitBox("Could not join", "Check the code, or ask for a new link.", "");
-          });
-          setTimeout(function () {
-            if (!online) waitBox("Could not join", "No answer from that code. Ask your friend to open the game again.", "");
-          }, 12000);
-        });
-      }
-
-      /* a link opens straight on one question: what is your name */
-      function joinScreen(code) {
-        clear(stage);
-        api.meta("Online");
-        stage.appendChild(h("div", "ag-prompt ag-center", "Join the game"));
-        var nf = nameField(savedName());
-        stage.appendChild(nf.box);
-        var acts = h("div", "ag-actions");
-        var go = h("button", "ag-btn", "Join");
-        go.onclick = function () {
-          var n = (nf.input.value || "").trim();
-          if (!n) { setFb(fb, false, "Type your name."); try { nf.input.focus(); } catch (e) {} return; }
-          saveMyName(n); joinGame(code);
-        };
-        acts.appendChild(go);
-        stage.appendChild(acts);
-        try { nf.input.focus(); } catch (e) {}
-      }
-
-      function startOnline() {
-        online = true; mode = "online"; starter = "X";
-        newRound();
-      }
-
-      function applyRemote(msg) {
-        if (!msg || !msg.t) return;
-        if (msg.t === "hello") {
-          var other = (msg.name || "").trim() || (mySide === "X" ? "Player 2" : "Player 1");
-          names = mySide === "X" ? [myName || "Player 1", other] : [other, myName || "Player 2"];
-          saveNames(names);
-          /* the first hello can arrive before the other side is listening: answer it once,
-             so both boards always end up with both names */
-          if (!msg.re) send({ t: "hello", name: myName, re: true });
-          paint(); return;
-        }
-        if (msg.t === "move" && typeof msg.i === "number") {
-          if (board[msg.i]) return;
-          board[msg.i] = msg.side === "X" ? "X" : "O";
-          turn = board[msg.i] === "X" ? "O" : "X";
-          paint();
-          finish();
-          return;
-        }
-        if (msg.t === "reset") { starter = msg.starter || "X"; newRound(true); }
-      }
-
-      function newRound(remote) {
+      function newRound() {
         board = ["", "", "", "", "", "", "", "", ""];
         turn = starter; over = false;
-        if (mode === "online" && !remote) send({ t: "reset", starter: starter });
         clear(stage);
         var bar = h("div", "ag-bar");
         bar.style.marginBottom = "6px";
@@ -1858,11 +1509,7 @@
         var w = winner(board);
         if (w) w.line.forEach(function (i) { grid.children[i].classList.add("win"); });
         if (over) turnEl.textContent = "";
-        else if (mode === "online") {
-          turnEl.innerHTML = turn === mySide
-            ? esc(who(mySide)) + " \u2014 your turn <span style=\"font-weight:800\">(" + turn + ")</span>"
-            : "Waiting for " + esc(who(turn)) + " <span style=\"font-weight:800\">(" + turn + ")</span>";
-        } else turnEl.innerHTML = esc(who(turn)) + " to play <span style=\"font-weight:800\">(" + turn + ")</span>";
+        else turnEl.innerHTML = esc(who(turn)) + " to play <span style=\"font-weight:800\">(" + turn + ")</span>";
       }
       function finish() {
         var w = winner(board);
@@ -1880,12 +1527,7 @@
           change.onclick = setup;
           acts.appendChild(again); acts.appendChild(change);
           stage.appendChild(acts);
-          /* one sound at the end, and the winner named on the screen with it */
-          praise(null);
-          var saidName = (mode === "cpu" && w.who === "O") ? "\u0627\u0644\u0643\u0645\u0628\u064a\u0648\u062a\u0631" : winnerName;
-          var said = h("div", "ag-hint ag-center", "\u0645\u0627 \u0634\u0627\u0621 \u0627\u0644\u0644\u0647\u060c " + saidName + " \u0641\u0627\u0632");
-          said.style.cssText = "font-family:var(--ar);direction:rtl;font-size:22px;color:#0b6b52;margin-top:6px";
-          stage.appendChild(said);
+          if (w.who === "X" || mode === "two") praise(null); else cue("no");
           return true;
         }
         if (board.indexOf("") < 0) {
@@ -1908,19 +1550,15 @@
       function tap(i) {
         if (over || board[i]) return;
         if (mode === "cpu" && turn === "O") return;
-        if (mode === "online" && turn !== mySide) return;
-        var played = turn;
         board[i] = turn;
+        praise(null);
         turn = turn === "X" ? "O" : "X";
         paint();
-        if (mode === "online") send({ t: "move", i: i, side: played });
         if (finish()) return;
         if (mode === "cpu" && turn === "O") setTimeout(cpu, 320);
       }
 
-      var jump = (location.hash || "").match(/hajji\/([A-Za-z0-9]{4,6})/);
-      if (jump) { mode = "online"; joinScreen(jump[1].toUpperCase()); }
-      else setup();
+      setup();
     }
   });
 
@@ -2022,7 +1660,6 @@
   ];
   var PER_ROUND = 10;
 
-  /* ---------- the Islamic questions: a science, a section, a level, then ten questions ---------- */
   function mountQuestions(root, opts) {
     opts = opts || {};
     clear(root);
@@ -2033,7 +1670,7 @@
     var left = h("div");
     if (!opts.hideTitle) {
       left.appendChild(h("div", "ag-title", "Islamic Questions"));
-      left.appendChild(h("div", "ag-sub", ""));
+      left.appendChild(h("div", "ag-sub", "Choose a level. Each round is ten questions, and every answer comes with a short explanation and its source."));
     }
     head.appendChild(left);
     var score = h("div", "ag-score");
@@ -2044,150 +1681,34 @@
     var body = h("div");
     wrap.appendChild(body);
 
-    var IDX = window.AG_ISLAMIC_INDEX || null;
-
-    function metaOf(id) { return (IDX && IDX.meta && IDX.meta[id]) || { title: id, items: 0, games: 0, sections: [], counts: {} }; }
-    function sectionsOf(id) { return metaOf(id).sections || []; }
-    function sectionOf(id, secId) {
-      var list = sectionsOf(id);
-      for (var i = 0; i < list.length; i++) if (list[i].id === secId) return list[i];
-      return null;
-    }
-    function loading(txt) {
-      var d = h("div", "ag-loading");
-      d.appendChild(h("span", "ag-spin", ""));
-      d.appendChild(h("span", "", txt || "Loading\u2026"));
-      return d;
-    }
-
-    function backRow(label, fn) {
-      var acts = h("div", "ag-actions");
-      var b = h("button", "ag-btn ghost", "\u2190 " + label);
-      b.onclick = fn;
-      acts.appendChild(b);
-      body.appendChild(acts);
-    }
-
-    function sciencesScreen() {
+    function levels() {
       clear(body);
-      if (!IDX || !IDX.order || !IDX.order.length) {
-        body.appendChild(h("div", "ag-empty", "The question bank has not loaded."));
-        return;
-      }
-      var grid = h("div", "ag-levels");
-      IDX.order.forEach(function (id) {
-        var m = metaOf(id);
-        var ready = m.available !== false && m.items > 0;
-        var c = h("div", "ag-level" + (ready ? "" : " off"));
-        c.appendChild(h("h3", "", esc(m.title)));
-        c.appendChild(h("p", "", ready
-          ? (m.items.toLocaleString ? m.items.toLocaleString("en-US") : m.items) + " questions in " + ((m.games || 0).toLocaleString ? (m.games || 0).toLocaleString("en-US") : (m.games || 0)) + (m.games === 1 ? " set" : " sets") + ", " + sectionsOf(id).length + (sectionsOf(id).length === 1 ? " section" : " sections") + "."
-          : "Coming soon."));
-        var b = h("button", "ag-btn", ready ? "Choose" : "Coming soon");
-        b.disabled = !ready;
-        b.onclick = function () { sectionsScreen(id); };
-        c.appendChild(b);
-        grid.appendChild(c);
-      });
-      body.appendChild(grid);
-      backRow("Games", function () { if (typeof opts.onBack === "function") opts.onBack(root, opts); });
-    }
-
-    function sectionsScreen(id) {
-      var m = metaOf(id), list = sectionsOf(id);
-      clear(body);
-      body.appendChild(h("div", "ag-prompt ag-center", m.title));
-      if (!list.length) { body.appendChild(h("div", "ag-empty", "Coming soon")); backRow("Sciences", sciencesScreen); return; }
-      var search = h("input", "ag-search");
-      search.type = "search";
-      search.placeholder = "Search";
-      search.setAttribute("aria-label", "Search");
-      body.appendChild(search);
-      var grid = h("div", "ag-levels");
-      list.forEach(function (sec) {
-        var ready = sec.items > 0;
-        var c = h("div", "ag-level" + (ready ? "" : " off"));
-        c.setAttribute("data-title", (sec.title || "").toLowerCase());
-        c.appendChild(h("h3", "", esc(sec.title)));
-        c.appendChild(h("p", "", ready ? (sec.items + (sec.items === 1 ? " question" : " questions") + (sec.level ? " \u00b7 " + sec.level : "")) : "Coming soon"));
-        var b = h("button", "ag-btn", ready ? "Open" : "Coming soon");
-        b.disabled = !ready;
-        b.onclick = function () { openSection(id, sec.id); };
-        c.appendChild(b);
-        grid.appendChild(c);
-      });
-      body.appendChild(grid);
-      search.addEventListener("input", function () {
-        var q = this.value.trim().toLowerCase();
-        Array.prototype.forEach.call(grid.children, function (c) {
-          var t = c.getAttribute("data-title") || "";
-          c.style.display = (!q || t.indexOf(q) >= 0) ? "" : "none";
-        });
-      });
-      backRow("Sciences", sciencesScreen);
-    }
-
-    function openSection(id, secId) {
-      clear(body);
-      body.appendChild(loading("Loading " + (sectionOf(id, secId) || {}).title + "\u2026"));
-      if (typeof window.AG_LOAD_SECTION !== "function") { levelsScreen(id, secId, null); return; }
-      window.AG_LOAD_SECTION(id, secId, function (err, data) {
-        if (err || !data) {
-          clear(body);
-          body.appendChild(h("div", "ag-empty", "Could not load this section. Check the connection and try again."));
-          backRow("Sections", function () { sectionsScreen(id); });
-          return;
-        }
-        levelsScreen(id, secId, data);
-      });
-    }
-
-    function gamesOf(data, levelId) {
-      var out = [];
-      ((data && data.games) || []).forEach(function (g) {
-        if (g.level === levelId) out.push(g);
-      });
-      return out;
-    }
-
-    function levelsScreen(id, secId, data) {
-      var m = metaOf(id), sec = sectionOf(id, secId) || { title: secId, counts: {} };
-      clear(body);
-      body.appendChild(h("div", "ag-prompt ag-center", m.title + " \u00b7 " + sec.title));
       var grid = h("div", "ag-levels");
       LEVELS.forEach(function (lv) {
-        var gs = gamesOf(data, lv.id);
-        var n = 0;
-        gs.forEach(function (g) { n += (g.questions || []).length; });
-        var c = h("div", "ag-level" + (n ? "" : " off"));
+        var pool = QB[lv.id] || [];
+        var c = h("div", "ag-level");
         c.appendChild(h("h3", "", esc(lv.title)));
-        c.appendChild(h("p", "", n ? (n + (n === 1 ? " question" : " questions") + " ready.") : "Coming soon"));
-        var b = h("button", "ag-btn", n ? "Start" : "Coming soon");
-        b.disabled = !n;
-        b.onclick = function () { round(id, secId, lv.id, data); };
+        c.appendChild(h("p", "", esc(lv.sub)));
+        var b = h("button", "ag-btn", "Start: 10 questions");
+        b.onclick = function () { round(lv.id); };
         c.appendChild(b);
         grid.appendChild(c);
       });
       body.appendChild(grid);
-      backRow("Sections", function () { sectionsScreen(id); });
+      body.appendChild(h("div", "ag-note", ""));
+      if (typeof opts.onBack === "function") {
+        var back = h("div", "ag-actions");
+        var b2 = h("button", "ag-btn ghost", "\u2190 Games");
+        b2.onclick = function () { opts.onBack(root, opts); };
+        back.appendChild(b2);
+        body.appendChild(back);
+      }
     }
+    levels();
+    if (opts.level && QB[opts.level]) round(opts.level);
 
-    /* no section screen: play straight from the flat bank of one level */
-    function flatRound(levelId) {
-      var pool = orderedPick((window.AG_QUESTIONS || {})[levelId] || [], PER_ROUND, "q-flat-" + levelId);
-      play(pool, levelId, null, null);
-    }
-
-    function round(id, secId, levelId, data) {
-      var pool = [];
-      gamesOf(data, levelId).forEach(function (g) {
-        (g.questions || []).forEach(function (q) { pool.push(q); });
-      });
-      pool = orderedPick(pool, PER_ROUND, "q-" + id + "-" + secId + "-" + levelId);
-      play(pool, levelId, id, secId);
-    }
-
-    function play(pool, levelId, id, secId) {
+    function round(levelId) {
+      var pool = orderedPick(QB[levelId] || [], PER_ROUND, "q-" + levelId);
       var i = 0, right = 0;
       var bar = progressBar(pool.length);
       clear(body);
@@ -2211,13 +1732,9 @@
           r.appendChild(st);
           var acts = h("div", "ag-actions");
           var again = h("button", "ag-btn", "Another round");
-          again.onclick = function () { play(orderedPick(pool, PER_ROUND, "again"), levelId, id, secId); };
+          again.onclick = function () { round(levelId); };
           var other = h("button", "ag-btn ghost", "Change level");
-          other.onclick = function () {
-            if (id && secId) {
-              window.AG_LOAD_SECTION(id, secId, function (e, d) { levelsScreen(id, secId, d); });
-            } else levelsScreen("", "", null);
-          };
+          other.onclick = levels;
           acts.appendChild(again); acts.appendChild(other);
           r.appendChild(acts);
           stage.appendChild(r);
@@ -2231,19 +1748,13 @@
         meta.textContent = "Question " + (i + 1) + " of " + pool.length;
         var q = pool[i];
         var card = h("div");
-        /* an ayah question shows the ayah first, then its English line */
-        if (q.ar || q.en) {
-          var ayw = q.ar ? ayahFrame(q.ar, q.src || q.q) : h("div", "ag-ayah-wrap");
-          if (q.en) ayw.appendChild(h("div", "ag-ayah-en", esc(q.en)));
-          card.appendChild(ayw);
-        }
         card.appendChild(h("div", "ag-q-text", esc(q.q)));
         stage.appendChild(card);
         var opts2 = h("div", "ag-opts");
         var fb = fbBox();
         var idx = ordered(q.opts.map(function (o, k) { return { t: o, k: k }; }), "qopts");
         idx.forEach(function (o) {
-          var ob = optionBtn(o.t, null, function (btn) {
+          opts2.appendChild(optionBtn(o.t, null, function (btn) {
             if (stage.dataset.answered) return;
             stage.dataset.answered = "1";
             var good = o.k === q.a;
@@ -2261,31 +1772,12 @@
             next.appendChild(nb);
             stage.appendChild(next);
             nb.focus();
-          });
-          ob.setAttribute("dir", "auto");
-          opts2.appendChild(ob);
+          }));
         });
         stage.appendChild(opts2);
         stage.appendChild(fb);
       }
       step();
-    }
-
-    /* deep links: /questions#quran  |  #quran/surah-2  |  #quran/surah-2/beginner */
-    if (opts.science && metaOf(opts.science).items) {
-      var sci = opts.science, sec = opts.section || "", lv = opts.level || "";
-      if (sec) {
-        clear(body);
-        body.appendChild(loading());
-        window.AG_LOAD_SECTION ? window.AG_LOAD_SECTION(sci, sec, function (err, data) {
-          if (err || !data) { sectionsScreen(sci); return; }
-          if (lv) round(sci, sec, lv, data); else levelsScreen(sci, sec, data);
-        }) : sectionsScreen(sci);
-      } else sectionsScreen(sci);
-    } else if (opts.level && (window.AG_QUESTIONS || {})[opts.level] && (window.AG_QUESTIONS[opts.level] || []).length) {
-      flatRound(opts.level);
-    } else {
-      sciencesScreen();
     }
   }
 
@@ -2344,7 +1836,7 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= rounds) { api.win(right + " / " + pool.length + ": " + right + " of " + rounds, "You know these words by ear.", right === rounds ? 3 : 2); return; }
+        if (i >= rounds) { api.win("Well done: " + right + " of " + rounds, "You know these words by ear.", right === rounds ? 3 : 2); return; }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
         var w = pool[i];
         var others = pool.filter(function (x) { return x.bare !== w.bare && x.key !== w.key; });
@@ -2426,11 +1918,11 @@
             setFb(fb, true, "A pair: " + c.w.ar + " \u2014 " + c.w.en + ".");
             first = null;
             if (matched === pool.length) {
-              api.win(right + " / " + pool.length + ": " + tries + " tries", "You matched every word with its picture.", tries <= pool.length + 2 ? 3 : 2);
+              api.win("Well done: " + tries + " tries", "You matched every word with its picture.", tries <= pool.length + 2 ? 3 : 2);
             }
           } else {
             cue("no");
-            setFb(fb, false, "Try again");
+            setFb(fb, false, "Not a pair. Try again.");
             lock = true;
             var a = first.b;
             first = null;
@@ -2458,7 +1950,7 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= rounds) { api.win(right + " / " + pool.length + ": " + right + " of " + rounds, "You can read a word in parts.", right === rounds ? 3 : 2); return; }
+        if (i >= rounds) { api.win("Well done: " + right + " of " + rounds, "You can read a word in parts.", right === rounds ? 3 : 2); return; }
         bar.set(i); api.meta("Word " + (i + 1) + " of " + rounds);
         var w = pool[i];
         var chunks = chunksOf(w.ar);
@@ -2508,7 +2000,7 @@
       var NAMES = { "\u064E": "Fatha", "\u0650": "Kasra", "\u064F": "Damma" };
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= rounds) { api.win(right + " / " + pool.length + ": " + right + " of " + rounds, "You can see the short vowels.", right === rounds ? 3 : 2); return; }
+        if (i >= rounds) { api.win("Well done: " + right + " of " + rounds, "You can see the short vowels.", right === rounds ? 3 : 2); return; }
         bar.set(i); api.meta("Word " + (i + 1) + " of " + rounds);
         var w = pool[i], m = firstMark(w.ar);
         body.appendChild(h("div", "ag-prompt ag-center", "Which short vowel is on the first letter?"));
@@ -2556,7 +2048,7 @@
       var shuffled = ordered(pool, "firstletter");
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= rounds) { api.win(right + " / " + pool.length + ": " + right + " of " + rounds, "You hear the first letter of a word.", right === rounds ? 3 : 2); return; }
+        if (i >= rounds) { api.win("Well done: " + right + " of " + rounds, "You hear the first letter of a word.", right === rounds ? 3 : 2); return; }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
         var w = shuffled[i % shuffled.length];
         var letter = bareWord(w.ar).charAt(0);
