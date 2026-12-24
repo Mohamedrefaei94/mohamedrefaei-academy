@@ -5269,33 +5269,33 @@ window.AG_ISLAMIC_INDEX = {
    "title": "Fiqh",
    "titleAr": "الفقه",
    "available": true,
-   "items": 154,
-   "games": 20,
+   "items": 184,
+   "games": 21,
    "counts": {
-    "beginner": 154,
+    "beginner": 184,
     "intermediate": 0,
     "advanced": 0
    },
    "sections": [
     {
      "id": "mixed-1",
-     "title": "Fiqh: Purification, Prayer, Zakat",
-     "items": 47,
+     "title": "Fiqh: Purification, Prayer",
+     "items": 41,
      "levels": {
       "beginner": {
-       "questions": 47,
-       "games": 6,
+       "questions": 41,
+       "games": 5,
        "files": 1
       }
      }
     },
     {
      "id": "mixed-2",
-     "title": "Fiqh: Fasting, Hajj, Trade and money",
-     "items": 49,
+     "title": "Fiqh: Zakat, Fasting, Hajj",
+     "items": 57,
      "levels": {
       "beginner": {
-       "questions": 49,
+       "questions": 57,
        "games": 6,
        "files": 1
       }
@@ -5303,12 +5303,24 @@ window.AG_ISLAMIC_INDEX = {
     },
     {
      "id": "mixed-3",
-     "title": "Fiqh: Marriage, Inheritance, Crimes and penalties and more",
-     "items": 58,
+     "title": "Fiqh: Trade and money, Marriage",
+     "items": 42,
      "levels": {
       "beginner": {
-       "questions": 58,
-       "games": 8,
+       "questions": 42,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-4",
+     "title": "Fiqh: Inheritance, Crimes and penalties, Oaths and expiations",
+     "items": 44,
+     "levels": {
+      "beginner": {
+       "questions": 44,
+       "games": 5,
        "files": 1
       }
      }
