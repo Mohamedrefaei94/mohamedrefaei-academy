@@ -449,14 +449,6 @@
     nameRow.appendChild(inp);
     wrap.appendChild(nameRow);
 
-    if (!opts.hideGuide && window.AG_ART) {
-      var guide = el("div", "rd-guide");
-      var face = el("div", "rd-guide-face");
-      face.innerHTML = window.AG_ART.svg.boy();
-      guide.appendChild(face);
-      guide.appendChild(el("div", "rd-guide-say", "Assalamu alaikum. Let us read together, one letter at a time."));
-      wrap.appendChild(guide);
-    }
     var list = el("div", "rd-stages");
     wrap.appendChild(list);
     R.stages.forEach(function (s) {
@@ -525,6 +517,15 @@
     topRow.appendChild(prg);
     wrap.appendChild(topRow);
 
+    if (!opts.hideGuide && window.AG_ART) {
+      var guide = el("div", "rd-guide");
+      var face = el("div", "rd-guide-face");
+      face.innerHTML = window.AG_ART.svg.boy();
+      guide.appendChild(face);
+      guide.appendChild(el("div", "rd-guide-say", "Assalamu alaikum. Let us read together, one letter at a time."));
+      wrap.appendChild(guide);
+    }
+
     var list = el("div", "rd-stages");
     wrap.appendChild(list);
     R.stages.forEach(function (s) {
@@ -543,9 +544,9 @@
       body.appendChild(bar);
       body.appendChild(el("div", "rd-meta", done + " of " + s.lessons.length + " lessons · " + stars + " of " + max + " stars"));
       var strip = el("div", "rd-strip");
-      s.lessons.filter(function (l) { return l.picture; }).slice(0, 4).forEach(function (l) {
+      s.lessons.filter(function (l) { return l.picture || l.glyph; }).slice(0, 4).forEach(function (l) {
         var t = el("div", "rd-thumb");
-        t.innerHTML = artFor(l.picture);
+        t.innerHTML = l.picture ? artFor(l.picture) : (window.AG_ART ? window.AG_ART.glyph(l.glyph) : "");
         strip.appendChild(t);
       });
       if (strip.children.length) body.appendChild(strip);
