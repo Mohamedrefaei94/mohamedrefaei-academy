@@ -1137,7 +1137,7 @@
         var it = pool[i];
         body.appendChild(h("div", "ag-prompt ag-center", "Complete the ayah"));
         var wrap = h("div", "ag-ayah-wrap");
-        wrap.appendChild(h("div", "ag-ayah", esc(it.show)));
+        wrap.appendChild(h("div", "ag-ayah ag-ayah-mushaf", esc(it.show)));
         wrap.appendChild(h("div", "ag-src", it.src));
         body.appendChild(wrap);
         var opts = h("div", "ag-opts");
@@ -1183,7 +1183,7 @@
         var it = pool[i];
         body.appendChild(h("div", "ag-prompt ag-center", "Which surah is this ayah from?"));
         var wrap = h("div", "ag-ayah-wrap");
-        wrap.appendChild(h("div", "ag-ayah", esc(it.ar)));
+        wrap.appendChild(h("div", "ag-ayah ag-ayah-mushaf", esc(it.ar)));
         wrap.appendChild(h("div", "ag-en ag-center", esc(it.en)));
         body.appendChild(wrap);
         var opts = h("div", "ag-opts");
