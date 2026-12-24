@@ -1781,8 +1781,16 @@ function openLetters(){
 var recState=null,recBlob=null;
 function L(en,ar){return (window.__blang==="ar")?ar:en;}
 function pickMime(){
-  var cands=["video/mp4;codecs=avc1.42E01E,mp4a.40.2","video/mp4","video/webm;codecs=vp9,opus","video/webm;codecs=vp8,opus","video/webm"];
-  for(var i=0;i<cands.length;i++){try{if(window.MediaRecorder&&MediaRecorder.isTypeSupported(cands[i]))return cands[i];}catch(e){}}
+  if(!window.MediaRecorder)return "";
+  function ok(t){try{return MediaRecorder.isTypeSupported(t);}catch(e){return false;}}
+  var explicit="video/mp4;codecs=avc1.42E01E,mp4a.40.2";
+  if(ok(explicit))return explicit;
+  var isSafari=/^((?!chrome|android|crios|fxios|edg).)*safari/i.test(navigator.userAgent||"");
+  var bareMp4=ok("video/mp4");
+  if(bareMp4&&isSafari)return "video/mp4";
+  var w=["video/webm;codecs=vp9,opus","video/webm;codecs=vp8,opus","video/webm"];
+  for(var i=0;i<w.length;i++){if(ok(w[i]))return w[i];}
+  if(bareMp4)return "video/mp4";
   return "";
 }
 function recOverlay(){
