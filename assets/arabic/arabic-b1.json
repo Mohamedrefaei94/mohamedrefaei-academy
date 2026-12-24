@@ -20,8 +20,8 @@
    "level": "B1",
    "status": "ready",
    "title": {
-    "ar": "الوَحْدَة 1: العِنَايَةُ بِالصِّحَّةِ — الحِوَارُ وَالمُفْرَدَات",
-    "en": "Unit 1: Taking Care of Health - Dialogue and Vocabulary"
+    "ar": "الوَحْدَة 1: العِنَايَةُ بِالصِّحَّةِ — المُفْرَدَاتُ وَالتَّرَاكِيب",
+    "en": "Unit 1: Taking Care of Health - Vocabulary and Structures"
    },
    "vocab": [
     {
@@ -247,7 +247,7 @@
      "type": "choose",
      "prompt": {
       "ar": "بِأَيِّ كَلِمَةٍ نَسْأَلُ المَرِيضَ عَنْ حَالِهِ؟",
-      "en": "Which words ask the sick person about his state?"
+      "en": "Which word asks the sick person about his state?"
      },
      "options": [
       "كَيْفَ تَشْعُرُ؟",
@@ -949,12 +949,7 @@
      },
      {
       "ar": "قَالَ النَّبِيُّ ﷺ: مَا أَنْزَلَ اللهُ دَاءً إِلَّا أَنْزَلَ لَهُ شِفَاءً.",
-      "en": "The Prophet ﷺ said: Allah has not sent down a disease but He has sent down its cure.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:5678"
-      }
+      "en": "The Prophet ﷺ said: Allah has not sent down a disease but He has sent down its cure."
      },
      {
       "ar": "فَالدَّوَاءُ مَوْجُودٌ، وَعَلَيْنَا أَنْ نَطْلُبَهُ بِعِلْمٍ وَلَا نَيْأَسَ.",
@@ -962,12 +957,7 @@
      },
      {
       "ar": "وَقَالَ ﷺ: المُؤْمِنُ القَوِيُّ خَيْرٌ وَأَحَبُّ إِلَى اللهِ مِنَ المُؤْمِنِ الضَّعِيفِ.",
-      "en": "He ﷺ said: the strong believer is better and dearer to Allah than the weak believer.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/muslim:2664"
-      }
+      "en": "He ﷺ said: the strong believer is better and dearer to Allah than the weak believer."
      },
      {
       "ar": "وَالقُوَّةُ تَكُونُ فِي الجِسْمِ وَفِي القَلْبِ جَمِيعًا.",
@@ -979,12 +969,7 @@
      },
      {
       "ar": "قَالَ ﷺ: الطُّهُورُ شَطْرُ الإِيمَانِ.",
-      "en": "He ﷺ said: cleanliness is half of faith.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/muslim:223"
-      }
+      "en": "He ﷺ said: cleanliness is half of faith."
      },
      {
       "ar": "وَنَشْكُرُ اللهَ عَلَى العَافِيَةِ، فَإِنَّ الشُّكْرَ يَزِيدُ النِّعْمَةَ.",
@@ -2045,12 +2030,7 @@
      },
      {
       "ar": "قَالَ النَّبِيُّ ﷺ: مَا يُصِيبُ المُسْلِمَ مِنْ نَصَبٍ وَلَا وَصَبٍ وَلَا هَمٍّ وَلَا حُزْنٍ وَلَا أَذًى وَلَا غَمٍّ، حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلَّا كَفَّرَ اللهُ بِهَا مِنْ خَطَايَاهُ.",
-      "en": "The Prophet ﷺ said: no fatigue, illness, worry, sadness, harm or grief befalls a Muslim, even a thorn that pricks him, but Allah removes some of his sins for it.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:5641"
-      }
+      "en": "The Prophet ﷺ said: no fatigue, illness, worry, sadness, harm or grief befalls a Muslim, even a thorn that pricks him, but Allah removes some of his sins for it."
      },
      {
       "ar": "فَالصَّبْرُ عَلَى المَرَضِ عِبَادَةٌ، وَالجَزَعُ لَيْسَ مِنَ الصَّبْرِ.",
@@ -3152,12 +3132,7 @@
      },
      {
       "ar": "قَالَ النَّبِيُّ ﷺ لِعَبْدِ اللهِ بْنِ عَمْرٍو: إِنَّ لِبَدَنِكَ عَلَيْكَ حَقًّا.",
-      "en": "The Prophet ﷺ said to Abdullah ibn Amr: your body has a right over you.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:1974"
-      }
+      "en": "The Prophet ﷺ said to Abdullah ibn Amr: your body has a right over you."
      },
      {
       "ar": "فَمَنْ عَمِلَ بِلَا رَاحَةٍ تَعِبَ جِسْمُهُ، وَضَعُفَ عَمَلُهُ.",
@@ -11456,7 +11431,7 @@
     },
     "explanation": {
      "ar": "حُرُوفُ العَرَبِيَّةِ ثَمَانِيَةٌ وَعِشْرُونَ حَرْفًا: مِنْهَا الحُرُوفُ الصَّحِيحَةُ مِثْلُ: ب، ت، ج، د، س، ع، م، ن، وَمِنْهَا حُرُوفُ العِلَّةِ ثَلَاثَةٌ: الأَلِفُ وَالوَاوُ وَاليَاءُ. وَالكَلِمَةُ الَّتِي فِيهَا حَرْفُ عِلَّةٍ تُسَمَّى مُعْتَلَّةً: قَالَ، يَقُولُ، بَاعَ، سَعَى.",
-     "en": "The Arabic letters are twenty-three. Among them are sound letters like ب, ت, ج, د, س, ع, م, ن, and three weak letters: alif, waw and ya. A word containing a weak letter is called weak: قَالَ, يَقُولُ, بَاعَ, سَعَى."
+     "en": "The Arabic letters are twenty-eight. Among them are sound letters like ب, ت, ج, د, س, ع, م, ن, and three weak letters: alif, waw and ya. A word containing a weak letter is called weak: قَالَ, يَقُولُ, بَاعَ, سَعَى."
     },
     "examples": [
      {
