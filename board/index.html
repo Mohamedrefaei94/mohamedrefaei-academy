@@ -760,6 +760,7 @@ function bookZoom(dir){
 function openBookReader(pages,title){
   if(!pages||!pages.length){toast("No pages to show");return;}
   bookState={pages:pages,ink:pages.map(function(){return [];}),cur:0,zoom:1};
+  bookState.imgs=pages.map(function(u){var im=new Image();im.src=u;return im;});
   var html='<div class="br-top"><button id="brBack" class="ghost">Back to board</button>'+
     '<span class="br-ttl">'+(title||"Book")+'</span>'+
     '<button id="brPrev" class="ghost">‹</button><span id="brPage">1 / '+pages.length+'</span><button id="brNext" class="ghost">›</button>'+
@@ -2001,7 +2002,7 @@ function finalizeRec(st){
   var url=URL.createObjectURL(blob);
   openSheet('<h3>'+L("Recording finished","التسجيل خلص")+'</h3>'+
     '<video id="recPrev" controls playsinline src="'+url+'" style="width:100%;max-height:38vh;border-radius:12px;background:#000"></video>'+
-    '<div style="font-size:14px;color:#3a3a2e;line-height:1.9;margin-top:8px">'+L("Size","الحجم")+': '+mb+' '+L("MB","ميجا")+' · '+L("Length","المدة")+': '+String(Math.floor(dur/60)).padStart(2,"0")+':'+String(dur%60).padStart(2,"0")+'<br>'+L("Format","الصيغة")+': '+(isMp4?"MP4":type)+'</div>'+
+    '<div style="font-size:15px;color:#3a3a2e;line-height:1.9;margin-top:8px">'+L("Length","المدة")+': '+String(Math.floor(dur/60)).padStart(2,"0")+':'+String(dur%60).padStart(2,"0")+' · '+L("Size","الحجم")+': '+mb+' '+L("MB","ميجا")+'</div>'+
     '<div class="row" style="margin-top:12px"><button id="recDl">'+L("Download","تحميل")+'</button><button class="ghost" id="recClose">'+L("Done","تم")+'</button></div>');
   var name="saboora-"+new Date().toISOString().slice(0,16).replace(/[:T]/g,"-")+(isMp4?".mp4":".webm");
   $("recClose").onclick=closeSheet;
@@ -2113,9 +2114,25 @@ function startRec(withCam){
     (function frame(){
       if(!recState){return;}
       c.fillStyle="#faf8f1";c.fillRect(0,0,1280,720);
-      var bw=bgC.width||1,bh=bgC.height||1,sc=Math.min(1280/bw,720/bh);
-      var dw=bw*sc,dh=bh*sc,dx=(1280-dw)/2,dy=(720-dh)/2;
-      try{c.drawImage(bgC,dx,dy,dw,dh);c.drawImage(inkC,dx,dy,dw,dh);}catch(e){}
+      var rd=document.getElementById("bookReader");
+      var inBook=!!(rd&&rd.classList.contains("on")&&bookState&&bookState.imgs);
+      if(inBook){
+        var im=bookState.imgs[bookState.cur];
+        if(im&&im.complete&&im.naturalWidth){
+          var k=Math.min(1280/im.naturalWidth,720/im.naturalHeight);
+          var iw=im.naturalWidth*k,ih=im.naturalHeight*k,ix=(1280-iw)/2,iy=(720-ih)/2;
+          c.fillStyle="#ffffff";c.fillRect(ix,iy,iw,ih);
+          c.drawImage(im,ix,iy,iw,ih);
+          var strokes=bookState.ink[bookState.cur]||[];
+          c.save();c.strokeStyle="#c0392b";c.lineWidth=Math.max(2,iw/380);c.lineCap="round";c.lineJoin="round";
+          strokes.forEach(function(st){if(!st.length)return;c.beginPath();st.forEach(function(pt,i){var x=ix+pt[0]*iw,y=iy+pt[1]*ih;i?c.lineTo(x,y):c.moveTo(x,y);});c.stroke();});
+          c.restore();
+        }
+      }else{
+        var bw=bgC.width||1,bh=bgC.height||1,sc=Math.min(1280/bw,720/bh);
+        var dw=bw*sc,dh=bh*sc,dx=(1280-dw)/2,dy=(720-dh)/2;
+        try{c.drawImage(bgC,dx,dy,dw,dh);c.drawImage(inkC,dx,dy,dw,dh);}catch(e){}
+      }
       if(pip&&v.videoWidth){
         var pr=pip.getBoundingClientRect();
         var d3=Math.max(60,pr.width/window.innerWidth*1280);
