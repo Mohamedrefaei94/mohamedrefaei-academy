@@ -790,6 +790,8 @@ function openBookReader(pages,title){
     cv.addEventListener("pointercancel",function(){drawing=false;});
   });
   window.addEventListener("resize",function(){if(bookState)for(var i=0;i<bookState.pages.length;i++)bookRender(i);});
+window.addEventListener("pagehide",function(){if(recState){try{if(recState.ms)recState.ms.getTracks().forEach(function(t){t.stop();});}catch(e){}}});
+document.addEventListener("visibilitychange",function(){if(document.hidden&&recState&&recState.ms){try{recState.ms.getTracks().forEach(function(t){if(t.kind==="video")t.stop();});}catch(e){}}});
   if(!window.__bookKeys){window.__bookKeys=1;document.addEventListener("keydown",function(e){
     if(!bookState||!document.getElementById("bookReader")||!document.getElementById("bookReader").classList.contains("on"))return;
     if(e.key==="ArrowRight"||e.key==="PageDown"){bookGo(bookState.cur+1);e.preventDefault();}
@@ -1928,6 +1930,41 @@ function recOverlay(){
     if(!recState.tick)recState.tick=setInterval(recOverlay,1000);
   }else if(window.__recTick){clearInterval(window.__recTick);}
 }
+function stopRec(save){
+  var st=recState;if(!st){return;}
+  st.save=(save!==false);
+  try{if(st.rec&&st.rec.state!=="inactive")st.rec.stop();else finalizeRec(st);}catch(e){finalizeRec(st);}
+  setTimeout(function(){if(recState===st)finalizeRec(st);},2500);
+}
+function finalizeRec(st){
+  if(!st||st.done)return;st.done=1;
+  try{if(st.rec&&st.rec.state!=="inactive")st.rec.stop();}catch(e){}
+  try{if(st.ms)st.ms.getTracks().forEach(function(t){try{t.stop();}catch(e){}});}catch(e){}
+  try{if(st.pip&&st.pip.parentNode)st.pip.parentNode.removeChild(st.pip);}catch(e){}
+  try{if(window.__wl){window.__wl.release();window.__wl=null;}}catch(e){}
+  try{if(st.tick)clearInterval(st.tick);}catch(e){}
+  var keep=st.save!==false&&st.chunks&&st.chunks.length;
+  var blob=keep?new Blob(st.chunks,{type:(st.rec&&st.rec.mimeType)||st.mime||"video/webm"}):null;
+  recState=null;recOverlay();
+  if(!keep){toast("Recording cancelled - the camera is off");return;}
+  recBlob=blob;
+  var type=blob.type||"",isMp4=type.indexOf("mp4")>=0,mb=(blob.size/1048576).toFixed(1);
+  openSheet('<h3>'+L("Recording finished","التسجيل خلص")+'</h3><div style="font-size:14px;color:#3a3a2e;line-height:1.9">'+L("Size","الحجم")+': '+mb+' '+L("MB","ميجا")+'<br>'+L("Format","الصيغة")+': '+(isMp4?"MP4":type)+'</div><div class="row" style="margin-top:14px"><button id="recDl">'+L("Download the video to my device","حمّل الفيديو على جهازي")+'</button><button class="ghost" id="recClose">'+L("Done","تم")+'</button></div>');
+  var name="saboora-"+new Date().toISOString().slice(0,16).replace(/[:T]/g,"-")+(isMp4?".mp4":".webm");
+  $("recClose").onclick=closeSheet;
+  $("recDl").onclick=function(){
+    function dl(){
+      var a=document.createElement("a");a.download=name;a.href=URL.createObjectURL(blob);
+      document.body.appendChild(a);a.click();
+      setTimeout(function(){try{URL.revokeObjectURL(a.href);}catch(e){}if(a.parentNode)a.parentNode.removeChild(a);},4000);
+      toast("Video downloaded - on iPad look in Files › Downloads");
+    }
+    var f=null;try{f=new File([blob],name,{type:blob.type});}catch(e){}
+    if(f&&navigator.canShare&&navigator.canShare({files:[f]})){
+      navigator.share({files:[f],title:name}).then(function(){toast("Choose Save to Files");}).catch(function(){dl();});
+    }else{dl();}
+  };
+}
 function camErrText(err){
   var n=(err&&err.name)||"";
   if(n==="NotAllowedError"||n==="SecurityError")return {t:"Camera permission is off",b:"Allow the camera for this site: iPad Settings › Safari › Camera › Allow, then come back and try again."};
@@ -1944,10 +1981,20 @@ function showCamError(err,retryFn,altLabel,altFn){
   $("camErrClose").onclick=closeSheet;
 }
 function startRec(withCam){
-  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){toast(L("This browser does not support recording","المتصفح مش بيدعم التسجيل"));return;}
-  if(!window.MediaRecorder){toast(L("This browser does not support recording","المتصفح مش بيدعم التسجيل"));return;}
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){
+    openSheet('<h3>This browser cannot open the camera</h3><div style="font-size:14px;line-height:1.8">Safari is blocking camera and mic access for this page. Tap the aA button in the address bar, open Website Settings, set Camera and Microphone to Allow, then reload the page.</div><div class="row" style="margin-top:12px"><button class="ghost" id="recNoSup">Close</button></div>');
+    $("recNoSup").onclick=closeSheet;return;
+  }
+  if(!window.MediaRecorder){
+    openSheet('<h3>This browser cannot record video</h3><div style="font-size:14px;line-height:1.8">Safari on this device does not expose the video recorder. Update iOS to the latest version, or open the board in Chrome on a computer to record the lesson.</div><div class="row" style="margin-top:12px"><button class="ghost" id="recNoSup">Close</button></div>');
+    $("recNoSup").onclick=closeSheet;return;
+  }
   var RQ="1080";try{RQ=localStorage.getItem("ea-recq")||"1080";}catch(e){}
   var cvs=document.createElement("canvas");cvs.width=(RQ==="1080")?1920:1280;cvs.height=(RQ==="1080")?1080:720;
+  if(!cvs.captureStream){
+    openSheet('<h3>This browser cannot capture the board</h3><div style="font-size:14px;line-height:1.8">The board recorder needs canvas capture, which this Safari version does not provide. Update iOS, or record from Chrome on a computer.</div><div class="row" style="margin-top:12px"><button class="ghost" id="recNoCap">Close</button></div>');
+    $("recNoCap").onclick=closeSheet;return;
+  }
   var CW=cvs.width,CH=cvs.height;
   var c=cvs.getContext("2d");
   c.setTransform(CW/1280,0,0,CH/720,0,0);
@@ -2004,34 +2051,8 @@ function startRec(withCam){
     rec.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data);};
     rec.onerror=function(){toast(L("Recording stopped unexpectedly - try again. If the file comes out empty, close the page and open it again.","التسجيل وقف فجأة — جرّب تاني. لو الملف طلع فاضي، اقفل الصفحة وافتحها من جديد."));try{ms.getTracks().forEach(function(t){t.stop();});}catch(e){};if(pip&&pip.parentNode)pip.parentNode.removeChild(pip);recState=null;recOverlay();};
     try{if("wakeLock" in navigator){navigator.wakeLock.request("screen").then(function(w){window.__wl=w;}).catch(function(){});}}catch(e){}
-    rec.onstop=function(){
-      var type=(rec.mimeType||mime||"video/webm");
-      recBlob=new Blob(chunks,{type:type});
-      ms.getTracks().forEach(function(t){t.stop();});
-      if(pip&&pip.parentNode)pip.parentNode.removeChild(pip);
-      if(recState&&recState.tick)clearInterval(recState.tick);
-      recState=null;recOverlay();
-      try{if(window.__wl){window.__wl.release();window.__wl=null;}}catch(e){}
-      var isMp4=type.indexOf("mp4")>=0;
-      var mb=(recBlob.size/1048576).toFixed(1);
-      openSheet('<h3>'+L("Recording finished","التسجيل خلص")+'</h3><div style="font-size:14px;color:#3a3a2e;line-height:1.9">'+L("Size","الحجم")+': '+mb+' '+L("MB","ميجا")+'<br>'+L("Format","الصيغة")+': '+(isMp4?L("MP4 - ready to upload to YouTube from your phone","MP4 — جاهز للرفع على يوتيوب من الموبايل"):L("WEBM - YouTube accepts it too; convert it to MP4 with any converter if you prefer","WEBM — يوتيوب بيقبله كمان، ولو عايز MP4 حوّله بأي محوّل"))+'</div><div class="row" style="margin-top:14px"><button id="recDl">'+L("Download the video to my device","حمّل الفيديو على جهازي")+'</button><button class="ghost" id="recClose">'+L("Done","تم")+'</button></div>');
-      $("recDl").onclick=function(){
-        var name="saboora-"+new Date().toISOString().slice(0,16).replace(/[:T]/g,"-")+(isMp4?".mp4":".webm");
-        function dl(){
-          var a=document.createElement("a");
-          a.download=name;a.href=URL.createObjectURL(recBlob);
-          document.body.appendChild(a);a.click();
-          setTimeout(function(){try{URL.revokeObjectURL(a.href);}catch(e){}if(a.parentNode)a.parentNode.removeChild(a);},4000);
-          toast(L("Video downloaded - on iPad, if it does not open, look for it in the Files app under Downloads","الفيديو نزل — على الآيباد لو مفتحش، دوّر عليه في تطبيق Files ← Downloads"));
-        }
-        var f=null;try{f=new File([recBlob],name,{type:recBlob.type||(isMp4?"video/mp4":"video/webm")});}catch(e){}
-        if(f&&navigator.canShare&&navigator.canShare({files:[f]})){
-          navigator.share({files:[f],title:name}).then(function(){toast(L("Choose Save to Files","اختار «حفظ في الملفات»"));}).catch(function(){dl();});
-        }else{dl();}
-      };
-      $("recClose").onclick=closeSheet;
-    };
-    recState={rec:rec,start:Date.now(),tick:null};
+    rec.onstop=function(){finalizeRec(recState);};
+    recState={rec:rec,start:Date.now(),tick:null,chunks:chunks,ms:ms,pip:pip,mime:mime,save:true};
     rec.start(1000);
     recOverlay();
     (function frame(){
@@ -2067,9 +2088,9 @@ function startRec(withCam){
 }
 function openRec(){
   if(recState){
-    openSheet('<h3>'+L("Recording in progress","تسجيل شغال")+'</h3><div style="font-size:14px;line-height:1.8">'+L("Stop the recording and let the file download to your device.","اقفل التسجيل وسيب الملف ينزل على جهازك.")+'</div><div class="row" style="margin-top:12px"><button id="recStop">'+L("Stop recording","اقفل التسجيل")+'</button><button class="ghost" id="recCancel2">'+L("Back","رجوع")+'</button></div>');
-    $("recStop").onclick=function(){var r=recState;if(r){r.rec.stop();}closeSheet();};
-    $("recCancel2").onclick=closeSheet;
+    openSheet('<h3>'+L("Recording in progress","تسجيل شغال")+'</h3><div style="font-size:14px;line-height:1.8">'+L("Stop the recording and let the file download to your device.","اقفل التسجيل وسيب الملف ينزل على جهازك.")+'</div><div class="row" style="margin-top:12px"><button id="recStop">'+L("Stop and save","إيقاف وحفظ")+'</button><button class="ghost" id="recCancel2">'+L("Cancel and turn the camera off","إلغاء وقفل الكاميرا")+'</button></div>');
+    $("recStop").onclick=function(){closeSheet();stopRec(true);};
+    $("recCancel2").onclick=function(){closeSheet();stopRec(false);};
     return;
   }
   openSheet('<h3>'+L("Record the lesson","تسجيل الحلقة")+'</h3><div style="font-size:14px;color:#3a3a2e;line-height:1.9">'+
