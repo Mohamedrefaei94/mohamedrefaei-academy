@@ -184,3 +184,4 @@
 .ag-art svg{width:118px;height:118px;border-radius:16px;box-shadow:0 6px 16px #00000012}
 .ag-art.small svg{width:84px;height:84px}
 @media(min-width:700px){.ag-art svg{width:132px;height:132px}.ag-art.small svg{width:92px;height:92px}}
+.ag-listen-big{font-size:19px;min-height:54px;padding:12px 26px}

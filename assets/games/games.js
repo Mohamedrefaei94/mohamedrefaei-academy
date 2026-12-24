@@ -1626,11 +1626,12 @@
 
   /* ================= PICTURE GAMES ================= */
   /* the words that have a real picture: an object, a plant, the sky or a place */
-  function picturePool() {
+  function picturePool(withAudio) {
     var out = [], seen = {};
     (D.stages || []).concat(D.words || []).forEach(function (w) {
       var k = window.AG_ART ? window.AG_ART.keyFor(w.ar) : "ornament";
       if (k === "ornament") return;
+      if (withAudio && !w.n) return;
       var b = marks(w.ar);
       if (seen[k] || seen[b]) return;
       seen[k] = 1; seen[b] = 1;
@@ -1667,7 +1668,8 @@
     id: "listen-picture", group: "words", title: "Hear and Pick the Picture", icon: I.word,
     sub: "Listen to the word, then tap its picture.",
     start: function (stage, api) {
-      var pool = ordered(picturePool(), "picpool");
+      /* only words the Sheikh recorded: every round must be hearable */
+      var pool = ordered(picturePool(true), "picpool");
       var rounds = Math.min(roundsFor(6), pool.length), i = 0, right = 0;
       var bar = progressBar(rounds);
       stage.appendChild(bar.el);
@@ -1683,12 +1685,18 @@
         var others = pool.filter(function (x) { return x.bare !== w.bare && x.key !== w.key; });
         var opts = ordered([w].concat(ordered(others, "picdistr").slice(0, 2)), "picopts");
         body.appendChild(h("div", "ag-prompt ag-center", "Which picture is this word?"));
-        if (w.n) {
+        var src = wordAudio(w);
+        if (src) {
           var acts = h("div", "ag-actions");
-          var lb = listenButton(wordAudio(w), "Listen");
-          if (lb) acts.appendChild(lb);
+          var lb = h("button", "ag-btn ag-listen-big", "\u25B6 Listen");
+          lb.type = "button";
+          lb.onclick = function () { playFile(src); };
+          acts.appendChild(lb);
           body.appendChild(acts);
-          setTimeout(function () { playFile(wordAudio(w)); }, 260);
+          setTimeout(function () { playFile(src); }, 260);
+        } else {
+          /* no recording for this word: say it in writing instead of leaving the round blind */
+          body.appendChild(arBlock(w.ar, "", "big"));
         }
         var grid = h("div", "ag-opts ag-picgrid");
         opts.forEach(function (o) {
@@ -1700,6 +1708,7 @@
             } else {
               btn.classList.add("wrong"); cue("no");
               setFb(fb, false, "Try again. Listen for the whole word, then look at the pictures.");
+              if (src) setTimeout(function () { playFile(src); }, 700);
             }
           }, true));
         });
@@ -1842,6 +1851,13 @@
         art.innerHTML = window.AG_ART.svg[w.key]();
         body.appendChild(art);
         body.appendChild(arBlock(w.ar, w.en, "big"));
+        var hsrc = wordAudio(w);
+        if (hsrc) {
+          var hacts = h("div", "ag-actions");
+          var hlb = listenButton(hsrc, "Listen");
+          if (hlb) hacts.appendChild(hlb);
+          body.appendChild(hacts);
+        }
         var opts = h("div", "ag-opts");
         ordered([m, m === "\u064E" ? "\u0650" : "\u064E", m === "\u064F" ? "\u0650" : "\u064F"], "harakaopts").forEach(function (mark) {
           opts.appendChild(optionBtn(NAMES[mark], null, function (btn) {
