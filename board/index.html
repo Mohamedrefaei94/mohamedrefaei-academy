@@ -154,6 +154,7 @@ body.zen #zenExit{display:inline-flex}
     <button class="tb" data-tool="rect" title="مستطيل"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="1.5"/></svg></button>
     <button class="tb" data-tool="circle" title="دايرة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="12" rx="8.5" ry="7"/></svg></button>
     <button class="tb" data-tool="arrow" title="سهم"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h16"/><path d="M14 7l5 5-5 5"/></svg></button>
+    <button class="tb" data-tool="stamp" title="طوابع ورموز"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></button>
     <button class="tb" data-tool="text" title="كتابة نص"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h14"/><path d="M12 6v13"/><path d="M8.5 19h7"/></svg></button>
   </div>
   <div class="group" data-more="1">
@@ -683,6 +684,7 @@ function down(e){
   }
   if(tool==="laser"){drawing=true;laserPoint(s);return;}
   if(tool==="text"){askText(w);return;}
+  if(tool==="stamp"){var bs=snapshot();page().s.push(["text",color,Math.max(12,Math.round(size*3)),w[0],w[1],pendingStamp]);commit(bs);drawScene();return;}
   if(["line","rect","circle","arrow"].indexOf(tool)>=0){
     drawing=true;curStroke=[tool,inkColor(color),size,w[0],w[1],w[0],w[1]];return;
   }
@@ -783,6 +785,18 @@ function askText(w){
   };
   $("txtCancel").onclick=closeSheet;
   if(inp)inp.addEventListener("keydown",function(e){if(e.key==="Enter")$("txtOk").click();});
+}
+var STAMPS=["★","✔","✖","⚠","➜","◀","▲","▼","❶","❷","❸","♥","☺","✿","☀","⌛","☝","✍","✚","✎","☐","☑","✵","❖"];
+var pendingStamp="★";
+function stampSheet(){
+  var h='<h3>طوابع ورموز</h3><p style="font-size:13px;color:#4a5b53;margin-bottom:8px">اختار الرمز، وبعدها اضغط على المكان اللي تحبه في السبورة.</p><div id="stampGrid" style="display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-bottom:10px">';
+  STAMPS.forEach(function(sym,ix){h+='<button data-sym="'+ix+'" style="font-size:20px;padding:8px 0;background:#f6f2e4;color:#092b24;border:1px solid #d8d0bb;border-radius:8px;cursor:pointer">'+sym+'</button>';});
+  h+='</div><div class="row"><button class="ghost" id="stampClose">إغلاق</button></div>';
+  openSheet(h);
+  document.querySelectorAll("#stampGrid button").forEach(function(b){
+    b.onclick=function(){pendingStamp=STAMPS[+b.getAttribute("data-sym")]||"★";closeSheet();toast("اضغط على السبورة تحط الطابع");};
+  });
+  $("stampClose").onclick=closeSheet;
 }
 
 /* ---------- ruler / spotlight / curtain ---------- */
@@ -1111,6 +1125,7 @@ function setTool(t){
   document.querySelectorAll("[data-tool]").forEach(function(x){x.classList.toggle("on",x.getAttribute("data-tool")===t);});
   stage.style.cursor=(t==="eraser"||t==="eraserObj")?"cell":(t==="text"?"text":(t==="hand"?"grab":(t==="select"?"default":"crosshair")));
   if(t!=="select"){sel=null;hideSelBar();drawOverlay();}
+  if(t==="stamp"){stampSheet();}
 }
 document.querySelectorAll("[data-tool]").forEach(function(b){
   b.onclick=function(){setTool(b.getAttribute("data-tool"));};
