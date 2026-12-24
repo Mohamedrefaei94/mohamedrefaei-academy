@@ -68,8 +68,29 @@
         "en": "Talk about the past and the future, describe a thing and a person, and handle everyday situations: the market, the doctor and travel."
       },
       "lessonCount": 20,
-      "readyCount": 0,
-      "readyLessons": []
+      "readyCount": 20,
+      "readyLessons": [
+        "a2-01",
+        "a2-02",
+        "a2-03",
+        "a2-04",
+        "a2-05",
+        "a2-06",
+        "a2-07",
+        "a2-08",
+        "a2-09",
+        "a2-10",
+        "a2-11",
+        "a2-12",
+        "a2-13",
+        "a2-14",
+        "a2-15",
+        "a2-16",
+        "a2-17",
+        "a2-18",
+        "a2-19",
+        "a2-20"
+      ]
     },
     {
       "level": "B1",
@@ -82,7 +103,7 @@
         "ar": "أَنْ تَبْنِيَ جُمَلًا أَطْوَلَ، وَأَنْ تَتَحَدَّثَ فِي الحَيَاةِ اليَوْمِيَّةِ وَالعَمَلِ، وَأَنْ تَقْرَأَ نَصًّا قَصِيرًا وَتَفْهَمَهُ.",
         "en": "Build longer sentences, speak in daily life and at work, and read a short text and understand it."
       },
-      "lessonCount": 18,
+      "lessonCount": 32,
       "readyCount": 0,
       "readyLessons": []
     },
@@ -97,7 +118,7 @@
         "ar": "أَنْ تَقْرَأَ النُّصُوصَ العَرَبِيَّةَ وَتَفْهَمَهَا، وَأَنْ تَتَحَدَّثَ فِي مَوْضُوعٍ وَاحِدٍ عِدَّةَ دَقَائِقَ، وَأَنْ تَكْتُبَ رِسَالَةً وَفِقْرَةً بِفُصْحَى صَحِيحَةٍ.",
         "en": "Read Arabic texts and understand them, speak for a few minutes on one topic, and write a letter and a paragraph in correct Fusha."
       },
-      "lessonCount": 16,
+      "lessonCount": 32,
       "readyCount": 0,
       "readyLessons": []
     },
@@ -132,6 +153,6 @@
       "readyLessons": []
     }
   ],
-  "totalLessons": 107,
-  "totalReady": 22
+  "totalLessons": 137,
+  "totalReady": 42
 }
