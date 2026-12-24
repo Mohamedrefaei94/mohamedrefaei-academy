@@ -728,12 +728,12 @@ function askImage(){
   };
   inp.click();
 }
-function loadPdfJs(cb){
+function loadPdfJs(cb,onErr){
   if(window.pdfjsLib){cb();return;}
   var sc=document.createElement("script");
   sc.src="/assets/pdfjs/pdf.min.js";
   sc.onload=function(){try{pdfjsLib.GlobalWorkerOptions.workerSrc="/assets/pdfjs/pdf.worker.min.js";}catch(e){}cb();};
-  sc.onerror=function(){toast("مش قادر أحمّل قارئ PDF");};
+  sc.onerror=function(){if(onErr){onErr();}else{toast("مش قادر أحمّل قارئ PDF");}};
   document.head.appendChild(sc);
 }
 var bookState=null;
@@ -831,7 +831,7 @@ function insertPdfPages(pdf){
   toast("Opening the book…");
   (function nextPage(i){
     if(i>=count){
-      if(!out.length){toast("Could not read that PDF");return;}
+      if(!out.length){bookError("BOOK-06","The PDF reader could not read any page of this file.","قارئ الـPDF مش قادر يقرأ أي صفحة من الملف ده.");return;}
       openBookReader(out,"Book - "+count+" pages");
       return;
     }
@@ -898,68 +898,80 @@ function openBookFromCamera(){
 function openBookSheet(){
   openSheet('<h3>Open a book</h3><div style="font-size:13px;color:#3a3a2e;line-height:1.8">Choose where the book comes from:</div>'+
     '<div class="row" style="margin-top:10px;flex-direction:column;align-items:stretch">'+
-    '<button id="bookDev">From my device (PDF)</button>'+
+    '<label for="bookFile" class="btnlike" id="bookDev">From my device (PDF)</label>'+
     '<button id="bookLink">From a link</button>'+
     '<button id="bookCam2">Take a photo of a page</button>'+
     '<button class="ghost" id="bookCancel">Cancel</button></div>');
-  $("bookDev").onclick=function(){closeSheet();openPdfImport();};
+  /* the label opens the file picker itself - no JavaScript in the way on iOS */
   $("bookLink").onclick=openBookFromLink;
   $("bookCam2").onclick=openBookFromCamera;
   $("bookCancel").onclick=closeSheet;
 }
-function openPdfImport(){
-  var inp=document.createElement("input");inp.type="file";inp.accept="application/pdf,.pdf,application/x-pdf";
-  inp.setAttribute("aria-label","Choose a PDF book");
-  inp.style.cssText="position:fixed;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none";
-  inp.id="bookFileInput";document.body.appendChild(inp);
-  inp.onchange=function(){
-    var f=inp.files&&inp.files[0];
-    if(!f){return;}
-    if(f.size===0){
-      openSheet('<h3>The file did not arrive</h3><div style="font-size:14px;line-height:1.8">The file is still in iCloud, so Safari handed over an empty copy.<br>Download it to your iPad first (Files app, tap the cloud arrow), then open it again.</div><div class="row" style="margin-top:12px"><button id="bookRetry">Choose the file again</button><button class="ghost" id="bookAlt">Use a link instead</button></div>');
-      $("bookRetry").onclick=function(){closeSheet();openPdfImport();};
-      $("bookAlt").onclick=function(){closeSheet();openBookFromLink();};
-      return;
-    }
-    if(f.size>80*1024*1024){
-      openSheet('<h3>This file is too big</h3><div style="font-size:14px;line-height:1.8">The file is '+(f.size/1048576).toFixed(0)+' MB. Safari on iPad runs out of memory above about 80 MB.<br>Split the book into smaller parts, or open a direct link instead.</div><div class="row" style="margin-top:12px"><button id="bookAlt2">Use a link instead</button><button class="ghost" id="bookClose2">Close</button></div>');
-      $("bookAlt2").onclick=function(){closeSheet();openBookFromLink();};
-      $("bookClose2").onclick=closeSheet;
-      return;
-    }
-    toast("Opening the book… ("+(f.size/1048576).toFixed(1)+" MB)");
-    var done=false;
-    function fail(err){
-      if(done)return;done=true;
-      openSheet('<h3>Could not open that PDF</h3><div style="font-size:14px;line-height:1.8">'+
-        (f.size>20*1024*1024?"The file is "+(f.size/1048576).toFixed(0)+" MB and Safari could not load it in memory.":"Safari could not read the file as a PDF.")+
-        '<br>If it is stored in iCloud, download it to the iPad first, then try again.</div>'+
-        '<div class="row" style="margin-top:12px"><button id="bookRetry2">Try another file</button><button class="ghost" id="bookAlt3">Use a link instead</button><button class="ghost" id="bookClose3">Close</button></div>');
-      $("bookRetry2").onclick=function(){closeSheet();openPdfImport();};
-      $("bookAlt3").onclick=function(){closeSheet();openBookFromLink();};
-      $("bookClose3").onclick=closeSheet;
-    }
-    function gotBuffer(buf){
-      if(!buf||!buf.byteLength){fail();return;}
-      loadPdfJs(function(){
+function bookError(code,en,ar,extra){
+  openSheet('<h3>'+L("The book did not open","الكتاب مفتحش")+'</h3>'+
+    '<div style="font-size:14px;line-height:1.8">'+en+(extra?'<br><span style="color:#3a3a2e">'+extra+'</span>':'')+
+    '<div dir="rtl" style="margin-top:6px;text-align:right">'+ar+'</div>'+
+    '<div style="margin-top:8px;font:bold 13px Arial;color:#b23b3b">'+code+'</div></div>'+
+    '<div class="row" style="margin-top:12px;flex-direction:column;align-items:stretch">'+
+    '<label for="bookFile" class="btnlike">'+L("Choose the file again","اختار الملف تاني")+'</label>'+
+    '<button class="ghost" id="bookErrLink">'+L("Open it from a link instead","افتحه من لينك بدل كده")+'</button>'+
+    '<button class="ghost" id="bookErrClose">'+L("Close","قفل")+'</button></div>');
+  var l=$("bookErrLink"),c=$("bookErrClose");
+  if(l)l.onclick=function(){closeSheet();openBookFromLink();};
+  if(c)c.onclick=closeSheet;
+}
+function handleBookFile(f){
+  if(!f){bookError("BOOK-01","No file came through from the picker.","الملف مجاش من منتقي الملفات.");return;}
+  if(!f.size){bookError("BOOK-02","The file arrived empty. If it is stored in iCloud, download it to the iPad first, then choose it again.","الملف وصل فاضي. لو محفوظ في iCloud، نزّله على الآيباد الأول وبعدها اختاره تاني.");return;}
+  if(f.size>80*1024*1024){bookError("BOOK-03","The file is "+(f.size/1048576).toFixed(0)+" MB, and Safari on iPad runs out of memory above about 80 MB.","الملف حجمه "+(f.size/1048576).toFixed(0)+" ميجا، والآيباد بيخلص ذاكرة فوق ٨٠ ميجا.","Split it into smaller parts.");return;}
+  toast(L("Opening the book… ","بفتح الكتاب… ")+"("+(f.size/1048576).toFixed(1)+" MB)");
+  var used=false;
+  function gotBuffer(buf){
+    if(used)return;used=true;
+    if(!buf||!buf.byteLength){bookError("BOOK-04","The file was read but came back empty.","الملف اتقرأ بس رجع فاضي.");return;}
+    loadPdfJs(function(){
+      var data=new Uint8Array(buf);
+      function ok(pdf){insertPdfPages(pdf);}
+      function retryNoWorker(){
         try{
-          pdfjsLib.getDocument({data:new Uint8Array(buf)}).promise.then(function(pdf){done=true;insertPdfPages(pdf);}).catch(fail);
-        }catch(e){fail(e);}
-      });
-    }
+          pdfjsLib.getDocument({data:data,disableWorker:true,isEvalSupported:false,useWorkerFetch:false}).promise.then(ok).catch(function(e){
+            bookError("BOOK-06","The PDF reader could not read this file.","قارئ الـPDF مش قادر يقرأ الملف ده.",String(e&&e.message||e).slice(0,90));
+          });
+        }catch(e2){bookError("BOOK-06","The PDF reader could not read this file.","قارئ الـPDF مش قادر يقرأ الملف ده.",String(e2&&e2.message||e2).slice(0,90));}
+      }
+      try{
+        pdfjsLib.getDocument({data:data}).promise.then(ok).catch(function(e){
+          if(/worker/i.test(String(e&&e.message||e))){retryNoWorker();}else{retryNoWorker();}
+        });
+      }catch(e){retryNoWorker();}
+    },function(){bookError("BOOK-05","The PDF reader did not load. Check the connection and try again.","قارئ الـPDF م اتحمّلش. راجع النت وجرّب تاني.");});
+  }
+  try{
+    if(f.arrayBuffer){f.arrayBuffer().then(gotBuffer).catch(function(e){readFail(e);});}
+    else{readFail();}
+  }catch(e){readFail(e);}
+  function readFail(e){
+    if(used)return;
     try{
-      if(f.arrayBuffer){f.arrayBuffer().then(gotBuffer).catch(function(){legacy();});}
-      else legacy();
-    }catch(e){legacy();}
-    function legacy(){
       var fr=new FileReader();
       fr.onload=function(){gotBuffer(fr.result);};
-      fr.onerror=fail;
+      fr.onerror=function(){bookError("BOOK-07","The file could not be read. If it is in iCloud, download it to your iPad first, then try again.","الملف مش اتقرأ. لو في iCloud، نزّله على الآيباد الأول وبعدها جرّب تاني.",String(e&&e.message||"").slice(0,80));};
       fr.readAsArrayBuffer(f);
-    }
-  };
-  inp.click();
+    }catch(e2){bookError("BOOK-07","The file could not be read. If it is in iCloud, download it to your iPad first, then try again.","الملف مش اتقرأ. لو في iCloud، نزّله على الآيباد الأول وبعدها جرّب تاني.",String(e2&&e2.message||"").slice(0,80));}
+  }
 }
+var bookFileBound=false;
+function bindBookFile(){
+  if(bookFileBound)return;bookFileBound=true;
+  var inp=document.getElementById("bookFile");
+  if(!inp)return;
+  inp.addEventListener("change",function(){
+    var f=inp.files&&inp.files[0];
+    closeSheet();
+    try{handleBookFile(f);}finally{setTimeout(function(){try{inp.value="";}catch(e){}},800);}
+  });
+}
+function openPdfImport(){bindBookFile();closeSheet();toast(L("Choose the PDF from Files","اختار الـPDF من الملفات"));}
 function openKeys(){
   openSheet('<h3>الاختصارات</h3><div style="font-size:14px;line-height:2.1;color:#3a3a2e">'+
     '<b>V</b> تحديد · <b>H</b> يد · <b>P</b> قلم · <b>E</b> ممحاة<br>'+
@@ -2577,6 +2589,7 @@ $("pdfBtn").onclick=exportPDF;
 $("lettersBtn").onclick=openLetters;
 $("imgBtn").onclick=askImage;
 $("pdfOpenBtn").onclick=openBookSheet;
+bindBookFile();
 $("keysBtn").onclick=openKeys;
 $("lensBtn").onclick=function(){lensOn=!lensOn;this.classList.toggle("on",lensOn);if(!lensOn)lensPt=null;drawOverlay();toast(lensOn?"العدسة شغالة — حرّك إصبعك":"العدسة اتقفلت");};
 $("counterBtn").onclick=openCounter;
@@ -2749,5 +2762,10 @@ init();
 <script src="/assets/read/lessons.js"></script>
 <script src="/assets/read/read.js"></script>
 <script src="i18n.js"></script>
+<input type="file" id="bookFile" accept="application/pdf,.pdf,application/x-pdf" aria-label="Choose a PDF book" style="position:absolute;left:-9999px;top:0;width:1px;height:1px;opacity:0;pointer-events:none">
+<style>
+.sheet label.btnlike{display:inline-block;text-align:center;border:0;border-radius:8px;padding:10px 14px;background:#2f6fed;color:#fff;font-weight:bold;cursor:pointer;font-size:14px;min-height:44px;line-height:24px;box-sizing:border-box}
+.sheet label.btnlike.ghost{background:#e8eefb;color:#1e3a8a}
+</style>
 </body>
 </html>
