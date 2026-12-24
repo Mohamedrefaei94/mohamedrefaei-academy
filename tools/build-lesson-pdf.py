@@ -1,0 +1,494 @@
+#!/usr/bin/env python3
+"""Build a designed A4 PDF for one Arabic lesson.
+
+The PDF is generated from the same lesson JSON the lesson page renders:
+  python3 tools/build-lesson-pdf.py a1-01 [more ids...]
+  python3 tools/build-lesson-pdf.py --all
+
+Output: assets/arabic/pdf/<id>.pdf
+"""
+import json, os, sys, html, subprocess, time, base64, urllib.request, re, tempfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+AR = os.path.join(ROOT, "assets", "arabic")
+OUT = os.path.join(AR, "pdf")
+FONTS = os.path.join(ROOT, "assets", "fonts")
+
+NAVY = "#1b2a6b"
+GREEN = "#12793c"
+GOLD = "#e0a63c"
+PINK = "#e85d9b"
+BLUE = "#2e5fa3"
+PAPER = "#fdfae6"
+TEAL = "#d9f0ec"
+CREAM = "#fbeecb"
+
+SERIES_AR = "تَعَلُّمُ اللُّغَةِ العَرَبِيَّةِ"
+SERIES_EN = "Learn Arabic"
+SITE = "mohamedrefaei.com"
+LINKTREE = "linktr.ee/Imammohamedrefaei"
+WHATSAPP = "https://wa.me/201111941145"
+SHARE_EN = "Sharing is caring. Feel free to pass this file on."
+DUA_AR = "نَسْأَلُ اللَّهَ أَنْ يَنْفَعَ بِهِ"
+DUA_EN = "May Allah make it of benefit."
+
+
+def esc(s):
+    return html.escape(s or "", quote=True)
+
+
+def font_css():
+    def b64(name):
+        with open(os.path.join(FONTS, name), "rb") as fh:
+            return base64.b64encode(fh.read()).decode()
+    return """
+@font-face{font-family:'Scheherazade';src:url(data:font/woff2;base64,%s) format('woff2');font-weight:400}
+@font-face{font-family:'Scheherazade';src:url(data:font/woff2;base64,%s) format('woff2');font-weight:700}
+@font-face{font-family:'AmiriQuran';src:url(data:font/woff2;base64,%s) format('woff2')}
+""" % (b64("scheherazade-new-400.woff2"), b64("scheherazade-new-700.woff2"), b64("amiri-quran-400.woff2"))
+
+
+def load_levels():
+    idx = json.load(open(os.path.join(AR, "index.json"), encoding="utf-8"))
+    out = []
+    for lvl in idx["levels"]:
+        data = json.load(open(os.path.join(AR, lvl["file"]), encoding="utf-8"))
+        out.append((lvl, data))
+    return out
+
+
+def word_count(lesson):
+    """Words taught in this lesson: its vocabulary cards (both lists)."""
+    return len(lesson.get("vocab") or []) + len(lesson.get("extra_vocab") or [])
+
+
+def running_total(levels, lesson_id):
+    total = 0
+    for lvl, data in levels:
+        for ls in data["lessons"]:
+            total += word_count(ls)
+            if ls["id"] == lesson_id:
+                return total
+    return total
+
+
+def bi(ar, en, cls=""):
+    s = '<div class="bi %s">' % cls
+    if ar:
+        s += '<div class="ar-line">%s</div>' % esc(ar)
+    if en:
+        s += '<div class="en-line">%s</div>' % esc(en)
+    return s + "</div>"
+
+
+def pick(o, key):
+    if not o:
+        return ""
+    if isinstance(o, str):
+        return o
+    return o.get(key) or ""
+
+
+def words_grid(items):
+    """Two cards per row, each row kept whole so a row never splits across pages."""
+    out = ['<div class="wgrid">']
+    for i in range(0, len(items), 2):
+        out.append('<div class="wrow">')
+        for w in items[i:i + 2]:
+            out.append('<div class="wcard"><div class="w-ar">%s</div>%s<div class="w-en">%s</div></div>' % (
+                esc(w.get("ar")), ('<div class="w-pr">%s</div>' % esc(w.get("pron"))) if w.get("pron") else "",
+                esc(w.get("en"))))
+        out.append("</div>")
+    out.append("</div>")
+    return "".join(out)
+
+
+def lines_block(lines):
+    out = ['<div class="lines">']
+    for l in lines or []:
+        out.append(bi(pick(l, "ar"), pick(l, "en")))
+    out.append("</div>")
+    return "".join(out)
+
+
+def read_block(item, lines_key):
+    out = ['<div class="card">']
+    if item.get("title"):
+        out.append('<div class="card-title">%s</div>' % esc(pick(item["title"], "ar") or pick(item["title"], "en")))
+        if isinstance(item["title"], dict) and item["title"].get("en") and item["title"].get("ar"):
+            out.append('<div class="card-sub">%s</div>' % esc(item["title"]["en"]))
+    out.append(lines_block(item.get(lines_key) or item.get("text") or []))
+    if item.get("takeaway"):
+        out.append('<div class="takeaway">%s</div>' % bi(pick(item["takeaway"], "ar"), pick(item["takeaway"], "en")))
+    out.append("</div>")
+    return "".join(out)
+
+
+def exercise_block(x, i):
+    out = ['<div class="qbox">']
+    p = x.get("prompt")
+    out.append('<div class="qnum">%d</div>' % (i + 1))
+    out.append('<div class="qbody">')
+    out.append(bi(pick(p, "ar"), pick(p, "en"), "prompt"))
+    opts = x.get("options") or []
+    if opts:
+        out.append('<div class="opts">')
+        for o in opts:
+            out.append('<div class="opt">%s</div>' % esc(o))
+        out.append("</div>")
+    ans = x.get("answer")
+    out.append('<div class="answer"><span class="alabel">Answer</span> <span class="aval">%s</span></div>' % esc(ans if isinstance(ans, str) else pick(ans, "ar")))
+    out.append("</div></div>")
+    return "".join(out)
+
+
+def practice_block(p, i):
+    out = ['<div class="qbox">']
+    out.append('<div class="qnum">%d</div>' % (i + 1))
+    out.append('<div class="qbody">')
+    pr = p.get("task") or p.get("prompt") or p
+    out.append(bi(pick(pr, "ar"), pick(pr, "en"), "prompt"))
+    ans = p.get("answer") or p.get("model") or p.get("modelAnswer")
+    if ans:
+        out.append('<div class="answer"><span class="alabel">Answer</span> <span class="aval">%s</span></div>' % esc(pick(ans, "ar") if isinstance(ans, dict) else ans))
+    out.append("</div></div>")
+    return "".join(out)
+
+
+def mistake_block(m):
+    out = ['<div class="mistake">']
+    if m.get("wrong"):
+        out.append('<div class="m-wrong">✕ %s</div>' % esc(m["wrong"]))
+    if m.get("right"):
+        out.append('<div class="m-right">✓ %s</div>' % esc(m["right"]))
+    note = m.get("note") or m.get("why") or m.get("reason")
+    if note:
+        out.append(bi(pick(note, "ar"), pick(note, "en"), "m-note"))
+    out.append("</div>")
+    return "".join(out)
+
+
+def section(num, ar, en, body, sid):
+    return """
+<section class="sec" id="%(sid)s">
+  <div class="sec-head"><span class="sec-en">%(en)s</span><span class="sec-ar">%(ar)s</span></div>
+  %(body)s
+</section>""" % dict(num=num, ar=esc(ar), en=esc(en), body=body, sid=sid)
+
+
+def build_html(lesson, level, total_words, lesson_words, lesson_no, photo=None):
+    T = lesson.get("title") or {}
+    title_ar, title_en = T.get("ar", ""), T.get("en", "")
+    goal = lesson.get("goal") or {}
+    lvl_ar = (level.get("title") or {}).get("ar", lesson.get("level", ""))
+    lvl_en = (level.get("title") or {}).get("en", lesson.get("level", ""))
+    lvl_code = lesson.get("level", "")
+
+    core, addon = [], []
+
+    if lesson.get("vocab"):
+        core.append(section("1", "الكلمات", "Words", words_grid(lesson["vocab"]), "words"))
+    al = lesson.get("alphabet")
+    if al and al.get("items"):
+        rows = "".join('<div class="al-cell"><span class="al-h">%s</span><span class="al-n">%s</span></div>' % (esc(i.get("ar")), esc(i.get("pron") or i.get("name") or "")) for i in al["items"])
+        body = '<div class="alphabet">%s</div>' % rows
+        if al.get("note"):
+            body += bi(pick(al["note"], "ar"), pick(al["note"], "en"), "note")
+        core.append(section("2", "الحروف", "The letters", body, "letters"))
+    if lesson.get("context"):
+        core.append(section("3", "الكلمات في جُمل", "The words in sentences", lines_block(lesson["context"]), "context"))
+    rule = lesson.get("rule") or {}
+    if rule:
+        body = ""
+        if rule.get("title"):
+            body += '<div class="rule-title">%s</div>' % esc(pick(rule["title"], "ar"))
+            if isinstance(rule["title"], dict) and rule["title"].get("en"):
+                body += '<div class="rule-sub">%s</div>' % esc(rule["title"]["en"])
+        if rule.get("explanation"):
+            body += bi(pick(rule["explanation"], "ar"), pick(rule["explanation"], "en"))
+        if rule.get("examples"):
+            body += lines_block(rule["examples"])
+        core.append(section("4", "القاعدة", "The rule", body, "rule"))
+    if lesson.get("dialogue"):
+        core.append(section("5", "حوارات", "Dialogues", "".join(read_block(d, "lines") for d in lesson["dialogue"]), "dialogues"))
+    if lesson.get("reading"):
+        core.append(section("6", "قراءة", "Reading", "".join(read_block(d, "text") for d in lesson["reading"]), "reading"))
+    if lesson.get("sayOutLoud"):
+        core.append(section("7", "قولها بصوت عالٍ", "Say it out loud", lines_block(lesson["sayOutLoud"]), "say"))
+    if lesson.get("exercises"):
+        core.append(section("8", "تمرين", "Practise", "".join(exercise_block(x, i) for i, x in enumerate(lesson["exercises"])), "exercises"))
+    rw = (lesson.get("review") or {}).get("words") or []
+    if rw:
+        core.append(section("9", "مراجعة", "Review", words_grid(rw), "review"))
+    q = lesson.get("quran") or {}
+    if q.get("ar"):
+        cap = (q.get("surah") or "") + (" · " + q["ref"] if q.get("ref") else "")
+        core.append(section("10", "من القرآن", "From the Quran",
+                            '<div class="ayah"><div class="ayah-txt">﴿ %s ﴾</div><div class="ayah-cap">%s</div>%s</div>' % (
+                                esc(q["ar"]), esc(cap), bi("", q.get("en", ""))), "ayah"))
+
+    if lesson.get("stories"):
+        addon.append(section("", "قصص", "Stories", "".join(read_block(d, "lines") for d in lesson["stories"]), "stories"))
+    if lesson.get("extra_vocab"):
+        addon.append(section("", "كلمات إضافية", "More words", words_grid(lesson["extra_vocab"]), "extra"))
+    if lesson.get("practice"):
+        addon.append(section("", "تطبيق", "Practice", "".join(practice_block(p, i) for i, p in enumerate(lesson["practice"])), "practice"))
+    if lesson.get("mistakes"):
+        addon.append(section("", "أخطاء شائعة", "Common mistakes", "".join(mistake_block(m) for m in lesson["mistakes"]), "mistakes"))
+
+    have = "".join(core) + "".join(addon)
+    index_items = []
+    for sid, ar, en in (("words", "الكلمات", "Words"), ("letters", "الحروف", "The letters"),
+                        ("context", "الكلمات في جُمل", "The words in sentences"), ("rule", "القاعدة", "The rule"),
+                        ("dialogues", "حوارات", "Dialogues"), ("reading", "قراءة", "Reading"),
+                        ("say", "قولها بصوت عالٍ", "Say it out loud"), ("exercises", "تمرين", "Practise"),
+                        ("review", "مراجعة", "Review"), ("ayah", "من القرآن", "From the Quran"),
+                        ("stories", "قصص", "Stories"), ("extra", "كلمات إضافية", "More words"),
+                        ("practice", "تطبيق", "Practice"), ("mistakes", "أخطاء شائعة", "Common mistakes")):
+        if ('id="%s"' % sid) in have:
+            index_items.append('<li><a href="#%s"><span class="ix-ar">%s</span><span class="ix-en">%s</span><span class="ix-dots"></span></a></li>' % (sid, esc(ar), esc(en)))
+
+    photo_html = '<img class="photo" src="%s" alt="Imam Mohamed Refaei">' % photo if photo else '<div class="photo placeholder"></div>'
+    covers = pick(goal, "en") or ""
+    if not covers:
+        lg = (level.get("goal") or {})
+        covers = pick(lg, "en") or ""
+    covers_ar = pick(goal, "ar") or ""
+
+    doc = """<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>%(title_ar)s</title>
+<style>%(fonts)s
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:%(paper)s;color:#22303a;font-family:Carlito,Arial,sans-serif}
+.page{position:relative;padding:22mm 15mm 20mm;min-height:296mm}
+.botbar{position:fixed;bottom:9mm;left:15mm;right:15mm;height:.7mm;background:%(gold)s;z-index:4}
+.topbar{position:fixed;top:0;left:0;right:0;height:14mm;background:%(paper)s;z-index:5}
+.topbar .line{position:absolute;top:6mm;left:0;right:0;height:1.6mm;background:%(pink)s}
+.topbar .tag{position:absolute;top:1mm;right:0;background:%(green)s;color:#fff;padding:2.4mm 7mm;border-radius:0 0 0 3mm;font-size:11pt;font-weight:bold;direction:rtl}
+.topbar .tag .sep{opacity:.75;font-weight:normal}
+.ar,.ar-line,.sec-ar,.w-ar,.al-h,.ayah-txt,.rule-title,.card-title,.t-ar,.frame-ar{font-family:'Scheherazade',serif;direction:rtl}
+.cover{min-height:296mm;padding:16mm 12mm 10mm;display:flex;flex-direction:column;align-items:center;page-break-after:always;background:%(paper)s}
+.cframe{position:relative;width:100%%;border:1.1mm solid %(navy)s;border-radius:2mm;padding:9mm 11mm 8mm;display:flex;flex-direction:column;align-items:center;flex:1}
+.corner{position:absolute;width:6mm;height:6mm;background:%(pink)s;transform:rotate(45deg)}
+.c1{top:-3mm;right:-3mm}.c2{top:-3mm;left:-3mm}.c3{bottom:-3mm;right:-3mm}.c4{bottom:-3mm;left:-3mm}
+.series-ar{font-family:'Scheherazade',serif;font-size:36pt;color:%(navy)s;line-height:1.4;margin-top:4mm;text-align:center}
+.series-en{font-size:13.5pt;font-weight:bold;letter-spacing:.16em;color:%(gold)s;margin:3mm 0 0}
+.pill-lesson{background:%(pink)s;color:#fff;border-radius:3mm;padding:2.2mm 14mm;font-size:13pt;font-weight:bold;letter-spacing:.08em;margin:10mm 0 0}
+.title-box{border:1mm solid %(gold)s;background:%(cream)s;border-radius:4mm;padding:5mm 10mm;margin:7mm 0 0;max-width:150mm;text-align:center}
+.title-box .t-ar{font-size:34pt;color:%(navy)s;line-height:1.5}
+.pill-en{background:%(blue)s;color:#fff;border-radius:3mm;padding:2.4mm 12mm;font-size:12pt;font-weight:bold;letter-spacing:.1em;margin:7mm 0 0;text-align:center}
+.section-box{border:.9mm solid %(green)s;background:%(teal)s;border-radius:4mm;padding:3mm 10mm;margin:9mm 0 0;text-align:center;color:%(green)s;font-weight:bold;font-size:12pt;letter-spacing:.06em}
+.section-box .ar{font-size:15pt;letter-spacing:0}
+.cname{font-size:20pt;font-weight:bold;color:%(navy)s;margin:8mm 0 0}
+.info{width:100%%;margin-top:7mm;border-top:.6mm solid %(gold)s;padding-top:5mm}
+.info h3{font-size:12pt;color:%(green)s;margin:0 0 3mm;text-align:center;letter-spacing:.05em}
+.info table{width:100%%;border-collapse:collapse;font-size:11.5pt}
+.info td{padding:1.4mm 2mm;vertical-align:top;border-bottom:.3mm solid #efe6c8}
+.info td.k{color:#6a6a5a;width:34%%}
+.info td.v{color:%(navy)s;font-weight:bold}
+.share{margin-top:auto;padding-top:5mm;color:#9a9a8c;font-size:11pt;text-align:center}
+.rule-gold{height:.8mm;background:%(gold)s;margin-top:6mm;width:100%%}
+h2{font-size:20pt;color:%(navy)s;margin:0 0 4mm}
+.index ul{list-style:none;padding:0;margin:0}
+.index li{margin:0 0 2mm}
+.index a{display:flex;align-items:baseline;gap:4mm;text-decoration:none;color:%(navy)s;font-size:12.5pt;padding:1.4mm 0;border-bottom:.3mm dotted #d8cfa8}
+.ix-ar{font-family:'Scheherazade',serif;font-size:16pt;color:%(navy)s;min-width:60mm}
+.ix-en{color:#6a6a5a;font-size:11.5pt}
+.ix-dots{flex:1}
+.sec{margin:0 0 7mm}
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:6mm;background:%(navy)s;color:#fff;border-radius:3mm;padding:2.6mm 7mm;margin:0 0 4mm;page-break-after:avoid}
+.sec-num{background:%(navy)s;color:#fff;border-radius:50%%;width:7mm;height:7mm;display:inline-flex;align-items:center;justify-content:center;font-size:10pt;flex:0 0 7mm}
+.sec-ar{font-family:'Scheherazade',serif;font-size:19pt;color:#fff}
+.sec-en{font-size:11.5pt;color:#fff;font-weight:bold;letter-spacing:.1em}
+.wgrid{display:block}
+.wrow{display:flex;gap:4mm;margin-bottom:4mm;break-inside:avoid;page-break-inside:avoid}
+.wcard{border:.4mm solid #e6dcbb;border-radius:4mm;padding:3mm 4mm;flex:1 1 0;page-break-inside:avoid;break-inside:avoid;background:#fffdf3}
+.w-ar{font-size:26pt;color:%(navy)s;line-height:1.5}
+.w-pr{font-size:10.5pt;color:#8a7a4e;direction:ltr;text-align:right;unicode-bidi:isolate}
+.w-en{font-size:13pt;color:#22303a;direction:ltr;text-align:right;unicode-bidi:isolate}
+.bi{margin:0 0 2mm;padding-bottom:2mm;border-bottom:.25mm solid #e9dfbd;page-break-inside:avoid}
+.ar-line{font-size:23pt;color:#16233f;line-height:1.8}
+.en-line{font-size:13.5pt;color:#4d5a55;margin-top:.4mm;direction:ltr;text-align:left}
+.alphabet{display:flex;flex-wrap:wrap;gap:2.5mm;margin-bottom:3mm}
+.al-cell{border:.4mm solid #e6dcbb;border-radius:3mm;padding:2mm 3mm;min-width:22mm;text-align:center;background:#fffdf3}
+.al-h{font-size:22pt;color:%(navy)s;display:block;line-height:1.4}
+.al-n{font-size:9.5pt;color:#8a7a4e}
+.card{border:.4mm solid #e6dcbb;border-radius:4mm;padding:4mm;margin-bottom:4mm;background:#fffdf3;page-break-inside:avoid}
+.card-title{font-size:20pt;color:%(navy)s}
+.card-sub{font-size:11pt;color:#8a7a4e;margin-bottom:2mm}
+.takeaway{background:%(teal)s;border-radius:3mm;padding:3mm;margin-top:2mm}
+.rule-title{font-size:22pt;color:%(navy)s}
+.rule-sub{font-size:12pt;color:#8a7a4e;margin-bottom:2mm}
+.qbox{display:flex;gap:3mm;border:.4mm solid #e6dcbb;border-radius:4mm;padding:3.5mm;margin-bottom:4mm;page-break-inside:avoid;background:#fffdf3}
+.qnum{background:%(gold)s;color:#fff;border-radius:50%%;width:7mm;height:7mm;flex:0 0 7mm;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:10.5pt}
+.qbody{flex:1}
+.prompt .ar-line{font-size:20pt}
+.opts{display:flex;flex-wrap:wrap;gap:2.5mm;margin:2mm 0}
+.opt{border:.4mm solid #d8cfa8;border-radius:3mm;padding:1.6mm 3mm;font-family:'Scheherazade',serif;font-size:17pt;color:%(navy)s}
+.answer{background:%(teal)s;border-radius:3mm;padding:2mm 3mm;font-size:12pt;margin-top:2mm}
+.alabel{color:#3c6b58;font-size:10pt;font-weight:bold;letter-spacing:.05em;text-transform:uppercase}
+.aval{font-family:'Scheherazade',serif;font-size:18pt;color:%(green)s}
+.ayah{border:.8mm solid %(gold)s;border-radius:4mm;padding:5mm;text-align:center;background:%(cream)s}
+.ayah-txt{font-family:'AmiriQuran',serif;font-size:26pt;line-height:2.1;color:#16233f}
+.ayah-cap{font-size:11pt;color:#8a7a4e;margin-top:2mm}
+.addon-break{page-break-before:always}
+.addon-head{font-family:'Scheherazade',serif;font-size:26pt;color:%(green)s;margin:0 0 5mm;text-align:center}
+.addon-head .en{display:block;font-family:Carlito,sans-serif;font-size:11.5pt;color:%(gold)s;letter-spacing:.1em;font-weight:bold}
+.mistake{border:.4mm solid #e6dcbb;border-radius:4mm;padding:3.5mm;margin-bottom:3.5mm;page-break-inside:avoid}
+.m-wrong{color:#a33;font-family:'Scheherazade',serif;font-size:19pt}
+.m-right{color:%(green)s;font-family:'Scheherazade',serif;font-size:19pt}
+.m-note .ar-line{font-size:18pt}
+.contact{min-height:297mm;padding:22mm 16mm 14mm;display:flex;flex-direction:column;align-items:center;page-break-before:always;background:%(paper)s}
+.cbanner{width:100%%;background:%(green)s;color:#fff;border-radius:3mm;padding:4mm 8mm;display:flex;justify-content:space-between;align-items:center;font-size:15pt;font-weight:bold}
+.cbanner .ar{font-family:'Scheherazade',serif;font-size:19pt}
+.photo{width:46mm;height:46mm;border-radius:50%%;object-fit:cover;border:1.1mm solid %(gold)s;margin:10mm 0 5mm}
+.photo.placeholder{background:#e8e0c9}
+.contact .cname{font-size:21pt;margin:2mm 0 7mm}
+.ccard{width:100%%;border:.8mm solid %(green)s;border-radius:4mm;padding:4mm;text-align:center;margin-bottom:5mm;background:#fffdf3}
+.ccard.navy{border-color:%(navy)s}.ccard.purple{border-color:#6b4b9b}
+.ccard .lbl{font-size:13.5pt;font-weight:bold;color:%(navy)s}
+.ccard .ar{font-family:'Scheherazade',serif;font-size:16pt;color:#22303a;margin:1mm 0}
+.ccard .url{font-size:11pt;color:#6a6a5a;direction:ltr}
+.cdua{margin-top:auto;text-align:center}
+.cdua .ar{font-family:'Scheherazade',serif;font-size:18pt;color:%(navy)s}
+.cdua .en{font-size:12pt;font-weight:bold;color:%(navy)s;margin-top:1mm}
+.cfoot{height:.8mm;background:%(gold)s;width:100%%;margin-top:8mm}
+.pagenum{width:8mm;height:8mm;border-radius:50%%;background:%(navy)s;color:#fff;font-size:9pt;display:flex;align-items:center;justify-content:center;margin:4mm auto 0}
+</style></head><body>
+<div class="botbar"></div>
+<div class="topbar"><div class="line"></div><div class="tag">%(series_ar)s <span class="sep">·</span> %(series_en)s</div></div>
+
+<div class="cover">
+  <div class="cframe">
+    <div class="corner c1"></div><div class="corner c2"></div><div class="corner c3"></div><div class="corner c4"></div>
+    <div class="series-ar">%(series_ar)s</div>
+    <div class="series-en">%(series_en_upper)s</div>
+    <div class="pill-lesson">LESSON %(lesson_no)s</div>
+    <div class="title-box"><div class="t-ar">%(title_ar)s</div></div>
+    <div class="pill-en">%(title_en)s</div>
+    <div class="section-box"><div>%(lvl_code)s · %(lvl_en_short)s</div><div class="ar">%(lvl_ar)s</div></div>
+    <div class="cname">Imam Mohamed Refaei</div>
+    <div class="info">
+      <h3>معلومات الدرس · Lesson information</h3>
+      <table>
+        <tr><td class="k">Level</td><td class="v"><span dir="ltr">%(lvl_code)s — %(lvl_en)s</span></td></tr>
+        <tr><td class="k">Lesson</td><td class="v"><span dir="ltr">%(lesson_no)s — %(title_en)s</span></td></tr>
+        <tr><td class="k">What it covers</td><td class="v"><span dir="ltr">%(covers)s</span></td></tr>
+        <tr><td class="k">Words in this lesson</td><td class="v">%(words)s</td></tr>
+        <tr><td class="k">Words so far</td><td class="v">%(total)s</td></tr>
+      </table>
+    </div>
+    <div class="share">%(share_en)s</div>
+    <div class="rule-gold"></div>
+  </div>
+</div>
+
+<div class="page index"><h2>Index · الفهرس</h2><ul>%(index)s</ul></div>
+<div class="page">%(core)s%(addon_html)s</div>
+
+<div class="contact">
+  <div class="cbanner"><span>Contact the Sheikh</span><span class="ar">تَوَاصَلْ مَعَ الشَّيْخ</span></div>
+  %(photo)s
+  <div class="cname">Imam Mohamed Refaei</div>
+  <div class="ccard"><div class="lbl">WhatsApp: +20 111 194 1145</div><div class="ar">وَاتْسَاب</div><div class="url">https://wa.me/201111941145</div></div>
+  <div class="ccard navy"><div class="lbl">Website and lesson booking</div><div class="ar">الْمَوْقِعُ وَحَجْزُ الدُّرُوس</div><div class="url">https://mohamedrefaei.com</div></div>
+  <div class="ccard purple"><div class="lbl">All my pages</div><div class="ar">كُلُّ صَفَحَاتِي</div><div class="url">https://linktr.ee/Imammohamedrefaei</div></div>
+  <div class="cdua"><div class="ar">%(dua_ar)s</div><div class="en" dir="ltr">%(dua_en)s</div></div>
+  <div class="cfoot"></div>
+</div>
+</body></html>""" % dict(
+        fonts=font_css(), paper=PAPER, navy=NAVY, green=GREEN, gold=GOLD, pink=PINK, blue=BLUE, teal=TEAL, cream=CREAM,
+        title_ar=esc(title_ar), title_en=esc(title_en.upper()),
+        series_ar=esc(SERIES_AR), series_en=esc(SERIES_EN), series_en_upper=esc(SERIES_EN.upper()),
+        lvl_ar=esc(lvl_ar), lvl_en=esc(lvl_en), lvl_en_short=esc(lvl_en.split(":")[-1].strip() if ":" in lvl_en else lvl_en),
+        lvl_code=esc(lvl_code), lesson_no=str(lesson_no), covers=esc(covers), words=str(lesson_words), total=str(total_words),
+        share_en=esc(SHARE_EN), dua_ar=esc(DUA_AR), dua_en=esc(DUA_EN),
+        index="".join(index_items), core="".join(core),
+        addon_html=('<div class="addon-break"><div class="addon-head">زيادة لمن أراد<span class="en">More, for those who wish</span></div>%s</div>' % "".join(addon)) if addon else "",
+        photo=photo_html)
+    return doc
+
+
+def print_pdf(html_path, pdf_path):
+    """Render one HTML file to PDF through headless Chrome (CDP Page.printToPDF)."""
+    port = 9700 + int(time.time()) % 200
+    prof = tempfile.mkdtemp(prefix="pdfprof")
+    chrome = subprocess.Popen(["google-chrome", "--headless=new", "--remote-debugging-port=%d" % port,
+                               "--user-data-dir=" + prof, "--no-sandbox", "--disable-gpu",
+                               "--font-render-hinting=none", "--hide-scrollbars", "about:blank"],
+                              stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        ws_url = None
+        for _ in range(80):
+            try:
+                d = json.load(urllib.request.urlopen("http://127.0.0.1:%d/json/list" % port))
+                t = [x for x in d if x["type"] == "page"]
+                if t:
+                    ws_url = t[0]["webSocketDebuggerUrl"]
+                    break
+            except Exception:
+                pass
+            time.sleep(0.25)
+        import websocket
+        ws = websocket.create_connection(ws_url, timeout=180)
+        mid = [0]
+
+        def cmd(m, p=None):
+            mid[0] += 1
+            ws.send(json.dumps({"id": mid[0], "method": m, "params": p or {}}))
+            while True:
+                r = json.loads(ws.recv())
+                if r.get("id") == mid[0]:
+                    return r.get("result", {})
+
+        cmd("Page.enable")
+        cmd("Page.navigate", {"url": "file://" + html_path})
+        time.sleep(2.5)
+        cmd("Runtime.evaluate", {"expression": "document.fonts.ready.then(()=>1)", "awaitPromise": True})
+        res = cmd("Page.printToPDF", {
+            "printBackground": True, "paperWidth": 8.27, "paperHeight": 11.69,
+            "marginTop": 0.55, "marginBottom": 0.63, "marginLeft": 0.47, "marginRight": 0.47,
+            "displayHeaderFooter": True, "headerTemplate": "<div></div>",
+            "footerTemplate": '<div style="width:100%;text-align:center;font-family:Arial"><span style="display:inline-block;min-width:14px;height:14px;line-height:14px;border-radius:7px;background:#1b2a6b;color:#ffffff;font-size:8px;text-align:center"><span class="pageNumber"></span></span></div>',
+            "preferCSSPageSize": False})
+        with open(pdf_path, "wb") as fh:
+            fh.write(base64.b64decode(res["data"]))
+        ws.close()
+    finally:
+        chrome.terminate()
+
+
+def build(lesson_id, levels):
+    for lvl, data in levels:
+        for ls in data["lessons"]:
+            if ls["id"] == lesson_id:
+                photo = None
+                p = os.path.join(AR, "pdf-photo.png")
+                if os.path.exists(p):
+                    photo = "file://" + p
+                doc = build_html(ls, lvl, running_total(levels, lesson_id), word_count(ls), ls.get("order") or 0, photo)
+                os.makedirs(OUT, exist_ok=True)
+                tmp = "/tmp/pdf-%s.html" % lesson_id
+                open(tmp, "w", encoding="utf-8").write(doc)
+                out = os.path.join(OUT, lesson_id + ".pdf")
+                print_pdf(tmp, out)
+                print("built", out, os.path.getsize(out), "bytes")
+                return True
+    print("no such lesson:", lesson_id)
+    return False
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith("-")]
+    levels = load_levels()
+    if "--all" in sys.argv:
+        ids = [ls["id"] for _, d in levels for ls in d["lessons"] if ls.get("status") == "ready"]
+    else:
+        ids = args
+    for i in ids:
+        build(i, levels)
+
+
+if __name__ == "__main__":
+    main()

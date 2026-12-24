@@ -32,6 +32,8 @@
 .lsn-wrap{max-width:880px;margin:0 auto;padding:24px 5% 70px}
 h2.lsn-h2{font-size:19px;margin:28px 0 10px;color:#092b24}
 .addon-break{border:0;border-top:2px dashed #d6ad58;margin:38px 0 0}
+.pdf-row{margin:26px 0 0;text-align:center}
+.pdf-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 26px;border-radius:12px;background:#092b24;color:#faf8f1;font-weight:bold;font-size:16px;text-decoration:none}
 .addon-block{margin:18px 0 0;padding:16px 14px 8px;background:#fbf8ef;border:1px solid #e8dfc6;border-radius:18px}
 .addon-head{display:flex;align-items:center;gap:8px;margin:0 0 4px}
 h2.addon-h2{font-size:20px;margin:0;color:#092b24}
@@ -394,6 +396,15 @@ function render(lesson,levelData){
       addonBox().appendChild(box);
     });
   }
+  /* the lesson as a designed PDF, once it exists */
+  var pdfUrl="/assets/arabic/pdf/"+encodeURIComponent(lesson.id)+".pdf";
+  fetch(pdfUrl,{method:"HEAD",cache:"no-store"}).then(function(r){
+    if(!r.ok)return;
+    var row=el("div","pdf-row");
+    var a=el("a","pdf-btn",t("Download the lesson PDF","تحميل الدرس PDF"));
+    a.href=pdfUrl; a.setAttribute("download",""); a.setAttribute("rel","noopener");
+    row.appendChild(a); body.appendChild(row);
+  }).catch(function(){});
 }
 
 function exercise(x,i){
