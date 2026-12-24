@@ -590,16 +590,36 @@ PAGINATE_JS = r"""
     var p = sh.querySelector('.pnum');
     if (p) p.textContent = String(i + 1);
   });
-  Array.prototype.forEach.call(document.querySelectorAll('.index a[href^="#"]'), function(a){
-    var id = a.getAttribute('href').slice(1);
-    var t = document.getElementById(id);
-    var pg = a.parentNode.querySelector('.ix-pg');
-    if (!t || !pg) return;
-    var host = t;
-    while (host && !host.classList.contains('sheet')) host = host.parentNode;
-    var i = all.indexOf(host);
-    if (i >= 0) pg.textContent = String(i + 1);
-  });
+  var idxBodies = Array.prototype.slice.call(document.querySelectorAll('.sh-body.index'));
+  if (idxBodies.length) {
+    var lists = idxBodies.map(function(b){ return b.querySelector('ul'); });
+    var items = [];
+    lists.forEach(function(ul){ Array.prototype.forEach.call(ul.children, function(li){ items.push(li); }); });
+    items.forEach(function(li, n){
+      li.setAttribute('data-order', String(n));
+      var a = li.querySelector('a[href^="#"]');
+      var pg = li.querySelector('.ix-pg');
+      var num = 999;
+      if (a && pg) {
+        var t = document.getElementById(a.getAttribute('href').slice(1));
+        var host = t;
+        while (host && !host.classList.contains('sheet')) host = host.parentNode;
+        var i = all.indexOf(host);
+        if (i >= 0) { num = i + 1; pg.textContent = String(num); }
+      }
+      li.setAttribute('data-page', String(num));
+    });
+    items.sort(function(x, y){
+      var px = +x.getAttribute('data-page'), py = +y.getAttribute('data-page');
+      if (px !== py) return px - py;
+      return (+x.getAttribute('data-order')) - (+y.getAttribute('data-order'));
+    });
+    var per = Math.ceil(items.length / lists.length);
+    lists.forEach(function(ul){ ul.innerHTML = ''; });
+    items.forEach(function(li, n){
+      lists[Math.min(lists.length - 1, Math.floor(n / per))].appendChild(li);
+    });
+  }
   var bad = [];
   all.forEach(function(sh, i){
     var b = sh.querySelector('.sh-body');
