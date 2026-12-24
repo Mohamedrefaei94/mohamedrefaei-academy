@@ -380,7 +380,7 @@
     bar.appendChild(back);
     bar.appendChild(el("div", "ag-meta", "Stage " + s.n + " · Lesson " + L.n + " of " + s.lessons.length));
     if (L.audio) {
-      var lb = el("button", "ag-btn ghost", "Listen");
+      var lb = el("button", "ag-btn ghost", L.audioLabel || "Listen");
       lb.type = "button";
       lb.onclick = function () { play(L.audio); };
       bar.appendChild(lb);

@@ -116,9 +116,9 @@ window.AG_READ = (function () {
         id: cfg.id + "-" + (i + 1), n: i + 1,
         title: x.name + " with " + cfg.title.toLowerCase(),
         sub: marked + " — read \"" + cfg.soundWith(x) + "\".",
-        audio: letterAudio(L.indexOf(x)), trace: marked,
+        audio: letterAudio(L.indexOf(x)), audioLabel: "Letter name", trace: marked,
         teach: { ar: marked, en: cfg.soundWith(x),
-          lines: [cfg.intro, "Read " + x.name + " with the " + cfg.title.toLowerCase() + ": \"" + cfg.soundWith(x) + "\".", cfg.tip] },
+          lines: [cfg.intro, "Read " + x.name + " with the " + cfg.title.toLowerCase() + ": \"" + cfg.soundWith(x) + "\".", "The button plays the letter's name; the " + cfg.title.toLowerCase() + " sound is the one you say.", cfg.tip] },
         practice: [
           { q: "Which one is " + x.name + " with the " + cfg.title.toLowerCase() + "?", opts: oa.opts, a: oa.a },
           { q: "What mark is on this letter?", show: { ar: marked }, opts: ob.opts, a: ob.a }

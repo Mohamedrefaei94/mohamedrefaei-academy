@@ -1,0 +1,21 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">run</pre>
+<iframe id="f" src="/read/" style="width:420px;height:900px"></iframe>
+<script>
+setTimeout(async function(){
+  var out=document.getElementById("out"), L=[];
+  var d=document.getElementById("f").contentDocument,w=document.getElementById("f").contentWindow;
+  var R=w.AcademyRead, ost=w.setTimeout;
+  w.setTimeout=function(fn,ms){return ost(fn,0);};
+  w.addEventListener("error",function(e){ L.push("ERROR: "+e.message+" @"+(e.filename||"").split("/").pop()+":"+e.lineno); });
+  var tick=function(){return new Promise(function(r){ost(r,1);});};
+  var root=d.getElementById("read-root");
+  var les=R.lessons.filter(function(x){return x.id==="tanween-4";})[0];
+  L.push("practice0="+JSON.stringify(les.practice[0]).slice(0,300));
+  R.openLesson(root,"tanween-4",{});
+  await tick();
+  var pb=[].slice.call(d.querySelectorAll(".ag-actions button")).filter(function(b){return /Practise/.test(b.textContent);})[0];
+  pb.click(); await tick(); await tick();
+  L.push("stage-html="+d.querySelector(".ag-stage").innerHTML.slice(0,400));
+  out.textContent=L.join("\n");
+},3000);
+</script></body></html>
