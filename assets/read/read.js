@@ -211,11 +211,11 @@
       });
       var cover = inkPixels.length ? covered / inkPixels.length : 0;
       var onLetter = (inside + outside) ? inside / (inside + outside) : 0;
-      var ok = cover >= 0.45 && onLetter >= 0.6;
+      var ok = cover >= 0.3 && onLetter >= 0.45;
       fb.className = "ag-fb " + (ok ? "ok" : "no");
       fb.textContent = ok
         ? "Good tracing. You followed the letter."
-        : "Follow the grey letter with your finger, then try again.";
+        : "Nearly there. Follow the grey letter once more, slowly.";
       if (ok && onDone) onDone(cover, onLetter);
       return { cover: cover, onLetter: onLetter, ok: ok };
     }
