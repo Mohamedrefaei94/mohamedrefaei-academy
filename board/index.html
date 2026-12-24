@@ -963,13 +963,14 @@ function handleBookFile(f){
 var bookFileBound=false;
 function bindBookFile(){
   if(bookFileBound)return;bookFileBound=true;
-  var inp=document.getElementById("bookFile");
-  if(!inp)return;
-  inp.addEventListener("change",function(){
+  /* delegated: the file input lives at the end of the page, after this script runs */
+  document.addEventListener("change",function(e){
+    var inp=e.target;
+    if(!inp||inp.id!=="bookFile")return;
     var f=inp.files&&inp.files[0];
     closeSheet();
-    try{handleBookFile(f);}finally{setTimeout(function(){try{inp.value="";}catch(e){}},800);}
-  });
+    try{handleBookFile(f);}finally{setTimeout(function(){try{inp.value="";}catch(err){}},800);}
+  },true);
 }
 function openPdfImport(){bindBookFile();closeSheet();toast(L("Choose the PDF from Files","اختار الـPDF من الملفات"));}
 function openKeys(){
