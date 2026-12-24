@@ -138,6 +138,16 @@ body.compact .tb[data-tool="brush"],body.compact .tb[data-tool="chalk"],body.com
 .tp-grp .tb,.tp-grp .sw{pointer-events:auto}
 .tp-grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .tp-grp .tp-h{flex:1 0 100%}
+.tp-grp .lbl{display:none!important}
+.tpcard[dir="ltr"]{text-align:left}
+.tpcard[dir="ltr"] h3{text-align:left}
+.tpcard[dir="ltr"] .tp-h{text-align:left}
+.tpcard[dir="ltr"] .row{justify-content:flex-start!important}
+.tpcard[dir="rtl"] h3{text-align:right}
+@media(max-width:560px){
+  #sheet{padding:6px!important;align-items:flex-start!important}
+  .tpcard{max-height:calc(100vh - 12px)!important;padding-bottom:26px!important}
+}
 /* ===== vivid board chrome (board only) ===== */
 body{background:#eef3fb}
 .tools{background:linear-gradient(180deg,#ffffff 0%,#eef4ff 100%);border-bottom:3px solid #2f6fed;box-shadow:0 4px 14px #2f6fed1f}
@@ -2272,7 +2282,7 @@ function openToolPanel(){
     html+='<div class="tp-grp"><div class="tp-h">'+t+'</div>'+g.innerHTML+'</div>';
   });
   openSheet('<h3>كل الأدوات</h3><div id="tpBody">'+html+'</div><div class="row" style="justify-content:center;margin-top:12px"><button class="ghost" id="tpClose">تم</button></div>');
-  var card=document.querySelector(".sheet .card");if(card)card.classList.add("tpcard");
+  var card=document.querySelector(".sheet .card");if(card){card.classList.add("tpcard");card.setAttribute("dir",(window.__blang==="ar")?"rtl":"ltr");}
   var c=$("tpClose");if(c)c.onclick=closeSheet;
 }
 document.addEventListener("click",function(e){
