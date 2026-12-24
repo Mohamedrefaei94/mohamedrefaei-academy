@@ -2012,8 +2012,10 @@ function startRec(withCam){
       var pipSize=(window.innerWidth>=700)?200:150;
       var stR=document.getElementById("stage").getBoundingClientRect();
       var stTop=Math.round(stR.top)+14,stLeft=Math.round(stR.left)+14,stRight=Math.round(stR.right)-14,stBottom=Math.round(stR.bottom)-14;
-      pip.style.cssText="position:fixed;right:"+(window.innerWidth-stRight)+"px;top:"+stTop+"px;width:"+pipSize+"px;height:"+pipSize+"px;border-radius:50%;overflow:hidden;border:3px solid #d6ad58;z-index:700;box-shadow:0 8px 24px #0004;touch-action:none;cursor:move;background:#000";
+      var pipW=Math.round(pipSize*1.25),pipH=pipSize;
+      pip.style.cssText="position:fixed;right:"+(window.innerWidth-stRight)+"px;top:"+stTop+"px;width:"+pipW+"px;height:"+pipH+"px;border-radius:"+Math.round(pipH*0.14)+"px;overflow:hidden;border:3px solid #d6ad58;z-index:700;box-shadow:0 8px 24px #0004;touch-action:none;cursor:move;background:#000";
       v.style.cssText="width:100%;height:100%;object-fit:cover;transform:scaleX(-1);transform-origin:50% 42%";
+      pip.style.aspectRatio=String(pipW)+"/"+String(pipH);
       pip.appendChild(v);document.body.appendChild(pip);
       function applyCamZoom(){
         try{v.style.transform="scaleX(-1) scale("+camZoom.toFixed(2)+")";}catch(e){}
@@ -2064,14 +2066,21 @@ function startRec(withCam){
       if(pip&&v.videoWidth){
         var pr=pip.getBoundingClientRect();
         var d3=Math.max(60,pr.width/window.innerWidth*1280);
+        var d3h=Math.max(60,pr.height/window.innerHeight*720);
         var px=pr.left/window.innerWidth*1280,py=pr.top/window.innerHeight*720;
         var z=camZoom||1,sw=v.videoWidth/z,sh=v.videoHeight/z;
         var sx=(v.videoWidth-sw)/2,sy=(v.videoHeight-sh)/2;
+        var rr=Math.min(d3,d3h)*0.14;
         c.save();
-        c.beginPath();c.arc(px+d3/2,py+d3/2,d3/2,0,Math.PI*2);c.closePath();c.clip();
-        c.drawImage(v,sx,sy,sw,sh,px,py,d3,d3);
+        c.beginPath();
+        if(c.roundRect){c.roundRect(px,py,d3,d3h,rr);}
+        else{c.moveTo(px+rr,py);c.lineTo(px+d3-rr,py);c.quadraticCurveTo(px+d3,py,px+d3,py+rr);c.lineTo(px+d3,py+d3h-rr);c.quadraticCurveTo(px+d3,py+d3h,px+d3-rr,py+d3h);c.lineTo(px+rr,py+d3h);c.quadraticCurveTo(px,py+d3h,px,py+d3h-rr);c.lineTo(px,py+rr);c.quadraticCurveTo(px,py,px+rr,py);}
+        c.closePath();c.clip();
+        c.drawImage(v,sx,sy,sw,sh,px,py,d3,d3h);
         c.restore();
-        c.beginPath();c.arc(px+d3/2,py+d3/2,d3/2,0,Math.PI*2);c.strokeStyle="#d6ad58";c.lineWidth=4;c.stroke();
+        c.beginPath();
+        if(c.roundRect){c.roundRect(px,py,d3,d3h,rr);}else{c.rect(px,py,d3,d3h);}
+        c.strokeStyle="#d6ad58";c.lineWidth=4;c.stroke();
       }
       c.fillStyle="#b23b3b";c.beginPath();c.arc(28,28,8,0,Math.PI*2);c.fill();
       c.fillStyle="#092b24";c.font="bold 18px Arial";c.textAlign="left";c.textBaseline="middle";
