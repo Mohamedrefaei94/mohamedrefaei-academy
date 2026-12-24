@@ -1,0 +1,50 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#faf8f1;color:#26342e;line-height:1.85;font-size:19px}
+a{color:#092b24}
+header{background:#092b24;color:#fff;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#d6ad58;font-weight:bold;font-size:22px;line-height:1}
+.logo-mark{height:52px;width:52px;border-radius:50%;object-fit:cover;background:#0d3a30}
+.logo-text{display:flex;flex-direction:column;line-height:1.02;gap:2px}
+.logo-text .lg-academy{font-size:.80em;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
+.logo-text .lg-name{font-family:"Great Vibes","Segoe Script","Brush Script MT",cursive;font-size:1.12em;font-weight:400;color:#d6ad58;direction:ltr}
+header nav{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+header nav a{color:#fff;text-decoration:none;font-size:17px}
+header nav a:hover{color:#d6ad58}
+.lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9px;padding:8px 14px;font-weight:bold;font-size:15px;cursor:pointer}
+main{max-width:900px;margin:0 auto;padding:40px 6% 70px}
+h1{color:#092b24;font-size:38px;line-height:1.3;margin-bottom:10px}
+.sub{color:#5a6b62;font-size:19px;margin-bottom:26px}
+h2{color:#092b24;font-size:26px;margin:34px 0 12px;padding-bottom:6px;border-bottom:2px solid #e6dfc9}
+ul{margin:0 0 8px 0;padding-inline-start:22px}
+li{margin:9px 0}
+.box{background:#fff;border:1px solid #e6dfc9;border-radius:14px;padding:20px 22px;margin:18px 0}
+.stat{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0}
+.stat div{flex:1;min-width:180px;background:#092b24;color:#faf8f1;border-radius:14px;padding:16px 18px;text-align:center}
+.stat b{display:block;color:#d6ad58;font-size:30px;line-height:1.2}
+.stat span{font-size:15px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 10px}
+.btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:bold;font-size:18px;padding:15px 24px;border-radius:10px;line-height:1}
+.btn.trial{background:#d6ad58;color:#092b24}
+.btn.wa{background:#092b24;color:#d6ad58;border:2px solid #d6ad58}
+.btn.mail{background:#fff;color:#092b24;border:2px solid #092b24}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+.grid a{display:block;background:#fff;border:1px solid #e6dfc9;border-radius:12px;padding:16px 18px;text-decoration:none;color:#092b24;font-weight:bold}
+.grid a span{display:block;font-weight:normal;color:#5a6b62;font-size:15px;margin-top:4px}
+footer{background:#092b24;color:#fff;text-align:center;padding:28px 6%;font-size:16px}
+footer a{color:#d6ad58}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin:14px 0}
+.steps li:before{content:counter(s);position:absolute;inset-inline-start:0;top:2px;width:30px;height:30px;border-radius:50%;background:#d6ad58;color:#092b24;font-weight:bold;text-align:center;line-height:30px}
+.q{font-weight:bold;color:#092b24;margin-top:22px;font-size:20px}
+.a{color:#3d4a44}
+@media(max-width:650px){
+  body{font-size:18px}
+  h1{font-size:29px}
+  h2{font-size:22px}
+  .grid{grid-template-columns:1fr}
+  .logo{font-size:15px;gap:8px}
+  .logo-mark{height:38px;width:38px;flex:0 0 38px}
+  .logo-text .lg-academy{font-size:11px;letter-spacing:.09em;white-space:nowrap}
+  .logo-text .lg-name{font-size:15px;white-space:nowrap}
+  header nav a{font-size:15px}
+}

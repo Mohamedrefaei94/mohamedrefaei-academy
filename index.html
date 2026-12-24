@@ -4,6 +4,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#092b24">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){});});}</script>
 <title>ELREFAEI ACADEMY | Islamic Knowledge &amp; Education</title>
 <meta name="description" content="ELREFAEI ACADEMY — Quran, Tajweed, Arabic and Islamic Studies with Imam Mohamed Refaei. Structured lessons, ijazah in Quran recitation, 8,600+ lessons taught.">
 <meta property="og:site_name" content="ELREFAEI ACADEMY">
@@ -48,6 +52,12 @@ section{padding:70px 7%}
 .cta{background:#103d32;color:white;text-align:center}
 .cta h2{color:#d6ad58;font-size:32px;margin-bottom:15px}
 footer{background:#092b24;color:white;text-align:center;padding:25px}
+.btn.gold-outline{background:transparent;color:#d6ad58;border:2px solid #d6ad58}
+.series-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:8px}
+.series-card{display:block;background:#fff;border:1px solid #e6dfc9;border-radius:14px;padding:20px 22px;text-decoration:none;color:#092b24;font-size:19px;line-height:1.5;transition:border-color .15s}
+.series-card:hover{border-color:#d6ad58}
+.series-card b{display:block;font-size:20px;color:#092b24}
+.series-card span{display:block;font-size:16px;color:#5a6b62;margin-top:6px}
 header{position:sticky;top:0;z-index:900;background:#092b24;box-shadow:0 6px 20px #0000002e}
 html{scroll-padding-top:150px}
 @media(max-width:900px){html{scroll-padding-top:210px}}
@@ -248,6 +258,58 @@ img{max-width:100%}
 <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="theme-color" content="#092b24">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://mohamedrefaei.com/#organization",
+      "name": "ELREFAEI ACADEMY",
+      "url": "https://mohamedrefaei.com/",
+      "email": "contact@mohamedrefaei.com",
+      "description": "Online academy for Quran, Tajweed, Arabic and Islamic Studies, taught by Imam Mohamed Refaei.",
+      "founder": { "@id": "https://mohamedrefaei.com/#person" },
+      "sameAs": [
+        "https://www.youtube.com/channel/UCci3gM1QxKK3iSbJjwLoOfQ",
+        "https://www.instagram.com/imammohamedrefaei/",
+        "https://www.tiktok.com/@imam.mohamed.refa",
+        "https://x.com/mohamedrefaei94"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://mohamedrefaei.com/#person",
+      "name": "Imam Mohamed Refaei",
+      "jobTitle": "Imam and Quran teacher",
+      "worksFor": { "@id": "https://mohamedrefaei.com/#organization" },
+      "knowsLanguage": ["ar", "en"],
+      "description": "Imam and teacher with an ijazah in Quran recitation, teaching Quran, Tajweed, Arabic and Islamic Studies to non-Arabic speakers."
+    },
+    {
+      "@type": "Course",
+      "name": "Quran & Tajweed",
+      "description": "One-to-one online Quran recitation and Tajweed lessons.",
+      "provider": { "@id": "https://mohamedrefaei.com/#organization" },
+      "inLanguage": ["ar", "en"]
+    },
+    {
+      "@type": "Course",
+      "name": "Arabic Language",
+      "description": "Arabic reading, writing, grammar and speaking for non-Arabic speakers.",
+      "provider": { "@id": "https://mohamedrefaei.com/#organization" },
+      "inLanguage": ["ar", "en"]
+    },
+    {
+      "@type": "Course",
+      "name": "Islamic Studies",
+      "description": "Aqeedah, Hadith, Fiqh, Seerah and Islamic manners.",
+      "provider": { "@id": "https://mohamedrefaei.com/#organization" },
+      "inLanguage": ["ar", "en"]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header>
@@ -276,7 +338,8 @@ img{max-width:100%}
 <p class="hero-proof" data-en="Ijazah in Quran recitation · 8,600+ lessons taught · 5.0 ★ from 73 reviews" data-ar="إجازة في القرآن الكريم · أكثر من ٨٦٠٠ درس · ٥.٠ ★ من ٧٣ تقييمًا">Ijazah in Quran recitation · 8,600+ lessons taught · 5.0 ★ from 73 reviews</p>
 <p data-en="Learn the Quran, Tajweed, Arabic Language and Islamic Studies through structured lessons and authentic knowledge." data-ar="تعلم القرآن الكريم والتجويد واللغة العربية والعلوم الإسلامية من خلال دروس منظمة وعلم نافع موثوق.">Learn the Quran, Tajweed, Arabic Language and Islamic Studies through structured lessons and authentic knowledge.</p>
 <div class="buttons">
-<a class="btn gold" href="#academy" data-en="Explore the Academy" data-ar="اكتشف الأكاديمية">Explore the Academy</a>
+<a class="btn gold" href="https://wa.me/201111941145?text=Assalamu%20alaikum%2C%20I%20would%20like%20to%20book%20a%20free%20trial%20lesson%20with%20ELREFAEI%20ACADEMY." target="_blank" rel="noopener" data-en="Book a free trial lesson" data-ar="احجز حصة تجريبية مجانية">Book a free trial lesson</a>
+<a class="btn gold-outline" href="#academy" data-en="Explore the Academy" data-ar="اكتشف الأكاديمية">Explore the Academy</a>
 <a class="btn whatsapp" href="https://wa.me/201111941145?text=Assalamu%20Alaikum%2C%20I%20would%20like%20to%20book%20a%20lesson." target="_blank">WhatsApp – Book a Lesson</a>
 <a class="btn btn-mail" href="mailto:contact@mohamedrefaei.com"><span data-en="Email – Contact the Sheikh" data-ar="إيميل – تواصل مع الشيخ">Email – Contact the Sheikh</span></a>
 <a class="btn btn-board" href="/board"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.2 2h13.6A2.6 2.6 0 0 1 21.4 4.6v8.3a2.6 2.6 0 0 1-2.6 2.6h-4v1.1h2.9v1.9h-2.3L12 22l-3.4-3.5H6.3v-1.9h2.9v-1.1h-4A2.6 2.6 0 0 1 2.6 12.9V4.6A2.6 2.6 0 0 1 5.2 2Zm0 2.1a.5.5 0 0 0-.5.5v8.3c0 .28.22.5.5.5h13.6a.5.5 0 0 0 .5-.5V4.6a.5.5 0 0 0-.5-.5H5.2Z"/><path fill="currentColor" d="M6.4 5.9h6v1.7h-6zM6.4 9.2h8.8v1.7H6.4z"/></svg><span data-en="Open the board" data-ar="افتح السبورة">Open the board</span></a>
@@ -299,6 +362,18 @@ img{max-width:100%}
 <div class="section-title"><h2 data-en="Knowledge Library" data-ar="المكتبة العلمية">Knowledge Library</h2><p data-en="Browse by topic." data-ar="اختار القسم اللي يهمك.">Browse by topic.</p></div>
 <div class="cards" id="library-cards"><p class="muted">Loading…</p></div>
 <p style="text-align:center;margin-top:26px"><a href="/library" data-en="View all categories →" data-ar="كل الأقسام ←" style="color:#d6ad58;font-weight:bold;text-decoration:none">View all categories →</a></p>
+</section>
+
+
+<section id="series">
+<div class="section-title"><h2 data-en="Study Series" data-ar="السلاسل العلمية">Study Series</h2><p data-en="Each series is a structured programme with its own lessons, from beginning to end." data-ar="كل سلسلة برنامج منظم بدروسه من الأول للآخر.">Each series is a structured programme with its own lessons, from beginning to end.</p></div>
+<div class="series-grid">
+<a class="series-card" href="/series/stories-of-the-prophets" data-en="Stories of the Prophets" data-ar="قصص الأنبياء"><b>Stories of the Prophets</b><span data-en="The prophets' lives with their lessons" data-ar="سير الأنبياء مع عبرتها">The prophets' lives with their lessons</span></a>
+<a class="series-card" href="/series/aqeedah-of-the-muslim" data-en="Aqeedah of the Muslim" data-ar="عقيدة المسلم"><b>Aqeedah of the Muslim</b><span data-en="What every Muslim believes" data-ar="اللي كل مسلم يعتقده">What every Muslim believes</span></a>
+<a class="series-card" href="/series/how-to-read-quran" data-en="How to Read the Quran" data-ar="كيف أقرأ القرآن"><b>How to Read the Quran</b><span data-en="From the letters to fluent recitation" data-ar="من الحروف للتلاوة المتقنة">From the letters to fluent recitation</span></a>
+<a class="series-card" href="/series/habibullah" data-en="Habibullah — The Seerah" data-ar="حبيب الله — السيرة"><b>Habibullah — The Seerah</b><span data-en="The life of the Prophet ﷺ" data-ar="حياة النبي ﷺ">The life of the Prophet ﷺ</span></a>
+<a class="series-card" href="/series/adab-encyclopedia" data-en="Encyclopedia of Adab" data-ar="موسوعة الآداب والأخلاق"><b>Encyclopedia of Adab</b><span data-en="Manners for every part of life" data-ar="آداب في كل جزء من الحياة">Manners for every part of life</span></a>
+</div>
 </section>
 
 <section class="academy" id="academy">
