@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academy Games | ELREFAEI ACADEMY</title>
+<meta name="description" content="Fourteen calm learning games for Quran and Arabic: letters, words, short surahs, and the Hajji Game. English instructions, Arabic only as the lesson itself.">
+<link rel="canonical" href="https://mohamedrefaei.com/games">
+<link rel="alternate" hreflang="en" href="https://mohamedrefaei.com/games">
+<link rel="alternate" hreflang="ar" href="https://mohamedrefaei.com/games">
+<link rel="alternate" hreflang="x-default" href="https://mohamedrefaei.com/games">
+<meta property="og:site_name" content="ELREFAEI ACADEMY">
+<meta property="og:title" content="Academy Games | ELREFAEI ACADEMY">
+<meta property="og:description" content="Fourteen calm learning games for Quran and Arabic, with a recorded Masha' Allah on every success.">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#092b24">
+<link rel="stylesheet" href="/assets/pages.css">
+<link rel="stylesheet" href="/assets/games/games.css">
+<style>
+.g-hero{background:linear-gradient(120deg,#092b24,#185443);color:#fff;padding:44px 6% 40px;text-align:center}
+.g-hero h1{color:#d6ad58;font-size:clamp(28px,5vw,42px);margin:0 0 8px}
+.g-hero p{max-width:640px;margin:0 auto;color:#e3eee8;font-size:17px}
+.g-wrap{max-width:1160px;margin:0 auto;padding:26px 5% 60px}
+.g-note{max-width:900px;margin:0 auto;color:#5b6b63;font-size:15px;text-align:center;padding:0 6%}
+</style>
+<script defer src="/assets/pages.js"></script>
+</head>
+<body>
+<header>
+  <a class="logo" href="/#home" aria-label="ELREFAEI ACADEMY - home">
+    <img class="logo-mark" src="/assets/logo-mark.webp" alt="" width="512" height="512">
+    <span class="logo-text"><span class="lg-academy">ELREFAEI ACADEMY</span><span class="lg-name">Imam Mohamed Refaei</span></span>
+  </a>
+  <nav>
+    <a href="/#academy" data-en="Academy" data-ar="الأكاديمية">Academy</a>
+    <a href="/board" data-en="Board" data-ar="السبورة">Board</a>
+    <a href="/games" data-en="Games" data-ar="الألعاب">Games</a>
+    <a href="/questions" data-en="Questions" data-ar="الأسئلة الإسلامية">Questions</a>
+    <a href="/#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+    <button class="lang-btn" id="langBtn" onclick="toggleLang()">العربية</button>
+  </nav>
+</header>
+<div class="g-hero">
+  <h1>Academy Games</h1>
+  <p>Fourteen games for the letters, the words and the short surahs. Everything is in English, and the Arabic you see is the lesson itself, with its English meaning under it.</p>
+</div>
+<main class="g-wrap" style="max-width:1160px">
+  <div id="ag-root"></div>
+</main>
+<p class="g-note">No music, no betting, no images of living beings. A recorded Masha' Allah on every success and a gentle Try again, for ages five and up.</p>
+<footer>
+  <p>&copy; 2026 ELREFAEI ACADEMY. All Rights Reserved.</p>
+  <p>Imam Mohamed Refaei &middot; Islamic Knowledge &amp; Education</p>
+  <p><a href="mailto:contact@mohamedrefaei.com">contact@mohamedrefaei.com</a></p>
+</footer>
+<script src="/assets/games/data.js"></script>
+<script src="/assets/games/questions.js"></script>
+<script src="/assets/games/games.js"></script>
+<script>
+(function(){
+  var root=document.getElementById("ag-root");
+  if(!root||!window.AcademyGames)return;
+  function route(){
+    var id=(location.hash||"").replace("#","");
+    if(id==="questions"){AcademyGames.mountQuestions(root,{onBack:function(){location.hash="";}});return;}
+    var known=AcademyGames.games.some(function(g){return g.id===id;});
+    if(known){AcademyGames.play(id,root,{});return;}
+    AcademyGames.mountHub(root,{hideTitle:true});
+  }
+  window.addEventListener("hashchange",route);
+  route();
+})();
+</script>
+</body>
+</html>

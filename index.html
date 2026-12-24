@@ -318,6 +318,7 @@ img{max-width:100%}
 <a href="#about" data-en="About" data-ar="من أنا">About</a>
 <a href="#academy" data-en="Academy" data-ar="الأكاديمية">Academy</a>
 <a href="#library" data-en="Library" data-ar="المكتبة">Library</a>
+<a href="/games" data-en="Games" data-ar="الألعاب">Games</a>
 <a class="nav-board" href="/board"><svg class="nav-ico" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path fill="currentColor" d="M5.2 2h13.6A2.6 2.6 0 0 1 21.4 4.6v8.3a2.6 2.6 0 0 1-2.6 2.6h-4v1.1h2.9v1.9h-2.3L12 22l-3.4-3.5H6.3v-1.9h2.9v-1.1h-4A2.6 2.6 0 0 1 2.6 12.9V4.6A2.6 2.6 0 0 1 5.2 2Zm0 2.1a.5.5 0 0 0-.5.5v8.3c0 .28.22.5.5.5h13.6a.5.5 0 0 0 .5-.5V4.6a.5.5 0 0 0-.5-.5H5.2Z"/><path fill="currentColor" d="M6.4 5.9h6v1.7h-6zM6.4 9.2h8.8v1.7H6.4z"/></svg><span data-en="Board" data-ar="السبورة">Board</span></a>
 <a href="reviews" data-en="Reviews" data-ar="التقييمات">Reviews</a>
 <a href="account" data-en="My account" data-ar="حسابي">My account</a>
@@ -386,6 +387,35 @@ img{max-width:100%}
 
 
 
+
+<style>
+.play-grid{display:grid;grid-template-columns:1fr;gap:18px;max-width:1000px;margin:0 auto}
+@media(min-width:760px){.play-grid{grid-template-columns:1fr 1fr}}
+.play-card{display:flex;flex-direction:column;align-items:flex-start;gap:8px;background:#fff;border:1px solid #eae5d6;border-bottom:4px solid #d6ad58;border-radius:16px;padding:24px 22px;text-decoration:none;color:inherit;box-shadow:0 6px 22px #00000012;transition:transform .15s ease,box-shadow .15s ease}
+.play-card:hover{transform:translateY(-2px);box-shadow:0 10px 26px #0000001f}
+.play-ico{width:52px;height:52px;border-radius:14px;background:#f3efe2;color:#092b24;display:flex;align-items:center;justify-content:center}
+.play-ico svg{width:28px;height:28px}
+.play-card b{font-size:21px;color:#092b24}
+.play-card span.pc-t{font-size:16px;color:#5b6b63;line-height:1.6}
+.play-card em{font-style:normal;font-weight:bold;color:#092b24;border-bottom:2px solid #d6ad58;padding-bottom:2px;margin-top:4px;font-size:16px}
+</style>
+<section id="games">
+<div class="section-title"><h2 data-en="Games and Questions" data-ar="الألعاب والأسئلة الإسلامية">Games and Questions</h2><p data-en="Play, review and test yourself: fourteen games for the letters, the words and the short surahs, and Islamic questions in three levels." data-ar="العب وراجع واختبر نفسك: ١٤ لعبة للحروف والكلمات والسور القصيرة، وأسئلة إسلامية على ثلاثة مستويات.">Play, review and test yourself: fourteen games for the letters, the words and the short surahs, and Islamic questions in three levels.</p></div>
+<div class="play-grid">
+<a class="play-card" href="/games">
+<span class="play-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="11" rx="4"/><path d="M7 10v4M5 12h4"/><circle cx="16" cy="11" r="1.1" fill="currentColor" stroke="none"/><circle cx="18.5" cy="13.5" r="1.1" fill="currentColor" stroke="none"/></svg></span>
+<b data-en="Academy Games" data-ar="ألعاب الأكاديمية">Academy Games</b>
+<span class="pc-t" data-en="Letters, words, short surahs, the Hajji Game and more. A recorded Masha' Allah on every success." data-ar="حروف وكلمات وسور قصيرة ولعبة الحاج وأكثر. وفي كل نجاح «ما شاء الله» بصوت الشيخ.">Letters, words, short surahs, the Hajji Game and more. A recorded Masha' Allah on every success.</span>
+<em data-en="Play" data-ar="العب">Play</em>
+</a>
+<a class="play-card" href="/questions">
+<span class="play-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.2a2.6 2.6 0 1 1 3.6 2.4c-.7.3-1.1 1-1.1 1.8v.3"/><circle cx="12" cy="17" r="1" fill="currentColor" stroke="none"/></svg></span>
+<b data-en="Islamic Questions" data-ar="الأسئلة الإسلامية">Islamic Questions</b>
+<span class="pc-t" data-en="Beginner, Intermediate and Advanced. Ten questions a round, each answer with a one-line explanation and its source." data-ar="مبتدئ ومتوسط ومتقدم. عشرة أسئلة في كل جولة، وكل إجابة معها شرح في سطر ومصدرها.">Beginner, Intermediate and Advanced. Ten questions a round, each answer with a one-line explanation and its source.</span>
+<em data-en="Start" data-ar="ابدأ">Start</em>
+</a>
+</div>
+</section>
 
 <section class="top-video" id="top-video" hidden>
 <div class="section-title"><h2 id="top-video-title" data-en="Most watched" data-ar="الأكثر مشاهدة">Most watched</h2><p id="top-video-sub" data-en="The lesson watched most on YouTube." data-ar="أكثر درس اتشاف على يوتيوب.">The most watched lesson on YouTube.</p></div>

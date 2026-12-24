@@ -179,7 +179,7 @@ body{background:#eef3fb}
 .tb[data-tool="text"].on{background:#0f766e;border-color:#0f766e;color:#fff!important}
 .tb[data-tool="rect"],.tb[data-tool="circle"],.tb[data-tool="line"],.tb[data-tool="arrow"],.tb[data-tool="tri"],.tb[data-tool="star"],.tb[data-tool="rectF"],.tb[data-tool="circleF"],.tb[data-tool="auto"],.tb[data-tool="compass"],.tb[data-tool="stamp"]{color:#7c3aed;border-color:#e2d7fb}
 .tb[data-tool="rect"].on,.tb[data-tool="circle"].on,.tb[data-tool="line"].on,.tb[data-tool="arrow"].on,.tb[data-tool="tri"].on,.tb[data-tool="star"].on,.tb[data-tool="rectF"].on,.tb[data-tool="circleF"].on,.tb[data-tool="auto"].on,.tb[data-tool="compass"].on,.tb[data-tool="stamp"].on{background:#7c3aed;border-color:#7c3aed}
-#gamesBtn,#ytBtn,#pdfOpenBtn,#wheelBtn,#diceBtn,#timerBtn{color:#db2777;border-color:#fbd0e5}
+#gamesBtn,#questionsBtn,#ytBtn,#pdfOpenBtn,#wheelBtn,#diceBtn,#timerBtn{color:#db2777;border-color:#fbd0e5}
 #saveBtn,#openBtn,#pngBtn,#pdfBtn{color:#16a34a;border-color:#c6ecd2}
 #undo,#redo,#prevPage,#nextPage{color:#0891b2;border-color:#c5e9f2}
 #bgBtn,#nightBtn,#zenBtn,#bgPick{color:#b45309;border-color:#f7e0bd}
@@ -235,6 +235,7 @@ body.compact #recBtn{background:#dc2626;border-color:#dc2626;color:#fff!importan
   #zoomctl button{min-width:44px;height:44px;font-size:16px}
 }
 </style>
+<link rel="stylesheet" href="/assets/games/games.css">
 </head>
 <body>
 <header>
@@ -338,6 +339,7 @@ body.compact #recBtn{background:#dc2626;border-color:#dc2626;color:#fff!importan
     <button class="tb" id="recBtn" title="تسجيل الحلقة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="13" height="12" rx="2.5"/><path d="M15.5 10.5l6-3v9l-6-3z"/><circle cx="8.5" cy="12" r="2.2" fill="currentColor" stroke="none"/></svg></button>
     <button class="tb" id="sfxBtn" title="مؤثرات صوتية"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L13 5v14L7.5 14.5H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg></button>
     <button class="tb" id="gamesBtn" title="ألعاب تعليمية"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="11" rx="4"/><path d="M7 10v4M5 12h4"/><circle cx="16" cy="11" r="1.1" fill="currentColor" stroke="none"/><circle cx="18.5" cy="13.5" r="1.1" fill="currentColor" stroke="none"/></svg></button>
+    <button class="tb" id="questionsBtn" title="الأسئلة الإسلامية"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.6 2.6 0 1 1 3.6 2.4c-.7.3-1.1 1-1.1 1.8v.3"/><circle cx="12" cy="17" r="1" fill="currentColor" stroke="none"/></svg></button>
     <button class="tb" id="ytBtn" title="فيديو يوتيوب على السبورة"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10.5 9.5l4.5 2.5-4.5 2.5z" fill="currentColor" stroke="none"/></svg></button>
     <button class="tb" id="wheelBtn" title="عجلة الحظ"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17M6 6l12 12M18 6L6 18"/></svg></button>
   </div>
@@ -1612,121 +1614,40 @@ function openSfx(){
   });
   $("sfxClose").onclick=closeSheet;
 }
-/* ---------- games ---------- */
-var AR_LETTERS="ابتثجحخدذرزسشصضطظعغفقكلمنهوي".split("");
+/* ---------- games and Islamic questions ---------- */
+/* the games live in the shared engine /assets/games/games.js, so the site page and the board are the same */
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
-function gameShell(title,innerHtml,onBack){
-  openSheet('<h3>'+title+'</h3>'+innerHtml+'<div class="row" style="margin-top:14px"><button class="ghost" id="gBack">رجوع للألعاب</button><button class="ghost" id="gClose">تم</button></div>');
-  $("gBack").onclick=onBack;
-  $("gClose").onclick=closeSheet;
+function agOverlay(){
+  var old=document.getElementById("agOverlay"); if(old)old.remove();
+  var o=document.createElement("div");
+  o.id="agOverlay"; o.setAttribute("dir","ltr");
+  o.style.cssText="position:fixed;inset:0;z-index:900;background:#faf8f1;overflow:auto;-webkit-overflow-scrolling:touch;padding:10px 12px 40px";
+  var bar=document.createElement("div");
+  bar.style.cssText="display:flex;justify-content:flex-end;margin:0 0 6px";
+  var close=document.createElement("button");
+  close.id="agCloseBtn"; close.textContent="Close";
+  close.style.cssText="background:#092b24;color:#fff;border:0;border-radius:10px;padding:10px 18px;font:bold 14px Arial;cursor:pointer";
+  close.onclick=function(){o.remove();};
+  bar.appendChild(close);
+  var host=document.createElement("div");
+  o.appendChild(bar); o.appendChild(host);
+  document.body.appendChild(o);
+  return host;
+}
+function agMissing(host){
+  host.innerHTML='<p style="padding:18px;text-align:center;font-size:15px;color:#5a5a4a">The games could not load. Reload the page and try again.</p>';
 }
 function openGames(){
-  openSheet('<h3>ألعاب تعليمية</h3><div id="gamePad" style="display:grid;gap:10px"></div><div class="row" style="margin-top:14px"><button class="ghost" id="gameClose">تم</button></div>');
-  var pad=$("gamePad");
-  [["لعبة الذاكرة — افتح البطاقات وطابق الحروف",gameMemory],
-   ["لعبة الأسرع — اضغط الحرف الصح قبل الوقت",gameFast],
-   ["لعبة الترتيب — رتّب حروف الكلمة",gameOrder]].forEach(function(g){
-    var b=document.createElement("button");b.textContent=g[0];b.onclick=g[1];pad.appendChild(b);
-  });
-  $("gameClose").onclick=closeSheet;
+  var host=agOverlay();
+  if(!window.AcademyGames){agMissing(host);return;}
+  AcademyGames.mountHub(host,{scroll:false,questionsInline:true,onQuestions:function(root,o){
+    AcademyGames.mountQuestions(root,{onBack:function(){AcademyGames.mountHub(root,o);}});
+  }});
 }
-function gameMemory(){
-  var pool=shuffle(AR_LETTERS.slice()).slice(0,8);
-  var cards=shuffle(pool.concat(pool.slice()));
-  var open=[],moves=0,matched=0,lock=false;
-  var html='<div style="text-align:center;font-size:15px;color:#5a5a4a;margin-bottom:10px">لاقي كل حرفين متشابهين · <span id="gMoves">0</span> محاولة</div>'+
-    '<div id="gGrid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px"></div>';
-  gameShell("لعبة الذاكرة",html,openGames);
-  var grid=$("gGrid");
-  cards.forEach(function(ch,i){
-    var b=document.createElement("button");
-    b.style.cssText="height:64px;font-size:26px;font-weight:bold;background:#eee7d3;color:transparent;border-radius:10px;border:2px solid #cfc7b0";
-    b.textContent=ch;
-    b.onclick=function(){
-      if(lock||b.dataset.done||open.indexOf(b)>=0)return;
-      b.style.background="#fffdf6";b.style.color="#092b24";
-      open.push(b);
-      if(open.length===2){
-        moves++;$("gMoves").textContent=moves;
-        var a=open[0],c=open[1];
-        if(a.textContent===c.textContent){
-          a.dataset.done=c.dataset.done="1";
-          a.style.borderColor="#1e8f5f";c.style.borderColor="#1e8f5f";
-          matched++;open=[];sfx("ok");
-          if(matched===8){setTimeout(function(){sfx("cheer");gameShell("لعبة الذاكرة",'<div style="text-align:center;font-size:20px;font-weight:bold;color:#092b24;padding:16px">خلصتها في '+moves+' محاولة 🎉</div>',openGames);},400);}
-        }else{
-          lock=true;sfx("no");
-          setTimeout(function(){
-            [a,c].forEach(function(x){x.style.background="#eee7d3";x.style.color="transparent";x.style.borderColor="#cfc7b0";});
-            open=[];lock=false;
-          },700);
-        }
-      }
-    };
-    grid.appendChild(b);
-  });
-}
-function gameFast(){
-  var score=0,left=30,target="",timer=null;
-  var html='<div style="display:flex;justify-content:space-between;font-size:15px;font-weight:bold;color:#092b24;margin-bottom:10px"><span>النقاط: <span id="gScore">0</span></span><span>الوقت: <span id="gTime">30</span></span></div>'+
-    '<div id="gTarget" style="text-align:center;font-size:64px;font-weight:bold;color:#092b24;margin:6px 0 14px">—</div>'+
-    '<div id="gOpts" style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px"></div>';
-  gameShell("لعبة الأسرع",html,function(){if(timer)clearInterval(timer);openGames();});
-  function next(){
-    target=AR_LETTERS[Math.floor(Math.random()*AR_LETTERS.length)];
-    $("gTarget").textContent=target;
-    var opts=[target];
-    while(opts.length<4){var c=AR_LETTERS[Math.floor(Math.random()*AR_LETTERS.length)];if(opts.indexOf(c)<0)opts.push(c);}
-    shuffle(opts);
-    var box=$("gOpts");box.innerHTML="";
-    opts.forEach(function(ch){
-      var b=document.createElement("button");b.textContent=ch;b.style.cssText="font-size:30px;font-weight:bold;padding:16px 0";
-      b.onclick=function(){
-        if(ch===target){score++;$("gScore").textContent=score;sfx("ok");next();}
-        else{sfx("no");b.style.background="#f3c9c9";setTimeout(function(){b.style.background="";},300);}
-      };
-      box.appendChild(b);
-    });
-  }
-  next();
-  timer=setInterval(function(){
-    left--;$("gTime").textContent=left;
-    if(left<=0){
-      clearInterval(timer);
-      gameShell("لعبة الأسرع",'<div style="text-align:center;font-size:20px;font-weight:bold;color:#092b24;padding:16px">وقتك خلص — نتيجتك '+score+' 🎉</div>',openGames);
-      sfx("cheer");
-    }
-  },1000);
-}
-function gameOrder(){
-  var words=["قرآن","سبورة","محمد","تجويد","حروف","درس","كتاب","علم"];
-  var word=words[Math.floor(Math.random()*words.length)];
-  var letters=shuffle(word.split(""));
-  var built="";
-  var html='<div style="text-align:center;font-size:16px;color:#5a5a4a;margin-bottom:8px">اضغط الحروف بالترتيب الصح</div>'+
-    '<div id="gBuilt" style="text-align:center;font-size:40px;font-weight:bold;color:#092b24;min-height:54px;margin-bottom:12px">—</div>'+
-    '<div id="gTiles" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"></div>';
-  gameShell("لعبة الترتيب",html,openGames);
-  function draw(){
-    var box=$("gTiles");box.innerHTML="";
-    letters.forEach(function(ch,i){
-      var b=document.createElement("button");b.textContent=ch;b.style.cssText="font-size:28px;font-weight:bold;min-width:54px;padding:12px 0";
-      if(b.dataset.used)return;
-      b.onclick=function(){
-        if(ch===word.charAt(built.length)){
-          built+=ch;b.disabled=true;b.style.opacity=".3";
-          $("gBuilt").textContent=built;
-          sfx("ok");
-          if(built===word){sfx("cheer");setTimeout(function(){gameShell("لعبة الترتيب",'<div style="text-align:center;font-size:22px;font-weight:bold;color:#092b24;padding:16px">صح — الكلمة: '+word+' 🎉</div>',openGames);},350);}
-        }else{
-          sfx("no");built="";$("gBuilt").textContent="—";
-          [].forEach.call($("gTiles").children,function(x){x.disabled=false;x.style.opacity="1";});
-        }
-      };
-      box.appendChild(b);
-    });
-  }
-  draw();
+function openQuestions(){
+  var host=agOverlay();
+  if(!window.AcademyGames){agMissing(host);return;}
+  AcademyGames.mountQuestions(host,{});
 }
 /* ---------- youtube on the board ---------- */
 function openYoutube(){
@@ -2463,6 +2384,7 @@ $("sfxBtn").onclick=openSfx;
 $("recBtn").onclick=openRec;
 $("wheelBtn").onclick=openWheel;
 $("gamesBtn").onclick=openGames;
+if($("questionsBtn"))$("questionsBtn").onclick=openQuestions;
 $("ytBtn").onclick=openYoutube;
 $("calcBtn").onclick=openCalc;
 $("diceBtn").onclick=rollDice;
@@ -2500,7 +2422,7 @@ function openToolPanel(){
     if(/data-tool="calli"/.test(h))return "الخط العربي والسحر";
     if(/data-tool="select"/.test(h))return "الأقلام والتحديد";
     if(/data-color=/.test(h))return "الألوان";
-    if(/id="gamesBtn"|id="ytBtn"|id="pdfOpenBtn"/.test(h))return "أدوات أكتر";
+    if(/id="gamesBtn"|id="questionsBtn"|id="ytBtn"|id="pdfOpenBtn"/.test(h))return "أدوات أكتر";
     var lbl=g.querySelector(".lbl");
     return lbl?(lbl.textContent==="لون"?"الألوان":lbl.textContent):"أدوات";
   }
@@ -2614,6 +2536,9 @@ init();
   if(lb)lb.addEventListener("click",function(){var l=window.__blang==="ar"?"en":"ar";try{localStorage.setItem(K,l);}catch(e){}apply(l);if(window.__applyBoardLang)window.__applyBoardLang();});
 })();
 </script>
+<script src="/assets/games/data.js"></script>
+<script src="/assets/games/questions.js"></script>
+<script src="/assets/games/games.js"></script>
 <script src="i18n.js"></script>
 </body>
 </html>
