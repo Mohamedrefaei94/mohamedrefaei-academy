@@ -1,0 +1,25 @@
+{
+  "level": "A1",
+  "title": "A1 — The first steps",
+  "lessons": [
+    {
+      "id": "a1-01",
+      "title": "Greetings: السَّلَامُ عَلَيْكُم",
+      "sub": "Say hello, ask how someone is, and answer.",
+      "words": [
+        { "ar": "السَّلَامُ عَلَيْكُم", "en": "Peace be upon you (hello)" },
+        { "ar": "وَعَلَيْكُمُ السَّلَام", "en": "And peace be upon you (the reply)" },
+        { "ar": "كَيْفَ حَالُكَ؟", "en": "How are you? (to a man)" },
+        { "ar": "أَنَا بِخَيْر، شُكْرًا", "en": "I am well, thank you" },
+        { "ar": "مَعَ السَّلَامَة", "en": "Goodbye" }
+      ],
+      "rule": "The greeting is said with the plural form عَلَيْكُم even to one person. The reply keeps the same plural: وَعَلَيْكُمُ السَّلَام.",
+      "say": "السَّلَامُ عَلَيْكُم وَرَحْمَةُ اللهِ وَبَرَكَاتُه",
+      "exercises": [
+        { "q": "How do you reply to السَّلَامُ عَلَيْكُم?", "opts": ["وَعَلَيْكُمُ السَّلَام", "كَيْفَ حَالُكَ؟", "مَعَ السَّلَامَة"], "a": 0 },
+        { "q": "What does كَيْفَ حَالُكَ؟ mean?", "opts": ["Goodbye", "How are you?", "Thank you"], "a": 1 },
+        { "q": "Which word means «thank you»?", "opts": ["شُكْرًا", "بِخَيْر", "عَلَيْكُم"], "a": 0 }
+      ]
+    }
+  ]
+}

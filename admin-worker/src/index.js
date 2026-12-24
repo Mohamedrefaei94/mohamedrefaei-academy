@@ -163,8 +163,8 @@ const NL_WIDGET = `<style>
 .nl-form{display:flex;gap:8px;flex-wrap:wrap}
 .nl-form input{flex:1 1 190px;min-width:0;padding:12px 14px;border:1px solid #cdd5cf;border-radius:10px;font-size:15px}
 .nl-form button{background:#d6ad58;color:#092b24;border:0;border-radius:10px;padding:12px 20px;font-weight:bold;font-size:15px;cursor:pointer}
-.nl-close{position:absolute;top:6px;right:8px;background:none;border:0;font-size:26px;line-height:1;color:#6b7a72;cursor:pointer;padding:4px 8px}
-html[dir=rtl] .nl-close{right:auto;left:8px}
+.nl-close{position:absolute;top:4px;right:4px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:none;border:0;font-size:30px;line-height:1;color:#5c6b63;cursor:pointer;padding:0;border-radius:50%}
+html[dir=rtl] .nl-close{right:auto;left:4px}
 .nl-msg{margin:12px 0 0;font-size:14px;color:#092b24}
 .nl-msg.err{color:#a33}
 .nl-sign{margin:14px 0 0;padding-top:12px;border-top:1px solid rgba(214,173,88,.35);text-align:center;direction:ltr;font-family:"Great Vibes","Segoe Script","Brush Script MT",cursive;font-size:30px;line-height:1.15;color:#092b24}
@@ -192,16 +192,28 @@ var overlay=document.getElementById("nlOverlay");
 if(!overlay)return;
 var form=document.getElementById("nlForm"),msg=document.getElementById("nlMsg"),email=document.getElementById("nlEmail"),btn=form.querySelector("button");
 function lang(){return document.documentElement.lang==="ar"?"ar":"en";}
-function open(){overlay.hidden=false;try{email.focus();}catch(e){}}
-function close(){overlay.hidden=true;}
+/* once per visit: the visitor sees this popup a single time, and closing it ends it for this tab */
+var KEY="ea-nl-closed",closed=false,shown=false;
+try{closed=sessionStorage.getItem(KEY)==="1";}catch(e){}
+if(closed)overlay.hidden=true;
+function open(){if(shown||closed)return;shown=true;overlay.hidden=false;try{email.focus();}catch(e){}}
+function close(){closed=true;shown=true;overlay.hidden=true;try{sessionStorage.setItem(KEY,"1");}catch(e){}}
 document.getElementById("nlClose").addEventListener("click",close);
 overlay.addEventListener("click",function(e){if(e.target===overlay)close();});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!overlay.hidden)close();});
 var link=document.getElementById("nlOpen");
 if(link)link.addEventListener("click",function(e){e.preventDefault();open();});
-setTimeout(open,30000);
-var half=function(){var h=document.documentElement;var p=(h.scrollTop+window.innerHeight)/h.scrollHeight;if(p>=0.5)open();};
-window.addEventListener("scroll",half,{passive:true});
+/* never while the finger is moving: a fire during scrolling is pushed back */
+var lastT=Date.now(),settle=null;
+function openQuiet(){if(shown||closed)return;if(Date.now()-lastT<1200){setTimeout(openQuiet,1200);return;}open();}
+setTimeout(openQuiet,30000);
+var half=function(){if(shown||closed)return;var h=document.documentElement;var p=(h.scrollTop+window.innerHeight)/h.scrollHeight;if(p>=0.5)open();};
+window.addEventListener("scroll",function(){
+  lastT=Date.now();
+  if(settle){clearTimeout(settle);settle=null;}
+  if(shown||closed)return;
+  settle=setTimeout(half,900); /* only once the finger stops moving */
+},{passive:true});
 form.addEventListener("submit",function(e){
   e.preventDefault();
   var v=(email.value||"").trim();
@@ -316,7 +328,12 @@ function page({ title, body, extraHead = "", extraCss = "" }) {
 <meta name="theme-color" content="#092b24">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-180-v2.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ELREFAEI">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="/manifest.json">
 <style>${SITE_CSS}</style>
 <style>${INNER_CSS}</style>
 <style>${extraCss}</style>
@@ -327,6 +344,7 @@ ${HEADER}
 <main>${body}</main>
 ${FOOTER}
 ${NL_WIDGET}
+<script defer src="/assets/header-hide.js"></script>
 <script>
 (function(){var K="mrf_lang";
 function apply(l){document.documentElement.lang=l;document.documentElement.dir=(l==="ar"?"rtl":"ltr");

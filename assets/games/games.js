@@ -1818,7 +1818,7 @@
         var c = h("div", "ag-level" + (ready ? "" : " off"));
         c.appendChild(h("h3", "", esc(m.title)));
         c.appendChild(h("p", "", ready
-          ? (m.items.toLocaleString ? m.items.toLocaleString("en-US") : m.items) + " questions in " + (m.games || 0) + (m.games === 1 ? " game" : " games") + ", " + sectionsOf(id).length + (sectionsOf(id).length === 1 ? " section" : " sections") + "."
+          ? (m.items.toLocaleString ? m.items.toLocaleString("en-US") : m.items) + " questions in " + (m.games || 0) + (m.games === 1 ? " set" : " sets") + ", " + sectionsOf(id).length + (sectionsOf(id).length === 1 ? " section" : " sections") + "."
           : "Coming soon."));
         var b = h("button", "ag-btn", ready ? "Choose this science" : "Coming soon");
         b.disabled = !ready;
