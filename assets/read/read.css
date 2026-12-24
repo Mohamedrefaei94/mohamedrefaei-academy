@@ -98,3 +98,23 @@
 .rd-done{color:#1e8f5f;font-weight:800;margin-top:8px}
 .rd-finished{margin-top:16px;padding:14px;border:2px solid #1e8f5f;border-radius:14px;background:#f2fbf6;text-align:center}
 .rd-finished-t{font-weight:800;color:#0f6b52;font-size:18px;margin-bottom:10px}
+
+/* the picture of the lesson */
+.rd-art{display:flex;justify-content:center;margin:10px 0 4px}
+.rd-art svg{width:150px;height:150px;border-radius:20px;box-shadow:0 8px 22px #00000012}
+.rd-art-cap{display:flex;flex-direction:column;align-items:center;gap:2px;margin-bottom:6px}
+.rd-art-ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro","Noto Naskh Arabic",serif;
+  font-size:34px;color:#092b24;direction:rtl;unicode-bidi:isolate}
+.rd-art-en{color:#0f6b52;font-weight:700;font-size:15px}
+.rd-strip{display:flex;gap:6px;margin-top:8px}
+.rd-thumb{width:40px;height:40px;border-radius:10px;overflow:hidden;background:#f3efe2}
+.rd-thumb svg{width:40px;height:40px;border-radius:0}
+
+/* the guide and the picture together */
+.rd-guide{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #e6dfc9;border-radius:16px;
+  padding:10px 14px;margin:12px 0 4px;box-shadow:0 6px 18px #0000000f}
+.rd-guide-face svg{width:56px;height:56px;border-radius:14px}
+.rd-guide-say{color:#092b24;font-size:15px;font-weight:700;line-height:1.45}
+.rd-withguide{display:flex;align-items:center;justify-content:center;gap:10px;margin:10px 0 2px}
+.rd-guide-small svg{width:78px;height:78px;border-radius:18px;box-shadow:0 6px 16px #00000012}
+.rd-art-inline .rd-art{margin:0}

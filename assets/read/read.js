@@ -449,6 +449,14 @@
     nameRow.appendChild(inp);
     wrap.appendChild(nameRow);
 
+    if (!opts.hideGuide && window.AG_ART) {
+      var guide = el("div", "rd-guide");
+      var face = el("div", "rd-guide-face");
+      face.innerHTML = window.AG_ART.svg.boy();
+      guide.appendChild(face);
+      guide.appendChild(el("div", "rd-guide-say", "Assalamu alaikum. Let us read together, one letter at a time."));
+      wrap.appendChild(guide);
+    }
     var list = el("div", "rd-stages");
     wrap.appendChild(list);
     R.stages.forEach(function (s) {
@@ -479,6 +487,18 @@
       card.appendChild(body);
       list.appendChild(card);
     });
+  }
+
+  /* ---------- the picture of a lesson ---------- */
+  function artFor(pic) {
+    if (!pic || !window.AG_ART) return "";
+    if (pic.key && window.AG_ART.svg[pic.key]) return window.AG_ART.svg[pic.key]();
+    return window.AG_ART.forWord(pic.ar);
+  }
+  function artBlock(pic, cls) {
+    var d = el("div", cls || "rd-art");
+    d.innerHTML = artFor(pic);
+    return d;
   }
 
   /* ---------- the hub ---------- */
@@ -522,6 +542,13 @@
       bar.appendChild(fill);
       body.appendChild(bar);
       body.appendChild(el("div", "rd-meta", done + " of " + s.lessons.length + " lessons · " + stars + " of " + max + " stars"));
+      var strip = el("div", "rd-strip");
+      s.lessons.filter(function (l) { return l.picture; }).slice(0, 4).forEach(function (l) {
+        var t = el("div", "rd-thumb");
+        t.innerHTML = artFor(l.picture);
+        strip.appendChild(t);
+      });
+      if (strip.children.length) body.appendChild(strip);
       card.appendChild(body);
       card.onclick = function () { openStage(root, s.id, opts); };
       list.appendChild(card);
@@ -634,6 +661,21 @@
       body.appendChild(filmHost);
       film(filmHost, L.teach.ar, L.audio);
       if (L.teach.en) body.appendChild(el("div", "ag-en rd-meaning", esc(L.teach.en)));
+      if (L.picture) {
+        var withGuide = el("div", "rd-withguide");
+        if (window.AG_ART) { var gd = el("div", "rd-guide-small"); gd.innerHTML = window.AG_ART.svg.boy(); withGuide.appendChild(gd); }
+        /* the word first, then its picture, then the English meaning */
+        body.appendChild(el("div", "rd-art-cap rd-art-cap-top", '<span class="rd-art-ar">' + esc(L.picture.ar) + "</span>"));
+        var artWrap = el("div", "rd-art-inline");
+        artWrap.appendChild(artBlock(L.picture));
+        withGuide.appendChild(artWrap);
+        body.appendChild(withGuide);
+        body.appendChild(el("div", "rd-art-cap", '<span class="rd-art-en">' + esc(L.picture.en) + "</span>"));
+      } else if (L.glyph && window.AG_ART) {
+        var g = el("div", "rd-art");
+        g.innerHTML = window.AG_ART.glyph(L.glyph);
+        body.appendChild(g);
+      }
       (L.teach.lines || []).forEach(function (t) { body.appendChild(el("p", "rd-line", esc(t))); });
 
       if (L.chunks && L.chunks.length > 1) {

@@ -96,6 +96,40 @@ window.AG_READ = (function () {
     return merged;
   }
 
+
+  /* one picture for every letter: a thing whose name starts with that letter.
+     Nothing here is a living being: objects, plants, sky and geometry only. */
+  var LETTER_PIC = [
+    { ar: "\u0623\u064E\u0631\u0652\u0636", en: "earth", key: "earth" },
+    { ar: "\u0628\u064E\u0627\u0628", en: "door", key: "door" },
+    { ar: "\u062A\u064F\u0641\u0651\u064E\u0627\u062D", en: "apple", key: "apple" },
+    { ar: "\u062B\u064E\u0648\u0652\u0628", en: "garment", key: "garment" },
+    { ar: "\u062C\u064E\u0628\u064E\u0644", en: "mountain", key: "mountain" },
+    { ar: "\u062D\u064E\u062C\u064E\u0631", en: "stone", key: "stone" },
+    { ar: "\u062E\u064F\u0628\u0652\u0632", en: "bread", key: "bread" },
+    { ar: "\u062F\u064E\u0644\u0652\u0648", en: "bucket", key: "bucket" },
+    { ar: "\u0630\u064E\u0647\u064E\u0628", en: "gold", key: "coins" },
+    { ar: "\u0631\u064F\u0645\u0651\u064E\u0627\u0646", en: "pomegranate", key: "pomegranate" },
+    { ar: "\u0632\u064E\u0647\u0652\u0631\u064E\u0629", en: "flower", key: "flower" },
+    { ar: "\u0633\u064E\u062D\u064E\u0627\u0628", en: "cloud", key: "cloud" },
+    { ar: "\u0634\u064E\u0645\u0652\u0633", en: "sun", key: "sun" },
+    { ar: "\u0635\u064F\u0646\u0652\u062F\u064F\u0648\u0642", en: "box", key: "box" },
+    { ar: "\u0636\u064E\u0648\u0652\u0621", en: "light", key: "lamp" },
+    { ar: "\u0637\u064E\u0628\u064E\u0642", en: "plate", key: "plate" },
+    { ar: "\u0638\u064E\u0631\u0652\u0641", en: "envelope", key: "envelope" },
+    { ar: "\u0639\u0650\u0646\u064E\u0628", en: "grapes", key: "grapes" },
+    { ar: "\u063A\u064E\u064A\u0652\u0645", en: "cloud", key: "cloud" },
+    { ar: "\u0641\u0650\u0646\u0652\u062C\u064E\u0627\u0646", en: "cup", key: "cup" },
+    { ar: "\u0642\u064E\u0644\u064E\u0645", en: "pen", key: "pen" },
+    { ar: "\u0643\u0650\u062A\u064E\u0627\u0628", en: "book", key: "book" },
+    { ar: "\u0644\u064E\u064A\u0652\u0645\u064F\u0648\u0646", en: "lemon", key: "lemon" },
+    { ar: "\u0645\u0650\u0641\u0652\u062A\u064E\u0627\u062D", en: "key", key: "key" },
+    { ar: "\u0646\u064E\u062C\u0652\u0645\u064E\u0629", en: "star", key: "star" },
+    { ar: "\u0647\u0650\u0644\u064E\u0627\u0644", en: "crescent", key: "moon" },
+    { ar: "\u0648\u064E\u0631\u0652\u062F\u064E\u0629", en: "rose", key: "flower" },
+    { ar: "\u064A\u064E\u0627\u0642\u064F\u0648\u062A", en: "gem", key: "gem" },
+    { ar: "\u0621", en: "hamza", key: null }
+  ];
   var stages = [];
   function push(s) {
     s.lessons.forEach(function (l) {
@@ -134,6 +168,7 @@ window.AG_READ = (function () {
       var oc = options({ ar: x.ar, big: true }, others.map(function (y) { return { ar: y.ar, big: true }; }), 3, rnd);
       lessons.push({
         id: "letters-" + (i + 1), n: i + 2, title: x.name, sub: "The letter " + x.ar + " — its shape, its name and its sound.",
+        picture: LETTER_PIC[i] || null,
         audio: letterAudio(i), trace: x.ar,
         teach: { ar: x.ar, en: x.name,
           lines: ["This is " + x.name + ". Listen to its name, then say it with me.", "It carries the sound \"" + x.sound + "\"."] },
@@ -168,6 +203,7 @@ window.AG_READ = (function () {
         title: x.name + " with " + cfg.title.toLowerCase(),
         sub: marked + " — read \"" + cfg.soundWith(x) + "\".",
         audio: letterAudio(L.indexOf(x)), audioLabel: "Letter name", trace: marked,
+        glyph: marked,
         teach: { ar: marked, en: cfg.soundWith(x),
           lines: [cfg.intro, "Read " + x.name + " with the " + cfg.title.toLowerCase() + ": \"" + cfg.soundWith(x) + "\".", "The button plays the letter's name; the " + cfg.title.toLowerCase() + " sound is the one you say.", cfg.tip] },
         practice: [
@@ -213,6 +249,7 @@ window.AG_READ = (function () {
         id: cfg.id + "-" + (i + 1), n: i + 1, title: w.ar, sub: w.en,
         audio: wordAudio(w.n), trace: null,
         chunks: splitWord(w.ar),
+        picture: { ar: w.ar, en: w.en, key: null, auto: true },
         teach: { ar: w.ar, en: w.en, hi: hi, lines: [cfg.rule(w.ar), cfg.tip] },
         practice: [
           { q: "Listen. Which word did you hear?", play: wordAudio(w.n), opts: oa.opts, a: oa.a },
