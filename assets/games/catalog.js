@@ -87,7 +87,7 @@
         icon: icons[t.group] || eng.icon,
         start: eng.start,
         lesson: t.read || null,
-        pack: { rounds: lv.rounds }
+        pack: { rounds: lv.rounds, level: lv.id }
       });
     });
   });

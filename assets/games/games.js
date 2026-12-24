@@ -387,6 +387,33 @@
      A round asks the letter with a short vowel (fatha, kasra, damma) or a long one
      (alif, ya or waw madd). The level decides how many of the six are mixed in. */
   var LETTER28 = (D.letters || []).slice(0, 28);
+  /* the Sheikh sent two recordings for every letter: the short one
+     /assets/audio/letters/letter-NN.mp3 and the long one with madd
+     /assets/audio/letters-long/letter-NN.mp3, same number in both banks. */
+  function letterAudioLong(l) {
+    var i = D.letters.indexOf(l) + 1;
+    if (i < 1 || i > 28) return null;
+    return "/assets/audio/letters-long/letter-" + (i < 10 ? "0" : "") + i + ".mp3";
+  }
+  function levelIs() {
+    var lv = (PACK && PACK.level) || "";
+    if (lv) return lv;
+    var r = (PACK && PACK.rounds) || 10;
+    return r <= 6 ? "beginner" : (r <= 8 ? "intermediate" : "advanced");
+  }
+  function formText(l, long) {
+    if (!long) return l.ar + "\u064E";
+    if (l.ar === "\u0627") return "\u0622";
+    return l.ar + "\u064E\u0627";
+  }
+  function formOffset() {
+    var n = 0;
+    try { n = parseInt(localStorage.getItem("ag-form-cursor") || "0", 10) || 0; } catch (e) {}
+    return n;
+  }
+  function bumpForm() {
+    try { localStorage.setItem("ag-form-cursor", String((formOffset() + 1) % 2)); } catch (e) {}
+  }
   var VOWELS = [
     { id: "fatha", mark: "\u064E", say: "a", label: "short a" },
     { id: "kasra", mark: "\u0650", say: "i", label: "short i" },
@@ -416,8 +443,20 @@
   }
   var MADD_SELF = { "\u0627": "madd-alif", "\u0648": "madd-waw", "\u064A": "madd-ya" };
   var NON_JOIN = { "\u0627": 1, "\u062F": 1, "\u0630": 1, "\u0631": 1, "\u0632": 1, "\u0648": 1 };
-  function roundFor(i) {
+  /* The Sheikh recorded the 29 letters again, short and without madd, so the
+     sound a child hears is the letter on its own. Until he sends the separate
+     madd recordings, no round adds a long vowel: the letter is shown alone and
+     the recording is played as it is, once, with nothing added between the
+     letter and its vowel. Set MARK_ON to true (and put the vowel sets in
+     /assets/audio/syllables/) to ask the short and long forms again. */
+  var MARK_ON = false;
+  function roundFor(i, withLength) {
     var letter = LETTER28[i % LETTER28.length];
+    var long = !!withLength && levelIs() === "advanced" && ((i + formOffset()) % 2 === 1);
+    var clip = long ? (letterAudioLong(letter) || letterAudio(letter)) : letterAudio(letter);
+    if (!MARK_ON) {
+      return { letter: letter, vowel: null, syllable: letter.ar, reading: letter.sound, long: long, audio: clip, nameAudio: clip };
+    }
     var mix = vowelMix().filter(function (v) { return MADD_SELF[letter.ar] !== v.id; });
     if (!mix.length) mix = VOWELS.slice(0, 3);
     var vowel = mix[(i + vowelOffset()) % mix.length];
@@ -427,7 +466,7 @@
       syllable: letter.ar + vowel.mark + (vowel.add || ""),
       reading: letter.sound + vowel.say,
       audio: "/assets/audio/syllables/l" + pad2(i % LETTER28.length + 1) + "-" + vowel.id + ".mp3",
-      nameAudio: letterAudio(letter)
+      nameAudio: clip
     };
   }
   /* the Sheikh's short-vowel and madd recordings, once they are in the repo:
@@ -471,6 +510,25 @@
     b.onclick = function () { sayRound(r); };
     return b;
   }
+  function pickForm(r, onPick) {
+    if (levelIs() !== "advanced") {
+      return letterGrid("", function (btn, l) { onPick(btn, l.ar === r.letter.ar); });
+    }
+    var idx = LETTER28.indexOf(r.letter);
+    var other = LETTER28[(idx + 7) % LETTER28.length];
+    var items = [
+      { l: r.letter, long: false }, { l: r.letter, long: true },
+      { l: other, long: false }, { l: other, long: true }
+    ];
+    var wrap = h("div", "ag-opts ag-forms");
+    ordered(items, "forms").forEach(function (it) {
+      var b = h("button", "ag-opt ag-form", esc(formText(it.l, it.long)));
+      b.type = "button";
+      b.onclick = function () { onPick(b, it.l.ar === r.letter.ar && it.long === r.long); };
+      wrap.appendChild(b);
+    });
+    return wrap;
+  }
   function letterGrid(marked, onPick) {
     var grid = h("div", "ag-letters ag-grid28");
     LETTER28.forEach(function (l) {
@@ -500,18 +558,30 @@
         if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You read every letter with its vowel.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
         var r = roundFor(i);
-        body.appendChild(arBlock(r.syllable, r.vowel.label, "big"));
+        body.appendChild(arBlock(r.syllable, r.vowel ? r.vowel.label : "", "huge"));
         body.appendChild(h("div", "ag-hint ag-center", "How do you read this?"));
         var opts = h("div", "ag-opts");
-        var wrongs = VOWELS.filter(function (v) { return v.id !== r.vowel.id; }).slice(0, 3).map(function (v) {
-          return { t: r.letter.sound + v.say, sub: v.label, ok: false };
-        });
-        var all = ordered([{ t: r.reading, sub: r.vowel.label, ok: true }].concat(wrongs), "opts");
+        var all;
+        if (r.vowel) {
+          var wrongs = VOWELS.filter(function (v) { return v.id !== r.vowel.id; }).slice(0, 3).map(function (v) {
+            return { t: r.letter.sound + v.say, sub: v.label, ok: false };
+          });
+          all = ordered([{ t: r.reading, sub: r.vowel.label, ok: true }].concat(wrongs), "opts");
+        } else {
+          /* two letters can share a sound in English (Ta and Ta heavy, Sin and Sad),
+             so a wrong option is never another letter with the same reading */
+          var seen = {};
+          seen[r.letter.sound] = 1;
+          var others = ordered(LETTER28.filter(function (x) { return x.ar !== r.letter.ar && !seen[x.sound]; }), "distr")
+            .filter(function (x) { if (seen[x.sound]) return false; seen[x.sound] = 1; return true; })
+            .slice(0, 3).map(function (x) { return { t: x.sound, sub: x.name, ok: false }; });
+          all = ordered([{ t: r.letter.sound, sub: r.letter.name, ok: true }].concat(others), "opts");
+        }
         all.forEach(function (o) {
           opts.appendChild(optionBtn(o.t, o.sub, function (btn) {
             if (o.ok) {
               btn.classList.add("correct"); right++; praiseRound(r); i++;
-              setFb(fb, true, "Correct: " + r.syllable + " is read \"" + r.reading + "\".");
+              setFb(fb, true, "Correct: " + r.letter.name + " makes the sound \"" + r.reading + "\".");
               setTimeout(step, 700);
             } else {
               btn.classList.add("wrong"); cue("no");
@@ -591,7 +661,7 @@
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
         var r = roundFor(i);
         body.appendChild(h("div", "ag-prompt ag-center", "Find this letter"));
-        body.appendChild(arBlock(r.syllable, "", "big"));
+        body.appendChild(arBlock(r.syllable, "", "huge"));
         var grid = letterGrid("", function (btn, l) {
           if (l.ar === r.letter.ar) {
             btn.classList.add("correct"); right++; praiseRound(r); i++;
@@ -658,10 +728,10 @@
   /* 5. hear the letter with its vowel, tap it in the alphabet */
   game({
     id: "listen-pick", group: "letters", title: "Hear and Pick", icon: I.letters,
-    sub: "Listen to the letter with its vowel, then tap it in the alphabet.",
+    sub: "Listen to the letter, then tap it: short or long on the advanced level.",
     start: function (stage, api) {
       var TOTAL = LETTER28.length, i = 0, right = 0;
-      bumpVowel();
+      bumpVowel(); bumpForm();
       var bar = progressBar(TOTAL);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -672,23 +742,23 @@
         clear(body); fb.className = "ag-fb";
         if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You know every letter by ear.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
-        var r = roundFor(i);
-        body.appendChild(h("div", "ag-prompt ag-center", "Which letter do you hear?"));
+        var r = roundFor(i, true);
+        var advanced = levelIs() === "advanced";
+        body.appendChild(h("div", "ag-prompt ag-center", advanced ? "Which one do you hear: short or long?" : "Which letter do you hear?"));
         var acts = h("div", "ag-actions");
         acts.appendChild(listenRoundBtn(r));
         body.appendChild(acts);
         sayRound(r);
-        var grid = letterGrid(r.vowel.mark + (r.vowel.add || ""), function (btn, l) {
-          if (l.ar === r.letter.ar) {
+        body.appendChild(pickForm(r, function (btn, ok) {
+          if (ok) {
             btn.classList.add("correct"); right++; praiseRound(r); i++;
-            setFb(fb, true, "Correct: " + r.syllable + " — " + r.reading + ".");
-            setTimeout(step, 700);
+            setFb(fb, true, "Correct: " + formText(r.letter, r.long) + " — " + r.letter.name + ", " + (r.long ? "long" : "short") + ".");
+            setTimeout(step, 750);
           } else {
             btn.classList.add("wrong"); cue("no");
-            setFb(fb, false, "Try again. Listen for the first sound.");
+            setFb(fb, false, advanced ? "Try again. Is the vowel short or long?" : "Try again. Listen for the first sound.");
           }
-        });
-        body.appendChild(grid);
+        }));
       }
       step();
     }

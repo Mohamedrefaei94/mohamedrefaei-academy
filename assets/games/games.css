@@ -66,6 +66,7 @@
 .ag-ar{font-family:var(--ar);font-size:clamp(34px,7vw,58px);line-height:1.6;color:var(--green);direction:rtl;font-weight:400}
 .ag-ar.big{font-size:clamp(48px,12vw,96px)}
 .ag-ar.mid{font-size:clamp(28px,5vw,40px)}
+.ag-ar.huge{font-size:clamp(64px,18vw,120px);line-height:1.5}
 .ag-en{font-size:15px;color:var(--muted);font-weight:bold;direction:ltr}
 .ag-pair{display:flex;flex-direction:column;align-items:center;gap:2px}
 .ag-ayah{font-family:var(--ar);font-size:clamp(24px,4.2vw,34px);line-height:2;color:var(--green);direction:rtl;text-align:center}
@@ -110,8 +111,10 @@
 /* ---------- letter grid ---------- */
 .ag-letters{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
 @media(min-width:760px){.ag-letters{grid-template-columns:repeat(6,1fr)}}
-.ag-letters.ag-grid28{grid-template-columns:repeat(7,1fr);gap:8px}
-@media(min-width:760px){.ag-letters.ag-grid28{grid-template-columns:repeat(14,1fr)}}
+.ag-letters.ag-grid28{grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;max-width:100%}
+@media(min-width:760px){.ag-letters.ag-grid28{grid-template-columns:repeat(14,minmax(0,1fr))}}
+.ag-letters.ag-grid28 .ag-letter{min-width:0;box-sizing:border-box;font-size:clamp(20px,5.2vw,30px);border-radius:9px;padding:0}
+.ag{max-width:100%}
 .ag-letters.ag-row28{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
 .ag-letters.ag-row28 .ag-letter{width:calc(100% / 8 - 6px);min-width:36px;aspect-ratio:1/1;font-size:clamp(18px,4.4vw,26px);border-radius:9px}
 @media(min-width:760px){.ag-letters.ag-row28 .ag-letter{width:calc(100% / 15 - 6px)}}
@@ -205,3 +208,7 @@
 .ag-ayah-wrap::before{top:8px}
 .ag-ayah-wrap::after{bottom:8px}
 .ag-line{background:#fffdf6;border:1px solid var(--line);border-radius:12px}
+.ag-forms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.ag-form{font-family:var(--ar);font-size:clamp(38px,11vw,58px);line-height:1.45;min-height:96px;color:var(--green);background:#fffdf6;border:2px solid var(--line);border-radius:14px;display:flex;align-items:center;justify-content:center}
+.ag-form.correct{border-color:var(--ok);background:var(--okbg)}
+.ag-form.wrong{border-color:var(--no);background:var(--nobg)}
