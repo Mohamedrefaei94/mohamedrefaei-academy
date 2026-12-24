@@ -81,6 +81,21 @@ def bi(ar, en, cls=""):
     return s + "</div>"
 
 
+def source_line(item):
+    """Small «المصدر · Source» line that is itself a clickable link to the exact page."""
+    src = (item or {}).get("source")
+    if isinstance(src, str) and src.strip():
+        src = {"url": src.strip()}
+    if not isinstance(src, dict):
+        return ""
+    url = (src.get("url") or "").strip()
+    if not url:
+        return ""
+    ar = src.get("ar") or "المصدر"
+    en = src.get("en") or "Source"
+    return '<div class="src"><a href="%s">%s · %s</a></div>' % (esc(url), esc(ar), esc(en))
+
+
 def pick(o, key):
     if not o:
         return ""
@@ -118,6 +133,7 @@ def read_block(item, lines_key):
         if isinstance(item["title"], dict) and item["title"].get("en") and item["title"].get("ar"):
             out.append('<div class="card-sub">%s</div>' % esc(item["title"]["en"]))
     out.append(lines_block(item.get(lines_key) or item.get("text") or []))
+    out.append(source_line(item))
     if item.get("takeaway"):
         out.append('<div class="takeaway">%s</div>' % bi(pick(item["takeaway"], "ar"), pick(item["takeaway"], "en")))
     out.append("</div>")
@@ -225,7 +241,7 @@ def build_html(lesson, level, total_words, lesson_words, lesson_no, photo=None):
         cap = (q.get("surah") or "") + (" · " + q["ref"] if q.get("ref") else "")
         core.append(section("10", "من القرآن", "From the Quran",
                             '<div class="ayah"><div class="ayah-txt">﴿ %s ﴾</div><div class="ayah-cap">%s</div>%s</div>' % (
-                                esc(q["ar"]), esc(cap), bi("", q.get("en", ""))), "ayah"))
+                                esc(q["ar"]), esc(cap), bi("", q.get("en", "")) + source_line(q)), "ayah"))
 
     rel = lesson.get("religious") or {}
     if rel:
@@ -240,7 +256,7 @@ def build_html(lesson, level, total_words, lesson_words, lesson_no, photo=None):
                 body_html = bi(pick(rel_body, "ar"), pick(rel_body, "en"))
             else:
                 body_html = '<div class="bi"><div class="ar-line">%s</div></div>' % esc(str(rel_body))
-            core.append(section("12", "الدرس الديني", "The religious lesson", body_html, "rel-lesson"))
+            core.append(section("12", "الدرس الديني", "The religious lesson", body_html + source_line(rel), "rel-lesson"))
         rel_q = rel.get("questions") or []
         if rel_q:
             core.append(section("13", "أسئلة الدرس الديني", "Religious lesson questions",
@@ -268,7 +284,7 @@ def build_html(lesson, level, total_words, lesson_words, lesson_no, photo=None):
                         ("rel-lesson", "الدرس الديني", "The religious lesson"),
                         ("rel-questions", "أسئلة الدرس الديني", "Religious lesson questions")):
         if ('id="%s"' % sid) in have:
-            index_items.append('<li><a href="#%s"><span class="ix-ar">%s</span><span class="ix-en">%s</span><span class="ix-dots"></span></a></li>' % (sid, esc(ar), esc(en)))
+            index_items.append('<li><a href="#%s"><span class="ix-ar">%s</span><span class="ix-en">%s</span><span class="ix-dots"></span><span class="ix-pg"></span></a></li>' % (sid, esc(ar), esc(en)))
 
     photo_html = '<img class="photo" src="%s" alt="Imam Mohamed Refaei">' % photo if photo else '<div class="photo placeholder"></div>'
     covers = pick(goal, "en") or ""
@@ -283,15 +299,21 @@ def build_html(lesson, level, total_words, lesson_words, lesson_no, photo=None):
 @page{size:A4;margin:0}
 *{box-sizing:border-box}
 body{margin:0;background:%(paper)s;color:#22303a;font-family:Carlito,Arial,sans-serif}
-.page{position:relative;padding:22mm 15mm 20mm;min-height:296mm}
-.botbar{position:fixed;bottom:9mm;left:15mm;right:15mm;height:.7mm;background:%(gold)s;z-index:4}
-.topbar{position:fixed;top:0;left:0;right:0;height:14mm;background:%(paper)s;z-index:5}
-.topbar .line{position:absolute;top:6mm;left:0;right:0;height:1.6mm;background:%(pink)s}
-.topbar .tag{position:absolute;top:1mm;right:0;background:%(green)s;color:#fff;padding:2.4mm 7mm;border-radius:0 0 0 3mm;font-size:11pt;font-weight:bold;direction:rtl}
-.topbar .tag .sep{opacity:.75;font-weight:normal}
+.index{padding-top:10mm}
+.anchor{display:block;height:0;margin:0;padding:0}
+.sheet{width:210mm;height:296.6mm;position:relative;background:%(paper)s;display:flex;flex-direction:column;page-break-after:always;break-after:page;overflow:hidden}
+.sheet:last-child{page-break-after:auto;break-after:auto}
+.sh-top{height:20mm;flex:0 0 20mm;position:relative}
+.sh-top .tag{position:absolute;top:0;right:15mm;background:%(green)s;color:#fff;padding:2.4mm 7mm;border-radius:0 0 0 3mm;font-size:11pt;font-weight:bold;direction:rtl}
+.sh-top .line{position:absolute;left:0;right:0;bottom:0;height:1.6mm;background:%(pink)s}
+.sh-body{flex:1 1 auto;min-height:0;padding:4mm 15mm 3mm;overflow:hidden;position:relative}
+.sh-bot{height:18mm;flex:0 0 18mm;position:relative}
+.sh-bot .line{position:absolute;top:1mm;left:15mm;right:15mm;height:.7mm;background:%(gold)s}
+.sh-bot .pnum{position:absolute;top:6mm;left:50%%;margin-left:-4mm;width:8mm;height:8mm;border-radius:50%%;background:%(navy)s;color:#fff;font-size:9pt;line-height:8mm;text-align:center;font-family:Arial}
+.sh-top .tag .sep{opacity:.75;font-weight:normal}
 .ar,.ar-line,.sec-ar,.w-ar,.al-h,.ayah-txt,.rule-title,.card-title,.t-ar,.frame-ar{font-family:'Scheherazade',serif;direction:rtl}
-.cover{min-height:296mm;padding:16mm 12mm 10mm;display:flex;flex-direction:column;align-items:center;page-break-after:always;background:%(paper)s}
-.cframe{position:relative;width:100%%;border:1.1mm solid %(navy)s;border-radius:2mm;padding:9mm 11mm 8mm;display:flex;flex-direction:column;align-items:center;flex:1}
+.cover .sh-body{display:flex;flex-direction:column;align-items:center;padding-top:6mm}
+.cframe{position:relative;width:100%%;border:1.1mm solid %(navy)s;border-radius:2mm;padding:9mm 11mm 8mm;display:flex;flex-direction:column;align-items:center;height:100%%}
 .corner{position:absolute;width:6mm;height:6mm;background:%(pink)s;transform:rotate(45deg)}
 .c1{top:-3mm;right:-3mm}.c2{top:-3mm;left:-3mm}.c3{bottom:-3mm;right:-3mm}.c4{bottom:-3mm;left:-3mm}
 .series-ar{font-family:'Scheherazade',serif;font-size:36pt;color:%(navy)s;line-height:1.4;margin-top:4mm;text-align:center}
@@ -309,7 +331,7 @@ body{margin:0;background:%(paper)s;color:#22303a;font-family:Carlito,Arial,sans-
 .info td{padding:1.4mm 2mm;vertical-align:top;border-bottom:.3mm solid #efe6c8}
 .info td.k{color:#6a6a5a;width:34%%}
 .info td.v{color:%(navy)s;font-weight:bold}
-.share{margin-top:auto;padding-top:5mm;color:#9a9a8c;font-size:11pt;text-align:center}
+.share{margin-top:auto;padding-top:5mm;color:#9a9a8c;font-size:11pt;text-align:center;direction:ltr}
 .rule-gold{height:.8mm;background:%(gold)s;margin-top:6mm;width:100%%}
 h2{font-size:20pt;color:%(navy)s;margin:0 0 4mm}
 .index ul{list-style:none;padding:0;margin:0}
@@ -317,71 +339,73 @@ h2{font-size:20pt;color:%(navy)s;margin:0 0 4mm}
 .index a{display:flex;align-items:baseline;gap:4mm;text-decoration:none;color:%(navy)s;font-size:12.5pt;padding:1.4mm 0;border-bottom:.3mm dotted #d8cfa8}
 .ix-ar{font-family:'Scheherazade',serif;font-size:16pt;color:%(navy)s;min-width:60mm}
 .ix-en{color:#6a6a5a;font-size:11.5pt}
-.ix-dots{flex:1}
+.ix-dots{flex:1;border-bottom:.3mm dotted #d8cfa8;margin-bottom:1.4mm}
+.ix-pg{color:#6a6a5a;font-size:11.5pt;min-width:8mm;text-align:left}
 .sec{margin:0 0 7mm}
 .sec-head{display:flex;align-items:center;justify-content:space-between;gap:6mm;background:%(navy)s;color:#fff;border-radius:3mm;padding:2.6mm 7mm;margin:0 0 4mm;page-break-after:avoid}
 .sec-num{background:%(navy)s;color:#fff;border-radius:50%%;width:7mm;height:7mm;display:inline-flex;align-items:center;justify-content:center;font-size:10pt;flex:0 0 7mm}
 .sec-ar{font-family:'Scheherazade',serif;font-size:19pt;color:#fff}
 .sec-en{font-size:11.5pt;color:#fff;font-weight:bold;letter-spacing:.1em}
 .wgrid{display:block}
-.wrow{display:flex;gap:4mm;margin-bottom:4mm;break-inside:avoid;page-break-inside:avoid}
-.wcard{border:.4mm solid #e6dcbb;border-radius:4mm;padding:3mm 4mm;flex:1 1 0;page-break-inside:avoid;break-inside:avoid;background:#fffdf3}
+.wrow{display:block;margin-bottom:4mm;break-inside:avoid;page-break-inside:avoid}
+.wcard{border:.4mm solid #e6dcbb;border-radius:4mm;padding:3mm 4mm;width:calc(50%% - 2mm);display:inline-block;vertical-align:top;page-break-inside:avoid;break-inside:avoid;background:#fffdf3;margin-left:2mm}
 .w-ar{font-size:26pt;color:%(navy)s;line-height:1.5}
 .w-pr{font-size:10.5pt;color:#8a7a4e;direction:ltr;text-align:right;unicode-bidi:isolate}
 .w-en{font-size:13pt;color:#22303a;direction:ltr;text-align:right;unicode-bidi:isolate}
-.bi{margin:0 0 2mm;padding-bottom:2mm;border-bottom:.25mm solid #e9dfbd;page-break-inside:avoid}
+.src{margin:1mm 0 0;text-align:left;direction:ltr}
+.src a{color:#8a7a4e;font-size:9.5pt;text-decoration:none;border-bottom:.2mm dotted #c8b98a}
+.bi{margin:0 0 2mm;padding-bottom:2mm;border-bottom:.25mm solid #e9dfbd;page-break-inside:avoid;break-inside:avoid}
 .ar-line{font-size:23pt;color:#16233f;line-height:1.8}
 .en-line{font-size:13.5pt;color:#4d5a55;margin-top:.4mm;direction:ltr;text-align:left}
-.alphabet{display:flex;flex-wrap:wrap;gap:2.5mm;margin-bottom:3mm}
-.al-cell{border:.4mm solid #e6dcbb;border-radius:3mm;padding:2mm 3mm;min-width:22mm;text-align:center;background:#fffdf3}
+.alphabet{display:block;margin-bottom:3mm}
+.al-cell{border:.4mm solid #e6dcbb;border-radius:3mm;padding:2mm 3mm;min-width:22mm;text-align:center;background:#fffdf3;display:inline-block;vertical-align:top;margin:0 0 2.5mm 2.5mm;page-break-inside:avoid;break-inside:avoid}
 .al-h{font-size:22pt;color:%(navy)s;display:block;line-height:1.4}
 .al-n{font-size:9.5pt;color:#8a7a4e}
-.card{border:.4mm solid #e6dcbb;border-radius:4mm;padding:4mm;margin-bottom:4mm;background:#fffdf3;page-break-inside:avoid}
+.card{border:.4mm solid #e6dcbb;border-radius:4mm;padding:4mm;margin-bottom:4mm;background:#fffdf3;page-break-inside:avoid;break-inside:avoid}
 .card-title{font-size:20pt;color:%(navy)s}
 .card-sub{font-size:11pt;color:#8a7a4e;margin-bottom:2mm}
 .takeaway{background:%(teal)s;border-radius:3mm;padding:3mm;margin-top:2mm}
 .rule-title{font-size:22pt;color:%(navy)s}
 .rule-sub{font-size:12pt;color:#8a7a4e;margin-bottom:2mm}
-.qbox{display:flex;gap:3mm;border:.4mm solid #e6dcbb;border-radius:4mm;padding:3.5mm;margin-bottom:4mm;page-break-inside:avoid;background:#fffdf3}
-.qnum{background:%(gold)s;color:#fff;border-radius:50%%;width:7mm;height:7mm;flex:0 0 7mm;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:10.5pt}
-.qbody{flex:1}
+.qbox{display:block;border:.4mm solid #e6dcbb;border-radius:4mm;padding:3.5mm;margin-bottom:4mm;page-break-inside:avoid;break-inside:avoid;background:#fffdf3}
+.qnum{background:%(gold)s;color:#fff;border-radius:50%%;width:7mm;height:7mm;float:right;margin-left:3mm;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:10.5pt}
+.qbody{display:block}
 .prompt .ar-line{font-size:20pt}
-.opts{display:flex;flex-wrap:wrap;gap:2.5mm;margin:2mm 0}
-.opt{border:.4mm solid #d8cfa8;border-radius:3mm;padding:1.6mm 3mm;font-family:'Scheherazade',serif;font-size:17pt;color:%(navy)s}
-.answer{background:%(teal)s;border-radius:3mm;padding:2mm 3mm;font-size:12pt;margin-top:2mm}
+.opts{margin:2mm 0;page-break-inside:avoid;break-inside:avoid}
+.opt{display:inline-block;margin:0 0 2mm 2.5mm;border:.4mm solid #d8cfa8;border-radius:3mm;padding:1.6mm 3mm;font-family:'Scheherazade',serif;font-size:17pt;color:%(navy)s}
+.answer{background:%(teal)s;border-radius:3mm;padding:2mm 3mm;font-size:12pt;margin-top:2mm;page-break-inside:avoid;break-inside:avoid}
 .alabel{color:#3c6b58;font-size:10pt;font-weight:bold;letter-spacing:.05em;text-transform:uppercase}
 .aval{font-family:'Scheherazade',serif;font-size:18pt;color:%(green)s}
-.ayah{border:.8mm solid %(gold)s;border-radius:4mm;padding:5mm;text-align:center;background:%(cream)s}
+.ayah{border:.8mm solid %(gold)s;border-radius:4mm;padding:5mm;text-align:center;background:%(cream)s;page-break-inside:avoid;break-inside:avoid}
 .ayah-txt{font-family:'AmiriQuran',serif;font-size:26pt;line-height:2.1;color:#16233f}
 .ayah-cap{font-size:11pt;color:#8a7a4e;margin-top:2mm}
 .addon-break{page-break-before:always}
 .addon-head{font-family:'Scheherazade',serif;font-size:26pt;color:%(green)s;margin:0 0 5mm;text-align:center}
 .addon-head .en{display:block;font-family:Carlito,sans-serif;font-size:11.5pt;color:%(gold)s;letter-spacing:.1em;font-weight:bold}
-.mistake{border:.4mm solid #e6dcbb;border-radius:4mm;padding:3.5mm;margin-bottom:3.5mm;page-break-inside:avoid}
+.mistake{border:.4mm solid #e6dcbb;border-radius:4mm;padding:3.5mm;margin-bottom:3.5mm;page-break-inside:avoid;break-inside:avoid}
 .m-wrong{color:#a33;font-family:'Scheherazade',serif;font-size:19pt}
 .m-right{color:%(green)s;font-family:'Scheherazade',serif;font-size:19pt}
 .m-note .ar-line{font-size:18pt}
-.contact{min-height:297mm;padding:22mm 16mm 14mm;display:flex;flex-direction:column;align-items:center;page-break-before:always;background:%(paper)s}
+.contact .sh-body{display:flex;flex-direction:column;align-items:center;padding-top:8mm}
 .cbanner{width:100%%;background:%(green)s;color:#fff;border-radius:3mm;padding:4mm 8mm;display:flex;justify-content:space-between;align-items:center;font-size:15pt;font-weight:bold}
 .cbanner .ar{font-family:'Scheherazade',serif;font-size:19pt}
 .photo{width:46mm;height:46mm;border-radius:50%%;object-fit:cover;border:1.1mm solid %(gold)s;margin:10mm 0 5mm}
 .photo.placeholder{background:#e8e0c9}
 .contact .cname{font-size:21pt;margin:2mm 0 7mm}
-.ccard{width:100%%;border:.8mm solid %(green)s;border-radius:4mm;padding:4mm;text-align:center;margin-bottom:5mm;background:#fffdf3}
+.ccard{text-decoration:none;width:100%%;border:.8mm solid %(green)s;border-radius:4mm;padding:4mm;text-align:center;margin-bottom:5mm;background:#fffdf3}
 .ccard.navy{border-color:%(navy)s}.ccard.purple{border-color:#6b4b9b}
-.ccard .lbl{font-size:13.5pt;font-weight:bold;color:%(navy)s}
+.ccard .lbl{font-size:13.5pt;font-weight:bold;color:%(navy)s;text-decoration:none}
 .ccard .ar{font-family:'Scheherazade',serif;font-size:16pt;color:#22303a;margin:1mm 0}
-.ccard .url{font-size:11pt;color:#6a6a5a;direction:ltr}
+
 .cdua{margin-top:auto;text-align:center}
 .cdua .ar{font-family:'Scheherazade',serif;font-size:18pt;color:%(navy)s}
 .cdua .en{font-size:12pt;font-weight:bold;color:%(navy)s;margin-top:1mm}
 .cfoot{height:.8mm;background:%(gold)s;width:100%%;margin-top:8mm}
 .pagenum{width:8mm;height:8mm;border-radius:50%%;background:%(navy)s;color:#fff;font-size:9pt;display:flex;align-items:center;justify-content:center;margin:4mm auto 0}
 </style></head><body>
-<div class="botbar"></div>
-<div class="topbar"><div class="line"></div><div class="tag">%(series_ar)s <span class="sep">·</span> %(series_en)s</div></div>
-
-<div class="cover">
+<div class="sheet cover">
+  <div class="sh-top"><div class="tag">%(series_ar)s <span class="sep">·</span> %(series_en)s</div><div class="line"></div></div>
+  <div class="sh-body">
   <div class="cframe">
     <div class="corner c1"></div><div class="corner c2"></div><div class="corner c3"></div><div class="corner c4"></div>
     <div class="series-ar">%(series_ar)s</div>
@@ -404,20 +428,31 @@ h2{font-size:20pt;color:%(navy)s;margin:0 0 4mm}
     <div class="share">%(share_en)s</div>
     <div class="rule-gold"></div>
   </div>
+  </div>
+  <div class="sh-bot"><div class="line"></div></div>
 </div>
 
-<div class="page index"><h2>Index · الفهرس</h2><ul>%(index)s</ul></div>
-<div class="page">%(core)s%(addon_html)s</div>
+<div class="sheet">
+  <div class="sh-top"><div class="tag">%(series_ar)s <span class="sep">·</span> %(series_en)s</div><div class="line"></div></div>
+  <div class="sh-body index"><h2>Index · الفهرس</h2><ul>%(index)s</ul></div>
+  <div class="sh-bot"><div class="line"></div><div class="pnum"></div></div>
+</div>
 
-<div class="contact">
+<div id="flow" data-tag="%(series_ar)s <span class=&quot;sep&quot;>·</span> %(series_en)s">%(core)s%(addon_html)s</div>
+
+<div class="sheet contact">
+  <div class="sh-top"><div class="tag">%(series_ar)s <span class="sep">·</span> %(series_en)s</div><div class="line"></div></div>
+  <div class="sh-body">
   <div class="cbanner"><span>Contact the Sheikh</span><span class="ar">تَوَاصَلْ مَعَ الشَّيْخ</span></div>
   %(photo)s
   <div class="cname">Imam Mohamed Refaei</div>
-  <div class="ccard"><div class="lbl">WhatsApp: +20 111 194 1145</div><div class="ar">وَاتْسَاب</div><div class="url">https://wa.me/201111941145</div></div>
-  <div class="ccard navy"><div class="lbl">Website and lesson booking</div><div class="ar">الْمَوْقِعُ وَحَجْزُ الدُّرُوس</div><div class="url">https://mohamedrefaei.com</div></div>
-  <div class="ccard purple"><div class="lbl">All my pages</div><div class="ar">كُلُّ صَفَحَاتِي</div><div class="url">https://linktr.ee/Imammohamedrefaei</div></div>
+  <a class="ccard" href="https://wa.me/201111941145"><div class="lbl">WhatsApp: +20 111 194 1145</div><div class="ar">وَاتْسَاب</div></a>
+  <a class="ccard navy" href="https://mohamedrefaei.com"><div class="lbl">Website and lesson booking</div><div class="ar">الْمَوْقِعُ وَحَجْزُ الدُّرُوس</div></a>
+  <a class="ccard purple" href="https://linktr.ee/Imammohamedrefaei"><div class="lbl">All my pages</div><div class="ar">كُلُّ صَفَحَاتِي</div></a>
   <div class="cdua"><div class="ar">%(dua_ar)s</div><div class="en" dir="ltr">%(dua_en)s</div></div>
   <div class="cfoot"></div>
+  </div>
+  <div class="sh-bot"><div class="line"></div><div class="pnum"></div></div>
 </div>
 </body></html>""" % dict(
         fonts=font_css(), paper=PAPER, navy=NAVY, green=GREEN, gold=GOLD, pink=PINK, blue=BLUE, teal=TEAL, cream=CREAM,
@@ -430,6 +465,138 @@ h2{font-size:20pt;color:%(navy)s;margin:0 0 4mm}
         addon_html=('<div class="addon-break"><div class="addon-head">زيادة لمن أراد<span class="en">More, for those who wish</span></div>%s</div>' % "".join(addon)) if addon else "",
         photo=photo_html)
     return doc
+
+
+PAGINATE_JS = r"""
+(function(){
+  var ATOMIC = ['sec-head','wrow','card','qbox','bi','alphabet','ayah','addon-head','mistake','takeaway','rule-title','rule-sub','note'];
+  function isAtom(el){
+    for (var i=0;i<ATOMIC.length;i++) if (el.classList.contains(ATOMIC[i])) return true;
+    return false;
+  }
+  var flow = document.getElementById('flow');
+  if (!flow) return 'no flow';
+  var tag = flow.getAttribute('data-tag') || '';
+  var atoms = [];
+  (function walk(node){
+    Array.prototype.forEach.call(node.children, function(c){
+      if (c.classList.contains('addon-break')) { atoms.push({el:document.createElement('span'), force:true}); walk(c); return; }
+      if (isAtom(c)) { atoms.push({el:c}); return; }
+      if (c.id) { var an = document.createElement('span'); an.className = 'anchor'; an.id = c.id; atoms.push({el:an}); }
+      walk(c);
+    });
+  })(flow);
+
+  var holder = document.createElement('div');
+  flow.parentNode.insertBefore(holder, flow);
+  function newSheet(){
+    var s = document.createElement('div');
+    s.className = 'sheet';
+    s.innerHTML = '<div class="sh-top"><div class="tag">' + tag + '</div><div class="line"></div></div>'
+                + '<div class="sh-body"></div>'
+                + '<div class="sh-bot"><div class="line"></div><div class="pnum"></div></div>';
+    holder.appendChild(s);
+    return s;
+  }
+  function bodyOf(sh){ return sh.querySelector('.sh-body'); }
+  function over(b){ return b.scrollHeight > b.clientHeight + 1; }
+  function sheets(){ return Array.prototype.slice.call(document.querySelectorAll('.sheet')); }
+  function bodyAfter(i){
+    var list = sheets();
+    var nxt = list[i+1];
+    if (!nxt || nxt.classList.contains('contact')) { nxt = newSheet(); }
+    return bodyOf(nxt);
+  }
+
+  var cur = newSheet();
+  var bodyH = bodyOf(cur).clientHeight;
+
+  // split any block taller than a page body into its children, before packing
+  function flatten(list){
+    var out = [];
+    list.forEach(function(a){
+      if (a.force) { out.push(a); return; }
+      var b = bodyOf(cur);
+      b.appendChild(a.el);
+      var h = a.el.offsetHeight;
+      b.removeChild(a.el);
+      if (h > bodyH - 4 && a.el.children.length) {
+        Array.prototype.forEach.call(a.el.children, function(c){ out.push({el:c}); });
+      } else { out.push(a); }
+    });
+    return out;
+  }
+  atoms = flatten(atoms);
+  atoms = flatten(atoms);
+
+  atoms.forEach(function(a){
+    if (a.force) { cur = newSheet(); return; }
+    var b = bodyOf(cur);
+    b.appendChild(a.el);
+    if (over(b)) {
+      b.removeChild(a.el);
+      var orphan = b.lastElementChild;
+      cur = newSheet();
+      var nb = bodyOf(cur);
+      if (orphan && orphan.classList.contains('sec-head')) nb.appendChild(orphan);
+      nb.appendChild(a.el);
+      if (over(nb) && orphan && orphan.classList.contains('sec-head')) {
+        nb.removeChild(orphan);
+        cur = newSheet();
+        bodyOf(cur).appendChild(a.el);
+      }
+    }
+  });
+
+  // settle: push overflowing blocks forward, split a lone block that cannot fit
+  for (var pass = 0; pass < 60; pass++) {
+    var list = sheets(), changed = false;
+    for (var i = 0; i < list.length; i++) {
+      var b = bodyOf(list[i]);
+      if (!b || !over(b)) continue;
+      if (b.children.length > 1) {
+        var el = b.lastElementChild;
+        var nb = bodyAfter(i);
+        nb.insertBefore(el, nb.firstChild);
+        changed = true; break;
+      }
+      if (b.children.length === 1 && b.firstElementChild.children.length) {
+        var big = b.firstElementChild;
+        Array.prototype.forEach.call(Array.prototype.slice.call(big.children), function(k){ b.insertBefore(k, big); });
+        b.removeChild(big);
+        changed = true; break;
+      }
+    }
+    if (!changed) break;
+  }
+
+  if (flow.parentNode) flow.parentNode.removeChild(flow);
+  holder.style.pageBreakAfter = 'always';
+  holder.style.breakAfter = 'page';
+
+  var all = sheets();
+  all.forEach(function(sh, i){
+    var p = sh.querySelector('.pnum');
+    if (p) p.textContent = String(i + 1);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.index a[href^="#"]'), function(a){
+    var id = a.getAttribute('href').slice(1);
+    var t = document.getElementById(id);
+    var pg = a.parentNode.querySelector('.ix-pg');
+    if (!t || !pg) return;
+    var host = t;
+    while (host && !host.classList.contains('sheet')) host = host.parentNode;
+    var i = all.indexOf(host);
+    if (i >= 0) pg.textContent = String(i + 1);
+  });
+  var bad = [];
+  all.forEach(function(sh, i){
+    var b = sh.querySelector('.sh-body');
+    if (b && over(b)) bad.push((i+1) + ':' + (b.scrollHeight - b.clientHeight));
+  });
+  return all.length + (bad.length ? ' OVERFLOW ' + bad.join(',') : '');
+})();
+"""
 
 
 def print_pdf(html_path, pdf_path):
@@ -468,12 +635,15 @@ def print_pdf(html_path, pdf_path):
         cmd("Page.navigate", {"url": "file://" + html_path})
         time.sleep(2.5)
         cmd("Runtime.evaluate", {"expression": "document.fonts.ready.then(()=>1)", "awaitPromise": True})
+        pg = cmd("Runtime.evaluate", {"expression": PAGINATE_JS, "returnByValue": True})
+        if pg.get("exceptionDetails"):
+            print("PAGINATE ERROR", json.dumps(pg["exceptionDetails"])[:400])
+        else:
+            print("sheets:", pg.get("result", {}).get("value"))
         res = cmd("Page.printToPDF", {
             "printBackground": True, "paperWidth": 8.27, "paperHeight": 11.69,
-            "marginTop": 0.55, "marginBottom": 0.63, "marginLeft": 0.47, "marginRight": 0.47,
-            "displayHeaderFooter": True, "headerTemplate": "<div></div>",
-            "footerTemplate": '<div style="width:100%;text-align:center;font-family:Arial"><span style="display:inline-block;min-width:14px;height:14px;line-height:14px;border-radius:7px;background:#1b2a6b;color:#ffffff;font-size:8px;text-align:center"><span class="pageNumber"></span></span></div>',
-            "preferCSSPageSize": False})
+            "marginTop": 0, "marginBottom": 0, "marginLeft": 0, "marginRight": 0,
+            "displayHeaderFooter": False, "preferCSSPageSize": True})
         with open(pdf_path, "wb") as fh:
             fh.write(base64.b64decode(res["data"]))
         ws.close()
