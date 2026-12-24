@@ -224,7 +224,7 @@
 .ag-card.off{opacity:.55;cursor:not-allowed}
 
 /* an ayah is set in the mushaf face, with the ornaments of a printed copy */
-.ag-ayah-mushaf{font-family:var(--quran);font-size:clamp(26px,5.6vw,38px);line-height:2.1;color:var(--green);direction:rtl;text-align:center;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:6px;padding:6px 4px}
-.ag-ayah-mushaf .ag-orn{color:var(--gold,#d6ad58);font-size:.85em;line-height:1}
-.ag-ayah-mushaf .ag-ayah-text{flex:1 1 auto}
+.ag-ayah-mushaf{font-family:var(--quran);font-size:clamp(26px,5.6vw,38px);line-height:2.1;color:var(--green);direction:rtl;text-align:center;display:block;padding:6px 4px}
+.ag-ayah-mushaf .ag-orn{color:var(--gold,#d6ad58);font-size:.9em;line-height:1;vertical-align:-.06em;padding:0 2px}
+.ag-ayah-mushaf .ag-ayah-text{display:inline}
 .ag-ayah-cap{margin-top:6px;text-align:center;font-size:13px;color:var(--muted);letter-spacing:.02em}
