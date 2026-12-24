@@ -1,5 +1,5 @@
 /* ELREFAEI ACADEMY service worker — offline shell for the site */
-const CACHE = "ea-v8";
+const CACHE = "ea-v9";
 const PAGES = ["/", "/index.html", "/read/", "/games/", "/questions/", "/board/"];
 const SHELL = ["/", "/index.html", "/assets/pages.css", "/assets/pages.js", "/manifest.json", "/icons/ios-180.png", "/assets/icon-192.png", "/assets/icon-512-v2.png", "/assets/icon-512-maskable-v2.png", "/assets/apple-touch-180-v2.png"];
 
@@ -20,11 +20,11 @@ self.addEventListener("fetch", (e) => {
   // pages and data: always try the network first so updates show immediately
   if (/\.(mp3|m4a|wav|ogg)$/i.test(url.pathname)) return; // audio stays on the network
   if (req.mode === "navigate") {
-    // the five main pages: always the network copy, kept only as an offline fallback
+    // every page: always the network copy, kept only as an offline fallback
     e.respondWith(
       fetch(req).then((res) => {
         if (res && res.redirected) return res; /* a redirect is never cached */
-        if (res && res.ok && PAGES.indexOf(url.pathname) !== -1) {
+        if (res && res.ok) {
           const copy = res.clone();
           caches.open(CACHE).then((c) => c.put(url.pathname, copy)).catch(() => {});
         }
