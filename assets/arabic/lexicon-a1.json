@@ -1,0 +1,4304 @@
+{
+ "level": "A1",
+ "count": 614,
+ "words": [
+  {
+   "ar": "السَّلَامُ عَلَيْكُمْ",
+   "en": "peace be upon you",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 1
+  },
+  {
+   "ar": "وَعَلَيْكُمُ السَّلَامُ",
+   "en": "and upon you peace",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 2
+  },
+  {
+   "ar": "أَهْلًا وَسَهْلًا",
+   "en": "welcome",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 3
+  },
+  {
+   "ar": "مَرْحَبًا",
+   "en": "hello",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 4
+  },
+  {
+   "ar": "صَبَاحُ الخَيْرِ",
+   "en": "good morning",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 5
+  },
+  {
+   "ar": "مَسَاءُ الخَيْرِ",
+   "en": "good evening",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 6
+  },
+  {
+   "ar": "كَيْفَ حَالُكَ",
+   "en": "how are you",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 7
+  },
+  {
+   "ar": "بِخَيْرٍ",
+   "en": "well",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 8
+  },
+  {
+   "ar": "اِسْمِي",
+   "en": "my name is",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 9
+  },
+  {
+   "ar": "أَنَا",
+   "en": "I",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 10
+  },
+  {
+   "ar": "أَنْتَ",
+   "en": "you (to a man)",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 11
+  },
+  {
+   "ar": "أَنْتِ",
+   "en": "you (to a woman)",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 12
+  },
+  {
+   "ar": "هُوَ",
+   "en": "he",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 13
+  },
+  {
+   "ar": "هِيَ",
+   "en": "she",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 14
+  },
+  {
+   "ar": "مِنْ",
+   "en": "from",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 15
+  },
+  {
+   "ar": "مِصْر",
+   "en": "Egypt",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 16
+  },
+  {
+   "ar": "طَالِب",
+   "en": "a student",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 17
+  },
+  {
+   "ar": "مُعَلِّم",
+   "en": "a teacher",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 18
+  },
+  {
+   "ar": "أَب",
+   "en": "a father",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 19
+  },
+  {
+   "ar": "أُمّ",
+   "en": "a mother",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 20
+  },
+  {
+   "ar": "أَخ",
+   "en": "a brother",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 21
+  },
+  {
+   "ar": "أُخْت",
+   "en": "a sister",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 22
+  },
+  {
+   "ar": "بَيْت",
+   "en": "a house",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 23
+  },
+  {
+   "ar": "مَسْجِد",
+   "en": "a mosque",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 24
+  },
+  {
+   "ar": "أُسْرَة",
+   "en": "a family",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 25
+  },
+  {
+   "ar": "مَعَ السَّلَامَةِ",
+   "en": "goodbye",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 26
+  },
+  {
+   "ar": "صَبَاحُ النُّورِ",
+   "en": "good morning, as a reply",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 27
+  },
+  {
+   "ar": "مَسَاءُ النُّورِ",
+   "en": "good evening, as a reply",
+   "level": "A1",
+   "lesson": "a1-01",
+   "order": 28
+  },
+  {
+   "ar": "كَتَبَ",
+   "en": "he wrote",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 1
+  },
+  {
+   "ar": "كِتَاب",
+   "en": "a book",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 2
+  },
+  {
+   "ar": "كُتُب",
+   "en": "books",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 3
+  },
+  {
+   "ar": "ذَهَبَ",
+   "en": "he went",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 4
+  },
+  {
+   "ar": "ذَهَب",
+   "en": "gold",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 5
+  },
+  {
+   "ar": "عَلِمَ",
+   "en": "he knew",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 6
+  },
+  {
+   "ar": "عِلْم",
+   "en": "knowledge",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 7
+  },
+  {
+   "ar": "عَلَم",
+   "en": "a flag",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 8
+  },
+  {
+   "ar": "جَلَسَ",
+   "en": "he sat",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 9
+  },
+  {
+   "ar": "مَجْلِس",
+   "en": "a sitting room",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 10
+  },
+  {
+   "ar": "شَرِبَ",
+   "en": "he drank",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 11
+  },
+  {
+   "ar": "شَرَاب",
+   "en": "a drink",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 12
+  },
+  {
+   "ar": "سَمِعَ",
+   "en": "he heard",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 13
+  },
+  {
+   "ar": "سَمْع",
+   "en": "hearing",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 14
+  },
+  {
+   "ar": "فَتَحَ",
+   "en": "he opened",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 15
+  },
+  {
+   "ar": "فَتْح",
+   "en": "an opening",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 16
+  },
+  {
+   "ar": "بَاب",
+   "en": "a door",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 17
+  },
+  {
+   "ar": "مَاء",
+   "en": "water",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 18
+  },
+  {
+   "ar": "خُبْز",
+   "en": "bread",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 19
+  },
+  {
+   "ar": "لَبَن",
+   "en": "milk",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 20
+  },
+  {
+   "ar": "مَدْرَسَة",
+   "en": "a school",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 21
+  },
+  {
+   "ar": "سُوق",
+   "en": "a market",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 22
+  },
+  {
+   "ar": "طَعَام",
+   "en": "food",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 23
+  },
+  {
+   "ar": "بَيْت",
+   "en": "a house",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 24
+  },
+  {
+   "ar": "قَلْب",
+   "en": "a heart",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 25
+  },
+  {
+   "ar": "وَجْه",
+   "en": "a face",
+   "level": "A1",
+   "lesson": "a1-02",
+   "order": 26
+  },
+  {
+   "ar": "مَسْجِد",
+   "en": "a mosque",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 1
+  },
+  {
+   "ar": "مَكْتَب",
+   "en": "a desk",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 2
+  },
+  {
+   "ar": "نَجْم",
+   "en": "a star",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 3
+  },
+  {
+   "ar": "قَلْب",
+   "en": "a heart",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 4
+  },
+  {
+   "ar": "صَبْر",
+   "en": "patience",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 5
+  },
+  {
+   "ar": "حَقّ",
+   "en": "a right, the truth",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 6
+  },
+  {
+   "ar": "جَنَّة",
+   "en": "a garden",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 7
+  },
+  {
+   "ar": "شَجَرَة",
+   "en": "a tree",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 8
+  },
+  {
+   "ar": "قُوَّة",
+   "en": "strength",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 9
+  },
+  {
+   "ar": "مُدَرِّس",
+   "en": "a teacher",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 10
+  },
+  {
+   "ar": "رَجُل",
+   "en": "a man",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 11
+  },
+  {
+   "ar": "طِفْل",
+   "en": "a child",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 12
+  },
+  {
+   "ar": "زَيْت",
+   "en": "oil",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 13
+  },
+  {
+   "ar": "لَحْم",
+   "en": "meat",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 14
+  },
+  {
+   "ar": "بَيْض",
+   "en": "eggs",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 15
+  },
+  {
+   "ar": "سُكَّر",
+   "en": "sugar",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 16
+  },
+  {
+   "ar": "سُوق",
+   "en": "a market",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 17
+  },
+  {
+   "ar": "شَمْس",
+   "en": "the sun",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 18
+  },
+  {
+   "ar": "قَمَر",
+   "en": "the moon",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 19
+  },
+  {
+   "ar": "مَاء",
+   "en": "water",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 20
+  },
+  {
+   "ar": "خُبْز",
+   "en": "bread",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 21
+  },
+  {
+   "ar": "دَرْس",
+   "en": "a lesson",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 22
+  },
+  {
+   "ar": "حَرْف",
+   "en": "a letter",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 23
+  },
+  {
+   "ar": "كَلِمَة",
+   "en": "a word",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 24
+  },
+  {
+   "ar": "بِنْت",
+   "en": "a girl",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 25
+  },
+  {
+   "ar": "بَاب",
+   "en": "a door",
+   "level": "A1",
+   "lesson": "a1-03",
+   "order": 26
+  },
+  {
+   "ar": "كَبِير",
+   "en": "big",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 1
+  },
+  {
+   "ar": "صَغِير",
+   "en": "small",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 2
+  },
+  {
+   "ar": "طَوِيل",
+   "en": "long, tall",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 3
+  },
+  {
+   "ar": "قَصِير",
+   "en": "short",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 4
+  },
+  {
+   "ar": "جَدِيد",
+   "en": "new",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 5
+  },
+  {
+   "ar": "قَدِيم",
+   "en": "old",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 6
+  },
+  {
+   "ar": "قَرِيب",
+   "en": "near",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 7
+  },
+  {
+   "ar": "بَعِيد",
+   "en": "far",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 8
+  },
+  {
+   "ar": "حَارّ",
+   "en": "hot",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 9
+  },
+  {
+   "ar": "بَارِد",
+   "en": "cold",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 10
+  },
+  {
+   "ar": "سَهْل",
+   "en": "easy",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 11
+  },
+  {
+   "ar": "صَعْب",
+   "en": "difficult",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 12
+  },
+  {
+   "ar": "جَمِيل",
+   "en": "beautiful",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 13
+  },
+  {
+   "ar": "قَبِيح",
+   "en": "ugly",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 14
+  },
+  {
+   "ar": "نَظِيف",
+   "en": "clean",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 15
+  },
+  {
+   "ar": "وَسِخ",
+   "en": "dirty",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 16
+  },
+  {
+   "ar": "كَثِير",
+   "en": "much, many",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 17
+  },
+  {
+   "ar": "قَلِيل",
+   "en": "little, few",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 18
+  },
+  {
+   "ar": "صَحِيح",
+   "en": "correct",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 19
+  },
+  {
+   "ar": "خَطَأ",
+   "en": "wrong",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 20
+  },
+  {
+   "ar": "قَوِيّ",
+   "en": "strong",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 21
+  },
+  {
+   "ar": "ضَعِيف",
+   "en": "weak",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 22
+  },
+  {
+   "ar": "سَرِيع",
+   "en": "fast",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 23
+  },
+  {
+   "ar": "بَطِيء",
+   "en": "slow",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 24
+  },
+  {
+   "ar": "غَالِي",
+   "en": "expensive",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 25
+  },
+  {
+   "ar": "رَخِيص",
+   "en": "cheap",
+   "level": "A1",
+   "lesson": "a1-04",
+   "order": 26
+  },
+  {
+   "ar": "صِفْر",
+   "en": "zero",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 1
+  },
+  {
+   "ar": "وَاحِد",
+   "en": "one",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 2
+  },
+  {
+   "ar": "اِثْنَان",
+   "en": "two",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 3
+  },
+  {
+   "ar": "ثَلَاثَة",
+   "en": "three",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 4
+  },
+  {
+   "ar": "أَرْبَعَة",
+   "en": "four",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 5
+  },
+  {
+   "ar": "خَمْسَة",
+   "en": "five",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 6
+  },
+  {
+   "ar": "سِتَّة",
+   "en": "six",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 7
+  },
+  {
+   "ar": "سَبْعَة",
+   "en": "seven",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 8
+  },
+  {
+   "ar": "ثَمَانِيَة",
+   "en": "eight",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 9
+  },
+  {
+   "ar": "تِسْعَة",
+   "en": "nine",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 10
+  },
+  {
+   "ar": "عَشَرَة",
+   "en": "ten",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 11
+  },
+  {
+   "ar": "عِشْرُون",
+   "en": "twenty",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 12
+  },
+  {
+   "ar": "مِئَة",
+   "en": "a hundred",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 13
+  },
+  {
+   "ar": "أَلْف",
+   "en": "a thousand",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 14
+  },
+  {
+   "ar": "عَدَد",
+   "en": "a number, a count",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 15
+  },
+  {
+   "ar": "رَقَم",
+   "en": "a number, a figure",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 16
+  },
+  {
+   "ar": "هَاتِف",
+   "en": "a telephone",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 17
+  },
+  {
+   "ar": "سَنَة",
+   "en": "a year",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 18
+  },
+  {
+   "ar": "يَوْم",
+   "en": "a day",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 19
+  },
+  {
+   "ar": "دَقِيقَة",
+   "en": "a minute",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 20
+  },
+  {
+   "ar": "سَاعَة",
+   "en": "an hour, a watch",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 21
+  },
+  {
+   "ar": "دَرْهَم",
+   "en": "a dirham",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 22
+  },
+  {
+   "ar": "كِيلُو",
+   "en": "a kilo",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 23
+  },
+  {
+   "ar": "قَلَم",
+   "en": "a pen",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 24
+  },
+  {
+   "ar": "كِتَاب",
+   "en": "a book",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 25
+  },
+  {
+   "ar": "وَلَد",
+   "en": "a boy",
+   "level": "A1",
+   "lesson": "a1-05",
+   "order": 26
+  },
+  {
+   "ar": "أَنَا",
+   "en": "I",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 1
+  },
+  {
+   "ar": "أَنْتَ",
+   "en": "you, to a man",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 2
+  },
+  {
+   "ar": "أَنْتِ",
+   "en": "you, to a woman",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 3
+  },
+  {
+   "ar": "هُوَ",
+   "en": "he",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 4
+  },
+  {
+   "ar": "هِيَ",
+   "en": "she",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 5
+  },
+  {
+   "ar": "نَحْنُ",
+   "en": "we",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 6
+  },
+  {
+   "ar": "أَنْتُمْ",
+   "en": "you, to men",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 7
+  },
+  {
+   "ar": "أَنْتُنَّ",
+   "en": "you, to women",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 8
+  },
+  {
+   "ar": "هُمْ",
+   "en": "they, men",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 9
+  },
+  {
+   "ar": "هُنَّ",
+   "en": "they, women",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 10
+  },
+  {
+   "ar": "مُعَلِّم",
+   "en": "a male teacher",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 11
+  },
+  {
+   "ar": "مُعَلِّمَة",
+   "en": "a female teacher",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 12
+  },
+  {
+   "ar": "طَبِيب",
+   "en": "a male doctor",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 13
+  },
+  {
+   "ar": "طَبِيبَة",
+   "en": "a female doctor",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 14
+  },
+  {
+   "ar": "تَاجِر",
+   "en": "a merchant",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 15
+  },
+  {
+   "ar": "فَلَّاح",
+   "en": "a farmer",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 16
+  },
+  {
+   "ar": "مُهَنْدِس",
+   "en": "an engineer",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 17
+  },
+  {
+   "ar": "نَجَّار",
+   "en": "a carpenter",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 18
+  },
+  {
+   "ar": "خَبَّاز",
+   "en": "a baker",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 19
+  },
+  {
+   "ar": "صَيَّاد",
+   "en": "a fisherman",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 20
+  },
+  {
+   "ar": "طَالِب",
+   "en": "a student",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 21
+  },
+  {
+   "ar": "طَالِبَة",
+   "en": "a female student",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 22
+  },
+  {
+   "ar": "مُوَظَّف",
+   "en": "an employee",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 23
+  },
+  {
+   "ar": "سَائِق",
+   "en": "a driver",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 24
+  },
+  {
+   "ar": "حَافِظ",
+   "en": "one who has memorised the Quran",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 25
+  },
+  {
+   "ar": "إِمَام",
+   "en": "a prayer leader",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 26
+  },
+  {
+   "ar": "تَاجِرَة",
+   "en": "a woman trader",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 27
+  },
+  {
+   "ar": "فَلَّاحَة",
+   "en": "a woman farmer",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 28
+  },
+  {
+   "ar": "مُهَنْدِسَة",
+   "en": "a woman engineer",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 29
+  },
+  {
+   "ar": "مُوَظَّفَة",
+   "en": "a woman employee",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 30
+  },
+  {
+   "ar": "سَائِقَة",
+   "en": "a woman driver",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 31
+  },
+  {
+   "ar": "حَافِظَة",
+   "en": "a woman who memorises",
+   "level": "A1",
+   "lesson": "a1-06",
+   "order": 32
+  },
+  {
+   "ar": "جُمْلَة",
+   "en": "a sentence",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 1
+  },
+  {
+   "ar": "اِسْم",
+   "en": "a noun",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 2
+  },
+  {
+   "ar": "فِعْل",
+   "en": "a verb",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 3
+  },
+  {
+   "ar": "حَرْف",
+   "en": "a particle",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 4
+  },
+  {
+   "ar": "مُبْتَدَأ",
+   "en": "the subject of a nominal sentence",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 5
+  },
+  {
+   "ar": "خَبَر",
+   "en": "the predicate",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 6
+  },
+  {
+   "ar": "غُرْفَة",
+   "en": "a room",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 7
+  },
+  {
+   "ar": "شَارِع",
+   "en": "a street",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 8
+  },
+  {
+   "ar": "حَدِيقَة",
+   "en": "a garden",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 9
+  },
+  {
+   "ar": "نَافِذَة",
+   "en": "a window",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 10
+  },
+  {
+   "ar": "طَعَام",
+   "en": "food",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 11
+  },
+  {
+   "ar": "لَذِيذ",
+   "en": "delicious",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 12
+  },
+  {
+   "ar": "مُجْتَهِد",
+   "en": "hardworking",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 13
+  },
+  {
+   "ar": "نَاجِح",
+   "en": "successful",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 14
+  },
+  {
+   "ar": "وَاسِع",
+   "en": "wide",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 15
+  },
+  {
+   "ar": "مَفْتُوح",
+   "en": "open",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 16
+  },
+  {
+   "ar": "مَغْلُوق",
+   "en": "closed",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 17
+  },
+  {
+   "ar": "مُتْعَب",
+   "en": "tired",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 18
+  },
+  {
+   "ar": "فَرْحَان",
+   "en": "happy",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 19
+  },
+  {
+   "ar": "جَالِس",
+   "en": "sitting",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 20
+  },
+  {
+   "ar": "وَاقِف",
+   "en": "standing",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 21
+  },
+  {
+   "ar": "صَحْن",
+   "en": "a plate",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 22
+  },
+  {
+   "ar": "كُرْسِيّ",
+   "en": "a chair",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 23
+  },
+  {
+   "ar": "طَاوِلَة",
+   "en": "a table",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 24
+  },
+  {
+   "ar": "مِفْتَاح",
+   "en": "a key",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 25
+  },
+  {
+   "ar": "سَرِير",
+   "en": "a bed",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 26
+  },
+  {
+   "ar": "مُرْتَاح",
+   "en": "rested, at ease",
+   "level": "A1",
+   "lesson": "a1-07",
+   "order": 27
+  },
+  {
+   "ar": "سُؤَال",
+   "en": "a question",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 1
+  },
+  {
+   "ar": "جَوَاب",
+   "en": "an answer",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 2
+  },
+  {
+   "ar": "أَدَاة",
+   "en": "a particle, a tool",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 3
+  },
+  {
+   "ar": "مَا",
+   "en": "what",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 4
+  },
+  {
+   "ar": "مَنْ",
+   "en": "who",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 5
+  },
+  {
+   "ar": "أَيْنَ",
+   "en": "where",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 6
+  },
+  {
+   "ar": "مَتَى",
+   "en": "when",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 7
+  },
+  {
+   "ar": "كَيْفَ",
+   "en": "how",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 8
+  },
+  {
+   "ar": "كَمْ",
+   "en": "how many",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 9
+  },
+  {
+   "ar": "لِمَاذَا",
+   "en": "why",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 10
+  },
+  {
+   "ar": "هَلْ",
+   "en": "the yes or no question particle",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 11
+  },
+  {
+   "ar": "أَيُّ",
+   "en": "which",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 12
+  },
+  {
+   "ar": "مُسْتَشْفَى",
+   "en": "a hospital",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 13
+  },
+  {
+   "ar": "مَكْتَبَة",
+   "en": "a library, a bookshop",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 14
+  },
+  {
+   "ar": "مَطَار",
+   "en": "an airport",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 15
+  },
+  {
+   "ar": "مَحَطَّة",
+   "en": "a station",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 16
+  },
+  {
+   "ar": "مَدْرَسَة",
+   "en": "a school",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 17
+  },
+  {
+   "ar": "أَمَامَ",
+   "en": "in front of",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 18
+  },
+  {
+   "ar": "خَلْفَ",
+   "en": "behind",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 19
+  },
+  {
+   "ar": "بِجَانِبِ",
+   "en": "beside",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 20
+  },
+  {
+   "ar": "غَدًا",
+   "en": "tomorrow",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 21
+  },
+  {
+   "ar": "أَمْسِ",
+   "en": "yesterday",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 22
+  },
+  {
+   "ar": "الآنَ",
+   "en": "now",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 23
+  },
+  {
+   "ar": "صَبَاحًا",
+   "en": "in the morning",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 24
+  },
+  {
+   "ar": "مَسَاءً",
+   "en": "in the evening",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 25
+  },
+  {
+   "ar": "سَبَب",
+   "en": "a reason",
+   "level": "A1",
+   "lesson": "a1-08",
+   "order": 26
+  },
+  {
+   "ar": "لَوْن",
+   "en": "a colour",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 1
+  },
+  {
+   "ar": "أَحْمَر",
+   "en": "red, masculine",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 2
+  },
+  {
+   "ar": "حَمْرَاء",
+   "en": "red, feminine",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 3
+  },
+  {
+   "ar": "أَزْرَق",
+   "en": "blue, masculine",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 4
+  },
+  {
+   "ar": "زَرْقَاء",
+   "en": "blue, feminine",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 5
+  },
+  {
+   "ar": "أَخْضَر",
+   "en": "green, masculine",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 6
+  },
+  {
+   "ar": "خَضْرَاء",
+   "en": "green, feminine",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 7
+  },
+  {
+   "ar": "أَصْفَر",
+   "en": "yellow, masculine",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 8
+  },
+  {
+   "ar": "صَفْرَاء",
+   "en": "yellow, feminine",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 9
+  },
+  {
+   "ar": "أَبْيَض",
+   "en": "white, masculine",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 10
+  },
+  {
+   "ar": "بَيْضَاء",
+   "en": "white, feminine",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 11
+  },
+  {
+   "ar": "أَسْوَد",
+   "en": "black, masculine",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 12
+  },
+  {
+   "ar": "سَوْدَاء",
+   "en": "black, feminine",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 13
+  },
+  {
+   "ar": "بُنِّيّ",
+   "en": "brown",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 14
+  },
+  {
+   "ar": "رَمَادِيّ",
+   "en": "grey",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 15
+  },
+  {
+   "ar": "سَمَاء",
+   "en": "the sky",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 16
+  },
+  {
+   "ar": "عُشْب",
+   "en": "grass",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 17
+  },
+  {
+   "ar": "فَحْم",
+   "en": "coal",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 18
+  },
+  {
+   "ar": "ثَلْج",
+   "en": "snow",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 19
+  },
+  {
+   "ar": "قَمِيص",
+   "en": "a shirt",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 20
+  },
+  {
+   "ar": "ثَوْب",
+   "en": "a garment",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 21
+  },
+  {
+   "ar": "حِذَاء",
+   "en": "a shoe",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 22
+  },
+  {
+   "ar": "سَيَّارَة",
+   "en": "a car",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 23
+  },
+  {
+   "ar": "قَلَم",
+   "en": "a pen",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 24
+  },
+  {
+   "ar": "بَاب",
+   "en": "a door",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 25
+  },
+  {
+   "ar": "وَرَقَة",
+   "en": "a sheet, a leaf",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 26
+  },
+  {
+   "ar": "بُنِّيَّة",
+   "en": "brown, feminine",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 27
+  },
+  {
+   "ar": "رَمَادِيَّة",
+   "en": "grey, feminine",
+   "level": "A1",
+   "lesson": "a1-09",
+   "order": 28
+  },
+  {
+   "ar": "جِسْم",
+   "en": "a body",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 1
+  },
+  {
+   "ar": "إِنْسَان",
+   "en": "a human being",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 2
+  },
+  {
+   "ar": "رَأْس",
+   "en": "a head",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 3
+  },
+  {
+   "ar": "شَعْر",
+   "en": "hair",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 4
+  },
+  {
+   "ar": "وَجْه",
+   "en": "a face",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 5
+  },
+  {
+   "ar": "عَيْن",
+   "en": "an eye",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 6
+  },
+  {
+   "ar": "أُذُن",
+   "en": "an ear",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 7
+  },
+  {
+   "ar": "أَنْف",
+   "en": "a nose",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 8
+  },
+  {
+   "ar": "فَم",
+   "en": "a mouth",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 9
+  },
+  {
+   "ar": "لِسَان",
+   "en": "a tongue",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 10
+  },
+  {
+   "ar": "سِنّ",
+   "en": "a tooth",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 11
+  },
+  {
+   "ar": "رَقَبَة",
+   "en": "a neck",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 12
+  },
+  {
+   "ar": "كَتِف",
+   "en": "a shoulder",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 13
+  },
+  {
+   "ar": "صَدْر",
+   "en": "a chest",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 14
+  },
+  {
+   "ar": "قَلْب",
+   "en": "a heart",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 15
+  },
+  {
+   "ar": "بَطْن",
+   "en": "a belly",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 16
+  },
+  {
+   "ar": "ظَهْر",
+   "en": "a back",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 17
+  },
+  {
+   "ar": "يَد",
+   "en": "a hand",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 18
+  },
+  {
+   "ar": "كَفّ",
+   "en": "a palm",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 19
+  },
+  {
+   "ar": "إِصْبَع",
+   "en": "a finger",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 20
+  },
+  {
+   "ar": "رِجْل",
+   "en": "a leg, a foot",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 21
+  },
+  {
+   "ar": "قَدَم",
+   "en": "a foot",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 22
+  },
+  {
+   "ar": "دَم",
+   "en": "blood",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 23
+  },
+  {
+   "ar": "عَظْم",
+   "en": "a bone",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 24
+  },
+  {
+   "ar": "جِلْد",
+   "en": "skin",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 25
+  },
+  {
+   "ar": "أَسْنَان",
+   "en": "teeth",
+   "level": "A1",
+   "lesson": "a1-10",
+   "order": 26
+  },
+  {
+   "ar": "أُسْرَة",
+   "en": "a family",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 1
+  },
+  {
+   "ar": "أَهْل",
+   "en": "family, household",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 2
+  },
+  {
+   "ar": "أَب",
+   "en": "a father",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 3
+  },
+  {
+   "ar": "أُمّ",
+   "en": "a mother",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 4
+  },
+  {
+   "ar": "اِبْن",
+   "en": "a son",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 5
+  },
+  {
+   "ar": "بِنْت",
+   "en": "a daughter, a girl",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 6
+  },
+  {
+   "ar": "أَخ",
+   "en": "a brother",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 7
+  },
+  {
+   "ar": "أُخْت",
+   "en": "a sister",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 8
+  },
+  {
+   "ar": "جَدّ",
+   "en": "a grandfather",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 9
+  },
+  {
+   "ar": "جَدَّة",
+   "en": "a grandmother",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 10
+  },
+  {
+   "ar": "عَمّ",
+   "en": "a paternal uncle",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 11
+  },
+  {
+   "ar": "عَمَّة",
+   "en": "a paternal aunt",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 12
+  },
+  {
+   "ar": "خَال",
+   "en": "a maternal uncle",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 13
+  },
+  {
+   "ar": "خَالَة",
+   "en": "a maternal aunt",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 14
+  },
+  {
+   "ar": "زَوْج",
+   "en": "a husband",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 15
+  },
+  {
+   "ar": "زَوْجَة",
+   "en": "a wife",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 16
+  },
+  {
+   "ar": "وَلَد",
+   "en": "a son, a boy",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 17
+  },
+  {
+   "ar": "حَفِيد",
+   "en": "a grandson",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 18
+  },
+  {
+   "ar": "حَفِيدَة",
+   "en": "a granddaughter",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 19
+  },
+  {
+   "ar": "قَرِيب",
+   "en": "a relative",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 20
+  },
+  {
+   "ar": "أَفْرَاد",
+   "en": "members of a family",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 21
+  },
+  {
+   "ar": "أَقَارِب",
+   "en": "relatives",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 22
+  },
+  {
+   "ar": "كَبِير",
+   "en": "old, big",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 23
+  },
+  {
+   "ar": "صَغِير",
+   "en": "young, small",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 24
+  },
+  {
+   "ar": "مُتَزَوِّج",
+   "en": "married",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 25
+  },
+  {
+   "ar": "زِيَارَة",
+   "en": "a visit",
+   "level": "A1",
+   "lesson": "a1-11",
+   "order": 26
+  },
+  {
+   "ar": "طَعَام",
+   "en": "food",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 1
+  },
+  {
+   "ar": "شَرَاب",
+   "en": "drink",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 2
+  },
+  {
+   "ar": "مَاء",
+   "en": "water",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 3
+  },
+  {
+   "ar": "خُبْز",
+   "en": "bread",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 4
+  },
+  {
+   "ar": "لَحْم",
+   "en": "meat",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 5
+  },
+  {
+   "ar": "سَمَك",
+   "en": "fish",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 6
+  },
+  {
+   "ar": "دَجَاج",
+   "en": "chicken",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 7
+  },
+  {
+   "ar": "أَرُزّ",
+   "en": "rice",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 8
+  },
+  {
+   "ar": "خُضَار",
+   "en": "vegetables",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 9
+  },
+  {
+   "ar": "فَاكِهَة",
+   "en": "fruit",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 10
+  },
+  {
+   "ar": "تُفَّاح",
+   "en": "apples",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 11
+  },
+  {
+   "ar": "مَوْز",
+   "en": "bananas",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 12
+  },
+  {
+   "ar": "تَمْر",
+   "en": "dates",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 13
+  },
+  {
+   "ar": "عَسَل",
+   "en": "honey",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 14
+  },
+  {
+   "ar": "لَبَن",
+   "en": "milk",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 15
+  },
+  {
+   "ar": "جُبْن",
+   "en": "cheese",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 16
+  },
+  {
+   "ar": "بَيْض",
+   "en": "eggs",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 17
+  },
+  {
+   "ar": "شَاي",
+   "en": "tea",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 18
+  },
+  {
+   "ar": "قَهْوَة",
+   "en": "coffee",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 19
+  },
+  {
+   "ar": "سُكَّر",
+   "en": "sugar",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 20
+  },
+  {
+   "ar": "مِلْح",
+   "en": "salt",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 21
+  },
+  {
+   "ar": "زَيْت",
+   "en": "oil",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 22
+  },
+  {
+   "ar": "طَبَق",
+   "en": "a dish",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 23
+  },
+  {
+   "ar": "كُوب",
+   "en": "a cup",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 24
+  },
+  {
+   "ar": "مِلْعَقَة",
+   "en": "a spoon",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 25
+  },
+  {
+   "ar": "شَوْكَة",
+   "en": "a fork",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 26
+  },
+  {
+   "ar": "عَصِير",
+   "en": "juice",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 27
+  },
+  {
+   "ar": "فُطُور",
+   "en": "breakfast",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 28
+  },
+  {
+   "ar": "غَدَاء",
+   "en": "lunch",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 29
+  },
+  {
+   "ar": "عَشَاء",
+   "en": "dinner",
+   "level": "A1",
+   "lesson": "a1-12",
+   "order": 30
+  },
+  {
+   "ar": "بَيْت",
+   "en": "a house",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 1
+  },
+  {
+   "ar": "غُرْفَة",
+   "en": "a room",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 2
+  },
+  {
+   "ar": "مَطْبَخ",
+   "en": "a kitchen",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 3
+  },
+  {
+   "ar": "حَمَّام",
+   "en": "a bathroom",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 4
+  },
+  {
+   "ar": "مَجْلِس",
+   "en": "a sitting room",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 5
+  },
+  {
+   "ar": "سَرِير",
+   "en": "a bed",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 6
+  },
+  {
+   "ar": "طَاوِلَة",
+   "en": "a table",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 7
+  },
+  {
+   "ar": "كُرْسِيّ",
+   "en": "a chair",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 8
+  },
+  {
+   "ar": "ثَلَّاجَة",
+   "en": "a fridge",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 9
+  },
+  {
+   "ar": "بَاب",
+   "en": "a door",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 10
+  },
+  {
+   "ar": "نَافِذَة",
+   "en": "a window",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 11
+  },
+  {
+   "ar": "سَجَّادَة",
+   "en": "a carpet",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 12
+  },
+  {
+   "ar": "مِصْبَاح",
+   "en": "a lamp",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 13
+  },
+  {
+   "ar": "مِرْآة",
+   "en": "a mirror",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 14
+  },
+  {
+   "ar": "مِفْتَاح",
+   "en": "a key",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 15
+  },
+  {
+   "ar": "حَقِيبَة",
+   "en": "a bag",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 16
+  },
+  {
+   "ar": "طَبَق",
+   "en": "a dish",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 17
+  },
+  {
+   "ar": "كُوب",
+   "en": "a cup",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 18
+  },
+  {
+   "ar": "مِلْعَقَة",
+   "en": "a spoon",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 19
+  },
+  {
+   "ar": "فَوْقَ",
+   "en": "above",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 20
+  },
+  {
+   "ar": "تَحْتَ",
+   "en": "under",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 21
+  },
+  {
+   "ar": "عَلَى",
+   "en": "on",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 22
+  },
+  {
+   "ar": "فِي",
+   "en": "in",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 23
+  },
+  {
+   "ar": "أَمَامَ",
+   "en": "in front of",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 24
+  },
+  {
+   "ar": "خَلْفَ",
+   "en": "behind",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 25
+  },
+  {
+   "ar": "بِجَانِبِ",
+   "en": "beside",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 26
+  },
+  {
+   "ar": "صَالَة",
+   "en": "a hall",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 27
+  },
+  {
+   "ar": "بَيْنَ",
+   "en": "between",
+   "level": "A1",
+   "lesson": "a1-13",
+   "order": 28
+  },
+  {
+   "ar": "يَوْم",
+   "en": "a day",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 1
+  },
+  {
+   "ar": "أُسْبُوع",
+   "en": "a week",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 2
+  },
+  {
+   "ar": "شَهْر",
+   "en": "a month",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 3
+  },
+  {
+   "ar": "سَنَة",
+   "en": "a year",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 4
+  },
+  {
+   "ar": "الأَحَد",
+   "en": "Sunday",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 5
+  },
+  {
+   "ar": "الاِثْنَيْن",
+   "en": "Monday",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 6
+  },
+  {
+   "ar": "الثُّلَاثَاء",
+   "en": "Tuesday",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 7
+  },
+  {
+   "ar": "الأَرْبِعَاء",
+   "en": "Wednesday",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 8
+  },
+  {
+   "ar": "الخَمِيس",
+   "en": "Thursday",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 9
+  },
+  {
+   "ar": "الجُمُعَة",
+   "en": "Friday",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 10
+  },
+  {
+   "ar": "السَّبْت",
+   "en": "Saturday",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 11
+  },
+  {
+   "ar": "مُحَرَّم",
+   "en": "Muharram",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 12
+  },
+  {
+   "ar": "رَمَضَان",
+   "en": "Ramadan",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 13
+  },
+  {
+   "ar": "شَوَّال",
+   "en": "Shawwal",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 14
+  },
+  {
+   "ar": "ذُو الحِجَّة",
+   "en": "Dhu al-Hijjah",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 15
+  },
+  {
+   "ar": "عِيد",
+   "en": "a feast",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 16
+  },
+  {
+   "ar": "عُطْلَة",
+   "en": "a holiday",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 17
+  },
+  {
+   "ar": "عَمَل",
+   "en": "work",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 18
+  },
+  {
+   "ar": "دِرَاسَة",
+   "en": "study",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 19
+  },
+  {
+   "ar": "تَارِيخ",
+   "en": "a date",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 20
+  },
+  {
+   "ar": "شَمْسِيّ",
+   "en": "solar",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 21
+  },
+  {
+   "ar": "قَمَرِيّ",
+   "en": "lunar",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 22
+  },
+  {
+   "ar": "أَمْسِ",
+   "en": "yesterday",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 23
+  },
+  {
+   "ar": "غَدًا",
+   "en": "tomorrow",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 24
+  },
+  {
+   "ar": "اليَوْم",
+   "en": "today",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 25
+  },
+  {
+   "ar": "بَعْدَ",
+   "en": "after",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 26
+  },
+  {
+   "ar": "صَفَر",
+   "en": "Safar",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 27
+  },
+  {
+   "ar": "رَبِيعُ الآخِر",
+   "en": "Rabi al-Akhir",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 28
+  },
+  {
+   "ar": "جُمَادَى الأُولَى",
+   "en": "Jumada al-Ula",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 29
+  },
+  {
+   "ar": "جُمَادَى الآخِرَة",
+   "en": "Jumada al-Akhira",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 30
+  },
+  {
+   "ar": "رَجَب",
+   "en": "Rajab",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 31
+  },
+  {
+   "ar": "شَعْبَان",
+   "en": "Shaban",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 32
+  },
+  {
+   "ar": "ذُو القَعْدَة",
+   "en": "Dhul Qadah",
+   "level": "A1",
+   "lesson": "a1-14",
+   "order": 33
+  },
+  {
+   "ar": "وَقْت",
+   "en": "time",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 1
+  },
+  {
+   "ar": "سَاعَة",
+   "en": "an hour, a watch",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 2
+  },
+  {
+   "ar": "دَقِيقَة",
+   "en": "a minute",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 3
+  },
+  {
+   "ar": "ثَانِيَة",
+   "en": "a second",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 4
+  },
+  {
+   "ar": "نِصْف",
+   "en": "a half",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 5
+  },
+  {
+   "ar": "رُبْع",
+   "en": "a quarter",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 6
+  },
+  {
+   "ar": "صَبَاح",
+   "en": "morning",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 7
+  },
+  {
+   "ar": "ظُهْر",
+   "en": "midday",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 8
+  },
+  {
+   "ar": "عَصْر",
+   "en": "afternoon",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 9
+  },
+  {
+   "ar": "مَغْرِب",
+   "en": "sunset",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 10
+  },
+  {
+   "ar": "عِشَاء",
+   "en": "nightfall",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 11
+  },
+  {
+   "ar": "لَيْل",
+   "en": "night",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 12
+  },
+  {
+   "ar": "نَهَار",
+   "en": "daytime",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 13
+  },
+  {
+   "ar": "مُبَكِّر",
+   "en": "early",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 14
+  },
+  {
+   "ar": "مُتَأَخِّر",
+   "en": "late",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 15
+  },
+  {
+   "ar": "مَوْعِد",
+   "en": "an appointment",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 16
+  },
+  {
+   "ar": "اِجْتِمَاع",
+   "en": "a meeting",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 17
+  },
+  {
+   "ar": "دَرْس",
+   "en": "a lesson",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 18
+  },
+  {
+   "ar": "صَلَاة",
+   "en": "prayer",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 19
+  },
+  {
+   "ar": "بَعْدَ",
+   "en": "after",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 20
+  },
+  {
+   "ar": "قَبْلَ",
+   "en": "before",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 21
+  },
+  {
+   "ar": "الآنَ",
+   "en": "now",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 22
+  },
+  {
+   "ar": "غَدًا",
+   "en": "tomorrow",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 23
+  },
+  {
+   "ar": "أَمْسِ",
+   "en": "yesterday",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 24
+  },
+  {
+   "ar": "مَشْغُول",
+   "en": "busy",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 25
+  },
+  {
+   "ar": "مُنْتَظِم",
+   "en": "regular",
+   "level": "A1",
+   "lesson": "a1-15",
+   "order": 26
+  },
+  {
+   "ar": "صَلَاة",
+   "en": "prayer",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 1
+  },
+  {
+   "ar": "فَجْر",
+   "en": "the dawn prayer",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 2
+  },
+  {
+   "ar": "ظُهْر",
+   "en": "the midday prayer",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 3
+  },
+  {
+   "ar": "عَصْر",
+   "en": "the afternoon prayer",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 4
+  },
+  {
+   "ar": "مَغْرِب",
+   "en": "the sunset prayer",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 5
+  },
+  {
+   "ar": "عِشَاء",
+   "en": "the night prayer",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 6
+  },
+  {
+   "ar": "أَذَان",
+   "en": "the call to prayer",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 7
+  },
+  {
+   "ar": "مُؤَذِّن",
+   "en": "the caller to prayer",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 8
+  },
+  {
+   "ar": "مَسْجِد",
+   "en": "a mosque",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 9
+  },
+  {
+   "ar": "وُضُوء",
+   "en": "ablution",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 10
+  },
+  {
+   "ar": "قِبْلَة",
+   "en": "the direction of prayer",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 11
+  },
+  {
+   "ar": "سَجَّادَة",
+   "en": "a prayer rug",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 12
+  },
+  {
+   "ar": "إِمَام",
+   "en": "the prayer leader",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 13
+  },
+  {
+   "ar": "رَكْعَة",
+   "en": "a unit of prayer",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 14
+  },
+  {
+   "ar": "دُعَاء",
+   "en": "supplication",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 15
+  },
+  {
+   "ar": "قُرْآن",
+   "en": "the Quran",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 16
+  },
+  {
+   "ar": "سُورَة",
+   "en": "a surah",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 17
+  },
+  {
+   "ar": "صَوْم",
+   "en": "fasting",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 18
+  },
+  {
+   "ar": "زَكَاة",
+   "en": "alms",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 19
+  },
+  {
+   "ar": "حَجّ",
+   "en": "pilgrimage",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 20
+  },
+  {
+   "ar": "عِيد",
+   "en": "a feast",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 21
+  },
+  {
+   "ar": "جُمُعَة",
+   "en": "Friday",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 22
+  },
+  {
+   "ar": "خُطْبَة",
+   "en": "a sermon",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 23
+  },
+  {
+   "ar": "سُنَّة",
+   "en": "a sunna",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 24
+  },
+  {
+   "ar": "مَاء",
+   "en": "water",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 25
+  },
+  {
+   "ar": "نَظَافَة",
+   "en": "cleanliness",
+   "level": "A1",
+   "lesson": "a1-16",
+   "order": 26
+  },
+  {
+   "ar": "أَذْهَبُ",
+   "en": "I go",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 1
+  },
+  {
+   "ar": "تَذْهَبُ",
+   "en": "you go, she goes",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 2
+  },
+  {
+   "ar": "يَذْهَبُ",
+   "en": "he goes",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 3
+  },
+  {
+   "ar": "نَذْهَبُ",
+   "en": "we go",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 4
+  },
+  {
+   "ar": "أَكْتُبُ",
+   "en": "I write",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 5
+  },
+  {
+   "ar": "يَكْتُبُ",
+   "en": "he writes",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 6
+  },
+  {
+   "ar": "أَقْرَأُ",
+   "en": "I read",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 7
+  },
+  {
+   "ar": "يَقْرَأُ",
+   "en": "he reads",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 8
+  },
+  {
+   "ar": "أَشْرَبُ",
+   "en": "I drink",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 9
+  },
+  {
+   "ar": "يَشْرَبُ",
+   "en": "he drinks",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 10
+  },
+  {
+   "ar": "آكُلُ",
+   "en": "I eat",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 11
+  },
+  {
+   "ar": "يَأْكُلُ",
+   "en": "he eats",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 12
+  },
+  {
+   "ar": "أَجْلِسُ",
+   "en": "I sit",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 13
+  },
+  {
+   "ar": "يَجْلِسُ",
+   "en": "he sits",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 14
+  },
+  {
+   "ar": "أَسْمَعُ",
+   "en": "I hear",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 15
+  },
+  {
+   "ar": "يَسْمَعُ",
+   "en": "he hears",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 16
+  },
+  {
+   "ar": "أَنْظُرُ",
+   "en": "I look",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 17
+  },
+  {
+   "ar": "يَنْظُرُ",
+   "en": "he looks",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 18
+  },
+  {
+   "ar": "أَلْعَبُ",
+   "en": "I play",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 19
+  },
+  {
+   "ar": "يَلْعَبُ",
+   "en": "he plays",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 20
+  },
+  {
+   "ar": "كُلَّ يَوْمٍ",
+   "en": "every day",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 21
+  },
+  {
+   "ar": "الآنَ",
+   "en": "now",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 22
+  },
+  {
+   "ar": "غَدًا",
+   "en": "tomorrow",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 23
+  },
+  {
+   "ar": "دَائِمًا",
+   "en": "always",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 24
+  },
+  {
+   "ar": "أَحْيَانًا",
+   "en": "sometimes",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 25
+  },
+  {
+   "ar": "مَعًا",
+   "en": "together",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 26
+  },
+  {
+   "ar": "تَذْهَبِينَ",
+   "en": "you go, to a woman",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 27
+  },
+  {
+   "ar": "تَذْهَبُونَ",
+   "en": "you go, to men",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 28
+  },
+  {
+   "ar": "يَذْهَبُونَ",
+   "en": "they go, men",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 29
+  },
+  {
+   "ar": "تَذْهَبْنَ",
+   "en": "you go, to women",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 30
+  },
+  {
+   "ar": "يَذْهَبْنَ",
+   "en": "they go, women",
+   "level": "A1",
+   "lesson": "a1-17",
+   "order": 31
+  },
+  {
+   "ar": "ذَهَبَ",
+   "en": "he went",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 1
+  },
+  {
+   "ar": "ذَهَبْتُ",
+   "en": "I went",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 2
+  },
+  {
+   "ar": "كَتَبَ",
+   "en": "he wrote",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 3
+  },
+  {
+   "ar": "قَرَأَ",
+   "en": "he read",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 4
+  },
+  {
+   "ar": "أَكَلَ",
+   "en": "he ate",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 5
+  },
+  {
+   "ar": "شَرِبَ",
+   "en": "he drank",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 6
+  },
+  {
+   "ar": "سَافَرَ",
+   "en": "he travelled",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 7
+  },
+  {
+   "ar": "رَجَعَ",
+   "en": "he returned",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 8
+  },
+  {
+   "ar": "دَخَلَ",
+   "en": "he entered",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 9
+  },
+  {
+   "ar": "خَرَجَ",
+   "en": "he went out",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 10
+  },
+  {
+   "ar": "سَأَلَ",
+   "en": "he asked",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 11
+  },
+  {
+   "ar": "أَجَابَ",
+   "en": "he answered",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 12
+  },
+  {
+   "ar": "فَهِمَ",
+   "en": "he understood",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 13
+  },
+  {
+   "ar": "حَفِظَ",
+   "en": "he memorised",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 14
+  },
+  {
+   "ar": "نَظَرَ",
+   "en": "he looked",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 15
+  },
+  {
+   "ar": "وَصَلَ",
+   "en": "he arrived",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 16
+  },
+  {
+   "ar": "نَامَ",
+   "en": "he slept",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 17
+  },
+  {
+   "ar": "جَلَسَ",
+   "en": "he sat",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 18
+  },
+  {
+   "ar": "فَتَحَ",
+   "en": "he opened",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 19
+  },
+  {
+   "ar": "سَمِعَ",
+   "en": "he heard",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 20
+  },
+  {
+   "ar": "أَمْسِ",
+   "en": "yesterday",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 21
+  },
+  {
+   "ar": "قَبْلَ",
+   "en": "before",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 22
+  },
+  {
+   "ar": "بَعْدَ",
+   "en": "after",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 23
+  },
+  {
+   "ar": "أَخِيرًا",
+   "en": "finally",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 24
+  },
+  {
+   "ar": "ثُمَّ",
+   "en": "then",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 25
+  },
+  {
+   "ar": "مَاضِي",
+   "en": "past",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 26
+  },
+  {
+   "ar": "ذَهَبَتْ",
+   "en": "she went",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 27
+  },
+  {
+   "ar": "ذَهَبْنَا",
+   "en": "we went",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 28
+  },
+  {
+   "ar": "ذَهَبُوا",
+   "en": "they went, men",
+   "level": "A1",
+   "lesson": "a1-18",
+   "order": 29
+  },
+  {
+   "ar": "اِذْهَبْ",
+   "en": "go",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 1
+  },
+  {
+   "ar": "اِجْلِسْ",
+   "en": "sit",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 2
+  },
+  {
+   "ar": "اِفْتَحْ",
+   "en": "open",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 3
+  },
+  {
+   "ar": "أَغْلِقْ",
+   "en": "close",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 4
+  },
+  {
+   "ar": "اُكْتُبْ",
+   "en": "write",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 5
+  },
+  {
+   "ar": "اِقْرَأْ",
+   "en": "read",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 6
+  },
+  {
+   "ar": "اِسْمَعْ",
+   "en": "listen",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 7
+  },
+  {
+   "ar": "اُنْظُرْ",
+   "en": "look",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 8
+  },
+  {
+   "ar": "قُمْ",
+   "en": "stand up",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 9
+  },
+  {
+   "ar": "كُلْ",
+   "en": "eat",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 10
+  },
+  {
+   "ar": "اِشْرَبْ",
+   "en": "drink",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 11
+  },
+  {
+   "ar": "أَعْطِنِي",
+   "en": "give me",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 12
+  },
+  {
+   "ar": "لَا تَذْهَبْ",
+   "en": "do not go",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 13
+  },
+  {
+   "ar": "لَا تَجْلِسْ",
+   "en": "do not sit",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 14
+  },
+  {
+   "ar": "لَا تَفْتَحْ",
+   "en": "do not open",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 15
+  },
+  {
+   "ar": "لَا تَكْتُبْ",
+   "en": "do not write",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 16
+  },
+  {
+   "ar": "لَا تَأْكُلْ",
+   "en": "do not eat",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 17
+  },
+  {
+   "ar": "لَا تَتَأَخَّرْ",
+   "en": "do not be late",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 18
+  },
+  {
+   "ar": "أَمْر",
+   "en": "a command",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 19
+  },
+  {
+   "ar": "نَهْي",
+   "en": "a prohibition",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 20
+  },
+  {
+   "ar": "مِنْ فَضْلِكَ",
+   "en": "please",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 21
+  },
+  {
+   "ar": "بِهُدُوءٍ",
+   "en": "calmly",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 22
+  },
+  {
+   "ar": "بِبُطْءٍ",
+   "en": "slowly",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 23
+  },
+  {
+   "ar": "جَيِّدًا",
+   "en": "well",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 24
+  },
+  {
+   "ar": "مَعًا",
+   "en": "together",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 25
+  },
+  {
+   "ar": "الآنَ",
+   "en": "now",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 26
+  },
+  {
+   "ar": "لَا تَقْرَأْ",
+   "en": "do not read",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 27
+  },
+  {
+   "ar": "لَا تَسْمَعْ",
+   "en": "do not listen",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 28
+  },
+  {
+   "ar": "لَا تَنْظُرْ",
+   "en": "do not look",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 29
+  },
+  {
+   "ar": "لَا تَشْرَبْ",
+   "en": "do not drink",
+   "level": "A1",
+   "lesson": "a1-19",
+   "order": 30
+  },
+  {
+   "ar": "هَذَا",
+   "en": "this, masculine",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 1
+  },
+  {
+   "ar": "هَذِهِ",
+   "en": "this, feminine",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 2
+  },
+  {
+   "ar": "ذَلِكَ",
+   "en": "that, masculine",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 3
+  },
+  {
+   "ar": "تِلْكَ",
+   "en": "that, feminine",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 4
+  },
+  {
+   "ar": "هَؤُلَاءِ",
+   "en": "these",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 5
+  },
+  {
+   "ar": "أُولَئِكَ",
+   "en": "those",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 6
+  },
+  {
+   "ar": "هُنَا",
+   "en": "here",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 7
+  },
+  {
+   "ar": "هُنَاكَ",
+   "en": "there",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 8
+  },
+  {
+   "ar": "قَرِيب",
+   "en": "near",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 9
+  },
+  {
+   "ar": "بَعِيد",
+   "en": "far",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 10
+  },
+  {
+   "ar": "مَكَان",
+   "en": "a place",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 11
+  },
+  {
+   "ar": "شَيْء",
+   "en": "a thing",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 12
+  },
+  {
+   "ar": "سَيَّارَة",
+   "en": "a car",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 13
+  },
+  {
+   "ar": "حَاسُوب",
+   "en": "a computer",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 14
+  },
+  {
+   "ar": "طَائِرَة",
+   "en": "an aeroplane",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 15
+  },
+  {
+   "ar": "قِطّ",
+   "en": "a cat",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 16
+  },
+  {
+   "ar": "كَلْب",
+   "en": "a dog",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 17
+  },
+  {
+   "ar": "مِفْتَاح",
+   "en": "a key",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 18
+  },
+  {
+   "ar": "نَافِذَة",
+   "en": "a window",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 19
+  },
+  {
+   "ar": "بَاب",
+   "en": "a door",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 20
+  },
+  {
+   "ar": "كِتَاب",
+   "en": "a book",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 21
+  },
+  {
+   "ar": "قَلَم",
+   "en": "a pen",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 22
+  },
+  {
+   "ar": "بَيْت",
+   "en": "a house",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 23
+  },
+  {
+   "ar": "مَسْجِد",
+   "en": "a mosque",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 24
+  },
+  {
+   "ar": "سُوق",
+   "en": "a market",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 25
+  },
+  {
+   "ar": "طَبِيب",
+   "en": "a doctor",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 26
+  },
+  {
+   "ar": "هَذَانِ",
+   "en": "these two, masculine",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 27
+  },
+  {
+   "ar": "هَاتَانِ",
+   "en": "these two, feminine",
+   "level": "A1",
+   "lesson": "a1-20",
+   "order": 28
+  },
+  {
+   "ar": "كِتَابِي",
+   "en": "my book",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 1
+  },
+  {
+   "ar": "كِتَابُكَ",
+   "en": "your book, to a man",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 2
+  },
+  {
+   "ar": "كِتَابُكِ",
+   "en": "your book, to a woman",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 3
+  },
+  {
+   "ar": "كِتَابُهُ",
+   "en": "his book",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 4
+  },
+  {
+   "ar": "كِتَابُهَا",
+   "en": "her book",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 5
+  },
+  {
+   "ar": "كِتَابُنَا",
+   "en": "our book",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 6
+  },
+  {
+   "ar": "كِتَابُهُمْ",
+   "en": "their book",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 7
+  },
+  {
+   "ar": "بَيْتِي",
+   "en": "my house",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 8
+  },
+  {
+   "ar": "بَيْتُكَ",
+   "en": "your house",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 9
+  },
+  {
+   "ar": "بَيْتُهُ",
+   "en": "his house",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 10
+  },
+  {
+   "ar": "بَيْتُهَا",
+   "en": "her house",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 11
+  },
+  {
+   "ar": "يَدِي",
+   "en": "my hand",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 12
+  },
+  {
+   "ar": "يَدُهُ",
+   "en": "his hand",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 13
+  },
+  {
+   "ar": "أَبِي",
+   "en": "my father",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 14
+  },
+  {
+   "ar": "أَبُوكَ",
+   "en": "your father",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 15
+  },
+  {
+   "ar": "أَخِي",
+   "en": "my brother",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 16
+  },
+  {
+   "ar": "أَخُوكَ",
+   "en": "your brother",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 17
+  },
+  {
+   "ar": "أُمِّي",
+   "en": "my mother",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 18
+  },
+  {
+   "ar": "أُمُّكَ",
+   "en": "your mother",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 19
+  },
+  {
+   "ar": "عِنْدِي",
+   "en": "I have",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 20
+  },
+  {
+   "ar": "عِنْدَهُ",
+   "en": "he has",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 21
+  },
+  {
+   "ar": "عِنْدَهَا",
+   "en": "she has",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 22
+  },
+  {
+   "ar": "لِي",
+   "en": "mine, I have",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 23
+  },
+  {
+   "ar": "لَكَ",
+   "en": "yours, you have",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 24
+  },
+  {
+   "ar": "لَهُ",
+   "en": "his, he has",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 25
+  },
+  {
+   "ar": "مِلْك",
+   "en": "ownership",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 26
+  },
+  {
+   "ar": "صَاحِب",
+   "en": "an owner",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 27
+  },
+  {
+   "ar": "كِتَابُكُمْ",
+   "en": "your book, to a group of men",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 28
+  },
+  {
+   "ar": "كِتَابُهُنَّ",
+   "en": "their book, women",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 29
+  },
+  {
+   "ar": "كِتَابُكُمَا",
+   "en": "your book, to two people",
+   "level": "A1",
+   "lesson": "a1-21",
+   "order": 30
+  },
+  {
+   "ar": "سُوق",
+   "en": "a market",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 1
+  },
+  {
+   "ar": "بِكَمْ",
+   "en": "how much",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 2
+  },
+  {
+   "ar": "سِعْر",
+   "en": "a price",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 3
+  },
+  {
+   "ar": "رَخِيص",
+   "en": "cheap",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 4
+  },
+  {
+   "ar": "غَالِي",
+   "en": "expensive",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 5
+  },
+  {
+   "ar": "بَائِع",
+   "en": "a seller",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 6
+  },
+  {
+   "ar": "مُشْتَرِي",
+   "en": "a buyer",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 7
+  },
+  {
+   "ar": "زَبُون",
+   "en": "a customer",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 8
+  },
+  {
+   "ar": "نَقْد",
+   "en": "cash",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 9
+  },
+  {
+   "ar": "بِطَاقَة",
+   "en": "a card",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 10
+  },
+  {
+   "ar": "كِيس",
+   "en": "a bag",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 11
+  },
+  {
+   "ar": "سَلَّة",
+   "en": "a basket",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 12
+  },
+  {
+   "ar": "فَاتُورَة",
+   "en": "a receipt",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 13
+  },
+  {
+   "ar": "حِسَاب",
+   "en": "a bill",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 14
+  },
+  {
+   "ar": "جُنَيْه",
+   "en": "a pound",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 15
+  },
+  {
+   "ar": "دِرْهَم",
+   "en": "a dirham",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 16
+  },
+  {
+   "ar": "كِيلُو",
+   "en": "a kilo",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 17
+  },
+  {
+   "ar": "مِيزَان",
+   "en": "a scale",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 18
+  },
+  {
+   "ar": "فَاكِهَة",
+   "en": "fruit",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 19
+  },
+  {
+   "ar": "خُضَار",
+   "en": "vegetables",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 20
+  },
+  {
+   "ar": "تَمْر",
+   "en": "dates",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 21
+  },
+  {
+   "ar": "تُفَّاح",
+   "en": "apples",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 22
+  },
+  {
+   "ar": "مَوْز",
+   "en": "bananas",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 23
+  },
+  {
+   "ar": "أَشْتَرِي",
+   "en": "I buy",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 24
+  },
+  {
+   "ar": "أَدْفَعُ",
+   "en": "I pay",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 25
+  },
+  {
+   "ar": "بَاقِي",
+   "en": "the rest, change",
+   "level": "A1",
+   "lesson": "a1-22",
+   "order": 26
+  }
+ ]
+}
