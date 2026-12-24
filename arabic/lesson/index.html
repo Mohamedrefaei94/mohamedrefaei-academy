@@ -144,7 +144,7 @@ function hasAudio(file){
 /* a card shows a play button only when its recording really exists; otherwise it stays quiet */
 function audioSlot(file){
   var s=el("span","audio-row");
-  if(!file||window.__audioPending)return null;
+  if(!file||window.__audioPending)return s;
   hasAudio(file).then(function(ok){
     if(!ok)return;
     var b=el("button","audio-btn","▶ "+t("Listen","اسمع"));
@@ -201,6 +201,7 @@ function render(lesson,levelData){
     var b=el("div","bi-block");
     if(ar)b.appendChild(el("div","bi-ar",ar));
     if(en)b.appendChild(el("div","bi-en",en));
+    if(item&&typeof item!=="string"&&item.audio)b.appendChild(audioSlot(item.audio));
     return b;
   }
   function wordsGrid(list,withAudio){
@@ -283,6 +284,8 @@ function render(lesson,levelData){
     if(re.ar)r.appendChild(el("div","bi-ar",re.ar));
     if(re.en)r.appendChild(el("div","bi-en",re.en));
     body.appendChild(r);
+    var rx=(lesson.rule.examples)||[];
+    if(rx.length){ var exl=el("div","ctx-list"); rx.forEach(function(x){ exl.appendChild(biLine(x,"ar","en")); }); body.appendChild(exl); }
   }
 
   /* 5 dialogues, 6 reading, 7 stories */
@@ -353,7 +356,7 @@ function render(lesson,levelData){
   var rw=(lesson.review&&lesson.review.words)||[];
   if(rw.length){
     head("Review","مراجعة");
-    body.appendChild(wordsGrid(rw,false));
+    body.appendChild(wordsGrid(rw,true));
   }
 
   /* 13 the ayah */
