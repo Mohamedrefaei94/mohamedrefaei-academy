@@ -2145,36 +2145,44 @@
    ],
    "mistakes": [
     {
-     "wrong": "أَنْتَ طَالِبَةٌ. (لِرَجُلٍ)",
-     "right": "أَنْتَ طَالِبٌ.",
+     "wrong": "السَّلَامُ عَلَيْكُمُ",
+     "right": "السَّلَامُ عَلَيْكُمْ",
      "note": {
-      "ar": "التَّاءُ فِي «طَالِبَةٍ» لِلْمُؤَنَّثِ، وَالرَّجُلُ «طَالِبٌ».",
-      "en": "The tāʾ in «طَالِبَة» is for the feminine; a man is «طَالِب»."
-     }
+      "ar": "نَقِفُ عَلَى المِيمِ: عَلَيْكُمْ.",
+      "en": "We stop on the mīm: عَلَيْكُمْ."
+     },
+     "wrong_en": "peace be upon you, with the wrong ending",
+     "right_en": "peace be upon you, with the right ending"
     },
     {
-     "wrong": "اِسْمِي هُوَ مُحَمَّدٌ.",
-     "right": "اِسْمِي مُحَمَّدٌ.",
+     "wrong": "وَعَلَيْكُمُ السَّلَامُ عَلَيْكُمْ",
+     "right": "وَعَلَيْكُمُ السَّلَامُ",
      "note": {
-      "ar": "لَا نَحْتَاجُ «هُوَ» بَعْدَ «اِسْمِي».",
-      "en": "We do not need «هُوَ» after «اِسْمِي»."
-     }
+      "ar": "الرَّدُّ بِلَا تَكْرَارٍ.",
+      "en": "The answer without repetition."
+     },
+     "wrong_en": "and upon you peace, peace be upon you",
+     "right_en": "and upon you peace"
     },
     {
-     "wrong": "جَوَابُ السَّلَامِ: السَّلَامُ عَلَيْكُمْ.",
-     "right": "جَوَابُ السَّلَامِ: وَعَلَيْكُمُ السَّلَامُ.",
+     "wrong": "الصَّغِيرُ لَا يُسَلِّمُ عَلَى الكَبِيرِ",
+     "right": "الصَّغِيرُ يُسَلِّمُ عَلَى الكَبِيرِ",
      "note": {
-      "ar": "الجَوَابُ يَكُونُ بِـ«وَعَلَيْكُمُ السَّلَامُ».",
-      "en": "The reply is «وَعَلَيْكُمُ السَّلَامُ»."
-     }
+      "ar": "الصَّغِيرُ يُسَلِّمُ عَلَى الكَبِيرِ.",
+      "en": "The young one greets the elder."
+     },
+     "wrong_en": "the young one does not greet the elder",
+     "right_en": "the young one greets the elder"
     },
     {
-     "wrong": "أَنَا إِلَى مِصْرَ.",
-     "right": "أَنَا مِنْ مِصْرَ.",
+     "wrong": "بَعْدَ السَّلَامِ نَقُولُ: مَا اسْمُكَ؟",
+     "right": "بَعْدَ السَّلَامِ نَقُولُ: كَيْفَ حَالُكَ؟",
      "note": {
-      "ar": "البَلَدُ الَّذِي جِئْتَ مِنْهُ يُذْكَرُ بِـ«مِنْ» لَا بِـ«إِلَى».",
-      "en": "The country you come from takes «مِنْ», not «إِلَى»."
-     }
+      "ar": "بَعْدَ السَّلَامِ نَسْأَلُ عَنِ الحَالِ.",
+      "en": "After the greeting we ask about how he is."
+     },
+     "wrong_en": "after the greeting we say: what is your name?",
+     "right_en": "after the greeting we say: how are you?"
     }
    ]
   },
@@ -3994,35 +4002,35 @@
    ],
    "mistakes": [
     {
-     "wrong": "أَكَلَ الوَلَدُ خُبْزٌ.",
-     "right": "أَكَلَ الوَلَدُ خُبْزًا.",
+     "wrong": "بِسْمِ اللهِ (بِضَمَّةٍ)",
+     "right": "بِسْمِ اللهِ (بِكَسْرَةٍ)",
      "note": {
-      "ar": "المَفْعُولُ بِهِ مَنْصُوبٌ.",
-      "en": "The object is accusative."
+      "ar": "«بِسْمِ» بِكَسْرَةٍ تَحْتَ البَاءِ.",
+      "en": "«بِسْمِ» has a kasra under the ba."
      }
     },
     {
-     "wrong": "شَرِبَ المَاءُ الطِّفْلَ.",
-     "right": "شَرِبَ الطِّفْلُ المَاءَ.",
+     "wrong": "نَأْكُلُ بِالشِّمَالِ.",
+     "right": "نَأْكُلُ بِاليَمِينِ.",
      "note": {
-      "ar": "الفَاعِلُ أَوَّلًا ثُمَّ المَفْعُولُ.",
-      "en": "The doer comes first, then the object."
+      "ar": "نَأْكُلُ بِيَمِينِنَا.",
+      "en": "We eat with our right hand."
      }
     },
     {
-     "wrong": "كَتَبَ الأُسْتَاذُ كِتَابَ.",
-     "right": "كَتَبَ الأُسْتَاذُ كِتَابًا.",
+     "wrong": "كَتَب (بِلَا حَرَكَةٍ)",
+     "right": "كَتَبَ",
      "note": {
-      "ar": "الاِسْمُ المُنَكَّرُ يَأْخُذُ تَنْوِينًا فِي آخِرِهِ.",
-      "en": "An indefinite noun takes tanwīn at its end."
+      "ar": "الكَلِمَةُ تُقْرَأُ بِحَرَكَاتِهَا.",
+      "en": "The word is read with its vowels."
      }
     },
     {
-     "wrong": "فَتَحَ البَابُ الوَلَدَ.",
-     "right": "فَتَحَ الوَلَدُ البَابَ.",
+     "wrong": "الطُّهُورُ نِصْفُ الدِّينِ (كَلِمَةً أُخْرَى)",
+     "right": "الطُّهُورُ شَطْرُ الإِيمَانِ",
      "note": {
-      "ar": "مَنْ فَعَلَ الفِعْلَ هُوَ الفَاعِلُ.",
-      "en": "The one who did the action is the doer."
+      "ar": "الحَدِيثُ بِلَفْظِ: الطُّهُورُ شَطْرُ الإِيمَانِ.",
+      "en": "The hadith says: الطُّهُورُ شَطْرُ الإِيمَانِ."
      }
     }
    ]
