@@ -1580,6 +1580,21 @@
          talk to each other directly (PeerJS only introduces them). If the link cannot be made,
          the game says so and two players can still share one screen. */
       var conn = null, mySide = "X", online = false, roomCode = "", myName = "";
+      var NAME_KEY = "ea-xo-name";
+      function savedName() { try { return (localStorage.getItem(NAME_KEY) || "").trim(); } catch (e) { return ""; } }
+      function saveMyName(n) { myName = (n || "").trim(); try { if (myName) localStorage.setItem(NAME_KEY, myName); } catch (e) {} }
+      function nameField(value) {
+        var wrap = h("div", "ag-ayah-wrap");
+        wrap.appendChild(h("div", "ag-en", "Your name"));
+        var inp = h("input", "");
+        inp.type = "text";
+        inp.maxLength = 18;
+        inp.value = value || "";
+        inp.setAttribute("aria-label", "Your name");
+        inp.style.cssText = "width:100%;padding:12px 14px;border:2px solid #e6dfc9;border-radius:10px;font-size:18px;margin:6px 0 10px;background:#fff;color:#092b24;text-align:center";
+        wrap.appendChild(inp);
+        return { box: wrap, input: inp };
+      }
 
       function loadPeer(cb) {
         if (window.Peer) { cb(null); return; }
@@ -1637,10 +1652,16 @@
         clear(stage);
         api.meta("Online");
         stage.appendChild(h("div", "ag-prompt ag-center", "Play with a link"));
-        stage.appendChild(h("div", "ag-hint ag-center", "Open a game and send the link, or type the code your friend sent you. Nothing to install and nothing to pay."));
+        stage.appendChild(h("div", "ag-hint ag-center", "Send the link, or type the code you were sent."));
+        var nf = nameField(savedName());
+        stage.appendChild(nf.box);
         var acts = h("div", "ag-actions");
         var create = h("button", "ag-btn", "Open a game");
-        create.onclick = function () { hostGame(); };
+        create.onclick = function () {
+          var n = (nf.input.value || "").trim();
+          if (!n) { setFb(fb, false, "Type your name."); try { nf.input.focus(); } catch (e) {} return; }
+          saveMyName(n); hostGame();
+        };
         acts.appendChild(create);
         stage.appendChild(acts);
 
@@ -1653,11 +1674,15 @@
         inp.setAttribute("aria-label", "Game code");
         inp.style.cssText = "width:100%;padding:12px 14px;border:2px solid #e6dfc9;border-radius:10px;font-size:22px;letter-spacing:4px;text-align:center;text-transform:uppercase;margin:6px 0 12px;background:#fff;color:#092b24;font-family:Arial";
         box.appendChild(inp);
+        var jn = nameField(savedName());
+        box.appendChild(jn.box);
         var join = h("button", "ag-btn", "Join the game");
         join.onclick = function () {
           var code = (inp.value || "").trim().toUpperCase();
+          var n = (jn.input.value || "").trim();
+          if (!n) { setFb(fb, false, "Type your name."); try { jn.input.focus(); } catch (e) {} return; }
           if (code.length < 4) { setFb(fb, false, "Type the five letters of the code."); return; }
-          joinGame(code);
+          saveMyName(n); joinGame(code);
         };
         box.appendChild(join);
         stage.appendChild(box);
@@ -1686,7 +1711,7 @@
             conn = c;
             c.on("open", function () {
               mySide = "X";
-              names = [myName || "Player 1", "Player 2"];
+              names = [myName || "Player 1", "Player 2"]; /* replaced by the guest's name on hello */
               send({ t: "hello", name: myName });
               startOnline();
             });
@@ -1697,8 +1722,7 @@
       }
 
       function joinGame(code) {
-        myName = (names[0] || "").trim();
-        if (!myName || myName === "Player 1") myName = "Player 2";
+        if (!myName) saveMyName(savedName() || "Player 2");
         roomCode = code;
         waitBox("Joining " + code, "One moment, connecting\u2026", "");
         loadPeer(function (err) {
@@ -1722,6 +1746,25 @@
             if (!online) waitBox("Could not join", "No answer from that code. Ask your friend to open the game again.", "");
           }, 12000);
         });
+      }
+
+      /* a link opens straight on one question: what is your name */
+      function joinScreen(code) {
+        clear(stage);
+        api.meta("Online");
+        stage.appendChild(h("div", "ag-prompt ag-center", "Join the game"));
+        var nf = nameField(savedName());
+        stage.appendChild(nf.box);
+        var acts = h("div", "ag-actions");
+        var go = h("button", "ag-btn", "Join");
+        go.onclick = function () {
+          var n = (nf.input.value || "").trim();
+          if (!n) { setFb(fb, false, "Type your name."); try { nf.input.focus(); } catch (e) {} return; }
+          saveMyName(n); joinGame(code);
+        };
+        acts.appendChild(go);
+        stage.appendChild(acts);
+        try { nf.input.focus(); } catch (e) {}
       }
 
       function startOnline() {
@@ -1861,7 +1904,7 @@
       }
 
       var jump = (location.hash || "").match(/hajji\/([A-Za-z0-9]{4,6})/);
-      if (jump) { mode = "online"; onlineScreen(); var ci = stage.querySelector("input"); if (ci) ci.value = jump[1].toUpperCase(); joinGame(jump[1].toUpperCase()); }
+      if (jump) { mode = "online"; joinScreen(jump[1].toUpperCase()); }
       else setup();
     }
   });
