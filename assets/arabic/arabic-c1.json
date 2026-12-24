@@ -25,160 +25,184 @@
    },
    "vocab": [
     {
+     "ar": "قَتَّال",
+     "en": "deadly, a killer",
+     "pron": "qattāl",
+     "audio": "c1-01-w01.mp3"
+    },
+    {
+     "ar": "ضَارّ",
+     "en": "harmful",
+     "pron": "ḍārr",
+     "audio": "c1-01-w02.mp3"
+    },
+    {
+     "ar": "غَفُور",
+     "en": "ever-forgiving",
+     "pron": "ghafūr",
+     "audio": "c1-01-w03.mp3"
+    },
+    {
+     "ar": "عَلِيم",
+     "en": "all-knowing",
+     "pron": "ʿalīm",
+     "audio": "c1-01-w04.mp3"
+    },
+    {
      "ar": "تَدْخِين",
      "en": "smoking",
      "pron": "tadkhīn",
-     "audio": "c1-01-w01.mp3"
+     "audio": "c1-01-w05.mp3"
     },
     {
      "ar": "سِيجَارَة",
      "en": "a cigarette",
      "pron": "sījāra",
-     "audio": "c1-01-w02.mp3"
+     "audio": "c1-01-w06.mp3"
     },
     {
      "ar": "نِيكُوتِين",
      "en": "nicotine",
      "pron": "nīkūtīn",
-     "audio": "c1-01-w03.mp3"
+     "audio": "c1-01-w07.mp3"
     },
     {
      "ar": "سَرَطَان",
      "en": "cancer",
      "pron": "saraṭān",
-     "audio": "c1-01-w04.mp3"
+     "audio": "c1-01-w08.mp3"
     },
     {
      "ar": "رِئَة",
      "en": "a lung",
      "pron": "riʾa",
-     "audio": "c1-01-w05.mp3"
+     "audio": "c1-01-w09.mp3"
     },
     {
      "ar": "تَنَفُّس",
      "en": "breathing",
      "pron": "tanaffus",
-     "audio": "c1-01-w06.mp3"
+     "audio": "c1-01-w10.mp3"
     },
     {
      "ar": "إِدْمَان",
      "en": "addiction",
      "pron": "idmān",
-     "audio": "c1-01-w07.mp3"
+     "audio": "c1-01-w11.mp3"
     },
     {
      "ar": "ضَرَر",
      "en": "harm",
      "pron": "ḍarar",
-     "audio": "c1-01-w08.mp3"
+     "audio": "c1-01-w12.mp3"
     },
     {
      "ar": "مَنْفَعَة",
      "en": "benefit",
      "pron": "manfaʿa",
-     "audio": "c1-01-w09.mp3"
+     "audio": "c1-01-w13.mp3"
     },
     {
      "ar": "نَصِيحَة",
      "en": "advice",
      "pron": "naṣīḥa",
-     "audio": "c1-01-w10.mp3"
+     "audio": "c1-01-w14.mp3"
     },
     {
      "ar": "إِقْلَاع",
      "en": "quitting",
      "pron": "iqlāʿ",
-     "audio": "c1-01-w11.mp3"
+     "audio": "c1-01-w15.mp3"
     },
     {
      "ar": "صِحَّة",
      "en": "health",
      "pron": "ṣiḥḥa",
-     "audio": "c1-01-w12.mp3"
+     "audio": "c1-01-w16.mp3"
     },
     {
      "ar": "هَوَاء",
      "en": "air",
      "pron": "hawāʾ",
-     "audio": "c1-01-w13.mp3"
+     "audio": "c1-01-w17.mp3"
     },
     {
      "ar": "نَقِيّ",
      "en": "pure",
      "pron": "naqiyy",
-     "audio": "c1-01-w14.mp3"
+     "audio": "c1-01-w18.mp3"
     },
     {
      "ar": "تَكْلِفَة",
      "en": "cost",
      "pron": "taklifa",
-     "audio": "c1-01-w15.mp3"
+     "audio": "c1-01-w19.mp3"
     },
     {
      "ar": "تَوْعِيَة",
      "en": "awareness",
      "pron": "tawʿiya",
-     "audio": "c1-01-w16.mp3"
+     "audio": "c1-01-w20.mp3"
     },
     {
      "ar": "حَمْلَة",
      "en": "a campaign",
      "pron": "ḥamla",
-     "audio": "c1-01-w17.mp3"
+     "audio": "c1-01-w21.mp3"
     },
     {
      "ar": "مَادَّة",
      "en": "a substance",
      "pron": "mādda",
-     "audio": "c1-01-w18.mp3"
+     "audio": "c1-01-w22.mp3"
     },
     {
      "ar": "سُمّ",
      "en": "poison",
      "pron": "summ",
-     "audio": "c1-01-w19.mp3"
+     "audio": "c1-01-w23.mp3"
     },
     {
      "ar": "شَابّ",
      "en": "a young man",
      "pron": "shābb",
-     "audio": "c1-01-w20.mp3"
+     "audio": "c1-01-w24.mp3"
     },
     {
      "ar": "مُجْتَمَع",
      "en": "society",
      "pron": "mujtamaʿ",
-     "audio": "c1-01-w21.mp3"
+     "audio": "c1-01-w25.mp3"
     },
     {
      "ar": "وِقَايَة",
      "en": "prevention",
      "pron": "wiqāya",
-     "audio": "c1-01-w22.mp3"
+     "audio": "c1-01-w26.mp3"
     },
     {
      "ar": "مُدَخِّن",
      "en": "a smoker",
      "pron": "mudakhkhin",
-     "audio": "c1-01-w23.mp3"
+     "audio": "c1-01-w27.mp3"
     },
     {
      "ar": "مُقْلِع",
      "en": "one who has quit",
      "pron": "muqliʿ",
-     "audio": "c1-01-w24.mp3"
+     "audio": "c1-01-w28.mp3"
     },
     {
      "ar": "تَبْغ",
      "en": "tobacco",
      "pron": "tabgh",
-     "audio": "c1-01-w25.mp3"
+     "audio": "c1-01-w29.mp3"
     },
     {
      "ar": "اِسْتِنْشَاق",
      "en": "inhalation",
      "pron": "istinshāq",
-     "audio": "c1-01-w26.mp3"
+     "audio": "c1-01-w30.mp3"
     }
    ],
    "context": [
@@ -1381,7 +1405,7 @@
       }
      ],
      "takeaway": {
-      "ar": "الأَذَى لِلْجِيرَانِ لَا يُقَرُّ عَلَيْهِ فِي مُجْتَمَعِ المُسْلِمِينَ، وَالصِّحَّةُ أَمَانَةٌ.",
+      "ar": "فَالضَّرَرُ الَّذِي يَلْحَقُ الجَارَ مِنْ دُخَانٍ أَوْ أَذًى هُوَ مِمَّا أَنْكَرَهُ عُمَرُ، وَالأَذَى لِلْجِيرَانِ لَا يُقَرُّ عَلَيْهِ فِي مُجْتَمَعِ المُسْلِمِينَ، وَالصِّحَّةُ أَمَانَةٌ.",
       "en": "Harm to neighbours is not tolerated in a Muslim society, and health is a trust."
      },
      "glossary": [
@@ -1435,10 +1459,10 @@
     "questions": []
    },
    "vocabStat": {
-    "new": 26,
-    "total": 2613,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2613 كَلِمَةً.",
-    "en": "You have learned 26 new words in this lesson, and your total is now 2613."
+    "new": 30,
+    "total": 2617,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 30 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2617 كَلِمَةً.",
+    "en": "You have learned 30 new words in this lesson, and your total is now 2617."
    }
   },
   {
@@ -1649,7 +1673,7 @@
     },
     "explanation": {
      "ar": "اسْمُ الزَّمَانِ وَاسْمُ المَكَانِ يُصَاغَانِ مِنَ الفِعْلِ الثُّلَاثِيِّ عَلَى وَزْنِ «مَفْعَل» إِذَا كَانَ الفِعْلُ مَفْتُوحَ العَيْنِ فِي المُضَارِعِ أَوْ نَاقِصًا: ذَهَبَ يَذْهَبُ فَمَذْهَبٌ، رَمَى يَرْمِي فَمَرْمَى. وَعَلَى وَزْنِ «مَفْعِل» إِذَا كَانَ مَكْسُورَ العَيْنِ فِي المُضَارِعِ: جَلَسَ فِي المَجْلِسِ، ضَرَبَ يَضْرِبُ فَمَضْرِبٌ، وَقَفَ يَقِفُ فَمَوْقِفٌ.",
-     "en": "The noun of time and the noun of place are formed from a three-letter verb on the pattern «مَفْعَل» when the verb has a fatha on its middle letter in the present or is defective: جَلَسَ يَجْلِسُ gives مَجْلَسٌ, سَافَرَ يُسَافِرُ gives مَسَافَرٌ, رَمَى يَرْمِي gives مَرْمَى. They take the pattern «مَفْعِل» when the middle letter has a kasra in the present: ضَرَبَ يَضْرِبُ gives مَضْرِبٌ, وَقَفَ يَقِفُ gives مَوْقِفٌ."
+     "en": "The noun of time and the noun of place are formed from a three-letter verb on the pattern «مَفْعَل» when the verb has a fatha on its middle letter in the present, or is defective: ذَهَبَ يَذْهَبُ gives مَذْهَبٌ, رَمَى يَرْمِي gives مَرْمَى. They take the pattern «مَفْعِل» when the middle letter has a kasra in the present: جَلَسَ يَجْلِسُ gives مَجْلِسٌ, ضَرَبَ يَضْرِبُ gives مَضْرِبٌ, وَقَفَ يَقِفُ gives مَوْقِفٌ."
     },
     "examples": [
      {
@@ -2846,9 +2870,9 @@
    },
    "vocabStat": {
     "new": 26,
-    "total": 2639,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2639 كَلِمَةً.",
-    "en": "You have learned 26 new words in this lesson, and your total is now 2639."
+    "total": 2643,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2643 كَلِمَةً.",
+    "en": "You have learned 26 new words in this lesson, and your total is now 2643."
    }
   },
   {
@@ -4252,9 +4276,9 @@
    },
    "vocabStat": {
     "new": 26,
-    "total": 2665,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2665 كَلِمَةً.",
-    "en": "You have learned 26 new words in this lesson, and your total is now 2665."
+    "total": 2669,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2669 كَلِمَةً.",
+    "en": "You have learned 26 new words in this lesson, and your total is now 2669."
    }
   },
   {
@@ -5650,9 +5674,9 @@
    },
    "vocabStat": {
     "new": 26,
-    "total": 2691,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2691 كَلِمَةً.",
-    "en": "You have learned 26 new words in this lesson, and your total is now 2691."
+    "total": 2695,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2695 كَلِمَةً.",
+    "en": "You have learned 26 new words in this lesson, and your total is now 2695."
    }
   },
   {
@@ -7044,9 +7068,9 @@
    },
    "vocabStat": {
     "new": 26,
-    "total": 2717,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2717 كَلِمَةً.",
-    "en": "You have learned 26 new words in this lesson, and your total is now 2717."
+    "total": 2721,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2721 كَلِمَةً.",
+    "en": "You have learned 26 new words in this lesson, and your total is now 2721."
    }
   },
   {
@@ -8436,9 +8460,9 @@
    },
    "vocabStat": {
     "new": 26,
-    "total": 2743,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2743 كَلِمَةً.",
-    "en": "You have learned 26 new words in this lesson, and your total is now 2743."
+    "total": 2747,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2747 كَلِمَةً.",
+    "en": "You have learned 26 new words in this lesson, and your total is now 2747."
    }
   },
   {
@@ -9697,9 +9721,9 @@
    },
    "vocabStat": {
     "new": 26,
-    "total": 2769,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2769 كَلِمَةً.",
-    "en": "You have learned 26 new words in this lesson, and your total is now 2769."
+    "total": 2773,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2773 كَلِمَةً.",
+    "en": "You have learned 26 new words in this lesson, and your total is now 2773."
    }
   },
   {
@@ -10958,9 +10982,9 @@
    },
    "vocabStat": {
     "new": 26,
-    "total": 2795,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2795 كَلِمَةً.",
-    "en": "You have learned 26 new words in this lesson, and your total is now 2795."
+    "total": 2799,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2799 كَلِمَةً.",
+    "en": "You have learned 26 new words in this lesson, and your total is now 2799."
    }
   },
   {
@@ -11426,9 +11450,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2817,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2817 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2817."
+    "total": 2821,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2821 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2821."
    }
   },
   {
@@ -11891,9 +11915,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2839,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2839 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2839."
+    "total": 2843,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2843 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2843."
    }
   },
   {
@@ -12355,9 +12379,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2861,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2861 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2861."
+    "total": 2865,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2865 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2865."
    }
   },
   {
@@ -12819,9 +12843,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2883,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2883 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2883."
+    "total": 2887,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2887 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2887."
    }
   },
   {
@@ -13288,9 +13312,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2905,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2905 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2905."
+    "total": 2909,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2909 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2909."
    }
   },
   {
@@ -13750,9 +13774,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2927,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2927 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2927."
+    "total": 2931,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2931 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2931."
    }
   },
   {
@@ -14219,9 +14243,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2949,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2949 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2949."
+    "total": 2953,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2953 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2953."
    }
   },
   {
@@ -14689,9 +14713,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2971,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2971 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2971."
+    "total": 2975,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2975 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2975."
    }
   }
  ]

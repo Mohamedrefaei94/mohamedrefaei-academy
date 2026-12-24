@@ -492,7 +492,7 @@ h2{font-size:20pt;color:%(navy)s;margin:0 0 4mm}
 
 PAGINATE_JS = r"""
 (function(){
-  var ATOMIC = ['sec-head','wrow','card','qbox','bi','alphabet','ayah','addon-head','mistake','takeaway','rule-title','rule-sub','note','src'];
+  var ATOMIC = ['sec-head','wrow','card','qbox','bi','alphabet','ayah','addon-head','mistake','takeaway','rule-title','rule-sub','note','src','pairs','pair'];
   function isAtom(el){
     for (var i=0;i<ATOMIC.length;i++) if (el.classList.contains(ATOMIC[i])) return true;
     return false;
