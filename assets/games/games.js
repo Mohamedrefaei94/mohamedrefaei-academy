@@ -340,8 +340,10 @@
       list.forEach(function (g) {
         grid.appendChild(card(g.title, g.sub, g.icon, function () { play(g.id, root, opts); }, curLevel === "all" && g.level ? g.level.charAt(0).toUpperCase() + g.level.slice(1) : ""));
       });
-      if (!list.length) grid.appendChild(h("div", "ag-empty", "No game matches. Try another word or level."));
-      count.textContent = list.length + (list.length === 1 ? " game" : " games");
+      var extra = (grpId === "islamic" && !curQ) ? 1 : 0;
+      if (!list.length && !extra) grid.appendChild(h("div", "ag-empty", "No game matches. Try another word or level."));
+      var n = list.length + extra;
+      count.textContent = n + (n === 1 ? " game" : " games");
     }
     function select(i) {
       for (var k = 0; k < tabs.children.length; k++) tabs.children[k].setAttribute("aria-selected", k === i ? "true" : "false");
