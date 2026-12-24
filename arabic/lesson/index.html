@@ -62,7 +62,10 @@ table.words td.ar{font-family:"Traditional Arabic","Amiri","Scheherazade New",se
 <main class="lsn-wrap" id="lsnBody"><p data-en="Loading…" data-ar="جارٍ التحميل…">Loading…</p></main>
 <script>
 var q={}; (location.search||"").replace(/^\?/,"").split("&").forEach(function(p){var kv=p.split("=");if(kv[0])q[decodeURIComponent(kv[0])]=decodeURIComponent(kv[1]||"");});
-var level=(q.level||"a1").toLowerCase(), id=q.id||"";
+var seg=location.pathname.replace(/\/+$/,"").split("/");
+var lastSeg=seg[seg.length-1]||"";
+if(lastSeg==="lesson"||lastSeg==="index.html")lastSeg="";
+var level=(q.level||"a1").toLowerCase(), id=q.id||lastSeg||"";
 function t(en,ar){return (document.documentElement.lang==="ar")?ar:en;}
 function speak(txt){try{var u=new SpeechSynthesisUtterance(txt);u.lang="ar-SA";u.rate=0.85;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
 fetch("/assets/arabic/"+level+".json",{credentials:"same-origin"}).then(function(r){return r.json();}).then(function(d){
