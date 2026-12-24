@@ -8,6 +8,10 @@
   /* English clips; the Sheikh's Arabic recordings are kept beside them as *-ar.mp3 and are not used.
      If a clip is missing the game plays a soft two-note tone instead. */
   var SOUND = { ok: "/assets/audio/games-well-done.mp3", no: "/assets/audio/games-try-again.mp3" };
+  /* a catalogue game = one engine + one content pack + a difficulty */
+  var PACK = null;
+  function bank(kind, full) { return (PACK && PACK[kind]) ? PACK[kind] : full; }
+  function roundsFor(n) { return (PACK && PACK.rounds) ? PACK.rounds : n; }
 
   /* ---------- small helpers ---------- */
   function h(tag, cls, html) {
@@ -150,6 +154,7 @@
     opts = opts || {};
     var g = byId(id);
     if (!g) return;
+    PACK = g.pack || null;
     clear(root);
     var wrap = h("div", "ag" + (opts.inSheet ? " in-sheet" : ""));
     root.appendChild(wrap);
@@ -186,6 +191,7 @@
   }
   function mountHub(root, opts) {
     opts = opts || {};
+    PACK = null;
     clear(root);
     var wrap = h("div", "ag" + (opts.inSheet ? " in-sheet" : ""));
     root.appendChild(wrap);
@@ -202,146 +208,101 @@
     head.appendChild(score);
     wrap.appendChild(head);
 
+    /* search + level filter */
+    var controls = h("div", "ag-controls");
+    var search = h("input", "ag-search");
+    search.type = "search";
+    search.placeholder = "Search the games";
+    search.setAttribute("aria-label", "Search the games");
+    var levels = h("div", "ag-levels-row");
+    var curLevel = "all";
+    var curQ = "";
+    ["all", "beginner", "intermediate", "advanced"].forEach(function (lv) {
+      var b = h("button", "ag-chip", lv === "all" ? "All levels" : lv.charAt(0).toUpperCase() + lv.slice(1));
+      b.type = "button";
+      b.setAttribute("data-lv", lv);
+      b.onclick = function () {
+        curLevel = lv;
+        [].forEach.call(levels.children, function (c) { c.classList.toggle("on", c.getAttribute("data-lv") === lv); });
+        draw(current);
+      };
+      levels.appendChild(b);
+    });
+    controls.appendChild(search);
+    controls.appendChild(levels);
+    var count = h("div", "ag-count", "");
+    wrap.appendChild(controls);
+    wrap.appendChild(count);
+
     var tabs = h("div", "ag-tabs");
     tabs.setAttribute("role", "tablist");
     var body = h("div");
     wrap.appendChild(tabs);
     wrap.appendChild(body);
 
-    var panels = {};
+    var panels = {}, lists = {}, grids = {}, current = GROUPS[0].id;
+
+    function match(g) {
+      if (curLevel !== "all" && g.level && g.level !== curLevel) return false;
+      if (curQ && (g.title + " " + (g.sub || "") + " " + (g.kind || "")).toLowerCase().indexOf(curQ) < 0) return false;
+      return true;
+    }
+    function draw(grpId) {
+      current = grpId;
+      var grid = grids[grpId];
+      if (!grid) return;
+      clear(grid);
+      var list = lists[grpId].filter(match);
+      list.forEach(function (g) {
+        grid.appendChild(card(g.title, g.sub, g.icon, function () { play(g.id, root, opts); }));
+      });
+      if (!list.length) grid.appendChild(h("div", "ag-empty", "No game matches. Try another word or level."));
+      count.textContent = list.length + (list.length === 1 ? " game" : " games");
+    }
+    function select(i) {
+      for (var k = 0; k < tabs.children.length; k++) tabs.children[k].setAttribute("aria-selected", k === i ? "true" : "false");
+      for (var id in panels) panels[id].classList.remove("on");
+      panels[GROUPS[i].id].classList.add("on");
+      draw(GROUPS[i].id);
+    }
+
     GROUPS.forEach(function (grp, gi) {
+      var list = GAMES.filter(function (g) { return g.group === grp.id; });
       var tab = h("button", "ag-tab", esc(grp.title));
       tab.type = "button";
       tab.setAttribute("role", "tab");
-      tab.appendChild(h("span", "ag-n", String(GAMES.filter(function (g) { return g.group === grp.id; }).length + (grp.id === "islamic" ? 1 : 0))));
+      tab.appendChild(h("span", "ag-n", String(list.length + (grp.id === "islamic" ? 1 : 0))));
       tab.onclick = function () { select(gi); };
       tabs.appendChild(tab);
 
       var panel = h("div", "ag-group");
       var grid = h("div", "ag-grid");
-      GAMES.filter(function (g) { return g.group === grp.id; }).forEach(function (g) {
-        grid.appendChild(card(g.title, g.sub, g.icon, function () { play(g.id, root, opts); }));
-      });
+      panel.appendChild(grid);
       if (grp.id === "islamic") {
-        grid.appendChild(card("Islamic Questions", "Beginner, Intermediate and Advanced. 10 questions a round, every answer with its source.", I.quiz, function () {
+        var ig = h("div", "ag-grid");
+        ig.appendChild(card("Islamic Questions", "Beginner, Intermediate and Advanced. 10 questions a round, every answer with its source.", I.quiz, function () {
           if (typeof opts.onQuestions === "function") opts.onQuestions(root, opts);
           else if (opts.questionsInline) mountQuestions(root, opts);
           else window.location.href = "/questions";
         }, "Section"));
+        panel.appendChild(ig);
       }
-      panel.appendChild(grid);
       panels[grp.id] = panel;
+      grids[grp.id] = grid;
+      lists[grp.id] = list;
       body.appendChild(panel);
     });
 
-    function select(i) {
-      for (var k = 0; k < tabs.children.length; k++) tabs.children[k].setAttribute("aria-selected", k === i ? "true" : "false");
-      for (var id in panels) panels[id].classList.remove("on");
-      panels[GROUPS[i].id].classList.add("on");
-    }
+    search.addEventListener("input", function () { curQ = this.value.trim().toLowerCase(); draw(current); });
+    levels.children[0].classList.add("on");
     select(0);
   }
-
-  function forms(l) {
-    var t = "\u0640"; /* tatweel: shows the joined shape of the letter */
-    return [
-      { key: "beginning", ar: l.join ? l.ar + t : l.ar },
-      { key: "middle", ar: t + l.ar + t },
-      { key: "end", ar: t + l.ar }
-    ];
-  }
-
-  game({
-    id: "find-letter", group: "letters", title: "Find the Letter", icon: I.grid,
-    sub: "A grid of letters. Tap the one you are asked for.",
-    start: function (stage, api) {
-      var rounds = 8, i = 0, right = 0;
-      var bar = progressBar(rounds);
-      stage.appendChild(bar.el);
-      var body = h("div");
-      stage.appendChild(body);
-      var fb = fbBox();
-      stage.appendChild(fb);
-      function step() {
-        clear(body); fb.className = "ag-fb";
-        if (i >= rounds) {
-          api.win("Well done: " + right + " of " + rounds, "You found every letter.", right === rounds ? 3 : 2);
-          return;
-        }
-        bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
-        var target = pick(D.letters, 1)[0];
-        var grid = h("div", "ag-letters");
-        shuffle(pick(D.letters.filter(function (x) { return x.ar !== target.ar; }), 11).concat([target])).forEach(function (l) {
-          var b = h("button", "ag-letter", esc(l.ar) + '<span class="ag-letter-en">' + esc(l.name) + "</span>");
-          b.type = "button";
-          b.onclick = function () {
-            if (l.ar === target.ar) {
-              b.classList.add("hit"); right++; cue("ok"); i++;
-              setFb(fb, true, "Yes: that is " + target.name + ".");
-              setTimeout(step, 600);
-            } else {
-              b.classList.add("miss"); cue("no");
-              setFb(fb, false, "Not that one. Look for the letter " + target.name + " (" + target.sound + ").");
-            }
-          };
-          grid.appendChild(b);
-        });
-        body.appendChild(h("div", "ag-prompt ag-center", "Find the letter " + target.name + ": the sound '" + target.sound + "'"));
-        body.appendChild(grid);
-      }
-      step();
-    }
-  });
-
-  game({
-    id: "letter-shapes", group: "letters", title: "Letter Shapes", icon: I.letters,
-    sub: "The same letter looks different at the start, middle and end of a word.",
-    start: function (stage, api) {
-      var rounds = 8, i = 0, right = 0;
-      var bar = progressBar(rounds);
-      stage.appendChild(bar.el);
-      var body = h("div");
-      stage.appendChild(body);
-      var fb = fbBox();
-      stage.appendChild(fb);
-      function step() {
-        clear(body); fb.className = "ag-fb";
-        if (i >= rounds) {
-          api.win("Well done: " + right + " of " + rounds, "You can read the letter in every position.", right === rounds ? 3 : 2);
-          return;
-        }
-        bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
-        var target = pick(D.letters, 1)[0];
-        var f = pick(forms(target), 1)[0];
-        body.appendChild(h("div", "ag-prompt ag-center", "Which letter is this?"));
-        body.appendChild(h("div", "ag-hint ag-center", "Here it is at the " + f.key + " of a word."));
-        var big = h("div", "ag-center", '<div class="ag-ar big" style="margin:8px 0">' + esc(f.ar) + "</div>");
-        body.appendChild(big);
-        var opts = h("div", "ag-opts");
-        var others = shuffle(D.letters.filter(function (x) { return x.ar !== target.ar; })).slice(0, 3);
-        shuffle([target].concat(others)).forEach(function (o) {
-          opts.appendChild(optionBtn(o.ar, o.name, function (btn) {
-            if (o.ar === target.ar) {
-              btn.classList.add("correct"); right++; cue("ok"); i++;
-              setFb(fb, true, "Correct: " + target.name + " at the " + f.key + " of a word.");
-              setTimeout(step, 650);
-            } else {
-              btn.classList.add("wrong"); cue("no");
-              setFb(fb, false, "Try again. The dots and the shape tell you which letter it is.");
-            }
-          }, true));
-        });
-        body.appendChild(opts);
-      }
-      step();
-    }
-  });
 
   game({
     id: "sound-match", group: "letters", title: "Letter and Sound", icon: I.letters,
     sub: "See the letter, pick the sound it makes.",
     start: function (stage, api) {
-      var pool = pick(D.letters, 8), i = 0, right = 0;
+      var pool = pick(bank("letters", D.letters), roundsFor(8)), i = 0, right = 0;
       var bar = progressBar(pool.length);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -361,7 +322,7 @@
         body.appendChild(arBlock(t.ar, "", "big"));
         body.appendChild(h("div", "ag-hint ag-center", "Which sound does this letter make?"));
         var opts = h("div", "ag-opts");
-        var distract = shuffle(D.letters.filter(function (x) { return x.sound !== t.sound && x.name !== t.name; })).slice(0, 3);
+        var distract = shuffle(bank("letters", D.letters).filter(function (x) { return x.sound !== t.sound && x.name !== t.name; })).slice(0, 3);
         shuffle([t].concat(distract)).forEach(function (o) {
           opts.appendChild(optionBtn(o.sound, o.name, function (btn) {
             if (o.ar === t.ar) {
@@ -384,7 +345,7 @@
     id: "missing-letter", group: "letters", title: "Missing Letter", icon: I.letters,
     sub: "One letter is missing from the alphabet row.",
     start: function (stage, api) {
-      var L = D.letters, rounds = 8, i = 0, right = 0;
+      var L = bank("letters", D.letters), rounds = 8, i = 0, right = 0;
       var bar = progressBar(rounds);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -440,7 +401,7 @@
     id: "word-builder", group: "words", title: "Build the Word", icon: I.word,
     sub: "Put the letters in order to make the word.",
     start: function (stage, api) {
-      var rounds = 8, i = 0, right = 0;
+      var rounds = roundsFor(8), i = 0, right = 0;
       var bar = progressBar(rounds);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -454,7 +415,7 @@
           return;
         }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
-        var pool = D.words.filter(function (w) { return marks(w.ar).length >= 3 && marks(w.ar).length <= 4; });
+        var pool = bank("words", D.words).filter(function (w) { return marks(w.ar).length >= 3 && marks(w.ar).length <= 4; });
         var w = pick(pool, 1)[0];
         var letters = marks(w.ar).split("");
         var built = [];
@@ -492,7 +453,7 @@
     id: "meaning-match", group: "words", title: "Word and Meaning", icon: I.word,
     sub: "Read the Arabic word and pick its English meaning.",
     start: function (stage, api) {
-      var rounds = 8, i = 0, right = 0;
+      var rounds = roundsFor(8), i = 0, right = 0;
       var bar = progressBar(rounds);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -506,11 +467,11 @@
           return;
         }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
-        var w = pick(D.words, 1)[0];
+        var w = pick(bank("words", D.words), 1)[0];
         body.appendChild(h("div", "ag-prompt ag-center", "What does this word mean?"));
         body.appendChild(arBlock(w.ar, "", "big"));
         var opts = h("div", "ag-opts");
-        var others = shuffle(D.words.filter(function (x) { return x.en !== w.en; })).slice(0, 3);
+        var others = shuffle(bank("words", D.words).filter(function (x) { return x.en !== w.en; })).slice(0, 3);
         shuffle([w].concat(others)).forEach(function (o) {
           opts.appendChild(optionBtn(o.en, null, function (btn) {
             if (o.en === w.en) {
@@ -533,7 +494,7 @@
     id: "quran-memory", group: "words", title: "Quran Word Pairs", icon: I.grid,
     sub: "Open the cards two at a time and pair each Quran word with its meaning.",
     start: function (stage, api) {
-      var chosen = pick(D.words, 6);
+      var chosen = pick(bank("words", D.words), roundsFor(6));
       var cards = [];
       chosen.forEach(function (w, k) { cards.push({ pair: k, kind: "ar", w: w }); cards.push({ pair: k, kind: "en", w: w }); });
       cards = shuffle(cards);
@@ -578,7 +539,7 @@
     id: "letter-hunt", group: "words", title: "Hidden Letter", icon: I.word,
     sub: "One letter is missing from the word. Which one?",
     start: function (stage, api) {
-      var rounds = 8, i = 0, right = 0;
+      var rounds = roundsFor(8), i = 0, right = 0;
       var bar = progressBar(rounds);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -592,7 +553,7 @@
           return;
         }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
-        var w = pick(D.words, 1)[0];
+        var w = pick(bank("words", D.words), 1)[0];
         var letters = marks(w.ar).split("");
         var pos = Math.floor(Math.random() * letters.length);
         var answer = letters[pos];
@@ -611,8 +572,8 @@
         });
         body.appendChild(row);
         var opts = h("div", "ag-opts");
-        var info = D.letters.filter(function (x) { return x.ar === answer; })[0] || { ar: answer, name: answer };
-        var others = shuffle(D.letters.filter(function (x) { return x.ar !== answer; })).slice(0, 3);
+        var info = bank("letters", D.letters).filter(function (x) { return x.ar === answer; })[0] || { ar: answer, name: answer };
+        var others = shuffle(bank("letters", D.letters).filter(function (x) { return x.ar !== answer; })).slice(0, 3);
         shuffle([info].concat(others)).forEach(function (o) {
           opts.appendChild(optionBtn(o.ar, o.name, function (btn) {
             if (o.ar === answer) {
@@ -636,7 +597,7 @@
     id: "verse-order", group: "quran", title: "Order the Ayahs", icon: I.quran,
     sub: "Put the ayahs of a short surah back in order.",
     start: function (stage, api) {
-      var s = pick(D.surahs.filter(function (x) { return x.ayahs.length >= 3 && x.ayahs.length <= 6; }), 1)[0];
+      var s = pick(bank("surahs", D.surahs).filter(function (x) { return x.ayahs.length >= 3 && x.ayahs.length <= 6; }), 1)[0];
       var order = s.ayahs.slice();
       var pool = shuffle(order), placed = 0, misses = 0;
       api.meta(s.name + ": " + order.length + " ayahs");
@@ -698,7 +659,7 @@
     id: "complete-ayah", group: "quran", title: "Complete the Ayah", icon: I.quran,
     sub: "One word is missing from the ayah. Choose it.",
     start: function (stage, api) {
-      var pool = shuffle(COMPLETE), i = 0, right = 0;
+      var pool = shuffle(bank("complete", COMPLETE)), i = 0, right = 0;
       var bar = progressBar(pool.length);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -741,7 +702,7 @@
     id: "name-surah", group: "quran", title: "Name the Surah", icon: I.quran,
     sub: "Read the ayah and choose the surah it comes from.",
     start: function (stage, api) {
-      var pool = shuffle(D.famous), i = 0, right = 0;
+      var pool = shuffle(bank("famous", D.famous)), i = 0, right = 0;
       var bar = progressBar(pool.length);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -749,8 +710,8 @@
       var fb = fbBox();
       stage.appendChild(fb);
       var names = [];
-      D.surahs.forEach(function (s) { if (names.indexOf(s.name) < 0) names.push(s.name); });
-      D.famous.forEach(function (f) { if (names.indexOf(f.surah) < 0) names.push(f.surah); });
+      bank("surahs", D.surahs).forEach(function (s) { if (names.indexOf(s.name) < 0) names.push(s.name); });
+      bank("famous", D.famous).forEach(function (f) { if (names.indexOf(f.surah) < 0) names.push(f.surah); });
       function step() {
         clear(body); fb.className = "ag-fb";
         if (i >= pool.length) {
