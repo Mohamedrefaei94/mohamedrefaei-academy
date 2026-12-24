@@ -781,6 +781,12 @@ function openBookReader(pages,title){
     cv.addEventListener("pointercancel",function(){drawing=false;});
   });
   window.addEventListener("resize",function(){if(bookState)for(var i=0;i<bookState.pages.length;i++)bookRender(i);});
+  if(!window.__bookKeys){window.__bookKeys=1;document.addEventListener("keydown",function(e){
+    if(!bookState||!document.getElementById("bookReader")||!document.getElementById("bookReader").classList.contains("on"))return;
+    if(e.key==="ArrowRight"||e.key==="PageDown"){bookGo(bookState.cur+1);e.preventDefault();}
+    else if(e.key==="ArrowLeft"||e.key==="PageUp"){bookGo(bookState.cur-1);e.preventDefault();}
+    else if(e.key==="Escape"){closeBookReader();}
+  });}
   toast("Book opened - scroll, turn pages and write over them");
 }
 function closeBookReader(){
