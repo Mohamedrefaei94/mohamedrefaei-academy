@@ -2043,7 +2043,7 @@ function startRec(withCam){
     openSheet('<h3>This browser cannot record video</h3><div style="font-size:14px;line-height:1.8">Safari on this device does not expose the video recorder. Update iOS to the latest version, or open the board in Chrome on a computer to record the lesson.</div><div class="row" style="margin-top:12px"><button class="ghost" id="recNoSup">Close</button></div>');
     $("recNoSup").onclick=closeSheet;return;
   }
-  var RQ="1080";try{RQ=localStorage.getItem("ea-recq")||"1080";}catch(e){}
+  var RQ="1440";try{RQ=localStorage.getItem("ea-recq")||"1440";}catch(e){}
   var RES={ "720":[1280,720], "1080":[1920,1080], "1440":[2560,1440], "2160":[3840,2160] };
   var dims=RES[RQ]||RES["1080"];
   var cvs=document.createElement("canvas");cvs.width=dims[0];cvs.height=dims[1];
@@ -2180,10 +2180,10 @@ function openRec(){
     L("This records the board exactly as it appears, plus your voice.","هيتسجل: السبورة زي ما هي ظاهرة + صوتك")+
     '<br>'+L("You can also show your camera in a small corner (like YouTube videos).","وممكن كمان صورتك من الكاميرا في ركن صغير تحت (زي فيديوهات يوتيوب).")+
     '<br>'+L("When you stop, a download button saves the file to your device.","بعد ما تقفل، زرار تحميل بينزّل الملف على جهازك.")+'</div>'+
-    '<div class="row" style="margin-top:10px;justify-content:center;gap:8px"><span style="font-size:13px;color:#3a3a2e">'+L("Quality","الجودة")+':</span><button class="ghost" id="recQ720">720p</button><button class="ghost" id="recQ1080">1080p</button><button class="ghost" id="recQ1440">1440p</button><button class="ghost" id="recQ2160">4K</button></div>'+
+    '<div class="row" style="margin-top:10px;justify-content:center;gap:8px"><span style="font-size:13px;color:#3a3a2e">'+L("Quality","الجودة")+':</span><button class="ghost" id="recQ720">720p</button><button class="ghost" id="recQ1080">1080p</button><button class="ghost" id="recQ1440">1440p</button><button class="ghost" id="recQ2160">4K (heavy)</button></div>'+
     '<div class="row" style="margin-top:10px"><button id="recWithCam">'+L("Start with camera and mic","ابدأ بالكاميرا والصوت")+'</button><button id="recNoCam">'+L("Start with mic only","ابدأ بالصوت بس")+'</button></div>'+
     '<div class="row"><button class="ghost" id="recCancel">'+L("Cancel","إلغاء")+'</button></div>');
-  function paintQ(){var q=(localStorage.getItem("ea-recq")||"1080");["720","1080","1440","2160"].forEach(function(k){var el=$("recQ"+k);if(el)el.className=(q===k)?"":"ghost";});}
+  function paintQ(){var q=(localStorage.getItem("ea-recq")||"1440");["720","1080","1440","2160"].forEach(function(k){var el=$("recQ"+k);if(el)el.className=(q===k)?"":"ghost";});}
   paintQ();
   $("recQ720").onclick=function(){try{localStorage.setItem("ea-recq","720");}catch(e){}paintQ();};
   $("recQ1080").onclick=function(){try{localStorage.setItem("ea-recq","1080");}catch(e){}paintQ();};
