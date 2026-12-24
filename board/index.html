@@ -14,6 +14,9 @@ body{font-family:Arial,sans-serif;background:#faf8f1;color:#26342e;overflow:hidd
 .topbar .spacer{flex:1}
 .topbar a.back{color:#cfe0d6;text-decoration:none;font-size:13px;border:1px solid #ffffff33;padding:6px 10px;border-radius:8px}
 .topbar a.back:hover{background:#ffffff14}
+header{display:none!important}
+#barLang{border:0;border-radius:8px;background:#d6ad58;color:#092b24;font:bold 13px Arial;padding:8px 12px;min-height:40px}
+#boardBar .back{min-height:40px;display:inline-flex;align-items:center}
 .badge{background:#d6ad58;color:#092b24;font-size:12px;font-weight:bold;padding:3px 8px;border-radius:20px}
 
 .tools{flex:0 0 auto;background:#fffdf6;border-bottom:1px solid #e6e0cd;padding:8px 10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;position:relative;z-index:20}
@@ -263,6 +266,12 @@ body.compact #recBtn{background:#dc2626;border-color:#dc2626;color:#fff!importan
 </nav>
 
 </header>
+<div class="topbar" id="boardBar">
+  <a class="brand" href="/">ELREFAEI ACADEMY</a>
+  <span class="spacer"></span>
+  <button id="barLang" type="button">العربية</button>
+  <a class="back" href="/">← Back to site</a>
+</div>
 <div class="tools" id="tools">
   <div class="group" id="toolGroup">
     <button class="tb" data-tool="select" title="تحديد وتحريك العناصر (V)"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3l7 16 2.2-6.2L20.5 11z"/></svg></button>
@@ -2596,6 +2605,15 @@ document.addEventListener("click",function(e){
   if(orig){orig.click();if(tool||col||bg)closeSheet();}
 },true);
 $("moreBtn").onclick=openToolPanel;
+(function(){
+  var bar=document.getElementById("boardBar"),lb=document.getElementById("barLang"),src=document.getElementById("boardLangBtn");
+  if(!bar||!lb)return;
+  if(src)lb.textContent=src.textContent;
+  lb.onclick=function(){
+    if(src){src.click();setTimeout(function(){lb.textContent=src.textContent;},60);}
+  };
+  if(window.__applyBoardLang){var old=window.__applyBoardLang;window.__applyBoardLang=function(){old();if(src)lb.textContent=src.textContent;};}
+})();
 if(window.innerWidth<=560||(window.matchMedia&&window.matchMedia("(pointer:coarse)").matches&&window.innerWidth<=700))document.body.classList.add("compact");
 if(window.innerWidth<=1100||(window.matchMedia&&window.matchMedia("(pointer:coarse)").matches))$("tools").classList.add("moreOff");
 
