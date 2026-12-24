@@ -32,7 +32,7 @@
     },
     {
      "ar": "كِتَابَيْن",
-     "en": "two books, in the accusative or genitive",
+     "en": "two books (the form used after a verb or a preposition)",
      "pron": "kitābayn",
      "audio": "a2-01-w02.mp3"
     },
@@ -98,13 +98,13 @@
     },
     {
      "ar": "رِجَال",
-     "en": "men",
+     "en": "men (singular: رَجُل)",
      "pron": "rijāl",
      "audio": "a2-01-w13.mp3"
     },
     {
      "ar": "نِسَاء",
-     "en": "women",
+     "en": "women (singular: امْرَأَة, a different root)",
      "pron": "nisāʾ",
      "audio": "a2-01-w14.mp3"
     },
@@ -134,13 +134,13 @@
     },
     {
      "ar": "عُيُون",
-     "en": "eyes",
+     "en": "eyes (singular: عَيْن)",
      "pron": "ʿuyūn",
      "audio": "a2-01-w19.mp3"
     },
     {
      "ar": "أَيْدٍ",
-     "en": "hands",
+     "en": "hands (singular: يَد)",
      "pron": "aydin",
      "audio": "a2-01-w20.mp3"
     },
@@ -152,13 +152,13 @@
     },
     {
      "ar": "مُدُن",
-     "en": "cities",
+     "en": "cities (singular: مَدِينَة)",
      "pron": "mudun",
      "audio": "a2-01-w22.mp3"
     },
     {
      "ar": "قُرًى",
-     "en": "villages",
+     "en": "villages (singular: قَرْيَة)",
      "pron": "qurā",
      "audio": "a2-01-w23.mp3"
     },
@@ -290,8 +290,8 @@
       "en": "I read two books in the week."
      },
      {
-      "ar": "فِي المَدْرَسَةِ ثَلَاثُ مُدُنٍ؟ لَا، مَدَارِسُ كَثِيرَةٌ.",
-      "en": "Are there three cities in the school? No, many schools."
+      "ar": "فِي المَدِينَةِ ثَلَاثُ مُدُنٍ؟ لَا، مَدِينَةٌ وَاحِدَةٌ وَمَدَارِسُ كَثِيرَةٌ.",
+      "en": "Are there three cities in the town? No, one town and many schools."
      },
      {
       "ar": "أَبْوَابُ المَسْجِدِ مَفْتُوحَةٌ.",
@@ -607,8 +607,8 @@
        }
       },
       {
-       "ar": "كَمْ كِتَابًا عِنْدَهُمْ؟",
-       "en": "How many books do they have?",
+       "ar": "كَمْ عَدَدُ الكُتُبِ فِي المَكْتَبَةِ؟",
+       "en": "How many books are in the library?",
        "answer": {
         "ar": "أَلْفُ كِتَابٍ.",
         "en": "A thousand books."
@@ -765,8 +765,8 @@
        "en": "My school is big; in it there are thirty classrooms."
       },
       {
-       "ar": "فِيهَا مَكْتَبَتَانِ، وَغُرْفَتَانِ لِلْمُعَلِّمِينَ.",
-       "en": "In it there are two libraries, and two rooms for the teachers."
+       "ar": "فِيهَا مَكْتَبَةٌ وَاحِدَةٌ، وَغُرْفَتَانِ لِلْمُعَلِّمِينَ.",
+       "en": "In it there is one library, and two rooms for the teachers."
       },
       {
        "ar": "المُعَلِّمُونَ يُعَلِّمُونَ الطُّلَّابَ، وَالمُعَلِّمَاتُ يُعَلِّمْنَ الطَّالِبَاتِ.",
@@ -777,8 +777,8 @@
        "en": "In the class there are twenty boys and ten girls."
       },
       {
-       "ar": "لِكُلِّ طَالِبٍ كِتَابَانِ: كِتَابُ القِرَاءَةِ وَكِتَابُ الحِسَابِ.",
-       "en": "Every student has two books: the reading book and the arithmetic book."
+       "ar": "لِكُلِّ طَالِبٍ وَطَالِبَةٍ كِتَابَانِ: كِتَابُ القِرَاءَةِ وَكِتَابُ الحِسَابِ.",
+       "en": "Every student, boy or girl, has two books: the reading book and the arithmetic book."
       },
       {
        "ar": "وَفِي المَكْتَبَةِ كُتُبٌ كَثِيرَةٌ وَمَجَلَّاتٌ.",

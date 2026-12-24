@@ -266,8 +266,8 @@
       "en": "Smoking is a killer with no mercy in it."
      },
      {
-      "ar": "المُدَخِّنُ مِضْرَارٌ لِنَفْسِهِ وَلِجَارِهِ.",
-      "en": "The smoker does great harm to himself and to his neighbour."
+      "ar": "المُدَخِّنُ ضَارٌّ لِنَفْسِهِ وَلِجَارِهِ.",
+      "en": "The smoker harms himself and his neighbour."
      },
      {
       "ar": "صَبُورٌ مَنْ يَتْرُكُ الدُّخَانَ سَنَةً وَلَا يَعُودُ إِلَيْهِ.",
@@ -775,7 +775,7 @@
       },
       {
        "ar": "نَعَمْ، فَالمُجْتَمَعُ المُوَاعِي أَقَلُّ مَرَضًا وَأَقَلُّ خَسَارَةً.",
-       "en": "Yes, an aware society is less ill and less loss-making."
+       "en": "Yes, an aware society is less ill and and less of what illness costs a society."
       }
      ],
      "glossary": [
@@ -1079,12 +1079,12 @@
     },
     {
      "prompt": {
-      "ar": "اِصُغْ صِيغَةَ مُبَالَغَةٍ عَلَى وَزْنِ «مِفْعَالٍ» مِنْ «ضَرَّ».",
-      "en": "Form an intensive on the pattern «مِفْعَال» from «ضَرَّ»."
+      "ar": "اِصُغْ مِنْ «ضَرَّ» الوَصْفَ الَّذِي تَسْتَعْمِلُهُ فِي كَلَامِكَ عَنِ المُدَخِّنِ.",
+      "en": "Form from «ضَرَّ» the word you use when you speak of the smoker."
      },
      "answer": {
-      "ar": "مِضْرَارٌ: هُوَ مِضْرَارٌ بِنَفْسِهِ.",
-      "en": "مِضْرَار: he does great harm to himself."
+      "ar": "ضَارٌّ: هُوَ ضَارٌّ بِنَفْسِهِ.",
+      "en": "ضَارّ: he harms himself."
      }
     },
     {
@@ -1297,7 +1297,7 @@
        "en": "When the Prophet ﷺ smelt an unpleasant smell in the mosque he disapproved of it."
       },
       {
-       "ar": "وَقَالَ لِمَنْ أَكَلَ مِمَّا لَهُ رَائِحَةٌ: لَا تَقْرَبَنَّ المَسْجِدَ.",
+       "ar": "وَقَالَ لِمَنْ أَكَلَ مِمَّا لَهُ رَائِحَةٌ: لَا تَقْرَبَنَّ المَسْجِدَ (وَهَذَا فِي الثُّومِ وَالبَصَلِ).",
        "en": "He said to one who had eaten something with a smell: do not come near the mosque."
       },
       {
@@ -1340,7 +1340,7 @@
        "ar": "مَاذَا قَالَ لِمَنْ أَكَلَ مِمَّا لَهُ رَائِحَةٌ؟",
        "en": "What did he say to one who ate something with a smell?",
        "answer": {
-        "ar": "لَا تَقْرَبَنَّ المَسْجِدَ.",
+        "ar": "لَا تَقْرَبَنَّ المَسْجِدَ (وَهَذَا فِي الثُّومِ وَالبَصَلِ).",
         "en": "Do not come near the mosque."
        }
       },

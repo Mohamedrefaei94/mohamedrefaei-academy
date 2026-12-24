@@ -105,6 +105,7 @@ table.words td.pr{color:#6b7a72;font-size:14px;white-space:nowrap}
 .ex button.opt.no{border-color:#a33;background:#fdeeee}
 .ex .fb{margin-top:8px;font-size:14px;color:#3d4a44}
 .match{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.match>div{display:flex;flex-direction:column;gap:10px}
 .match button{min-height:48px;padding:10px;border:2px solid #e6dfc9;border-radius:10px;background:#fff;font-size:17px;cursor:pointer}
 .match .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:23px;direction:rtl}
 .match button.ok{border-color:#0b6b52;background:#eaf5ef}
@@ -255,7 +256,8 @@ function render(lesson,levelData){
       box.appendChild(el("div","gloss-head",t("Questions","أسئلة")));
       item.questions.forEach(function(q){
         var qb=el("div","q-item");
-        qb.appendChild(biLine(q,"ar","en"));
+        var qq=q.prompt?{ar:(q.prompt.ar||""),en:(q.prompt.en||"")}:q;
+        qb.appendChild(biLine(qq,"ar","en"));
         if(q.answer){ var ab=biLine(q.answer,"ar","en"); ab.className="model bi-block"; qb.appendChild(ab); }
         box.appendChild(qb);
       });

@@ -156,6 +156,12 @@ def exercise_block(x, i):
         for o in opts:
             out.append('<div class="opt">%s</div>' % esc(o))
         out.append("</div>")
+    pairs = x.get("pairs") or []
+    if pairs:
+        out.append('<div class="pairs">')
+        for pr in pairs:
+            out.append('<div class="pair"><span class="p-ar">%s</span><span class="p-en">%s</span></div>' % (esc(pr.get("ar", "")), esc(pr.get("en", ""))))
+        out.append('</div>')
     ans = x.get("answer")
     ans_txt = ans if isinstance(ans, str) else pick(ans, "ar")
     if ans_txt:
@@ -389,6 +395,10 @@ h2{font-size:20pt;color:%(navy)s;margin:0 0 4mm}
 .qbody{display:block}
 .prompt .ar-line{font-size:20pt}
 .opts{margin:2mm 0;page-break-inside:avoid;break-inside:avoid}
+.pairs{margin:2mm 0;display:block;page-break-inside:avoid;break-inside:avoid}
+.pair{display:flex;justify-content:space-between;gap:6mm;border-bottom:.25mm dotted #d8cfa8;padding:1.4mm 0}
+.p-ar{font-family:'Scheherazade',serif;font-size:19pt;color:%(navy)s}
+.p-en{font-size:12pt;color:#4d5a55;direction:ltr}
 .opt{display:inline-block;margin:0 0 2mm 2.5mm;border:.4mm solid #d8cfa8;border-radius:3mm;padding:1.6mm 3mm;font-family:'Scheherazade',serif;font-size:17pt;color:%(navy)s}
 .answer{background:%(teal)s;border-radius:3mm;padding:2mm 3mm;font-size:12pt;margin-top:2mm;page-break-inside:avoid;break-inside:avoid}
 .alabel{color:#3c6b58;font-size:10pt;font-weight:bold;letter-spacing:.05em;text-transform:uppercase}
