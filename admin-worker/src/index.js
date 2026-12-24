@@ -1345,7 +1345,10 @@ export default {
     else if (p === "/videos") resp = videosPage();
     else if (p.indexOf("/arabic/lesson") === 0) {
       /* a clean /arabic/lesson/<id> URL: serve the lesson page itself, never a redirect */
-      const pageRes = await fetch(new URL("/assets/arabic/lesson.html", url).toString(), { headers: { "Accept": "text/html" } });
+      /* always the fresh copy: the lesson page changes with the content, so it is never taken from the edge cache */
+      const pageUrl = new URL("/arabic-lesson/", url);
+      pageUrl.searchParams.set("v", String(Date.now()));
+      const pageRes = await fetch(pageUrl.toString(), { headers: { "Accept": "text/html" }, cf: { cacheTtl: 0, cacheEverything: false } });
       if (!pageRes.ok) return new Response("Not found", { status: 404 });
       return new Response(pageRes.body, { status: 200, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-cache" } });
     }
