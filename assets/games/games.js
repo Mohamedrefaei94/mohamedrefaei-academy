@@ -1860,7 +1860,7 @@
         if (over) turnEl.textContent = "";
         else if (mode === "online") {
           turnEl.innerHTML = turn === mySide
-            ? "Your turn <span style=\"font-weight:800\">(" + turn + ")</span>"
+            ? esc(who(mySide)) + " \u2014 your turn <span style=\"font-weight:800\">(" + turn + ")</span>"
             : "Waiting for " + esc(who(turn)) + " <span style=\"font-weight:800\">(" + turn + ")</span>";
         } else turnEl.innerHTML = esc(who(turn)) + " to play <span style=\"font-weight:800\">(" + turn + ")</span>";
       }
