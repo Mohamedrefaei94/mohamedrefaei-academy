@@ -207,6 +207,13 @@ body{background:#eef3fb}
 .br-page canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
 .br-zoom{display:flex;gap:6px;align-items:center}
 .br-hint{font-size:11px;opacity:.75;padding:4px 10px;color:#fff}
+@media(max-width:600px){
+  .br-top{flex-wrap:nowrap;gap:4px;padding:6px 8px;overflow:hidden}
+  .br-top .br-ttl{display:none}
+  .br-top button{padding:8px 10px;min-height:42px;font-size:13px;border-radius:9px}
+  .br-top #brBack{order:9;margin-inline-start:auto}
+  .br-top span#brPage{font-size:13px;white-space:nowrap}
+}
 body.compact #recBtn{background:#dc2626;border-color:#dc2626;color:#fff!important}
 /* --- touch & responsive hardening (iPad first) --- */
 .group{flex-wrap:wrap;max-width:100%}
