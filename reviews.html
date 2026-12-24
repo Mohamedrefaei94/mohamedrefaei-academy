@@ -336,8 +336,9 @@ apply();
 .nl-form{display:flex;gap:8px;flex-wrap:wrap}
 .nl-form input{flex:1 1 190px;min-width:0;padding:12px 14px;border:1px solid #cdd5cf;border-radius:10px;font-size:15px}
 .nl-form button{background:#d6ad58;color:#092b24;border:0;border-radius:10px;padding:12px 20px;font-weight:bold;font-size:15px;cursor:pointer}
-.nl-close{position:absolute;top:6px;right:8px;background:none;border:0;font-size:26px;line-height:1;color:#6b7a72;cursor:pointer;padding:4px 8px}
-html[dir=rtl] .nl-close{right:auto;left:8px}
+.nl-close{position:absolute;top:4px;right:4px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:none;border:0;font-size:30px;line-height:1;color:#5c6b63;cursor:pointer;padding:0;border-radius:50%}
+.nl-close:hover,.nl-close:focus-visible{background:rgba(9,43,36,.07)}
+html[dir=rtl] .nl-close{right:auto;left:4px}
 .nl-msg{margin:12px 0 0;font-size:14px;color:#092b24}
 .nl-msg.err{color:#a33}
 .nl-sign{margin:14px 0 0;padding-top:12px;border-top:1px solid rgba(214,173,88,.35);text-align:center;direction:ltr;font-family:"Great Vibes","Segoe Script","Brush Script MT",cursive;font-size:30px;line-height:1.15;color:#092b24}
@@ -361,7 +362,7 @@ html[dir=rtl] .nl-close{right:auto;left:8px}
 </div>
 <script>
 (function(){
-if(/^\/(board|games|read)(\/|$)/.test(location.pathname))return;
+if(/^\/(board|games|read|questions)(\/|$)/.test(location.pathname))return;
 var overlay=document.getElementById("nlOverlay");
 if(!overlay)return;
 var form=document.getElementById("nlForm"),msg=document.getElementById("nlMsg"),email=document.getElementById("nlEmail"),btn=form.querySelector("button");
@@ -380,9 +381,11 @@ overlay.addEventListener("click",function(e){if(e.target===overlay)close();});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!overlay.hidden)close();});
 var link=document.getElementById("nlOpen");
 if(link)link.addEventListener("click",function(e){e.preventDefault();forceOpen();});
-setTimeout(open,30000);
-/* only after the reader has settled half way down the page - never mid-scroll */
+/* never while the finger is moving: a fire during scrolling is pushed back */
 var lastY=window.pageYOffset||0,lastT=Date.now(),settle=null;
+function openQuiet(){if(shown||closed)return;if(Date.now()-lastT<1200){setTimeout(openQuiet,1200);return;}open();}
+setTimeout(openQuiet,30000);
+/* only after the reader has settled half way down the page - never mid-scroll */
 function maybeOpen(){
   if(shown||closed)return;
   var h=document.documentElement;

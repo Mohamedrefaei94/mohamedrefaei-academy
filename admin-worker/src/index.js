@@ -499,6 +499,9 @@ function libraryIndexPage() {
 <input id="libq" type="search" autocomplete="off" placeholder="Search the library…" data-ph-en="Search the library…" data-ph-ar="ابحث في المكتبة…" aria-label="Search the library" style="flex:1;min-width:240px;padding:14px 16px;font-size:18px;border:1px solid #cfc7b0;border-radius:10px;background:#fff">
 <span id="libcount" class="meta"></span>
 </div>
+<h2 style="margin:26px 0 12px;font-size:20px">${T("The Sheikh's series", "سلاسل الشيخ")}</h2>
+<div class="card-grid" id="shelf" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))"></div>
+<h2 style="margin:26px 0 12px;font-size:20px">${T("All categories", "كل الأقسام")}</h2>
 <div class="card-grid" id="libgrid" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr))"><p class="meta">${T("Loading…", "جارٍ التحميل…")}</p></div>
 </div>
 <script>
@@ -554,10 +557,31 @@ function renderLib(){
     return '<a class="card lib-card" href="/library/'+c.slug+'" style="text-decoration:none;color:inherit">'+inner+'</a>';
   }).join('');
 }
-window.__afterLang=function(){renderLib();};
+var SHELF=[
+ {cat:"stories",en:"Stories of the Prophets",ar:"قصص الأنبياء",se:"The prophets' lives with their lessons",sa:"سير الأنبياء مع عبرتها",icon:"book"},
+ {cat:"aqeedah",en:"Aqeedah of the Muslim",ar:"عقيدة المسلم",se:"What every Muslim believes",sa:"اللي كل مسلم يعتقده",icon:"mosque"},
+ {cat:"how-to-read-quran",en:"How to Read the Quran",ar:"كيف أقرأ القرآن",se:"From the letters to fluent recitation",sa:"من الحروف للتلاوة المتقنة",icon:"quran"},
+ {cat:"seerah",en:"Habibullah — The Seerah",ar:"حبيب الله — السيرة",se:"The life of the Prophet, peace be upon him",sa:"حياة النبي ﷺ",icon:"moon"},
+ {cat:"adab",en:"Encyclopedia of Adab",ar:"موسوعة الآداب والأخلاق",se:"Manners for every part of life",sa:"آداب في كل جزء من الحياة",icon:"leaf"}
+];
+function renderShelf(){
+  var box=document.getElementById('shelf');
+  if(!box)return;
+  var isAr=document.documentElement.lang==='ar';
+  box.innerHTML=SHELF.map(function(x){
+    var c=null;
+    for(var i=0;i<CATS.length;i++){if(CATS[i].slug===x.cat){c=CATS[i];break;}}
+    var n=c?(c.count||0):0;
+    var line=n?(n+' '+(n===1?window.__t('lesson','درس'):window.__t('lessons','دروس'))):window.__t('Lessons are being added','الدروس بتتضاف');
+    var inner='<div class="symbol">'+libIcon(x.icon)+'</div><h3>'+(isAr?x.ar:x.en)+'</h3><p>'+(isAr?x.sa:x.se)+'</p><p class="meta" style="margin-top:6px">'+line+'</p>';
+    if(!n)return '<div class="card lib-card" style="opacity:.78">'+inner+'</div>';
+    return '<a class="card lib-card" href="/library/'+x.cat+'" style="text-decoration:none;color:inherit">'+inner+'</a>';
+  }).join('');
+}
+window.__afterLang=function(){renderLib();renderShelf();};
 var qEl=document.getElementById('libq');
 if(qEl){qEl.addEventListener('input',renderLib);qEl.addEventListener('search',renderLib);}
-fetch('/api/library').then(function(r){return r.json()}).then(function(d){CATS=(d&&d.categories)||[];renderLib();})
+fetch('/api/library').then(function(r){return r.json()}).then(function(d){CATS=(d&&d.categories)||[];renderLib();renderShelf();})
 .catch(function(){document.getElementById('libgrid').innerHTML='<div class="empty">'+window.__t('Could not load.','تعذر التحميل.')+'</div>';});
 </script>`;
   return page({ title: "Library", body });
