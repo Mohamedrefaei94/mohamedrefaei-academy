@@ -61,6 +61,30 @@
     }
   }
 
+  /* the content first (the letter or the word being learned), then the praise, never together */
+  function praise(src) {
+    if (!src) { cue("ok"); return; }
+    var a = clips[src];
+    if (!a) { a = clips[src] = new Audio(src); a.preload = "auto"; }
+    var started = false;
+    try {
+      a.currentTime = 0; a.volume = 1;
+      var p = a.play(); started = true;
+      if (p && p.catch) p.catch(function () {});
+    } catch (e) { cue("ok"); return; }
+    if (!started) { cue("ok"); return; }
+    var done = false;
+    function then() {
+      if (done) return;
+      done = true;
+      lastAt = 0;
+      setTimeout(function () { cue("ok"); }, 260);
+    }
+    a.onended = then;
+    var wait = (a.duration && isFinite(a.duration)) ? a.duration * 1000 + 450 : 2200;
+    setTimeout(then, wait);
+  }
+
   /* ---------- stars (kept on the device only) ---------- */
   function starsGet() { try { return parseInt(localStorage.getItem("ag-stars") || "0", 10) || 0; } catch (e) { return 0; } }
   function starsAdd(n) {
@@ -146,7 +170,7 @@
     if (o.extra) acts.appendChild(o.extra);
     r.appendChild(acts);
     stage.appendChild(r);
-    if (o.win) { cue("ok"); starsAdd(o.stars || 1); }
+    if (o.win) { praise(null); starsAdd(o.stars || 1); }
   }
 
   /* ---------- the runner ---------- */
@@ -327,7 +351,7 @@
         list.forEach(function (o) {
           opts.appendChild(optionBtn(o.sound, o.name, function (btn) {
             if (o.ar === t.ar && o === t) {
-              btn.classList.add("correct"); right++; cue("ok");
+              btn.classList.add("correct"); right++; praise(letterAudio(t));
               setFb(fb, true, "Correct: " + t.name + " makes the sound '" + t.sound + "'.");
               i++; setTimeout(step, 700);
             } else {
@@ -382,7 +406,7 @@
         shuffle([answer].concat(others)).forEach(function (o) {
           opts.appendChild(optionBtn(o.ar, o.name, function (btn) {
             if (o.ar === answer.ar) {
-              btn.classList.add("correct"); right++; cue("ok");
+              btn.classList.add("correct"); right++; praise(letterAudio(answer));
               setFb(fb, true, "Correct: " + answer.name + ".");
               i++; setTimeout(step, 650);
             } else {
@@ -433,7 +457,7 @@
               built.push(o.k); b.classList.add("used");
               shown.textContent = built.map(function (k2) { return letters[k2]; }).join("");
               if (built.length === letters.length) {
-                right++; cue("ok"); i++;
+                right++; praise(wordAudio(w)); i++;
                 setFb(fb, true, "Yes: " + w.ar + " means " + w.en + ".");
                 setTimeout(step, 900);
               }
@@ -476,7 +500,7 @@
         shuffle([w].concat(others)).forEach(function (o) {
           opts.appendChild(optionBtn(o.en, null, function (btn) {
             if (o.en === w.en) {
-              btn.classList.add("correct"); right++; cue("ok"); i++;
+              btn.classList.add("correct"); right++; praise(wordAudio(w)); i++;
               setFb(fb, true, "Correct: " + w.ar + " means " + w.en + ".");
               setTimeout(step, 650);
             } else {
@@ -520,7 +544,7 @@
             if (a.c.pair === z.c.pair && a.c.kind !== z.c.kind) {
               a.b.classList.add("done"); z.b.classList.add("done");
               a.b.classList.remove("up"); z.b.classList.remove("up");
-              done++; open = []; cue("ok");
+              done++; open = []; praise(null);
               if (done === 6) setTimeout(function () { api.win("All six pairs found", "You did it in " + moves + " moves.", 3); }, 350);
             } else {
               lock = true; cue("no");
@@ -578,7 +602,7 @@
         shuffle([info].concat(others)).forEach(function (o) {
           opts.appendChild(optionBtn(o.ar, o.name, function (btn) {
             if (o.ar === answer) {
-              btn.classList.add("correct"); right++; cue("ok"); i++;
+              btn.classList.add("correct"); right++; praise(wordAudio(w)); i++;
               setFb(fb, true, "Correct: " + w.ar + " means " + w.en + ".");
               setTimeout(step, 750);
             } else {
@@ -621,7 +645,7 @@
             row.querySelector(".ag-line-n").textContent = String(a.n);
             row.classList.add("placed");
             row.disabled = true;
-            cue("ok");
+            praise(null);
             setFb(fb, true, "Correct: ayah " + a.n + ". " + a.en);
             api.meta(placed + " of " + order.length + " in place");
             if (placed === order.length) {
@@ -686,7 +710,7 @@
         shuffle(it.opts).forEach(function (o) {
           opts.appendChild(optionBtn(o.w, o.g, function (btn) {
             if (o.w === it.answer) {
-              btn.classList.add("correct"); right++; cue("ok"); i++;
+              btn.classList.add("correct"); right++; praise(null); i++;
               setFb(fb, true, "Correct: " + it.answer + " (" + it.gloss + ").");
               setTimeout(step, 800);
             } else {
@@ -733,7 +757,7 @@
         shuffle([it.surah].concat(others)).forEach(function (n) {
           opts.appendChild(optionBtn(n, null, function (btn) {
             if (n === it.surah) {
-              btn.classList.add("correct"); right++; cue("ok"); i++;
+              btn.classList.add("correct"); right++; praise(null); i++;
               setFb(fb, true, "Correct: " + it.surah + " " + it.n + ":" + it.ayah + ".");
               setTimeout(step, 800);
             } else {
@@ -784,7 +808,7 @@
             row.querySelector(".ag-line-n").textContent = String(placed);
             row.classList.add("placed");
             row.disabled = true;
-            cue("ok");
+            praise(null);
             setFb(fb, true, "Correct: " + s.name + " is number " + s.n + " in the mushaf.");
             if (placed === order.length) {
               setTimeout(function () { api.win("In order", "Al-Fatihah comes first, then Al-Baqarah, and so on.", 3); }, 500);
@@ -858,7 +882,7 @@
         shuffle([t].concat(others)).forEach(function (o) {
           opts.appendChild(optionBtn(o.ar, o.name, function (btn) {
             if (o.ar === t.ar) {
-              btn.classList.add("correct"); right++; cue("ok"); i++;
+              btn.classList.add("correct"); right++; praise(letterAudio(t)); i++;
               setFb(fb, true, "Yes, that is " + t.name + ".");
               setTimeout(step, 700);
             } else {
@@ -906,7 +930,7 @@
           b.type = "button";
           b.onclick = function () {
             if (l.ar === t.ar) {
-              b.classList.add("hit"); right++; cue("ok"); i++;
+              b.classList.add("hit"); right++; praise(letterAudio(t)); i++;
               setFb(fb, true, "Yes, that is " + t.name + ".");
               setTimeout(step, 650);
             } else {
@@ -979,7 +1003,7 @@
           shuffle(def.options(w)).forEach(function (o) {
             opts.appendChild(optionBtn(o.t, o.sub, function (btn) {
               if (o.ok) {
-                btn.classList.add("correct"); right++; cue("ok"); i++;
+                btn.classList.add("correct"); right++; praise(wordAudio(w)); i++;
                 setFb(fb, true, "Correct: " + w.ar + " (" + w.en + ").");
                 setTimeout(step, 800);
               } else {
@@ -1137,7 +1161,7 @@
               built.push(c); b.classList.add("used");
               shown.textContent = built.join("");
               if (built.length === letters.length) {
-                right++; cue("ok"); i++;
+                right++; praise(wordAudio(w)); i++;
                 setFb(fb, true, "Yes: " + w.ar + " (" + w.en + ").");
                 setTimeout(step, 900);
               }
@@ -1283,7 +1307,7 @@
           change.onclick = setup;
           acts.appendChild(again); acts.appendChild(change);
           stage.appendChild(acts);
-          if (w.who === "X" || mode === "two") cue("ok"); else cue("no");
+          if (w.who === "X" || mode === "two") praise(null); else cue("no");
           return true;
         }
         if (board.indexOf("") < 0) {
@@ -1307,7 +1331,7 @@
         if (over || board[i]) return;
         if (mode === "cpu" && turn === "O") return;
         board[i] = turn;
-        cue("ok");
+        praise(null);
         turn = turn === "X" ? "O" : "X";
         paint();
         if (finish()) return;
@@ -1380,7 +1404,7 @@
         hero.r = nr; hero.c = nc;
         for (var k = 0; k < spots.length; k++) {
           if (spots[k].r === nr && spots[k].c === nc && k === got) {
-            got++; cue("ok");
+            got++; praise(null);
             setFb(fb, true, "Letter " + got + " of " + LET.length + ": " + LET[k] + ".");
             api.meta(got + " of " + LET.length + " letters");
           }
@@ -1494,7 +1518,7 @@
           acts.appendChild(again); acts.appendChild(other);
           r.appendChild(acts);
           stage.appendChild(r);
-          cue("ok");
+          praise(null);
           starsAdd(stars);
           var sc = wrap.querySelector(".ag-score");
           if (sc) sc.innerHTML = "Stars <b>" + starsGet() + "</b>";
@@ -1518,7 +1542,7 @@
               c.disabled = true;
               if (idx[ci].k === q.a) c.classList.add("correct");
             });
-            if (good) { right++; cue("ok"); } else { btn.classList.add("wrong"); cue("no"); }
+            if (good) { right++; praise(null); } else { btn.classList.add("wrong"); cue("no"); }
             setFb(fb, good,
               good ? "Correct." : "The correct answer is: " + q.opts[q.a],
               esc(q.why) + '<span class="ag-fb-src">Source: ' + esc(q.src) + "</span>");
