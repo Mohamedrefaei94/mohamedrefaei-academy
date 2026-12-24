@@ -12,7 +12,7 @@
   "#mhPanel,#mhCore,#mhBtn,#mhLang{display:none}",
   "#mhInstall{display:none}",
   "@media(max-width:1024px){",
-  "header{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:flex-start!important;gap:8px!important;padding:7px 10px!important;min-height:0!important;transition:transform .28s ease;will-change:transform}",
+  "header{position:fixed!important;top:0!important;left:0!important;right:0!important;z-index:900!important;display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:flex-start!important;gap:8px!important;padding:7px 10px!important;min-height:0!important;transition:transform .28s ease;will-change:transform}",
   "header.hdr-hide{transform:translateY(-105%)}",
   "header .brand-row{display:flex!important;align-items:center!important;gap:8px!important;flex:1 1 auto!important;min-width:0!important;flex-wrap:nowrap!important}",
   "header .logo-mark{width:34px!important;height:34px!important}",
@@ -143,6 +143,15 @@
   document.addEventListener("keydown",function(e){if(e.key==="Escape")setOpen(false);});
 
   var mq=window.matchMedia("(max-width:1024px)");
+  function layout(){
+    if(!mq.matches){document.body.style.paddingTop="";document.documentElement.style.scrollPaddingTop="";return;}
+    var h=Math.round(hd.getBoundingClientRect().height)||48;
+    document.body.style.paddingTop=h+"px";
+    document.documentElement.style.scrollPaddingTop=(h+12)+"px";
+  }
+  window.addEventListener("resize",layout);
+  if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",layout);}else{layout();}
+  setTimeout(layout,300);
   var last=window.pageYOffset||window.scrollY||0, tick=false;
   function apply(){
     tick=false;
@@ -157,6 +166,6 @@
     if(tick)return;tick=true;
     if(window.requestAnimationFrame){requestAnimationFrame(apply);}else{setTimeout(apply,60);}
   },{passive:true});
-  if(mq.addEventListener){mq.addEventListener("change",apply);}else if(mq.addListener){mq.addListener(apply);}
+  if(mq.addEventListener){mq.addEventListener("change",function(){apply();layout();});}else if(mq.addListener){mq.addListener(function(){apply();layout();});}
   apply();
 })();
