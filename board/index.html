@@ -126,6 +126,8 @@ header nav button{background:#d6ad58;color:#092b24;border:0;border-radius:20px;p
 }
 body.compact .tb[data-tool="brush"],body.compact .tb[data-tool="chalk"],body.compact .tb[data-tool="spray"],body.compact .tb[data-tool="eraserObj"],body.compact .tb[data-tool="marker"],body.compact .tb[data-tool="auto"],body.compact .tb[data-tool="tri"],body.compact .tb[data-tool="star"],body.compact .tb[data-tool="rectF"],body.compact .tb[data-tool="circleF"],body.compact .tb[data-tool="magic"],body.compact .tb[data-tool="calli"],body.compact .tb[data-tool="laser"],body.compact .tb[data-tool="note"],body.compact .tb[data-tool="stamp"],body.compact .tb[data-tool="compass"],body.compact #nightBtn,body.compact #zenBtn{display:none}
 .tp-grp .tb,.tp-grp .sw{display:inline-flex!important}
+.tp-grp .tb{background:#fff!important;border:1.5px solid #cddcf7!important}
+.tp-grp .tb.on{background:#1d4ed8!important;border-color:#1d4ed8!important;color:#fff!important}
 .tpcard{max-width:min(780px,94vw)!important;max-height:calc(100vh - 150px)!important;overflow:auto!important;padding:18px 16px!important}
 @media(max-width:900px){#sheet{align-items:flex-start!important;padding-top:118px!important}}
 .tp-grp{margin-bottom:14px}
@@ -162,6 +164,8 @@ body{background:#eef3fb}
 #zoomctl{background:#1d4ed8;color:#fff}
 #zoomctl button{color:#fff}
 #hint{background:#1d4ed8ee}
+.tools.moreOff .group:has(#recBtn){display:inline-flex!important}
+body.compact #recBtn{background:#dc2626;border-color:#dc2626;color:#fff!important}
 /* --- touch & responsive hardening (iPad first) --- */
 .group{flex-wrap:wrap;max-width:100%}
 #tools{max-width:100vw}
@@ -1794,7 +1798,8 @@ function recOverlay(){
 function startRec(withCam){
   if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){toast("المتصفح مش بيدعم التسجيل");return;}
   if(!window.MediaRecorder){toast("المتصفح مش بيدعم التسجيل");return;}
-  var cvs=document.createElement("canvas");cvs.width=1280;cvs.height=720;
+  var RQ="1080";try{RQ=localStorage.getItem("ea-recq")||"1080";}catch(e){}
+  var cvs=document.createElement("canvas");cvs.width=(RQ==="1080")?1920:1280;cvs.height=(RQ==="1080")?1080:720;
   var c=cvs.getContext("2d");
   var stream=cvs.captureStream(25);
   var ask=withCam?navigator.mediaDevices.getUserMedia({video:{width:640,height:480,frameRate:24},audio:true}):navigator.mediaDevices.getUserMedia({audio:true});
@@ -1823,7 +1828,7 @@ function startRec(withCam){
     ms.getAudioTracks().forEach(function(t){try{stream.addTrack(t);}catch(e){}});
     var mime=pickMime();
     var rec;
-    try{rec=new MediaRecorder(stream,mime?{mimeType:mime,videoBitsPerSecond:4000000}:undefined);}
+    try{rec=new MediaRecorder(stream,mime?{mimeType:mime,videoBitsPerSecond:(RQ==="1080")?8000000:4000000}:undefined);}
     catch(err){toast("التسجيل مش مدعوم في المتصفح ده");ms.getTracks().forEach(function(t){t.stop();});return;}
     var chunks=[];
     rec.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data);};
@@ -1897,8 +1902,13 @@ function openRec(){
   }
   openSheet('<h3>تسجيل الحلقة</h3><div style="font-size:14px;color:#3a3a2e;line-height:1.9">هيتسجل: السبورة زي ما هي ظاهرة + صوتك'+
     '<br>وممكن كمان صورتك من الكاميرا في ركن صغير تحت (زي فيديوهات يوتيوب).<br>بعد ما تقفل، زرار تحميل بينزّل الملف على جهازك.</div>'+
-    '<div class="row" style="margin-top:14px"><button id="recWithCam">ابدأ بالكاميرا والصوت</button><button id="recNoCam">ابدأ بالصوت بس</button></div>'+
+    '<div class="row" style="margin-top:10px;justify-content:center;gap:8px"><span style="font-size:13px;color:#3a3a2e">الجودة / Quality:</span><button class="ghost" id="recQ720">720p</button><button class="ghost" id="recQ1080">1080p</button></div>'+
+    '<div class="row" style="margin-top:10px"><button id="recWithCam">ابدأ بالكاميرا والصوت</button><button id="recNoCam">ابدأ بالصوت بس</button></div>'+
     '<div class="row"><button class="ghost" id="recCancel">إلغاء</button></div>');
+  function paintQ(){var q=(localStorage.getItem("ea-recq")||"1080");var a=$("recQ720"),b=$("recQ1080");if(a&&b){a.className=(q==="720")?"":"ghost";b.className=(q==="1080")?"":"ghost";}}
+  paintQ();
+  $("recQ720").onclick=function(){try{localStorage.setItem("ea-recq","720");}catch(e){}paintQ();};
+  $("recQ1080").onclick=function(){try{localStorage.setItem("ea-recq","1080");}catch(e){}paintQ();};
   $("recWithCam").onclick=function(){startRec(true);};
   $("recNoCam").onclick=function(){startRec(false);};
   $("recCancel").onclick=closeSheet;
@@ -2334,8 +2344,9 @@ init();
   var s="en";try{s=localStorage.getItem(K)||"en";}catch(e){}
   apply(s);
   var lb=document.getElementById("boardLangBtn");
-  if(lb)lb.addEventListener("click",function(){var l=window.__blang==="ar"?"en":"ar";try{localStorage.setItem(K,l);}catch(e){}apply(l);});
+  if(lb)lb.addEventListener("click",function(){var l=window.__blang==="ar"?"en":"ar";try{localStorage.setItem(K,l);}catch(e){}apply(l);if(window.__applyBoardLang)window.__applyBoardLang();});
 })();
 </script>
+<script src="i18n.js"></script>
 </body>
 </html>
