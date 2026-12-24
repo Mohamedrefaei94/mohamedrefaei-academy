@@ -48,3 +48,7 @@ footer a{color:#d6ad58}
   .logo-text .lg-name{font-size:15px;white-space:nowrap}
   header nav a{font-size:15px}
 }
+.btn.whatsapp{background:#092b24;color:#d6ad58;border:2px solid #d6ad58}
+.btn.btn-mail{background:#fff;color:#092b24;border:2px solid #092b24}
+.btn.gold{background:#d6ad58;color:#092b24}
+.btn.gold-outline{background:transparent;color:#d6ad58;border:2px solid #d6ad58}
