@@ -2159,24 +2159,25 @@ function startRec(withCam){
             var im=best.querySelector("img");
             if(im&&im.complete&&im.naturalWidth){
               var r2=im.getBoundingClientRect();
-              var x0=Math.max(r2.left,srect.left), x1=Math.min(r2.right,srect.right);
-              var y0=Math.max(r2.top,vTop), y1=Math.min(r2.bottom,vBot);
-              if(x1-x0>8&&y1-y0>8){
-                var sx=(x0-r2.left)/r2.width*im.naturalWidth, sy=(y0-r2.top)/r2.height*im.naturalHeight;
-                var sw=(x1-x0)/r2.width*im.naturalWidth, sh=(y1-y0)/r2.height*im.naturalHeight;
-                var sc2=Math.max(1280/(x1-x0),720/(y1-y0));
-                var dw=(x1-x0)*sc2, dh=(y1-y0)*sc2, dx=(1280-dw)/2, dy=(720-dh)/2;
-                c.fillStyle="#faf8f1";c.fillRect(0,0,1280,720);
-                c.drawImage(im,sx,sy,sw,sh,dx,dy,dw,dh);
+              var vx0=Math.max(r2.left,srect.left), vx1=Math.min(r2.right,srect.right);
+              var vy0=Math.max(r2.top,vTop), vy1=Math.min(r2.bottom,vBot);
+              var visW=Math.max(1,vx1-vx0), visH=Math.max(1,vy1-vy0);
+              if(visW>8&&visH>8){
+                var sc2=Math.max(1280/visW,720/visH);
+                var fullW=r2.width*sc2, fullH=r2.height*sc2;
+                var dx=(1280-visW*sc2)/2-(vx0-r2.left)*sc2;
+                var dy=(720-visH*sc2)/2-(vy0-r2.top)*sc2;
+                c.save();
+                c.beginPath();c.rect(0,0,1280,720);c.clip();
+                c.fillStyle="#ffffff";c.fillRect(0,0,1280,720);
+                c.drawImage(im,dx,dy,fullW,fullH);
                 var idx=parseInt(best.getAttribute("data-i"),10)||0;
                 var strokes=(bookState.ink&&bookState.ink[idx])||[];
                 if(strokes.length){
-                  var fullW=r2.width*sc2, fullH=r2.height*sc2;
-                  var ox=dx-(x0-r2.left)*sc2, oy=dy-(y0-r2.top)*sc2;
-                  c.save();c.strokeStyle="#c0392b";c.lineWidth=Math.max(2,fullW/380);c.lineCap="round";c.lineJoin="round";
-                  strokes.forEach(function(st){if(!st.length)return;c.beginPath();st.forEach(function(pt,i2){var X=ox+pt[0]*fullW,Y=oy+pt[1]*fullH;i2?c.lineTo(X,Y):c.moveTo(X,Y);});c.stroke();});
-                  c.restore();
+                  c.strokeStyle="#c0392b";c.lineWidth=Math.max(2,fullW/380);c.lineCap="round";c.lineJoin="round";
+                  strokes.forEach(function(st){if(!st.length)return;c.beginPath();st.forEach(function(pt,i2){var X=dx+pt[0]*fullW,Y=dy+pt[1]*fullH;i2?c.lineTo(X,Y):c.moveTo(X,Y);});c.stroke();});
                 }
+                c.restore();
                 drewBook=true;
               }
             }
