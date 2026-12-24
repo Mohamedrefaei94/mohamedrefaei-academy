@@ -81,7 +81,8 @@ function drawLevels(){
   var box=document.getElementById("arLevels"); if(!box||!INDEX)return; box.innerHTML="";
   (INDEX.levels||[]).forEach(function(l){
     var c=el("div","ar-card"+(OPEN===l.level?" on":""));
-    c.appendChild(el("b",null,l.level+" — "+pick(l.title)));
+    var ttl=pick(l.title)||"";
+    c.appendChild(el("b",null,(ttl.toUpperCase().indexOf(l.level.toUpperCase())>=0)?ttl:(l.level+" — "+ttl)));
     if(lang()==="ar")c.appendChild(el("div","lv-ar",pick(l.title)));
     c.appendChild(el("span","goal",pick(l.goal)));
     var ready=l.readyCount||0, total=l.lessonCount||0;
