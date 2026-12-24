@@ -1,0 +1,43 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">run</pre>
+<iframe id="f" src="/read/" style="width:420px;height:900px"></iframe>
+<iframe id="b" src="/board/" style="width:900px;height:900px"></iframe>
+<script>
+setTimeout(async function(){
+  var out=document.getElementById("out"), L=[];
+  var d=document.getElementById("f").contentDocument, w=document.getElementById("f").contentWindow;
+  var R=w.AcademyRead, ost=w.setTimeout;
+  w.setTimeout=function(fn,ms){return ost(fn,0);};
+  var tick=function(){return new Promise(function(r){ost(r,1);});};
+  var root=d.getElementById("read-root");
+
+  // wrong trace must be rejected
+  R.openLesson(root,"letters-2",{});
+  await tick();
+  var cv=d.querySelector(".rd-trace-canvas");
+  var r=cv.getBoundingClientRect();
+  function send(type,x,y){ cv.dispatchEvent(new w.PointerEvent(type,{bubbles:true,cancelable:true,clientX:r.left+x*(r.width/520),clientY:r.top+y*(r.height/300),pointerId:2})); }
+  send("pointerdown",20,20);
+  for(var i=1;i<60;i++) send("pointermove",20+i*7,20+i*3);
+  w.dispatchEvent(new w.PointerEvent("pointerup",{bubbles:true}));
+  await tick();
+  var fbs=[].slice.call(d.querySelectorAll(".ag-fb")).map(function(f){return f.textContent.trim();}).filter(Boolean);
+  L.push("wrong-trace:"+JSON.stringify(fbs));
+
+  // a fatha lesson, a madd word lesson and a reading lesson: title + meaning + trace + audio
+  ["fatha-2","madd-1","reading-3","tanween-2"].forEach(function(id){
+    R.openLesson(root,id,{});
+    var les=R.lessons.filter(function(x){return x.id===id;})[0];
+    var t=d.querySelector(".rd-lesson-title"), en=d.querySelector(".rd-meaning"), cvv=d.querySelector(".rd-trace-canvas");
+    L.push(id+": title="+(t?t.textContent.trim():"-")+" | meaning="+(en?en.textContent.trim():"-")+" | trace="+(cvv?"yes":"no")+" | audio="+(les&&les.audio?"yes":"none"));
+  });
+
+  // the board button opens the section inside the board
+  var bd=document.getElementById("b").contentDocument, bw=document.getElementById("b").contentWindow;
+  var btn=bd.getElementById("readBtn");
+  L.push("board-button:"+(btn?"yes":"no"));
+  if(btn){ btn.click(); await new Promise(function(r){setTimeout(r,600);}); 
+    L.push("board-overlay:"+(bd.getElementById("agOverlay")?"open":"no")+" | stages-in-overlay:"+bd.querySelectorAll(".rd-stage").length);
+  }
+  out.textContent=L.join("\n");
+},3000);
+</script></body></html>

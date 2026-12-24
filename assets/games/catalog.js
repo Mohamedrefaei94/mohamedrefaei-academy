@@ -43,28 +43,28 @@
 
   /* engine, group, title, subtitle, which pack list it uses, pack key */
   var TEMPLATES = [
-    { base: "sound-match",   group: "letters", title: "Letter and Sound",  sub: "See the letter, pick the sound it makes.",        packs: LETTER_PACKS,  key: "letters" },
-    { base: "missing-letter", group: "letters", title: "Missing Letter",   sub: "One letter is missing from the alphabet row.",    packs: LETTER_PACKS,  key: "letters" },
-    { base: "find-letter",   group: "letters", title: "Find the Letter",   sub: "A grid of letters. Tap the one you are asked for.", packs: null, key: null },
-    { base: "letter-shapes", group: "letters", title: "Letter Shapes",     sub: "The same letter at the start, middle and end of a word.", packs: null, key: null },
-    { base: "listen-pick",  group: "letters", title: "Hear and Pick",  sub: "Listen to the letter name, then tap the letter you heard.", packs: null, key: null },
-    { base: "hear-write",   group: "letters", title: "Hear and Write", sub: "Listen to the letter name, then tap it on the whole alphabet.", packs: null, key: null },
-    { base: "tanween-type",   group: "words", title: "Which Tanween?", sub: "Read the word and say which tanween it ends with.", packs: null, key: null },
-    { base: "madd-type",      group: "words", title: "Which Madd?",     sub: "Read the word and find the madd letter.", packs: null, key: null },
-    { base: "sukun-letter",   group: "words", title: "Find the Sukun",  sub: "One letter carries a sukun. Which one?", packs: null, key: null },
-    { base: "shadda-letter",  group: "words", title: "Find the Shadda", sub: "One letter is doubled with a shadda. Which one?", packs: null, key: null },
-    { base: "letter-position", group: "words", title: "First, Middle or Last", sub: "Find the letter and say where it sits in the word.", packs: WORD_PACKS, key: "words" },
-    { base: "join-letters",   group: "words", title: "Join the Letters", sub: "The letters are written apart. Which word do they make?", packs: WORD_PACKS, key: "words" },
-    { base: "hear-word",      group: "words", title: "Hear and Build",  sub: "Listen to the word, then put its letters in order.", packs: null, key: null },
-    { base: "word-builder",  group: "words",   title: "Build the Word",    sub: "Put the letters in order to make the word.",      packs: WORD_PACKS,    key: "words" },
-    { base: "meaning-match", group: "words",   title: "Word and Meaning",  sub: "Read the Arabic word and pick its English meaning.", packs: WORD_PACKS, key: "words" },
-    { base: "quran-memory",  group: "words",   title: "Quran Word Pairs",  sub: "Pair each Quran word with its meaning.",          packs: WORD_PACKS,    key: "words" },
-    { base: "letter-hunt",   group: "words",   title: "Hidden Letter",     sub: "One letter is missing from the word. Which one?", packs: WORD_PACKS,    key: "words" },
-    { base: "verse-order",   group: "quran",   title: "Order the Ayahs",   sub: "Put the ayahs of a short surah back in order.",   packs: SURAH_PACKS,   key: "surahs" },
-    { base: "complete-ayah", group: "quran",   title: "Complete the Ayah", sub: "One word is missing from the ayah. Choose it.",   packs: null,          key: null },
-    { base: "name-surah",    group: "quran",   title: "Name the Surah",    sub: "Read the ayah and choose the surah it comes from.", packs: FAMOUS_PACKS, key: "famous" },
-    { base: "surah-order",   group: "quran",   title: "Surah Order",       sub: "Put four surahs in the order of the mushaf.",     packs: null,          key: null },
-    { base: "hajji-game",    group: "fun",     title: "Hajji Game",        sub: "X and O: two players on one screen, or the computer.", packs: null,      key: null },
+    { base: "sound-match",   group: "letters", title: "Letter and Sound",  sub: "See the letter, pick the sound it makes.",        packs: LETTER_PACKS,  key: "letters" , read: "letters" },
+    { base: "missing-letter", group: "letters", title: "Missing Letter",   sub: "One letter is missing from the alphabet row.",    packs: LETTER_PACKS,  key: "letters" , read: "letters" },
+    { base: "find-letter",   group: "letters", title: "Find the Letter",   sub: "A grid of letters. Tap the one you are asked for.", packs: null, key: null , read: "letters" },
+    { base: "letter-shapes", group: "letters", title: "Letter Shapes",     sub: "The same letter at the start, middle and end of a word.", packs: null, key: null , read: "letters" },
+    { base: "listen-pick",  group: "letters", title: "Hear and Pick",  sub: "Listen to the letter name, then tap the letter you heard.", packs: null, key: null , read: "letters" },
+    { base: "hear-write",   group: "letters", title: "Hear and Write", sub: "Listen to the letter name, then tap it on the whole alphabet.", packs: null, key: null , read: "letters" },
+    { base: "tanween-type",   group: "words", title: "Which Tanween?", sub: "Read the word and say which tanween it ends with.", packs: null, key: null , read: "tanween" },
+    { base: "madd-type",      group: "words", title: "Which Madd?",     sub: "Read the word and find the madd letter.", packs: null, key: null , read: "madd" },
+    { base: "sukun-letter",   group: "words", title: "Find the Sukun",  sub: "One letter carries a sukun. Which one?", packs: null, key: null , read: "sukun" },
+    { base: "shadda-letter",  group: "words", title: "Find the Shadda", sub: "One letter is doubled with a shadda. Which one?", packs: null, key: null , read: "shadda" },
+    { base: "letter-position", group: "words", title: "First, Middle or Last", sub: "Find the letter and say where it sits in the word.", packs: WORD_PACKS, key: "words" , read: "letters" },
+    { base: "join-letters",   group: "words", title: "Join the Letters", sub: "The letters are written apart. Which word do they make?", packs: WORD_PACKS, key: "words" , read: "letters" },
+    { base: "hear-word",      group: "words", title: "Hear and Build",  sub: "Listen to the word, then put its letters in order.", packs: null, key: null , read: "fatha" },
+    { base: "word-builder",  group: "words",   title: "Build the Word",    sub: "Put the letters in order to make the word.",      packs: WORD_PACKS,    key: "words" , read: "fatha" },
+    { base: "meaning-match", group: "words",   title: "Word and Meaning",  sub: "Read the Arabic word and pick its English meaning.", packs: WORD_PACKS, key: "words" , read: "letters" },
+    { base: "quran-memory",  group: "words",   title: "Quran Word Pairs",  sub: "Pair each Quran word with its meaning.",          packs: WORD_PACKS,    key: "words" , read: "reading" },
+    { base: "letter-hunt",   group: "words",   title: "Hidden Letter",     sub: "One letter is missing from the word. Which one?", packs: WORD_PACKS,    key: "words" , read: "letters" },
+    { base: "verse-order",   group: "quran",   title: "Order the Ayahs",   sub: "Put the ayahs of a short surah back in order.",   packs: SURAH_PACKS,   key: "surahs" , read: "reading" },
+    { base: "complete-ayah", group: "quran",   title: "Complete the Ayah", sub: "One word is missing from the ayah. Choose it.",   packs: null,          key: null , read: "reading" },
+    { base: "name-surah",    group: "quran",   title: "Name the Surah",    sub: "Read the ayah and choose the surah it comes from.", packs: FAMOUS_PACKS, key: "famous" , read: "reading" },
+    { base: "surah-order",   group: "quran",   title: "Surah Order",       sub: "Put four surahs in the order of the mushaf.",     packs: null,          key: null , read: "reading" },
+    { base: "hajji-game",    group: "fun",     title: "Hajji Game",        sub: "X and O: two players on one screen, or the computer.", packs: null,      key: null , read: "letters" },
   ];
 
   var list = [];
@@ -81,6 +81,7 @@
         level: lv.id,
         icon: icons[t.group] || eng.icon,
         start: eng.start,
+        lesson: t.read || null,
         pack: { rounds: lv.rounds }
       });
     });

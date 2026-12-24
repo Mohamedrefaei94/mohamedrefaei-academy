@@ -219,6 +219,13 @@
     back.onclick = function () { mountHub(root, opts); };
     var meta = h("div", "ag-meta", "");
     bar.appendChild(back); bar.appendChild(meta);
+    if (g.lesson) {
+      var ls = h("a", "ag-btn ghost", "Lesson");
+      ls.href = "/read/#" + g.lesson;
+      ls.title = "The lesson that explains this game";
+      ls.style.textDecoration = "none";
+      bar.appendChild(ls);
+    }
     wrap.appendChild(bar);
     var stage = h("div", "ag-stage");
     wrap.appendChild(stage);

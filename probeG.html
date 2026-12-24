@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">run</pre>
+<iframe id="f" src="/games/" style="width:420px;height:900px"></iframe>
+<script>
+setTimeout(async function(){
+  var out=document.getElementById("out"), L=[];
+  var d=document.getElementById("f").contentDocument,w=document.getElementById("f").contentWindow;
+  var AG=w.AcademyGames, ost=w.setTimeout;
+  w.setTimeout=function(fn,ms){return ost(fn,0);};
+  var tick=function(){return new Promise(function(r){ost(r,1);});};
+  var root=d.getElementById("ag-root");
+  L.push("games:"+AG.games.length+" with-lesson:"+AG.games.filter(function(g){return g.lesson;}).length);
+  var ok=0,bad=[];
+  for(var i=0;i<AG.games.length;i++){
+    var g=AG.games[i];
+    try{ AG.play(g.id,root,{scroll:false}); await tick();
+      var a=d.querySelector(".ag-bar a");
+      if(a&&a.getAttribute("href")==="/read/#"+g.lesson) ok++; else bad.push(g.id);
+    }catch(e){ bad.push(g.id+":err"); }
+  }
+  L.push("lesson-link-ok:"+ok+"/"+AG.games.length+(bad.length?" bad:"+bad.slice(0,5).join(","):""));
+  out.textContent=L.join("\n");
+},2500);
+</script></body></html>
