@@ -83,10 +83,12 @@ function drawLevels(){
   var box=document.getElementById("arLevels"); if(!box||!INDEX)return; box.innerHTML="";
   (INDEX.levels||[]).forEach(function(l){
     var c=el("div","ar-card"+(OPEN===l.level?" on":""));
-    var ttl=pick(l.title)||"";
-    c.appendChild(el("b",null,(ttl.toUpperCase().indexOf(l.level.toUpperCase())>=0)?ttl:(l.level+" — "+ttl)));
-    if(lang()==="ar")c.appendChild(el("div","lv-ar",pick(l.title)));
-    c.appendChild(el("span","goal",pick(l.goal)));
+    var T=l.title||{}, G=l.goal||{};
+    var en=String(T.en||""), ar=String(T.ar||"");
+    c.appendChild(el("b",null,(en.toUpperCase().indexOf(l.level.toUpperCase())>=0)?en:(l.level+" — "+en)));
+    if(ar)c.appendChild(el("div","lv-ar",ar));
+    if(G.ar)c.appendChild(el("span","goal bi-ar",G.ar));
+    if(G.en)c.appendChild(el("span","goal",G.en));
     var ready=l.readyCount||0, total=l.lessonCount||0;
     c.appendChild(el("span","ar-n",total+" "+t("lessons","درس")+" · "+ready+" "+t("ready","جاهز")));
     c.onclick=function(){openLevel(l.level);};
@@ -117,8 +119,8 @@ function renderLessons(d){
     var row=el(ready?"a":"div","ar-row"+(ready?"":" soon"));
     if(ready)row.href="/arabic/lesson/"+encodeURIComponent(ls.id);
     var w=el("div");
-    if(lang()==="ar"&&ls.title&&ls.title.ar)w.appendChild(el("span","ttl-ar",ls.title.ar));
-    else w.appendChild(el("span","ttl",pick(ls.title)));
+    if(ls.title&&ls.title.ar)w.appendChild(el("span","ttl-ar",ls.title.ar));
+    w.appendChild(el("span","ttl",(ls.title&&ls.title.en)||(ls.title&&ls.title.ar)||""));
     var sub=ls.focus?pick(ls.focus):(ls.goal?pick(ls.goal):"");
     if(sub)w.appendChild(el("span","sub",sub));
     row.appendChild(w);
