@@ -286,6 +286,17 @@ def build_html(lesson, level, total_words, lesson_words, lesson_no, photo=None):
         if ('id="%s"' % sid) in have:
             index_items.append('<li><a href="#%s"><span class="ix-ar">%s</span><span class="ix-en">%s</span><span class="ix-dots"></span><span class="ix-pg"></span></a></li>' % (sid, esc(ar), esc(en)))
 
+    n_ix = len(index_items)
+    per = 15 if n_ix <= 15 else -(-n_ix // 2)
+    chunks = [index_items[i:i + per] for i in range(0, n_ix, per)] or [[]]
+    idx_sheets = ""
+    for ci, ch in enumerate(chunks):
+        idx_sheets += '''
+<div class="sheet">
+  <div class="sh-top"><div class="tag">%(series_ar)s <span class="sep">\u00b7</span> %(series_en)s</div><div class="line"></div></div>
+  <div class="sh-body index"><h2>Index \u00b7 \u0627\u0644\u0641\u0647\u0631\u0633</h2><ul>%(items)s</ul></div>
+  <div class="sh-bot"><div class="line"></div><div class="pnum"></div></div>
+</div>''' % dict(series_ar=esc(SERIES_AR), series_en=esc(SERIES_EN), items="".join(ch))
     photo_html = '<img class="photo" src="%s" alt="Imam Mohamed Refaei">' % photo if photo else '<div class="photo placeholder"></div>'
     covers = pick(goal, "en") or ""
     if not covers:
@@ -432,11 +443,7 @@ h2{font-size:20pt;color:%(navy)s;margin:0 0 4mm}
   <div class="sh-bot"><div class="line"></div></div>
 </div>
 
-<div class="sheet">
-  <div class="sh-top"><div class="tag">%(series_ar)s <span class="sep">·</span> %(series_en)s</div><div class="line"></div></div>
-  <div class="sh-body index"><h2>Index · الفهرس</h2><ul>%(index)s</ul></div>
-  <div class="sh-bot"><div class="line"></div><div class="pnum"></div></div>
-</div>
+%(idx_sheets)s
 
 <div id="flow" data-tag="%(series_ar)s <span class=&quot;sep&quot;>·</span> %(series_en)s">%(core)s%(addon_html)s</div>
 
@@ -461,7 +468,7 @@ h2{font-size:20pt;color:%(navy)s;margin:0 0 4mm}
         lvl_ar=esc(lvl_ar), lvl_en=esc(lvl_en), lvl_en_short=esc(lvl_en.split(":")[-1].strip() if ":" in lvl_en else lvl_en),
         lvl_code=esc(lvl_code), lesson_no=str(lesson_no), covers=esc(covers), words=str(lesson_words), total=str(total_words),
         share_en=esc(SHARE_EN), dua_ar=esc(DUA_AR), dua_en=esc(DUA_EN),
-        index="".join(index_items), core="".join(core),
+        index="".join(index_items), idx_sheets=idx_sheets, core="".join(core),
         addon_html=('<div class="addon-break"><div class="addon-head">زيادة لمن أراد<span class="en">More, for those who wish</span></div>%s</div>' % "".join(addon)) if addon else "",
         photo=photo_html)
     return doc
@@ -572,6 +579,8 @@ PAGINATE_JS = r"""
 
   if (flow.parentNode) flow.parentNode.removeChild(flow);
   holder.style.pageBreakAfter = 'always';
+  holder.style.breakAfter = 'page';
+
   holder.style.breakAfter = 'page';
 
   var all = sheets();

@@ -50,6 +50,9 @@ h3.addon-h3{font-size:17px;margin:16px 0 8px;color:#092b24}
 .read-block{background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;padding:14px 16px;margin-bottom:12px}
 .read-title{font-size:17px;font-weight:bold;color:#092b24;margin-bottom:8px}
 .takeaway{margin-top:8px;padding:10px 12px;background:#eaf5ef;border-radius:10px}
+.src-line{margin-top:10px;padding-top:8px;border-top:1px dashed #e0d9c2;font-size:12px;line-height:1.4;min-height:22px;display:flex;align-items:center}
+.src-line a{color:#6b7a72;text-decoration:none;border-bottom:1px dotted #b9c2ba;padding:2px 0;min-height:22px;display:inline-block}
+.src-line a:active{color:#092b24}
 .gloss-head{margin:12px 0 6px;font-size:13px;font-weight:bold;color:#0b6b52}
 .gloss{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 @media(min-width:700px){.gloss{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -224,12 +227,24 @@ function render(lesson,levelData){
     });
     return gr;
   }
+  function sourceLine(item){
+    var src=item&&item.source;
+    if(typeof src==="string")src={url:src};
+    if(!src||!src.url)return null;
+    var d=el("div","src-line");
+    var a=document.createElement("a");
+    a.href=src.url; a.target="_blank"; a.rel="noopener";
+    a.textContent=(src.ar||"\u0627\u0644\u0645\u0635\u062f\u0631")+" \u00b7 "+(src.en||"Source");
+    d.appendChild(a);
+    return d;
+  }
   function readingBlock(item, linesKey){
     var box=el("div","read-block");
     if(item.title)box.appendChild(el("div","read-title",pick(item.title)));
     var lines=item[linesKey]||item.text||item.lines||[];
     lines.forEach(function(l){ box.appendChild(biLine(l,"ar","en")); });
     if(item.takeaway){ var tk=el("div","takeaway"); tk.appendChild(biLine(item.takeaway,"ar","en")); box.appendChild(tk); }
+    var srcline=sourceLine(item); if(srcline)box.appendChild(srcline);
     if(item.glossary&&item.glossary.length){
       box.appendChild(el("div","gloss-head",t("Glossary","المفردات")));
       var gl=el("div","gloss");
@@ -338,6 +353,7 @@ function render(lesson,levelData){
     var cap=(q.surah||"")+(q.ref?" \u00b7 "+q.ref:"");
     if(cap)box2.appendChild(el("div","cap",cap));
     if(q.en)box2.appendChild(el("div","bi-en",q.en));
+    var qsrc=sourceLine(q); if(qsrc)box2.appendChild(qsrc);
     body.appendChild(box2);
   }
 
