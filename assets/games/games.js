@@ -1712,7 +1712,11 @@
             c.on("open", function () {
               mySide = "X";
               names = [myName || "Player 1", "Player 2"]; /* replaced by the guest's name on hello */
-              send({ t: "hello", name: myName });
+              /* the first message can be lost while the other side is still wiring up,
+                 so the name is sent a few times and each side keeps the last one */
+              [0, 400, 1200, 2500].forEach(function (ms) {
+                setTimeout(function () { send({ t: "hello", name: myName }); }, ms);
+              });
               startOnline();
             });
             c.on("data", applyRemote);
