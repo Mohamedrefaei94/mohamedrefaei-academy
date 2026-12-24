@@ -840,23 +840,82 @@
   /* ================= FUN ================= */
   game({
     id: "hajji-game", group: "fun", title: "Hajji Game", icon: I.xo,
-    sub: "X and O on a 3 by 3 board. Two players, or against the computer.",
+    sub: "X and O for two players on one screen, or against the computer.",
     start: function (stage, api) {
-      var board = ["", "", "", "", "", "", "", "", ""];
       var lines = [[0, 1, 2], [3, 4, 5], [6, 7, 8], [0, 3, 6], [1, 4, 7], [2, 5, 8], [0, 4, 8], [2, 4, 6]];
-      var turn = "X", over = false, vsCpu = true;
+      var names = loadNames();
+      var board, turn, over, mode, starter = "X";
+      var grid, turnEl, fb;
 
-      var top = h("div", "ag-actions");
-      top.style.marginTop = "0";
-      var modeBtn = h("button", "ag-btn ghost", "Switch to two players");
-      var newBtn = h("button", "ag-btn", "New game");
-      top.appendChild(modeBtn); top.appendChild(newBtn);
-      stage.appendChild(top);
+      function loadNames() {
+        try {
+          var v = JSON.parse(localStorage.getItem("ag-hajji-names") || "null");
+          if (v && v[0] && v[1]) return v;
+        } catch (e) {}
+        return ["Player 1", "Player 2"];
+      }
+      function saveNames(n) { try { localStorage.setItem("ag-hajji-names", JSON.stringify(n)); } catch (e) {} }
 
-      var turnEl = h("div", "ag-turn", "");
-      var grid = h("div", "ag-xo");
-      var fb = fbBox();
-      stage.appendChild(turnEl); stage.appendChild(grid); stage.appendChild(fb);
+      /* ---- start screen: who is playing ---- */
+      function setup() {
+        clear(stage);
+        api.meta("");
+        stage.appendChild(h("div", "ag-prompt ag-center", "Who is playing?"));
+        stage.appendChild(h("div", "ag-hint ag-center", "Two players share this screen and take turns. One tap is enough."));
+
+        var box = h("div", "ag-ayah-wrap");
+        box.appendChild(h("div", "ag-en", "Player X"));
+        var inX = h("input", "");
+        inX.type = "text"; inX.value = names[0]; inX.maxLength = 18;
+        inX.setAttribute("aria-label", "Name of player X");
+        inX.style.cssText = "width:100%;padding:12px 14px;border:2px solid #e6dfc9;border-radius:10px;font-size:18px;margin:6px 0 14px;background:#fff;color:#092b24;font-family:Arial";
+        box.appendChild(inX);
+        box.appendChild(h("div", "ag-en", "Player O"));
+        var inO = h("input", "");
+        inO.type = "text"; inO.value = names[1]; inO.maxLength = 18;
+        inO.setAttribute("aria-label", "Name of player O");
+        inO.style.cssText = inX.style.cssText;
+        box.appendChild(inO);
+        stage.appendChild(box);
+
+        var acts = h("div", "ag-actions");
+        var go = h("button", "ag-btn", "Start the game");
+        go.onclick = function () {
+          var a = (inX.value || "").trim() || "Player 1";
+          var b = (inO.value || "").trim() || "Player 2";
+          names = [a, b]; saveNames(names);
+          mode = "two"; newRound();
+        };
+        var cpu = h("button", "ag-btn ghost", "Play against the computer");
+        cpu.onclick = function () { mode = "cpu"; names = [(inX.value || "").trim() || "You", "Computer"]; newRound(); };
+        acts.appendChild(go); acts.appendChild(cpu);
+        stage.appendChild(acts);
+        try { inX.focus(); } catch (e) {}
+      }
+
+      function who(side) { return side === "X" ? names[0] : names[1]; }
+
+      function newRound() {
+        board = ["", "", "", "", "", "", "", "", ""];
+        turn = starter; over = false;
+        clear(stage);
+        var bar = h("div", "ag-bar");
+        bar.style.marginBottom = "6px";
+        var again = h("button", "ag-back", "Change players");
+        again.onclick = setup;
+        var fresh = h("button", "ag-back", "New round");
+        fresh.onclick = newRound;
+        bar.appendChild(again); bar.appendChild(fresh);
+        stage.appendChild(bar);
+
+        turnEl = h("div", "ag-turn", "");
+        grid = h("div", "ag-xo");
+        grid.style.maxWidth = "440px";
+        fb = fbBox();
+        stage.appendChild(turnEl); stage.appendChild(grid); stage.appendChild(fb);
+        paint();
+        if (mode === "cpu" && turn === "O") setTimeout(cpu, 350);
+      }
 
       function winner(b) {
         for (var i = 0; i < lines.length; i++) {
@@ -884,28 +943,43 @@
         board.forEach(function (v, i) {
           var b = h("button", v === "X" ? "x" : (v === "O" ? "o" : ""), v === "X" ? "X" : (v === "O" ? "O" : ""));
           b.type = "button";
+          b.style.touchAction = "manipulation";
           b.setAttribute("aria-label", "Square " + (i + 1) + (v ? ": " + v : ": empty"));
           b.onclick = function () { tap(i); };
           grid.appendChild(b);
         });
         var w = winner(board);
         if (w) w.line.forEach(function (i) { grid.children[i].classList.add("win"); });
-        turnEl.textContent = over ? "" : (turn === "X" ? "X to play" : (vsCpu ? "The computer is thinking..." : "O to play"));
+        if (over) turnEl.textContent = "";
+        else turnEl.innerHTML = esc(who(turn)) + " to play <span style=\"font-weight:800\">(" + turn + ")</span>";
       }
       function finish() {
         var w = winner(board);
         if (w) {
-          over = true;
-          var msg = w.who === "X" ? "X wins!" : "O wins!";
-          if (vsCpu) msg = w.who === "X" ? "You win!" : "The computer wins this time.";
-          paint();
-          setFb(fb, w.who === "X" || !vsCpu, msg + " Press New game to play again.");
-          if (w.who === "X" || !vsCpu) cue("ok"); else cue("no");
+          over = true; paint();
+          var winnerName = who(w.who);
+          var msg = mode === "cpu"
+            ? (w.who === "X" ? "You win!" : "The computer wins this time.")
+            : winnerName + " wins!";
+          setFb(fb, w.who === "X" || mode === "two", msg);
+          var acts = h("div", "ag-actions");
+          var again = h("button", "ag-btn", "Play again");
+          again.onclick = function () { starter = starter === "X" ? "O" : "X"; newRound(); };
+          var change = h("button", "ag-btn ghost", "Change players");
+          change.onclick = setup;
+          acts.appendChild(again); acts.appendChild(change);
+          stage.appendChild(acts);
+          if (w.who === "X" || mode === "two") cue("ok"); else cue("no");
           return true;
         }
         if (board.indexOf("") < 0) {
           over = true; paint();
-          setFb(fb, false, "A draw: no squares left.");
+          setFb(fb, false, "A draw. No squares left.");
+          var acts2 = h("div", "ag-actions");
+          var again2 = h("button", "ag-btn", "Play again");
+          again2.onclick = newRound;
+          acts2.appendChild(again2);
+          stage.appendChild(acts2);
           return true;
         }
         return false;
@@ -913,34 +987,20 @@
       function cpu() {
         var r = minimax(board.slice(), "O");
         if (r.move >= 0) board[r.move] = "O";
-        turn = "X";
-        paint();
-        finish();
+        turn = "X"; paint(); finish();
       }
       function tap(i) {
         if (over || board[i]) return;
-        if (vsCpu && turn === "O") return;
+        if (mode === "cpu" && turn === "O") return;
         board[i] = turn;
         cue("ok");
         turn = turn === "X" ? "O" : "X";
         paint();
         if (finish()) return;
-        if (vsCpu && turn === "O") setTimeout(cpu, 320);
+        if (mode === "cpu" && turn === "O") setTimeout(cpu, 320);
       }
-      function reset() {
-        board = ["", "", "", "", "", "", "", "", ""];
-        turn = "X"; over = false; fb.className = "ag-fb";
-        paint();
-      }
-      modeBtn.onclick = function () {
-        vsCpu = !vsCpu;
-        modeBtn.textContent = vsCpu ? "Switch to two players" : "Play against the computer";
-        setFb(fb, true, vsCpu ? "Play against the computer. You are X." : "Two players on this device. X starts.");
-        reset();
-      };
-      newBtn.onclick = reset;
-      paint();
-      setFb(fb, true, "Play against the computer. You are X.");
+
+      setup();
     }
   });
 
