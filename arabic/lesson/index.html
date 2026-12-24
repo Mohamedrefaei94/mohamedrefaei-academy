@@ -268,11 +268,12 @@ function render(lesson,levelData){
   /* 1 words */
   if(lesson.vocab&&lesson.vocab.length){
     var wh=head("Words","الكلمات");
-    var note=el("div","audio-note",t("Audio coming soon","التسجيل الصوتي قريبًا"));
-    wh.appendChild(note);
+    var allKeys=lesson.vocab.every(function(w){return !!w.audio;});
+    var note=allKeys?null:el("div","audio-note",t("Audio coming soon","التسجيل الصوتي قريبًا"));
+    if(note)wh.appendChild(note);
     body.appendChild(wordsGrid(lesson.vocab,true));
     Promise.all(lesson.vocab.map(function(w){return w.audio?hasAudio(w.audio):Promise.resolve(false);}))
-      .then(function(flags){ if(flags.some(Boolean)){ if(note.parentNode)note.parentNode.removeChild(note); } });
+      .then(function(flags){ if(note&&flags.some(Boolean)&&note.parentNode){ note.parentNode.removeChild(note); } });
   }
   /* 2 letters */
   var al=lesson.alphabet;
