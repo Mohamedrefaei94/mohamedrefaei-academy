@@ -411,6 +411,27 @@
     select(0);
   }
 
+  /* an ayah is framed the way a mushaf frames it: ornaments on both sides, then its surah and number */
+  function ayahFrame(text, src) {
+    var box = h("div", "ag-ayah ag-ayah-mushaf");
+    box.appendChild(h("span", "ag-orn", "\uFD3F"));
+    box.appendChild(h("span", "ag-ayah-text", text));
+    box.appendChild(h("span", "ag-orn", "\uFD3E"));
+    var cap = h("div", "ag-ayah-cap");
+    var m = /(\d+)\s*:\s*(\d+)/.exec(String(src || ""));
+    if (m) {
+      var names = window.AG_SURAH || [];
+      var nm = names[parseInt(m[1], 10) - 1] || "";
+      cap.textContent = (nm ? nm + " \u00b7 " : "") + m[1] + ":" + m[2];
+    } else if (src) {
+      cap.textContent = src;
+    }
+    var wrap = h("div", "ag-ayah-wrap");
+    wrap.appendChild(box);
+    if (cap.textContent) wrap.appendChild(cap);
+    return wrap;
+  }
+
   /* ================= LETTER GAMES: the 28 letters, short and long vowels ================= */
   /* Every letter game walks the whole alphabet once: 28 rounds, one letter each.
      A round asks the letter with a short vowel (fatha, kasra, damma) or a long one
@@ -1970,13 +1991,7 @@
         var card = h("div");
         /* an ayah question shows the ayah first, then its English line */
         if (q.ar || q.en) {
-          var ayw = h("div", "ag-ayah-wrap");
-          if (q.ar) {
-            var ay = h("div", "ag-ayah big", esc(q.ar));
-            ay.setAttribute("dir", "rtl");
-            ay.setAttribute("lang", "ar");
-            ayw.appendChild(ay);
-          }
+          var ayw = q.ar ? ayahFrame(q.ar, q.src || q.q) : h("div", "ag-ayah-wrap");
           if (q.en) ayw.appendChild(h("div", "ag-ayah-en", esc(q.en)));
           card.appendChild(ayw);
         }

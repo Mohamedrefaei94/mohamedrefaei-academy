@@ -1,9 +1,11 @@
+@font-face{font-family:"Amiri Quran";src:url("/assets/fonts/amiri-quran-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 /* ELREFAEI ACADEMY — games and Islamic questions (shared by /games, /questions and the board) */
 .ag{
   --green:#092b24;--green2:#103d32;--gold:#d6ad58;--gold2:#c99f45;--cream:#faf8f1;
   --ink:#26342e;--muted:#5b6b63;--line:#e6dfc9;--white:#fff;
   --ok:#1e8f5f;--okbg:#e7f6ee;--no:#b4453b;--nobg:#fdeceb;
   --ar:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro","Noto Naskh Arabic","Times New Roman",serif;
+  --quran:"Amiri Quran","Scheherazade New","Amiri","Traditional Arabic",serif;
   direction:ltr;text-align:left;color:var(--ink);
   font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.6;
 }
@@ -220,3 +222,9 @@
 .ag-spin{width:18px;height:18px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--gold);animation:agspin .8s linear infinite;display:inline-block}
 @keyframes agspin{to{transform:rotate(360deg)}}
 .ag-card.off{opacity:.55;cursor:not-allowed}
+
+/* an ayah is set in the mushaf face, with the ornaments of a printed copy */
+.ag-ayah-mushaf{font-family:var(--quran);font-size:clamp(26px,5.6vw,38px);line-height:2.1;color:var(--green);direction:rtl;text-align:center;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:6px;padding:6px 4px}
+.ag-ayah-mushaf .ag-orn{color:var(--gold,#d6ad58);font-size:.85em;line-height:1}
+.ag-ayah-mushaf .ag-ayah-text{flex:1 1 auto}
+.ag-ayah-cap{margin-top:6px;text-align:center;font-size:13px;color:var(--muted);letter-spacing:.02em}
