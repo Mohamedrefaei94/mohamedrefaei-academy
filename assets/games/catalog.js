@@ -71,23 +71,17 @@
   TEMPLATES.forEach(function (t) {
     var eng = engines[t.base];
     if (!eng) return;
-    var packs = t.packs || [null];
-    packs.forEach(function (pk) {
-      LEVELS.forEach(function (lv) {
-        var pack = { rounds: lv.rounds };
-        if (t.key) pack[t.key] = pk[t.key];
-        var id = t.base + (pk ? "-" + packs.indexOf(pk) : "") + "-" + lv.id;
-        list.push({
-          id: id,
-          group: t.group,
-          kind: t.title,
-          title: t.title + (pk ? " · " + pk.name : ""),
-          sub: t.sub + (pk ? "" : " " + lv.label + " level."),
-          level: lv.id,
-          icon: icons[t.group] || eng.icon,
-          start: eng.start,
-          pack: pack
-        });
+    LEVELS.forEach(function (lv) {
+      list.push({
+        id: t.base + "-" + lv.id,
+        group: t.group,
+        kind: t.title,
+        title: t.title,
+        sub: t.sub,
+        level: lv.id,
+        icon: icons[t.group] || eng.icon,
+        start: eng.start,
+        pack: { rounds: lv.rounds }
       });
     });
   });

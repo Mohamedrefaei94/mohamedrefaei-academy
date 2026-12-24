@@ -9,7 +9,7 @@
      If a clip is missing the game plays a soft two-note tone instead. */
   var SOUND = { ok: "/assets/audio/games-well-done.mp3", no: "/assets/audio/games-try-again.mp3" };
   /* a catalogue game = one engine + one content pack + a difficulty */
-  var PACK = null;
+  var PACK = null, GID = "";
   function bank(kind, full) { return (PACK && PACK[kind]) ? PACK[kind] : full; }
   function roundsFor(n) { return (PACK && PACK.rounds) ? PACK.rounds : n; }
 
@@ -27,6 +27,7 @@
     return a;
   }
   function pick(a, n) { return shuffle(a).slice(0, n); }
+  function sig(x) { return (typeof x === "string") ? x : String((x && (x.ar || x.en || x.n || x.t || x.id)) || ""); }
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
   function marks(s) { return String(s).replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640\u0653-\u0655]/g, ""); }
 
@@ -91,11 +92,18 @@
     var last = "";
     try { last = localStorage.getItem(key) || ""; } catch (e) {}
     var out = shuffle(list);
-    for (var tries = 0; tries < 6 && out.map(function (x) { return x.ar || x.en || x.n; }).join("|") === last; tries++) {
+    for (var tries = 0; tries < 6 && out.map(sig).join("|") === last; tries++) {
       out = shuffle(list);
     }
-    try { localStorage.setItem(key, out.map(function (x) { return x.ar || x.en || x.n; }).join("|")); } catch (e) {}
+    try { localStorage.setItem(key, out.map(sig).join("|")); } catch (e) {}
     return out;
+  }
+  /* every game remembers the order it showed last time, so a new round never
+     repeats the order of the round before, and the options never land the same way twice */
+  function ordered(list, tag) { return varyOrder(list, "ag-ord-" + (tag || GID || "x")); }
+  function orderedPick(list, n, tag) {
+    var o = ordered(list, tag);
+    return o.slice(0, Math.min(n, o.length));
   }
   function rotatedLetters(n) {
     var base = D.letters, cur = 0;
@@ -202,7 +210,7 @@
     opts = opts || {};
     var g = byId(id);
     if (!g) return;
-    PACK = g.pack || null;
+    PACK = g.pack || null; GID = id;
     clear(root);
     var wrap = h("div", "ag" + (opts.inSheet ? " in-sheet" : ""));
     root.appendChild(wrap);
@@ -302,7 +310,7 @@
       clear(grid);
       var list = lists[grpId].filter(match);
       list.forEach(function (g) {
-        grid.appendChild(card(g.title, g.sub, g.icon, function () { play(g.id, root, opts); }));
+        grid.appendChild(card(g.title, g.sub, g.icon, function () { play(g.id, root, opts); }, curLevel === "all" && g.level ? g.level.charAt(0).toUpperCase() + g.level.slice(1) : ""));
       });
       if (!list.length) grid.appendChild(h("div", "ag-empty", "No game matches. Try another word or level."));
       count.textContent = list.length + (list.length === 1 ? " game" : " games");
@@ -370,8 +378,8 @@
         body.appendChild(arBlock(t.ar, "", "big"));
         body.appendChild(h("div", "ag-hint ag-center", "Which sound does this letter make?"));
         var opts = h("div", "ag-opts");
-        var distract = shuffle(bank("letters", D.letters).filter(function (x) { return x.ar !== t.ar; })).slice(0, 3);
-        var list = shuffle([t].concat(distract));
+        var distract = ordered(bank("letters", D.letters).filter(function (x) { return x.ar !== t.ar; }), "distr").slice(0, 3);
+        var list = ordered([t].concat(distract), "opts");
         list.forEach(function (o) {
           opts.appendChild(optionBtn(o.sound, o.name, function (btn) {
             if (o.ar === t.ar && o === t) {
@@ -426,8 +434,8 @@
         body.appendChild(row);
         var answer = run[gap];
         var opts = h("div", "ag-opts");
-        var others = shuffle(L.filter(function (x) { return x.ar !== answer.ar; })).slice(0, 3);
-        shuffle([answer].concat(others)).forEach(function (o) {
+        var others = ordered(L.filter(function (x) { return x.ar !== answer.ar; }), "distr").slice(0, 3);
+        ordered([answer].concat(others), "opts").forEach(function (o) {
           opts.appendChild(optionBtn(o.ar, o.name, function (btn) {
             if (o.ar === answer.ar) {
               btn.classList.add("correct"); right++; praise(letterAudio(answer));
@@ -465,7 +473,7 @@
         }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
         var pool = bank("words", D.words).filter(function (w) { return marks(w.ar).length >= 3 && marks(w.ar).length <= 4; });
-        var w = pick(pool, 1)[0];
+        var w = orderedPick(pool, 1, "word")[0];
         var letters = marks(w.ar).split("");
         var built = [];
         body.appendChild(h("div", "ag-prompt ag-center", "Build the word that means: " + w.en));
@@ -473,7 +481,7 @@
         body.appendChild(shown);
         var tiles = h("div", "ag-tiles");
         var btns = [];
-        shuffle(letters.map(function (ch, k) { return { ch: ch, k: k }; })).forEach(function (o) {
+        ordered(letters.map(function (ch, k) { return { ch: ch, k: k }; }), "tiles").forEach(function (o) {
           var b = h("button", "ag-tile", esc(o.ch));
           b.type = "button";
           b.onclick = function () {
@@ -516,12 +524,12 @@
           return;
         }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
-        var w = pick(bank("words", D.words), 1)[0];
+        var w = orderedPick(bank("words", D.words), 1, "word")[0];
         body.appendChild(h("div", "ag-prompt ag-center", "What does this word mean?"));
         body.appendChild(arBlock(w.ar, "", "big"));
         var opts = h("div", "ag-opts");
-        var others = shuffle(bank("words", D.words).filter(function (x) { return x.en !== w.en; })).slice(0, 3);
-        shuffle([w].concat(others)).forEach(function (o) {
+        var others = ordered(bank("words", D.words).filter(function (x) { return x.en !== w.en; }), "distr").slice(0, 3);
+        ordered([w].concat(others), "opts").forEach(function (o) {
           opts.appendChild(optionBtn(o.en, null, function (btn) {
             if (o.en === w.en) {
               btn.classList.add("correct"); right++; praise(wordAudio(w)); i++;
@@ -543,10 +551,10 @@
     id: "quran-memory", group: "words", title: "Quran Word Pairs", icon: I.grid,
     sub: "Open the cards two at a time and pair each Quran word with its meaning.",
     start: function (stage, api) {
-      var chosen = pick(bank("words", D.words), roundsFor(6));
+      var chosen = orderedPick(bank("words", D.words), roundsFor(6), "cards");
       var cards = [];
       chosen.forEach(function (w, k) { cards.push({ pair: k, kind: "ar", w: w }); cards.push({ pair: k, kind: "en", w: w }); });
-      cards = shuffle(cards);
+      cards = ordered(cards, "grid");
       var open = [], done = 0, moves = 0, lock = false;
       api.meta("0 moves");
       stage.appendChild(h("div", "ag-prompt ag-center", "Pair every word with its meaning"));
@@ -602,7 +610,7 @@
           return;
         }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
-        var w = pick(bank("words", D.words), 1)[0];
+        var w = orderedPick(bank("words", D.words), 1, "word")[0];
         var letters = marks(w.ar).split("");
         var pos = Math.floor(Math.random() * letters.length);
         var answer = letters[pos];
@@ -622,8 +630,8 @@
         body.appendChild(row);
         var opts = h("div", "ag-opts");
         var info = bank("letters", D.letters).filter(function (x) { return x.ar === answer; })[0] || { ar: answer, name: answer };
-        var others = shuffle(bank("letters", D.letters).filter(function (x) { return x.ar !== answer; })).slice(0, 3);
-        shuffle([info].concat(others)).forEach(function (o) {
+        var others = ordered(bank("letters", D.letters).filter(function (x) { return x.ar !== answer; }), "distr").slice(0, 3);
+        ordered([info].concat(others), "opts").forEach(function (o) {
           opts.appendChild(optionBtn(o.ar, o.name, function (btn) {
             if (o.ar === answer) {
               btn.classList.add("correct"); right++; praise(wordAudio(w)); i++;
@@ -648,9 +656,9 @@
     start: function (stage, api) {
       var usable = bank("surahs", D.surahs).filter(function (x) { return x.ayahs.length >= 3 && x.ayahs.length <= 6; });
       if (!usable.length) usable = D.surahs.filter(function (x) { return x.ayahs.length >= 3 && x.ayahs.length <= 6; });
-      var s = pick(usable, 1)[0];
+      var s = orderedPick(usable, 1, "surah")[0];
       var order = s.ayahs.slice();
-      var pool = shuffle(order), placed = 0, misses = 0;
+      var pool = ordered(order, "ayahs"), placed = 0, misses = 0;
       api.meta(s.name + ": " + order.length + " ayahs");
       stage.appendChild(h("div", "ag-prompt ag-center", "Tap the ayahs in the right order: " + s.name + " (" + s.arName + ")"));
       var list = h("div", "ag-lines");
@@ -710,7 +718,7 @@
     id: "complete-ayah", group: "quran", title: "Complete the Ayah", icon: I.quran,
     sub: "One word is missing from the ayah. Choose it.",
     start: function (stage, api) {
-      var pool = shuffle(bank("complete", COMPLETE)), i = 0, right = 0;
+      var pool = ordered(bank("complete", COMPLETE)), i = 0, right = 0;
       var bar = progressBar(pool.length);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -731,7 +739,7 @@
         wrap.appendChild(h("div", "ag-src", it.src));
         body.appendChild(wrap);
         var opts = h("div", "ag-opts");
-        shuffle(it.opts).forEach(function (o) {
+        ordered(it.opts, "opts").forEach(function (o) {
           opts.appendChild(optionBtn(o.w, o.g, function (btn) {
             if (o.w === it.answer) {
               btn.classList.add("correct"); right++; praise(null); i++;
@@ -753,7 +761,7 @@
     id: "name-surah", group: "quran", title: "Name the Surah", icon: I.quran,
     sub: "Read the ayah and choose the surah it comes from.",
     start: function (stage, api) {
-      var pool = shuffle(bank("famous", D.famous)), i = 0, right = 0;
+      var pool = ordered(bank("famous", D.famous)), i = 0, right = 0;
       var bar = progressBar(pool.length);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -777,8 +785,8 @@
         wrap.appendChild(h("div", "ag-en ag-center", esc(it.en)));
         body.appendChild(wrap);
         var opts = h("div", "ag-opts");
-        var others = shuffle(names.filter(function (n) { return n !== it.surah; })).slice(0, 3);
-        shuffle([it.surah].concat(others)).forEach(function (n) {
+        var others = ordered(names.filter(function (n) { return n !== it.surah; }), "distr").slice(0, 3);
+        ordered([it.surah].concat(others), "opts").forEach(function (n) {
           opts.appendChild(optionBtn(n, null, function (btn) {
             if (n === it.surah) {
               btn.classList.add("correct"); right++; praise(null); i++;
@@ -807,7 +815,7 @@
       ];
       var start = Math.floor(Math.random() * 3);
       var order = SU.slice(start, start + 4);
-      var pool = shuffle(order), placed = 0;
+      var pool = ordered(order, "surah"), placed = 0;
       api.meta("4 surahs");
       stage.appendChild(h("div", "ag-prompt ag-center", "Tap the surahs in the order of the mushaf, from first to last"));
       var list = h("div", "ag-lines");
@@ -902,8 +910,8 @@
         body.appendChild(acts);
         playFile(src);
         var opts = h("div", "ag-opts");
-        var others = shuffle(bank("letters", D.letters).filter(function (x) { return x.ar !== t.ar; })).slice(0, 3);
-        shuffle([t].concat(others)).forEach(function (o) {
+        var others = ordered(bank("letters", D.letters).filter(function (x) { return x.ar !== t.ar; }), "distr").slice(0, 3);
+        ordered([t].concat(others), "opts").forEach(function (o) {
           opts.appendChild(optionBtn(o.ar, o.name, function (btn) {
             if (o.ar === t.ar) {
               btn.classList.add("correct"); right++; praise(letterAudio(t)); i++;
@@ -996,7 +1004,7 @@
       id: def.id, group: "words", title: def.title, icon: I.word, sub: def.sub,
       start: function (stage, api) {
         var source = def.bank ? bank(def.bank, stageBank(def.bank)) : stageBank(def.bankName);
-        var pool = pick(source, Math.min(roundsFor(6), source.length)), i = 0, right = 0;
+        var pool = orderedPick(source, Math.min(roundsFor(6), source.length), "round"), i = 0, right = 0;
         var bar = progressBar(pool.length);
         stage.appendChild(bar.el);
         var body = h("div");
@@ -1024,7 +1032,7 @@
             body.appendChild(acts);
           }
           var opts = h("div", "ag-opts");
-          shuffle(def.options(w)).forEach(function (o) {
+          ordered(def.options(w), "opts").forEach(function (o) {
             opts.appendChild(optionBtn(o.t, o.sub, function (btn) {
               if (o.ok) {
                 btn.classList.add("correct"); right++; praise(wordAudio(w)); i++;
@@ -1089,8 +1097,8 @@
     options: function (w) {
       var mine = carrier(w.ar, "\u0652");
       var letters = marks(w.ar).split("");
-      var others = shuffle(letters.filter(function (c) { return c !== mine; })).slice(0, 2);
-      return shuffle([mine].concat(others)).map(function (c) {
+      var others = ordered(letters.filter(function (c) { return c !== mine; }), "distr").slice(0, 2);
+      return ordered([mine].concat(others), "opts").map(function (c) {
         return { t: c, sub: "", ok: c === mine };
       });
     }
@@ -1105,8 +1113,8 @@
     options: function (w) {
       var mine = carrier(w.ar, "\u0651");
       var letters = marks(w.ar).split("");
-      var others = shuffle(letters.filter(function (c) { return c !== mine; })).slice(0, 2);
-      return shuffle([mine].concat(others)).map(function (c) {
+      var others = ordered(letters.filter(function (c) { return c !== mine; }), "distr").slice(0, 2);
+      return ordered([mine].concat(others), "opts").map(function (c) {
         return { t: c, sub: "", ok: c === mine };
       });
     }
@@ -1137,8 +1145,8 @@
     show: function (w) { return marks(w.ar).split("").join(" \u200D "); },
     done: "You can join letters into a word.",
     options: function (w) {
-      var others = shuffle((D.words || []).filter(function (x) { return x.ar !== w.ar; })).slice(0, 3);
-      return shuffle([w].concat(others)).map(function (o) {
+      var others = ordered((D.words || []).filter(function (x) { return x.ar !== w.ar; }), "distr").slice(0, 3);
+      return ordered([w].concat(others), "opts").map(function (o) {
         return { t: o.ar, sub: o.en, ok: o.ar === w.ar };
       });
     }
@@ -1150,7 +1158,7 @@
     sub: "Listen to the word, then put its letters in order.",
     start: function (stage, api) {
       var source = bank("words", (D.stages || []).filter(function (w) { return w.stage !== "tanween"; }));
-      var pool = pick(source, Math.min(roundsFor(6), source.length)), i = 0, right = 0;
+      var pool = orderedPick(source, Math.min(roundsFor(6), source.length), "round"), i = 0, right = 0;
       var bar = progressBar(pool.length);
       stage.appendChild(bar.el);
       var body = h("div");
@@ -1177,7 +1185,7 @@
         var shown = h("div", "ag-built", "");
         body.appendChild(shown);
         var tiles = h("div", "ag-tiles");
-        shuffle(letters.map(function (c) { return c; })).forEach(function (c) {
+        ordered(letters.map(function (c) { return c; }), "tiles").forEach(function (c) {
           var b = h("button", "ag-tile", esc(c));
           b.type = "button";
           b.onclick = function () {
@@ -1512,7 +1520,7 @@
     if (opts.level && QB[opts.level]) round(opts.level);
 
     function round(levelId) {
-      var pool = shuffle(QB[levelId] || []).slice(0, PER_ROUND);
+      var pool = orderedPick(QB[levelId] || [], PER_ROUND, "q-" + levelId);
       var i = 0, right = 0;
       var bar = progressBar(pool.length);
       clear(body);
@@ -1556,7 +1564,7 @@
         stage.appendChild(card);
         var opts2 = h("div", "ag-opts");
         var fb = fbBox();
-        var idx = shuffle(q.opts.map(function (o, k) { return { t: o, k: k }; }));
+        var idx = ordered(q.opts.map(function (o, k) { return { t: o, k: k }; }), "qopts");
         idx.forEach(function (o) {
           opts2.appendChild(optionBtn(o.t, null, function (btn) {
             if (stage.dataset.answered) return;
