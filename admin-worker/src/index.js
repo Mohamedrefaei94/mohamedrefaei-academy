@@ -517,9 +517,9 @@ function libraryIndexPage() {
 <input id="libq" type="search" autocomplete="off" placeholder="Search the library…" data-ph-en="Search the library…" data-ph-ar="ابحث في المكتبة…" aria-label="Search the library" style="flex:1;min-width:240px;padding:14px 16px;font-size:18px;border:1px solid #cfc7b0;border-radius:10px;background:#fff">
 <span id="libcount" class="meta"></span>
 </div>
-<h2 style="margin:26px 0 12px;font-size:20px">${T("The Sheikh's series", "سلاسل الشيخ")}</h2>
+<h2 style="margin:26px 0 12px;font-size:20px">${T("Series", "السلاسل")}</h2>
 <div class="card-grid" id="shelf" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))"></div>
-<h2 style="margin:26px 0 12px;font-size:20px">${T("All categories", "كل الأقسام")}</h2>
+<h2 style="margin:26px 0 12px;font-size:20px">${T("Categories", "الأقسام")}</h2>
 <div class="card-grid" id="libgrid" style="grid-template-columns:repeat(auto-fill,minmax(230px,1fr))"><p class="meta">${T("Loading…", "جارٍ التحميل…")}</p></div>
 </div>
 <script>
@@ -590,7 +590,7 @@ function renderShelf(){
     var c=null;
     for(var i=0;i<CATS.length;i++){if(CATS[i].slug===x.cat){c=CATS[i];break;}}
     var n=c?(c.count||0):0;
-    var line=n?(n+' '+(n===1?window.__t('lesson','درس'):window.__t('lessons','دروس'))):window.__t('Lessons are being added','الدروس بتتضاف');
+    var line=n?(n+' '+(n===1?window.__t('lesson','درس'):window.__t('lessons','دروس'))):window.__t('Coming soon','قريبًا');
     var inner='<div class="symbol">'+libIcon(x.icon)+'</div><h3>'+(isAr?x.ar:x.en)+'</h3><p>'+(isAr?x.sa:x.se)+'</p><p class="meta" style="margin-top:6px">'+line+'</p>';
     if(!n)return '<div class="card lib-card" style="opacity:.78">'+inner+'</div>';
     return '<a class="card lib-card" href="/library/'+x.cat+'" style="text-decoration:none;color:inherit">'+inner+'</a>';

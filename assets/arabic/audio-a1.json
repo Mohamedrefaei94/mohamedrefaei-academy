@@ -1,0 +1,4240 @@
+{
+  "schema": "arabic-audio-list/2",
+  "generated": "2026-12-24",
+  "level": "A1",
+  "count": 529,
+  "files": [
+    {
+      "file": "a1-01-alphabet.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "alphabet",
+      "ar": "أَلِف، بَاء، تَاء، ثَاء، جِيم، حَاء، خَاء، دَال، ذَال، رَاء، زَاي، سِين، شِين، صَاد، ضَاد، طَاء، ظَاء، عَيْن، غَيْن، فَاء، قَاف، كَاف، لَام، مِيم، نُون، هَاء، وَاو، يَاء",
+      "en": "The twenty-eight letters in order, by their names."
+    },
+    {
+      "file": "a1-01-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "بَاب",
+      "en": "door"
+    },
+    {
+      "file": "a1-01-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "بَيْت",
+      "en": "house"
+    },
+    {
+      "file": "a1-01-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "كِتَاب",
+      "en": "book"
+    },
+    {
+      "file": "a1-01-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "قَلَم",
+      "en": "pen"
+    },
+    {
+      "file": "a1-01-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "مَاء",
+      "en": "water"
+    },
+    {
+      "file": "a1-01-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "وَلَد",
+      "en": "boy"
+    },
+    {
+      "file": "a1-01-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "بِنْت",
+      "en": "girl"
+    },
+    {
+      "file": "a1-01-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "يَد",
+      "en": "hand"
+    },
+    {
+      "file": "a1-01-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "شَمْس",
+      "en": "sun"
+    },
+    {
+      "file": "a1-01-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "قَمَر",
+      "en": "moon"
+    },
+    {
+      "file": "a1-01-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "كُرْسِيّ",
+      "en": "chair"
+    },
+    {
+      "file": "a1-01-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "طَاوِلَة",
+      "en": "table"
+    },
+    {
+      "file": "a1-01-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "نَافِذَة",
+      "en": "window"
+    },
+    {
+      "file": "a1-01-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "مِفْتَاح",
+      "en": "key"
+    },
+    {
+      "file": "a1-01-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "سَاعَة",
+      "en": "clock"
+    },
+    {
+      "file": "a1-01-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "مَدْرَسَة",
+      "en": "school"
+    },
+    {
+      "file": "a1-01-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "مُعَلِّم",
+      "en": "teacher"
+    },
+    {
+      "file": "a1-01-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "طَالِب",
+      "en": "student"
+    },
+    {
+      "file": "a1-01-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "حَقِيبَة",
+      "en": "bag"
+    },
+    {
+      "file": "a1-01-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "word",
+      "ar": "زَهْرَة",
+      "en": "flower"
+    },
+    {
+      "file": "a1-01-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "sentence",
+      "ar": "هَذَا بَابٌ.",
+      "en": "This is a door."
+    },
+    {
+      "file": "a1-01-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "sentence",
+      "ar": "هَذَا كِتَابٌ.",
+      "en": "This is a book."
+    },
+    {
+      "file": "a1-01-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "sentence",
+      "ar": "هَذِهِ يَدٌ.",
+      "en": "This is a hand."
+    },
+    {
+      "file": "a1-01-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-01",
+      "kind": "sentence",
+      "ar": "هَذِهِ نَافِذَةٌ.",
+      "en": "This is a window."
+    },
+    {
+      "file": "a1-02-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "كَتَبَ",
+      "en": "he wrote"
+    },
+    {
+      "file": "a1-02-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "كِتَاب",
+      "en": "a book"
+    },
+    {
+      "file": "a1-02-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "كُتُب",
+      "en": "books"
+    },
+    {
+      "file": "a1-02-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "ذَهَبَ",
+      "en": "he went"
+    },
+    {
+      "file": "a1-02-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "ذَهَب",
+      "en": "gold"
+    },
+    {
+      "file": "a1-02-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "عَلِمَ",
+      "en": "he knew"
+    },
+    {
+      "file": "a1-02-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "عِلْم",
+      "en": "knowledge"
+    },
+    {
+      "file": "a1-02-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "عَلَم",
+      "en": "a flag"
+    },
+    {
+      "file": "a1-02-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "جَلَسَ",
+      "en": "he sat"
+    },
+    {
+      "file": "a1-02-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "مَجْلِس",
+      "en": "a sitting room"
+    },
+    {
+      "file": "a1-02-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "شَرِبَ",
+      "en": "he drank"
+    },
+    {
+      "file": "a1-02-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "شَرَاب",
+      "en": "a drink"
+    },
+    {
+      "file": "a1-02-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "سَمِعَ",
+      "en": "he heard"
+    },
+    {
+      "file": "a1-02-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "سَمْع",
+      "en": "hearing"
+    },
+    {
+      "file": "a1-02-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "فَتَحَ",
+      "en": "he opened"
+    },
+    {
+      "file": "a1-02-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "فَتْح",
+      "en": "an opening"
+    },
+    {
+      "file": "a1-02-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "ضَحِكَ",
+      "en": "he laughed"
+    },
+    {
+      "file": "a1-02-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "رَجَعَ",
+      "en": "he returned"
+    },
+    {
+      "file": "a1-02-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "قُلُوب",
+      "en": "hearts"
+    },
+    {
+      "file": "a1-02-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "word",
+      "ar": "وُجُوه",
+      "en": "faces"
+    },
+    {
+      "file": "a1-02-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "sentence",
+      "ar": "كَتَبَ الوَلَدُ الدَّرْسَ.",
+      "en": "The boy wrote the lesson."
+    },
+    {
+      "file": "a1-02-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "sentence",
+      "ar": "جَلَسَ الطَّالِبُ.",
+      "en": "The student sat."
+    },
+    {
+      "file": "a1-02-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "sentence",
+      "ar": "شَرِبَ الوَلَدُ مَاءً.",
+      "en": "The boy drank water."
+    },
+    {
+      "file": "a1-02-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-02",
+      "kind": "sentence",
+      "ar": "فَتَحَ الطَّالِبُ الكِتَابَ.",
+      "en": "The student opened the book."
+    },
+    {
+      "file": "a1-03-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "يَكْتُبُ",
+      "en": "he writes"
+    },
+    {
+      "file": "a1-03-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "يَذْهَبُ",
+      "en": "he goes"
+    },
+    {
+      "file": "a1-03-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "يَجْلِسُ",
+      "en": "he sits"
+    },
+    {
+      "file": "a1-03-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "يَفْتَحُ",
+      "en": "he opens"
+    },
+    {
+      "file": "a1-03-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "مَسْجِد",
+      "en": "a mosque"
+    },
+    {
+      "file": "a1-03-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "مَكْتَب",
+      "en": "a desk"
+    },
+    {
+      "file": "a1-03-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "نَجْم",
+      "en": "a star"
+    },
+    {
+      "file": "a1-03-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "قَلْب",
+      "en": "a heart"
+    },
+    {
+      "file": "a1-03-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "صَبْر",
+      "en": "patience"
+    },
+    {
+      "file": "a1-03-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "حَقّ",
+      "en": "truth"
+    },
+    {
+      "file": "a1-03-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "جَنَّة",
+      "en": "a garden"
+    },
+    {
+      "file": "a1-03-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "أُمَّة",
+      "en": "a nation"
+    },
+    {
+      "file": "a1-03-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "قُوَّة",
+      "en": "strength"
+    },
+    {
+      "file": "a1-03-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "مُدَرِّس",
+      "en": "a teacher"
+    },
+    {
+      "file": "a1-03-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "رَجُل",
+      "en": "a man"
+    },
+    {
+      "file": "a1-03-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "طِفْل",
+      "en": "a child"
+    },
+    {
+      "file": "a1-03-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "زَيْت",
+      "en": "oil"
+    },
+    {
+      "file": "a1-03-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "لَحْم",
+      "en": "meat"
+    },
+    {
+      "file": "a1-03-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "بَيْض",
+      "en": "eggs"
+    },
+    {
+      "file": "a1-03-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "word",
+      "ar": "سُكَّر",
+      "en": "sugar"
+    },
+    {
+      "file": "a1-03-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "sentence",
+      "ar": "فِي المَسْجِدِ رَجُلٌ.",
+      "en": "In the mosque there is a man."
+    },
+    {
+      "file": "a1-03-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "sentence",
+      "ar": "المُدَرِّسُ فِي المَدْرَسَةِ.",
+      "en": "The teacher is in the school."
+    },
+    {
+      "file": "a1-03-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "sentence",
+      "ar": "الصَّبْرُ قُوَّةٌ.",
+      "en": "Patience is strength."
+    },
+    {
+      "file": "a1-03-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-03",
+      "kind": "sentence",
+      "ar": "الوَلَدُ يَكْتُبُ الدَّرْسَ.",
+      "en": "The boy writes the lesson."
+    },
+    {
+      "file": "a1-04-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "السَّلَامُ عَلَيْكُمْ",
+      "en": "peace be upon you"
+    },
+    {
+      "file": "a1-04-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "وَعَلَيْكُمُ السَّلَامُ",
+      "en": "and peace be upon you"
+    },
+    {
+      "file": "a1-04-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "صَبَاحُ الخَيْرِ",
+      "en": "good morning"
+    },
+    {
+      "file": "a1-04-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "صَبَاحُ النُّورِ",
+      "en": "good morning (the reply)"
+    },
+    {
+      "file": "a1-04-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "مَسَاءُ الخَيْرِ",
+      "en": "good evening"
+    },
+    {
+      "file": "a1-04-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "أَهْلًا وَسَهْلًا",
+      "en": "welcome"
+    },
+    {
+      "file": "a1-04-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "إِلَى اللِّقَاءِ",
+      "en": "goodbye"
+    },
+    {
+      "file": "a1-04-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "مَعَ السَّلَامَةِ",
+      "en": "goodbye, said to someone leaving"
+    },
+    {
+      "file": "a1-04-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "شُكْرًا",
+      "en": "thank you"
+    },
+    {
+      "file": "a1-04-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "عَفْوًا",
+      "en": "you are welcome"
+    },
+    {
+      "file": "a1-04-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "نَعَمْ",
+      "en": "yes"
+    },
+    {
+      "file": "a1-04-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "لَا",
+      "en": "no"
+    },
+    {
+      "file": "a1-04-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "اِسْم",
+      "en": "name"
+    },
+    {
+      "file": "a1-04-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "أُسْتَاذ",
+      "en": "teacher, professor"
+    },
+    {
+      "file": "a1-04-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "صَدِيق",
+      "en": "friend"
+    },
+    {
+      "file": "a1-04-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "أَخ",
+      "en": "brother"
+    },
+    {
+      "file": "a1-04-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "كَيْفَ",
+      "en": "how"
+    },
+    {
+      "file": "a1-04-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "حَال",
+      "en": "state, condition"
+    },
+    {
+      "file": "a1-04-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "بِخَيْرٍ",
+      "en": "well, in good health"
+    },
+    {
+      "file": "a1-04-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "word",
+      "ar": "تَشَرَّفْنَا",
+      "en": "we are honoured to meet you"
+    },
+    {
+      "file": "a1-04-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "sentence",
+      "ar": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ.",
+      "en": "Peace be upon you and the mercy of Allah."
+    },
+    {
+      "file": "a1-04-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "sentence",
+      "ar": "اِسْمِي مُحَمَّدٌ، وَأَنَا مِنْ مِصْرَ.",
+      "en": "My name is Mohamed, and I am from Egypt."
+    },
+    {
+      "file": "a1-04-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "sentence",
+      "ar": "كَيْفَ حَالُكَ يَا أُسْتَاذُ؟",
+      "en": "How are you, teacher?"
+    },
+    {
+      "file": "a1-04-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-04",
+      "kind": "sentence",
+      "ar": "أَنَا بِخَيْرٍ، الحَمْدُ لِلَّهِ.",
+      "en": "I am well, praise be to Allah."
+    },
+    {
+      "file": "a1-05-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "صِفْر",
+      "en": "zero"
+    },
+    {
+      "file": "a1-05-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "وَاحِد",
+      "en": "one"
+    },
+    {
+      "file": "a1-05-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "اِثْنَان",
+      "en": "two"
+    },
+    {
+      "file": "a1-05-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "ثَلَاثَة",
+      "en": "three"
+    },
+    {
+      "file": "a1-05-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "أَرْبَعَة",
+      "en": "four"
+    },
+    {
+      "file": "a1-05-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "خَمْسَة",
+      "en": "five"
+    },
+    {
+      "file": "a1-05-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "سِتَّة",
+      "en": "six"
+    },
+    {
+      "file": "a1-05-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "سَبْعَة",
+      "en": "seven"
+    },
+    {
+      "file": "a1-05-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "ثَمَانِيَة",
+      "en": "eight"
+    },
+    {
+      "file": "a1-05-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "تِسْعَة",
+      "en": "nine"
+    },
+    {
+      "file": "a1-05-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "عَشَرَة",
+      "en": "ten"
+    },
+    {
+      "file": "a1-05-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "عَدَد",
+      "en": "number, a count"
+    },
+    {
+      "file": "a1-05-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "رَقَم",
+      "en": "number, a figure"
+    },
+    {
+      "file": "a1-05-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "هَاتِف",
+      "en": "telephone"
+    },
+    {
+      "file": "a1-05-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "سَنَة",
+      "en": "year"
+    },
+    {
+      "file": "a1-05-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "يَوْم",
+      "en": "day"
+    },
+    {
+      "file": "a1-05-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "دَقِيقَة",
+      "en": "minute"
+    },
+    {
+      "file": "a1-05-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "دَرْهَم",
+      "en": "dirham, a unit of money"
+    },
+    {
+      "file": "a1-05-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "كِيلُو",
+      "en": "kilo"
+    },
+    {
+      "file": "a1-05-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "word",
+      "ar": "مِئَة",
+      "en": "a hundred"
+    },
+    {
+      "file": "a1-05-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "sentence",
+      "ar": "عِنْدِي ثَلَاثَةُ كُتُبٍ.",
+      "en": "I have three books."
+    },
+    {
+      "file": "a1-05-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "sentence",
+      "ar": "فِي السَّاعَةِ سِتُّونَ دَقِيقَةً.",
+      "en": "An hour has sixty minutes."
+    },
+    {
+      "file": "a1-05-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "sentence",
+      "ar": "عُمْرِي ثَلَاثُونَ سَنَةً.",
+      "en": "I am thirty years old."
+    },
+    {
+      "file": "a1-05-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-05",
+      "kind": "sentence",
+      "ar": "عِنْدِي خَمْسَةُ دَرَاهِمَ.",
+      "en": "I have five dirhams."
+    },
+    {
+      "file": "a1-06-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "أَنَا",
+      "en": "I"
+    },
+    {
+      "file": "a1-06-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "أَنْتَ",
+      "en": "you, to a man"
+    },
+    {
+      "file": "a1-06-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "أَنْتِ",
+      "en": "you, to a woman"
+    },
+    {
+      "file": "a1-06-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "هُوَ",
+      "en": "he"
+    },
+    {
+      "file": "a1-06-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "هِيَ",
+      "en": "she"
+    },
+    {
+      "file": "a1-06-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "نَحْنُ",
+      "en": "we"
+    },
+    {
+      "file": "a1-06-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "أَنْتُمْ",
+      "en": "you, to men"
+    },
+    {
+      "file": "a1-06-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "أَنْتُنَّ",
+      "en": "you, to women"
+    },
+    {
+      "file": "a1-06-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "هُمْ",
+      "en": "they, men"
+    },
+    {
+      "file": "a1-06-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "هُنَّ",
+      "en": "they, women"
+    },
+    {
+      "file": "a1-06-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "مُعَلِّم",
+      "en": "a male teacher"
+    },
+    {
+      "file": "a1-06-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "مُعَلِّمَة",
+      "en": "a female teacher"
+    },
+    {
+      "file": "a1-06-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "طَبِيب",
+      "en": "a male doctor"
+    },
+    {
+      "file": "a1-06-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "طَبِيبَة",
+      "en": "a female doctor"
+    },
+    {
+      "file": "a1-06-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "تَاجِر",
+      "en": "a merchant"
+    },
+    {
+      "file": "a1-06-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "فَلَّاح",
+      "en": "a farmer"
+    },
+    {
+      "file": "a1-06-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "مُهَنْدِس",
+      "en": "an engineer"
+    },
+    {
+      "file": "a1-06-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "نَجَّار",
+      "en": "a carpenter"
+    },
+    {
+      "file": "a1-06-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "خَبَّاز",
+      "en": "a baker"
+    },
+    {
+      "file": "a1-06-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "word",
+      "ar": "صَيَّاد",
+      "en": "a fisherman"
+    },
+    {
+      "file": "a1-06-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "sentence",
+      "ar": "أَنَا طَالِبٌ، وَأَنْتَ مُعَلِّمٌ.",
+      "en": "I am a student, and you are a teacher."
+    },
+    {
+      "file": "a1-06-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "sentence",
+      "ar": "هِيَ طَبِيبَةٌ فِي المُسْتَشْفَى.",
+      "en": "She is a doctor in the hospital."
+    },
+    {
+      "file": "a1-06-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "sentence",
+      "ar": "نَحْنُ إِخْوَةٌ.",
+      "en": "We are brothers."
+    },
+    {
+      "file": "a1-06-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-06",
+      "kind": "sentence",
+      "ar": "هُمْ فَلَّاحُونَ فِي القَرْيَةِ.",
+      "en": "They are farmers in the village."
+    },
+    {
+      "file": "a1-07-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "طَالِب",
+      "en": "a student"
+    },
+    {
+      "file": "a1-07-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "مُجْتَهِد",
+      "en": "hardworking"
+    },
+    {
+      "file": "a1-07-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "كَبِير",
+      "en": "big"
+    },
+    {
+      "file": "a1-07-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "صَغِير",
+      "en": "small"
+    },
+    {
+      "file": "a1-07-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "جَدِيد",
+      "en": "new"
+    },
+    {
+      "file": "a1-07-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "قَدِيم",
+      "en": "old"
+    },
+    {
+      "file": "a1-07-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "نَظِيف",
+      "en": "clean"
+    },
+    {
+      "file": "a1-07-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "بَارِد",
+      "en": "cold"
+    },
+    {
+      "file": "a1-07-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "حَارّ",
+      "en": "hot"
+    },
+    {
+      "file": "a1-07-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "عَذْب",
+      "en": "fresh, sweet (water)"
+    },
+    {
+      "file": "a1-07-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "مَفْتُوح",
+      "en": "open"
+    },
+    {
+      "file": "a1-07-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "وَاسِع",
+      "en": "wide, spacious"
+    },
+    {
+      "file": "a1-07-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "جَمِيل",
+      "en": "beautiful"
+    },
+    {
+      "file": "a1-07-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "سَهْل",
+      "en": "easy"
+    },
+    {
+      "file": "a1-07-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "صَعْب",
+      "en": "difficult"
+    },
+    {
+      "file": "a1-07-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "غُرْفَة",
+      "en": "a room"
+    },
+    {
+      "file": "a1-07-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "شَارِع",
+      "en": "a street"
+    },
+    {
+      "file": "a1-07-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "حَدِيقَة",
+      "en": "a garden"
+    },
+    {
+      "file": "a1-07-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "طَعَام",
+      "en": "food"
+    },
+    {
+      "file": "a1-07-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "word",
+      "ar": "لَذِيذ",
+      "en": "delicious"
+    },
+    {
+      "file": "a1-07-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "sentence",
+      "ar": "البَيْتُ كَبِيرٌ وَالغُرْفَةُ نَظِيفَةٌ.",
+      "en": "The house is big and the room is clean."
+    },
+    {
+      "file": "a1-07-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "sentence",
+      "ar": "المَاءُ بَارِدٌ فِي الشِّتَاءِ.",
+      "en": "The water is cold in winter."
+    },
+    {
+      "file": "a1-07-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "sentence",
+      "ar": "الطَّالِبُ المُجْتَهِدُ نَاجِحٌ.",
+      "en": "The hardworking student succeeds."
+    },
+    {
+      "file": "a1-07-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-07",
+      "kind": "sentence",
+      "ar": "الحَدِيقَةُ جَمِيلَةٌ فِي الصَّبَاحِ.",
+      "en": "The garden is beautiful in the morning."
+    },
+    {
+      "file": "a1-08-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "مَا",
+      "en": "what"
+    },
+    {
+      "file": "a1-08-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "مَاذَا",
+      "en": "what"
+    },
+    {
+      "file": "a1-08-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "مَنْ",
+      "en": "who"
+    },
+    {
+      "file": "a1-08-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "أَيْنَ",
+      "en": "where"
+    },
+    {
+      "file": "a1-08-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "مِنْ أَيْنَ",
+      "en": "from where"
+    },
+    {
+      "file": "a1-08-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "مَتَى",
+      "en": "when"
+    },
+    {
+      "file": "a1-08-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "لِمَاذَا",
+      "en": "why"
+    },
+    {
+      "file": "a1-08-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "كَمْ",
+      "en": "how many"
+    },
+    {
+      "file": "a1-08-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "هَلْ",
+      "en": "question word answered by yes or no"
+    },
+    {
+      "file": "a1-08-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "أَيّ",
+      "en": "which"
+    },
+    {
+      "file": "a1-08-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "سُؤَال",
+      "en": "a question"
+    },
+    {
+      "file": "a1-08-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "جَوَاب",
+      "en": "an answer"
+    },
+    {
+      "file": "a1-08-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "مَكْتَبَة",
+      "en": "a library"
+    },
+    {
+      "file": "a1-08-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "مُسْتَشْفَى",
+      "en": "a hospital"
+    },
+    {
+      "file": "a1-08-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "مَطَار",
+      "en": "an airport"
+    },
+    {
+      "file": "a1-08-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "سُوق",
+      "en": "a market"
+    },
+    {
+      "file": "a1-08-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "مَدِينَة",
+      "en": "a city"
+    },
+    {
+      "file": "a1-08-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "قَرْيَة",
+      "en": "a village"
+    },
+    {
+      "file": "a1-08-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "طَرِيق",
+      "en": "a road"
+    },
+    {
+      "file": "a1-08-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "word",
+      "ar": "عُنْوَان",
+      "en": "an address"
+    },
+    {
+      "file": "a1-08-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "sentence",
+      "ar": "مَا اسْمُ هَذَا الشَّارِعِ؟",
+      "en": "What is the name of this street?"
+    },
+    {
+      "file": "a1-08-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "sentence",
+      "ar": "أَيْنَ المُسْتَشْفَى يَا أَخِي؟",
+      "en": "Where is the hospital, my brother?"
+    },
+    {
+      "file": "a1-08-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "sentence",
+      "ar": "كَمْ عُمْرُكَ؟",
+      "en": "How old are you?"
+    },
+    {
+      "file": "a1-08-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-08",
+      "kind": "sentence",
+      "ar": "هَلْ أَنْتَ مِنْ مِصْرَ؟",
+      "en": "Are you from Egypt?"
+    },
+    {
+      "file": "a1-09-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "أَحْمَر",
+      "en": "red"
+    },
+    {
+      "file": "a1-09-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "أَزْرَق",
+      "en": "blue"
+    },
+    {
+      "file": "a1-09-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "أَخْضَر",
+      "en": "green"
+    },
+    {
+      "file": "a1-09-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "أَصْفَر",
+      "en": "yellow"
+    },
+    {
+      "file": "a1-09-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "أَبْيَض",
+      "en": "white"
+    },
+    {
+      "file": "a1-09-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "أَسْوَد",
+      "en": "black"
+    },
+    {
+      "file": "a1-09-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "بُنِّيّ",
+      "en": "brown"
+    },
+    {
+      "file": "a1-09-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "رَمَادِيّ",
+      "en": "grey"
+    },
+    {
+      "file": "a1-09-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "لَوْن",
+      "en": "a colour"
+    },
+    {
+      "file": "a1-09-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "سَمَاء",
+      "en": "the sky"
+    },
+    {
+      "file": "a1-09-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "بَحْر",
+      "en": "the sea"
+    },
+    {
+      "file": "a1-09-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "عُشْب",
+      "en": "grass"
+    },
+    {
+      "file": "a1-09-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "ثَلْج",
+      "en": "snow"
+    },
+    {
+      "file": "a1-09-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "لَبَن",
+      "en": "milk"
+    },
+    {
+      "file": "a1-09-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "فَحْم",
+      "en": "coal"
+    },
+    {
+      "file": "a1-09-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "رَمْل",
+      "en": "sand"
+    },
+    {
+      "file": "a1-09-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "وَرْد",
+      "en": "roses"
+    },
+    {
+      "file": "a1-09-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "لَيْل",
+      "en": "night"
+    },
+    {
+      "file": "a1-09-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "نَهَار",
+      "en": "daytime"
+    },
+    {
+      "file": "a1-09-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "word",
+      "ar": "شَجَرَة",
+      "en": "a tree"
+    },
+    {
+      "file": "a1-09-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "sentence",
+      "ar": "السَّمَاءُ زَرْقَاءُ فِي النَّهَارِ.",
+      "en": "The sky is blue in the daytime."
+    },
+    {
+      "file": "a1-09-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "sentence",
+      "ar": "العُشْبُ أَخْضَرُ فِي الحَدِيقَةِ.",
+      "en": "The grass is green in the garden."
+    },
+    {
+      "file": "a1-09-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "sentence",
+      "ar": "الشَّمْسُ صَفْرَاءُ.",
+      "en": "The sun is yellow."
+    },
+    {
+      "file": "a1-09-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-09",
+      "kind": "sentence",
+      "ar": "اللَّوْنُ الأَبْيَضُ جَمِيلٌ.",
+      "en": "The white colour is beautiful."
+    },
+    {
+      "file": "a1-10-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "رَأْس",
+      "en": "head"
+    },
+    {
+      "file": "a1-10-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "شَعْر",
+      "en": "hair"
+    },
+    {
+      "file": "a1-10-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "عَيْن",
+      "en": "eye"
+    },
+    {
+      "file": "a1-10-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "أَنْف",
+      "en": "nose"
+    },
+    {
+      "file": "a1-10-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "فَم",
+      "en": "mouth"
+    },
+    {
+      "file": "a1-10-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "أُذُن",
+      "en": "ear"
+    },
+    {
+      "file": "a1-10-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "سِنّ",
+      "en": "tooth"
+    },
+    {
+      "file": "a1-10-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "لِسَان",
+      "en": "tongue"
+    },
+    {
+      "file": "a1-10-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "وَجْه",
+      "en": "face"
+    },
+    {
+      "file": "a1-10-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "رَقَبَة",
+      "en": "neck"
+    },
+    {
+      "file": "a1-10-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "كَتِف",
+      "en": "shoulder"
+    },
+    {
+      "file": "a1-10-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "ذِرَاع",
+      "en": "arm"
+    },
+    {
+      "file": "a1-10-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "إِصْبَع",
+      "en": "finger"
+    },
+    {
+      "file": "a1-10-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "صَدْر",
+      "en": "chest"
+    },
+    {
+      "file": "a1-10-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "بَطْن",
+      "en": "stomach"
+    },
+    {
+      "file": "a1-10-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "ظَهْر",
+      "en": "back"
+    },
+    {
+      "file": "a1-10-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "رِجْل",
+      "en": "leg"
+    },
+    {
+      "file": "a1-10-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "قَدَم",
+      "en": "foot"
+    },
+    {
+      "file": "a1-10-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "دَم",
+      "en": "blood"
+    },
+    {
+      "file": "a1-10-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "word",
+      "ar": "عَظْم",
+      "en": "bone"
+    },
+    {
+      "file": "a1-10-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "sentence",
+      "ar": "لِي عَيْنَانِ وَأُذُنَانِ.",
+      "en": "I have two eyes and two ears."
+    },
+    {
+      "file": "a1-10-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "sentence",
+      "ar": "يَدِي نَظِيفَةٌ.",
+      "en": "My hand is clean."
+    },
+    {
+      "file": "a1-10-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "sentence",
+      "ar": "فِي فَمِي لِسَانٌ وَأَسْنَانٌ.",
+      "en": "In my mouth there is a tongue and teeth."
+    },
+    {
+      "file": "a1-10-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-10",
+      "kind": "sentence",
+      "ar": "أَغْسِلُ يَدِي قَبْلَ الطَّعَامِ.",
+      "en": "I wash my hand before food."
+    },
+    {
+      "file": "a1-11-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "أَب",
+      "en": "father"
+    },
+    {
+      "file": "a1-11-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "أُمّ",
+      "en": "mother"
+    },
+    {
+      "file": "a1-11-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "اِبْن",
+      "en": "son"
+    },
+    {
+      "file": "a1-11-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "بِنْت",
+      "en": "daughter, girl"
+    },
+    {
+      "file": "a1-11-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "أَخ",
+      "en": "brother"
+    },
+    {
+      "file": "a1-11-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "أُخْت",
+      "en": "sister"
+    },
+    {
+      "file": "a1-11-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "جَدّ",
+      "en": "grandfather"
+    },
+    {
+      "file": "a1-11-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "جَدَّة",
+      "en": "grandmother"
+    },
+    {
+      "file": "a1-11-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "عَمّ",
+      "en": "father's brother"
+    },
+    {
+      "file": "a1-11-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "خَال",
+      "en": "mother's brother"
+    },
+    {
+      "file": "a1-11-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "خَالَة",
+      "en": "mother's sister"
+    },
+    {
+      "file": "a1-11-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "عَمَّة",
+      "en": "father's sister"
+    },
+    {
+      "file": "a1-11-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "زَوْج",
+      "en": "husband"
+    },
+    {
+      "file": "a1-11-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "زَوْجَة",
+      "en": "wife"
+    },
+    {
+      "file": "a1-11-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "أُسْرَة",
+      "en": "family"
+    },
+    {
+      "file": "a1-11-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "عَائِلَة",
+      "en": "family, household"
+    },
+    {
+      "file": "a1-11-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "حَفِيد",
+      "en": "grandson"
+    },
+    {
+      "file": "a1-11-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "قَرِيب",
+      "en": "a relative"
+    },
+    {
+      "file": "a1-11-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "شَابّ",
+      "en": "a young man"
+    },
+    {
+      "file": "a1-11-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "word",
+      "ar": "طِفْل",
+      "en": "a child"
+    },
+    {
+      "file": "a1-11-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "sentence",
+      "ar": "أُسْرَتِي خَمْسَةُ أَنْفُسٍ.",
+      "en": "My family is five people."
+    },
+    {
+      "file": "a1-11-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "sentence",
+      "ar": "أَبِي وَأُمِّي فِي البَيْتِ.",
+      "en": "My father and my mother are at home."
+    },
+    {
+      "file": "a1-11-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "sentence",
+      "ar": "لِي أَخٌ وَأُخْتٌ.",
+      "en": "I have one brother and one sister."
+    },
+    {
+      "file": "a1-11-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-11",
+      "kind": "sentence",
+      "ar": "أَحْبَبْتُ أُسْرَتِي.",
+      "en": "I love my family."
+    },
+    {
+      "file": "a1-12-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "خُبْز",
+      "en": "bread"
+    },
+    {
+      "file": "a1-12-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "تَمْر",
+      "en": "dates"
+    },
+    {
+      "file": "a1-12-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "لَحْم",
+      "en": "meat"
+    },
+    {
+      "file": "a1-12-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "أَرُزّ",
+      "en": "rice"
+    },
+    {
+      "file": "a1-12-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "سَمَك",
+      "en": "fish"
+    },
+    {
+      "file": "a1-12-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "دَجَاج",
+      "en": "chicken"
+    },
+    {
+      "file": "a1-12-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "فَاكِهَة",
+      "en": "fruit"
+    },
+    {
+      "file": "a1-12-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "تُفَّاح",
+      "en": "apples"
+    },
+    {
+      "file": "a1-12-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "مَوْز",
+      "en": "bananas"
+    },
+    {
+      "file": "a1-12-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "بُرْتُقَال",
+      "en": "oranges"
+    },
+    {
+      "file": "a1-12-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "خُضَار",
+      "en": "vegetables"
+    },
+    {
+      "file": "a1-12-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "طَمَاطِم",
+      "en": "tomatoes"
+    },
+    {
+      "file": "a1-12-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "بَطَاطِس",
+      "en": "potatoes"
+    },
+    {
+      "file": "a1-12-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "عَسَل",
+      "en": "honey"
+    },
+    {
+      "file": "a1-12-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "شَاي",
+      "en": "tea"
+    },
+    {
+      "file": "a1-12-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "قَهْوَة",
+      "en": "coffee"
+    },
+    {
+      "file": "a1-12-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "مِلْح",
+      "en": "salt"
+    },
+    {
+      "file": "a1-12-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "جُبْن",
+      "en": "cheese"
+    },
+    {
+      "file": "a1-12-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "عَصِير",
+      "en": "juice"
+    },
+    {
+      "file": "a1-12-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "word",
+      "ar": "مَاء",
+      "en": "water"
+    },
+    {
+      "file": "a1-12-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "sentence",
+      "ar": "أُرِيدُ مَاءً بَارِدًا، مِنْ فَضْلِكَ.",
+      "en": "I want cold water, please."
+    },
+    {
+      "file": "a1-12-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "sentence",
+      "ar": "لَا أُرِيدُ لَحْمًا، أُرِيدُ سَمَكًا.",
+      "en": "I do not want meat, I want fish."
+    },
+    {
+      "file": "a1-12-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "sentence",
+      "ar": "نَأْكُلُ الأَرُزَّ مَعَ الدَّجَاجِ.",
+      "en": "We eat rice with chicken."
+    },
+    {
+      "file": "a1-12-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-12",
+      "kind": "sentence",
+      "ar": "الشَّايُ بَعْدَ الطَّعَامِ جَمِيلٌ.",
+      "en": "Tea after the food is lovely."
+    },
+    {
+      "file": "a1-13-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "سَرِير",
+      "en": "a bed"
+    },
+    {
+      "file": "a1-13-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "مَطْبَخ",
+      "en": "a kitchen"
+    },
+    {
+      "file": "a1-13-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "حَمَّام",
+      "en": "a bathroom"
+    },
+    {
+      "file": "a1-13-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "سَطْح",
+      "en": "a roof"
+    },
+    {
+      "file": "a1-13-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "دَرَج",
+      "en": "stairs"
+    },
+    {
+      "file": "a1-13-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "مِرْآة",
+      "en": "a mirror"
+    },
+    {
+      "file": "a1-13-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "مِصْبَاح",
+      "en": "a lamp"
+    },
+    {
+      "file": "a1-13-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "سَجَّادَة",
+      "en": "a carpet"
+    },
+    {
+      "file": "a1-13-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "وِسَادَة",
+      "en": "a pillow"
+    },
+    {
+      "file": "a1-13-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "خِزَانَة",
+      "en": "a cupboard"
+    },
+    {
+      "file": "a1-13-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "ثَلَّاجَة",
+      "en": "a fridge"
+    },
+    {
+      "file": "a1-13-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "سِتَارَة",
+      "en": "a curtain"
+    },
+    {
+      "file": "a1-13-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "فُرْن",
+      "en": "an oven"
+    },
+    {
+      "file": "a1-13-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "صَحْن",
+      "en": "a plate"
+    },
+    {
+      "file": "a1-13-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "كُوب",
+      "en": "a cup"
+    },
+    {
+      "file": "a1-13-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "مِلْعَقَة",
+      "en": "a spoon"
+    },
+    {
+      "file": "a1-13-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "سِكِّين",
+      "en": "a knife"
+    },
+    {
+      "file": "a1-13-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "شَوْكَة",
+      "en": "a fork"
+    },
+    {
+      "file": "a1-13-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "بَاب",
+      "en": "a door"
+    },
+    {
+      "file": "a1-13-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "word",
+      "ar": "مِفْتَاح",
+      "en": "a key"
+    },
+    {
+      "file": "a1-13-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "sentence",
+      "ar": "الكِتَابُ عَلَى الطَّاوِلَةِ.",
+      "en": "The book is on the table."
+    },
+    {
+      "file": "a1-13-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "sentence",
+      "ar": "المِفْتَاحُ فِي الحَقِيبَةِ.",
+      "en": "The key is in the bag."
+    },
+    {
+      "file": "a1-13-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "sentence",
+      "ar": "الثَّلَّاجَةُ فِي المَطْبَخِ.",
+      "en": "The fridge is in the kitchen."
+    },
+    {
+      "file": "a1-13-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-13",
+      "kind": "sentence",
+      "ar": "نَامَ الطِّفْلُ عَلَى السَّرِيرِ.",
+      "en": "The child slept on the bed."
+    },
+    {
+      "file": "a1-14-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "يَوْم",
+      "en": "a day"
+    },
+    {
+      "file": "a1-14-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "أُسْبُوع",
+      "en": "a week"
+    },
+    {
+      "file": "a1-14-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "شَهْر",
+      "en": "a month"
+    },
+    {
+      "file": "a1-14-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "سَنَة",
+      "en": "a year"
+    },
+    {
+      "file": "a1-14-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "الأَحَد",
+      "en": "Sunday"
+    },
+    {
+      "file": "a1-14-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "الاِثْنَيْن",
+      "en": "Monday"
+    },
+    {
+      "file": "a1-14-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "الثُّلَاثَاء",
+      "en": "Tuesday"
+    },
+    {
+      "file": "a1-14-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "الأَرْبِعَاء",
+      "en": "Wednesday"
+    },
+    {
+      "file": "a1-14-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "الخَمِيس",
+      "en": "Thursday"
+    },
+    {
+      "file": "a1-14-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "الجُمُعَة",
+      "en": "Friday"
+    },
+    {
+      "file": "a1-14-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "السَّبْت",
+      "en": "Saturday"
+    },
+    {
+      "file": "a1-14-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "اليَوْم",
+      "en": "today"
+    },
+    {
+      "file": "a1-14-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "أَمْسِ",
+      "en": "yesterday"
+    },
+    {
+      "file": "a1-14-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "غَدًا",
+      "en": "tomorrow"
+    },
+    {
+      "file": "a1-14-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "عُطْلَة",
+      "en": "a holiday"
+    },
+    {
+      "file": "a1-14-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "رَمَضَان",
+      "en": "Ramadan"
+    },
+    {
+      "file": "a1-14-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "مُحَرَّم",
+      "en": "Muharram"
+    },
+    {
+      "file": "a1-14-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "شَوَّال",
+      "en": "Shawwal"
+    },
+    {
+      "file": "a1-14-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "صَبَاح",
+      "en": "morning"
+    },
+    {
+      "file": "a1-14-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "word",
+      "ar": "مَسَاء",
+      "en": "evening"
+    },
+    {
+      "file": "a1-14-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "sentence",
+      "ar": "اليَوْمَ يَوْمُ الأَحَدِ.",
+      "en": "Today is Sunday."
+    },
+    {
+      "file": "a1-14-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "sentence",
+      "ar": "غَدًا يَوْمُ الاِثْنَيْنِ، وَبَعْدَ غَدٍ الثُّلَاثَاءُ.",
+      "en": "Tomorrow is Monday, and the day after is Tuesday."
+    },
+    {
+      "file": "a1-14-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "sentence",
+      "ar": "فِي الأُسْبُوعِ سَبْعَةُ أَيَّامٍ.",
+      "en": "A week has seven days."
+    },
+    {
+      "file": "a1-14-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-14",
+      "kind": "sentence",
+      "ar": "يَوْمُ الجُمُعَةِ عُطْلَةٌ فِي بِلَادِنَا.",
+      "en": "Friday is a holiday in our country."
+    },
+    {
+      "file": "a1-15-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "الآن",
+      "en": "now"
+    },
+    {
+      "file": "a1-15-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "الوَاحِدَة",
+      "en": "one o'clock"
+    },
+    {
+      "file": "a1-15-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "الثَّانِيَة",
+      "en": "two o'clock"
+    },
+    {
+      "file": "a1-15-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "الثَّالِثَة",
+      "en": "three o'clock"
+    },
+    {
+      "file": "a1-15-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "الرَّابِعَة",
+      "en": "four o'clock"
+    },
+    {
+      "file": "a1-15-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "الخَامِسَة",
+      "en": "five o'clock"
+    },
+    {
+      "file": "a1-15-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "السَّادِسَة",
+      "en": "six o'clock"
+    },
+    {
+      "file": "a1-15-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "السَّابِعَة",
+      "en": "seven o'clock"
+    },
+    {
+      "file": "a1-15-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "الثَّامِنَة",
+      "en": "eight o'clock"
+    },
+    {
+      "file": "a1-15-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "التَّاسِعَة",
+      "en": "nine o'clock"
+    },
+    {
+      "file": "a1-15-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "العَاشِرَة",
+      "en": "ten o'clock"
+    },
+    {
+      "file": "a1-15-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "النِّصْف",
+      "en": "a half"
+    },
+    {
+      "file": "a1-15-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "الرُّبْع",
+      "en": "a quarter"
+    },
+    {
+      "file": "a1-15-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "صَبَاحًا",
+      "en": "in the morning"
+    },
+    {
+      "file": "a1-15-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "ظُهْرًا",
+      "en": "at midday"
+    },
+    {
+      "file": "a1-15-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "مَسَاءً",
+      "en": "in the evening"
+    },
+    {
+      "file": "a1-15-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "مُبَكِّرًا",
+      "en": "early"
+    },
+    {
+      "file": "a1-15-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "مُتَأَخِّرًا",
+      "en": "late"
+    },
+    {
+      "file": "a1-15-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "سَاعَة",
+      "en": "an hour, a clock"
+    },
+    {
+      "file": "a1-15-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "word",
+      "ar": "دَقِيقَة",
+      "en": "a minute"
+    },
+    {
+      "file": "a1-15-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "sentence",
+      "ar": "كَمِ السَّاعَةُ الآنَ؟",
+      "en": "What time is it now?"
+    },
+    {
+      "file": "a1-15-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "sentence",
+      "ar": "السَّاعَةُ الثَّالِثَةُ وَالنِّصْفُ.",
+      "en": "Half past three."
+    },
+    {
+      "file": "a1-15-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "sentence",
+      "ar": "الدَّرْسُ صَبَاحًا، وَالاِجْتِمَاعُ مَسَاءً.",
+      "en": "The lesson is in the morning, and the meeting is in the evening."
+    },
+    {
+      "file": "a1-15-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-15",
+      "kind": "sentence",
+      "ar": "أَنَا فِي البَيْتِ مَسَاءً.",
+      "en": "I am at home in the evening."
+    },
+    {
+      "file": "a1-16-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "مَسْجِد",
+      "en": "a mosque"
+    },
+    {
+      "file": "a1-16-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "صَلَاة",
+      "en": "prayer"
+    },
+    {
+      "file": "a1-16-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "وُضُوء",
+      "en": "ablution"
+    },
+    {
+      "file": "a1-16-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "إِمَام",
+      "en": "the imam"
+    },
+    {
+      "file": "a1-16-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "أَذَان",
+      "en": "the call to prayer"
+    },
+    {
+      "file": "a1-16-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "إِقَامَة",
+      "en": "the second call"
+    },
+    {
+      "file": "a1-16-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "قِبْلَة",
+      "en": "the direction of prayer"
+    },
+    {
+      "file": "a1-16-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "مِحْرَاب",
+      "en": "the prayer niche"
+    },
+    {
+      "file": "a1-16-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "مُصَلَّى",
+      "en": "a prayer place"
+    },
+    {
+      "file": "a1-16-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "رَكْعَة",
+      "en": "a unit of prayer"
+    },
+    {
+      "file": "a1-16-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "سُجُود",
+      "en": "prostration"
+    },
+    {
+      "file": "a1-16-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "رُكُوع",
+      "en": "bowing"
+    },
+    {
+      "file": "a1-16-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "تَسْبِيح",
+      "en": "saying subhan Allah"
+    },
+    {
+      "file": "a1-16-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "تَكْبِير",
+      "en": "saying Allahu akbar"
+    },
+    {
+      "file": "a1-16-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "خُطْبَة",
+      "en": "the Friday sermon"
+    },
+    {
+      "file": "a1-16-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "مُؤَذِّن",
+      "en": "the caller to prayer"
+    },
+    {
+      "file": "a1-16-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "قُرْآن",
+      "en": "the Quran"
+    },
+    {
+      "file": "a1-16-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "سُورَة",
+      "en": "a surah"
+    },
+    {
+      "file": "a1-16-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "صَوْم",
+      "en": "fasting"
+    },
+    {
+      "file": "a1-16-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "word",
+      "ar": "زَكَاة",
+      "en": "alms"
+    },
+    {
+      "file": "a1-16-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "sentence",
+      "ar": "الصَّلَاةُ خَمْسُ مَرَّاتٍ فِي اليَوْمِ.",
+      "en": "The prayers are five times a day."
+    },
+    {
+      "file": "a1-16-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "sentence",
+      "ar": "الأَذَانُ قَبْلَ الصَّلَاةِ.",
+      "en": "The call to prayer comes before the prayer."
+    },
+    {
+      "file": "a1-16-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "sentence",
+      "ar": "الوُضُوءُ قَبْلَ الصَّلَاةِ.",
+      "en": "Ablution comes before the prayer."
+    },
+    {
+      "file": "a1-16-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-16",
+      "kind": "sentence",
+      "ar": "المُسْلِمُونَ فِي المَسْجِدِ.",
+      "en": "The Muslims are in the mosque."
+    },
+    {
+      "file": "a1-17-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "أَذْهَبُ",
+      "en": "I go"
+    },
+    {
+      "file": "a1-17-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "تَذْهَبُ",
+      "en": "you go, he-she goes"
+    },
+    {
+      "file": "a1-17-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "يَذْهَبُ",
+      "en": "he goes"
+    },
+    {
+      "file": "a1-17-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "نَذْهَبُ",
+      "en": "we go"
+    },
+    {
+      "file": "a1-17-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "أَكْتُبُ",
+      "en": "I write"
+    },
+    {
+      "file": "a1-17-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "يَكْتُبُ",
+      "en": "he writes"
+    },
+    {
+      "file": "a1-17-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "أَقْرَأُ",
+      "en": "I read"
+    },
+    {
+      "file": "a1-17-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "يَقْرَأُ",
+      "en": "he reads"
+    },
+    {
+      "file": "a1-17-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "أَشْرَبُ",
+      "en": "I drink"
+    },
+    {
+      "file": "a1-17-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "يَشْرَبُ",
+      "en": "he drinks"
+    },
+    {
+      "file": "a1-17-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "آكُلُ",
+      "en": "I eat"
+    },
+    {
+      "file": "a1-17-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "يَأْكُلُ",
+      "en": "he eats"
+    },
+    {
+      "file": "a1-17-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "أَجْلِسُ",
+      "en": "I sit"
+    },
+    {
+      "file": "a1-17-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "يَجْلِسُ",
+      "en": "he sits"
+    },
+    {
+      "file": "a1-17-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "أَسْمَعُ",
+      "en": "I hear"
+    },
+    {
+      "file": "a1-17-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "يَسْمَعُ",
+      "en": "he hears"
+    },
+    {
+      "file": "a1-17-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "أَنْظُرُ",
+      "en": "I look"
+    },
+    {
+      "file": "a1-17-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "يَنْظُرُ",
+      "en": "he looks"
+    },
+    {
+      "file": "a1-17-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "أَلْعَبُ",
+      "en": "I play"
+    },
+    {
+      "file": "a1-17-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "word",
+      "ar": "يَلْعَبُ",
+      "en": "he plays"
+    },
+    {
+      "file": "a1-17-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "sentence",
+      "ar": "أَذْهَبُ إِلَى المَسْجِدِ كُلَّ يَوْمٍ.",
+      "en": "I go to the mosque every day."
+    },
+    {
+      "file": "a1-17-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "sentence",
+      "ar": "نَأْكُلُ الطَّعَامَ فِي البَيْتِ.",
+      "en": "We eat the food at home."
+    },
+    {
+      "file": "a1-17-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "sentence",
+      "ar": "يَقْرَأُ الطَّالِبُ الكِتَابَ.",
+      "en": "The student reads the book."
+    },
+    {
+      "file": "a1-17-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-17",
+      "kind": "sentence",
+      "ar": "أَلْعَبُ مَعَ أَخِي.",
+      "en": "I play with my brother."
+    },
+    {
+      "file": "a1-18-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "ذَهَبَ",
+      "en": "he went"
+    },
+    {
+      "file": "a1-18-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "ذَهَبْتُ",
+      "en": "I went"
+    },
+    {
+      "file": "a1-18-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "قَرَأَ",
+      "en": "he read"
+    },
+    {
+      "file": "a1-18-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "قَرَأْتُ",
+      "en": "I read"
+    },
+    {
+      "file": "a1-18-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "أَكَلَ",
+      "en": "he ate"
+    },
+    {
+      "file": "a1-18-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "شَرِبَ",
+      "en": "he drank"
+    },
+    {
+      "file": "a1-18-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "سَافَرَ",
+      "en": "he travelled"
+    },
+    {
+      "file": "a1-18-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "رَجَعَ",
+      "en": "he returned"
+    },
+    {
+      "file": "a1-18-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "دَخَلَ",
+      "en": "he entered"
+    },
+    {
+      "file": "a1-18-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "خَرَجَ",
+      "en": "he went out"
+    },
+    {
+      "file": "a1-18-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "سَأَلَ",
+      "en": "he asked"
+    },
+    {
+      "file": "a1-18-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "أَجَابَ",
+      "en": "he answered"
+    },
+    {
+      "file": "a1-18-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "فَهِمَ",
+      "en": "he understood"
+    },
+    {
+      "file": "a1-18-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "حَفِظَ",
+      "en": "he memorised"
+    },
+    {
+      "file": "a1-18-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "نَظَرَ",
+      "en": "he looked"
+    },
+    {
+      "file": "a1-18-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "وَصَلَ",
+      "en": "he arrived"
+    },
+    {
+      "file": "a1-18-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "نَامَ",
+      "en": "he slept"
+    },
+    {
+      "file": "a1-18-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "جَلَسَ",
+      "en": "he sat"
+    },
+    {
+      "file": "a1-18-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "فَتَحَ",
+      "en": "he opened"
+    },
+    {
+      "file": "a1-18-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "word",
+      "ar": "سَمِعَ",
+      "en": "he heard"
+    },
+    {
+      "file": "a1-18-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "sentence",
+      "ar": "ذَهَبْتُ إِلَى السُّوقِ.",
+      "en": "I went to the market."
+    },
+    {
+      "file": "a1-18-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "sentence",
+      "ar": "قَرَأْتُ سُورَةَ الفَاتِحَةِ.",
+      "en": "I read Surat al-Fatihah."
+    },
+    {
+      "file": "a1-18-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "sentence",
+      "ar": "رَجَعَ أَبِي مِنَ العَمَلِ.",
+      "en": "My father returned from work."
+    },
+    {
+      "file": "a1-18-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-18",
+      "kind": "sentence",
+      "ar": "فَهِمْنَا الدَّرْسَ.",
+      "en": "We understood the lesson."
+    },
+    {
+      "file": "a1-19-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "اِذْهَبْ",
+      "en": "go"
+    },
+    {
+      "file": "a1-19-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "اِجْلِسْ",
+      "en": "sit"
+    },
+    {
+      "file": "a1-19-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "اِفْتَحْ",
+      "en": "open"
+    },
+    {
+      "file": "a1-19-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "أَغْلِقْ",
+      "en": "close"
+    },
+    {
+      "file": "a1-19-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "اُكْتُبْ",
+      "en": "write"
+    },
+    {
+      "file": "a1-19-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "اِقْرَأْ",
+      "en": "read"
+    },
+    {
+      "file": "a1-19-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "اِسْمَعْ",
+      "en": "listen"
+    },
+    {
+      "file": "a1-19-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "اُنْظُرْ",
+      "en": "look"
+    },
+    {
+      "file": "a1-19-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "قُمْ",
+      "en": "stand up"
+    },
+    {
+      "file": "a1-19-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "كُلْ",
+      "en": "eat"
+    },
+    {
+      "file": "a1-19-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "اِشْرَبْ",
+      "en": "drink"
+    },
+    {
+      "file": "a1-19-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "أَعْطِنِي",
+      "en": "give me"
+    },
+    {
+      "file": "a1-19-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "لَا تَذْهَبْ",
+      "en": "do not go"
+    },
+    {
+      "file": "a1-19-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "لَا تَجْلِسْ",
+      "en": "do not sit"
+    },
+    {
+      "file": "a1-19-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "لَا تَفْتَحْ",
+      "en": "do not open"
+    },
+    {
+      "file": "a1-19-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "لَا تَكْتُبْ",
+      "en": "do not write"
+    },
+    {
+      "file": "a1-19-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "لَا تَأْكُلْ",
+      "en": "do not eat"
+    },
+    {
+      "file": "a1-19-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "أَمْر",
+      "en": "a command"
+    },
+    {
+      "file": "a1-19-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "نَهْي",
+      "en": "a prohibition"
+    },
+    {
+      "file": "a1-19-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "word",
+      "ar": "مِنْ فَضْلِكَ",
+      "en": "please"
+    },
+    {
+      "file": "a1-19-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "sentence",
+      "ar": "اِفْتَحِ البَابَ، مِنْ فَضْلِكَ.",
+      "en": "Open the door, please."
+    },
+    {
+      "file": "a1-19-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "sentence",
+      "ar": "لَا تَجْلِسْ هُنَا.",
+      "en": "Do not sit here."
+    },
+    {
+      "file": "a1-19-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "sentence",
+      "ar": "اُكْتُبِ الدَّرْسَ فِي الدَّفْتَرِ.",
+      "en": "Write the lesson in the notebook."
+    },
+    {
+      "file": "a1-19-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-19",
+      "kind": "sentence",
+      "ar": "لَا تَتَأَخَّرْ عَنِ الصَّلَاةِ.",
+      "en": "Do not be late for the prayer."
+    },
+    {
+      "file": "a1-20-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "هَذَا",
+      "en": "this, masculine"
+    },
+    {
+      "file": "a1-20-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "هَذِهِ",
+      "en": "this, feminine"
+    },
+    {
+      "file": "a1-20-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "ذَلِكَ",
+      "en": "that, masculine"
+    },
+    {
+      "file": "a1-20-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "تِلْكَ",
+      "en": "that, feminine"
+    },
+    {
+      "file": "a1-20-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "هَؤُلَاءِ",
+      "en": "these"
+    },
+    {
+      "file": "a1-20-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "أُولَئِكَ",
+      "en": "those"
+    },
+    {
+      "file": "a1-20-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "هُنَا",
+      "en": "here"
+    },
+    {
+      "file": "a1-20-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "هُنَاكَ",
+      "en": "there"
+    },
+    {
+      "file": "a1-20-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "قَرِيب",
+      "en": "near"
+    },
+    {
+      "file": "a1-20-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "بَعِيد",
+      "en": "far"
+    },
+    {
+      "file": "a1-20-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "مَكَان",
+      "en": "a place"
+    },
+    {
+      "file": "a1-20-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "شَيْء",
+      "en": "a thing"
+    },
+    {
+      "file": "a1-20-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "سَيَّارَة",
+      "en": "a car"
+    },
+    {
+      "file": "a1-20-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "حَاسُوب",
+      "en": "a computer"
+    },
+    {
+      "file": "a1-20-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "طَائِرَة",
+      "en": "an aeroplane"
+    },
+    {
+      "file": "a1-20-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "قِطّ",
+      "en": "a cat"
+    },
+    {
+      "file": "a1-20-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "كَلْب",
+      "en": "a dog"
+    },
+    {
+      "file": "a1-20-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "مِفْتَاح",
+      "en": "a key"
+    },
+    {
+      "file": "a1-20-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "نَافِذَة",
+      "en": "a window"
+    },
+    {
+      "file": "a1-20-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "word",
+      "ar": "بَاب",
+      "en": "a door"
+    },
+    {
+      "file": "a1-20-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "sentence",
+      "ar": "هَذَا بَيْتِي، وَذَلِكَ بَيْتُ أَخِي.",
+      "en": "This is my house, and that is my brother's house."
+    },
+    {
+      "file": "a1-20-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "sentence",
+      "ar": "هَذِهِ سَيَّارَةٌ جَدِيدَةٌ.",
+      "en": "This is a new car."
+    },
+    {
+      "file": "a1-20-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "sentence",
+      "ar": "تِلْكَ الطَّائِرَةُ كَبِيرَةٌ.",
+      "en": "That aeroplane is big."
+    },
+    {
+      "file": "a1-20-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-20",
+      "kind": "sentence",
+      "ar": "هُنَا المِفْتَاحُ، وَهُنَاكَ الحَاسُوبُ.",
+      "en": "Here is the key, and there is the computer."
+    },
+    {
+      "file": "a1-21-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "كِتَابِي",
+      "en": "my book"
+    },
+    {
+      "file": "a1-21-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "كِتَابُكَ",
+      "en": "your book, to a man"
+    },
+    {
+      "file": "a1-21-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "كِتَابُكِ",
+      "en": "your book, to a woman"
+    },
+    {
+      "file": "a1-21-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "كِتَابُهُ",
+      "en": "his book"
+    },
+    {
+      "file": "a1-21-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "كِتَابُهَا",
+      "en": "her book"
+    },
+    {
+      "file": "a1-21-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "كِتَابُنَا",
+      "en": "our book"
+    },
+    {
+      "file": "a1-21-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "بَيْتِي",
+      "en": "my house"
+    },
+    {
+      "file": "a1-21-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "بَيْتُكَ",
+      "en": "your house"
+    },
+    {
+      "file": "a1-21-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "بَيْتُهُ",
+      "en": "his house"
+    },
+    {
+      "file": "a1-21-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "يَدِي",
+      "en": "my hand"
+    },
+    {
+      "file": "a1-21-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "يَدُهُ",
+      "en": "his hand"
+    },
+    {
+      "file": "a1-21-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "أَبِي",
+      "en": "my father"
+    },
+    {
+      "file": "a1-21-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "أَبُوكَ",
+      "en": "your father"
+    },
+    {
+      "file": "a1-21-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "أُمِّي",
+      "en": "my mother"
+    },
+    {
+      "file": "a1-21-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "أُمُّكَ",
+      "en": "your mother"
+    },
+    {
+      "file": "a1-21-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "عِنْدِي",
+      "en": "I have"
+    },
+    {
+      "file": "a1-21-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "عِنْدَهُ",
+      "en": "he has"
+    },
+    {
+      "file": "a1-21-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "لِي",
+      "en": "mine, I have"
+    },
+    {
+      "file": "a1-21-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "لَكَ",
+      "en": "yours, you have"
+    },
+    {
+      "file": "a1-21-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "word",
+      "ar": "لَهُ",
+      "en": "his, he has"
+    },
+    {
+      "file": "a1-21-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "sentence",
+      "ar": "هَذَا بَيْتِي، وَذَلِكَ بَيْتُ أَخِي.",
+      "en": "This is my house, and that is my brother's house."
+    },
+    {
+      "file": "a1-21-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "sentence",
+      "ar": "عِنْدِي كِتَابٌ جَدِيدٌ.",
+      "en": "I have a new book."
+    },
+    {
+      "file": "a1-21-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "sentence",
+      "ar": "لَهُ سَيَّارَةٌ صَغِيرَةٌ.",
+      "en": "He has a small car."
+    },
+    {
+      "file": "a1-21-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-21",
+      "kind": "sentence",
+      "ar": "أُمِّي عِنْدَهَا هَاتِفٌ جَدِيدٌ.",
+      "en": "My mother has a new phone."
+    },
+    {
+      "file": "a1-22-w01.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "سُوق",
+      "en": "a market"
+    },
+    {
+      "file": "a1-22-w02.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "بِكَمْ",
+      "en": "how much"
+    },
+    {
+      "file": "a1-22-w03.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "سِعْر",
+      "en": "a price"
+    },
+    {
+      "file": "a1-22-w04.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "رَخِيص",
+      "en": "cheap"
+    },
+    {
+      "file": "a1-22-w05.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "غَالِي",
+      "en": "expensive"
+    },
+    {
+      "file": "a1-22-w06.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "بَائِع",
+      "en": "a seller"
+    },
+    {
+      "file": "a1-22-w07.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "مُشْتَرِي",
+      "en": "a buyer"
+    },
+    {
+      "file": "a1-22-w08.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "زَبُون",
+      "en": "a customer"
+    },
+    {
+      "file": "a1-22-w09.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "نَقْد",
+      "en": "cash"
+    },
+    {
+      "file": "a1-22-w10.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "بِطَاقَة",
+      "en": "a card"
+    },
+    {
+      "file": "a1-22-w11.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "كِيس",
+      "en": "a bag"
+    },
+    {
+      "file": "a1-22-w12.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "فَاتُورَة",
+      "en": "a receipt"
+    },
+    {
+      "file": "a1-22-w13.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "حِسَاب",
+      "en": "a bill"
+    },
+    {
+      "file": "a1-22-w14.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "جُنَيْه",
+      "en": "a pound"
+    },
+    {
+      "file": "a1-22-w15.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "دِرْهَم",
+      "en": "a dirham"
+    },
+    {
+      "file": "a1-22-w16.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "كِيلُو",
+      "en": "a kilo"
+    },
+    {
+      "file": "a1-22-w17.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "مِيزَان",
+      "en": "a scale"
+    },
+    {
+      "file": "a1-22-w18.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "فَاكِهَة",
+      "en": "fruit"
+    },
+    {
+      "file": "a1-22-w19.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "خُضَار",
+      "en": "vegetables"
+    },
+    {
+      "file": "a1-22-w20.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "word",
+      "ar": "تَمْر",
+      "en": "dates"
+    },
+    {
+      "file": "a1-22-s01.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "sentence",
+      "ar": "بِكَمْ كِيلُو التَّمْرِ؟",
+      "en": "How much is a kilo of dates?"
+    },
+    {
+      "file": "a1-22-s02.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "sentence",
+      "ar": "أَعْطِنِي كِيلُو تُفَّاحٍ، مِنْ فَضْلِكَ.",
+      "en": "Give me a kilo of apples, please."
+    },
+    {
+      "file": "a1-22-s03.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "sentence",
+      "ar": "هَذَا رَخِيصٌ جِدًّا.",
+      "en": "This is very cheap."
+    },
+    {
+      "file": "a1-22-s04.mp3",
+      "level": "A1",
+      "lesson": "a1-22",
+      "kind": "sentence",
+      "ar": "كَمْ حِسَابِي؟ خَمْسُونَ جُنَيْهًا.",
+      "en": "How much is my bill? Fifty pounds."
+    }
+  ]
+}

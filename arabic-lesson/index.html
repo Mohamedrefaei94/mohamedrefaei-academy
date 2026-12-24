@@ -15,6 +15,7 @@
 <meta name="theme-color" content="#092b24">
 <link rel="stylesheet" href="/assets/pages.css">
 <style>@font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Amiri Quran";src:url("/assets/fonts/amiri-quran-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
 </style>
 <style>
@@ -42,6 +43,10 @@ table.words td.pr{color:#6b7a72;font-size:14px;white-space:nowrap}
 .alphabet .nm{font-size:11px;color:#6b7a72}
 .rule{background:#eaf5ef;border-left:5px solid #0b6b52;border-radius:12px;padding:16px 18px;font-size:16px;line-height:1.8;color:#123}
 .rule b{display:block;margin-bottom:6px;color:#0b6b52}
+.ayah{background:#fffdf6;border:2px solid #d6ad58;border-radius:16px;padding:18px;text-align:center;margin-top:10px}
+.ayah .txt{font-family:"Amiri Quran","Scheherazade New",serif;font-size:clamp(24px,6vw,34px);line-height:2.1;direction:rtl;color:#092b24}
+.ayah .orn{color:#d6ad58;font-size:.9em;padding:0 2px}
+.ayah .cap{margin-top:8px;font-size:13px;color:#6b7a72}
 .say{background:#fffdf6;border:2px solid #d6ad58;border-radius:16px;padding:18px}
 .say .line{padding:12px 0;border-bottom:1px dashed #e6dfc9}
 .say .line:last-child{border-bottom:0}
@@ -186,6 +191,19 @@ function render(lesson,levelData){
     if(re.en){r.appendChild(el("div","bi-en",re.en));}
     body.appendChild(r);
   }
+  if(lesson.quran&&lesson.quran.ar){
+    body.appendChild(el("h2","lsn-h2",t("From the Quran","من القرآن")));
+    var q=lesson.quran;
+    var box=el("div","ayah");
+    var line=el("div","txt");
+    var o1=el("span","orn","\uFD3F"), o2=el("span","orn","\uFD3E");
+    line.appendChild(o1); line.appendChild(document.createTextNode(" "+q.ar+" ")); line.appendChild(o2);
+    box.appendChild(line);
+    var cap=(q.surah||"")+(q.ref?" \u00b7 "+q.ref:"");
+    if(cap)box.appendChild(el("div","cap",cap));
+    if(q.en)box.appendChild(el("div","bi-en",q.en));
+    body.appendChild(box);
+  }
   if(lesson.sayOutLoud&&lesson.sayOutLoud.length){
     body.appendChild(el("h2","lsn-h2",t("Say it out loud","قولها بصوت عالٍ")));
     var say=el("div","say");
@@ -201,6 +219,20 @@ function render(lesson,levelData){
   if(lesson.exercises&&lesson.exercises.length){
     body.appendChild(el("h2","lsn-h2",t("Practise","تمرين")));
     lesson.exercises.forEach(function(x,i){ body.appendChild(exercise(x,i)); });
+  }
+  var rw=(lesson.review&&lesson.review.words)||[];
+  if(rw.length){
+    body.appendChild(el("h2","lsn-h2",t("Review","مراجعة")));
+    var rtb=el("table","words");
+    var rh=el("tr"); rh.appendChild(el("th",null,t("Arabic","العربي"))); rh.appendChild(el("th",null,t("English","الإنجليزي")));
+    rtb.appendChild(rh);
+    rw.forEach(function(w){
+      var tr=el("tr");
+      tr.appendChild(el("td","ar",w.ar));
+      tr.appendChild(el("td",null,w.en||""));
+      rtb.appendChild(tr);
+    });
+    body.appendChild(rtb);
   }
 }
 
@@ -248,6 +280,35 @@ function exercise(x,i){
         if(sel.dataset.k===b.dataset.k){sel.classList.remove("sel");sel.classList.add("ok");b.classList.add("ok");sel=null;}
         else{b.classList.add("no");setTimeout(function(){b.classList.remove("no");},700);}
       };
+    });
+  } else if(x.type==="fill"){
+    (x.options||[x.answer]).forEach(function(o){
+      var b=el("button","opt",o); b.type="button";
+      b.onclick=function(){
+        var ok=(o===x.answer);
+        b.className="opt "+(ok?"ok":"no");
+        if(ok){box.querySelectorAll("button.opt").forEach(function(s){if(s!==b)s.disabled=true;});}
+        var fb=box.querySelector(".fb");
+        if(!fb){fb=el("div","fb");box.appendChild(fb);}
+        fb.textContent=ok?(pick(x.note)||t("Correct.","صح.")):(t("Try again.","حاول تاني."));
+      };
+      box.appendChild(b);
+    });
+  } else if(x.type==="truefalse"){
+    var st=x.statement||{};
+    if(st.ar){var sa=el("div","bi-ar",st.ar);box.appendChild(sa);}
+    if(st.en){var se=el("div","bi-en",st.en);box.appendChild(se);}
+    [{v:true,label:t("True","صح")},{v:false,label:t("False","غلط")}].forEach(function(o){
+      var b=el("button","opt",o.label); b.type="button";
+      b.onclick=function(){
+        var ok=(o.v===!!x.answer);
+        b.className="opt "+(ok?"ok":"no");
+        if(ok){box.querySelectorAll("button.opt").forEach(function(s){if(s!==b)s.disabled=true;});}
+        var fb=box.querySelector(".fb");
+        if(!fb){fb=el("div","fb");box.appendChild(fb);}
+        fb.textContent=ok?(pick(x.note)||t("Correct.","صح.")):(pick(x.note)||t("Try again.","حاول تاني."));
+      };
+      box.appendChild(b);
     });
   } else if(x.type==="order"){
     var line=el("div","order-line");

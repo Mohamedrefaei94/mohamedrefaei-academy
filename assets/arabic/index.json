@@ -1,6 +1,6 @@
 {
-  "schema": "arabic-course-index/1",
-  "version": "1.0",
+  "schema": "arabic-course-index/2",
+  "version": "2.0",
   "generated": "2026-12-24",
   "section": {
     "title": {
@@ -26,13 +26,34 @@
         "en": "Level A1: Beginner"
       },
       "goal": {
-        "ar": "أَنْ تَقْرَأَ الحُرُوفَ وَتَنْطِقَهَا، وَأَنْ تُحَيِّيَ وَتُعَرِّفَ بِنَفْسِكَ، وَأَنْ تَقُولَ جُمَلًا اسْمِيَّةً بَسِيطَةً عَنْ نَفْسِكَ وَعَنْ أَشْيَاءَ حَوْلَكَ.",
-        "en": "Read and pronounce the Arabic letters, greet people and introduce yourself, and say simple nominal sentences about yourself and the things around you."
+        "ar": "أَنْ تَقْرَأَ الحُرُوفَ وَالحَرَكَاتِ، وَأَنْ تُحَيِّيَ وَتُعَرِّفَ بِنَفْسِكَ، وَأَنْ تَقُولَ جُمَلًا اسْمِيَّةً وَفِعْلِيَّةً بَسِيطَةً عَنْ نَفْسِكَ وَعَنْ أَشْيَاءَ حَوْلَكَ.",
+        "en": "Read the letters and the vowel marks, greet people and introduce yourself, and say simple nominal and verbal sentences about yourself and the things around you."
       },
-      "lessonCount": 20,
-      "readyCount": 1,
+      "lessonCount": 22,
+      "readyCount": 22,
       "readyLessons": [
-        "a1-01"
+        "a1-01",
+        "a1-02",
+        "a1-03",
+        "a1-04",
+        "a1-05",
+        "a1-06",
+        "a1-07",
+        "a1-08",
+        "a1-09",
+        "a1-10",
+        "a1-11",
+        "a1-12",
+        "a1-13",
+        "a1-14",
+        "a1-15",
+        "a1-16",
+        "a1-17",
+        "a1-18",
+        "a1-19",
+        "a1-20",
+        "a1-21",
+        "a1-22"
       ]
     },
     {
@@ -111,5 +132,6 @@
       "readyLessons": []
     }
   ],
-  "totalLessons": 105
+  "totalLessons": 107,
+  "totalReady": 22
 }

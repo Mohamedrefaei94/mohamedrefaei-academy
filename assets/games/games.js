@@ -284,7 +284,7 @@
     var left = h("div");
     if (!opts.hideTitle) {
       left.appendChild(h("div", "ag-title", esc(opts.title || "Academy Games")));
-      left.appendChild(h("div", "ag-sub", esc(opts.sub || "Pick a game and play. Every Arabic word comes with its English meaning.")));
+      left.appendChild(h("div", "ag-sub", esc(opts.sub || "")));
     }
     head.appendChild(left);
     var score = h("div", "ag-score");
@@ -296,8 +296,8 @@
     var controls = h("div", "ag-controls");
     var search = h("input", "ag-search");
     search.type = "search";
-    search.placeholder = "Search the games";
-    search.setAttribute("aria-label", "Search the games");
+    search.placeholder = "Search";
+    search.setAttribute("aria-label", "Search");
     var levels = h("div", "ag-levels-row");
     var curLevel = "all";
     var curQ = "";
@@ -365,7 +365,7 @@
     var SECTION_CARD = {
       id: "__questions", group: "islamic", section: true, icon: I.quiz, level: null,
       title: "Islamic Questions",
-      sub: "Beginner, Intermediate and Advanced. 10 questions a round, every answer with its source.",
+      sub: "",
       kind: "Islamic Questions"
     };
     /* one card per science, so the tab counts exactly what it shows and every science keeps its own games */
@@ -605,7 +605,7 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You read every letter with its vowel.", right === TOTAL ? 3 : 2); return; }
+        if (i >= TOTAL) { api.win(right + " / " + pool.length + ": " + right + " of " + TOTAL, "You read every letter with its vowel.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
         var r = roundFor(i);
         body.appendChild(arBlock(r.syllable, r.vowel ? r.vowel.label : "", "huge"));
@@ -659,7 +659,7 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You know the order of the letters.", right === TOTAL ? 3 : 2); return; }
+        if (i >= TOTAL) { api.win(right + " / " + pool.length + ": " + right + " of " + TOTAL, "You know the order of the letters.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
         var answer = LETTER28[i];
         body.appendChild(h("div", "ag-prompt ag-center", "Which letter is missing?"));
@@ -707,7 +707,7 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You can find any letter in the alphabet.", right === TOTAL ? 3 : 2); return; }
+        if (i >= TOTAL) { api.win(right + " / " + pool.length + ": " + right + " of " + TOTAL, "You can find any letter in the alphabet.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
         var r = roundFor(i);
         body.appendChild(h("div", "ag-prompt ag-center", "Find this letter"));
@@ -742,7 +742,7 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You know how a letter changes its shape.", right === TOTAL ? 3 : 2); return; }
+        if (i >= TOTAL) { api.win(right + " / " + pool.length + ": " + right + " of " + TOTAL, "You know how a letter changes its shape.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
         var r = roundFor(i);
         body.appendChild(h("div", "ag-prompt ag-center", "Which letter is this?"));
@@ -766,7 +766,7 @@
             setTimeout(step, 650);
           } else {
             btn.classList.add("wrong"); cue("no");
-            setFb(fb, false, "Try again. Compare the dots and the shape.");
+            setFb(fb, false, "Try again");
           }
         });
         body.appendChild(grid);
@@ -790,7 +790,7 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You know every letter by ear.", right === TOTAL ? 3 : 2); return; }
+        if (i >= TOTAL) { api.win(right + " / " + pool.length + ": " + right + " of " + TOTAL, "You know every letter by ear.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
         var r = roundFor(i, true);
         var advanced = levelIs() === "advanced";
@@ -806,7 +806,7 @@
             setTimeout(step, 750);
           } else {
             btn.classList.add("wrong"); cue("no");
-            setFb(fb, false, advanced ? "Try again. Is the vowel short or long?" : "Try again. Listen for the first sound.");
+            setFb(fb, false, advanced ? "Try again" : "Try again. Listen for the first sound.");
           }
         }));
       }
@@ -828,7 +828,7 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= TOTAL) { api.win("Well done: " + right + " of " + TOTAL, "You can hear a letter and find it.", right === TOTAL ? 3 : 2); return; }
+        if (i >= TOTAL) { api.win(right + " / " + pool.length + ": " + right + " of " + TOTAL, "You can hear a letter and find it.", right === TOTAL ? 3 : 2); return; }
         bar.set(i); api.meta("Letter " + (i + 1) + " of " + TOTAL);
         var r = roundFor(i);
         body.appendChild(h("div", "ag-prompt ag-center", "Listen, then tap the letter you heard"));
@@ -867,7 +867,7 @@
       function step() {
         clear(body); fb.className = "ag-fb";
         if (i >= rounds) {
-          api.win("Well done: " + right + " of " + rounds, "You built the words letter by letter.", right === rounds ? 3 : 2);
+          api.win(right + " / " + pool.length + ": " + right + " of " + rounds, "You built the words letter by letter.", right === rounds ? 3 : 2);
           return;
         }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
@@ -920,7 +920,7 @@
       function step() {
         clear(body); fb.className = "ag-fb";
         if (i >= rounds) {
-          api.win("Well done: " + right + " of " + rounds, "You know these words.", right === rounds ? 3 : 2);
+          api.win(right + " / " + pool.length + ": " + right + " of " + rounds, "You know these words.", right === rounds ? 3 : 2);
           return;
         }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
@@ -1007,7 +1007,7 @@
       function step() {
         clear(body); fb.className = "ag-fb";
         if (i >= rounds) {
-          api.win("Well done: " + right + " of " + rounds, "You found the hidden letters.", right === rounds ? 3 : 2);
+          api.win(right + " / " + pool.length + ": " + right + " of " + rounds, "You found the hidden letters.", right === rounds ? 3 : 2);
           return;
         }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
@@ -1130,7 +1130,7 @@
       function step() {
         clear(body); fb.className = "ag-fb";
         if (i >= pool.length) {
-          api.win("Well done: " + right + " of " + pool.length, "You know these ayahs.", right === pool.length ? 3 : 2);
+          api.win(right + " / " + pool.length, "", right === pool.length ? 3 : 2);
           return;
         }
         bar.set(i); api.meta("Ayah " + (i + 1) + " of " + pool.length);
@@ -1176,7 +1176,7 @@
       function step() {
         clear(body); fb.className = "ag-fb";
         if (i >= pool.length) {
-          api.win("Well done: " + right + " of " + pool.length, "You can place these ayahs.", right === pool.length ? 3 : 2);
+          api.win(right + " / " + pool.length, "", right === pool.length ? 3 : 2);
           return;
         }
         bar.set(i); api.meta("Ayah " + (i + 1) + " of " + pool.length);
@@ -1320,7 +1320,7 @@
         function step() {
           clear(body); fb.className = "ag-fb";
           if (i >= pool.length) {
-            api.win("Well done: " + right + " of " + pool.length, def.done || "You can hear it and read it.", right === pool.length ? 3 : 2);
+            api.win(right + " / " + pool.length, def.done || "", right === pool.length ? 3 : 2);
             return;
           }
           bar.set(i); api.meta("Word " + (i + 1) + " of " + pool.length);
@@ -1475,7 +1475,7 @@
       function step() {
         clear(body); fb.className = "ag-fb";
         if (i >= pool.length) {
-          api.win("Well done: " + right + " of " + pool.length, "You can write what you hear.", right === pool.length ? 3 : 2);
+          api.win(right + " / " + pool.length, "You can write what you hear.", right === pool.length ? 3 : 2);
           return;
         }
         bar.set(i); api.meta("Word " + (i + 1) + " of " + pool.length);
@@ -1505,7 +1505,7 @@
                 setFb(fb, true, "Yes: " + w.ar + " (" + w.en + ").");
                 setTimeout(step, 900);
               }
-            } else { cue("no"); setFb(fb, false, "Not yet. Listen again and start with the first letter."); }
+            } else { cue("no"); setFb(fb, false, "Try again"); }
           };
           tiles.appendChild(b);
         });
@@ -1791,7 +1791,7 @@
     var left = h("div");
     if (!opts.hideTitle) {
       left.appendChild(h("div", "ag-title", "Islamic Questions"));
-      left.appendChild(h("div", "ag-sub", "Choose a science, then a section and a level. Each round is ten questions, and every answer comes with a short explanation and its source."));
+      left.appendChild(h("div", "ag-sub", ""));
     }
     head.appendChild(left);
     var score = h("div", "ag-score");
@@ -1814,7 +1814,7 @@
     function loading(txt) {
       var d = h("div", "ag-loading");
       d.appendChild(h("span", "ag-spin", ""));
-      d.appendChild(h("span", "", txt || "Loading the questions\u2026"));
+      d.appendChild(h("span", "", txt || "Loading\u2026"));
       return d;
     }
 
@@ -1841,7 +1841,7 @@
         c.appendChild(h("p", "", ready
           ? (m.items.toLocaleString ? m.items.toLocaleString("en-US") : m.items) + " questions in " + ((m.games || 0).toLocaleString ? (m.games || 0).toLocaleString("en-US") : (m.games || 0)) + (m.games === 1 ? " set" : " sets") + ", " + sectionsOf(id).length + (sectionsOf(id).length === 1 ? " section" : " sections") + "."
           : "Coming soon."));
-        var b = h("button", "ag-btn", ready ? "Choose this science" : "Coming soon");
+        var b = h("button", "ag-btn", ready ? "Choose" : "Coming soon");
         b.disabled = !ready;
         b.onclick = function () { sectionsScreen(id); };
         c.appendChild(b);
@@ -1855,11 +1855,11 @@
       var m = metaOf(id), list = sectionsOf(id);
       clear(body);
       body.appendChild(h("div", "ag-prompt ag-center", m.title));
-      if (!list.length) { body.appendChild(h("div", "ag-empty", "No section is ready yet.")); backRow("Sciences", sciencesScreen); return; }
+      if (!list.length) { body.appendChild(h("div", "ag-empty", "Coming soon")); backRow("Sciences", sciencesScreen); return; }
       var search = h("input", "ag-search");
       search.type = "search";
-      search.placeholder = "Search the sections";
-      search.setAttribute("aria-label", "Search the sections");
+      search.placeholder = "Search";
+      search.setAttribute("aria-label", "Search");
       body.appendChild(search);
       var grid = h("div", "ag-levels");
       list.forEach(function (sec) {
@@ -1867,7 +1867,7 @@
         var c = h("div", "ag-level" + (ready ? "" : " off"));
         c.setAttribute("data-title", (sec.title || "").toLowerCase());
         c.appendChild(h("h3", "", esc(sec.title)));
-        c.appendChild(h("p", "", ready ? (sec.items + (sec.items === 1 ? " question" : " questions") + (sec.level ? " \u00b7 " + sec.level : "")) : "Not ready yet."));
+        c.appendChild(h("p", "", ready ? (sec.items + (sec.items === 1 ? " question" : " questions") + (sec.level ? " \u00b7 " + sec.level : "")) : "Coming soon"));
         var b = h("button", "ag-btn", ready ? "Open" : "Coming soon");
         b.disabled = !ready;
         b.onclick = function () { openSection(id, sec.id); };
@@ -1919,8 +1919,8 @@
         gs.forEach(function (g) { n += (g.questions || []).length; });
         var c = h("div", "ag-level" + (n ? "" : " off"));
         c.appendChild(h("h3", "", esc(lv.title)));
-        c.appendChild(h("p", "", n ? (n + (n === 1 ? " question" : " questions") + " ready.") : "Not ready yet."));
-        var b = h("button", "ag-btn", n ? "Start: " + Math.min(n, PER_ROUND) + " questions" : "Coming soon");
+        c.appendChild(h("p", "", n ? (n + (n === 1 ? " question" : " questions") + " ready.") : "Coming soon"));
+        var b = h("button", "ag-btn", n ? "Start" : "Coming soon");
         b.disabled = !n;
         b.onclick = function () { round(id, secId, lv.id, data); };
         c.appendChild(b);
@@ -2102,7 +2102,7 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= rounds) { api.win("Well done: " + right + " of " + rounds, "You know these words by ear.", right === rounds ? 3 : 2); return; }
+        if (i >= rounds) { api.win(right + " / " + pool.length + ": " + right + " of " + rounds, "You know these words by ear.", right === rounds ? 3 : 2); return; }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
         var w = pool[i];
         var others = pool.filter(function (x) { return x.bare !== w.bare && x.key !== w.key; });
@@ -2184,11 +2184,11 @@
             setFb(fb, true, "A pair: " + c.w.ar + " \u2014 " + c.w.en + ".");
             first = null;
             if (matched === pool.length) {
-              api.win("Well done: " + tries + " tries", "You matched every word with its picture.", tries <= pool.length + 2 ? 3 : 2);
+              api.win(right + " / " + pool.length + ": " + tries + " tries", "You matched every word with its picture.", tries <= pool.length + 2 ? 3 : 2);
             }
           } else {
             cue("no");
-            setFb(fb, false, "Not a pair. Try again.");
+            setFb(fb, false, "Try again");
             lock = true;
             var a = first.b;
             first = null;
@@ -2216,7 +2216,7 @@
       stage.appendChild(fb);
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= rounds) { api.win("Well done: " + right + " of " + rounds, "You can read a word in parts.", right === rounds ? 3 : 2); return; }
+        if (i >= rounds) { api.win(right + " / " + pool.length + ": " + right + " of " + rounds, "You can read a word in parts.", right === rounds ? 3 : 2); return; }
         bar.set(i); api.meta("Word " + (i + 1) + " of " + rounds);
         var w = pool[i];
         var chunks = chunksOf(w.ar);
@@ -2266,7 +2266,7 @@
       var NAMES = { "\u064E": "Fatha", "\u0650": "Kasra", "\u064F": "Damma" };
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= rounds) { api.win("Well done: " + right + " of " + rounds, "You can see the short vowels.", right === rounds ? 3 : 2); return; }
+        if (i >= rounds) { api.win(right + " / " + pool.length + ": " + right + " of " + rounds, "You can see the short vowels.", right === rounds ? 3 : 2); return; }
         bar.set(i); api.meta("Word " + (i + 1) + " of " + rounds);
         var w = pool[i], m = firstMark(w.ar);
         body.appendChild(h("div", "ag-prompt ag-center", "Which short vowel is on the first letter?"));
@@ -2314,7 +2314,7 @@
       var shuffled = ordered(pool, "firstletter");
       function step() {
         clear(body); fb.className = "ag-fb";
-        if (i >= rounds) { api.win("Well done: " + right + " of " + rounds, "You hear the first letter of a word.", right === rounds ? 3 : 2); return; }
+        if (i >= rounds) { api.win(right + " / " + pool.length + ": " + right + " of " + rounds, "You hear the first letter of a word.", right === rounds ? 3 : 2); return; }
         bar.set(i); api.meta("Round " + (i + 1) + " of " + rounds);
         var w = shuffled[i % shuffled.length];
         var letter = bareWord(w.ar).charAt(0);
