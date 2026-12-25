@@ -32,7 +32,20 @@ def keys(level):
     return out
 
 
+def known_idle():
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "audio-idle.txt")
+    if not os.path.exists(path):
+        return set()
+    out = set()
+    for line in open(path, encoding="utf-8"):
+        line = line.strip()
+        if line and not line.startswith("#"):
+            out.add(line)
+    return out
+
+
 def main():
+    known = known_idle()
     disk = set(os.listdir(os.path.join(AR, "audio")))
     disk.discard("README.txt")
     asked = set()
@@ -42,9 +55,10 @@ def main():
         asked |= k
         mine = set(f for f in disk if f.startswith(lv + "-"))
         missing = sorted(f for f in k if f not in disk)
-        idle = sorted(f for f in mine if f not in k)
-        print("%s | clips: %d | asked: %d | asked but missing: %d | on disk but never asked: %d"
-              % (lv.upper(), len(mine), len(k), len(missing), len(idle)))
+        idle = sorted(f for f in mine if f not in k and f not in known)
+        skipped = sorted(f for f in mine if f not in k and f in known)
+        print("%s | clips: %d | asked: %d | asked but missing: %d | on disk but never asked: %d | known idle: %d"
+              % (lv.upper(), len(mine), len(k), len(missing), len(idle), len(skipped)))
         for f in missing[:5]:
             print("   missing:", f)
         for f in idle[:5]:

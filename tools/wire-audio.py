@@ -13,6 +13,16 @@ import json, os, sys
 AR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "arabic")
 
 
+AR_MARKS = "\u064b\u064c\u064d\u064e\u064f\u0650\u0651\u0652\u0653\u0654\u0655\u0656\u0657\u0658\u0670\u06d6\u06d7\u06d8\u06d9\u06da\u06db\u06dc\u06dd\u06de\u06df\u06e0\u06e1\u06e2\u06e3\u06e4\u06e5\u06e6\u06e7\u06e8\u06e9\u06ea\u06eb\u06ec\u06ed\u0640"
+
+
+def norm_ar(t):
+    """Compare Arabic by its letters alone: the recordings and the lesson files
+    do not always carry the same vowels."""
+    t = "".join(ch for ch in (t or "") if ch not in AR_MARKS)
+    return " ".join(t.split())
+
+
 def prune(lesson, have, counter):
     """Drop an `audio` key whose clip is not on the server: a dead play button is
     worse than the quiet line that says the recording is coming."""
@@ -69,6 +79,37 @@ def main():
                 put(c, "%s-c%02d.mp3" % (lid, m + 1))
             for m, x in enumerate(((l.get("rule") or {}).get("examples") or [])):
                 put(x, "%s-r%02d.mp3" % (lid, m + 1))
+            for m, w in enumerate(l.get("extra_vocab") or []):
+                put(w, "%s-e%02d.mp3" % (lid, m + 1))
+            for n, st in enumerate(l.get("stories") or []):
+                for m, line in enumerate(st.get("lines") or []):
+                    put(line, "%s-h%02d-%02d.mp3" % (lid, n + 1, m + 1))
+        # second pass: match by text, for the clips whose file name no longer
+        # follows the element's position (a story that was merged, for example)
+        bytext = {}
+        for f in idx.get("files", []):
+            if f["file"] in have:
+                bytext.setdefault(norm_ar(f.get("ar")), []).append(f["file"])
+        taken = set()
+        for l in d.get("lessons", []):
+            for key, lines in (("stories", None), ("dialogue", "lines"), ("reading", "text")):
+                for blk in l.get(key) or []:
+                    for line in (blk.get("lines") if key != "reading" else blk.get("text")) or []:
+                        if line.get("audio"):
+                            continue
+                        cand = [f for f in bytext.get(norm_ar(line.get("ar")), []) if f not in taken]
+                        if cand:
+                            line["audio"] = cand[0]
+                            taken.add(cand[0])
+                            wired += 1
+            for w in l.get("extra_vocab") or []:
+                if w.get("audio"):
+                    continue
+                cand = [f for f in bytext.get(norm_ar(w.get("ar")), []) if f not in taken]
+                if cand:
+                    w["audio"] = cand[0]
+                    taken.add(cand[0])
+                    wired += 1
         json.dump(d, open(lpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         totals[lv] = (len(have), wired)
         print(lv, "clips on disk:", len(have), "| newly wired:", wired, "| dead keys removed:", pruned[0])

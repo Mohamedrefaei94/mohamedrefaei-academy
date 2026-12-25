@@ -1106,12 +1106,14 @@
     {
      "ar": "حَشْو",
      "en": "padding",
-     "pron": "ḥashw"
+     "pron": "ḥashw",
+     "audio": "c2-14-w12.mp3"
     },
     {
      "ar": "تَحْيُّز",
      "en": "bias",
-     "pron": "taḥayyuz"
+     "pron": "taḥayyuz",
+     "audio": "c2-01-w12.mp3"
     },
     {
      "ar": "خِصَام",
@@ -1126,7 +1128,8 @@
     {
      "ar": "تَقْدِير",
      "en": "a grade",
-     "pron": "taqdīr"
+     "pron": "taqdīr",
+     "audio": "c2-13-w17.mp3"
     },
     {
      "ar": "لَجْنَة",
@@ -1152,7 +1155,12 @@
       },
       {
        "ar": "فَقَالَ النَّبِيُّ ﷺ: قَطَعْتَ عُنُقَ صَاحِبِكَ.",
-       "en": "The Prophet ﷺ said: you have cut your companion's neck."
+       "en": "The Prophet ﷺ said: you have cut your companion's neck.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:2662"
+       }
       },
       {
        "ar": "فَالمَدْحُ الزَّائِدُ يُفْسِدُ النَّفْسَ وَيُغْلِقُ بَابَ الإِصْلَاحِ.",
@@ -1227,7 +1235,12 @@
       },
       {
        "ar": "فَقَالَ النَّبِيُّ ﷺ: إِنَّ لِصَاحِبِ الحَقِّ مَقَالًا.",
-       "en": "The Prophet ﷺ said: the owner of a right has a say."
+       "en": "The Prophet ﷺ said: the owner of a right has a say.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:2401"
+       }
       },
       {
        "ar": "ثُمَّ أَمَرَ لَهُ بِحَقِّهِ وَزَادَهُ.",
@@ -2622,7 +2635,8 @@
     {
      "ar": "مَسْوَدَّة",
      "en": "a draft",
-     "pron": "maswadda"
+     "pron": "maswadda",
+     "audio": "c2-02-w03.mp3"
     },
     {
      "ar": "رَابِط",
@@ -2657,7 +2671,8 @@
     {
      "ar": "نُسْخَة",
      "en": "a version",
-     "pron": "nuskha"
+     "pron": "nuskha",
+     "audio": "c2-02-w04.mp3"
     }
    ],
    "stories": [
@@ -2669,7 +2684,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّ مِنَ البَيَانِ لَسِحْرًا.",
-       "en": "The Prophet ﷺ said: some eloquence is indeed magic."
+       "en": "The Prophet ﷺ said: some eloquence is indeed magic.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:5146"
+       }
       },
       {
        "ar": "فَالكَلِمَةُ المُخْتَارَةُ تَبْلُغُ مَا لَا تَبْلُغُهُ كَثْرَةُ الكَلَامِ.",
@@ -2740,7 +2760,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: وَالكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ.",
-       "en": "The Prophet ﷺ said: and the good word is a charity."
+       "en": "The Prophet ﷺ said: and the good word is a charity.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:2989"
+       }
       },
       {
        "ar": "فَالكَلِمَةُ القَلِيلَةُ الطَّيِّبَةُ تَنْفَعُ أَكْثَرَ مِنْ خُطْبَةٍ طَوِيلَةٍ قَاسِيَةٍ.",
@@ -4183,21 +4208,36 @@
    "stories": [
     {
      "title": {
-      "ar": "لَا تَجْعَلْنِي لِلَّهِ نِدًّا",
-      "en": "Do not set me as a peer to Allah"
+      "ar": "مَا شَاءَ اللهُ ثُمَّ شَاءَ فُلَانٌ",
+      "en": "What Allah wills, then so and so wills"
      },
      "lines": [
       {
-       "ar": "قَالَ رَجُلٌ لِلنَّبِيِّ ﷺ: مَا شَاءَ اللهُ وَشِئْتَ.",
-       "en": "A man said to the Prophet ﷺ: what Allah wills and you will."
+       "ar": "قَالَ رَجُلٌ: مَا شَاءَ اللهُ وَشَاءَ فُلَانٌ.",
+       "en": "A man said: what Allah wills and so and so wills.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/abudawud:4980"
+       }
       },
       {
-       "ar": "فَقَالَ النَّبِيُّ ﷺ: أَجَعَلْتَنِي لِلَّهِ نِدًّا؟",
-       "en": "The Prophet ﷺ said: have you set me as a peer to Allah?"
+       "ar": "فَقَالَ النَّبِيُّ ﷺ: لَا تَقُولُوا ذَلِكَ.",
+       "en": "The Prophet ﷺ said: do not say that.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/abudawud:4980"
+       }
       },
       {
-       "ar": "وَقَالَ: قُلْ مَا شَاءَ اللهُ وَحْدَهُ.",
-       "en": "And he said: say, what Allah alone wills."
+       "ar": "وَلَكِنْ قُولُوا: مَا شَاءَ اللهُ ثُمَّ شَاءَ فُلَانٌ.",
+       "en": "But say: what Allah wills, then so and so wills.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/abudawud:4980"
+       }
       },
       {
        "ar": "فَكَلِمَةٌ وَاحِدَةٌ تَحْمِلُ مَعْنًى خَطِيرًا، وَلِذَلِكَ يُنْكَرُ مِثْلُهَا.",
@@ -4210,8 +4250,8 @@
      },
      "glossary": [
       {
-       "ar": "نِدّ",
-       "en": "a peer"
+       "ar": "فُلَان",
+       "en": "so and so"
       },
       {
        "ar": "خَطِير",
@@ -4235,16 +4275,20 @@
        "ar": "مَاذَا أَنْكَرَ النَّبِيُّ ﷺ؟",
        "en": "What did the Prophet ﷺ disapprove of?",
        "answer": {
-        "ar": "أَنْ يُجْعَلَ نِدًّا لِلَّهِ.",
-        "en": "That he be set as a peer to Allah."
+        "ar": "أَنْ يُقَالَ: مَا شَاءَ اللهُ وَشَاءَ فُلَانٌ.",
+        "en": "Saying: what Allah wills and so and so wills."
+       },
+       "prompt": {
+        "ar": "مَاذَا أَنْكَرَ النَّبِيُّ ﷺ؟",
+        "en": "What did the Prophet ﷺ reject?"
        }
       },
       {
        "ar": "مَاذَا أَمَرَهُ أَنْ يَقُولَ؟",
        "en": "What did he command him to say?",
        "answer": {
-        "ar": "مَا شَاءَ اللهُ وَحْدَهُ.",
-        "en": "What Allah alone wills."
+        "ar": "مَا شَاءَ اللهُ ثُمَّ شَاءَ فُلَانٌ.",
+        "en": "What Allah wills, then so and so wills."
        }
       }
      ],
@@ -5675,7 +5719,8 @@
     {
      "ar": "اِسْتِعْمَال",
      "en": "usage",
-     "pron": "istiʿmāl"
+     "pron": "istiʿmāl",
+     "audio": "c2-03-w26.mp3"
     },
     {
      "ar": "جَدْوَل",
@@ -5690,12 +5735,14 @@
     {
      "ar": "لاَزِم",
      "en": "intransitive",
-     "pron": "lāzim"
+     "pron": "lāzim",
+     "audio": "c2-13-w19.mp3"
     },
     {
      "ar": "مُتَعَدٍّ",
      "en": "transitive",
-     "pron": "mutaʿaddin"
+     "pron": "mutaʿaddin",
+     "audio": "c2-13-w20.mp3"
     },
     {
      "ar": "يُدَوِّنُ",
@@ -5720,7 +5767,12 @@
       },
       {
        "ar": "فَقَالَ النَّبِيُّ ﷺ: أَمَا أَنَا فَأَصُومُ وَأُفْطِرُ، وَأُصَلِّي وَأَنَامُ.",
-       "en": "The Prophet ﷺ said: as for me, I fast and break the fast, I pray and I sleep."
+       "en": "The Prophet ﷺ said: as for me, I fast and break the fast, I pray and I sleep.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/muslim:1156"
+       }
       },
       {
        "ar": "وَقَالَ: فَمَنْ رَغِبَ عَنْ سُنَّتِي فَلَيْسَ مِنِّي.",
@@ -5783,11 +5835,21 @@
      "lines": [
       {
        "ar": "جَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ فَقَالَ: أَوْصِنِي.",
-       "en": "A man came to the Prophet ﷺ and said: advise me."
+       "en": "A man came to the Prophet ﷺ and said: advise me.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:6116"
+       }
       },
       {
        "ar": "فَقَالَ ﷺ: لَا تَغْضَبْ.",
-       "en": "The Prophet ﷺ said: do not be angry."
+       "en": "The Prophet ﷺ said: do not be angry.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:6116"
+       }
       },
       {
        "ar": "فَرَدَّدَ الرَّجُلُ مَرَّاتٍ، وَالنَّبِيُّ ﷺ يَقُولُ: لَا تَغْضَبْ.",
@@ -7268,7 +7330,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ اِمْرِئٍ مَا نَوَى.",
-       "en": "The Prophet ﷺ said: acts are only by intentions, and each man has only what he intended."
+       "en": "The Prophet ﷺ said: acts are only by intentions, and each man has only what he intended.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:1"
+       }
       },
       {
        "ar": "فَقَصَرَ ﷺ قِيمَةَ العَمَلِ فِي نِيَّتِهِ لَا فِي صُورَتِهِ.",
@@ -7339,7 +7406,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّمَا أَنَا قَاسِمٌ وَاللهُ يُعْطِي.",
-       "en": "The Prophet ﷺ said: I am only a divider, and Allah gives."
+       "en": "The Prophet ﷺ said: I am only a divider, and Allah gives.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:71"
+       }
       },
       {
        "ar": "فَقَصَرَ ﷺ فِعْلَهُ فِي القِسْمَةِ وَنَسَبَ العَطَاءَ إِلَى اللهِ.",
@@ -8917,7 +8989,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: أُوتِيتُ جَوَامِعَ الكَلِمِ.",
-       "en": "The Prophet ﷺ said: I have been given the comprehensive words."
+       "en": "The Prophet ﷺ said: I have been given the comprehensive words.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:7013"
+       }
       },
       {
        "ar": "فَكَانَ كَلَامُهُ قَلِيلًا وَمَعْنَاهُ كَثِيرٌ.",
@@ -8988,7 +9065,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: مَنْ كَانَ يُؤْمِنُ بِاللهِ وَاليَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ.",
-       "en": "The Prophet ﷺ said: whoever believes in Allah and the Last Day, let him say good or be silent."
+       "en": "The Prophet ﷺ said: whoever believes in Allah and the Last Day, let him say good or be silent.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:6018"
+       }
       },
       {
        "ar": "فَالصَّمْتُ أَيْجَزُ مِنْ كَلَامٍ لَا خَيْرَ فِيهِ.",
@@ -10134,7 +10216,8 @@
       },
       {
        "ar": "لَيْتَ الشَّبَابَ يَعُودُ.",
-       "en": "Would that youth returned."
+       "en": "Would that youth returned.",
+       "audio": "c2-07-r06.mp3"
       },
       {
        "ar": "وَمِثَالًا لِلنِّدَاءِ؟",
@@ -10567,15 +10650,30 @@
      "lines": [
       {
        "ar": "قَالَ رَجُلٌ لِلنَّبِيِّ ﷺ: يَا رَسُولَ اللهِ، قُلْ لِي فِي الإِسْلَامِ قَوْلًا لَا أَسْأَلُ عَنْهُ أَحَدًا غَيْرَكَ.",
-       "en": "A man said to the Prophet ﷺ: messenger of Allah, tell me something about Islam that I will not ask anyone but you."
+       "en": "A man said to the Prophet ﷺ: messenger of Allah, tell me something about Islam that I will not ask anyone but you.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/muslim:38"
+       }
       },
       {
        "ar": "فَقَالَ ﷺ: قُلْ آمَنْتُ بِاللهِ ثُمَّ اسْتَقِمْ.",
-       "en": "The Prophet ﷺ said: say, I believe in Allah, then be steadfast."
+       "en": "The Prophet ﷺ said: say, I believe in Allah, then be steadfast.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/muslim:38"
+       }
       },
       {
        "ar": "فَفِي الجُمْلَةِ إِنْشَاءٌ طَلَبِيٌّ: «قُلْ»، وَ«اسْتَقِمْ».",
-       "en": "In the sentence there is a request-type non-statement: «say» and «be steadfast»."
+       "en": "In the sentence there is a request-type non-statement: «say» and «be steadfast».",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/muslim:38"
+       }
       },
       {
        "ar": "فَالتَّعْلِيمُ بِالأَمْرِ، وَالِاسْتِقَامَةُ بِالعَمَلِ.",
@@ -10642,7 +10740,12 @@
       },
       {
        "ar": "فَقَالَ ﷺ: الصَّلَاةُ لِوَقْتِهَا.",
-       "en": "The Prophet ﷺ said: prayer at its time."
+       "en": "The Prophet ﷺ said: prayer at its time.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:527"
+       }
       },
       {
        "ar": "قَالَ: ثُمَّ أَيٌّ؟ قَالَ: بِرُّ الوَالِدَيْنِ.",
@@ -12190,7 +12293,8 @@
     {
      "ar": "مَوْعِظَة",
      "en": "admonition",
-     "pron": "mawʿiẓa"
+     "pron": "mawʿiẓa",
+     "audio": "c2-09-w09.mp3"
     },
     {
      "ar": "أَنْشَدَ",
@@ -12211,8 +12315,13 @@
      },
      "lines": [
       {
-       "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّ مِنَ الشِّعْرِ لَحِكْمَةً.",
-       "en": "The Prophet ﷺ said: in poetry there is wisdom."
+       "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّ مِنَ الشِّعْرِ حِكْمَةً.",
+       "en": "The Prophet ﷺ said: in poetry there is wisdom.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:6145"
+       }
       },
       {
        "ar": "فَلَيْسَ الشِّعْرُ كُلُّهُ لَهْوًا، فَمِنْهُ مَا يَنْفَعُ النَّاسَ.",
@@ -12287,7 +12396,12 @@
       },
       {
        "ar": "فَقَالَ لَهُ النَّبِيُّ ﷺ: اُهْجُهُمْ وَجِبْرِيلُ مَعَكَ.",
-       "en": "The Prophet ﷺ said to him: satirise them, and Gabriel is with you."
+       "en": "The Prophet ﷺ said to him: satirise them, and Gabriel is with you.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:3213"
+       }
       },
       {
        "ar": "فَكَانَ الشِّعْرُ سِلَاحًا فِي مَوْضِعِهِ.",
@@ -13812,7 +13926,8 @@
     {
      "ar": "سَجْع",
      "en": "rhymed prose",
-     "pron": "sajʿ"
+     "pron": "sajʿ",
+     "audio": "c2-09-w07.mp3"
     },
     {
      "ar": "تَكَلُّف",
@@ -13866,8 +13981,8 @@
        "en": "People wrote down his words because of their fewness and general benefit."
       },
       {
-       "ar": "وَقَالَ فِي وَصِيَّةٍ لَهُ: اِتَّقِ اللهَ، فَإِنَّ التَّقْوَى أَصْلُ كُلِّ خَيْرٍ.",
-       "en": "He said in an advice of his: fear Allah, for piety is the root of every good."
+       "ar": "وَكَانَ يَقُولُ القَلِيلَ فَيُحْفَظُ عَنْهُ، وَيَتْرُكُ الكَثِيرَ فَلَا يُرْوَى.",
+       "en": "He would say little and it was remembered from him, and leave much and it was not reported."
       },
       {
        "ar": "فَالكَلِمَةُ القَلِيلَةُ تَبْقَى بَعْدَ صَاحِبِهَا سِنِينَ.",
@@ -13880,12 +13995,12 @@
      },
      "glossary": [
       {
-       "ar": "وَصِيَّة",
-       "en": "an advice"
+       "ar": "عُمُوم",
+       "en": "general scope"
       },
       {
-       "ar": "تَقْوَى",
-       "en": "piety"
+       "ar": "يُحْفَظُ",
+       "en": "is remembered"
       },
       {
        "ar": "يَكْتُبُونَ",
@@ -13913,8 +14028,12 @@
        "ar": "مَا وَصِيَّتُهُ؟",
        "en": "What was his advice?",
        "answer": {
-        "ar": "اِتَّقِ اللهَ فَإِنَّ التَّقْوَى أَصْلُ كُلِّ خَيْرٍ.",
-        "en": "Fear Allah, for piety is the root of every good."
+        "ar": "القَلِيلُ مِنْ كَلَامِهِ.",
+        "en": "The little of his speech."
+       },
+       "prompt": {
+        "ar": "مَاذَا يُحْفَظُ عَنِ ابْنِ مَسْعُودٍ؟",
+        "en": "What is remembered of Ibn Mas'ud?"
        }
       }
      ],
@@ -13930,11 +14049,21 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ لِابْنِ عَبَّاسٍ: اِحْفَظِ اللهَ يَحْفَظْكَ.",
-       "en": "The Prophet ﷺ said to Ibn Abbas: guard Allah and He guards you."
+       "en": "The Prophet ﷺ said to Ibn Abbas: guard Allah and He guards you.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/tirmidhi:2516"
+       }
       },
       {
        "ar": "وَقَالَ: اِحْفَظِ اللهَ تَجِدْهُ أَمَامَكَ.",
-       "en": "And he said: guard Allah and you will find Him before you."
+       "en": "And he said: guard Allah and you will find Him before you.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/tirmidhi:2516"
+       }
       },
       {
        "ar": "فَكَانَتْ هَذِهِ الكَلِمَاتُ حِكْمَةً يَحْفَظُهَا الصِّغَارُ وَالكِبَارُ.",
@@ -15482,12 +15611,14 @@
     {
      "ar": "شَاشَة",
      "en": "a screen",
-     "pron": "shāsha"
+     "pron": "shāsha",
+     "audio": "c2-10-w03.mp3"
     },
     {
      "ar": "حَسْرَة",
      "en": "regret",
-     "pron": "ḥasra"
+     "pron": "ḥasra",
+     "audio": "c2-10-w04.mp3"
     },
     {
      "ar": "يُنْجَزُ",
@@ -15504,7 +15635,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ لِرَجُلٍ يَعِظُهُ: كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ أَوْ عَابِرُ سَبِيلٍ.",
-       "en": "The Prophet ﷺ said to a man he was advising: be in the world as if you were a stranger or a traveller on a road."
+       "en": "The Prophet ﷺ said to a man he was advising: be in the world as if you were a stranger or a traveller on a road.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:6416"
+       }
       },
       {
        "ar": "فَالدُّنْيَا مَحَطَّةٌ لَا مَنْزِلُ إِقَامَةٍ.",
@@ -16548,7 +16684,8 @@
       },
       {
        "ar": "أَتَحَدَّثُ إِلَيْكُمُ اليَوْمَ عَنْ وَقْتِ الطَّالِبِ كَيْفَ يَضِيعُ.",
-       "en": "I speak to you today about the student's time and how it is lost."
+       "en": "I speak to you today about the student's time and how it is lost.",
+       "audio": "c2-11-r01.mp3"
       },
       {
        "ar": "ثُمَّ مَاذَا؟",
@@ -17114,7 +17251,8 @@
     {
      "ar": "نَبْرَة",
      "en": "tone",
-     "pron": "nabra"
+     "pron": "nabra",
+     "audio": "c2-11-w16.mp3"
     },
     {
      "ar": "اِفْتِتَاح",
@@ -17129,7 +17267,8 @@
     {
      "ar": "تَرْتِيب",
      "en": "order",
-     "pron": "tartīb"
+     "pron": "tartīb",
+     "audio": "c2-02-w05.mp3"
     },
     {
      "ar": "أُخَالِفُكَ",
@@ -17232,7 +17371,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّ الرَّجُلَ لَيَتَكَلَّمُ بِالكَلِمَةِ لَا يَتَبَيَّنُ فِيهَا فَيَهْوِي بِهَا فِي النَّارِ.",
-       "en": "The Prophet ﷺ said: a man may speak a word without weighing it and be thrown by it into the Fire."
+       "en": "The Prophet ﷺ said: a man may speak a word without weighing it and be thrown by it into the Fire.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:6478"
+       }
       },
       {
        "ar": "فَالكَلِمَةُ قَبْلَ أَنْ تُقَالَ تُوزَنُ.",
@@ -18772,22 +18916,26 @@
     {
      "ar": "أُطْرُوحَة",
      "en": "a thesis",
-     "pron": "uṭrūḥa"
+     "pron": "uṭrūḥa",
+     "audio": "c2-12-w02.mp3"
     },
     {
      "ar": "مُعَارِض",
      "en": "an opponent",
-     "pron": "muʿāriḍ"
+     "pron": "muʿāriḍ",
+     "audio": "c2-12-w05.mp3"
     },
     {
      "ar": "إِحْصَاء",
      "en": "statistic",
-     "pron": "iḥṣāʾ"
+     "pron": "iḥṣāʾ",
+     "audio": "c2-12-w09.mp3"
     },
     {
      "ar": "تَعْمِيم",
      "en": "generalisation",
-     "pron": "taʿmīm"
+     "pron": "taʿmīm",
+     "audio": "c2-12-w15.mp3"
     },
     {
      "ar": "حَمَاسَة",
@@ -18819,7 +18967,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: البَيِّنَةُ عَلَى المُدَّعِي، وَاليَمِينُ عَلَى مَنْ أَنْكَرَ.",
-       "en": "The Prophet ﷺ said: the proof is on the claimant, and the oath on the one who denies."
+       "en": "The Prophet ﷺ said: the proof is on the claimant, and the oath on the one who denies.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/tirmidhi:1341"
+       }
       },
       {
        "ar": "فَمَنْ طَلَبَ حَقًّا فَعَلَيْهِ أَنْ يُثْبِتَهُ بِدَلِيلٍ.",
@@ -18890,7 +19043,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: أَبُو عُبَيْدَةَ أَمِينُ هَذِهِ الأُمَّةِ.",
-       "en": "The Prophet ﷺ said: Abu Ubayda is the trustee of this community."
+       "en": "The Prophet ﷺ said: Abu Ubayda is the trustee of this community.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:3744"
+       }
       },
       {
        "ar": "فَكَانَ يُرْسَلُ فِي الأَمْوَالِ وَالحُقُوقِ لِأَمَانَتِهِ.",
@@ -20490,7 +20648,12 @@
      "lines": [
       {
        "ar": "قَرَأَ طَالِبٌ آيَةً فَقَالَ: «إِنَّ اللهَ غَفُورٌ رَحِيمٌ» بِكَسْرِ الهَمْزَةِ.",
-       "en": "A student read a verse and said \"inna Allāha ghafūrun raḥīm\" with the hamza in the kasra form."
+       "en": "A student read a verse and said \"inna Allāha ghafūrun raḥīm\" with the hamza in the kasra form.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://quran.com/2/173"
+       }
       },
       {
        "ar": "فَقَالَ المُعَلِّمُ: أَحْسَنْتَ، فَهَذِهِ جُمْلَةٌ مُبْتَدَأَةٌ.",
@@ -20498,7 +20661,12 @@
       },
       {
        "ar": "ثُمَّ قَرَأَ آخَرُ: «أَنَّ اللهَ غَفُورٌ رَحِيمٌ» بِفَتْحِ الهَمْزَةِ فِي مَوْضِعِ نَصْبٍ.",
-       "en": "Then another read \"anna Allāha\" with the hamza in the fatha form, in the accusative place."
+       "en": "Then another read \"anna Allāha\" with the hamza in the fatha form, in the accusative place.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://quran.com/5/98"
+       }
       },
       {
        "ar": "فَقَالَ المُعَلِّمُ: لَا تَقْرَأْهَا مُبْتَدَأَةً، فَالمَوْضِعُ يَغَيَّرُ بِالحَرْفِ.",
@@ -20627,17 +20795,20 @@
     {
      "ar": "عَلَامَة",
      "en": "sign (of case)",
-     "pron": "ʿalāma"
+     "pron": "ʿalāma",
+     "audio": "c2-13-w15.mp3"
     },
     {
      "ar": "جُمْلَة",
      "en": "sentence",
-     "pron": "jumla"
+     "pron": "jumla",
+     "audio": "c2-02-w13.mp3"
     },
     {
      "ar": "مَحَلّ",
      "en": "grammatical place",
-     "pron": "maḥall"
+     "pron": "maḥall",
+     "audio": "c2-13-w16.mp3"
     },
     {
      "ar": "تَقْدِير",
@@ -21987,7 +22158,8 @@
     {
      "ar": "خُلَاصَة",
      "en": "summary",
-     "pron": "khulāṣa"
+     "pron": "khulāṣa",
+     "audio": "c2-11-w15.mp3"
     },
     {
      "ar": "اِخْتِبَار",
@@ -22007,7 +22179,8 @@
     {
      "ar": "إِشَارَة",
      "en": "note, marking",
-     "pron": "ishāra"
+     "pron": "ishāra",
+     "audio": "c2-11-w17.mp3"
     }
    ]
   },
@@ -23336,12 +23509,14 @@
     {
      "ar": "نَتِيجَة",
      "en": "result",
-     "pron": "natīja"
+     "pron": "natīja",
+     "audio": "c2-12-w21.mp3"
     },
     {
      "ar": "دَرَجَة",
      "en": "mark, grade",
-     "pron": "daraja"
+     "pron": "daraja",
+     "audio": "c2-15-w17.mp3"
     },
     {
      "ar": "وَقْت",
@@ -23351,7 +23526,8 @@
     {
      "ar": "سُؤَال",
      "en": "question",
-     "pron": "suʾāl"
+     "pron": "suʾāl",
+     "audio": "c2-15-w02.mp3"
     },
     {
      "ar": "جَوَاب",

@@ -1171,12 +1171,17 @@
      },
      "lines": [
       {
-       "ar": "قَالَ النَّبِيُّ ﷺ: مَثَلُ الجَلِيسِ الصَّالِحِ كَمَثَلِ صَاحِبِ العِطْرِ.",
-       "en": "The Prophet ﷺ said: the good companion is like the seller of perfume."
+       "ar": "قَالَ النَّبِيُّ ﷺ: مَثَلُ الجَلِيسِ الصَّالِحِ كَمَثَلِ صَاحِبِ المِسْكِ.",
+       "en": "The Prophet ﷺ said: the good companion is like the seller of musk.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:2101"
+       }
       },
       {
-       "ar": "إِنْ لَمْ يُعْطِكَ مِنْ عِطْرِهِ أَصَابَكَ مِنْ رِيحِهِ الطَّيِّبَةِ.",
-       "en": "If he does not give you some of his perfume, its good scent reaches you."
+       "ar": "إِنْ لَمْ يُعْطِكَ مِنْ مِسْكِهِ أَصَابَكَ مِنْ رِيحِهِ الطَّيِّبَةِ.",
+       "en": "If he does not give you some of his musk, its good scent reaches you."
       },
       {
        "ar": "وَمَثَلُ الجَلِيسِ السَّوْءِ كَمَثَلِ صَاحِبِ النَّارِ.",
@@ -1193,8 +1198,8 @@
      },
      "glossary": [
       {
-       "ar": "عِطْر",
-       "en": "perfume"
+       "ar": "مِسْك",
+       "en": "musk"
       },
       {
        "ar": "رِيح",
@@ -2880,7 +2885,12 @@
       },
       {
        "ar": "فَمَاتَ الطَّائِرُ، فَدَخَلَ النَّبِيُّ ﷺ فَقَالَ: يَا أَبَا عُمَيْرٍ، مَا فَعَلَ النُّغَيْرُ؟",
-       "en": "The bird died, so the Prophet ﷺ came in and said: Abu Umayr, what did the little bird do?"
+       "en": "The bird died, so the Prophet ﷺ came in and said: Abu Umayr, what did the little bird do?",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:6203"
+       }
       }
      ],
      "takeaway": {
@@ -2947,7 +2957,12 @@
       },
       {
        "ar": "فَقَالَ ﷺ: هَذِهِ بِتِلْكَ.",
-       "en": "The Prophet ﷺ said: this one for that one."
+       "en": "The Prophet ﷺ said: this one for that one.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/abudawud:2578"
+       }
       },
       {
        "ar": "فَكَانَ فِي بَيْتِهِ رَاحَةٌ وَلَعِبٌ بِلَا إِسْرَافٍ.",
@@ -4522,11 +4537,21 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: تُنْكَحُ المَرْأَةُ لِأَرْبَعٍ: لِمَالِهَا وَلِحَسَبِهَا وَلِجَمَالِهَا وَلِدِينِهَا.",
-       "en": "The Prophet ﷺ said: a woman is married for four things: her wealth, her lineage, her beauty and her religion."
+       "en": "The Prophet ﷺ said: a woman is married for four things: her wealth, her lineage, her beauty and her religion.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:5090"
+       }
       },
       {
        "ar": "ثُمَّ قَالَ ﷺ: فَاظْفَرْ بِذَاتِ الدِّينِ تَرِبَتْ يَدَاكَ.",
-       "en": "Then he said: so take the one of religion, may your hands be covered with dust."
+       "en": "Then he said: so take the one of religion, may your hands be covered with dust.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:5090"
+       }
       },
       {
        "ar": "فَالدِّينُ أَوَّلُ الأَسَاسِ، وَمَا بَعْدَهُ زِينَةٌ إِنْ وَافَقَ.",
@@ -6121,7 +6146,8 @@
     {
      "ar": "طَوَاف",
      "en": "circumambulation",
-     "pron": "ṭawāf"
+     "pron": "ṭawāf",
+     "audio": "c1-04-w13.mp3"
     },
     {
      "ar": "أَشْوَاط",
@@ -6141,12 +6167,14 @@
     {
      "ar": "أَدَب",
      "en": "courtesy",
-     "pron": "adab"
+     "pron": "adab",
+     "audio": "c1-08-w13.mp3"
     },
     {
      "ar": "زَائِر",
      "en": "a visitor",
-     "pron": "zāʾir"
+     "pron": "zāʾir",
+     "audio": "c1-04-w23.mp3"
     },
     {
      "ar": "قَرْن",
@@ -6239,7 +6267,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: صَلَاةٌ فِي مَسْجِدِي هَذَا أَفْضَلُ مِنْ أَلْفِ صَلَاةٍ فِيمَا سِوَاهُ.",
-       "en": "The Prophet ﷺ said: a prayer in this mosque of mine is better than a thousand prayers elsewhere."
+       "en": "The Prophet ﷺ said: a prayer in this mosque of mine is better than a thousand prayers elsewhere.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:1190"
+       }
       },
       {
        "ar": "فَيَجْتَمِعُ النَّاسُ فِيهِ مِنْ كُلِّ بَلَدٍ.",
@@ -7783,7 +7816,8 @@
     {
      "ar": "مَرْجِع",
      "en": "a reference",
-     "pron": "marjiʿ"
+     "pron": "marjiʿ",
+     "audio": "c1-11-w20.mp3"
     },
     {
      "ar": "مُدَّة",
@@ -7810,7 +7844,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: مَنْ سَلَكَ طَرِيقًا يَطْلُبُ فِيهِ عِلْمًا سَلَكَ اللهُ بِهِ طَرِيقًا إِلَى الجَنَّةِ.",
-       "en": "The Prophet ﷺ said: whoever takes a road seeking knowledge, Allah takes him by it on a road to Paradise."
+       "en": "The Prophet ﷺ said: whoever takes a road seeking knowledge, Allah takes him by it on a road to Paradise.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/muslim:2699"
+       }
       },
       {
        "ar": "فَالطَّالِبُ لَا يَمْشِي وَحْدَهُ بَلْ يَمْشِي إِلَى غَايَةٍ.",
@@ -9428,7 +9467,8 @@
     {
      "ar": "بَدِيل",
      "en": "an alternative",
-     "pron": "badīl"
+     "pron": "badīl",
+     "audio": "c1-16-w13.mp3"
     },
     {
      "ar": "فَاعِلِيَّة",
@@ -9438,7 +9478,8 @@
     {
      "ar": "زَمِيل",
      "en": "a colleague",
-     "pron": "zamīl"
+     "pron": "zamīl",
+     "audio": "c1-12-w06.mp3"
     }
    ],
    "stories": [
@@ -9450,7 +9491,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: مَا أَكَلَ أَحَدٌ طَعَامًا قَطُّ خَيْرًا مِنْ أَنْ يَأْكُلَ مِنْ عَمَلِ يَدِهِ.",
-       "en": "The Prophet ﷺ said: no one has ever eaten food better than what he eats from the work of his own hand."
+       "en": "The Prophet ﷺ said: no one has ever eaten food better than what he eats from the work of his own hand.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:2072"
+       }
       },
       {
        "ar": "وَكَانَ دَاوُدُ عَلَيْهِ السَّلَامُ يَأْكُلُ مِنْ عَمَلِ يَدِهِ.",
@@ -9521,7 +9567,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: كُلُّكُمْ رَاعٍ وَكُلُّكُمْ مَسْؤُولٌ عَنْ رَعِيَّتِهِ.",
-       "en": "The Prophet ﷺ said: each of you is a shepherd and each of you is responsible for his flock."
+       "en": "The Prophet ﷺ said: each of you is a shepherd and each of you is responsible for his flock.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:893"
+       }
       },
       {
        "ar": "فَالأَمِيرُ مَسْؤُولٌ، وَالرَّجُلُ مَسْؤُولٌ فِي بَيْتِهِ.",
@@ -11013,7 +11064,8 @@
     {
      "ar": "مُلَاحَظَة",
      "en": "a note",
-     "pron": "mulāḥaẓa"
+     "pron": "mulāḥaẓa",
+     "audio": "c1-11-w13.mp3"
     },
     {
      "ar": "تَحْبِيب",
@@ -11034,11 +11086,21 @@
       },
       {
        "ar": "فَقَالَ زَيْدٌ: وَكَيْفَ أَفْعَلُ شَيْئًا لَمْ يَفْعَلْهُ النَّبِيُّ ﷺ؟",
-       "en": "Zayd said: how shall I do a thing the Prophet ﷺ did not do?"
+       "en": "Zayd said: how shall I do a thing the Prophet ﷺ did not do?",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:4986"
+       }
       },
       {
        "ar": "فَقَالَ أَبُو بَكْرٍ: هُوَ خَيْرٌ، فَشَرَحَ اللهُ صَدْرَهُ لَهُ.",
-       "en": "Abu Bakr said: it is good; so Allah opened his breast for it."
+       "en": "Abu Bakr said: it is good; so Allah opened his breast for it.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:4986"
+       }
       },
       {
        "ar": "فَجَمَعَهُ زَيْدٌ بِاللُّغَةِ الَّتِي نَزَلَ بِهَا، وَلَمْ يَتَغَيَّرْ فِيهِ حَرْفٌ.",
@@ -11101,7 +11163,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: خَيْرُكُمْ مَنْ تَعَلَّمَ القُرْآنَ وَعَلَّمَهُ.",
-       "en": "The Prophet ﷺ said: the best of you is he who learns the Quran and teaches it."
+       "en": "The Prophet ﷺ said: the best of you is he who learns the Quran and teaches it.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:5027"
+       }
       },
       {
        "ar": "فَتَعَلَّمَ الصَّحَابَةُ وَعَلَّمُوا مَنْ بَعْدَهُمْ.",
@@ -12492,12 +12559,14 @@
     {
      "ar": "مُنَح",
      "en": "grants",
-     "pron": "munaḥ"
+     "pron": "munaḥ",
+     "audio": "c1-08-w18.mp3"
     },
     {
      "ar": "نَشَرَ",
      "en": "he published",
-     "pron": "nashara"
+     "pron": "nashara",
+     "audio": "c1-11-w22.mp3"
     },
     {
      "ar": "مَجَلَّة",
@@ -12517,7 +12586,8 @@
     {
      "ar": "تَجْرِبَة",
      "en": "experiment",
-     "pron": "tajriba"
+     "pron": "tajriba",
+     "audio": "c1-11-w09.mp3"
     },
     {
      "ar": "نَقْل",
@@ -12527,7 +12597,8 @@
     {
      "ar": "إِنْجَاز",
      "en": "achievement",
-     "pron": "injāz"
+     "pron": "injāz",
+     "audio": "c1-08-w06.mp3"
     }
    ],
    "stories": [
@@ -12539,7 +12610,12 @@
      "lines": [
       {
        "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّ اللهَ يَرْفَعُ بِهَذَا الكِتَابِ أَقْوَامًا وَيَضَعُ بِهِ آخَرِينَ.",
-       "en": "The Prophet ﷺ said: Allah raises some people by this Book and lowers others by it."
+       "en": "The Prophet ﷺ said: Allah raises some people by this Book and lowers others by it.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/muslim:817"
+       }
       },
       {
        "ar": "فَالْعِلْمُ رِفْعَةٌ لِمَنْ حَمَلَهُ بِأَمَانَةٍ.",
@@ -14115,12 +14191,14 @@
     {
      "ar": "جُوع",
      "en": "hunger",
-     "pron": "jūʿ"
+     "pron": "jūʿ",
+     "audio": "c1-09-w10.mp3"
     },
     {
      "ar": "كَسْب",
      "en": "earning",
-     "pron": "kasb"
+     "pron": "kasb",
+     "audio": "c1-09-w11.mp3"
     },
     {
      "ar": "شُحّ",
@@ -15438,7 +15516,8 @@
     {
      "ar": "مَاء",
      "en": "water",
-     "pron": "māʾ"
+     "pron": "māʾ",
+     "audio": "c1-10-w18.mp3"
     }
    ],
    "practice": [
@@ -16720,7 +16799,8 @@
     {
      "ar": "مَصْدَر",
      "en": "source",
-     "pron": "maṣdar"
+     "pron": "maṣdar",
+     "audio": "c1-11-w07.mp3"
     },
     {
      "ar": "تَثَبُّت",
@@ -18028,7 +18108,8 @@
     {
      "ar": "ثِقَة",
      "en": "trust",
-     "pron": "thiqa"
+     "pron": "thiqa",
+     "audio": "c1-12-w10.mp3"
     },
     {
      "ar": "غِيبَة",
@@ -19315,17 +19396,20 @@
     {
      "ar": "مَخْطُوط",
      "en": "manuscript",
-     "pron": "makhṭūṭ"
+     "pron": "makhṭūṭ",
+     "audio": "c1-13-w14.mp3"
     },
     {
      "ar": "تَرْجَمَة",
      "en": "translation",
-     "pron": "tarjama"
+     "pron": "tarjama",
+     "audio": "c1-13-w13.mp3"
     },
     {
      "ar": "مُؤَلَّف",
      "en": "authored work",
-     "pron": "muʾallaf"
+     "pron": "muʾallaf",
+     "audio": "c1-11-w21.mp3"
     },
     {
      "ar": "نَقْش",
@@ -19345,7 +19429,8 @@
     {
      "ar": "دِقَّة",
      "en": "precision",
-     "pron": "diqqa"
+     "pron": "diqqa",
+     "audio": "c1-11-w19.mp3"
     }
    ],
    "practice": [
@@ -20630,7 +20715,8 @@
     {
      "ar": "جَرِيمَة",
      "en": "crime",
-     "pron": "jarīma"
+     "pron": "jarīma",
+     "audio": "c1-14-w22.mp3"
     },
     {
      "ar": "عُقُوبَة",
@@ -20645,7 +20731,8 @@
     {
      "ar": "ثِقَة",
      "en": "trust",
-     "pron": "thiqa"
+     "pron": "thiqa",
+     "audio": "c1-14-w16.mp3"
     }
    ],
    "practice": [
@@ -21917,7 +22004,8 @@
     {
      "ar": "دُخَان",
      "en": "smoke",
-     "pron": "dukhān"
+     "pron": "dukhān",
+     "audio": "c1-15-w08.mp3"
     },
     {
      "ar": "عَادِم",
@@ -21927,7 +22015,8 @@
     {
      "ar": "مَصْنَع",
      "en": "factory",
-     "pron": "maṣnaʿ"
+     "pron": "maṣnaʿ",
+     "audio": "c1-15-w14.mp3"
     },
     {
      "ar": "بِئْر",
@@ -21952,7 +22041,8 @@
     {
      "ar": "تَوْعِيَة",
      "en": "awareness",
-     "pron": "tawʿiya"
+     "pron": "tawʿiya",
+     "audio": "c1-01-w20.mp3"
     }
    ],
    "practice": [
@@ -23240,22 +23330,26 @@
     {
      "ar": "شَبَكَة",
      "en": "grid, network",
-     "pron": "shabaka"
+     "pron": "shabaka",
+     "audio": "c1-16-w15.mp3"
     },
     {
      "ar": "مَوْلِد",
      "en": "generator",
-     "pron": "mawlid"
+     "pron": "mawlid",
+     "audio": "c1-16-w14.mp3"
     },
     {
      "ar": "تَنْمِيَة",
      "en": "development",
-     "pron": "tanmiya"
+     "pron": "tanmiya",
+     "audio": "c1-16-w20.mp3"
     },
     {
      "ar": "اسْتِهْلَاك",
      "en": "consumption",
-     "pron": "istihlāk"
+     "pron": "istihlāk",
+     "audio": "c1-16-w11.mp3"
     },
     {
      "ar": "بَدِيل",
