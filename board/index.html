@@ -951,7 +951,7 @@ function openBookFromCamera(){
 function openBookSheet(){
   openSheet('<h3>Open a book</h3><div style="font-size:13px;color:#3a3a2e;line-height:1.8">Choose where the book comes from:</div>'+
     '<div class="row" style="margin-top:10px;flex-direction:column;align-items:stretch">'+
-    '<div class="filewrap"><input type="file" id="bookFile" class="fileinput" accept="application/pdf,.pdf,application/x-pdf" aria-label="Choose a PDF book"><span class="btnlike filelabel" id="bookDev">From my device (PDF)</span></div>'+
+    '<div class="filewrap"><input type="file" id="bookFile" class="fileinput" accept=".pdf,application/pdf" aria-label="Choose a PDF book"><span class="btnlike filelabel" id="bookDev">From my device (PDF)</span></div>'+
     '<button id="bookLink">From a link</button>'+
     '<button id="bookCam2">Take a photo of a page</button>'+
     '<button class="ghost" id="bookCancel">Cancel</button></div>');
@@ -978,7 +978,9 @@ function bindSheetBookFile(){
   if(!inp)return;
   inp.onchange=function(){
     var f=inp.files&&inp.files[0];
-    closeSheet();
+    /* iPad: the File goes stale if its input is removed from the page, so read it first
+       and only then close the sheet */
+    if(!f){closeSheet();return;}
     try{handleBookFile(f);}catch(e){bookError("BOOK-07","The file could not be read.","الملف مش اتقرأ.",String(e&&e.message||e));}
   };
 }
@@ -987,9 +989,22 @@ function handleBookFile(f){
   if(!f.size){bookError("BOOK-02","The file arrived empty. If it is stored in iCloud, download it to the iPad first, then choose it again.","الملف وصل فاضي. لو محفوظ في iCloud، نزّله على الآيباد الأول وبعدها اختاره تاني.");return;}
   if(f.size>80*1024*1024){bookError("BOOK-03","The file is "+(f.size/1048576).toFixed(0)+" MB, and Safari on iPad runs out of memory above about 80 MB.","الملف حجمه "+(f.size/1048576).toFixed(0)+" ميجا، والآيباد بيخلص ذاكرة فوق ٨٠ ميجا.","Split it into smaller parts.");return;}
   toast(L("Opening the book… ","بفتح الكتاب… ")+"("+(f.size/1048576).toFixed(1)+" MB)");
+  var bookUrl=null;
+  try{bookUrl=URL.createObjectURL(f);}catch(e){}
+  setTimeout(function(){
+    if(document.querySelector("#bookReader.on"))return;
+    if(!bookUrl)return;
+    openSheet('<h3>'+L("The book is slow to open","الكتاب بيتأخر في الفتح")+'</h3>'+
+      '<div style="font-size:14px;line-height:1.8">'+L("On iPad the safest way is to open the PDF itself, then read it page by page.","على الآيباد أضمن طريقة تفتح الـPDF نفسه وتقرأه صفحة صفحة.")+'</div>'+
+      '<div class="row" style="margin-top:12px;flex-direction:column;align-items:stretch">'+
+      '<a class="btnlike" id="bookNative" href="'+bookUrl+'" target="_blank" rel="noopener">'+L("Open the PDF itself","افتح الـPDF نفسه")+'</a>'+
+      '<button class="ghost" id="bookNativeClose">'+L("Close","قفل")+'</button></div>');
+    var c=document.getElementById("bookNativeClose"); if(c)c.onclick=closeSheet;
+  },8000);
   var used=false;
   function gotBuffer(buf){
     if(used)return;used=true;
+    closeSheet();
     if(!buf||!buf.byteLength){bookError("BOOK-04","The file was read but came back empty.","الملف اتقرأ بس رجع فاضي.");return;}
     loadPdfJs(function(){
       var data=new Uint8Array(buf);
@@ -2102,20 +2117,33 @@ function finalizeRec(st){
   openSheet('<h3>'+L("Recording finished","التسجيل خلص")+'</h3>'+
     '<video id="recPrev" controls playsinline src="'+url+'" style="width:100%;max-height:38vh;border-radius:12px;background:#000"></video>'+
     '<div style="font-size:15px;color:#3a3a2e;line-height:1.9;margin-top:8px">'+L("Length","المدة")+': '+String(Math.floor(dur/60)).padStart(2,"0")+':'+String(dur%60).padStart(2,"0")+' · '+L("Size","الحجم")+': '+mb+' '+L("MB","ميجا")+'</div>'+
-    '<div class="row" style="margin-top:12px"><button id="recDl">'+L("Download","تحميل")+'</button><button class="ghost" id="recClose">'+L("Done","تم")+'</button></div>');
+    '<div class="row" style="margin-top:14px"><button id="recDl" style="flex:1;min-height:56px;font-size:18px;font-weight:700">'+L("Download video","حفظ الفيديو")+'</button><button class="ghost" id="recClose" style="min-height:56px">'+L("Done","تم")+'</button></div>'+
+    '<p style="font-size:13px;color:#6b6b5a;margin:10px 0 0">'+L("If the file does not appear, open it once and choose Save to Files / Save video.","لو الملف مش ظاهر: افتحه مرة واحدة واختار حفظ في الملفات / حفظ الفيديو.")+'</p>');
   var name="saboora-"+new Date().toISOString().slice(0,16).replace(/[:T]/g,"-")+(isMp4?".mp4":".webm");
   $("recClose").onclick=closeSheet;
   $("recDl").onclick=function(){
     function dl(){
-      var a=document.createElement("a");a.download=name;a.href=URL.createObjectURL(blob);
+      var a=document.createElement("a");a.download=name;a.href=url;
       document.body.appendChild(a);a.click();
-      setTimeout(function(){try{URL.revokeObjectURL(a.href);}catch(e){}if(a.parentNode)a.parentNode.removeChild(a);},4000);
-      toast("Video downloaded - on iPad look in Files › Downloads");
+      setTimeout(function(){try{if(a.parentNode)a.parentNode.removeChild(a);}catch(e){}},4000);
+      toast(L("Saved - on iPad look in Files > Downloads","اتحفظ — على الآيباد هتلاقيه في الملفات > التنزيلات"));
     }
     var f=null;try{f=new File([blob],name,{type:blob.type});}catch(e){}
-    if(f&&navigator.canShare&&navigator.canShare({files:[f]})){
-      navigator.share({files:[f],title:name}).then(function(){toast("Choose Save to Files");}).catch(function(){dl();});
-    }else{dl();}
+    if(f&&navigator.canShare&&navigator.canShare({files:[f]})&&navigator.share){
+      navigator.share({files:[f],title:name}).then(function(){
+        toast(L("Choose Save to Files","اختار حفظ في الملفات"));
+      }).catch(function(err){
+        if(err&&err.name==="AbortError")return;
+        window.open(url,"_blank");toast(L("Opened the video - use Share > Save to Files","فتح الفيديو — استخدم مشاركة > حفظ في الملفات"));
+      });
+      return;
+    }
+    /* no file sharing (most desktops, older Safari): download, and if that is ignored, open it */
+    dl();
+    setTimeout(function(){
+      if(document.visibilityState==="visible"&&!/^((?!chrome|android|crios|fxios|edg).)*safari/i.test(navigator.userAgent))return;
+      window.open(url,"_blank");
+    },900);
   };
 }
 function camErrText(err){
@@ -2848,5 +2876,16 @@ window.addEventListener("load",function(){
 });
 </script>
 <script src="/assets/header-nav.js" defer></script>
+<script>
+(function(){
+  window.addEventListener("beforeunload", function(e){
+    var recording = (typeof recState!=="undefined" && recState) || (typeof recBlob!=="undefined" && recBlob);
+    if(!recording) return;
+    e.preventDefault();
+    e.returnValue = "";
+    return "";
+  });
+})();
+</script>
 </body>
 </html>
