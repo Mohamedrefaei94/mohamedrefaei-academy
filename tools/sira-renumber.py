@@ -20,7 +20,7 @@ SIRA = os.path.join(ROOT, "islamic", "sira")
 PAGE = os.path.join(SIRA, "index.html")
 MAP = os.path.join(SIRA, "number-map.json")
 
-SUB = ('<p class="sub">139 lessons in order, from before prophethood to his passing. '
+SUB = ('<p class="sub">173 lessons in order, from before prophethood to his passing. '
        'Every lesson has a picture, one sentence, and a verse or hadith with its reference.</p>')
 
 
