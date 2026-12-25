@@ -123,10 +123,12 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
   function render(){
     var wide=twoUp();
     if(wide){
-      var left=page, right=page+1;      /* RTL: the lower number sits on the right */
-      setLeaf(leafA, right<=pages.length?right:0);
-      setLeaf(leafB, left<=pages.length?left:0);
-      leafA.style.order="1"; leafB.style.order="3"; spine.style.order="2";
+      /* the book is RTL: reading starts on the right, so the lower number is the right page */
+      var rtl=(book&&book.dir)==="rtl";
+      var first=page, second=page+1;
+      setLeaf(leafA, first<=pages.length?first:0);
+      setLeaf(leafB, second<=pages.length?second:0);
+      leafA.style.order=rtl?"1":"3"; leafB.style.order=rtl?"3":"1"; spine.style.order="2";
     } else {
       setLeaf(leafA,page); leafB.style.display="none";
     }
