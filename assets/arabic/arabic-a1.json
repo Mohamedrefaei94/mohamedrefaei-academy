@@ -1077,19 +1077,14 @@
       "ar": "مَرَّ رَجُلٌ عَلَى النَّبِيِّ ﷺ فَقَالَ: السَّلَامُ عَلَيْكُمْ.",
       "en": "A man passed by the Prophet ﷺ and said: peace be upon you.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "الأدب المفرد ٩٨٦",
+       "en": "Al-Adab al-Mufrad 986",
        "url": "https://sunnah.com/adab:986"
       }
      },
      {
       "ar": "فَقَالَ ﷺ: عَشْرُ حَسَنَاتٍ.",
-      "en": "He ﷺ said: ten good deeds.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/adab:986"
-      }
+      "en": "He ﷺ said: ten good deeds."
      },
      {
       "ar": "ثُمَّ مَرَّ رَجُلٌ آخَرُ فَقَالَ: السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ.",
@@ -1097,12 +1092,7 @@
      },
      {
       "ar": "فَقَالَ ﷺ: عِشْرُونَ حَسَنَةً.",
-      "en": "He ﷺ said: twenty good deeds.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/adab:986"
-      }
+      "en": "He ﷺ said: twenty good deeds."
      },
      {
       "ar": "ثُمَّ مَرَّ ثَالِثٌ فَقَالَ: السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ.",
@@ -1110,19 +1100,14 @@
      },
      {
       "ar": "فَقَالَ ﷺ: ثَلَاثُونَ حَسَنَةً.",
-      "en": "He ﷺ said: thirty good deeds.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/adab:986"
-      }
+      "en": "He ﷺ said: thirty good deeds."
      },
      {
       "ar": "وَقَالَ ﷺ: أَفْشُوا السَّلَامَ بَيْنَكُمْ.",
       "en": "He ﷺ said: spread the greeting of peace among you.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٥٤",
+       "en": "Sahih Muslim 54a",
        "url": "https://sunnah.com/muslim:54a"
       }
      },
@@ -1130,8 +1115,8 @@
       "ar": "وَيُسَلِّمُ الصَّغِيرُ عَلَى الكَبِيرِ، وَالمَارُّ عَلَى القَاعِدِ.",
       "en": "The young one greets the elder, and the one passing greets the one sitting.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦٢٣٤",
+       "en": "Sahih al-Bukhari 6234",
        "url": "https://sunnah.com/bukhari:6234"
       }
      },
@@ -1424,11 +1409,11 @@
       }
      },
      {
-      "wrong": "اِسْمِي هُوَ مُحَمَّدٌ.",
-      "right": "اِسْمِي مُحَمَّدٌ.",
+      "wrong": "مِنْ أَيْنَ اسْمُكَ؟",
+      "right": "مَا اِسْمُكَ؟",
       "note": {
-       "ar": "لَا نَحْتَاجُ «هُوَ» بَعْدَ «اِسْمِي».",
-       "en": "We do not need «هُوَ» after «اِسْمِي»."
+       "ar": "نَسْأَلُ عَنِ الاِسْمِ بِـ«مَا»، وَعَنِ البَلَدِ بِـ«مِنْ أَيْنَ».",
+       "en": "We ask about the name with «مَا», and about the country with «مِنْ أَيْنَ»."
       }
      },
      {
@@ -1894,19 +1879,14 @@
       "ar": "مَرَّ رَجُلٌ عَلَى النَّبِيِّ ﷺ فَقَالَ: السَّلَامُ عَلَيْكُمْ.",
       "en": "A man passed by the Prophet ﷺ and said: peace be upon you.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "الأدب المفرد ٩٨٦",
+       "en": "Al-Adab al-Mufrad 986",
        "url": "https://sunnah.com/adab:986"
       }
      },
      {
       "ar": "فَقَالَ ﷺ: عَشْرُ حَسَنَاتٍ.",
-      "en": "He ﷺ said: ten good deeds.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/adab:986"
-      }
+      "en": "He ﷺ said: ten good deeds."
      },
      {
       "ar": "ثُمَّ مَرَّ رَجُلٌ آخَرُ فَقَالَ: السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ.",
@@ -1914,12 +1894,7 @@
      },
      {
       "ar": "فَقَالَ ﷺ: عِشْرُونَ حَسَنَةً.",
-      "en": "He ﷺ said: twenty good deeds.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/adab:986"
-      }
+      "en": "He ﷺ said: twenty good deeds."
      },
      {
       "ar": "ثُمَّ مَرَّ ثَالِثٌ فَقَالَ: السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ.",
@@ -1927,19 +1902,14 @@
      },
      {
       "ar": "فَقَالَ ﷺ: ثَلَاثُونَ حَسَنَةً.",
-      "en": "He ﷺ said: thirty good deeds.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/adab:986"
-      }
+      "en": "He ﷺ said: thirty good deeds."
      },
      {
       "ar": "وَقَالَ ﷺ: أَفْشُوا السَّلَامَ بَيْنَكُمْ.",
       "en": "He ﷺ said: spread the greeting of peace among you.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٥٤",
+       "en": "Sahih Muslim 54a",
        "url": "https://sunnah.com/muslim:54a"
       }
      },
@@ -1947,8 +1917,8 @@
       "ar": "وَيُسَلِّمُ الصَّغِيرُ عَلَى الكَبِيرِ، وَالمَارُّ عَلَى القَاعِدِ.",
       "en": "The young one greets the elder, and the one passing greets the one sitting.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦٢٣٤",
+       "en": "Sahih al-Bukhari 6234",
        "url": "https://sunnah.com/bukhari:6234"
       }
      },
@@ -2265,11 +2235,11 @@
      }
     },
     {
-     "wrong": "اِسْمِي هُوَ مُحَمَّدٌ.",
-     "right": "اِسْمِي مُحَمَّدٌ.",
+     "wrong": "مِنْ أَيْنَ اسْمُكَ؟",
+     "right": "مَا اِسْمُكَ؟",
      "note": {
-      "ar": "لَا نَحْتَاجُ «هُوَ» بَعْدَ «اِسْمِي».",
-      "en": "We do not need «هُوَ» after «اِسْمِي»."
+      "ar": "نَسْأَلُ عَنِ الاِسْمِ بِـ«مَا»، وَعَنِ البَلَدِ بِـ«مِنْ أَيْنَ».",
+      "en": "We ask about the name with «مَا», and about the country with «مِنْ أَيْنَ»."
      }
     },
     {
@@ -2298,19 +2268,14 @@
      "ar": "مَرَّ رَجُلٌ عَلَى النَّبِيِّ ﷺ فَقَالَ: السَّلَامُ عَلَيْكُمْ.",
      "en": "A man passed by the Prophet ﷺ and said: peace be upon you.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "الأدب المفرد ٩٨٦",
+      "en": "Al-Adab al-Mufrad 986",
       "url": "https://sunnah.com/adab:986"
      }
     },
     {
      "ar": "فَقَالَ ﷺ: عَشْرُ حَسَنَاتٍ.",
-     "en": "He ﷺ said: ten good deeds.",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/adab:986"
-     }
+     "en": "He ﷺ said: ten good deeds."
     },
     {
      "ar": "ثُمَّ مَرَّ رَجُلٌ آخَرُ فَقَالَ: السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ.",
@@ -2318,12 +2283,7 @@
     },
     {
      "ar": "فَقَالَ ﷺ: عِشْرُونَ حَسَنَةً.",
-     "en": "He ﷺ said: twenty good deeds.",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/adab:986"
-     }
+     "en": "He ﷺ said: twenty good deeds."
     },
     {
      "ar": "ثُمَّ مَرَّ ثَالِثٌ فَقَالَ: السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ.",
@@ -2331,19 +2291,14 @@
     },
     {
      "ar": "فَقَالَ ﷺ: ثَلَاثُونَ حَسَنَةً.",
-     "en": "He ﷺ said: thirty good deeds.",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/adab:986"
-     }
+     "en": "He ﷺ said: thirty good deeds."
     },
     {
      "ar": "وَقَالَ ﷺ: أَفْشُوا السَّلَامَ بَيْنَكُمْ.",
      "en": "He ﷺ said: spread the greeting of peace among you.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح مسلم ٥٤",
+      "en": "Sahih Muslim 54a",
       "url": "https://sunnah.com/muslim:54a"
      }
     },
@@ -2351,8 +2306,8 @@
      "ar": "وَيُسَلِّمُ الصَّغِيرُ عَلَى الكَبِيرِ، وَالمَارُّ عَلَى القَاعِدِ.",
      "en": "The young one greets the elder, and the one passing greets the one sitting.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٦٢٣٤",
+      "en": "Sahih al-Bukhari 6234",
       "url": "https://sunnah.com/bukhari:6234"
      }
     },
@@ -3397,8 +3352,8 @@
       "ar": "قَالَ النَّبِيُّ ﷺ: الطُّهُورُ شَطْرُ الإِيمَانِ.",
       "en": "The Prophet ﷺ said: purity is half of faith.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٢٢٣",
+       "en": "Sahih Muslim 223",
        "url": "https://sunnah.com/muslim:223"
       }
      },
@@ -3414,8 +3369,8 @@
       "ar": "وَقَالَ ﷺ لِلْغُلَامِ: سَمِّ اللهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ.",
       "en": "He ﷺ said to the boy: say the name of Allah, eat with your right hand, and eat from what is near you.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٥٣٧٦",
+       "en": "Sahih al-Bukhari 5376",
        "url": "https://sunnah.com/bukhari:5376"
       }
      },
@@ -3947,8 +3902,8 @@
       "ar": "قَالَ النَّبِيُّ ﷺ: الطُّهُورُ شَطْرُ الإِيمَانِ.",
       "en": "The Prophet ﷺ said: purity is half of faith.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٢٢٣",
+       "en": "Sahih Muslim 223",
        "url": "https://sunnah.com/muslim:223"
       }
      },
@@ -3964,8 +3919,8 @@
       "ar": "وَقَالَ ﷺ لِلْغُلَامِ: سَمِّ اللهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ.",
       "en": "He ﷺ said to the boy: say the name of Allah, eat with your right hand, and eat from what is near you.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٥٣٧٦",
+       "en": "Sahih al-Bukhari 5376",
        "url": "https://sunnah.com/bukhari:5376"
       }
      },
@@ -4261,8 +4216,8 @@
      "ar": "قَالَ النَّبِيُّ ﷺ: الطُّهُورُ شَطْرُ الإِيمَانِ.",
      "en": "The Prophet ﷺ said: purity is half of faith.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح مسلم ٢٢٣",
+      "en": "Sahih Muslim 223",
       "url": "https://sunnah.com/muslim:223"
      }
     },
@@ -4278,8 +4233,8 @@
      "ar": "وَقَالَ ﷺ لِلْغُلَامِ: سَمِّ اللهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ.",
      "en": "He ﷺ said to the boy: say the name of Allah, eat with your right hand, and eat from what is near you.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٥٣٧٦",
+      "en": "Sahih al-Bukhari 5376",
       "url": "https://sunnah.com/bukhari:5376"
      }
     },
@@ -5355,8 +5310,8 @@
       "ar": "جَمَعَ زَيْدُ بْنُ ثَابِتٍ القُرْآنَ لِأَبِي بَكْرٍ.",
       "en": "Zayd ibn Thabit collected the Quran for Abu Bakr.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٤٩٨٦",
+       "en": "Sahih al-Bukhari 4986",
        "url": "https://sunnah.com/bukhari:4986"
       }
      },
@@ -5604,8 +5559,8 @@
       "wrong": "مُدَرِسٌ",
       "right": "مُدَرِّسٌ",
       "note": {
-       "ar": "الدَّالُ مُضَاعَفَةٌ فَتَأْخُذُ شَدَّةً.",
-       "en": "The dāl is doubled, so it takes a shadda."
+       "ar": "الرَّاءُ مُضَاعَفَةٌ فَتَأْخُذُ شَدَّةً: مُدَرِّسٌ.",
+       "en": "The rāʾ is doubled and so takes a shadda: مُدَرِّسٌ."
       }
      },
      {
@@ -5888,8 +5843,8 @@
       "ar": "جَمَعَ زَيْدُ بْنُ ثَابِتٍ القُرْآنَ لِأَبِي بَكْرٍ.",
       "en": "Zayd ibn Thabit collected the Quran for Abu Bakr.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٤٩٨٦",
+       "en": "Sahih al-Bukhari 4986",
        "url": "https://sunnah.com/bukhari:4986"
       }
      },
@@ -6151,8 +6106,8 @@
      "wrong": "مُدَرِسٌ",
      "right": "مُدَرِّسٌ",
      "note": {
-      "ar": "الدَّالُ مُضَاعَفَةٌ فَتَأْخُذُ شَدَّةً.",
-      "en": "The dāl is doubled, so it takes a shadda."
+      "ar": "الرَّاءُ مُضَاعَفَةٌ فَتَأْخُذُ شَدَّةً: مُدَرِّسٌ.",
+      "en": "The rāʾ is doubled and so takes a shadda: مُدَرِّسٌ."
      }
     },
     {
@@ -6193,8 +6148,8 @@
      "ar": "جَمَعَ زَيْدُ بْنُ ثَابِتٍ القُرْآنَ لِأَبِي بَكْرٍ.",
      "en": "Zayd ibn Thabit collected the Quran for Abu Bakr.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٤٩٨٦",
+      "en": "Sahih al-Bukhari 4986",
       "url": "https://sunnah.com/bukhari:4986"
      }
     },
@@ -7258,8 +7213,8 @@
       "ar": "خَدَمَ أَنَسُ بْنُ مَالِكٍ النَّبِيَّ ﷺ عَشْرَ سِنِينَ.",
       "en": "Anas ibn Malik served the Prophet ﷺ for ten years.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦٠٣٨",
+       "en": "Sahih al-Bukhari 6038",
        "url": "https://sunnah.com/bukhari:6038"
       }
      },
@@ -7269,19 +7224,14 @@
      },
      {
       "ar": "قَالَ أَنَسٌ: فَمَا قَالَ لِي أُفٍّ قَطُّ، وَلَا: لِمَ فَعَلْتَ؟",
-      "en": "Anas said: he never said to me uff, nor: why did you do that?",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6038"
-      }
+      "en": "Anas said: he never said to me uff, nor: why did you do that?"
      },
      {
       "ar": "وَجَاءَ رَجُلٌ فَأَسَاءَ فِي الكَلَامِ، فَقَالَ النَّبِيُّ ﷺ: إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ.",
       "en": "A man came and spoke harshly, and the Prophet ﷺ said: gentleness is not in a thing but it adorns it.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٢٥٩٤",
+       "en": "Sahih Muslim 2594a",
        "url": "https://sunnah.com/muslim:2594a"
       }
      },
@@ -7809,8 +7759,8 @@
       "ar": "خَدَمَ أَنَسُ بْنُ مَالِكٍ النَّبِيَّ ﷺ عَشْرَ سِنِينَ.",
       "en": "Anas ibn Malik served the Prophet ﷺ for ten years.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦٠٣٨",
+       "en": "Sahih al-Bukhari 6038",
        "url": "https://sunnah.com/bukhari:6038"
       }
      },
@@ -7820,19 +7770,14 @@
      },
      {
       "ar": "قَالَ أَنَسٌ: فَمَا قَالَ لِي أُفٍّ قَطُّ، وَلَا: لِمَ فَعَلْتَ؟",
-      "en": "Anas said: he never said to me uff, nor: why did you do that?",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6038"
-      }
+      "en": "Anas said: he never said to me uff, nor: why did you do that?"
      },
      {
       "ar": "وَجَاءَ رَجُلٌ فَأَسَاءَ فِي الكَلَامِ، فَقَالَ النَّبِيُّ ﷺ: إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ.",
       "en": "A man came and spoke harshly, and the Prophet ﷺ said: gentleness is not in a thing but it adorns it.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٢٥٩٤",
+       "en": "Sahih Muslim 2594a",
        "url": "https://sunnah.com/muslim:2594a"
       }
      },
@@ -8139,8 +8084,8 @@
      "ar": "خَدَمَ أَنَسُ بْنُ مَالِكٍ النَّبِيَّ ﷺ عَشْرَ سِنِينَ.",
      "en": "Anas ibn Malik served the Prophet ﷺ for ten years.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٦٠٣٨",
+      "en": "Sahih al-Bukhari 6038",
       "url": "https://sunnah.com/bukhari:6038"
      }
     },
@@ -8150,19 +8095,14 @@
     },
     {
      "ar": "قَالَ أَنَسٌ: فَمَا قَالَ لِي أُفٍّ قَطُّ، وَلَا: لِمَ فَعَلْتَ؟",
-     "en": "Anas said: he never said to me uff, nor: why did you do that?",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/bukhari:6038"
-     }
+     "en": "Anas said: he never said to me uff, nor: why did you do that?"
     },
     {
      "ar": "وَجَاءَ رَجُلٌ فَأَسَاءَ فِي الكَلَامِ، فَقَالَ النَّبِيُّ ﷺ: إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ.",
      "en": "A man came and spoke harshly, and the Prophet ﷺ said: gentleness is not in a thing but it adorns it.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح مسلم ٢٥٩٤",
+      "en": "Sahih Muslim 2594a",
       "url": "https://sunnah.com/muslim:2594a"
      }
     },
@@ -9201,8 +9141,8 @@
       "ar": "كَانَ أَصْحَابُ النَّبِيِّ ﷺ فِي غَزْوَةِ بَدْرٍ ثَلَاثَ مِئَةٍ وَثَلَاثَةَ عَشَرَ رَجُلًا.",
       "en": "The companions of the Prophet ﷺ at the battle of Badr were three hundred and thirteen men.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "جامع الترمذي ١٥٩٨",
+       "en": "Jamiʿ at-Tirmidhi 1598",
        "url": "https://sunnah.com/tirmidhi:1598"
       }
      },
@@ -9730,8 +9670,8 @@
       "ar": "كَانَ أَصْحَابُ النَّبِيِّ ﷺ فِي غَزْوَةِ بَدْرٍ ثَلَاثَ مِئَةٍ وَثَلَاثَةَ عَشَرَ رَجُلًا.",
       "en": "The companions of the Prophet ﷺ at the battle of Badr were three hundred and thirteen men.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "جامع الترمذي ١٥٩٨",
+       "en": "Jamiʿ at-Tirmidhi 1598",
        "url": "https://sunnah.com/tirmidhi:1598"
       }
      },
@@ -10035,8 +9975,8 @@
      "ar": "كَانَ أَصْحَابُ النَّبِيِّ ﷺ فِي غَزْوَةِ بَدْرٍ ثَلَاثَ مِئَةٍ وَثَلَاثَةَ عَشَرَ رَجُلًا.",
      "en": "The companions of the Prophet ﷺ at the battle of Badr were three hundred and thirteen men.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "جامع الترمذي ١٥٩٨",
+      "en": "Jamiʿ at-Tirmidhi 1598",
       "url": "https://sunnah.com/tirmidhi:1598"
      }
     },
@@ -11111,8 +11051,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ يَوْمَ حُنَيْنٍ وَهُوَ عَلَى بَغْلَتِهِ: أَنَا النَّبِيُّ لَا كَذِبَ، أَنَا ابْنُ عَبْدِ المُطَّلِبِ.",
       "en": "The Prophet ﷺ said on the day of Hunayn while on his mule: I am the Prophet, no lie; I am the son of Abd al-Muttalib.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٢٨٧٤",
+       "en": "Sahih al-Bukhari 2874",
        "url": "https://sunnah.com/bukhari:2874"
       }
      },
@@ -11124,8 +11064,8 @@
       "ar": "وَقَالَ ﷺ لِرَجُلٍ مِنْ أَصْحَابِهِ: أَنْتَ مِنِّي وَأَنَا مِنْكَ.",
       "en": "He ﷺ said to a man of his companions: you are from me and I am from you.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "جامع الترمذي ٣٧١٦",
+       "en": "Jamiʿ at-Tirmidhi 3716",
        "url": "https://sunnah.com/tirmidhi:3716"
       }
      },
@@ -11637,8 +11577,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ يَوْمَ حُنَيْنٍ وَهُوَ عَلَى بَغْلَتِهِ: أَنَا النَّبِيُّ لَا كَذِبَ، أَنَا ابْنُ عَبْدِ المُطَّلِبِ.",
       "en": "The Prophet ﷺ said on the day of Hunayn while on his mule: I am the Prophet, no lie; I am the son of Abd al-Muttalib.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٢٨٧٤",
+       "en": "Sahih al-Bukhari 2874",
        "url": "https://sunnah.com/bukhari:2874"
       }
      },
@@ -11650,8 +11590,8 @@
       "ar": "وَقَالَ ﷺ لِرَجُلٍ مِنْ أَصْحَابِهِ: أَنْتَ مِنِّي وَأَنَا مِنْكَ.",
       "en": "He ﷺ said to a man of his companions: you are from me and I am from you.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "جامع الترمذي ٣٧١٦",
+       "en": "Jamiʿ at-Tirmidhi 3716",
        "url": "https://sunnah.com/tirmidhi:3716"
       }
      },
@@ -11943,8 +11883,8 @@
      "ar": "وَقَالَ النَّبِيُّ ﷺ يَوْمَ حُنَيْنٍ وَهُوَ عَلَى بَغْلَتِهِ: أَنَا النَّبِيُّ لَا كَذِبَ، أَنَا ابْنُ عَبْدِ المُطَّلِبِ.",
      "en": "The Prophet ﷺ said on the day of Hunayn while on his mule: I am the Prophet, no lie; I am the son of Abd al-Muttalib.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٢٨٧٤",
+      "en": "Sahih al-Bukhari 2874",
       "url": "https://sunnah.com/bukhari:2874"
      }
     },
@@ -11956,8 +11896,8 @@
      "ar": "وَقَالَ ﷺ لِرَجُلٍ مِنْ أَصْحَابِهِ: أَنْتَ مِنِّي وَأَنَا مِنْكَ.",
      "en": "He ﷺ said to a man of his companions: you are from me and I am from you.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "جامع الترمذي ٣٧١٦",
+      "en": "Jamiʿ at-Tirmidhi 3716",
       "url": "https://sunnah.com/tirmidhi:3716"
      }
     },
@@ -12991,8 +12931,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: أَحَبُّ البِقَاعِ إِلَى اللهِ المَسَاجِدُ.",
       "en": "The Prophet ﷺ said: the most beloved places to Allah are the mosques.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٦٧١",
+       "en": "Sahih Muslim 671",
        "url": "https://sunnah.com/muslim:671"
       }
      },
@@ -13000,8 +12940,8 @@
       "ar": "وَقَالَ ﷺ عَنْ أُحُدٍ: أُحُدٌ جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ.",
       "en": "He ﷺ said of Uhud: Uhud is a mountain that loves us and we love it.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٤٠٨٣",
+       "en": "Sahih al-Bukhari 4083",
        "url": "https://sunnah.com/bukhari:4083"
       }
      },
@@ -13517,8 +13457,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: أَحَبُّ البِقَاعِ إِلَى اللهِ المَسَاجِدُ.",
       "en": "The Prophet ﷺ said: the most beloved places to Allah are the mosques.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٦٧١",
+       "en": "Sahih Muslim 671",
        "url": "https://sunnah.com/muslim:671"
       }
      },
@@ -13526,8 +13466,8 @@
       "ar": "وَقَالَ ﷺ عَنْ أُحُدٍ: أُحُدٌ جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ.",
       "en": "He ﷺ said of Uhud: Uhud is a mountain that loves us and we love it.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٤٠٨٣",
+       "en": "Sahih al-Bukhari 4083",
        "url": "https://sunnah.com/bukhari:4083"
       }
      },
@@ -13827,8 +13767,8 @@
      "ar": "وَقَالَ النَّبِيُّ ﷺ: أَحَبُّ البِقَاعِ إِلَى اللهِ المَسَاجِدُ.",
      "en": "The Prophet ﷺ said: the most beloved places to Allah are the mosques.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح مسلم ٦٧١",
+      "en": "Sahih Muslim 671",
       "url": "https://sunnah.com/muslim:671"
      }
     },
@@ -13836,8 +13776,8 @@
      "ar": "وَقَالَ ﷺ عَنْ أُحُدٍ: أُحُدٌ جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ.",
      "en": "He ﷺ said of Uhud: Uhud is a mountain that loves us and we love it.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٤٠٨٣",
+      "en": "Sahih al-Bukhari 4083",
       "url": "https://sunnah.com/bukhari:4083"
      }
     },
@@ -14853,8 +14793,8 @@
       "ar": "فَقَالَ ﷺ: مَا أَعْدَدْتَ لَهَا؟",
       "en": "He ﷺ said: what have you prepared for it?",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦١٦٧",
+       "en": "Sahih al-Bukhari 6167",
        "url": "https://sunnah.com/bukhari:6167"
       }
      },
@@ -14874,8 +14814,8 @@
       "ar": "فَقَالَ ﷺ: الصَّلَاةُ عَلَى وَقْتِهَا.",
       "en": "He ﷺ said: the prayer at its time.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٥٢٧",
+       "en": "Sahih al-Bukhari 527",
        "url": "https://sunnah.com/bukhari:527"
       }
      },
@@ -15395,8 +15335,8 @@
       "ar": "فَقَالَ ﷺ: مَا أَعْدَدْتَ لَهَا؟",
       "en": "He ﷺ said: what have you prepared for it?",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦١٦٧",
+       "en": "Sahih al-Bukhari 6167",
        "url": "https://sunnah.com/bukhari:6167"
       }
      },
@@ -15416,8 +15356,8 @@
       "ar": "فَقَالَ ﷺ: الصَّلَاةُ عَلَى وَقْتِهَا.",
       "en": "He ﷺ said: the prayer at its time.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٥٢٧",
+       "en": "Sahih al-Bukhari 527",
        "url": "https://sunnah.com/bukhari:527"
       }
      },
@@ -15720,8 +15660,8 @@
      "ar": "فَقَالَ ﷺ: مَا أَعْدَدْتَ لَهَا؟",
      "en": "He ﷺ said: what have you prepared for it?",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٦١٦٧",
+      "en": "Sahih al-Bukhari 6167",
       "url": "https://sunnah.com/bukhari:6167"
      }
     },
@@ -15741,8 +15681,8 @@
      "ar": "فَقَالَ ﷺ: الصَّلَاةُ عَلَى وَقْتِهَا.",
      "en": "He ﷺ said: the prayer at its time.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٥٢٧",
+      "en": "Sahih al-Bukhari 527",
       "url": "https://sunnah.com/bukhari:527"
      }
     },
@@ -16769,8 +16709,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: الْبَسُوا مِنْ ثِيَابِكُمُ الْبَيَاضَ، فَإِنَّهَا مِنْ خَيْرِ ثِيَابِكُمْ.",
       "en": "The Prophet ﷺ said: wear white from your clothes, for it is among the best of your clothes.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "سنن أبي داود ٤٠٦١",
+       "en": "Sunan Abi Dawud 4061",
        "url": "https://sunnah.com/abudawud:4061"
       }
      },
@@ -16794,8 +16734,8 @@
       "ar": "وَقَالَ ﷺ: إِنَّ اللهُ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ.",
       "en": "He ﷺ said: Allah does not look at your forms and your wealth, but He looks at your hearts and your deeds.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٢٥٦٤",
+       "en": "Sahih Muslim 2564c",
        "url": "https://sunnah.com/muslim:2564c"
       }
      },
@@ -17303,8 +17243,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: الْبَسُوا مِنْ ثِيَابِكُمُ الْبَيَاضَ، فَإِنَّهَا مِنْ خَيْرِ ثِيَابِكُمْ.",
       "en": "The Prophet ﷺ said: wear white from your clothes, for it is among the best of your clothes.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "سنن أبي داود ٤٠٦١",
+       "en": "Sunan Abi Dawud 4061",
        "url": "https://sunnah.com/abudawud:4061"
       }
      },
@@ -17328,8 +17268,8 @@
       "ar": "وَقَالَ ﷺ: إِنَّ اللهُ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ.",
       "en": "He ﷺ said: Allah does not look at your forms and your wealth, but He looks at your hearts and your deeds.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٢٥٦٤",
+       "en": "Sahih Muslim 2564c",
        "url": "https://sunnah.com/muslim:2564c"
       }
      },
@@ -17613,8 +17553,8 @@
      "ar": "وَقَالَ النَّبِيُّ ﷺ: الْبَسُوا مِنْ ثِيَابِكُمُ الْبَيَاضَ، فَإِنَّهَا مِنْ خَيْرِ ثِيَابِكُمْ.",
      "en": "The Prophet ﷺ said: wear white from your clothes, for it is among the best of your clothes.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "سنن أبي داود ٤٠٦١",
+      "en": "Sunan Abi Dawud 4061",
       "url": "https://sunnah.com/abudawud:4061"
      }
     },
@@ -17638,8 +17578,8 @@
      "ar": "وَقَالَ ﷺ: إِنَّ اللهُ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ.",
      "en": "He ﷺ said: Allah does not look at your forms and your wealth, but He looks at your hearts and your deeds.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح مسلم ٢٥٦٤",
+      "en": "Sahih Muslim 2564c",
       "url": "https://sunnah.com/muslim:2564c"
      }
     },
@@ -18639,8 +18579,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: عَيْنَانِ لَا تَمَسُّهُمَا النَّارُ: عَيْنٌ بَكَتْ مِنْ خَشْيَةِ اللهِ، وَعَيْنٌ بَاتَتْ تَحْرُسُ فِي سَبِيلِ اللهِ.",
       "en": "The Prophet ﷺ said: two eyes the Fire does not touch: an eye that wept from the fear of Allah, and an eye that stayed awake guarding in the way of Allah.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "جامع الترمذي ١٦٣٩",
+       "en": "Jamiʿ at-Tirmidhi 1639",
        "url": "https://sunnah.com/tirmidhi:1639"
       }
      },
@@ -18652,8 +18592,8 @@
       "ar": "وَقَالَ ﷺ: اليَدُ العُلْيَا خَيْرٌ مِنَ اليَدِ السُّفْلَى.",
       "en": "He ﷺ said: the upper hand is better than the lower hand.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ١٤٢٩",
+       "en": "Sahih al-Bukhari 1429",
        "url": "https://sunnah.com/bukhari:1429"
       }
      },
@@ -19173,8 +19113,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: عَيْنَانِ لَا تَمَسُّهُمَا النَّارُ: عَيْنٌ بَكَتْ مِنْ خَشْيَةِ اللهِ، وَعَيْنٌ بَاتَتْ تَحْرُسُ فِي سَبِيلِ اللهِ.",
       "en": "The Prophet ﷺ said: two eyes the Fire does not touch: an eye that wept from the fear of Allah, and an eye that stayed awake guarding in the way of Allah.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "جامع الترمذي ١٦٣٩",
+       "en": "Jamiʿ at-Tirmidhi 1639",
        "url": "https://sunnah.com/tirmidhi:1639"
       }
      },
@@ -19186,8 +19126,8 @@
       "ar": "وَقَالَ ﷺ: اليَدُ العُلْيَا خَيْرٌ مِنَ اليَدِ السُّفْلَى.",
       "en": "He ﷺ said: the upper hand is better than the lower hand.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ١٤٢٩",
+       "en": "Sahih al-Bukhari 1429",
        "url": "https://sunnah.com/bukhari:1429"
       }
      },
@@ -19483,8 +19423,8 @@
      "ar": "وَقَالَ النَّبِيُّ ﷺ: عَيْنَانِ لَا تَمَسُّهُمَا النَّارُ: عَيْنٌ بَكَتْ مِنْ خَشْيَةِ اللهِ، وَعَيْنٌ بَاتَتْ تَحْرُسُ فِي سَبِيلِ اللهِ.",
      "en": "The Prophet ﷺ said: two eyes the Fire does not touch: an eye that wept from the fear of Allah, and an eye that stayed awake guarding in the way of Allah.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "جامع الترمذي ١٦٣٩",
+      "en": "Jamiʿ at-Tirmidhi 1639",
       "url": "https://sunnah.com/tirmidhi:1639"
      }
     },
@@ -19496,8 +19436,8 @@
      "ar": "وَقَالَ ﷺ: اليَدُ العُلْيَا خَيْرٌ مِنَ اليَدِ السُّفْلَى.",
      "en": "He ﷺ said: the upper hand is better than the lower hand.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ١٤٢٩",
+      "en": "Sahih al-Bukhari 1429",
       "url": "https://sunnah.com/bukhari:1429"
      }
     },
@@ -20514,8 +20454,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ أَحَبَّ أَنْ يُبْسَطَ لَهُ فِي رِزْقِهِ وَيُنْسَأَ لَهُ فِي أَثَرِهِ فَلْيَصِلْ رَحِمَهُ.",
       "en": "The Prophet ﷺ said: whoever loves that his provision be widened for him and his life lengthened, let him keep ties with his kin.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٥٩٨٦",
+       "en": "Sahih al-Bukhari 5986",
        "url": "https://sunnah.com/bukhari:5986"
       }
      },
@@ -20527,8 +20467,8 @@
       "ar": "وَجَاءَ رَجُلٌ فَقَالَ: يَا رَسُولَ اللهِ، مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟",
       "en": "A man came and said: messenger of Allah, who deserves most my good company?",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٥٩٧١",
+       "en": "Sahih al-Bukhari 5971",
        "url": "https://sunnah.com/bukhari:5971"
       }
      },
@@ -21048,8 +20988,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ أَحَبَّ أَنْ يُبْسَطَ لَهُ فِي رِزْقِهِ وَيُنْسَأَ لَهُ فِي أَثَرِهِ فَلْيَصِلْ رَحِمَهُ.",
       "en": "The Prophet ﷺ said: whoever loves that his provision be widened for him and his life lengthened, let him keep ties with his kin.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٥٩٨٦",
+       "en": "Sahih al-Bukhari 5986",
        "url": "https://sunnah.com/bukhari:5986"
       }
      },
@@ -21061,8 +21001,8 @@
       "ar": "وَجَاءَ رَجُلٌ فَقَالَ: يَا رَسُولَ اللهِ، مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟",
       "en": "A man came and said: messenger of Allah, who deserves most my good company?",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٥٩٧١",
+       "en": "Sahih al-Bukhari 5971",
        "url": "https://sunnah.com/bukhari:5971"
       }
      },
@@ -21358,8 +21298,8 @@
      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ أَحَبَّ أَنْ يُبْسَطَ لَهُ فِي رِزْقِهِ وَيُنْسَأَ لَهُ فِي أَثَرِهِ فَلْيَصِلْ رَحِمَهُ.",
      "en": "The Prophet ﷺ said: whoever loves that his provision be widened for him and his life lengthened, let him keep ties with his kin.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٥٩٨٦",
+      "en": "Sahih al-Bukhari 5986",
       "url": "https://sunnah.com/bukhari:5986"
      }
     },
@@ -21371,8 +21311,8 @@
      "ar": "وَجَاءَ رَجُلٌ فَقَالَ: يَا رَسُولَ اللهِ، مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟",
      "en": "A man came and said: messenger of Allah, who deserves most my good company?",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٥٩٧١",
+      "en": "Sahih al-Bukhari 5971",
       "url": "https://sunnah.com/bukhari:5971"
      }
     },
@@ -22424,8 +22364,8 @@
       "ar": "وَمَا عَابَ النَّبِيُّ ﷺ طَعَامًا قَطُّ.",
       "en": "The Prophet ﷺ never criticised food at all.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٥٤٠٩",
+       "en": "Sahih al-Bukhari 5409",
        "url": "https://sunnah.com/bukhari:5409"
       }
      },
@@ -22953,8 +22893,8 @@
       "ar": "وَمَا عَابَ النَّبِيُّ ﷺ طَعَامًا قَطُّ.",
       "en": "The Prophet ﷺ never criticised food at all.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٥٤٠٩",
+       "en": "Sahih al-Bukhari 5409",
        "url": "https://sunnah.com/bukhari:5409"
       }
      },
@@ -23258,8 +23198,8 @@
      "ar": "وَمَا عَابَ النَّبِيُّ ﷺ طَعَامًا قَطُّ.",
      "en": "The Prophet ﷺ never criticised food at all.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٥٤٠٩",
+      "en": "Sahih al-Bukhari 5409",
       "url": "https://sunnah.com/bukhari:5409"
      }
     },
@@ -24308,8 +24248,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَثَلُ البَيْتِ الَّذِي يُذْكَرُ اللهُ فِيهِ وَالبَيْتِ الَّذِي لَا يُذْكَرُ اللهُ فِيهِ كَمَثَلِ الحَيِّ وَالمَيِّتِ.",
       "en": "The Prophet ﷺ said: the house in which Allah is remembered and the house in which Allah is not remembered are like the living and the dead.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٧٧٩",
+       "en": "Sahih Muslim 779",
        "url": "https://sunnah.com/muslim:779"
       }
      },
@@ -24321,8 +24261,8 @@
       "ar": "وَقَالَ ﷺ: مَا زَالَ جِبْرِيلُ يُوصِينِي بِالجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ.",
       "en": "He ﷺ said: Jibril kept advising me about the neighbour until I thought he would make him an heir.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦٠١٤",
+       "en": "Sahih al-Bukhari 6014",
        "url": "https://sunnah.com/bukhari:6014"
       }
      },
@@ -24842,8 +24782,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَثَلُ البَيْتِ الَّذِي يُذْكَرُ اللهُ فِيهِ وَالبَيْتِ الَّذِي لَا يُذْكَرُ اللهُ فِيهِ كَمَثَلِ الحَيِّ وَالمَيِّتِ.",
       "en": "The Prophet ﷺ said: the house in which Allah is remembered and the house in which Allah is not remembered are like the living and the dead.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٧٧٩",
+       "en": "Sahih Muslim 779",
        "url": "https://sunnah.com/muslim:779"
       }
      },
@@ -24855,8 +24795,8 @@
       "ar": "وَقَالَ ﷺ: مَا زَالَ جِبْرِيلُ يُوصِينِي بِالجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ.",
       "en": "He ﷺ said: Jibril kept advising me about the neighbour until I thought he would make him an heir.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦٠١٤",
+       "en": "Sahih al-Bukhari 6014",
        "url": "https://sunnah.com/bukhari:6014"
       }
      },
@@ -25152,8 +25092,8 @@
      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَثَلُ البَيْتِ الَّذِي يُذْكَرُ اللهُ فِيهِ وَالبَيْتِ الَّذِي لَا يُذْكَرُ اللهُ فِيهِ كَمَثَلِ الحَيِّ وَالمَيِّتِ.",
      "en": "The Prophet ﷺ said: the house in which Allah is remembered and the house in which Allah is not remembered are like the living and the dead.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح مسلم ٧٧٩",
+      "en": "Sahih Muslim 779",
       "url": "https://sunnah.com/muslim:779"
      }
     },
@@ -25165,8 +25105,8 @@
      "ar": "وَقَالَ ﷺ: مَا زَالَ جِبْرِيلُ يُوصِينِي بِالجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ.",
      "en": "He ﷺ said: Jibril kept advising me about the neighbour until I thought he would make him an heir.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٦٠١٤",
+      "en": "Sahih al-Bukhari 6014",
       "url": "https://sunnah.com/bukhari:6014"
      }
     },
@@ -26229,26 +26169,21 @@
       "ar": "وَجَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ فَقَالَ: إِنِّي رَأَيْتُ الهِلَالَ.",
       "en": "A man came to the Prophet ﷺ and said: I have seen the crescent.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "سنن أبي داود ٢٣٤٠",
+       "en": "Sunan Abi Dawud 2340",
        "url": "https://sunnah.com/abudawud:2340"
       }
      },
      {
       "ar": "فَشَهِدَ أَنَّهُ رَأَى الهِلَالَ، فَأَمَرَ النَّبِيُّ ﷺ النَّاسَ بِالصِّيَامِ.",
-      "en": "He testified that he had seen the crescent, and the Prophet ﷺ ordered the people to fast.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/abudawud:2340"
-      }
+      "en": "He testified that he had seen the crescent, and the Prophet ﷺ ordered the people to fast."
      },
      {
       "ar": "وَقَالَ ﷺ: خَيْرُ يَوْمٍ طَلَعَتْ عَلَيْهِ الشَّمْسُ يَوْمُ الجُمُعَةِ.",
       "en": "He ﷺ said: the best day on which the sun has risen is Friday.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٨٥٤",
+       "en": "Sahih Muslim 854a",
        "url": "https://sunnah.com/muslim:854a"
       }
      },
@@ -26780,26 +26715,21 @@
       "ar": "وَجَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ فَقَالَ: إِنِّي رَأَيْتُ الهِلَالَ.",
       "en": "A man came to the Prophet ﷺ and said: I have seen the crescent.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "سنن أبي داود ٢٣٤٠",
+       "en": "Sunan Abi Dawud 2340",
        "url": "https://sunnah.com/abudawud:2340"
       }
      },
      {
       "ar": "فَشَهِدَ أَنَّهُ رَأَى الهِلَالَ، فَأَمَرَ النَّبِيُّ ﷺ النَّاسَ بِالصِّيَامِ.",
-      "en": "He testified that he had seen the crescent, and the Prophet ﷺ ordered the people to fast.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/abudawud:2340"
-      }
+      "en": "He testified that he had seen the crescent, and the Prophet ﷺ ordered the people to fast."
      },
      {
       "ar": "وَقَالَ ﷺ: خَيْرُ يَوْمٍ طَلَعَتْ عَلَيْهِ الشَّمْسُ يَوْمُ الجُمُعَةِ.",
       "en": "He ﷺ said: the best day on which the sun has risen is Friday.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٨٥٤",
+       "en": "Sahih Muslim 854a",
        "url": "https://sunnah.com/muslim:854a"
       }
      },
@@ -27110,26 +27040,21 @@
      "ar": "وَجَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ فَقَالَ: إِنِّي رَأَيْتُ الهِلَالَ.",
      "en": "A man came to the Prophet ﷺ and said: I have seen the crescent.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "سنن أبي داود ٢٣٤٠",
+      "en": "Sunan Abi Dawud 2340",
       "url": "https://sunnah.com/abudawud:2340"
      }
     },
     {
      "ar": "فَشَهِدَ أَنَّهُ رَأَى الهِلَالَ، فَأَمَرَ النَّبِيُّ ﷺ النَّاسَ بِالصِّيَامِ.",
-     "en": "He testified that he had seen the crescent, and the Prophet ﷺ ordered the people to fast.",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/abudawud:2340"
-     }
+     "en": "He testified that he had seen the crescent, and the Prophet ﷺ ordered the people to fast."
     },
     {
      "ar": "وَقَالَ ﷺ: خَيْرُ يَوْمٍ طَلَعَتْ عَلَيْهِ الشَّمْسُ يَوْمُ الجُمُعَةِ.",
      "en": "He ﷺ said: the best day on which the sun has risen is Friday.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح مسلم ٨٥٤",
+      "en": "Sahih Muslim 854a",
       "url": "https://sunnah.com/muslim:854a"
      }
     },
@@ -28154,8 +28079,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: بُورِكَ لِأُمَّتِي فِي بُكُورِهَا.",
       "en": "The Prophet ﷺ said: blessing has been placed for my nation in its early rising.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "جامع الترمذي ١٢١٢",
+       "en": "Jamiʿ at-Tirmidhi 1212",
        "url": "https://sunnah.com/tirmidhi:1212"
       }
      },
@@ -28167,8 +28092,8 @@
       "ar": "وَقَالَ ﷺ: نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالفَرَاغُ.",
       "en": "He ﷺ said: two blessings many people are cheated of: health and free time.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦٤١٢",
+       "en": "Sahih al-Bukhari 6412",
        "url": "https://sunnah.com/bukhari:6412"
       }
      },
@@ -28412,8 +28337,8 @@
       "wrong": "الدَّرْسُ فِي السَّاعَةُ الثَّامِنَةُ",
       "right": "الدَّرْسُ فِي السَّاعَةِ الثَّامِنَةِ",
       "note": {
-       "ar": "نَقُولُ: فِي الغُرْفَةِ سَرِيرٌ، بِكَسْرَةٍ فِي آخِرِ الكَلِمَةِ.",
-       "en": "We say: in the room there is a bed, with a kasra at the end of the word."
+       "ar": "نَقُولُ: الدَّرْسُ فِي السَّاعَةِ الثَّامِنَةِ، بِكَسْرَةٍ فِي آخِرِ «السَّاعَةِ» لِأَنَّهَا بَعْدَ «فِي».",
+       "en": "We say: الدَّرْسُ فِي السَّاعَةِ الثَّامِنَةِ, with a kasra at the end of «السَّاعَةِ» because it follows «فِي»."
       }
      },
      {
@@ -28688,8 +28613,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: بُورِكَ لِأُمَّتِي فِي بُكُورِهَا.",
       "en": "The Prophet ﷺ said: blessing has been placed for my nation in its early rising.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "جامع الترمذي ١٢١٢",
+       "en": "Jamiʿ at-Tirmidhi 1212",
        "url": "https://sunnah.com/tirmidhi:1212"
       }
      },
@@ -28701,8 +28626,8 @@
       "ar": "وَقَالَ ﷺ: نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالفَرَاغُ.",
       "en": "He ﷺ said: two blessings many people are cheated of: health and free time.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦٤١٢",
+       "en": "Sahih al-Bukhari 6412",
        "url": "https://sunnah.com/bukhari:6412"
       }
      },
@@ -28960,8 +28885,8 @@
      "wrong": "الدَّرْسُ فِي السَّاعَةُ الثَّامِنَةُ",
      "right": "الدَّرْسُ فِي السَّاعَةِ الثَّامِنَةِ",
      "note": {
-      "ar": "نَقُولُ: فِي الغُرْفَةِ سَرِيرٌ، بِكَسْرَةٍ فِي آخِرِ الكَلِمَةِ.",
-      "en": "We say: in the room there is a bed, with a kasra at the end of the word."
+      "ar": "نَقُولُ: الدَّرْسُ فِي السَّاعَةِ الثَّامِنَةِ، بِكَسْرَةٍ فِي آخِرِ «السَّاعَةِ» لِأَنَّهَا بَعْدَ «فِي».",
+      "en": "We say: الدَّرْسُ فِي السَّاعَةِ الثَّامِنَةِ, with a kasra at the end of «السَّاعَةِ» because it follows «فِي»."
      }
     },
     {
@@ -28998,8 +28923,8 @@
      "ar": "وَقَالَ النَّبِيُّ ﷺ: بُورِكَ لِأُمَّتِي فِي بُكُورِهَا.",
      "en": "The Prophet ﷺ said: blessing has been placed for my nation in its early rising.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "جامع الترمذي ١٢١٢",
+      "en": "Jamiʿ at-Tirmidhi 1212",
       "url": "https://sunnah.com/tirmidhi:1212"
      }
     },
@@ -29011,8 +28936,8 @@
      "ar": "وَقَالَ ﷺ: نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالفَرَاغُ.",
      "en": "He ﷺ said: two blessings many people are cheated of: health and free time.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٦٤١٢",
+      "en": "Sahih al-Bukhari 6412",
       "url": "https://sunnah.com/bukhari:6412"
      }
     },
@@ -30025,8 +29950,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: أَرَأَيْتُمْ لَوْ أَنَّ نَهْرًا بِبَابِ أَحَدِكُمْ يَغْتَسِلُ مِنْهُ كُلَّ يَوْمٍ خَمْسَ مَرَّاتٍ، هَلْ يَبْقَى مِنْ دَرَنِهِ شَيْءٌ؟",
       "en": "The Prophet ﷺ said: what do you think, if there were a river at the door of one of you in which he washed five times a day, would any dirt remain on him?",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٥٢٨",
+       "en": "Sahih al-Bukhari 528",
        "url": "https://sunnah.com/bukhari:528"
       }
      },
@@ -30036,12 +29961,7 @@
      },
      {
       "ar": "قَالَ: فَذَلِكَ مَثَلُ الصَّلَوَاتِ الخَمْسِ، يَمْحُو اللهُ بِهِنَّ الخَطَايَا.",
-      "en": "He said: that is the likeness of the five prayers, by which Allah erases sins.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:528"
-      }
+      "en": "He said: that is the likeness of the five prayers, by which Allah erases sins."
      },
      {
       "ar": "فَالصَّلَاةُ تَغْسِلُ الذُّنُوبَ كَمَا يَغْسِلُ النَّهْرُ الدَّرَنَ.",
@@ -30051,19 +29971,14 @@
       "ar": "وَجَاءَ رَجُلٌ فَصَلَّى سَرِيعًا، فَقَالَ لَهُ النَّبِيُّ ﷺ: ارْجِعْ فَصَلِّ، فَإِنَّكَ لَمْ تُصَلِّ.",
       "en": "A man came and prayed quickly, and the Prophet ﷺ said to him: go back and pray, for you have not prayed.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٧٥٧",
+       "en": "Sahih al-Bukhari 757",
        "url": "https://sunnah.com/bukhari:757"
       }
      },
      {
       "ar": "فَعَلَ ذَلِكَ ثَلَاثَ مَرَّاتٍ، ثُمَّ قَالَ: وَالَّذِي بَعَثَكَ بِالحَقِّ مَا أُحْسِنُ غَيْرَ هَذَا.",
-      "en": "He did that three times, then said: by the One who sent you with the truth, I do not know better than this.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:757"
-      }
+      "en": "He did that three times, then said: by the One who sent you with the truth, I do not know better than this."
      },
      {
       "ar": "فَعَلَّمَهُ النَّبِيُّ ﷺ: إِذَا قُمْتَ إِلَى الصَّلَاةِ فَكَبِّرْ، ثُمَّ اقْرَأْ، ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ، ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ.",
@@ -30081,8 +29996,8 @@
       "ar": "وَالصَّلَاةُ رَاحَةٌ لِلْقَلْبِ، وَقَالَ ﷺ: أَرِحْنَا بِالصَّلَاةِ.",
       "en": "The prayer is rest for the heart, and he ﷺ said: give us rest with the prayer.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "سنن أبي داود ٤٩٨٥",
+       "en": "Sunan Abi Dawud 4985",
        "url": "https://sunnah.com/abudawud:4985"
       }
      },
@@ -30306,8 +30221,8 @@
       "wrong": "الصَّلَاةُ فِي المَسْجِدُ",
       "right": "الصَّلَاةُ فِي المَسْجِدِ",
       "note": {
-       "ar": "نَقُولُ: فِي الغُرْفَةِ سَرِيرٌ، بِكَسْرَةٍ فِي آخِرِ الكَلِمَةِ.",
-       "en": "We say: in the room there is a bed, with a kasra at the end of the word."
+       "ar": "نَقُولُ: الصَّلَاةُ فِي المَسْجِدِ، بِكَسْرَةٍ فِي آخِرِ «المَسْجِدِ» لِأَنَّهَا بَعْدَ «فِي».",
+       "en": "We say: الصَّلَاةُ فِي المَسْجِدِ, with a kasra at the end of «المَسْجِدِ» because it follows «فِي»."
       }
      },
      {
@@ -30574,8 +30489,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: أَرَأَيْتُمْ لَوْ أَنَّ نَهْرًا بِبَابِ أَحَدِكُمْ يَغْتَسِلُ مِنْهُ كُلَّ يَوْمٍ خَمْسَ مَرَّاتٍ، هَلْ يَبْقَى مِنْ دَرَنِهِ شَيْءٌ؟",
       "en": "The Prophet ﷺ said: what do you think, if there were a river at the door of one of you in which he washed five times a day, would any dirt remain on him?",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٥٢٨",
+       "en": "Sahih al-Bukhari 528",
        "url": "https://sunnah.com/bukhari:528"
       }
      },
@@ -30585,12 +30500,7 @@
      },
      {
       "ar": "قَالَ: فَذَلِكَ مَثَلُ الصَّلَوَاتِ الخَمْسِ، يَمْحُو اللهُ بِهِنَّ الخَطَايَا.",
-      "en": "He said: that is the likeness of the five prayers, by which Allah erases sins.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:528"
-      }
+      "en": "He said: that is the likeness of the five prayers, by which Allah erases sins."
      },
      {
       "ar": "فَالصَّلَاةُ تَغْسِلُ الذُّنُوبَ كَمَا يَغْسِلُ النَّهْرُ الدَّرَنَ.",
@@ -30600,19 +30510,14 @@
       "ar": "وَجَاءَ رَجُلٌ فَصَلَّى سَرِيعًا، فَقَالَ لَهُ النَّبِيُّ ﷺ: ارْجِعْ فَصَلِّ، فَإِنَّكَ لَمْ تُصَلِّ.",
       "en": "A man came and prayed quickly, and the Prophet ﷺ said to him: go back and pray, for you have not prayed.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٧٥٧",
+       "en": "Sahih al-Bukhari 757",
        "url": "https://sunnah.com/bukhari:757"
       }
      },
      {
       "ar": "فَعَلَ ذَلِكَ ثَلَاثَ مَرَّاتٍ، ثُمَّ قَالَ: وَالَّذِي بَعَثَكَ بِالحَقِّ مَا أُحْسِنُ غَيْرَ هَذَا.",
-      "en": "He did that three times, then said: by the One who sent you with the truth, I do not know better than this.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:757"
-      }
+      "en": "He did that three times, then said: by the One who sent you with the truth, I do not know better than this."
      },
      {
       "ar": "فَعَلَّمَهُ النَّبِيُّ ﷺ: إِذَا قُمْتَ إِلَى الصَّلَاةِ فَكَبِّرْ، ثُمَّ اقْرَأْ، ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ، ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ.",
@@ -30630,8 +30535,8 @@
       "ar": "وَالصَّلَاةُ رَاحَةٌ لِلْقَلْبِ، وَقَالَ ﷺ: أَرِحْنَا بِالصَّلَاةِ.",
       "en": "The prayer is rest for the heart, and he ﷺ said: give us rest with the prayer.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "سنن أبي داود ٤٩٨٥",
+       "en": "Sunan Abi Dawud 4985",
        "url": "https://sunnah.com/abudawud:4985"
       }
      },
@@ -30869,8 +30774,8 @@
      "wrong": "الصَّلَاةُ فِي المَسْجِدُ",
      "right": "الصَّلَاةُ فِي المَسْجِدِ",
      "note": {
-      "ar": "نَقُولُ: فِي الغُرْفَةِ سَرِيرٌ، بِكَسْرَةٍ فِي آخِرِ الكَلِمَةِ.",
-      "en": "We say: in the room there is a bed, with a kasra at the end of the word."
+      "ar": "نَقُولُ: الصَّلَاةُ فِي المَسْجِدِ، بِكَسْرَةٍ فِي آخِرِ «المَسْجِدِ» لِأَنَّهَا بَعْدَ «فِي».",
+      "en": "We say: الصَّلَاةُ فِي المَسْجِدِ, with a kasra at the end of «المَسْجِدِ» because it follows «فِي»."
      }
     },
     {
@@ -30899,8 +30804,8 @@
      "ar": "وَقَالَ النَّبِيُّ ﷺ: أَرَأَيْتُمْ لَوْ أَنَّ نَهْرًا بِبَابِ أَحَدِكُمْ يَغْتَسِلُ مِنْهُ كُلَّ يَوْمٍ خَمْسَ مَرَّاتٍ، هَلْ يَبْقَى مِنْ دَرَنِهِ شَيْءٌ؟",
      "en": "The Prophet ﷺ said: what do you think, if there were a river at the door of one of you in which he washed five times a day, would any dirt remain on him?",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٥٢٨",
+      "en": "Sahih al-Bukhari 528",
       "url": "https://sunnah.com/bukhari:528"
      }
     },
@@ -30910,12 +30815,7 @@
     },
     {
      "ar": "قَالَ: فَذَلِكَ مَثَلُ الصَّلَوَاتِ الخَمْسِ، يَمْحُو اللهُ بِهِنَّ الخَطَايَا.",
-     "en": "He said: that is the likeness of the five prayers, by which Allah erases sins.",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/bukhari:528"
-     }
+     "en": "He said: that is the likeness of the five prayers, by which Allah erases sins."
     },
     {
      "ar": "فَالصَّلَاةُ تَغْسِلُ الذُّنُوبَ كَمَا يَغْسِلُ النَّهْرُ الدَّرَنَ.",
@@ -30925,19 +30825,14 @@
      "ar": "وَجَاءَ رَجُلٌ فَصَلَّى سَرِيعًا، فَقَالَ لَهُ النَّبِيُّ ﷺ: ارْجِعْ فَصَلِّ، فَإِنَّكَ لَمْ تُصَلِّ.",
      "en": "A man came and prayed quickly, and the Prophet ﷺ said to him: go back and pray, for you have not prayed.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٧٥٧",
+      "en": "Sahih al-Bukhari 757",
       "url": "https://sunnah.com/bukhari:757"
      }
     },
     {
      "ar": "فَعَلَ ذَلِكَ ثَلَاثَ مَرَّاتٍ، ثُمَّ قَالَ: وَالَّذِي بَعَثَكَ بِالحَقِّ مَا أُحْسِنُ غَيْرَ هَذَا.",
-     "en": "He did that three times, then said: by the One who sent you with the truth, I do not know better than this.",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/bukhari:757"
-     }
+     "en": "He did that three times, then said: by the One who sent you with the truth, I do not know better than this."
     },
     {
      "ar": "فَعَلَّمَهُ النَّبِيُّ ﷺ: إِذَا قُمْتَ إِلَى الصَّلَاةِ فَكَبِّرْ، ثُمَّ اقْرَأْ، ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ، ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ.",
@@ -30955,8 +30850,8 @@
      "ar": "وَالصَّلَاةُ رَاحَةٌ لِلْقَلْبِ، وَقَالَ ﷺ: أَرِحْنَا بِالصَّلَاةِ.",
      "en": "The prayer is rest for the heart, and he ﷺ said: give us rest with the prayer.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "سنن أبي داود ٤٩٨٥",
+      "en": "Sunan Abi Dawud 4985",
       "url": "https://sunnah.com/abudawud:4985"
      }
     },
@@ -32011,8 +31906,8 @@
       "ar": "وَقَالَ ﷺ: أَحَبُّ الأَعْمَالِ إِلَى اللهِ أَدْوَمُهَا وَإِنْ قَلَّ.",
       "en": "He ﷺ said: the most beloved deeds to Allah are the most constant, even if few.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦٤٦٤",
+       "en": "Sahih al-Bukhari 6464",
        "url": "https://sunnah.com/bukhari:6464"
       }
      },
@@ -32540,8 +32435,8 @@
       "ar": "وَقَالَ ﷺ: أَحَبُّ الأَعْمَالِ إِلَى اللهِ أَدْوَمُهَا وَإِنْ قَلَّ.",
       "en": "He ﷺ said: the most beloved deeds to Allah are the most constant, even if few.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦٤٦٤",
+       "en": "Sahih al-Bukhari 6464",
        "url": "https://sunnah.com/bukhari:6464"
       }
      },
@@ -32845,8 +32740,8 @@
      "ar": "وَقَالَ ﷺ: أَحَبُّ الأَعْمَالِ إِلَى اللهِ أَدْوَمُهَا وَإِنْ قَلَّ.",
      "en": "He ﷺ said: the most beloved deeds to Allah are the most constant, even if few.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٦٤٦٤",
+      "en": "Sahih al-Bukhari 6464",
       "url": "https://sunnah.com/bukhari:6464"
      }
     },
@@ -33885,19 +33780,14 @@
       "ar": "نَزَلَ عَلَى النَّبِيِّ ﷺ فِي غَارِ حِرَاءٍ.",
       "en": "It came down on the Prophet ﷺ in the cave of Hira.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٣",
+       "en": "Sahih al-Bukhari 3",
        "url": "https://sunnah.com/bukhari:3"
       }
      },
      {
       "ar": "فَرَجَعَ إِلَى خَدِيجَةَ يَرْجُفُ فُؤَادُهُ، فَقَالَ: زَمِّلُونِي، زَمِّلُونِي.",
-      "en": "He returned to Khadijah with his heart trembling, and said: wrap me up, wrap me up.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:3"
-      }
+      "en": "He returned to Khadijah with his heart trembling, and said: wrap me up, wrap me up."
      },
      {
       "ar": "ثُمَّ خَرَجَ النَّبِيُّ ﷺ مِنْ مَكَّةَ مُهَاجِرًا إِلَى المَدِينَةِ.",
@@ -33915,8 +33805,8 @@
       "ar": "فَقَالَ النَّبِيُّ ﷺ مُطْمَئِنًّا: إِنَّ اللهَ مَعَنَا.",
       "en": "The Prophet ﷺ said, at peace: Allah is with us.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٣٦٥٣",
+       "en": "Sahih al-Bukhari 3653",
        "url": "https://sunnah.com/bukhari:3653"
       }
      },
@@ -34428,19 +34318,14 @@
       "ar": "نَزَلَ عَلَى النَّبِيِّ ﷺ فِي غَارِ حِرَاءٍ.",
       "en": "It came down on the Prophet ﷺ in the cave of Hira.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٣",
+       "en": "Sahih al-Bukhari 3",
        "url": "https://sunnah.com/bukhari:3"
       }
      },
      {
       "ar": "فَرَجَعَ إِلَى خَدِيجَةَ يَرْجُفُ فُؤَادُهُ، فَقَالَ: زَمِّلُونِي، زَمِّلُونِي.",
-      "en": "He returned to Khadijah with his heart trembling, and said: wrap me up, wrap me up.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:3"
-      }
+      "en": "He returned to Khadijah with his heart trembling, and said: wrap me up, wrap me up."
      },
      {
       "ar": "ثُمَّ خَرَجَ النَّبِيُّ ﷺ مِنْ مَكَّةَ مُهَاجِرًا إِلَى المَدِينَةِ.",
@@ -34458,8 +34343,8 @@
       "ar": "فَقَالَ النَّبِيُّ ﷺ مُطْمَئِنًّا: إِنَّ اللهَ مَعَنَا.",
       "en": "The Prophet ﷺ said, at peace: Allah is with us.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٣٦٥٣",
+       "en": "Sahih al-Bukhari 3653",
        "url": "https://sunnah.com/bukhari:3653"
       }
      },
@@ -34743,19 +34628,14 @@
      "ar": "نَزَلَ عَلَى النَّبِيِّ ﷺ فِي غَارِ حِرَاءٍ.",
      "en": "It came down on the Prophet ﷺ in the cave of Hira.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٣",
+      "en": "Sahih al-Bukhari 3",
       "url": "https://sunnah.com/bukhari:3"
      }
     },
     {
      "ar": "فَرَجَعَ إِلَى خَدِيجَةَ يَرْجُفُ فُؤَادُهُ، فَقَالَ: زَمِّلُونِي، زَمِّلُونِي.",
-     "en": "He returned to Khadijah with his heart trembling, and said: wrap me up, wrap me up.",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/bukhari:3"
-     }
+     "en": "He returned to Khadijah with his heart trembling, and said: wrap me up, wrap me up."
     },
     {
      "ar": "ثُمَّ خَرَجَ النَّبِيُّ ﷺ مِنْ مَكَّةَ مُهَاجِرًا إِلَى المَدِينَةِ.",
@@ -34773,8 +34653,8 @@
      "ar": "فَقَالَ النَّبِيُّ ﷺ مُطْمَئِنًّا: إِنَّ اللهَ مَعَنَا.",
      "en": "The Prophet ﷺ said, at peace: Allah is with us.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٣٦٥٣",
+      "en": "Sahih al-Bukhari 3653",
       "url": "https://sunnah.com/bukhari:3653"
      }
     },
@@ -35817,8 +35697,8 @@
       "ar": "فَقَالَ ﷺ: قُلْ آمَنْتُ بِاللهِ، ثُمَّ اسْتَقِمْ.",
       "en": "He ﷺ said: say I believe in Allah, then be upright.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٣٨",
+       "en": "Sahih Muslim 38",
        "url": "https://sunnah.com/muslim:38"
       }
      },
@@ -35830,8 +35710,8 @@
       "ar": "وَقَالَ ﷺ: إِذَا أَمَرْتُكُمْ بِأَمْرٍ فَأْتُوا مِنْهُ مَا تَسْتَطِيعُونَ، وَإِذَا نَهَيْتُكُمْ عَنْ شَيْءٍ فَدَعُوهُ.",
       "en": "He ﷺ said: when I command you with a matter, do of it what you are able; and when I forbid you a thing, leave it.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٧٢٨٨",
+       "en": "Sahih al-Bukhari 7288",
        "url": "https://sunnah.com/bukhari:7288"
       }
      },
@@ -35843,19 +35723,14 @@
       "ar": "وَقَالَ ﷺ لِرَجُلٍ: لَا تَغْضَبْ.",
       "en": "He ﷺ said to a man: do not become angry.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦١١٦",
+       "en": "Sahih al-Bukhari 6116",
        "url": "https://sunnah.com/bukhari:6116"
       }
      },
      {
       "ar": "فَرَدَّدَ الرَّجُلُ مِرَارًا، وَالنَّبِيُّ ﷺ يَقُولُ: لَا تَغْضَبْ.",
-      "en": "The man repeated it several times, and the Prophet ﷺ kept saying: do not become angry.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6116"
-      }
+      "en": "The man repeated it several times, and the Prophet ﷺ kept saying: do not become angry."
      },
      {
       "ar": "فَالغَضَبُ بَابٌ لِلشَّرِّ، وَمَنْ مَلَكَ نَفْسَهُ عِنْدَ الغَضَبِ فَهُوَ القَوِيُّ.",
@@ -36373,8 +36248,8 @@
       "ar": "فَقَالَ ﷺ: قُلْ آمَنْتُ بِاللهِ، ثُمَّ اسْتَقِمْ.",
       "en": "He ﷺ said: say I believe in Allah, then be upright.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٣٨",
+       "en": "Sahih Muslim 38",
        "url": "https://sunnah.com/muslim:38"
       }
      },
@@ -36386,8 +36261,8 @@
       "ar": "وَقَالَ ﷺ: إِذَا أَمَرْتُكُمْ بِأَمْرٍ فَأْتُوا مِنْهُ مَا تَسْتَطِيعُونَ، وَإِذَا نَهَيْتُكُمْ عَنْ شَيْءٍ فَدَعُوهُ.",
       "en": "He ﷺ said: when I command you with a matter, do of it what you are able; and when I forbid you a thing, leave it.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٧٢٨٨",
+       "en": "Sahih al-Bukhari 7288",
        "url": "https://sunnah.com/bukhari:7288"
       }
      },
@@ -36399,19 +36274,14 @@
       "ar": "وَقَالَ ﷺ لِرَجُلٍ: لَا تَغْضَبْ.",
       "en": "He ﷺ said to a man: do not become angry.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦١١٦",
+       "en": "Sahih al-Bukhari 6116",
        "url": "https://sunnah.com/bukhari:6116"
       }
      },
      {
       "ar": "فَرَدَّدَ الرَّجُلُ مِرَارًا، وَالنَّبِيُّ ﷺ يَقُولُ: لَا تَغْضَبْ.",
-      "en": "The man repeated it several times, and the Prophet ﷺ kept saying: do not become angry.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6116"
-      }
+      "en": "The man repeated it several times, and the Prophet ﷺ kept saying: do not become angry."
      },
      {
       "ar": "فَالغَضَبُ بَابٌ لِلشَّرِّ، وَمَنْ مَلَكَ نَفْسَهُ عِنْدَ الغَضَبِ فَهُوَ القَوِيُّ.",
@@ -36708,8 +36578,8 @@
      "ar": "فَقَالَ ﷺ: قُلْ آمَنْتُ بِاللهِ، ثُمَّ اسْتَقِمْ.",
      "en": "He ﷺ said: say I believe in Allah, then be upright.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح مسلم ٣٨",
+      "en": "Sahih Muslim 38",
       "url": "https://sunnah.com/muslim:38"
      }
     },
@@ -36721,8 +36591,8 @@
      "ar": "وَقَالَ ﷺ: إِذَا أَمَرْتُكُمْ بِأَمْرٍ فَأْتُوا مِنْهُ مَا تَسْتَطِيعُونَ، وَإِذَا نَهَيْتُكُمْ عَنْ شَيْءٍ فَدَعُوهُ.",
      "en": "He ﷺ said: when I command you with a matter, do of it what you are able; and when I forbid you a thing, leave it.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٧٢٨٨",
+      "en": "Sahih al-Bukhari 7288",
       "url": "https://sunnah.com/bukhari:7288"
      }
     },
@@ -36734,19 +36604,14 @@
      "ar": "وَقَالَ ﷺ لِرَجُلٍ: لَا تَغْضَبْ.",
      "en": "He ﷺ said to a man: do not become angry.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٦١١٦",
+      "en": "Sahih al-Bukhari 6116",
       "url": "https://sunnah.com/bukhari:6116"
      }
     },
     {
      "ar": "فَرَدَّدَ الرَّجُلُ مِرَارًا، وَالنَّبِيُّ ﷺ يَقُولُ: لَا تَغْضَبْ.",
-     "en": "The man repeated it several times, and the Prophet ﷺ kept saying: do not become angry.",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/bukhari:6116"
-     }
+     "en": "The man repeated it several times, and the Prophet ﷺ kept saying: do not become angry."
     },
     {
      "ar": "فَالغَضَبُ بَابٌ لِلشَّرِّ، وَمَنْ مَلَكَ نَفْسَهُ عِنْدَ الغَضَبِ فَهُوَ القَوِيُّ.",
@@ -37769,8 +37634,8 @@
       "ar": "فَقَالَ: مَا أَطْيَبَكِ مِنْ بَلَدٍ، وَأَحَبَّكِ إِلَيَّ.",
       "en": "He said: how good a land you are, and the dearest to me.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "جامع الترمذي ٣٩٢٦",
+       "en": "Jamiʿ at-Tirmidhi 3926",
        "url": "https://sunnah.com/tirmidhi:3926"
       }
      },
@@ -37790,8 +37655,8 @@
       "ar": "وَقَالَ: هَؤُلَاءِ أَهْلُ بَيْتِي.",
       "en": "He said: these are the people of my house.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٢٤٢٤",
+       "en": "Sahih Muslim 2424",
        "url": "https://sunnah.com/muslim:2424"
       }
      },
@@ -38315,8 +38180,8 @@
       "ar": "فَقَالَ: مَا أَطْيَبَكِ مِنْ بَلَدٍ، وَأَحَبَّكِ إِلَيَّ.",
       "en": "He said: how good a land you are, and the dearest to me.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "جامع الترمذي ٣٩٢٦",
+       "en": "Jamiʿ at-Tirmidhi 3926",
        "url": "https://sunnah.com/tirmidhi:3926"
       }
      },
@@ -38336,8 +38201,8 @@
       "ar": "وَقَالَ: هَؤُلَاءِ أَهْلُ بَيْتِي.",
       "en": "He said: these are the people of my house.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ٢٤٢٤",
+       "en": "Sahih Muslim 2424",
        "url": "https://sunnah.com/muslim:2424"
       }
      },
@@ -38640,8 +38505,8 @@
      "ar": "فَقَالَ: مَا أَطْيَبَكِ مِنْ بَلَدٍ، وَأَحَبَّكِ إِلَيَّ.",
      "en": "He said: how good a land you are, and the dearest to me.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "جامع الترمذي ٣٩٢٦",
+      "en": "Jamiʿ at-Tirmidhi 3926",
       "url": "https://sunnah.com/tirmidhi:3926"
      }
     },
@@ -38661,8 +38526,8 @@
      "ar": "وَقَالَ: هَؤُلَاءِ أَهْلُ بَيْتِي.",
      "en": "He said: these are the people of my house.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح مسلم ٢٤٢٤",
+      "en": "Sahih Muslim 2424",
       "url": "https://sunnah.com/muslim:2424"
      }
     },
@@ -39638,19 +39503,14 @@
       "ar": "فَجَاءَ الجَمَلُ إِلَى النَّبِيِّ ﷺ فَشَكَا إِلَيْهِ.",
       "en": "The camel came to the Prophet ﷺ and complained to him.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "سنن أبي داود ٢٥٤٩",
+       "en": "Sunan Abi Dawud 2549",
        "url": "https://sunnah.com/abudawud:2549"
       }
      },
      {
       "ar": "فَدَعَا النَّبِيُّ ﷺ صَاحِبَهُ وَقَالَ: أَفَلَا تَتَّقِي اللهَ فِي هَذِهِ البَهِيمَةِ الَّتِي مَلَّكَكَ اللهُ إِيَّاهَا؟ فَإِنَّهُ شَكَا إِلَيَّ أَنَّكَ تُجِيعُهُ وَتُدْئِبُهُ.",
-      "en": "The Prophet ﷺ called its owner and said: will you not fear Allah in this animal that Allah has given you to own? It has complained to me that you starve it and tire it out.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/abudawud:2549"
-      }
+      "en": "The Prophet ﷺ called its owner and said: will you not fear Allah in this animal that Allah has given you to own? It has complained to me that you starve it and tire it out."
      },
      {
       "ar": "فَهَذَا الجَمَلُ مِلْكُ الرَّجُلِ، وَلَكِنَّهُ أَمَانَةٌ فِي يَدِهِ.",
@@ -39660,8 +39520,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: كُلُّكُمْ رَاعٍ، وَكُلُّكُمْ مَسْؤُولٌ عَنْ رَعِيَّتِهِ.",
       "en": "The Prophet ﷺ said: every one of you is a shepherd, and every one of you is responsible for his flock.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٥١٨٨",
+       "en": "Sahih al-Bukhari 5188",
        "url": "https://sunnah.com/bukhari:5188"
       }
      },
@@ -39673,8 +39533,8 @@
       "ar": "وَقَالَ ﷺ لِأَصْحَابِهِ: أَيُّكُمْ مَالُ وَارِثِهِ أَحَبُّ إِلَيْهِ مِنْ مَالِهِ؟",
       "en": "He ﷺ said to his companions: which of you loves the wealth of his heir more than his own wealth?",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦٤٤٢",
+       "en": "Sahih al-Bukhari 6442",
        "url": "https://sunnah.com/bukhari:6442"
       }
      },
@@ -39684,12 +39544,7 @@
      },
      {
       "ar": "قَالَ: فَإِنَّ مَالَهُ مَا قَدَّمَ، وَمَالُ وَارِثِهِ مَا أَخَّرَ.",
-      "en": "He said: his wealth is what he sent ahead, and the wealth of his heir is what he left behind.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6442"
-      }
+      "en": "He said: his wealth is what he sent ahead, and the wealth of his heir is what he left behind."
      },
      {
       "ar": "فَالمَالُ الَّذِي نُعْطِيهِ لِلْفَقِيرِ، وَنُعْطِي مِنْهُ لِأَهْلِنَا، هُوَ الَّذِي يَبْقَى لَنَا.",
@@ -40071,19 +39926,14 @@
       "ar": "فَجَاءَ الجَمَلُ إِلَى النَّبِيِّ ﷺ فَشَكَا إِلَيْهِ.",
       "en": "The camel came to the Prophet ﷺ and complained to him.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "سنن أبي داود ٢٥٤٩",
+       "en": "Sunan Abi Dawud 2549",
        "url": "https://sunnah.com/abudawud:2549"
       }
      },
      {
       "ar": "فَدَعَا النَّبِيُّ ﷺ صَاحِبَهُ وَقَالَ: أَفَلَا تَتَّقِي اللهَ فِي هَذِهِ البَهِيمَةِ الَّتِي مَلَّكَكَ اللهُ إِيَّاهَا؟ فَإِنَّهُ شَكَا إِلَيَّ أَنَّكَ تُجِيعُهُ وَتُدْئِبُهُ.",
-      "en": "The Prophet ﷺ called its owner and said: will you not fear Allah in this animal that Allah has given you to own? It has complained to me that you starve it and tire it out.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/abudawud:2549"
-      }
+      "en": "The Prophet ﷺ called its owner and said: will you not fear Allah in this animal that Allah has given you to own? It has complained to me that you starve it and tire it out."
      },
      {
       "ar": "فَهَذَا الجَمَلُ مِلْكُ الرَّجُلِ، وَلَكِنَّهُ أَمَانَةٌ فِي يَدِهِ.",
@@ -40093,8 +39943,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: كُلُّكُمْ رَاعٍ، وَكُلُّكُمْ مَسْؤُولٌ عَنْ رَعِيَّتِهِ.",
       "en": "The Prophet ﷺ said: every one of you is a shepherd, and every one of you is responsible for his flock.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٥١٨٨",
+       "en": "Sahih al-Bukhari 5188",
        "url": "https://sunnah.com/bukhari:5188"
       }
      },
@@ -40106,8 +39956,8 @@
       "ar": "وَقَالَ ﷺ لِأَصْحَابِهِ: أَيُّكُمْ مَالُ وَارِثِهِ أَحَبُّ إِلَيْهِ مِنْ مَالِهِ؟",
       "en": "He ﷺ said to his companions: which of you loves the wealth of his heir more than his own wealth?",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦٤٤٢",
+       "en": "Sahih al-Bukhari 6442",
        "url": "https://sunnah.com/bukhari:6442"
       }
      },
@@ -40117,12 +39967,7 @@
      },
      {
       "ar": "قَالَ: فَإِنَّ مَالَهُ مَا قَدَّمَ، وَمَالُ وَارِثِهِ مَا أَخَّرَ.",
-      "en": "He said: his wealth is what he sent ahead, and the wealth of his heir is what he left behind.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6442"
-      }
+      "en": "He said: his wealth is what he sent ahead, and the wealth of his heir is what he left behind."
      },
      {
       "ar": "فَالمَالُ الَّذِي نُعْطِيهِ لِلْفَقِيرِ، وَنُعْطِي مِنْهُ لِأَهْلِنَا، هُوَ الَّذِي يَبْقَى لَنَا.",
@@ -40423,19 +40268,14 @@
      "ar": "فَجَاءَ الجَمَلُ إِلَى النَّبِيِّ ﷺ فَشَكَا إِلَيْهِ.",
      "en": "The camel came to the Prophet ﷺ and complained to him.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "سنن أبي داود ٢٥٤٩",
+      "en": "Sunan Abi Dawud 2549",
       "url": "https://sunnah.com/abudawud:2549"
      }
     },
     {
      "ar": "فَدَعَا النَّبِيُّ ﷺ صَاحِبَهُ وَقَالَ: أَفَلَا تَتَّقِي اللهَ فِي هَذِهِ البَهِيمَةِ الَّتِي مَلَّكَكَ اللهُ إِيَّاهَا؟ فَإِنَّهُ شَكَا إِلَيَّ أَنَّكَ تُجِيعُهُ وَتُدْئِبُهُ.",
-     "en": "The Prophet ﷺ called its owner and said: will you not fear Allah in this animal that Allah has given you to own? It has complained to me that you starve it and tire it out.",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/abudawud:2549"
-     }
+     "en": "The Prophet ﷺ called its owner and said: will you not fear Allah in this animal that Allah has given you to own? It has complained to me that you starve it and tire it out."
     },
     {
      "ar": "فَهَذَا الجَمَلُ مِلْكُ الرَّجُلِ، وَلَكِنَّهُ أَمَانَةٌ فِي يَدِهِ.",
@@ -40445,8 +40285,8 @@
      "ar": "وَقَالَ النَّبِيُّ ﷺ: كُلُّكُمْ رَاعٍ، وَكُلُّكُمْ مَسْؤُولٌ عَنْ رَعِيَّتِهِ.",
      "en": "The Prophet ﷺ said: every one of you is a shepherd, and every one of you is responsible for his flock.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٥١٨٨",
+      "en": "Sahih al-Bukhari 5188",
       "url": "https://sunnah.com/bukhari:5188"
      }
     },
@@ -40458,8 +40298,8 @@
      "ar": "وَقَالَ ﷺ لِأَصْحَابِهِ: أَيُّكُمْ مَالُ وَارِثِهِ أَحَبُّ إِلَيْهِ مِنْ مَالِهِ؟",
      "en": "He ﷺ said to his companions: which of you loves the wealth of his heir more than his own wealth?",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٦٤٤٢",
+      "en": "Sahih al-Bukhari 6442",
       "url": "https://sunnah.com/bukhari:6442"
      }
     },
@@ -40469,12 +40309,7 @@
     },
     {
      "ar": "قَالَ: فَإِنَّ مَالَهُ مَا قَدَّمَ، وَمَالُ وَارِثِهِ مَا أَخَّرَ.",
-     "en": "He said: his wealth is what he sent ahead, and the wealth of his heir is what he left behind.",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/bukhari:6442"
-     }
+     "en": "He said: his wealth is what he sent ahead, and the wealth of his heir is what he left behind."
     },
     {
      "ar": "فَالمَالُ الَّذِي نُعْطِيهِ لِلْفَقِيرِ، وَنُعْطِي مِنْهُ لِأَهْلِنَا، هُوَ الَّذِي يَبْقَى لَنَا.",
@@ -41395,19 +41230,14 @@
       "ar": "مَرَّ النَّبِيُّ ﷺ عَلَى صُبْرَةِ طَعَامٍ، فَأَدْخَلَ يَدَهُ فِيهَا فَنَالَتْ أَصَابِعُهُ بَلَلًا.",
       "en": "The Prophet ﷺ passed by a heap of food, and put his hand into it, and his fingers felt wetness.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "رياض الصالحين ١٥٧٩",
+       "en": "Riyad as-Salihin 1579",
        "url": "https://sunnah.com/riyadussalihin:1579"
       }
      },
      {
       "ar": "فَقَالَ: مَا هَذَا يَا صَاحِبَ الطَّعَامِ؟",
-      "en": "He said: what is this, owner of the food?",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/riyadussalihin:1579"
-      }
+      "en": "He said: what is this, owner of the food?"
      },
      {
       "ar": "قَالَ: أَصَابَتْهُ السَّمَاءُ يَا رَسُولَ اللهِ.",
@@ -41415,12 +41245,7 @@
      },
      {
       "ar": "فَقَالَ ﷺ: أَفَلَا جَعَلْتَهُ فَوْقَ الطَّعَامِ لِيَرَاهُ النَّاسُ؟ مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
-      "en": "He ﷺ said: why did you not put it on top of the food so that people could see it? Whoever deceives us is not one of us.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/riyadussalihin:1579"
-      }
+      "en": "He ﷺ said: why did you not put it on top of the food so that people could see it? Whoever deceives us is not one of us."
      },
      {
       "ar": "وَكَانَ رَجُلٌ يُخْدَعُ فِي البَيْعِ، فَشَكَا ذَلِكَ إِلَى النَّبِيِّ ﷺ.",
@@ -41430,8 +41255,8 @@
       "ar": "فَقَالَ لَهُ: إِذَا بَايَعْتَ فَقُلْ: لَا خِلَابَةَ، أَيْ لَا خِدَاعَ فِي بَيْعِي.",
       "en": "He said to him: when you trade, say: no deceit, that is, no cheating in my sale.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٢٤٠٧",
+       "en": "Sahih al-Bukhari 2407",
        "url": "https://sunnah.com/bukhari:2407"
       }
      },
@@ -41803,19 +41628,14 @@
       "ar": "مَرَّ النَّبِيُّ ﷺ عَلَى صُبْرَةِ طَعَامٍ، فَأَدْخَلَ يَدَهُ فِيهَا فَنَالَتْ أَصَابِعُهُ بَلَلًا.",
       "en": "The Prophet ﷺ passed by a heap of food, and put his hand into it, and his fingers felt wetness.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "رياض الصالحين ١٥٧٩",
+       "en": "Riyad as-Salihin 1579",
        "url": "https://sunnah.com/riyadussalihin:1579"
       }
      },
      {
       "ar": "فَقَالَ: مَا هَذَا يَا صَاحِبَ الطَّعَامِ؟",
-      "en": "He said: what is this, owner of the food?",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/riyadussalihin:1579"
-      }
+      "en": "He said: what is this, owner of the food?"
      },
      {
       "ar": "قَالَ: أَصَابَتْهُ السَّمَاءُ يَا رَسُولَ اللهِ.",
@@ -41823,12 +41643,7 @@
      },
      {
       "ar": "فَقَالَ ﷺ: أَفَلَا جَعَلْتَهُ فَوْقَ الطَّعَامِ لِيَرَاهُ النَّاسُ؟ مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
-      "en": "He ﷺ said: why did you not put it on top of the food so that people could see it? Whoever deceives us is not one of us.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/riyadussalihin:1579"
-      }
+      "en": "He ﷺ said: why did you not put it on top of the food so that people could see it? Whoever deceives us is not one of us."
      },
      {
       "ar": "وَكَانَ رَجُلٌ يُخْدَعُ فِي البَيْعِ، فَشَكَا ذَلِكَ إِلَى النَّبِيِّ ﷺ.",
@@ -41838,8 +41653,8 @@
       "ar": "فَقَالَ لَهُ: إِذَا بَايَعْتَ فَقُلْ: لَا خِلَابَةَ، أَيْ لَا خِدَاعَ فِي بَيْعِي.",
       "en": "He said to him: when you trade, say: no deceit, that is, no cheating in my sale.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٢٤٠٧",
+       "en": "Sahih al-Bukhari 2407",
        "url": "https://sunnah.com/bukhari:2407"
       }
      },
@@ -42127,19 +41942,14 @@
      "ar": "مَرَّ النَّبِيُّ ﷺ عَلَى صُبْرَةِ طَعَامٍ، فَأَدْخَلَ يَدَهُ فِيهَا فَنَالَتْ أَصَابِعُهُ بَلَلًا.",
      "en": "The Prophet ﷺ passed by a heap of food, and put his hand into it, and his fingers felt wetness.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "رياض الصالحين ١٥٧٩",
+      "en": "Riyad as-Salihin 1579",
       "url": "https://sunnah.com/riyadussalihin:1579"
      }
     },
     {
      "ar": "فَقَالَ: مَا هَذَا يَا صَاحِبَ الطَّعَامِ؟",
-     "en": "He said: what is this, owner of the food?",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/riyadussalihin:1579"
-     }
+     "en": "He said: what is this, owner of the food?"
     },
     {
      "ar": "قَالَ: أَصَابَتْهُ السَّمَاءُ يَا رَسُولَ اللهِ.",
@@ -42147,12 +41957,7 @@
     },
     {
      "ar": "فَقَالَ ﷺ: أَفَلَا جَعَلْتَهُ فَوْقَ الطَّعَامِ لِيَرَاهُ النَّاسُ؟ مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
-     "en": "He ﷺ said: why did you not put it on top of the food so that people could see it? Whoever deceives us is not one of us.",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/riyadussalihin:1579"
-     }
+     "en": "He ﷺ said: why did you not put it on top of the food so that people could see it? Whoever deceives us is not one of us."
     },
     {
      "ar": "وَكَانَ رَجُلٌ يُخْدَعُ فِي البَيْعِ، فَشَكَا ذَلِكَ إِلَى النَّبِيِّ ﷺ.",
@@ -42162,8 +41967,8 @@
      "ar": "فَقَالَ لَهُ: إِذَا بَايَعْتَ فَقُلْ: لَا خِلَابَةَ، أَيْ لَا خِدَاعَ فِي بَيْعِي.",
      "en": "He said to him: when you trade, say: no deceit, that is, no cheating in my sale.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٢٤٠٧",
+      "en": "Sahih al-Bukhari 2407",
       "url": "https://sunnah.com/bukhari:2407"
      }
     },
@@ -43074,8 +42879,8 @@
       "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى.",
       "en": "The Prophet ﷺ said: deeds are only by intentions, and every person will have only what he intended.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ١",
+       "en": "Sahih al-Bukhari 1",
        "url": "https://sunnah.com/bukhari:1"
       }
      },
@@ -43491,8 +43296,8 @@
       "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى.",
       "en": "The Prophet ﷺ said: deeds are only by intentions, and every person will have only what he intended.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ١",
+       "en": "Sahih al-Bukhari 1",
        "url": "https://sunnah.com/bukhari:1"
       }
      },
@@ -43827,8 +43632,8 @@
      "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى.",
      "en": "The Prophet ﷺ said: deeds are only by intentions, and every person will have only what he intended.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ١",
+      "en": "Sahih al-Bukhari 1",
       "url": "https://sunnah.com/bukhari:1"
      }
     },

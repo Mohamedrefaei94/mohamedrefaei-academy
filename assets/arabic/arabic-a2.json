@@ -1190,8 +1190,8 @@
       "wrong": "رَأَيْتُ طَالِبَانِ",
       "right": "رَأَيْتُ طَالِبَيْنِ",
       "note": {
-       "ar": "المُثَنَّى بَعْدَ الفِعْلِ يَكُونُ بِـ«يْنِ».",
-       "en": "The dual after a verb takes «يْنِ»."
+       "ar": "المُثَنَّى إِذَا كَانَ مَفْعُولًا بِهِ يَكُونُ بِـ«يْنِ»: رَأَيْتُ طَالِبَيْنِ، وَإِذَا كَانَ فَاعِلًا بَقِيَ بِـ«انِ»: جَاءَ طَالِبَانِ.",
+       "en": "A dual that is a direct object takes «يْنِ»: رَأَيْتُ طَالِبَيْنِ; as the doer it stays «انِ»: جَاءَ طَالِبَانِ."
       }
      },
      {
@@ -1275,8 +1275,8 @@
        "ar": "الْخِتَانُ، وَالاِسْتِحْدَادُ، وَقَصُّ الشَّارِبِ، وَتَقْلِيمُ الْأَظْفَارِ، وَنَتْفُ الْآبَاطِ.",
        "en": "Circumcision, shaving the pubic hair, trimming the moustache, clipping the nails, and plucking the armpits.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح البخاري ٥٨٩١",
+        "en": "Sahih al-Bukhari 5891",
         "url": "https://sunnah.com/bukhari:5891"
        }
       },
@@ -1687,8 +1687,8 @@
      "wrong": "رَأَيْتُ طَالِبَانِ",
      "right": "رَأَيْتُ طَالِبَيْنِ",
      "note": {
-      "ar": "المُثَنَّى بَعْدَ الفِعْلِ يَكُونُ بِـ«يْنِ».",
-      "en": "The dual after a verb takes «يْنِ»."
+      "ar": "المُثَنَّى إِذَا كَانَ مَفْعُولًا بِهِ يَكُونُ بِـ«يْنِ»: رَأَيْتُ طَالِبَيْنِ، وَإِذَا كَانَ فَاعِلًا بَقِيَ بِـ«انِ»: جَاءَ طَالِبَانِ.",
+      "en": "A dual that is a direct object takes «يْنِ»: رَأَيْتُ طَالِبَيْنِ; as the doer it stays «انِ»: جَاءَ طَالِبَانِ."
      }
     },
     {
@@ -2968,11 +2968,11 @@
       }
      },
      {
-      "wrong": "الطَّالِبُ مُجْتَهِدٌ (بِالتَّعْرِيفِ فِي الصِّفَةِ)",
-      "right": "الطَّالِبُ المُجْتَهِدُ",
+      "wrong": "البَيْتُ الكَبِيرَةُ",
+      "right": "البَيْتُ الكَبِيرُ",
       "note": {
-       "ar": "إِذَا عُرِّفَ المَوْصُوفُ عُرِّفَتِ الصِّفَةُ.",
-       "en": "If the noun is definite, the adjective is definite."
+       "ar": "«بَيْتٌ» مُذَكَّرٌ فَصِفَتُهُ مُذَكَّرَةٌ.",
+       "en": "«بَيْتٌ» is masculine, so its adjective is masculine."
       }
      }
     ]
@@ -3040,8 +3040,8 @@
        "ar": "وَقَالَ: الْمُؤْمِنُ الْقَوِيُّ خَيْرٌ وَأَحَبُّ إِلَى اللَّهِ مِنَ الْمُؤْمِنِ الضَّعِيفِ.",
        "en": "He said: the strong believer is better and dearer to Allah than the weak believer.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح مسلم ٢٦٦٤",
+        "en": "Sahih Muslim 2664",
         "url": "https://sunnah.com/muslim:2664"
        }
       },
@@ -3465,11 +3465,11 @@
      }
     },
     {
-     "wrong": "الطَّالِبُ مُجْتَهِدٌ (بِالتَّعْرِيفِ فِي الصِّفَةِ)",
-     "right": "الطَّالِبُ المُجْتَهِدُ",
+     "wrong": "البَيْتُ الكَبِيرَةُ",
+     "right": "البَيْتُ الكَبِيرُ",
      "note": {
-      "ar": "إِذَا عُرِّفَ المَوْصُوفُ عُرِّفَتِ الصِّفَةُ.",
-      "en": "If the noun is definite, the adjective is definite."
+      "ar": "«بَيْتٌ» مُذَكَّرٌ فَصِفَتُهُ مُذَكَّرَةٌ.",
+      "en": "«بَيْتٌ» is masculine, so its adjective is masculine."
      }
     }
    ],
@@ -4795,8 +4795,8 @@
        "ar": "وَقَالَ النَّبِيُّ ﷺ: وَيُمِيطُ الْأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ.",
        "en": "The Prophet ﷺ said: and he removes harm from the road as a charity.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح البخاري ٢٩٨٩",
+        "en": "Sahih al-Bukhari 2989",
         "url": "https://sunnah.com/bukhari:2989"
        }
       },
@@ -6455,8 +6455,8 @@
       "wrong": "قَرَأَ الطَّالِبُ الكِتَابُ",
       "right": "قَرَأَ الطَّالِبُ الكِتَابَ",
       "note": {
-       "ar": "نَقُولُ: أَدْفَعُ نَقْدًا، لِأَنَّ النَّقْدَ هُوَ الَّذِي نَدْفَعُهُ.",
-       "en": "We say: I pay cash, because cash is what we pay."
+       "ar": "نَقُولُ: قَرَأَ الطَّالِبُ الكِتَابَ، بِفَتْحَةٍ فِي آخِرِ «الكِتَابَ» لِأَنَّهُ مَفْعُولٌ بِهِ.",
+       "en": "We say: قَرَأَ الطَّالِبُ الكِتَابَ, with a fatha at the end of «الكِتَابَ» because it is the direct object."
       }
      },
      {
@@ -6476,11 +6476,11 @@
       }
      },
      {
-      "wrong": "رَأَيْتُ الطَّالِبَيْنِ (بِلَا يَاءٍ)",
+      "wrong": "رَأَيْتُ الطَّالِبَانِ",
       "right": "رَأَيْتُ الطَّالِبَيْنِ",
       "note": {
-       "ar": "المُثَنَّى فِي النَّصْبِ بِاليَاءِ.",
-       "en": "The dual in the accusative takes ya."
+       "ar": "المُثَنَّى إِذَا كَانَ مَفْعُولًا بِهِ يُكْتَبُ بِاليَاءِ: الطَّالِبَيْنِ.",
+       "en": "A dual that is a direct object is written with yāʾ: الطَّالِبَيْنِ."
       }
      }
     ]
@@ -6548,8 +6548,8 @@
        "ar": "وَقَالَ النَّبِيُّ ﷺ: مَا أَكَلَ أَحَدٌ طَعَامًا قَطُّ خَيْرًا مِنْ أَنْ يَأْكُلَ مِنْ عَمَلِ يَدِهِ.",
        "en": "The Prophet ﷺ said: no one has ever eaten a better food than what he eats from the work of his hand.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح البخاري ٢٠٧٢",
+        "en": "Sahih al-Bukhari 2072",
         "url": "https://sunnah.com/bukhari:2072"
        }
       },
@@ -6948,8 +6948,8 @@
      "wrong": "قَرَأَ الطَّالِبُ الكِتَابُ",
      "right": "قَرَأَ الطَّالِبُ الكِتَابَ",
      "note": {
-      "ar": "نَقُولُ: أَدْفَعُ نَقْدًا، لِأَنَّ النَّقْدَ هُوَ الَّذِي نَدْفَعُهُ.",
-      "en": "We say: I pay cash, because cash is what we pay."
+      "ar": "نَقُولُ: قَرَأَ الطَّالِبُ الكِتَابَ، بِفَتْحَةٍ فِي آخِرِ «الكِتَابَ» لِأَنَّهُ مَفْعُولٌ بِهِ.",
+      "en": "We say: قَرَأَ الطَّالِبُ الكِتَابَ, with a fatha at the end of «الكِتَابَ» because it is the direct object."
      }
     },
     {
@@ -6969,11 +6969,11 @@
      }
     },
     {
-     "wrong": "رَأَيْتُ الطَّالِبَيْنِ (بِلَا يَاءٍ)",
+     "wrong": "رَأَيْتُ الطَّالِبَانِ",
      "right": "رَأَيْتُ الطَّالِبَيْنِ",
      "note": {
-      "ar": "المُثَنَّى فِي النَّصْبِ بِاليَاءِ.",
-      "en": "The dual in the accusative takes ya."
+      "ar": "المُثَنَّى إِذَا كَانَ مَفْعُولًا بِهِ يُكْتَبُ بِاليَاءِ: الطَّالِبَيْنِ.",
+      "en": "A dual that is a direct object is written with yāʾ: الطَّالِبَيْنِ."
      }
     }
    ],
@@ -8262,8 +8262,8 @@
        "ar": "فَقَالَ لَهُ: إِنَّ لِبَدَنِكَ عَلَيْكَ حَقًّا.",
        "en": "He said to him: your body has a right over you.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح البخاري ١٩٧٤",
+        "en": "Sahih al-Bukhari 1974",
         "url": "https://sunnah.com/bukhari:1974"
        }
       },
@@ -9889,11 +9889,11 @@
       }
      },
      {
-      "wrong": "حَقِيبَتِي فِي المَطَارِ",
-      "right": "حَقِيبَتِي فِي صَالَةِ الأَمْتِعَةِ",
+      "wrong": "أَسْكُنُ إِلَى القَاهِرَةِ",
+      "right": "أَسْكُنُ فِي القَاهِرَةِ",
       "note": {
-       "ar": "نُحَدِّدُ المَكَانَ.",
-       "en": "We specify the place."
+       "ar": "السُّكْنَى تَكُونُ بِـ«فِي» لَا بِـ«إِلَى».",
+       "en": "Living somewhere takes «فِي», not «إِلَى»."
       }
      },
      {
@@ -9969,8 +9969,8 @@
        "ar": "وَقَالَ النَّبِيُّ ﷺ: وَمَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ.",
        "en": "The Prophet ﷺ said: whoever walks a road seeking knowledge in it, Allah eases for him by it a road to Paradise.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح مسلم ٢٦٩٩",
+        "en": "Sahih Muslim 2699",
         "url": "https://sunnah.com/muslim:2699"
        }
       },
@@ -10382,11 +10382,11 @@
      }
     },
     {
-     "wrong": "حَقِيبَتِي فِي المَطَارِ",
-     "right": "حَقِيبَتِي فِي صَالَةِ الأَمْتِعَةِ",
+     "wrong": "أَسْكُنُ إِلَى القَاهِرَةِ",
+     "right": "أَسْكُنُ فِي القَاهِرَةِ",
      "note": {
-      "ar": "نُحَدِّدُ المَكَانَ.",
-      "en": "We specify the place."
+      "ar": "السُّكْنَى تَكُونُ بِـ«فِي» لَا بِـ«إِلَى».",
+      "en": "Living somewhere takes «فِي», not «إِلَى»."
      }
     },
     {
@@ -11618,8 +11618,8 @@
       "wrong": "أَخَذْتُ الدَّوَاءُ",
       "right": "أَخَذْتُ الدَّوَاءَ",
       "note": {
-       "ar": "نَقُولُ: أَدْفَعُ نَقْدًا، لِأَنَّ النَّقْدَ هُوَ الَّذِي نَدْفَعُهُ.",
-       "en": "We say: I pay cash, because cash is what we pay."
+       "ar": "نَقُولُ: أَخَذْتُ الدَّوَاءَ، بِفَتْحَةٍ فِي آخِرِهِ لِأَنَّهُ مَفْعُولٌ بِهِ.",
+       "en": "We say: أَخَذْتُ الدَّوَاءَ, with a fatha at its end because it is the direct object."
       }
      },
      {
@@ -11695,8 +11695,8 @@
        "ar": "وَقَالَ النَّبِيُّ ﷺ: مَا أَنْزَلَ اللَّهُ دَاءً إِلَّا أَنْزَلَ لَهُ شِفَاءً.",
        "en": "The Prophet ﷺ said: Allah has not sent down an illness but He has sent down its cure.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح البخاري ٥٦٧٨",
+        "en": "Sahih al-Bukhari 5678",
         "url": "https://sunnah.com/bukhari:5678"
        }
       },
@@ -12088,8 +12088,8 @@
      "wrong": "أَخَذْتُ الدَّوَاءُ",
      "right": "أَخَذْتُ الدَّوَاءَ",
      "note": {
-      "ar": "نَقُولُ: أَدْفَعُ نَقْدًا، لِأَنَّ النَّقْدَ هُوَ الَّذِي نَدْفَعُهُ.",
-      "en": "We say: I pay cash, because cash is what we pay."
+      "ar": "نَقُولُ: أَخَذْتُ الدَّوَاءَ، بِفَتْحَةٍ فِي آخِرِهِ لِأَنَّهُ مَفْعُولٌ بِهِ.",
+      "en": "We say: أَخَذْتُ الدَّوَاءَ, with a fatha at its end because it is the direct object."
      }
     },
     {
@@ -13305,16 +13305,16 @@
       "wrong": "أَنَا مُهَنْدِسٌ فِي شَرِكَةٌ",
       "right": "أَنَا مُهَنْدِسٌ فِي شَرِكَةٍ",
       "note": {
-       "ar": "نَقُولُ: فِي الغُرْفَةِ سَرِيرٌ، بِكَسْرَةٍ فِي آخِرِ الكَلِمَةِ.",
-       "en": "We say: in the room there is a bed, with a kasra at the end of the word."
+       "ar": "نَقُولُ: أَنَا مُهَنْدِسٌ فِي شَرِكَةٍ، بِكَسْرَةٍ فِي آخِرِ «شَرِكَةٍ» لِأَنَّهَا بَعْدَ «فِي».",
+       "en": "We say: أَنَا مُهَنْدِسٌ فِي شَرِكَةٍ, with a kasra at the end of «شَرِكَةٍ» because it follows «فِي»."
       }
      },
      {
-      "wrong": "أَخَذْتُ رَاتِبِي فِي آخِرِ الشَّهْرِ (بِالتَّأْخِيرِ)",
+      "wrong": "أَخَذْتُ رَاتِبِي آخِرَ الشَّهْرِ",
       "right": "أَخَذْتُ رَاتِبِي فِي آخِرِ الشَّهْرِ",
       "note": {
-       "ar": "التَّرْتِيبُ صَحِيحٌ، لَكِنْ يُقَالُ: فِي نِهَايَةِ الشَّهْرِ.",
-       "en": "The order is right, but we say: فِي نِهَايَةِ الشَّهْرِ."
+       "ar": "نَقُولُ: فِي آخِرِ الشَّهْرِ، فَالزَّمَنُ بَعْدَ «فِي» بِكَسْرَةٍ.",
+       "en": "We say: فِي آخِرِ الشَّهْرِ; a time after «فِي» takes a kasra."
       }
      },
      {
@@ -13329,8 +13329,8 @@
       "wrong": "دَوَامِي مِنَ الثَّامِنَةِ إِلَى الرَّابِعَةَ",
       "right": "دَوَامِي مِنَ الثَّامِنَةِ إِلَى الرَّابِعَةِ",
       "note": {
-       "ar": "نَقُولُ: ذَهَبْتُ إِلَى المَسْجِدِ، بِكَسْرَةٍ فِي آخِرِ الكَلِمَةِ.",
-       "en": "We say: I went to the mosque, with a kasra at the end of the word."
+       "ar": "نَقُولُ: دَوَامِي مِنَ الثَّامِنَةِ إِلَى الرَّابِعَةِ، بِكَسْرَةٍ فِي آخِرِ «الرَّابِعَةِ» لِأَنَّهَا بَعْدَ «إِلَى».",
+       "en": "We say: دَوَامِي مِنَ الثَّامِنَةِ إِلَى الرَّابِعَةِ, with a kasra at the end of «الرَّابِعَةِ» because it follows «إِلَى»."
       }
      }
     ]
@@ -13398,8 +13398,8 @@
        "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
        "en": "The Prophet ﷺ said: whoever cheats us is not one of us.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح مسلم ١٠١",
+        "en": "Sahih Muslim 101",
         "url": "https://sunnah.com/muslim:101"
        }
       },
@@ -13790,16 +13790,16 @@
      "wrong": "أَنَا مُهَنْدِسٌ فِي شَرِكَةٌ",
      "right": "أَنَا مُهَنْدِسٌ فِي شَرِكَةٍ",
      "note": {
-      "ar": "نَقُولُ: فِي الغُرْفَةِ سَرِيرٌ، بِكَسْرَةٍ فِي آخِرِ الكَلِمَةِ.",
-      "en": "We say: in the room there is a bed, with a kasra at the end of the word."
+      "ar": "نَقُولُ: أَنَا مُهَنْدِسٌ فِي شَرِكَةٍ، بِكَسْرَةٍ فِي آخِرِ «شَرِكَةٍ» لِأَنَّهَا بَعْدَ «فِي».",
+      "en": "We say: أَنَا مُهَنْدِسٌ فِي شَرِكَةٍ, with a kasra at the end of «شَرِكَةٍ» because it follows «فِي»."
      }
     },
     {
-     "wrong": "أَخَذْتُ رَاتِبِي فِي آخِرِ الشَّهْرِ (بِالتَّأْخِيرِ)",
+     "wrong": "أَخَذْتُ رَاتِبِي آخِرَ الشَّهْرِ",
      "right": "أَخَذْتُ رَاتِبِي فِي آخِرِ الشَّهْرِ",
      "note": {
-      "ar": "التَّرْتِيبُ صَحِيحٌ، لَكِنْ يُقَالُ: فِي نِهَايَةِ الشَّهْرِ.",
-      "en": "The order is right, but we say: فِي نِهَايَةِ الشَّهْرِ."
+      "ar": "نَقُولُ: فِي آخِرِ الشَّهْرِ، فَالزَّمَنُ بَعْدَ «فِي» بِكَسْرَةٍ.",
+      "en": "We say: فِي آخِرِ الشَّهْرِ; a time after «فِي» takes a kasra."
      }
     },
     {
@@ -13814,8 +13814,8 @@
      "wrong": "دَوَامِي مِنَ الثَّامِنَةِ إِلَى الرَّابِعَةَ",
      "right": "دَوَامِي مِنَ الثَّامِنَةِ إِلَى الرَّابِعَةِ",
      "note": {
-      "ar": "نَقُولُ: ذَهَبْتُ إِلَى المَسْجِدِ، بِكَسْرَةٍ فِي آخِرِ الكَلِمَةِ.",
-      "en": "We say: I went to the mosque, with a kasra at the end of the word."
+      "ar": "نَقُولُ: دَوَامِي مِنَ الثَّامِنَةِ إِلَى الرَّابِعَةِ، بِكَسْرَةٍ فِي آخِرِ «الرَّابِعَةِ» لِأَنَّهَا بَعْدَ «إِلَى».",
+      "en": "We say: دَوَامِي مِنَ الثَّامِنَةِ إِلَى الرَّابِعَةِ, with a kasra at the end of «الرَّابِعَةِ» because it follows «إِلَى»."
      }
     }
    ],
@@ -15014,11 +15014,11 @@
       }
      },
      {
-      "wrong": "أَسْبَحُ فِي النَّادِي (بِلَا حَرْفِ جَرٍّ صَحِيحٍ)",
+      "wrong": "أَسْبَحُ فِي النَّادِيَ",
       "right": "أَسْبَحُ فِي النَّادِي",
       "note": {
-       "ar": "نَقُولُ: فِي النَّادِي.",
-       "en": "We say: فِي النَّادِي."
+       "ar": "نَقُولُ: فِي النَّادِي، وَلَا نُحَرِّكُ آخِرَهُ بَعْدَ «فِي».",
+       "en": "We say: فِي النَّادِي, and we do not put a vowel on its end after «فِي»."
       }
      },
      {
@@ -15094,8 +15094,8 @@
        "ar": "فَلَمَّا حَمَلْتُ اللَّحْمَ سَابَقْتُهُ فَسَبَقَنِي، فَقَالَ: هَذِهِ بِتِلْكَ.",
        "en": "When I became fleshy I raced him and he outstripped me, and he said: this is for that.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "سنن أبي داود ٢٥٧٨",
+        "en": "Sunan Abi Dawud 2578",
         "url": "https://sunnah.com/abudawud:2578"
        }
       },
@@ -15488,11 +15488,11 @@
      }
     },
     {
-     "wrong": "أَسْبَحُ فِي النَّادِي (بِلَا حَرْفِ جَرٍّ صَحِيحٍ)",
+     "wrong": "أَسْبَحُ فِي النَّادِيَ",
      "right": "أَسْبَحُ فِي النَّادِي",
      "note": {
-      "ar": "نَقُولُ: فِي النَّادِي.",
-      "en": "We say: فِي النَّادِي."
+      "ar": "نَقُولُ: فِي النَّادِي، وَلَا نُحَرِّكُ آخِرَهُ بَعْدَ «فِي».",
+      "en": "We say: فِي النَّادِي, and we do not put a vowel on its end after «فِي»."
      }
     },
     {
@@ -16776,8 +16776,8 @@
        "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ.",
        "en": "The Prophet ﷺ said: whoever believes in Allah and the Last Day, let him speak good or be silent.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح البخاري ٦٠١٨",
+        "en": "Sahih al-Bukhari 6018",
         "url": "https://sunnah.com/bukhari:6018"
        }
       },
@@ -18358,11 +18358,11 @@
       }
      },
      {
-      "wrong": "أَصْبَحَ الطُّلَّابُ نَشِيطِينَ (بِلَا نَصْبٍ)",
+      "wrong": "أَصْبَحَ الطُّلَّابُ نَشِيطُونَ",
       "right": "أَصْبَحَ الطُّلَّابُ نَشِيطِينَ",
       "note": {
-       "ar": "جَمْعُ المُذَكَّرِ يُنْصَبُ بِاليَاءِ، وَهَذَا صَحِيحٌ.",
-       "en": "The masculine plural is accusative with ya; this is correct."
+       "ar": "«أَصْبَحَ» تُغَيِّرُ آخِرَ الكَلِمَةِ الثَّانِيَةِ، فَنَقُولُ نَشِيطِينَ بِاليَاءِ لَا بِالوَاوِ.",
+       "en": "«أَصْبَحَ» changes the end of the second word, so we say نَشِيطِينَ with yāʾ, not with wāw."
       }
      },
      {
@@ -18438,8 +18438,8 @@
        "ar": "فَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَشْكُرُ النَّاسَ لَا يَشْكُرُ اللهَ.",
        "en": "The Prophet ﷺ said: whoever does not thank people does not thank Allah.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "جامع الترمذي ١٩٥٤",
+        "en": "Jamiʿ at-Tirmidhi 1954",
         "url": "https://sunnah.com/tirmidhi:1954"
        }
       },
@@ -18828,11 +18828,11 @@
      }
     },
     {
-     "wrong": "أَصْبَحَ الطُّلَّابُ نَشِيطِينَ (بِلَا نَصْبٍ)",
+     "wrong": "أَصْبَحَ الطُّلَّابُ نَشِيطُونَ",
      "right": "أَصْبَحَ الطُّلَّابُ نَشِيطِينَ",
      "note": {
-      "ar": "جَمْعُ المُذَكَّرِ يُنْصَبُ بِاليَاءِ، وَهَذَا صَحِيحٌ.",
-      "en": "The masculine plural is accusative with ya; this is correct."
+      "ar": "«أَصْبَحَ» تُغَيِّرُ آخِرَ الكَلِمَةِ الثَّانِيَةِ، فَنَقُولُ نَشِيطِينَ بِاليَاءِ لَا بِالوَاوِ.",
+      "en": "«أَصْبَحَ» changes the end of the second word, so we say نَشِيطِينَ with yāʾ, not with wāw."
      }
     },
     {
@@ -20102,8 +20102,8 @@
        "ar": "فَقَالَ النَّبِيُّ ﷺ: مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ.",
        "en": "The Prophet ﷺ said: whoever Allah wishes good for, He makes him understand the religion.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح البخاري ٧١",
+        "en": "Sahih al-Bukhari 71",
         "url": "https://sunnah.com/bukhari:71"
        }
       },
@@ -21831,8 +21831,8 @@
        "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ صَنَعَ إِلَيْكُمْ مَعْرُوفًا فَكَافِئُوهُ، فَإِنْ لَمْ تَجِدُوا مَا تُكَافِئُونَهُ فَادْعُوا لَهُ.",
        "en": "The Prophet ﷺ said: whoever does you a kindness, reward him; and if you do not find what to reward him with, supplicate for him.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "سنن أبي داود ١٦٧٢",
+        "en": "Sunan Abi Dawud 1672",
         "url": "https://sunnah.com/abudawud:1672"
        }
       },
@@ -23567,8 +23567,8 @@
        "ar": "وَقَالَ النَّبِيُّ ﷺ: مَا يُصِيبُ الْمُسْلِمَ مِنْ نَصَبٍ وَلَا وَصَبٍ وَلَا هَمٍّ وَلَا حُزْنٍ وَلَا أَذًى وَلَا غَمٍّ، حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلَّا كَفَّرَ اللهُ بِهَا مِنْ خَطَايَاهُ.",
        "en": "The Prophet ﷺ said: no fatigue, illness, worry, sadness, harm or grief befalls a Muslim, even a thorn that pricks him, but Allah removes some of his sins for it.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح البخاري ٥٦٤١",
+        "en": "Sahih al-Bukhari 5641",
         "url": "https://sunnah.com/bukhari:5641"
        }
       },
@@ -25276,8 +25276,8 @@
        "ar": "وَقَالَ النَّبِيُّ ﷺ: خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ.",
        "en": "The Prophet ﷺ said: the best of you is the one who learns the Quran and teaches it.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح البخاري ٥٠٢٧",
+        "en": "Sahih al-Bukhari 5027",
         "url": "https://sunnah.com/bukhari:5027"
        }
       },
@@ -27011,8 +27011,8 @@
        "ar": "وَقَالَ النَّبِيُّ ﷺ: مَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُمِهِمْ وَتَعَاطُفِهِمْ مَثَلُ الْجَسَدِ، إِذَا اشْتَكَى مِنْهُ عُضْوٌ تَدَاعَى لَهُ سَائِرُ الْجَسَدِ بِالسَّهَرِ وَالْحُمَّى.",
        "en": "The Prophet ﷺ said: the likeness of the believers in their mutual love, mercy and compassion is that of one body; when one limb of it aches, the rest of the body answers it with sleeplessness and fever.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح مسلم ٢٥٨٦",
+        "en": "Sahih Muslim 2586",
         "url": "https://sunnah.com/muslim:2586"
        }
       },
@@ -28414,37 +28414,22 @@
       "ar": "جَاءَ أَعْرَابِيٌّ إِلَى النَّبِيِّ ﷺ فَقَالَ: يَا رَسُولَ اللهِ، مَتَى السَّاعَةُ؟",
       "en": "A bedouin came to the Prophet ﷺ and said: O Messenger of Allah, when is the Hour?",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦١٦٧",
+       "en": "Sahih al-Bukhari 6167",
        "url": "https://sunnah.com/bukhari:6167"
       }
      },
      {
       "ar": "فَقَالَ ﷺ: مَاذَا أَعْدَدْتَ لَهَا؟",
-      "en": "He ﷺ said: what have you prepared for it?",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6167"
-      }
+      "en": "He ﷺ said: what have you prepared for it?"
      },
      {
       "ar": "فَقَالَ الرَّجُلُ: مَا أَعْدَدْتُ لَهَا كَثِيرَ صَلَاةٍ وَلَا صِيَامٍ، وَلَكِنِّي أُحِبُّ اللهَ وَرَسُولَهُ.",
-      "en": "The man said: I have not prepared for it much prayer or fasting, but I love Allah and His Messenger.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6167"
-      }
+      "en": "The man said: I have not prepared for it much prayer or fasting, but I love Allah and His Messenger."
      },
      {
       "ar": "فَقَالَ ﷺ: أَنْتَ مَعَ مَنْ أَحْبَبْتَ.",
-      "en": "He ﷺ said: you are with whom you love.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6167"
-      }
+      "en": "He ﷺ said: you are with whom you love."
      },
      {
       "ar": "فَالسُّؤَالُ الجَيِّدُ يَفْتَحُ بَابَ العِلْمِ، وَالسُّؤَالُ السَّيِّئُ يُتْعِبُ النَّاسَ.",
@@ -28716,7 +28701,7 @@
     ],
     "mistakes": [
      {
-      "wrong": "مَاذَا أَعْدَدْتَ لَهَا؟ (بِلَا «مَا») ",
+      "wrong": "مَا أَعْدَدْتَ لَهَا؟",
       "right": "مَاذَا أَعْدَدْتَ لَهَا؟",
       "note": {
        "ar": "الحَدِيثُ: مَاذَا أَعْدَدْتَ لَهَا؟",
@@ -28812,8 +28797,8 @@
        "ar": "وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ.",
        "en": "He said, peace be upon him: Gabriel kept advising me about the neighbour until I thought he would make him an heir.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح البخاري ٦٠١٥",
+        "en": "Sahih al-Bukhari 6015",
         "url": "https://sunnah.com/bukhari:6015"
        }
       },
@@ -28931,37 +28916,22 @@
       "ar": "جَاءَ أَعْرَابِيٌّ إِلَى النَّبِيِّ ﷺ فَقَالَ: يَا رَسُولَ اللهِ، مَتَى السَّاعَةُ؟",
       "en": "A bedouin came to the Prophet ﷺ and said: O Messenger of Allah, when is the Hour?",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٦١٦٧",
+       "en": "Sahih al-Bukhari 6167",
        "url": "https://sunnah.com/bukhari:6167"
       }
      },
      {
       "ar": "فَقَالَ ﷺ: مَاذَا أَعْدَدْتَ لَهَا؟",
-      "en": "He ﷺ said: what have you prepared for it?",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6167"
-      }
+      "en": "He ﷺ said: what have you prepared for it?"
      },
      {
       "ar": "فَقَالَ الرَّجُلُ: مَا أَعْدَدْتُ لَهَا كَثِيرَ صَلَاةٍ وَلَا صِيَامٍ، وَلَكِنِّي أُحِبُّ اللهَ وَرَسُولَهُ.",
-      "en": "The man said: I have not prepared for it much prayer or fasting, but I love Allah and His Messenger.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6167"
-      }
+      "en": "The man said: I have not prepared for it much prayer or fasting, but I love Allah and His Messenger."
      },
      {
       "ar": "فَقَالَ ﷺ: أَنْتَ مَعَ مَنْ أَحْبَبْتَ.",
-      "en": "He ﷺ said: you are with whom you love.",
-      "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
-       "url": "https://sunnah.com/bukhari:6167"
-      }
+      "en": "He ﷺ said: you are with whom you love."
      },
      {
       "ar": "فَالسُّؤَالُ الجَيِّدُ يَفْتَحُ بَابَ العِلْمِ، وَالسُّؤَالُ السَّيِّئُ يُتْعِبُ النَّاسَ.",
@@ -29257,7 +29227,7 @@
    ],
    "mistakes": [
     {
-     "wrong": "مَاذَا أَعْدَدْتَ لَهَا؟ (بِلَا «مَا») ",
+     "wrong": "مَا أَعْدَدْتَ لَهَا؟",
      "right": "مَاذَا أَعْدَدْتَ لَهَا؟",
      "note": {
       "ar": "الحَدِيثُ: مَاذَا أَعْدَدْتَ لَهَا؟",
@@ -29294,37 +29264,22 @@
      "ar": "جَاءَ أَعْرَابِيٌّ إِلَى النَّبِيِّ ﷺ فَقَالَ: يَا رَسُولَ اللهِ، مَتَى السَّاعَةُ؟",
      "en": "A bedouin came to the Prophet ﷺ and said: O Messenger of Allah, when is the Hour?",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٦١٦٧",
+      "en": "Sahih al-Bukhari 6167",
       "url": "https://sunnah.com/bukhari:6167"
      }
     },
     {
      "ar": "فَقَالَ ﷺ: مَاذَا أَعْدَدْتَ لَهَا؟",
-     "en": "He ﷺ said: what have you prepared for it?",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/bukhari:6167"
-     }
+     "en": "He ﷺ said: what have you prepared for it?"
     },
     {
      "ar": "فَقَالَ الرَّجُلُ: مَا أَعْدَدْتُ لَهَا كَثِيرَ صَلَاةٍ وَلَا صِيَامٍ، وَلَكِنِّي أُحِبُّ اللهَ وَرَسُولَهُ.",
-     "en": "The man said: I have not prepared for it much prayer or fasting, but I love Allah and His Messenger.",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/bukhari:6167"
-     }
+     "en": "The man said: I have not prepared for it much prayer or fasting, but I love Allah and His Messenger."
     },
     {
      "ar": "فَقَالَ ﷺ: أَنْتَ مَعَ مَنْ أَحْبَبْتَ.",
-     "en": "He ﷺ said: you are with whom you love.",
-     "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
-      "url": "https://sunnah.com/bukhari:6167"
-     }
+     "en": "He ﷺ said: you are with whom you love."
     },
     {
      "ar": "فَالسُّؤَالُ الجَيِّدُ يَفْتَحُ بَابَ العِلْمِ، وَالسُّؤَالُ السَّيِّئُ يُتْعِبُ النَّاسَ.",
@@ -30286,8 +30241,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللهِ فَلَهُ بِهِ حَسَنَةٌ.",
       "en": "The Prophet ﷺ said: whoever reads a letter of the Book of Allah has by it a good deed.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "جامع الترمذي ٢٩١٠",
+       "en": "Jamiʿ at-Tirmidhi 2910",
        "url": "https://sunnah.com/tirmidhi:2910"
       }
      },
@@ -30299,8 +30254,8 @@
       "ar": "وَقَالَ ﷺ: بَلِّغُوا عَنِّي وَلَوْ آيَةً.",
       "en": "He ﷺ said: convey from me even a single verse.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٣٤٦١",
+       "en": "Sahih al-Bukhari 3461",
        "url": "https://sunnah.com/bukhari:3461"
       }
      },
@@ -30661,8 +30616,8 @@
        "ar": "فَقَالَ النَّبِيُّ ﷺ: الطُّهُورُ شَطْرُ الْإِيمَانِ.",
        "en": "The Prophet ﷺ said: purification is half of faith.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح مسلم ٢٢٣",
+        "en": "Sahih Muslim 223",
         "url": "https://sunnah.com/muslim:223"
        }
       },
@@ -30784,8 +30739,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللهِ فَلَهُ بِهِ حَسَنَةٌ.",
       "en": "The Prophet ﷺ said: whoever reads a letter of the Book of Allah has by it a good deed.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "جامع الترمذي ٢٩١٠",
+       "en": "Jamiʿ at-Tirmidhi 2910",
        "url": "https://sunnah.com/tirmidhi:2910"
       }
      },
@@ -30797,8 +30752,8 @@
       "ar": "وَقَالَ ﷺ: بَلِّغُوا عَنِّي وَلَوْ آيَةً.",
       "en": "He ﷺ said: convey from me even a single verse.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٣٤٦١",
+       "en": "Sahih al-Bukhari 3461",
        "url": "https://sunnah.com/bukhari:3461"
       }
      },
@@ -31132,8 +31087,8 @@
      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللهِ فَلَهُ بِهِ حَسَنَةٌ.",
      "en": "The Prophet ﷺ said: whoever reads a letter of the Book of Allah has by it a good deed.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "جامع الترمذي ٢٩١٠",
+      "en": "Jamiʿ at-Tirmidhi 2910",
       "url": "https://sunnah.com/tirmidhi:2910"
      }
     },
@@ -31145,8 +31100,8 @@
      "ar": "وَقَالَ ﷺ: بَلِّغُوا عَنِّي وَلَوْ آيَةً.",
      "en": "He ﷺ said: convey from me even a single verse.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٣٤٦١",
+      "en": "Sahih al-Bukhari 3461",
       "url": "https://sunnah.com/bukhari:3461"
      }
     },
@@ -32110,8 +32065,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
       "en": "The Prophet ﷺ said: whoever deceives us is not one of us.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ١٠١",
+       "en": "Sahih Muslim 101",
        "url": "https://sunnah.com/muslim:101"
       }
      },
@@ -32123,8 +32078,8 @@
       "ar": "وَقَالَ ﷺ: لَا ضَرَرَ وَلَا ضِرَارَ.",
       "en": "He ﷺ said: there is no harm and no reciprocating of harm.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "سنن ابن ماجه ٢٣٤١",
+       "en": "Sunan Ibn Majah 2341",
        "url": "https://sunnah.com/ibnmajah:2341"
       }
      },
@@ -32397,11 +32352,11 @@
       }
      },
      {
-      "wrong": "غُرْفَتَانِ (بِلَا «ـِ» فِي المَعْدُودِ)",
-      "right": "غُرْفَتَانِ",
+      "wrong": "حَجَزْتُ غُرْفَتَانِ",
+      "right": "حَجَزْتُ غُرْفَتَيْنِ",
       "note": {
-       "ar": "الاِثْنَانِ يُوَافِقُ المَعْدُودَ.",
-       "en": "Two agrees with the counted noun."
+       "ar": "المُثَنَّى إِذَا كَانَ مَفْعُولًا بِهِ يُكْتَبُ بِاليَاءِ: غُرْفَتَيْنِ.",
+       "en": "A dual that is a direct object is written with yāʾ: غُرْفَتَيْنِ."
       }
      },
      {
@@ -32477,8 +32432,8 @@
        "ar": "قَالَ النَّبِيُّ ﷺ: كُلُّ سُلَامَى مِنَ النَّاسِ عَلَيْهِ صَدَقَةٌ كُلَّ يَوْمٍ تَطْلُعُ فِيهِ الشَّمْسُ.",
        "en": "The Prophet ﷺ said: every joint of a person owes a charity every day the sun rises.",
        "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
+        "ar": "صحيح البخاري ٢٩٨٩",
+        "en": "Sahih al-Bukhari 2989",
         "url": "https://sunnah.com/bukhari:2989"
        }
       },
@@ -32488,12 +32443,7 @@
       },
       {
        "ar": "وَكُلُّ خَطْوَةٍ يَخْطُوهَا إِلَى الصَّلَاةِ صَدَقَةٌ، وَيُمِيطُ الْأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ.",
-       "en": "Every step he takes to the prayer is a charity, and he removes harm from the road as a charity.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:2989"
-       }
+       "en": "Every step he takes to the prayer is a charity, and he removes harm from the road as a charity."
       },
       {
        "ar": "فَفِي الْيَوْمِ الْوَاحِدِ صَدَقَاتٌ كَثِيرَةٌ لَا تَحْتَاجُ إِلَى مَالٍ.",
@@ -32617,8 +32567,8 @@
       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
       "en": "The Prophet ﷺ said: whoever deceives us is not one of us.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ١٠١",
+       "en": "Sahih Muslim 101",
        "url": "https://sunnah.com/muslim:101"
       }
      },
@@ -32630,8 +32580,8 @@
       "ar": "وَقَالَ ﷺ: لَا ضَرَرَ وَلَا ضِرَارَ.",
       "en": "He ﷺ said: there is no harm and no reciprocating of harm.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "سنن ابن ماجه ٢٣٤١",
+       "en": "Sunan Ibn Majah 2341",
        "url": "https://sunnah.com/ibnmajah:2341"
       }
      },
@@ -32928,11 +32878,11 @@
      }
     },
     {
-     "wrong": "غُرْفَتَانِ (بِلَا «ـِ» فِي المَعْدُودِ)",
-     "right": "غُرْفَتَانِ",
+     "wrong": "حَجَزْتُ غُرْفَتَانِ",
+     "right": "حَجَزْتُ غُرْفَتَيْنِ",
      "note": {
-      "ar": "الاِثْنَانِ يُوَافِقُ المَعْدُودَ.",
-      "en": "Two agrees with the counted noun."
+      "ar": "المُثَنَّى إِذَا كَانَ مَفْعُولًا بِهِ يُكْتَبُ بِاليَاءِ: غُرْفَتَيْنِ.",
+      "en": "A dual that is a direct object is written with yāʾ: غُرْفَتَيْنِ."
      }
     },
     {
@@ -32965,8 +32915,8 @@
      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
      "en": "The Prophet ﷺ said: whoever deceives us is not one of us.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح مسلم ١٠١",
+      "en": "Sahih Muslim 101",
       "url": "https://sunnah.com/muslim:101"
      }
     },
@@ -32978,8 +32928,8 @@
      "ar": "وَقَالَ ﷺ: لَا ضَرَرَ وَلَا ضِرَارَ.",
      "en": "He ﷺ said: there is no harm and no reciprocating of harm.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "سنن ابن ماجه ٢٣٤١",
+      "en": "Sunan Ibn Majah 2341",
       "url": "https://sunnah.com/ibnmajah:2341"
      }
     },
@@ -33953,8 +33903,8 @@
       "ar": "وَلَكِنَّ الرِّبَا حَرَامٌ، وَقَدْ لَعَنَ النَّبِيُّ ﷺ آكِلَهُ وَمُوكِلَهُ.",
       "en": "But interest is forbidden; the Prophet ﷺ cursed the one who takes it and the one who pays it.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ١٥٩٨",
+       "en": "Sahih Muslim 1598",
        "url": "https://sunnah.com/muslim:1598"
       }
      },
@@ -33970,8 +33920,8 @@
       "ar": "وَقَالَ ﷺ: مَطْلُ الغَنِيِّ ظُلْمٌ.",
       "en": "He ﷺ said: the delay of the rich is injustice.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٢٤٠٠",
+       "en": "Sahih al-Bukhari 2400",
        "url": "https://sunnah.com/bukhari:2400"
       }
      },
@@ -34450,8 +34400,8 @@
       "ar": "وَلَكِنَّ الرِّبَا حَرَامٌ، وَقَدْ لَعَنَ النَّبِيُّ ﷺ آكِلَهُ وَمُوكِلَهُ.",
       "en": "But interest is forbidden; the Prophet ﷺ cursed the one who takes it and the one who pays it.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح مسلم ١٥٩٨",
+       "en": "Sahih Muslim 1598",
        "url": "https://sunnah.com/muslim:1598"
       }
      },
@@ -34467,8 +34417,8 @@
       "ar": "وَقَالَ ﷺ: مَطْلُ الغَنِيِّ ظُلْمٌ.",
       "en": "He ﷺ said: the delay of the rich is injustice.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ٢٤٠٠",
+       "en": "Sahih al-Bukhari 2400",
        "url": "https://sunnah.com/bukhari:2400"
       }
      },
@@ -34798,8 +34748,8 @@
      "ar": "وَلَكِنَّ الرِّبَا حَرَامٌ، وَقَدْ لَعَنَ النَّبِيُّ ﷺ آكِلَهُ وَمُوكِلَهُ.",
      "en": "But interest is forbidden; the Prophet ﷺ cursed the one who takes it and the one who pays it.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح مسلم ١٥٩٨",
+      "en": "Sahih Muslim 1598",
       "url": "https://sunnah.com/muslim:1598"
      }
     },
@@ -34815,8 +34765,8 @@
      "ar": "وَقَالَ ﷺ: مَطْلُ الغَنِيِّ ظُلْمٌ.",
      "en": "He ﷺ said: the delay of the rich is injustice.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ٢٤٠٠",
+      "en": "Sahih al-Bukhari 2400",
       "url": "https://sunnah.com/bukhari:2400"
      }
     },
@@ -35743,8 +35693,8 @@
       "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى.",
       "en": "The Prophet ﷺ said: deeds are only by intentions, and every person will have only what he intended.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ١",
+       "en": "Sahih al-Bukhari 1",
        "url": "https://sunnah.com/bukhari:1"
       }
      },
@@ -36235,8 +36185,8 @@
       "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى.",
       "en": "The Prophet ﷺ said: deeds are only by intentions, and every person will have only what he intended.",
       "source": {
-       "ar": "المَصْدَر",
-       "en": "Source",
+       "ar": "صحيح البخاري ١",
+       "en": "Sahih al-Bukhari 1",
        "url": "https://sunnah.com/bukhari:1"
       }
      },
@@ -36571,8 +36521,8 @@
      "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى.",
      "en": "The Prophet ﷺ said: deeds are only by intentions, and every person will have only what he intended.",
      "source": {
-      "ar": "المَصْدَر",
-      "en": "Source",
+      "ar": "صحيح البخاري ١",
+      "en": "Sahih al-Bukhari 1",
       "url": "https://sunnah.com/bukhari:1"
      }
     },
