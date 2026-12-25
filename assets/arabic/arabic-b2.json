@@ -858,7 +858,7 @@
    "extra": {
     "title": {
      "ar": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ",
-     "en": "The best of you who learns the Quran"
+     "en": "The best of you are those who learn the Quran and teach it"
     },
     "label": {
      "ar": "دَرْسٌ دِينِيٌّ إِضَافِيٌّ",
@@ -1507,7 +1507,7 @@
     ],
     "title": {
      "ar": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ",
-     "en": "The best of you who learns the Quran"
+     "en": "The best of you are those who learn the Quran and teach it"
     }
    },
    "practice": [
@@ -5867,7 +5867,7 @@
      },
      {
       "ar": "زِيَارَةُ الْمَرِيضِ مِنَ الْخَيْرِ.",
-      "en": "Visiting the sick is among good.",
+      "en": "Visiting the sick is among the good.",
       "pron": "ziyāratu al-marīḍi mina al-khayr"
      },
      {
@@ -6247,7 +6247,7 @@
      },
      {
       "ar": "زِيَارَةُ الْمَرِيضِ مِنَ الْخَيْرِ.",
-      "en": "Visiting the sick is among good.",
+      "en": "Visiting the sick is among the good.",
       "pron": "ziyāratu al-marīḍi mina al-khayr"
      },
      {
@@ -16780,9 +16780,69 @@
      "en": "a conference",
      "pron": "muʾtamar",
      "audio": "b2-11-w22.mp3"
+    },
+    {
+     "ar": "أَعْلَمَ",
+     "en": "he informed",
+     "pron": "aʿlama"
+    },
+    {
+     "ar": "أَنْبَأَ",
+     "en": "he told",
+     "pron": "anbaʾa"
+    },
+    {
+     "ar": "خَبَّرَ",
+     "en": "he informed",
+     "pron": "khabbara"
     }
    ],
-   "context": [],
+   "context": [
+    {
+     "ar": "أَعْلَمَ الْمُدِيرُ الْبَاحِثَ النَّتِيجَةَ صَحِيحَةً.",
+     "en": "The director informed the researcher that the result was correct."
+    },
+    {
+     "ar": "أَخْبَرَ الْعَالِمُ الْجَامِعَةَ خِبْرَتَهُ وَاسِعَةً.",
+     "en": "The scholar told the university that his experience was wide."
+    },
+    {
+     "ar": "أَنْبَأَ الطَّالِبُ أُسْتَاذَهُ الْخَبَرَ مُؤَكَّدًا.",
+     "en": "The student told his teacher the news as confirmed."
+    },
+    {
+     "ar": "حَدَّثَ الْجَدُّ أَحْفَادَهُ الْقِصَّةَ مُمْتِعَةً.",
+     "en": "The grandfather told his grandchildren the story as enjoyable."
+    },
+    {
+     "ar": "نَبَّأَ النَّبِيُّ ﷺ أَصْحَابَهُ الْأَمْرَ وَاضِحًا.",
+     "en": "The Prophet ﷺ told his companions the matter clearly."
+    },
+    {
+     "ar": "أَعْلَمْتُ أَخِي الطَّرِيقَ قَصِيرًا.",
+     "en": "I informed my brother that the road was short."
+    },
+    {
+     "ar": "هَاجَرَ كَثِيرٌ مِنَ الْعُقُولِ إِلَى بِلَادٍ بَعِيدَةٍ.",
+     "en": "Many minds emigrated to distant countries."
+    },
+    {
+     "ar": "الْكَفَاءَةُ الْعِلْمِيَّةُ ثَرْوَةٌ لِلْبِلَادِ.",
+     "en": "Scientific competence is wealth for countries."
+    },
+    {
+     "ar": "أَخْبَرَتِ الْجَامِعَةُ الطُّلَّابَ الْمُخْتَبَرَ مَفْتُوحًا.",
+     "en": "The university informed the students that the laboratory was open."
+    },
+    {
+     "ar": "أَعْلَمَ الطَّبِيبُ الْمَرِيضَ الدَّوَاءَ نَافِعًا.",
+     "en": "The doctor informed the patient that the medicine was beneficial."
+    },
+    {
+     "ar": "خَبَّرَ الشَّرِكَةَ الْمُشْرِفَ عَلَى الْعَمَلِ.",
+     "en": "He informed the company of the supervisor of the work."
+    }
+   ],
    "rule": {
     "title": {
      "ar": "الأَفْعَالُ الَّتِي تَنْصِبُ ثَلَاثَةَ مَفَاعِيلَ",
@@ -16824,6 +16884,22 @@
      {
       "ar": "أَعْلَمَ الوَزِيرُ النَّاسَ الخُطَّةَ سَهْلَةً.",
       "en": "The minister informed people that the plan was easy."
+     },
+     {
+      "ar": "أَعْلَمْتُ الطَّالِبَ النَّتِيجَةَ صَحِيحَةً.",
+      "en": "I informed the student that the result was correct."
+     },
+     {
+      "ar": "أَخْبَرَنِي أَبِي الْخَبَرَ صَحِيحًا.",
+      "en": "My father told me the news as true."
+     },
+     {
+      "ar": "أَرَى الْمُعَلِّمُ الطُّلَّابَ الدَّرْسَ سَهْلًا.",
+      "en": "The teacher showed the students the lesson as easy."
+     },
+     {
+      "ar": "أَنْبَأْتُ الْحَاضِرِينَ الْأَمْرَ مُهِمًّا.",
+      "en": "I told those present that the matter was important."
      }
     ]
    },
@@ -17024,6 +17100,7 @@
       "en": "Put the words in order to make a sentence"
      },
      "words": [
+      "أَرَى",
       "سَهْلًا",
       "الدَّرْسَ",
       "الطُّلَّابَ",
@@ -17055,19 +17132,705 @@
      }
     }
    ],
-   "dialogue": [],
-   "reading": [],
+   "dialogue": [
+    {
+     "title": {
+      "ar": "فِي الْجَامِعَةِ",
+      "en": "At the university"
+     },
+     "lines": [
+      {
+       "ar": "أَيْنَ تَعْمَلُ بَعْدَ التَّخَرُّجِ؟",
+       "en": "Where will you work after graduating?"
+      },
+      {
+       "ar": "أَعْمَلُ فِي مُخْتَبَرٍ فِي بِلَادِي.",
+       "en": "I will work in a laboratory in my country."
+      },
+      {
+       "ar": "وَهَلْ عُرِضَ عَلَيْكَ عَمَلٌ فِي الْخَارِجِ؟",
+       "en": "And were you offered work abroad?"
+      },
+      {
+       "ar": "نَعَمْ، أَعْلَمُونِي بِالْعَرْضِ مُغْرِيًا.",
+       "en": "Yes, they informed me the offer was tempting."
+      },
+      {
+       "ar": "وَلِمَاذَا رَفَضْتَهُ؟",
+       "en": "And why did you refuse it?"
+      },
+      {
+       "ar": "لِأَنَّ بِلَادِي أَحْوَجُ إِلَى كَفَاءَتِي.",
+       "en": "Because my country needs my competence more."
+      },
+      {
+       "ar": "أَحْسَنْتَ، فَهِجْرَةُ الْعُقُولِ خُسْرَانٌ كَبِيرٌ.",
+       "en": "Well done, for the emigration of minds is a great loss."
+      },
+      {
+       "ar": "وَالْعَالِمُ الَّذِي يَرْجِعُ يَنْفَعُ أُمَّتَهُ.",
+       "en": "And the scholar who returns benefits his community."
+      },
+      {
+       "ar": "وَهَلْ سَتُعَلِّمُ غَيْرَكَ؟",
+       "en": "And will you teach others?"
+      },
+      {
+       "ar": "نَعَمْ، أُعَلِّمُ الطُّلَّابَ وَأُخْبِرُهُمْ بِمَا تَعَلَّمْتُ.",
+       "en": "Yes, I teach the students and tell them what I learned."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "عُرِضَ",
+       "en": "was offered"
+      },
+      {
+       "ar": "مُغْرِيًا",
+       "en": "tempting"
+      },
+      {
+       "ar": "أَحْوَجُ",
+       "en": "more in need"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "أَيْنَ سَيَعْمَلُ؟",
+       "en": "Where will he work?",
+       "answer": {
+        "ar": "فِي مُخْتَبَرٍ فِي بِلَادِهِ.",
+        "en": "In a laboratory in his country."
+       }
+      },
+      {
+       "ar": "لِمَاذَا رَفَضَ الْعَرْضَ؟",
+       "en": "Why did he refuse the offer?",
+       "answer": {
+        "ar": "لِأَنَّ بِلَادَهُ أَحْوَجُ إِلَيْهِ.",
+        "en": "Because his country needs him more."
+       }
+      },
+      {
+       "ar": "مَاذَا سَيَفْعَلُ مَعَ الطُّلَّابِ؟",
+       "en": "What will he do with the students?",
+       "answer": {
+        "ar": "يُعَلِّمُهُمْ وَيُخْبِرُهُمْ بِمَا تَعَلَّمَ.",
+        "en": "He teaches them and tells them what he learned."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "بَيْنَ زَمِيلَيْنِ",
+      "en": "Between two colleagues"
+     },
+     "lines": [
+      {
+       "ar": "أَخْبَرَنِي الْمُدِيرُ أَنَّ الْعَمَلَ كَثِيرٌ.",
+       "en": "The director informed me that the work was much."
+      },
+      {
+       "ar": "وَهَلْ أَعْلَمَكَ بِالْمَشْرُوعِ الْجَدِيدِ؟",
+       "en": "And did he inform you of the new project?"
+      },
+      {
+       "ar": "نَعَمْ، أَنْبَأَنِي بِهِ أَمْسِ.",
+       "en": "Yes, he told me of it yesterday."
+      },
+      {
+       "ar": "وَمَنْ سَيَعْمَلُ فِيهِ؟",
+       "en": "And who will work in it?"
+      },
+      {
+       "ar": "بَاحِثَانِ وَثَلَاثَةُ فَنِّيِّينَ.",
+       "en": "Two researchers and three technicians."
+      },
+      {
+       "ar": "فَأَعْلِمْهُمْ بِالْمَوَاعِيدِ مُبَكِّرَةً.",
+       "en": "Then inform them of the dates early."
+      },
+      {
+       "ar": "سَأُخْبِرُهُمْ بِالْبَرِيدِ الْإِلِكْتُرُونِيِّ.",
+       "en": "I will tell them by email."
+      },
+      {
+       "ar": "أَحْسَنْتَ، فَالْإِعْلَامُ الْمُبَكِّرُ يُوَفِّرُ الْوَقْتَ.",
+       "en": "Well done, for informing early saves time."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "فَنِّيِّينَ",
+       "en": "technicians"
+      },
+      {
+       "ar": "الْمَوَاعِيد",
+       "en": "the dates"
+      },
+      {
+       "ar": "يُوَفِّرُ",
+       "en": "saves"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَنْ أَخْبَرَهُ بِالْعَمَلِ؟",
+       "en": "Who informed him of the work?",
+       "answer": {
+        "ar": "الْمُدِيرُ.",
+        "en": "The director."
+       }
+      },
+      {
+       "ar": "كَمْ بَاحِثًا سَيَعْمَلُ؟",
+       "en": "How many researchers will work?",
+       "answer": {
+        "ar": "بَاحِثَانِ.",
+        "en": "Two researchers."
+       }
+      },
+      {
+       "ar": "كَيْفَ يُعْلِمُهُمُ الْمَوَاعِيدَ؟",
+       "en": "How does he inform them of the dates?",
+       "answer": {
+        "ar": "بِالْبَرِيدِ الْإِلِكْتُرُونِيِّ.",
+        "en": "By email."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "مَعَ الْوَالِدِ",
+      "en": "With the father"
+     },
+     "lines": [
+      {
+       "ar": "أَخْبِرْنِي عَنْ دِرَاسَتِكَ يَا بُنَيَّ.",
+       "en": "Tell me about your study, my son."
+      },
+      {
+       "ar": "أُعْلِمُكَ أَنَّ الْمُخْتَبَرَ جَدِيدٌ وَالْأَجْهِزَةُ حَدِيثَةٌ.",
+       "en": "I inform you that the laboratory is new and the devices are modern."
+      },
+      {
+       "ar": "وَهَلْ أَنْبَأَكَ الْمُعَلِّمُ بِنَتِيجَتِكَ؟",
+       "en": "And did the teacher tell you your result?"
+      },
+      {
+       "ar": "نَعَمْ، خَبَّرَنِي بِهَا أَمْسِ.",
+       "en": "Yes, he informed me of it yesterday."
+      },
+      {
+       "ar": "فَمَاذَا كَانَتْ؟",
+       "en": "And what was it?"
+      },
+      {
+       "ar": "كَانَتْ جَيِّدَةً، وَحَدَّثَنِي عَنْ نَقْصِي فِي قَاعِدَةٍ.",
+       "en": "It was good, and he told me of my shortfall in one rule."
+      },
+      {
+       "ar": "فَاعْمَلْ عَلَى نَقْصِكَ، فَالتَّعَلُّمُ طَرِيقُ النُّجْحِ.",
+       "en": "Then work on your shortfall, for learning is the path of success."
+      },
+      {
+       "ar": "سَأُعْلِمُ الْمُعَلِّمَ اسْتِعْدَادِي لِلْمُرَاجَعَةِ.",
+       "en": "I will inform the teacher of my readiness for review."
+      },
+      {
+       "ar": "بَارَكَ اللهُ فِيكَ.",
+       "en": "May Allah bless you."
+      },
+      {
+       "ar": "وَفِيكَ بَارَكَ اللهُ.",
+       "en": "And may Allah bless you."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "الْأَجْهِزَة",
+       "en": "devices"
+      },
+      {
+       "ar": "نَقْص",
+       "en": "shortfall"
+      },
+      {
+       "ar": "اسْتِعْدَاد",
+       "en": "readiness"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَا حَالُ الْمُخْتَبَرِ؟",
+       "en": "What is the state of the laboratory?",
+       "answer": {
+        "ar": "جَدِيدٌ وَأَجْهِزَتُهُ حَدِيثَةٌ.",
+        "en": "New, with modern devices."
+       }
+      },
+      {
+       "ar": "مَنْ خَبَّرَهُ بِالنَّتِيجَةِ؟",
+       "en": "Who informed him of the result?",
+       "answer": {
+        "ar": "الْمُعَلِّمُ.",
+        "en": "The teacher."
+       }
+      },
+      {
+       "ar": "عَنْ أَيِّ نَقْصٍ حَدَّثَهُ؟",
+       "en": "About what shortfall did he tell him?",
+       "answer": {
+        "ar": "نَقْصٍ فِي قَاعِدَةٍ.",
+        "en": "A shortfall in one rule."
+       }
+      }
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "title": {
+      "ar": "هِجْرَةُ الْعُقُولِ",
+      "en": "The emigration of minds"
+     },
+     "text": [
+      {
+       "ar": "الْعُقُولُ الْعَالِمَةُ ثَرْوَةٌ لِلْبِلَادِ لَا تُقَدَّرُ بِمَالٍ.",
+       "en": "Learned minds are a wealth for countries not measured in money."
+      },
+      {
+       "ar": "وَقَدْ يُهَاجِرُ بَعْضُ الْبَاحِثِينَ إِلَى بِلَادٍ بَعِيدَةٍ لِلْعَمَلِ.",
+       "en": "Some researchers emigrate to distant countries to work."
+      },
+      {
+       "ar": "فَتُخْبِرُ الْجَامِعَاتُ عَنْ نَقْصٍ فِي الْكَفَاءَةِ الْعِلْمِيَّةِ.",
+       "en": "The universities report a shortfall in scientific competence."
+      },
+      {
+       "ar": "وَالْبِلَادُ تَحْتَاجُ إِلَى عُقُولِهَا كَمَا تَحْتَاجُ إِلَى مَائِهَا.",
+       "en": "Countries need their minds as they need their water."
+      },
+      {
+       "ar": "فَمَنْ رَجَعَ مِنَ الْبَاحِثِينَ بَعْدَ الْخِبْرَةِ نَفَعَ أُمَّتَهُ.",
+       "en": "Whoever returns of the researchers after experience benefits his community."
+      },
+      {
+       "ar": "وَيُعَلِّمُ الطُّلَّابَ وَيُخْبِرُهُمْ بِمَا رَأَى فِي الْمُخْتَبَرَاتِ.",
+       "en": "He teaches the students and tells them what he saw in the laboratories."
+      },
+      {
+       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+       "en": "The Prophet ﷺ said: whoever does not thank people does not thank Allah."
+      },
+      {
+       "ar": "فَشُكْرُ الْبِلَادِ بِالْعَمَلِ فِيهَا وَالْإِخْلَاصِ لَهَا.",
+       "en": "Thanking the country is by working in it and being sincere to it."
+      },
+      {
+       "ar": "وَالْأُمَّةُ الَّتِي تُكْرِمُ عُلَمَاءَهَا تَحْفَظُ مُسْتَقْبَلَهَا.",
+       "en": "A community that honours its scholars guards its future."
+      },
+      {
+       "ar": "فَاعْمَلْ حَيْثُ تَنْفَعُ، وَلَا تَبِعْ عِلْمَكَ بِثَمَنٍ قَلِيلٍ.",
+       "en": "So work where you benefit, and do not sell your knowledge for a little price."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "تُقَدَّرُ",
+       "en": "is measured"
+      },
+      {
+       "ar": "نَقْص",
+       "en": "shortfall"
+      },
+      {
+       "ar": "الْخِبْرَة",
+       "en": "experience"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَا الْعُقُولُ الْعَالِمَةُ؟",
+       "en": "What are learned minds?",
+       "answer": {
+        "ar": "ثَرْوَةٌ لَا تُقَدَّرُ بِمَالٍ.",
+        "en": "A wealth not measured in money."
+       }
+      },
+      {
+       "ar": "لِمَاذَا يُهَاجِرُ الْبَاحِثُونَ؟",
+       "en": "Why do researchers emigrate?",
+       "answer": {
+        "ar": "لِلْعَمَلِ فِي بِلَادٍ بَعِيدَةٍ.",
+        "en": "To work in distant countries."
+       }
+      },
+      {
+       "ar": "مَاذَا يَفْعَلُ مَنْ يَرْجِعُ؟",
+       "en": "What does one who returns do?",
+       "answer": {
+        "ar": "يَنْفَعُ أُمَّتَهُ وَيُعَلِّمُ الطُّلَّابَ.",
+        "en": "He benefits his community and teaches students."
+       }
+      },
+      {
+       "ar": "كَيْفَ يُشْكَرُ الْبَلَدُ؟",
+       "en": "How is the country thanked?",
+       "answer": {
+        "ar": "بِالْعَمَلِ فِيهِ وَالْإِخْلَاصِ.",
+        "en": "By working in it and sincerity."
+       }
+      }
+     ]
+    }
+   ],
    "extra": {
     "title": {
-     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
-     "en": "An extension for whoever wants more"
+     "ar": "هِجْرَةُ الْعُقُولِ",
+     "en": "The emigration of minds"
     },
+    "label": {
+     "ar": "دَرْسٌ دِينِيٌّ إِضَافِيٌّ",
+     "en": "An additional religious lesson"
+    },
+    "memorize": [
+     {
+      "ar": "مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+      "en": "Whoever does not thank people does not thank Allah.",
+      "pron": "man lā yashkur al-nāsa lā yashkur allāh"
+     },
+     {
+      "ar": "الْعِلْمُ نُورٌ.",
+      "en": "Knowledge is light.",
+      "pron": "al-ʿilmu nūr"
+     },
+     {
+      "ar": "الْعَالِمُ مِصْبَاحُ أُمَّتِهِ.",
+      "en": "The scholar is his community's lamp.",
+      "pron": "al-ʿālimu miṣbāḥu ummatih"
+     },
+     {
+      "ar": "لَا تَكْتُمْ عِلْمًا.",
+      "en": "Do not conceal knowledge.",
+      "pron": "lā taktum ʿilman"
+     },
+     {
+      "ar": "الْكَفَاءَةُ تُبْنَى بِالصَّبْرِ.",
+      "en": "Competence is built with patience.",
+      "pron": "al-kafāʾatu tubnā bil-ṣabr"
+     },
+     {
+      "ar": "الْعَالِمُ النَّافِعُ صَدَقَةٌ جَارِيَةٌ.",
+      "en": "The beneficial scholar is a continuing charity.",
+      "pron": "al-ʿālimu al-nāfiʿu ṣadaqatun jāriya"
+     },
+     {
+      "ar": "أَعْلِمِ النَّاسَ بِمَا تَعَلَّمْتَ.",
+      "en": "Inform people of what you learned.",
+      "pron": "aʿlimi al-nāsa bimā taʿallamt"
+     },
+     {
+      "ar": "شُكْرُ الْبِلَادِ بِالْعَمَلِ فِيهَا.",
+      "en": "Thanking the country is by working in it.",
+      "pron": "shukru al-bilādi bil-ʿamali fīhā"
+     }
+    ],
     "kind": "article",
-    "text": [],
-    "glossary": [],
-    "questions": [],
-    "practice": [],
-    "mistakes": []
+    "text": [
+     {
+      "ar": "الْعِلْمُ نُورٌ، وَالْعَالِمُ مِصْبَاحٌ لِأُمَّتِهِ.",
+      "en": "Knowledge is light, and the scholar is a lamp for his community."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+      "en": "The Prophet ﷺ said: whoever does not thank people does not thank Allah.",
+      "source": {
+       "ar": "جامع الترمذي ١٩٥٤",
+       "en": "Jamiʿ at-Tirmidhi 1954",
+       "url": "https://sunnah.com/tirmidhi:1954"
+      }
+     },
+     {
+      "ar": "فَمَنْ تَعَلَّمَ عَلَى نَفَقَةِ بِلَادِهِ فَعَلَيْهِ أَنْ يَشْكُرَ بِالْعَمَلِ.",
+      "en": "Whoever learned at his country's expense must thank by working."
+     },
+     {
+      "ar": "وَالْهِجْرَةُ لَيْسَتْ عَيْبًا إِذَا كَانَتْ لِطَلَبِ عِلْمٍ أَوْ رِزْقٍ.",
+      "en": "Emigration is not a fault if it is to seek knowledge or provision."
+     },
+     {
+      "ar": "وَلَكِنَّ الْخُسْرَانَ فِي أَنْ لَا يَرْجِعَ أَحَدٌ.",
+      "en": "But the loss is that no one returns."
+     },
+     {
+      "ar": "فَأَعْلِمِ النَّاسَ بِمَا تَعَلَّمْتَ، وَلَا تَكْتُمْ عِلْمًا.",
+      "en": "So inform people of what you learned, and do not conceal knowledge."
+     },
+     {
+      "ar": "وَحَدِّثِ الطُّلَّابَ عَنْ خِبْرَتِكَ فِي الْمُخْتَبَرَاتِ.",
+      "en": "And tell the students about your experience in the laboratories."
+     },
+     {
+      "ar": "وَأَنْبِئْهُمْ بِأَنَّ الْعَمَلَ الْجَادَّ هُوَ الطَّرِيقُ.",
+      "en": "And tell them that serious work is the path."
+     },
+     {
+      "ar": "وَاعْلَمْ أَنَّ الْكَفَاءَةَ لَا تُشْتَرَى بِالْمَالِ، بَلْ تُبْنَى بِالصَّبْرِ.",
+      "en": "Know that competence is not bought with money, but built with patience."
+     },
+     {
+      "ar": "فَاصْبِرْ عَلَى التَّعَلُّمِ، فَإِنَّ الْعَاقِبَةَ لِلصَّابِرِينَ.",
+      "en": "So be patient in learning, for the outcome belongs to the patient."
+     },
+     {
+      "ar": "وَادْعُ اللهَ أَنْ يَنْفَعَ بِكَ أُمَّتَكَ.",
+      "en": "And ask Allah to benefit your community through you."
+     },
+     {
+      "ar": "فَإِنَّ الْعَالِمَ النَّافِعَ صَدَقَةٌ جَارِيَةٌ بَعْدَ مَوْتِهِ.",
+      "en": "For the beneficial scholar is a continuing charity after his death."
+     }
+    ],
+    "glossary": [
+     {
+      "ar": "مِصْبَاح",
+      "en": "a lamp"
+     },
+     {
+      "ar": "تَكْتُمْ",
+      "en": "conceal"
+     },
+     {
+      "ar": "الْجَادّ",
+      "en": "serious"
+     }
+    ],
+    "questions": [
+     {
+      "ar": "مَا الْعِلْمُ؟",
+      "en": "What is knowledge?",
+      "answer": {
+       "ar": "نُورٌ.",
+       "en": "Light."
+      }
+     },
+     {
+      "ar": "مَا الْحَدِيثُ فِي الدَّرْسِ؟",
+      "en": "What is the hadith in the lesson?",
+      "answer": {
+       "ar": "مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+       "en": "Whoever does not thank people does not thank Allah."
+      }
+     },
+     {
+      "ar": "مَنْ تَعَلَّمَ عَلَى نَفَقَةِ بِلَادِهِ فَمَاذَا يَجِبُ عَلَيْهِ؟",
+      "en": "What must one who learned at his country's expense do?",
+      "answer": {
+       "ar": "أَنْ يَشْكُرَ بِالْعَمَلِ.",
+       "en": "To thank by working."
+      }
+     },
+     {
+      "ar": "هَلِ الْهِجْرَةُ عَيْبٌ دَائِمًا؟",
+      "en": "Is emigration always a fault?",
+      "answer": {
+       "ar": "لَا، إِذَا كَانَتْ لِطَلَبِ عِلْمٍ أَوْ رِزْقٍ.",
+       "en": "No, if it is to seek knowledge or provision."
+      }
+     },
+     {
+      "ar": "أَيْنَ الْخُسْرَانُ؟",
+      "en": "Where is the loss?",
+      "answer": {
+       "ar": "فِي أَنْ لَا يَرْجِعَ أَحَدٌ.",
+       "en": "In that no one returns."
+      }
+     },
+     {
+      "ar": "مَاذَا يَفْعَلُ الْعَالِمُ بِعِلْمِهِ؟",
+      "en": "What does the scholar do with his knowledge?",
+      "answer": {
+       "ar": "يُعْلِمُ النَّاسَ وَلَا يَكْتُمْ.",
+       "en": "He informs people and does not conceal."
+      }
+     },
+     {
+      "ar": "عَمَّ يُحَدِّثُ الطُّلَّابَ؟",
+      "en": "About what does he tell the students?",
+      "answer": {
+       "ar": "عَنْ خِبْرَتِهِ فِي الْمُخْتَبَرَاتِ.",
+       "en": "About his experience in the laboratories."
+      }
+     },
+     {
+      "ar": "بِمَ تُبْنَى الْكَفَاءَةُ؟",
+      "en": "By what is competence built?",
+      "answer": {
+       "ar": "بِالصَّبْرِ.",
+       "en": "With patience."
+      }
+     },
+     {
+      "ar": "مَا الْعَاقِبَةُ لِلصَّابِرِينَ؟",
+      "en": "What is the outcome for the patient?",
+      "answer": {
+       "ar": "الْخَيْرُ وَالنَّجَاحُ.",
+       "en": "Good and success."
+      }
+     },
+     {
+      "ar": "مَاذَا نَسْأَلُ اللهَ؟",
+      "en": "What do we ask Allah?",
+      "answer": {
+       "ar": "أَنْ يَنْفَعَ بِنَا أُمَّتَنَا.",
+       "en": "To benefit our community through us."
+      }
+     },
+     {
+      "ar": "مَا الْعَالِمُ النَّافِعُ بَعْدَ الْمَوْتِ؟",
+      "en": "What is the beneficial scholar after death?",
+      "answer": {
+       "ar": "صَدَقَةٌ جَارِيَةٌ.",
+       "en": "A continuing charity."
+      }
+     },
+     {
+      "ar": "مَاذَا يُعْلِمُ الْمُدِيرُ الْبَاحِثَ؟",
+      "en": "What does the director inform the researcher?",
+      "answer": {
+       "ar": "بِالنَّتِيجَةِ.",
+       "en": "Of the result."
+      }
+     },
+     {
+      "ar": "مَاذَا يُخْبِرُ الْعَالِمُ الْجَامِعَةَ؟",
+      "en": "What does the scholar tell the university?",
+      "answer": {
+       "ar": "بِخِبْرَتِهِ.",
+       "en": "Of his experience."
+      }
+     }
+    ],
+    "practice": [
+     {
+      "prompt": {
+       "ar": "أَخْبِرْنِي: كَيْفَ تُعْلِمُ أَهْلَكَ بِنَتِيجَتِكَ؟",
+       "en": "Tell me: how do you inform your family of your result?"
+      },
+      "answer": {
+       "ar": "أُعْلِمُهُمْ بِهَا صَادِقًا وَلَوْ كَانَتْ مُتَوَسِّطَةً.",
+       "en": "I inform them truthfully even if it is average."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "قَالَ لَكَ صَاحِبٌ: سَأُهَاجِرُ وَلَنْ أَرْجِعَ، مَاذَا تَقُولُ؟",
+       "en": "A friend said: I will emigrate and never return; what do you say?"
+      },
+      "answer": {
+       "ar": "لَا بَأْسَ بِالْعَمَلِ خَارِجًا، وَالرُّجُوعُ نَفْعٌ لِلْأُمَّةِ.",
+       "en": "There is no harm in working abroad, and returning benefits the community."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُعْلِمُ النَّاسَ بِمَا تَعَلَّمْتَ؟",
+       "en": "How do you inform people of what you learned?"
+      },
+      "answer": {
+       "ar": "بِالدَّرْسِ وَالْكِتَابَةِ وَالْمَقَالِ.",
+       "en": "By teaching, writing and articles."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا تَقُولُ لِمَنْ يَكْتُمْ عِلْمَهُ؟",
+       "en": "What do you say to one who conceals his knowledge?"
+      },
+      "answer": {
+       "ar": "اِعْلَمِ النَّاسَ، فَالْكِتْمَانُ خُسْرَانٌ.",
+       "en": "Inform people, for concealment is loss."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تَشْكُرُ بِلَادَكَ؟",
+       "en": "How do you thank your country?"
+      },
+      "answer": {
+       "ar": "بِالْعَمَلِ فِيهَا وَالْإِخْلَاصِ.",
+       "en": "By working in it and sincerity."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا تَقُولُ لِمَنْ يَقُولُ: الْعِلْمُ لَا يَنْفَعُ إِلَّا صَاحِبَهُ؟",
+       "en": "What do you say to one who says: knowledge only benefits its owner?"
+      },
+      "answer": {
+       "ar": "الْعِلْمُ يَنْفَعُ صَاحِبَهُ إِنْ عَلَّمَ غَيْرَهُ.",
+       "en": "Knowledge benefits its owner if he teaches others."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُشَجِّعُ الطُّلَّابَ عَلَى الْعِلْمِ؟",
+       "en": "How do you encourage students to learn?"
+      },
+      "answer": {
+       "ar": "بِالْقُدْوَةِ وَبِالْأَخْبَارِ الْحَسَنَةِ.",
+       "en": "By example and good news."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا تَفْعَلُ إِذَا عَرَضَ عَلَيْكَ عَمَلٌ مُغْرٍ فِي الْخَارِجِ؟",
+       "en": "What do you do if a tempting job abroad is offered to you?"
+      },
+      "answer": {
+       "ar": "أَنْظُرُ نَفْعَ بِلَادِي، وَأَشْتَرِطُ الرُّجُوعَ.",
+       "en": "I consider my country's benefit, and I set a condition of return."
+      }
+     }
+    ],
+    "mistakes": [
+     {
+      "wrong": "يُعْلَمُ النَّاسُ بِالْعِلْمِ وَلَا حَاجَةَ لِلتَّعْلِيمِ.",
+      "right": "يُعْلَمُ النَّاسُ، وَالتَّعْلِيمُ أَمَانَةٌ.",
+      "note": {
+       "ar": "يُعْلَمُ النَّاسُ، وَالتَّعْلِيمُ أَمَانَةٌ.",
+       "en": "People are informed, and teaching is a trust."
+      }
+     },
+     {
+      "wrong": "الْكَفَاءَةُ تُشْتَرَى بِالْمَالِ.",
+      "right": "الْكَفَاءَةُ تُبْنَى بِالصَّبْرِ وَالْعَمَلِ.",
+      "note": {
+       "ar": "الْكَفَاءَةُ تُبْنَى بِالصَّبْرِ وَالْعَمَلِ.",
+       "en": "Competence is built with patience and work."
+      }
+     },
+     {
+      "wrong": "كِتْمَانُ الْعِلْمِ جَائِزٌ لِلْمُتَعَلِّمِ.",
+      "right": "كِتْمَانُ الْعِلْمِ خُسْرَانٌ.",
+      "note": {
+       "ar": "كِتْمَانُ الْعِلْمِ خُسْرَانٌ.",
+       "en": "Concealing knowledge is a loss."
+      }
+     },
+     {
+      "wrong": "الْهَجْرَةُ حَرَامٌ دَائِمًا.",
+      "right": "الْهَجْرَةُ لِطَلَبِ الْعِلْمِ أَوِ الرِّزْقِ جَائِزَةٌ.",
+      "note": {
+       "ar": "الْهَجْرَةُ لِطَلَبِ الْعِلْمِ أَوِ الرِّزْقِ جَائِزَةٌ.",
+       "en": "Emigration to seek knowledge or provision is allowed."
+      }
+     }
+    ]
    },
    "quran": {
     "ref": "6:75",
@@ -17080,37 +17843,463 @@
    "review": {
     "words": [
      {
-      "ar": "عِلْم",
-      "en": "knowledge"
+      "ar": "هِجْرَة",
+      "en": "emigration"
      },
      {
-      "ar": "جَامِعَة",
-      "en": "a university"
+      "ar": "عُقُول",
+      "en": "minds"
      },
      {
-      "ar": "بَحْث",
-      "en": "research"
+      "ar": "بَاحِث",
+      "en": "a researcher"
      },
      {
-      "ar": "وَطَن",
-      "en": "homeland"
+      "ar": "كَفَاءَة",
+      "en": "competence"
+     },
+     {
+      "ar": "خِبْرَة",
+      "en": "experience"
+     },
+     {
+      "ar": "مُخْتَبَر",
+      "en": "a laboratory"
+     },
+     {
+      "ar": "أَعْلَمَ",
+      "en": "he informed"
+     },
+     {
+      "ar": "مَفَاعِيل",
+      "en": "objects"
      }
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": [],
+    "vocab": [
+     {
+      "ar": "مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+      "en": "Whoever does not thank people does not thank Allah.",
+      "pron": "man lā yashkur al-nāsa lā yashkur allāh"
+     },
+     {
+      "ar": "الْعِلْمُ نُورٌ.",
+      "en": "Knowledge is light.",
+      "pron": "al-ʿilmu nūr"
+     },
+     {
+      "ar": "الْعَالِمُ مِصْبَاحُ أُمَّتِهِ.",
+      "en": "The scholar is his community's lamp.",
+      "pron": "al-ʿālimu miṣbāḥu ummatih"
+     },
+     {
+      "ar": "لَا تَكْتُمْ عِلْمًا.",
+      "en": "Do not conceal knowledge.",
+      "pron": "lā taktum ʿilman"
+     },
+     {
+      "ar": "الْكَفَاءَةُ تُبْنَى بِالصَّبْرِ.",
+      "en": "Competence is built with patience.",
+      "pron": "al-kafāʾatu tubnā bil-ṣabr"
+     },
+     {
+      "ar": "الْعَالِمُ النَّافِعُ صَدَقَةٌ جَارِيَةٌ.",
+      "en": "The beneficial scholar is a continuing charity.",
+      "pron": "al-ʿālimu al-nāfiʿu ṣadaqatun jāriya"
+     },
+     {
+      "ar": "أَعْلِمِ النَّاسَ بِمَا تَعَلَّمْتَ.",
+      "en": "Inform people of what you learned.",
+      "pron": "aʿlimi al-nāsa bimā taʿallamt"
+     },
+     {
+      "ar": "شُكْرُ الْبِلَادِ بِالْعَمَلِ فِيهَا.",
+      "en": "Thanking the country is by working in it.",
+      "pron": "shukru al-bilādi bil-ʿamali fīhā"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الْعِلْمُ نُورٌ، وَالْعَالِمُ مِصْبَاحٌ لِأُمَّتِهِ.",
+      "en": "Knowledge is light, and the scholar is a lamp for his community."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+      "en": "The Prophet ﷺ said: whoever does not thank people does not thank Allah.",
+      "source": {
+       "ar": "جامع الترمذي ١٩٥٤",
+       "en": "Jamiʿ at-Tirmidhi 1954",
+       "url": "https://sunnah.com/tirmidhi:1954"
+      }
+     },
+     {
+      "ar": "فَمَنْ تَعَلَّمَ عَلَى نَفَقَةِ بِلَادِهِ فَعَلَيْهِ أَنْ يَشْكُرَ بِالْعَمَلِ.",
+      "en": "Whoever learned at his country's expense must thank by working."
+     },
+     {
+      "ar": "وَالْهِجْرَةُ لَيْسَتْ عَيْبًا إِذَا كَانَتْ لِطَلَبِ عِلْمٍ أَوْ رِزْقٍ.",
+      "en": "Emigration is not a fault if it is to seek knowledge or provision."
+     },
+     {
+      "ar": "وَلَكِنَّ الْخُسْرَانَ فِي أَنْ لَا يَرْجِعَ أَحَدٌ.",
+      "en": "But the loss is that no one returns."
+     },
+     {
+      "ar": "فَأَعْلِمِ النَّاسَ بِمَا تَعَلَّمْتَ، وَلَا تَكْتُمْ عِلْمًا.",
+      "en": "So inform people of what you learned, and do not conceal knowledge."
+     },
+     {
+      "ar": "وَحَدِّثِ الطُّلَّابَ عَنْ خِبْرَتِكَ فِي الْمُخْتَبَرَاتِ.",
+      "en": "And tell the students about your experience in the laboratories."
+     },
+     {
+      "ar": "وَأَنْبِئْهُمْ بِأَنَّ الْعَمَلَ الْجَادَّ هُوَ الطَّرِيقُ.",
+      "en": "And tell them that serious work is the path."
+     },
+     {
+      "ar": "وَاعْلَمْ أَنَّ الْكَفَاءَةَ لَا تُشْتَرَى بِالْمَالِ، بَلْ تُبْنَى بِالصَّبْرِ.",
+      "en": "Know that competence is not bought with money, but built with patience."
+     },
+     {
+      "ar": "فَاصْبِرْ عَلَى التَّعَلُّمِ، فَإِنَّ الْعَاقِبَةَ لِلصَّابِرِينَ.",
+      "en": "So be patient in learning, for the outcome belongs to the patient."
+     },
+     {
+      "ar": "وَادْعُ اللهَ أَنْ يَنْفَعَ بِكَ أُمَّتَكَ.",
+      "en": "And ask Allah to benefit your community through you."
+     },
+     {
+      "ar": "فَإِنَّ الْعَالِمَ النَّافِعَ صَدَقَةٌ جَارِيَةٌ بَعْدَ مَوْتِهِ.",
+      "en": "For the beneficial scholar is a continuing charity after his death."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا الْعِلْمُ؟",
+       "en": "What is knowledge?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نُورٌ.",
+       "en": "Light."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الْحَدِيثُ فِي الدَّرْسِ؟",
+       "en": "What is the hadith in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+       "en": "Whoever does not thank people does not thank Allah."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَنْ تَعَلَّمَ عَلَى نَفَقَةِ بِلَادِهِ فَمَاذَا يَجِبُ عَلَيْهِ؟",
+       "en": "What must one who learned at his country's expense do?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ يَشْكُرَ بِالْعَمَلِ.",
+       "en": "To thank by working."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلِ الْهِجْرَةُ عَيْبٌ دَائِمًا؟",
+       "en": "Is emigration always a fault?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، إِذَا كَانَتْ لِطَلَبِ عِلْمٍ أَوْ رِزْقٍ.",
+       "en": "No, if it is to seek knowledge or provision."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيْنَ الْخُسْرَانُ؟",
+       "en": "Where is the loss?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "فِي أَنْ لَا يَرْجِعَ أَحَدٌ.",
+       "en": "In that no one returns."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يَفْعَلُ الْعَالِمُ بِعِلْمِهِ؟",
+       "en": "What does the scholar do with his knowledge?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُعْلِمُ النَّاسَ وَلَا يَكْتُمْ.",
+       "en": "He informs people and does not conceal."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "عَمَّ يُحَدِّثُ الطُّلَّابَ؟",
+       "en": "About what does he tell the students?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "عَنْ خِبْرَتِهِ فِي الْمُخْتَبَرَاتِ.",
+       "en": "About his experience in the laboratories."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ تُبْنَى الْكَفَاءَةُ؟",
+       "en": "By what is competence built?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِالصَّبْرِ.",
+       "en": "With patience."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الْعَاقِبَةُ لِلصَّابِرِينَ؟",
+       "en": "What is the outcome for the patient?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الْخَيْرُ وَالنَّجَاحُ.",
+       "en": "Good and success."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا نَسْأَلُ اللهَ؟",
+       "en": "What do we ask Allah?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ يَنْفَعَ بِنَا أُمَّتَنَا.",
+       "en": "To benefit our community through us."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الْعَالِمُ النَّافِعُ بَعْدَ الْمَوْتِ؟",
+       "en": "What is the beneficial scholar after death?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "صَدَقَةٌ جَارِيَةٌ.",
+       "en": "A continuing charity."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يُعْلِمُ الْمُدِيرُ الْبَاحِثَ؟",
+       "en": "What does the director inform the researcher?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِالنَّتِيجَةِ.",
+       "en": "Of the result."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يُخْبِرُ الْعَالِمُ الْجَامِعَةَ؟",
+       "en": "What does the scholar tell the university?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِخِبْرَتِهِ.",
+       "en": "Of his experience."
+      }
+     }
+    ],
     "title": {
-     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
-     "en": "An extension for whoever wants more"
+     "ar": "هِجْرَةُ الْعُقُولِ",
+     "en": "The emigration of minds"
     }
    },
+   "practice": [
+    {
+     "prompt": {
+      "ar": "أَخْبِرْنِي: كَيْفَ تُعْلِمُ أَهْلَكَ بِنَتِيجَتِكَ؟",
+      "en": "Tell me: how do you inform your family of your result?"
+     },
+     "answer": {
+      "ar": "أُعْلِمُهُمْ بِهَا صَادِقًا وَلَوْ كَانَتْ مُتَوَسِّطَةً.",
+      "en": "I inform them truthfully even if it is average."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قَالَ لَكَ صَاحِبٌ: سَأُهَاجِرُ وَلَنْ أَرْجِعَ، مَاذَا تَقُولُ؟",
+      "en": "A friend said: I will emigrate and never return; what do you say?"
+     },
+     "answer": {
+      "ar": "لَا بَأْسَ بِالْعَمَلِ خَارِجًا، وَالرُّجُوعُ نَفْعٌ لِلْأُمَّةِ.",
+      "en": "There is no harm in working abroad, and returning benefits the community."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "كَيْفَ تُعْلِمُ النَّاسَ بِمَا تَعَلَّمْتَ؟",
+      "en": "How do you inform people of what you learned?"
+     },
+     "answer": {
+      "ar": "بِالدَّرْسِ وَالْكِتَابَةِ وَالْمَقَالِ.",
+      "en": "By teaching, writing and articles."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "مَا تَقُولُ لِمَنْ يَكْتُمْ عِلْمَهُ؟",
+      "en": "What do you say to one who conceals his knowledge?"
+     },
+     "answer": {
+      "ar": "اِعْلَمِ النَّاسَ، فَالْكِتْمَانُ خُسْرَانٌ.",
+      "en": "Inform people, for concealment is loss."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "كَيْفَ تَشْكُرُ بِلَادَكَ؟",
+      "en": "How do you thank your country?"
+     },
+     "answer": {
+      "ar": "بِالْعَمَلِ فِيهَا وَالْإِخْلَاصِ.",
+      "en": "By working in it and sincerity."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "مَا تَقُولُ لِمَنْ يَقُولُ: الْعِلْمُ لَا يَنْفَعُ إِلَّا صَاحِبَهُ؟",
+      "en": "What do you say to one who says: knowledge only benefits its owner?"
+     },
+     "answer": {
+      "ar": "الْعِلْمُ يَنْفَعُ صَاحِبَهُ إِنْ عَلَّمَ غَيْرَهُ.",
+      "en": "Knowledge benefits its owner if he teaches others."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "كَيْفَ تُشَجِّعُ الطُّلَّابَ عَلَى الْعِلْمِ؟",
+      "en": "How do you encourage students to learn?"
+     },
+     "answer": {
+      "ar": "بِالْقُدْوَةِ وَبِالْأَخْبَارِ الْحَسَنَةِ.",
+      "en": "By example and good news."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "مَاذَا تَفْعَلُ إِذَا عَرَضَ عَلَيْكَ عَمَلٌ مُغْرٍ فِي الْخَارِجِ؟",
+      "en": "What do you do if a tempting job abroad is offered to you?"
+     },
+     "answer": {
+      "ar": "أَنْظُرُ نَفْعَ بِلَادِي، وَأَشْتَرِطُ الرُّجُوعَ.",
+      "en": "I consider my country's benefit, and I set a condition of return."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "يُعْلَمُ النَّاسُ بِالْعِلْمِ وَلَا حَاجَةَ لِلتَّعْلِيمِ.",
+     "right": "يُعْلَمُ النَّاسُ، وَالتَّعْلِيمُ أَمَانَةٌ.",
+     "note": {
+      "ar": "يُعْلَمُ النَّاسُ، وَالتَّعْلِيمُ أَمَانَةٌ.",
+      "en": "People are informed, and teaching is a trust."
+     }
+    },
+    {
+     "wrong": "الْكَفَاءَةُ تُشْتَرَى بِالْمَالِ.",
+     "right": "الْكَفَاءَةُ تُبْنَى بِالصَّبْرِ وَالْعَمَلِ.",
+     "note": {
+      "ar": "الْكَفَاءَةُ تُبْنَى بِالصَّبْرِ وَالْعَمَلِ.",
+      "en": "Competence is built with patience and work."
+     }
+    },
+    {
+     "wrong": "كِتْمَانُ الْعِلْمِ جَائِزٌ لِلْمُتَعَلِّمِ.",
+     "right": "كِتْمَانُ الْعِلْمِ خُسْرَانٌ.",
+     "note": {
+      "ar": "كِتْمَانُ الْعِلْمِ خُسْرَانٌ.",
+      "en": "Concealing knowledge is a loss."
+     }
+    },
+    {
+     "wrong": "الْهَجْرَةُ حَرَامٌ دَائِمًا.",
+     "right": "الْهَجْرَةُ لِطَلَبِ الْعِلْمِ أَوِ الرِّزْقِ جَائِزَةٌ.",
+     "note": {
+      "ar": "الْهَجْرَةُ لِطَلَبِ الْعِلْمِ أَوِ الرِّزْقِ جَائِزَةٌ.",
+      "en": "Emigration to seek knowledge or provision is allowed."
+     }
+    }
+   ],
+   "extra_text": [
+    {
+     "ar": "الْعِلْمُ نُورٌ، وَالْعَالِمُ مِصْبَاحٌ لِأُمَّتِهِ.",
+     "en": "Knowledge is light, and the scholar is a lamp for his community."
+    },
+    {
+     "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+     "en": "The Prophet ﷺ said: whoever does not thank people does not thank Allah.",
+     "source": {
+      "ar": "جامع الترمذي ١٩٥٤",
+      "en": "Jamiʿ at-Tirmidhi 1954",
+      "url": "https://sunnah.com/tirmidhi:1954"
+     }
+    },
+    {
+     "ar": "فَمَنْ تَعَلَّمَ عَلَى نَفَقَةِ بِلَادِهِ فَعَلَيْهِ أَنْ يَشْكُرَ بِالْعَمَلِ.",
+     "en": "Whoever learned at his country's expense must thank by working."
+    },
+    {
+     "ar": "وَالْهِجْرَةُ لَيْسَتْ عَيْبًا إِذَا كَانَتْ لِطَلَبِ عِلْمٍ أَوْ رِزْقٍ.",
+     "en": "Emigration is not a fault if it is to seek knowledge or provision."
+    },
+    {
+     "ar": "وَلَكِنَّ الْخُسْرَانَ فِي أَنْ لَا يَرْجِعَ أَحَدٌ.",
+     "en": "But the loss is that no one returns."
+    },
+    {
+     "ar": "فَأَعْلِمِ النَّاسَ بِمَا تَعَلَّمْتَ، وَلَا تَكْتُمْ عِلْمًا.",
+     "en": "So inform people of what you learned, and do not conceal knowledge."
+    },
+    {
+     "ar": "وَحَدِّثِ الطُّلَّابَ عَنْ خِبْرَتِكَ فِي الْمُخْتَبَرَاتِ.",
+     "en": "And tell the students about your experience in the laboratories."
+    },
+    {
+     "ar": "وَأَنْبِئْهُمْ بِأَنَّ الْعَمَلَ الْجَادَّ هُوَ الطَّرِيقُ.",
+     "en": "And tell them that serious work is the path."
+    },
+    {
+     "ar": "وَاعْلَمْ أَنَّ الْكَفَاءَةَ لَا تُشْتَرَى بِالْمَالِ، بَلْ تُبْنَى بِالصَّبْرِ.",
+     "en": "Know that competence is not bought with money, but built with patience."
+    },
+    {
+     "ar": "فَاصْبِرْ عَلَى التَّعَلُّمِ، فَإِنَّ الْعَاقِبَةَ لِلصَّابِرِينَ.",
+     "en": "So be patient in learning, for the outcome belongs to the patient."
+    },
+    {
+     "ar": "وَادْعُ اللهَ أَنْ يَنْفَعَ بِكَ أُمَّتَكَ.",
+     "en": "And ask Allah to benefit your community through you."
+    },
+    {
+     "ar": "فَإِنَّ الْعَالِمَ النَّافِعَ صَدَقَةٌ جَارِيَةٌ بَعْدَ مَوْتِهِ.",
+     "en": "For the beneficial scholar is a continuing charity after his death."
+    }
+   ],
    "vocabStat": {
-    "new": 22,
-    "total": 2263,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2263 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2263."
+    "new": 25,
+    "total": 2266,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 25 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2266 كَلِمَةً.",
+    "en": "You have learned 25 new words in this lesson, and your total is now 2266."
    }
   },
   {
@@ -17260,9 +18449,69 @@
      "en": "transitive",
      "pron": "mutaʿaddin",
      "audio": "b2-12-w23.mp3"
+    },
+    {
+     "ar": "أَجْلَسَ",
+     "en": "he seated",
+     "pron": "ajlasa"
+    },
+    {
+     "ar": "أَفْرَحَ",
+     "en": "he gladdened",
+     "pron": "afraḥa"
+    },
+    {
+     "ar": "أَكْرَمَ",
+     "en": "he honoured",
+     "pron": "akrama"
     }
    ],
-   "context": [],
+   "context": [
+    {
+     "ar": "أَجْلَسَ الْمُعَلِّمُ الطِّفْلَ أَمَامَهُ.",
+     "en": "The teacher seated the child in front of him."
+    },
+    {
+     "ar": "أَفْرَحَ الْخَبَرُ الْجَيِّدُ الْأُسْرَةَ.",
+     "en": "The good news gladdened the family."
+    },
+    {
+     "ar": "أَكْرَمَ الْمُضِيفُ ضَيْفَهُ.",
+     "en": "The host honoured his guest."
+    },
+    {
+     "ar": "أَفْهَمَ الْمُعَلِّمُ الطُّلَّابَ الْقَاعِدَةَ.",
+     "en": "The teacher made the students understand the rule."
+    },
+    {
+     "ar": "أَنَامَ الْأَبُ الطِّفْلَ بَعْدَ الْعِشَاءِ.",
+     "en": "The father put the child to sleep after the night prayer."
+    },
+    {
+     "ar": "أَذْهَبَ الْمَاءُ الْعَطَشَ.",
+     "en": "The water removed the thirst."
+    },
+    {
+     "ar": "أَسْعَدَ اللهُ الْمُسْلِمِينَ بِالْخَيْرِ.",
+     "en": "Allah made the Muslims happy with good."
+    },
+    {
+     "ar": "أَنْبَتَ الْمَطَرُ الزَّرْعَ.",
+     "en": "The rain made the crops grow."
+    },
+    {
+     "ar": "أَكْرَمَ اللهُ مَنْ أَكْرَمَ ضَيْفَهُ.",
+     "en": "Allah honours whoever honours his guest."
+    },
+    {
+     "ar": "أَجْلَسَتِ الْأُمُّ الطِّفْلَ عَلَى الْكُرْسِيِّ.",
+     "en": "The mother seated the child on the chair."
+    },
+    {
+     "ar": "أَفْرَحَ النَّجَاحُ الْأَهْلَ جَمِيعًا.",
+     "en": "Success gladdened the whole family."
+    }
+   ],
    "rule": {
     "title": {
      "ar": "تَعْدِيَةُ الأَفْعَالِ",
@@ -17304,6 +18553,22 @@
      {
       "ar": "أَنْزَلَ اللهُ القُرْآنَ.",
       "en": "Allah sent down the Quran."
+     },
+     {
+      "ar": "أَجْلَسْتُ الضَّيْفَ.",
+      "en": "I seated the guest."
+     },
+     {
+      "ar": "أَفْرَحْتُ أُمِّي.",
+      "en": "I gladdened my mother."
+     },
+     {
+      "ar": "أَكْرَمْتُ جَارِي.",
+      "en": "I honoured my neighbour."
+     },
+     {
+      "ar": "أَفْهَمْتُ أَخِي الدَّرْسَ.",
+      "en": "I made my brother understand the lesson."
      }
     ]
    },
@@ -17534,19 +18799,713 @@
      }
     }
    ],
-   "dialogue": [],
-   "reading": [],
+   "dialogue": [
+    {
+     "title": {
+      "ar": "فِي دَارِ الضِّيَافَةِ",
+      "en": "In the guest house"
+     },
+     "lines": [
+      {
+       "ar": "أَيْنَ أُجْلِسُ الضَّيْفَ؟",
+       "en": "Where shall I seat the guest?"
+      },
+      {
+       "ar": "اِجْعَلْهُ فِي صَدْرِ الْمَجْلِسِ وَأَكْرِمْهُ.",
+       "en": "Place him in the front of the gathering and honour him."
+      },
+      {
+       "ar": "وَكَيْفَ أُفْرِحُهُ؟",
+       "en": "And how do I gladden him?"
+      },
+      {
+       "ar": "أَفْرِحْهُ بِالْكَلَامِ الطَّيِّبِ وَالطَّعَامِ الطَّيِّبِ.",
+       "en": "Gladden him with kind words and good food."
+      },
+      {
+       "ar": "وَهَلْ أُفْهِمُهُ أَنَّهُ عَزِيزٌ عَلَيْنَا؟",
+       "en": "And shall I make him understand that he is dear to us?"
+      },
+      {
+       "ar": "نَعَمْ، أَفْهِمْهُ بِالْوَجْهِ قَبْلَ اللِّسَانِ.",
+       "en": "Yes, make him understand with your face before your tongue."
+      },
+      {
+       "ar": "وَمَنْ أَكْرَمَ الضَّيْفَ فَمَاذَا يَنَالُ؟",
+       "en": "And whoever honours the guest, what does he obtain?"
+      },
+      {
+       "ar": "يُكْرِمُهُ اللهُ كَمَا أَكْرَمَ ضَيْفَهُ.",
+       "en": "Allah honours him as he honoured his guest."
+      },
+      {
+       "ar": "أَحْسَنْتَ، وَسَأُجْلِسُهُ بِنَفْسِي.",
+       "en": "Well done, and I will seat him myself."
+      },
+      {
+       "ar": "فَأَفْرِحْ قَلْبَهُ قَبْلَ بَطْنِهِ.",
+       "en": "Then gladden his heart before his stomach."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "الصَّدْر",
+       "en": "the front place"
+      },
+      {
+       "ar": "عَزِيز",
+       "en": "dear"
+      },
+      {
+       "ar": "اللِّسَان",
+       "en": "the tongue"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "أَيْنَ يُجْلِسُهُ؟",
+       "en": "Where does he seat him?",
+       "answer": {
+        "ar": "فِي الصَّدْرِ.",
+        "en": "In the front place."
+       }
+      },
+      {
+       "ar": "بِمَ يُفْرِحُهُ؟",
+       "en": "With what does he gladden him?",
+       "answer": {
+        "ar": "بِالْكَلَامِ الطَّيِّبِ وَالطَّعَامِ الطَّيِّبِ.",
+        "en": "With kind words and good food."
+       }
+      },
+      {
+       "ar": "بِمَ يُفْهِمُهُ؟",
+       "en": "With what does he make him understand?",
+       "answer": {
+        "ar": "بِالْوَجْهِ قَبْلَ اللِّسَانِ.",
+        "en": "With the face before the tongue."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "بَيْنَ أَبٍ وَأُمٍّ",
+      "en": "Between a father and a mother"
+     },
+     "lines": [
+      {
+       "ar": "مَنْ أَنْبَتَ هَذِهِ الْحَدِيقَةَ؟",
+       "en": "Who made this garden grow?"
+      },
+      {
+       "ar": "أَنْبَتَهَا اللهُ ثُمَّ سَعَى أَبُوكَ.",
+       "en": "Allah made it grow, then your father strove."
+      },
+      {
+       "ar": "وَهَلْ أَذْهَبَ الْمَاءُ الْعَطَشَ؟",
+       "en": "And did the water remove the thirst?"
+      },
+      {
+       "ar": "نَعَمْ، أَذْهَبَهُ.",
+       "en": "Yes, it removed it."
+      },
+      {
+       "ar": "وَكَيْفَ نُفْرِحُ أَطْفَالَنَا؟",
+       "en": "And how do we gladden our children?"
+      },
+      {
+       "ar": "نُجْلِسُهُمْ مَعَنَا وَنُكْرِمُهُمْ.",
+       "en": "We seat them with us and honour them."
+      },
+      {
+       "ar": "وَهَلْ نُفْهِمُهُمُ الصِّدْقَ؟",
+       "en": "And do we make them understand truthfulness?"
+      },
+      {
+       "ar": "نُفْهِمُهُمْ بِالْقُدْوَةِ لَا بِالْكَلَامِ فَقَطْ.",
+       "en": "We make them understand by example, not only words."
+      },
+      {
+       "ar": "فَالطِّفْلُ يَتَعَلَّمُ مَا يَرَى.",
+       "en": "For the child learns what he sees."
+      },
+      {
+       "ar": "بَارَكَ اللهُ فِيكُمْ.",
+       "en": "May Allah bless you."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "أَنْبَتَ",
+       "en": "made grow"
+      },
+      {
+       "ar": "عَطَش",
+       "en": "thirst"
+      },
+      {
+       "ar": "الْقُدْوَة",
+       "en": "example"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَنْ أَنْبَتَ الْحَدِيقَةَ؟",
+       "en": "Who made the garden grow?",
+       "answer": {
+        "ar": "اللهُ ثُمَّ الْأَبُ.",
+        "en": "Allah, then the father."
+       }
+      },
+      {
+       "ar": "كَيْفَ يُفْرِحُونَ الْأَطْفَالَ؟",
+       "en": "How do they gladden the children?",
+       "answer": {
+        "ar": "يُجْلِسُونَهُمْ مَعَهُمْ وَيُكْرِمُونَهُمْ.",
+        "en": "They seat them with them and honour them."
+       }
+      },
+      {
+       "ar": "كَيْفَ يُفْهِمُونَ الْأَطْفَالَ؟",
+       "en": "How do they make children understand?",
+       "answer": {
+        "ar": "بِالْقُدْوَةِ.",
+        "en": "By example."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "فِي الصَّفِّ",
+      "en": "In the class"
+     },
+     "lines": [
+      {
+       "ar": "أَيْنَ أَجْلِسُ؟",
+       "en": "Where shall I sit?"
+      },
+      {
+       "ar": "اِجْلِسْ فِي الْأَوَّلِ.",
+       "en": "Sit in the first row."
+      },
+      {
+       "ar": "وَهَلْ تُفْهِمُنِي الْقَاعِدَةَ مَرَّةً أُخْرَى؟",
+       "en": "And will you make me understand the rule once more?"
+      },
+      {
+       "ar": "نَعَمْ، أُفْهِمُكَهَا بِمِثَالٍ جَدِيدٍ.",
+       "en": "Yes, I will make you understand it with a new example."
+      },
+      {
+       "ar": "وَهَلْ أُفْرِحُكَ بِسُؤَالِي؟",
+       "en": "And do I gladden you with my question?"
+      },
+      {
+       "ar": "أَتُفْرِحُنِي إِذَا جِئْتَ بَعْدَ الدَّرْسِ.",
+       "en": "You gladden me if you come after the lesson."
+      },
+      {
+       "ar": "سَأَجِيءُ إِنْ شَاءَ اللهُ.",
+       "en": "I will come, God willing."
+      },
+      {
+       "ar": "اِجْلِسْ صَاحِبَكَ مَعَكَ وَنُكْرِمُ النَّجَاحَ سَوِيًّا.",
+       "en": "Sit your friend with you and we will honour success together."
+      },
+      {
+       "ar": "سَأَنْبَأُهُ بِالْمَوْعِدِ.",
+       "en": "I will tell him the appointment."
+      },
+      {
+       "ar": "أَحْسَنْتَ.",
+       "en": "Well done."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "الْأَوَّل",
+       "en": "the first row"
+      },
+      {
+       "ar": "سُؤَال",
+       "en": "a question"
+      },
+      {
+       "ar": "الْمَوْعِد",
+       "en": "the appointment"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "أَيْنَ يَجْلِسُ؟",
+       "en": "Where does he sit?",
+       "answer": {
+        "ar": "فِي الْأَوَّلِ.",
+        "en": "In the first row."
+       }
+      },
+      {
+       "ar": "بِمَ يُفْهِمُهُ الْقَاعِدَةَ؟",
+       "en": "With what does he make him understand the rule?",
+       "answer": {
+        "ar": "بِمِثَالٍ جَدِيدٍ.",
+        "en": "With a new example."
+       }
+      },
+      {
+       "ar": "مَتَى يُفْرِحُهُ الطَّالِبُ؟",
+       "en": "When does the student gladden him?",
+       "answer": {
+        "ar": "إِذَا جَاءَ بَعْدَ الدَّرْسِ.",
+        "en": "If he comes after the lesson."
+       }
+      }
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "title": {
+      "ar": "الْإِكْرَامُ يُولِدُ الْإِكْرَامَ",
+      "en": "Honour begets honour"
+     },
+     "text": [
+      {
+       "ar": "الْمُسْلِمُ يُجْلِسُ ضَيْفَهُ فِي الصَّدْرِ وَيُكْرِمُهُ.",
+       "en": "The Muslim seats his guest in the front place and honours him."
+      },
+      {
+       "ar": "وَيُفْرِحُهُ بِالْكَلَامِ الطَّيِّبِ قَبْلِ الطَّعَامِ.",
+       "en": "He gladdens him with kind words before food."
+      },
+      {
+       "ar": "وَيُفْهِمُهُ أَنَّهُ عَزِيزٌ عَلَى أَهْلِ الْبَيْتِ.",
+       "en": "He makes him understand that he is dear to the household."
+      },
+      {
+       "ar": "وَمَنْ أَكْرَمَ ضَيْفَهُ أَكْرَمَهُ اللهُ.",
+       "en": "Whoever honours his guest, Allah honours him."
+      },
+      {
+       "ar": "وَالنَّبِيُّ ﷺ قَالَ: مَنْ لَا يَرْحَمُ لَا يُرْحَمُ.",
+       "en": "The Prophet ﷺ said: whoever shows no mercy is shown no mercy."
+      },
+      {
+       "ar": "فَالرَّحْمَةُ تُفْرِحُ الْقُلُوبَ وَتُذْهِبُ الْأَحْزَانَ.",
+       "en": "Mercy gladdens hearts and removes sorrows."
+      },
+      {
+       "ar": "وَالْأَبُ يُجْلِسُ ابْنَهُ بَيْنَ يَدَيْهِ وَيُفْهِمُهُ الْأَدَبَ.",
+       "en": "The father seats his son before him and makes him understand manners."
+      },
+      {
+       "ar": "وَالْمُعَلِّمُ يُفْهِمُ الطُّلَّابَ الْقَاعِدَةَ بِمِثَالٍ جَدِيدٍ.",
+       "en": "The teacher makes the students understand the rule with a new example."
+      },
+      {
+       "ar": "وَالْمَاءُ يُذْهِبُ الْعَطَشَ، وَالْمَطَرُ يُنْبِتُ الزَّرْعَ.",
+       "en": "Water removes thirst, and rain makes crops grow."
+      },
+      {
+       "ar": "فَأَكْرِمْ وَأَفْرِحْ، تُكْرَمْ وَتُفْرَحْ.",
+       "en": "So honour and gladden, and you will be honoured and gladdened."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "الْأَحْزَان",
+       "en": "sorrows"
+      },
+      {
+       "ar": "الْأَدَب",
+       "en": "manners"
+      },
+      {
+       "ar": "يُنْبِتُ",
+       "en": "makes grow"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "كَيْفَ يُكْرِمُ الْمُسْلِمُ ضَيْفَهُ؟",
+       "en": "How does a Muslim honour his guest?",
+       "answer": {
+        "ar": "يُجْلِسُهُ فِي الصَّدْرِ وَيُفْرِحُهُ.",
+        "en": "He seats him in the front and gladdens him."
+       }
+      },
+      {
+       "ar": "مَا أَثَرُ الرَّحْمَةِ؟",
+       "en": "What is the effect of mercy?",
+       "answer": {
+        "ar": "تُفْرِحُ الْقُلُوبَ وَتُذْهِبُ الْأَحْزَانَ.",
+        "en": "It gladdens hearts and removes sorrows."
+       }
+      },
+      {
+       "ar": "بِمَ يُفْهِمُ الْمُعَلِّمُ الْقَاعِدَةَ؟",
+       "en": "With what does the teacher make the rule understood?",
+       "answer": {
+        "ar": "بِمِثَالٍ جَدِيدٍ.",
+        "en": "With a new example."
+       }
+      },
+      {
+       "ar": "مَاذَا يُذْهِبُ الْعَطَشَ؟",
+       "en": "What removes thirst?",
+       "answer": {
+        "ar": "الْمَاءُ.",
+        "en": "Water."
+       }
+      }
+     ]
+    }
+   ],
    "extra": {
     "title": {
-     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
-     "en": "An extension for whoever wants more"
+     "ar": "مَنْ لَا يَرْحَمُ لَا يُرْحَمُ",
+     "en": "Whoever shows no mercy is shown no mercy"
     },
+    "label": {
+     "ar": "دَرْسٌ دِينِيٌّ إِضَافِيٌّ",
+     "en": "An additional religious lesson"
+    },
+    "memorize": [
+     {
+      "ar": "مَنْ لَا يَرْحَمُ لَا يُرْحَمُ.",
+      "en": "Whoever shows no mercy is shown no mercy.",
+      "pron": "man lā yarḥamu lā yurḥam"
+     },
+     {
+      "ar": "الرَّحْمَةُ أَسَاسُ الْإِكْرَامِ.",
+      "en": "Mercy is the foundation of honour.",
+      "pron": "al-raḥmatu asāsu al-ikrām"
+     },
+     {
+      "ar": "الْكَلَامُ الطَّيِّبُ يَفْتَحُ الْقُلُوبَ.",
+      "en": "Kind words open hearts.",
+      "pron": "al-kalāmu al-ṭayyibu yaftaḥu al-qulūb"
+     },
+     {
+      "ar": "إِدْخَالُ الْفَرَحِ صَدَقَةٌ.",
+      "en": "Bringing joy is a charity.",
+      "pron": "idkhālu al-faraḥi ṣadaqa"
+     },
+     {
+      "ar": "الْجَفَاءُ يُغْلِقُ الْقَلْبَ.",
+      "en": "Harshness closes the heart.",
+      "pron": "al-jafāʾu yughliqu al-qalb"
+     },
+     {
+      "ar": "أَكْرِمْ ضَيْفَكَ.",
+      "en": "Honour your guest.",
+      "pron": "akrim ḍayfaka"
+     },
+     {
+      "ar": "اِجْعَلْهُ فِي صَدْرِ الْمَجْلِسِ.",
+      "en": "Place him in the front of the gathering.",
+      "pron": "ijʿalhu fī ṣadri al-majlis"
+     },
+     {
+      "ar": "الْإِكْرَامُ لِكُلِّ إِنْسَانٍ.",
+      "en": "Honour is for every person.",
+      "pron": "al-ikrāmu likulli insān"
+     }
+    ],
     "kind": "article",
-    "text": [],
-    "glossary": [],
-    "questions": [],
-    "practice": [],
-    "mistakes": []
+    "text": [
+     {
+      "ar": "مَنْ أَكْرَمَ ضَيْفَهُ أَكْرَمَهُ النَّاسُ وَأَكْرَمَهُ اللهُ.",
+      "en": "Whoever honours his guest, people honour him and Allah honours him."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَرْحَمُ لَا يُرْحَمُ.",
+      "en": "The Prophet ﷺ said: whoever shows no mercy is shown no mercy.",
+      "source": {
+       "ar": "صحيح البخاري ٥٩٩٧",
+       "en": "Sahih al-Bukhari 5997",
+       "url": "https://sunnah.com/bukhari:5997"
+      }
+     },
+     {
+      "ar": "فَالرَّحْمَةُ أَسَاسُ الْإِكْرَامِ بَيْنَ النَّاسِ.",
+      "en": "Mercy is the foundation of honour among people."
+     },
+     {
+      "ar": "وَالْأَبُ يُجْلِسُ ابْنَهُ وَيُفْرِحُهُ، فَيَتَعَلَّمُ الطِّفْلُ الْكَرَمَ.",
+      "en": "The father seats his son and gladdens him, and the child learns generosity."
+     },
+     {
+      "ar": "وَالْكَلَامُ الطَّيِّبُ يُفْرِحُ الْقَلْبَ وَيُذْهِبُ الْغَضَبَ.",
+      "en": "A kind word gladdens the heart and removes anger."
+     },
+     {
+      "ar": "فَأَفْرِحْ مَنْ حَوْلَكَ، فَإِنَّ الْفَرَحَ صَدَقَةٌ.",
+      "en": "So gladden those around you, for joy is a charity."
+     },
+     {
+      "ar": "وَلَا تُحَقِّرْ أَحَدًا فَتُذْهِبَ سُرُورَهُ.",
+      "en": "Do not despise anyone and thus remove his joy."
+     },
+     {
+      "ar": "وَاعْلَمْ أَنَّ الْقَلْبَ يَنْفَتِحُ بِالْإِكْرَامِ، وَيَنْغَلِقُ بِالْجَفَاءِ.",
+      "en": "Know that the heart opens with honour and closes with harshness."
+     },
+     {
+      "ar": "فَأَنْبِتْ فِي قَلْبِ الطِّفْلِ مَحَبَّةَ الْخَيْرِ.",
+      "en": "So make the love of good grow in the child's heart."
+     },
+     {
+      "ar": "وَأَكْرِمْ جَارَكَ وَلَوْ قَلَّ مَالُهُ.",
+      "en": "And honour your neighbour even if his wealth is little."
+     },
+     {
+      "ar": "وَادْعُ اللهَ أَنْ يُؤَدِّبَنَا بِأَدَبِهِ.",
+      "en": "And ask Allah to discipline us with His discipline."
+     },
+     {
+      "ar": "فَإِنَّ الرَّحْمَةَ مِنْهُ سُبْحَانَهُ، وَالْإِكْرَامُ مِنْ أَخْلَاقِ الْمُؤْمِنِ.",
+      "en": "For mercy is from Him, glorified be He, and honour is among the believer's character."
+     }
+    ],
+    "glossary": [
+     {
+      "ar": "الْجَفَاء",
+      "en": "harshness"
+     },
+     {
+      "ar": "يَنْفَتِحُ",
+      "en": "opens"
+     },
+     {
+      "ar": "يُؤَدِّبَنَا",
+      "en": "discipline us"
+     }
+    ],
+    "questions": [
+     {
+      "ar": "مَا جَزَاءُ إِكْرَامِ الضَّيْفِ؟",
+      "en": "What is the reward of honouring the guest?",
+      "answer": {
+       "ar": "يُكْرِمُهُ النَّاسُ وَاللهُ.",
+       "en": "People and Allah honour him."
+      }
+     },
+     {
+      "ar": "مَا الْحَدِيثُ فِي الدَّرْسِ؟",
+      "en": "What is the hadith in the lesson?",
+      "answer": {
+       "ar": "مَنْ لَا يَرْحَمُ لَا يُرْحَمُ.",
+       "en": "Whoever shows no mercy is shown no mercy."
+      }
+     },
+     {
+      "ar": "مَا أَسَاسُ الْإِكْرَامِ؟",
+      "en": "What is the foundation of honour?",
+      "answer": {
+       "ar": "الرَّحْمَةُ.",
+       "en": "Mercy."
+      }
+     },
+     {
+      "ar": "مَاذَا يَتَعَلَّمُ الطِّفْلُ مِنْ إِكْرَامِ أَبِيهِ لَهُ؟",
+      "en": "What does the child learn from his father honouring him?",
+      "answer": {
+       "ar": "الْكَرَمَ.",
+       "en": "Generosity."
+      }
+     },
+     {
+      "ar": "مَا أَثَرُ الْكَلَامِ الطَّيِّبِ؟",
+      "en": "What is the effect of a kind word?",
+      "answer": {
+       "ar": "يُفْرِحُ الْقَلْبَ وَيُذْهِبُ الْغَضَبَ.",
+       "en": "It gladdens the heart and removes anger."
+      }
+     },
+     {
+      "ar": "مَا الْفَرَحُ فِي نَظَرِ النَّصِّ؟",
+      "en": "What is joy in the text's view?",
+      "answer": {
+       "ar": "صَدَقَةٌ.",
+       "en": "A charity."
+      }
+     },
+     {
+      "ar": "مَاذَا يَفْعَلُ التَّحْقِيرُ بِالْإِنْسَانِ؟",
+      "en": "What does despising do to a person?",
+      "answer": {
+       "ar": "يُذْهِبُ سُرُورَهُ.",
+       "en": "It removes his joy."
+      }
+     },
+     {
+      "ar": "بِمَ يَنْفَتِحُ الْقَلْبُ؟",
+      "en": "With what does the heart open?",
+      "answer": {
+       "ar": "بِالْإِكْرَامِ.",
+       "en": "With honour."
+      }
+     },
+     {
+      "ar": "وَبِمَ يَنْغَلِقُ؟",
+      "en": "And with what does it close?",
+      "answer": {
+       "ar": "بِالْجَفَاءِ.",
+       "en": "With harshness."
+      }
+     },
+     {
+      "ar": "مَاذَا نُنْبِتُ فِي قَلْبِ الطِّفْلِ؟",
+      "en": "What do we make grow in the child's heart?",
+      "answer": {
+       "ar": "مَحَبَّةَ الْخَيْرِ.",
+       "en": "The love of good."
+      }
+     },
+     {
+      "ar": "كَيْفَ نُكْرِمُ الْجَارَ؟",
+      "en": "How do we honour the neighbour?",
+      "answer": {
+       "ar": "وَلَوْ قَلَّ مَالُهُ.",
+       "en": "Even if his wealth is little."
+      }
+     },
+     {
+      "ar": "مَا نَسْأَلُ اللهَ فِي الْأَدَبِ؟",
+      "en": "What do we ask Allah in manners?",
+      "answer": {
+       "ar": "أَنْ يُؤَدِّبَنَا بِأَدَبِهِ.",
+       "en": "To discipline us with His discipline."
+      }
+     },
+     {
+      "ar": "مِمَّنِ الرَّحْمَةُ؟",
+      "en": "From whom is mercy?",
+      "answer": {
+       "ar": "مِنَ اللهِ سُبْحَانَهُ.",
+       "en": "From Allah, glorified be He."
+      }
+     }
+    ],
+    "practice": [
+     {
+      "prompt": {
+       "ar": "ضَيْفٌ جَاءَكَ وَلَيْسَ عِنْدَكَ إِلَّا قَلِيلٌ، مَاذَا تَفْعَلُ؟",
+       "en": "A guest came and you have only a little; what do you do?"
+      },
+      "answer": {
+       "ar": "أُجْلِسُهُ وَأُفْرِحُهُ وَأُقَدِّمُ مَا عِنْدِي.",
+       "en": "I seat him, gladden him and offer what I have."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "قَالَ لَكَ صَاحِبٌ: الْإِكْرَامُ لِلْأَغْنِيَاءِ، مَاذَا تَرُدُّ؟",
+       "en": "A friend said: honour is for the rich; what do you reply?"
+      },
+      "answer": {
+       "ar": "الْإِكْرَامُ لِكُلِّ إِنْسَانٍ.",
+       "en": "Honour is for every person."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "ابْنُكَ حَزِينٌ، كَيْفَ تُفْرِحُهُ؟",
+       "en": "Your son is sad; how do you gladden him?"
+      },
+      "answer": {
+       "ar": "أُجْلِسُهُ مَعِي وَأُحَدِّثُهُ وَأُخْرِجُهُ مَعِي.",
+       "en": "I seat him with me, talk with him and take him out with me."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُفْهِمُ الطِّفْلَ الْأَدَبَ؟",
+       "en": "How do you make the child understand manners?"
+      },
+      "answer": {
+       "ar": "بِالْقُدْوَةِ وَالتَّكْرَارِ الْحَسَنِ.",
+       "en": "By example and gentle repetition."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا تَقُولُ لِمَنْ يَتَكَلَّمُ بِجَفَاءٍ؟",
+       "en": "What do you say to one who speaks harshly?"
+      },
+      "answer": {
+       "ar": "الْكَلَامُ الطَّيِّبُ يَفْتَحُ الْقُلُوبَ.",
+       "en": "Kind words open hearts."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُكْرِمُ جَارًا فَقِيرًا؟",
+       "en": "How do you honour a poor neighbour?"
+      },
+      "answer": {
+       "ar": "بِزِيَارَتِهِ وَالْهَدِيَّةِ الْقَلِيلَةِ.",
+       "en": "By visiting him and a small gift."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا تَقُولُ لِمَنْ يَقُولُ: الْفَرَحُ لَيْسَ عَمَلًا؟",
+       "en": "What do you say to one who says: joy is not a deed?"
+      },
+      "answer": {
+       "ar": "إِدْخَالُ الْفَرَحِ عَلَى قَلْبٍ صَدَقَةٌ.",
+       "en": "Bringing joy to a heart is a charity."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُعَلِّمُ أَوْلَادَكَ إِكْرَامَ الضَّيْفِ؟",
+       "en": "How do you teach your children to honour the guest?"
+      },
+      "answer": {
+       "ar": "بِأَنْ يُقَدِّمُوا الْمَاءَ وَيُسَلِّمُوا بِأَدَبٍ.",
+       "en": "By letting them offer water and greet politely."
+      }
+     }
+    ],
+    "mistakes": [
+     {
+      "wrong": "الْإِكْرَامُ لِلْأَغْنِيَاءِ فَقَطْ.",
+      "right": "الْإِكْرَامُ لِكُلِّ إِنْسَانٍ.",
+      "note": {
+       "ar": "الْإِكْرَامُ لِكُلِّ إِنْسَانٍ.",
+       "en": "Honour is for every person."
+      }
+     },
+     {
+      "wrong": "التَّحْقِيرُ لَا يُؤَثِّرُ فِي النَّفْسِ.",
+      "right": "التَّحْقِيرُ يُذْهِبُ السُّرُورَ.",
+      "note": {
+       "ar": "التَّحْقِيرُ يُذْهِبُ السُّرُورَ.",
+       "en": "Despising removes joy."
+      }
+     },
+     {
+      "wrong": "الْجَفَاءُ يَفْتَحُ الْقُلُوبَ.",
+      "right": "الْجَفَاءُ يُغْلِقُ الْقُلُوبَ.",
+      "note": {
+       "ar": "الْجَفَاءُ يُغْلِقُ الْقُلُوبَ.",
+       "en": "Harshness closes hearts."
+      }
+     },
+     {
+      "wrong": "إِدْخَالُ الْفَرَحِ لَيْسَ مِنَ الْخَيْرِ.",
+      "right": "إِدْخَالُ الْفَرَحِ صَدَقَةٌ.",
+      "note": {
+       "ar": "إِدْخَالُ الْفَرَحِ عَلَى قَلْبٍ صَدَقَةٌ.",
+       "en": "Bringing joy to a heart is a charity."
+      }
+     }
+    ]
    },
    "quran": {
     "ref": "17:82",
@@ -17559,37 +19518,463 @@
    "review": {
     "words": [
      {
-      "ar": "هِجْرَة",
-      "en": "migration"
+      "ar": "نَامَ",
+      "en": "he slept"
      },
      {
-      "ar": "بَاحِث",
-      "en": "a researcher"
+      "ar": "أَنَامَ",
+      "en": "he put to sleep"
      },
      {
-      "ar": "خِبْرَة",
-      "en": "experience"
+      "ar": "جَلَسَ",
+      "en": "he sat"
      },
      {
-      "ar": "فُرْصَة",
-      "en": "an opportunity"
+      "ar": "أَجْلَسَ",
+      "en": "he seated"
+     },
+     {
+      "ar": "فَرِحَ",
+      "en": "he was glad"
+     },
+     {
+      "ar": "أَفْرَحَ",
+      "en": "he gladdened"
+     },
+     {
+      "ar": "كَرُمَ",
+      "en": "he was generous"
+     },
+     {
+      "ar": "أَكْرَمَ",
+      "en": "he honoured"
      }
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": [],
+    "vocab": [
+     {
+      "ar": "مَنْ لَا يَرْحَمُ لَا يُرْحَمُ.",
+      "en": "Whoever shows no mercy is shown no mercy.",
+      "pron": "man lā yarḥamu lā yurḥam"
+     },
+     {
+      "ar": "الرَّحْمَةُ أَسَاسُ الْإِكْرَامِ.",
+      "en": "Mercy is the foundation of honour.",
+      "pron": "al-raḥmatu asāsu al-ikrām"
+     },
+     {
+      "ar": "الْكَلَامُ الطَّيِّبُ يَفْتَحُ الْقُلُوبَ.",
+      "en": "Kind words open hearts.",
+      "pron": "al-kalāmu al-ṭayyibu yaftaḥu al-qulūb"
+     },
+     {
+      "ar": "إِدْخَالُ الْفَرَحِ صَدَقَةٌ.",
+      "en": "Bringing joy is a charity.",
+      "pron": "idkhālu al-faraḥi ṣadaqa"
+     },
+     {
+      "ar": "الْجَفَاءُ يُغْلِقُ الْقَلْبَ.",
+      "en": "Harshness closes the heart.",
+      "pron": "al-jafāʾu yughliqu al-qalb"
+     },
+     {
+      "ar": "أَكْرِمْ ضَيْفَكَ.",
+      "en": "Honour your guest.",
+      "pron": "akrim ḍayfaka"
+     },
+     {
+      "ar": "اِجْعَلْهُ فِي صَدْرِ الْمَجْلِسِ.",
+      "en": "Place him in the front of the gathering.",
+      "pron": "ijʿalhu fī ṣadri al-majlis"
+     },
+     {
+      "ar": "الْإِكْرَامُ لِكُلِّ إِنْسَانٍ.",
+      "en": "Honour is for every person.",
+      "pron": "al-ikrāmu likulli insān"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "مَنْ أَكْرَمَ ضَيْفَهُ أَكْرَمَهُ النَّاسُ وَأَكْرَمَهُ اللهُ.",
+      "en": "Whoever honours his guest, people honour him and Allah honours him."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَرْحَمُ لَا يُرْحَمُ.",
+      "en": "The Prophet ﷺ said: whoever shows no mercy is shown no mercy.",
+      "source": {
+       "ar": "صحيح البخاري ٥٩٩٧",
+       "en": "Sahih al-Bukhari 5997",
+       "url": "https://sunnah.com/bukhari:5997"
+      }
+     },
+     {
+      "ar": "فَالرَّحْمَةُ أَسَاسُ الْإِكْرَامِ بَيْنَ النَّاسِ.",
+      "en": "Mercy is the foundation of honour among people."
+     },
+     {
+      "ar": "وَالْأَبُ يُجْلِسُ ابْنَهُ وَيُفْرِحُهُ، فَيَتَعَلَّمُ الطِّفْلُ الْكَرَمَ.",
+      "en": "The father seats his son and gladdens him, and the child learns generosity."
+     },
+     {
+      "ar": "وَالْكَلَامُ الطَّيِّبُ يُفْرِحُ الْقَلْبَ وَيُذْهِبُ الْغَضَبَ.",
+      "en": "A kind word gladdens the heart and removes anger."
+     },
+     {
+      "ar": "فَأَفْرِحْ مَنْ حَوْلَكَ، فَإِنَّ الْفَرَحَ صَدَقَةٌ.",
+      "en": "So gladden those around you, for joy is a charity."
+     },
+     {
+      "ar": "وَلَا تُحَقِّرْ أَحَدًا فَتُذْهِبَ سُرُورَهُ.",
+      "en": "Do not despise anyone and thus remove his joy."
+     },
+     {
+      "ar": "وَاعْلَمْ أَنَّ الْقَلْبَ يَنْفَتِحُ بِالْإِكْرَامِ، وَيَنْغَلِقُ بِالْجَفَاءِ.",
+      "en": "Know that the heart opens with honour and closes with harshness."
+     },
+     {
+      "ar": "فَأَنْبِتْ فِي قَلْبِ الطِّفْلِ مَحَبَّةَ الْخَيْرِ.",
+      "en": "So make the love of good grow in the child's heart."
+     },
+     {
+      "ar": "وَأَكْرِمْ جَارَكَ وَلَوْ قَلَّ مَالُهُ.",
+      "en": "And honour your neighbour even if his wealth is little."
+     },
+     {
+      "ar": "وَادْعُ اللهَ أَنْ يُؤَدِّبَنَا بِأَدَبِهِ.",
+      "en": "And ask Allah to discipline us with His discipline."
+     },
+     {
+      "ar": "فَإِنَّ الرَّحْمَةَ مِنْهُ سُبْحَانَهُ، وَالْإِكْرَامُ مِنْ أَخْلَاقِ الْمُؤْمِنِ.",
+      "en": "For mercy is from Him, glorified be He, and honour is among the believer's character."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا جَزَاءُ إِكْرَامِ الضَّيْفِ؟",
+       "en": "What is the reward of honouring the guest?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُكْرِمُهُ النَّاسُ وَاللهُ.",
+       "en": "People and Allah honour him."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الْحَدِيثُ فِي الدَّرْسِ؟",
+       "en": "What is the hadith in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَنْ لَا يَرْحَمُ لَا يُرْحَمُ.",
+       "en": "Whoever shows no mercy is shown no mercy."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَسَاسُ الْإِكْرَامِ؟",
+       "en": "What is the foundation of honour?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الرَّحْمَةُ.",
+       "en": "Mercy."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يَتَعَلَّمُ الطِّفْلُ مِنْ إِكْرَامِ أَبِيهِ لَهُ؟",
+       "en": "What does the child learn from his father honouring him?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الْكَرَمَ.",
+       "en": "Generosity."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَثَرُ الْكَلَامِ الطَّيِّبِ؟",
+       "en": "What is the effect of a kind word?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُفْرِحُ الْقَلْبَ وَيُذْهِبُ الْغَضَبَ.",
+       "en": "It gladdens the heart and removes anger."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الْفَرَحُ فِي نَظَرِ النَّصِّ؟",
+       "en": "What is joy in the text's view?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "صَدَقَةٌ.",
+       "en": "A charity."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يَفْعَلُ التَّحْقِيرُ بِالْإِنْسَانِ؟",
+       "en": "What does despising do to a person?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُذْهِبُ سُرُورَهُ.",
+       "en": "It removes his joy."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ يَنْفَتِحُ الْقَلْبُ؟",
+       "en": "With what does the heart open?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِالْإِكْرَامِ.",
+       "en": "With honour."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "وَبِمَ يَنْغَلِقُ؟",
+       "en": "And with what does it close?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِالْجَفَاءِ.",
+       "en": "With harshness."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا نُنْبِتُ فِي قَلْبِ الطِّفْلِ؟",
+       "en": "What do we make grow in the child's heart?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَحَبَّةَ الْخَيْرِ.",
+       "en": "The love of good."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ نُكْرِمُ الْجَارَ؟",
+       "en": "How do we honour the neighbour?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "وَلَوْ قَلَّ مَالُهُ.",
+       "en": "Even if his wealth is little."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا نَسْأَلُ اللهَ فِي الْأَدَبِ؟",
+       "en": "What do we ask Allah in manners?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ يُؤَدِّبَنَا بِأَدَبِهِ.",
+       "en": "To discipline us with His discipline."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مِمَّنِ الرَّحْمَةُ؟",
+       "en": "From whom is mercy?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مِنَ اللهِ سُبْحَانَهُ.",
+       "en": "From Allah, glorified be He."
+      }
+     }
+    ],
     "title": {
-     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
-     "en": "An extension for whoever wants more"
+     "ar": "مَنْ لَا يَرْحَمُ لَا يُرْحَمُ",
+     "en": "Whoever shows no mercy is shown no mercy"
     }
    },
+   "practice": [
+    {
+     "prompt": {
+      "ar": "ضَيْفٌ جَاءَكَ وَلَيْسَ عِنْدَكَ إِلَّا قَلِيلٌ، مَاذَا تَفْعَلُ؟",
+      "en": "A guest came and you have only a little; what do you do?"
+     },
+     "answer": {
+      "ar": "أُجْلِسُهُ وَأُفْرِحُهُ وَأُقَدِّمُ مَا عِنْدِي.",
+      "en": "I seat him, gladden him and offer what I have."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قَالَ لَكَ صَاحِبٌ: الْإِكْرَامُ لِلْأَغْنِيَاءِ، مَاذَا تَرُدُّ؟",
+      "en": "A friend said: honour is for the rich; what do you reply?"
+     },
+     "answer": {
+      "ar": "الْإِكْرَامُ لِكُلِّ إِنْسَانٍ.",
+      "en": "Honour is for every person."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "ابْنُكَ حَزِينٌ، كَيْفَ تُفْرِحُهُ؟",
+      "en": "Your son is sad; how do you gladden him?"
+     },
+     "answer": {
+      "ar": "أُجْلِسُهُ مَعِي وَأُحَدِّثُهُ وَأُخْرِجُهُ مَعِي.",
+      "en": "I seat him with me, talk with him and take him out with me."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "كَيْفَ تُفْهِمُ الطِّفْلَ الْأَدَبَ؟",
+      "en": "How do you make the child understand manners?"
+     },
+     "answer": {
+      "ar": "بِالْقُدْوَةِ وَالتَّكْرَارِ الْحَسَنِ.",
+      "en": "By example and gentle repetition."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "مَا تَقُولُ لِمَنْ يَتَكَلَّمُ بِجَفَاءٍ؟",
+      "en": "What do you say to one who speaks harshly?"
+     },
+     "answer": {
+      "ar": "الْكَلَامُ الطَّيِّبُ يَفْتَحُ الْقُلُوبَ.",
+      "en": "Kind words open hearts."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "كَيْفَ تُكْرِمُ جَارًا فَقِيرًا؟",
+      "en": "How do you honour a poor neighbour?"
+     },
+     "answer": {
+      "ar": "بِزِيَارَتِهِ وَالْهَدِيَّةِ الْقَلِيلَةِ.",
+      "en": "By visiting him and a small gift."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "مَا تَقُولُ لِمَنْ يَقُولُ: الْفَرَحُ لَيْسَ عَمَلًا؟",
+      "en": "What do you say to one who says: joy is not a deed?"
+     },
+     "answer": {
+      "ar": "إِدْخَالُ الْفَرَحِ عَلَى قَلْبٍ صَدَقَةٌ.",
+      "en": "Bringing joy to a heart is a charity."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "كَيْفَ تُعَلِّمُ أَوْلَادَكَ إِكْرَامَ الضَّيْفِ؟",
+      "en": "How do you teach your children to honour the guest?"
+     },
+     "answer": {
+      "ar": "بِأَنْ يُقَدِّمُوا الْمَاءَ وَيُسَلِّمُوا بِأَدَبٍ.",
+      "en": "By letting them offer water and greet politely."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "الْإِكْرَامُ لِلْأَغْنِيَاءِ فَقَطْ.",
+     "right": "الْإِكْرَامُ لِكُلِّ إِنْسَانٍ.",
+     "note": {
+      "ar": "الْإِكْرَامُ لِكُلِّ إِنْسَانٍ.",
+      "en": "Honour is for every person."
+     }
+    },
+    {
+     "wrong": "التَّحْقِيرُ لَا يُؤَثِّرُ فِي النَّفْسِ.",
+     "right": "التَّحْقِيرُ يُذْهِبُ السُّرُورَ.",
+     "note": {
+      "ar": "التَّحْقِيرُ يُذْهِبُ السُّرُورَ.",
+      "en": "Despising removes joy."
+     }
+    },
+    {
+     "wrong": "الْجَفَاءُ يَفْتَحُ الْقُلُوبَ.",
+     "right": "الْجَفَاءُ يُغْلِقُ الْقُلُوبَ.",
+     "note": {
+      "ar": "الْجَفَاءُ يُغْلِقُ الْقُلُوبَ.",
+      "en": "Harshness closes hearts."
+     }
+    },
+    {
+     "wrong": "إِدْخَالُ الْفَرَحِ لَيْسَ مِنَ الْخَيْرِ.",
+     "right": "إِدْخَالُ الْفَرَحِ صَدَقَةٌ.",
+     "note": {
+      "ar": "إِدْخَالُ الْفَرَحِ عَلَى قَلْبٍ صَدَقَةٌ.",
+      "en": "Bringing joy to a heart is a charity."
+     }
+    }
+   ],
+   "extra_text": [
+    {
+     "ar": "مَنْ أَكْرَمَ ضَيْفَهُ أَكْرَمَهُ النَّاسُ وَأَكْرَمَهُ اللهُ.",
+     "en": "Whoever honours his guest, people honour him and Allah honours him."
+    },
+    {
+     "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَرْحَمُ لَا يُرْحَمُ.",
+     "en": "The Prophet ﷺ said: whoever shows no mercy is shown no mercy.",
+     "source": {
+      "ar": "صحيح البخاري ٥٩٩٧",
+      "en": "Sahih al-Bukhari 5997",
+      "url": "https://sunnah.com/bukhari:5997"
+     }
+    },
+    {
+     "ar": "فَالرَّحْمَةُ أَسَاسُ الْإِكْرَامِ بَيْنَ النَّاسِ.",
+     "en": "Mercy is the foundation of honour among people."
+    },
+    {
+     "ar": "وَالْأَبُ يُجْلِسُ ابْنَهُ وَيُفْرِحُهُ، فَيَتَعَلَّمُ الطِّفْلُ الْكَرَمَ.",
+     "en": "The father seats his son and gladdens him, and the child learns generosity."
+    },
+    {
+     "ar": "وَالْكَلَامُ الطَّيِّبُ يُفْرِحُ الْقَلْبَ وَيُذْهِبُ الْغَضَبَ.",
+     "en": "A kind word gladdens the heart and removes anger."
+    },
+    {
+     "ar": "فَأَفْرِحْ مَنْ حَوْلَكَ، فَإِنَّ الْفَرَحَ صَدَقَةٌ.",
+     "en": "So gladden those around you, for joy is a charity."
+    },
+    {
+     "ar": "وَلَا تُحَقِّرْ أَحَدًا فَتُذْهِبَ سُرُورَهُ.",
+     "en": "Do not despise anyone and thus remove his joy."
+    },
+    {
+     "ar": "وَاعْلَمْ أَنَّ الْقَلْبَ يَنْفَتِحُ بِالْإِكْرَامِ، وَيَنْغَلِقُ بِالْجَفَاءِ.",
+     "en": "Know that the heart opens with honour and closes with harshness."
+    },
+    {
+     "ar": "فَأَنْبِتْ فِي قَلْبِ الطِّفْلِ مَحَبَّةَ الْخَيْرِ.",
+     "en": "So make the love of good grow in the child's heart."
+    },
+    {
+     "ar": "وَأَكْرِمْ جَارَكَ وَلَوْ قَلَّ مَالُهُ.",
+     "en": "And honour your neighbour even if his wealth is little."
+    },
+    {
+     "ar": "وَادْعُ اللهَ أَنْ يُؤَدِّبَنَا بِأَدَبِهِ.",
+     "en": "And ask Allah to discipline us with His discipline."
+    },
+    {
+     "ar": "فَإِنَّ الرَّحْمَةَ مِنْهُ سُبْحَانَهُ، وَالْإِكْرَامُ مِنْ أَخْلَاقِ الْمُؤْمِنِ.",
+     "en": "For mercy is from Him, glorified be He, and honour is among the believer's character."
+    }
+   ],
    "vocabStat": {
-    "new": 23,
-    "total": 2286,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 23 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2286 كَلِمَةً.",
-    "en": "You have learned 23 new words in this lesson, and your total is now 2286."
+    "new": 26,
+    "total": 2292,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2292 كَلِمَةً.",
+    "en": "You have learned 26 new words in this lesson, and your total is now 2292."
    }
   },
   {
@@ -18059,9 +20444,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2308,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2308 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2308."
+    "total": 2314,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2314 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2314."
    }
   },
   {
@@ -18531,9 +20916,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2330,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2330 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2330."
+    "total": 2336,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2336 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2336."
    }
   },
   {
@@ -19003,9 +21388,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2352,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2352 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2352."
+    "total": 2358,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2358 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2358."
    }
   },
   {
@@ -19475,9 +21860,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2374,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2374 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2374."
+    "total": 2380,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2380 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2380."
    }
   },
   {
@@ -19948,9 +22333,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2396,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2396 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2396."
+    "total": 2402,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2402 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2402."
    }
   },
   {
@@ -20421,9 +22806,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2418,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2418 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2418."
+    "total": 2424,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2424 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2424."
    }
   },
   {
@@ -20893,9 +23278,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2440,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2440 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2440."
+    "total": 2446,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2446 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2446."
    }
   },
   {
@@ -21367,9 +23752,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2462,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2462 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2462."
+    "total": 2468,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2468 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2468."
    }
   },
   {
@@ -21833,9 +24218,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2484,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2484 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2484."
+    "total": 2490,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2490 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2490."
    }
   },
   {
@@ -22307,9 +24692,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2506,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2506 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2506."
+    "total": 2512,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2512 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2512."
    }
   },
   {
@@ -22778,9 +25163,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2528,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2528 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2528."
+    "total": 2534,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2534 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2534."
    }
   },
   {
@@ -23252,9 +25637,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2550,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2550 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2550."
+    "total": 2556,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2556 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2556."
    }
   },
   {
@@ -23724,9 +26109,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2572,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2572 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2572."
+    "total": 2578,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2578 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2578."
    }
   },
   {
@@ -24195,9 +26580,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2594,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2594 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2594."
+    "total": 2600,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2600 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2600."
    }
   },
   {
@@ -24669,9 +27054,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2616,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2616 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2616."
+    "total": 2622,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2622 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2622."
    }
   },
   {
@@ -25141,9 +27526,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2638,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2638 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2638."
+    "total": 2644,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2644 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2644."
    }
   },
   {
@@ -25615,9 +28000,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2660,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2660 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2660."
+    "total": 2666,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2666 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2666."
    }
   },
   {
@@ -26081,9 +28466,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2682,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2682 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2682."
+    "total": 2688,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2688 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2688."
    }
   },
   {
@@ -26556,9 +28941,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2704,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2704 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2704."
+    "total": 2710,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2710 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2710."
    }
   },
   {
@@ -27025,9 +29410,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2726,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2726 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2726."
+    "total": 2732,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2732 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2732."
    }
   }
  ]
