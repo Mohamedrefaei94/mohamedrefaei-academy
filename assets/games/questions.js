@@ -5260,15 +5260,28 @@ window.AG_ISLAMIC_INDEX = {
   "mustalah": {
    "title": "Hadith terminology",
    "titleAr": "مصطلح الحديث",
-   "available": false,
-   "items": 0,
-   "games": 0,
+   "available": true,
+   "items": 53,
+   "games": 6,
    "counts": {
-    "beginner": 0,
+    "beginner": 53,
     "intermediate": 0,
     "advanced": 0
    },
-   "sections": []
+   "sections": [
+    {
+     "id": "grades",
+     "title": "Grades and categories of a hadith",
+     "items": 53,
+     "levels": {
+      "beginner": {
+       "questions": 53,
+       "games": 6,
+       "files": 1
+      }
+     }
+    }
+   ]
   },
   "fiqh": {
    "title": "Fiqh",
