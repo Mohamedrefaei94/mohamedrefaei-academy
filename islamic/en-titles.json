@@ -456,6 +456,174 @@
   "خطأ شائع في القراءة": {
    "t": "Common mistakes in reciting",
    "d": "I learn the recitation mistakes that change the meaning, and avoid them."
+  },
+  "آدم عليه السلام": {
+   "t": "Adam, peace be upon him",
+   "d": "The first man, the first prophet, and the beginning of life on earth."
+  },
+  "نوح والسفينة": {
+   "t": "Nuh and the ark",
+   "d": "Nuh calls his people for nine hundred and fifty years, and the ark saves the believers."
+  },
+  "صالح والناقة": {
+   "t": "Salih and the she-camel",
+   "d": "A sign from Allah among a people who wanted a proof."
+  },
+  "إبراهيم والنار": {
+   "t": "Ibrahim and the fire",
+   "d": "The boy who broke the idols, and the fire that was made cool."
+  },
+  "يوسف في البئر": {
+   "t": "Yusuf in the well",
+   "d": "Jealousy, the well, and Allah's care for a small boy."
+  },
+  "يونس والحوت": {
+   "t": "Yunus and the fish",
+   "d": "The prophet who left his people, and the prayer from the darkness."
+  },
+  "موسى والبحر": {
+   "t": "Musa and the sea",
+   "d": "The sea opens for the believers and closes on Pharaoh."
+  },
+  "سليمان والطير": {
+   "t": "Sulayman and the birds",
+   "d": "A king who understood the speech of birds and thanked Allah for it."
+  },
+  "عيسى ومعجزاته": {
+   "t": "Isa and his miracles",
+   "d": "A child who spoke in the cradle, and healing by Allah's permission."
+  },
+  "أيوب والصبر": {
+   "t": "Ayyub and patience",
+   "d": "A man who lost everything and never stopped thanking Allah."
+  },
+  "إدريس عليه السلام": {
+   "t": "Idris, peace be upon him",
+   "d": "One of the early prophets, raised to a high place."
+  },
+  "هود وقوم عاد": {
+   "t": "Hud and the people of Ad",
+   "d": "A strong people who trusted their strength and forgot their Lord."
+  },
+  "لوط وقومه": {
+   "t": "Lut and his people",
+   "d": "A prophet who stood alone against a wrongdoing people."
+  },
+  "إبراهيم والنجم والقمر": {
+   "t": "Ibrahim, the star and the moon",
+   "d": "How Ibrahim reasoned his way from creation to the Creator."
+  },
+  "إبراهيم وبناء البيت": {
+   "t": "Ibrahim builds the House",
+   "d": "The Kaaba raised with Isma'il, and the prayer that followed."
+  },
+  "إسماعيل والذبح": {
+   "t": "Isma'il and the sacrifice",
+   "d": "A father's obedience and a son's surrender, and Allah's ransom."
+  },
+  "إسحاق ويعقوب": {
+   "t": "Ishaq and Yaqub",
+   "d": "The line of the prophets continues in a blessed family."
+  },
+  "يوسف والرؤيا": {
+   "t": "Yusuf and the dream",
+   "d": "Eleven stars and a dream that takes years to come true."
+  },
+  "يوسف في مصر": {
+   "t": "Yusuf in Egypt",
+   "d": "From the prison to the treasury, and the meaning of trust."
+  },
+  "شعيب والميزان": {
+   "t": "Shu'ayb and the scales",
+   "d": "A prophet who called for honest measure in the market."
+  },
+  "أيوب وثمرات الصبر": {
+   "t": "Ayyub and what patience gives",
+   "d": "What a believer gains when he bears hardship for Allah."
+  },
+  "هارون مع موسى": {
+   "t": "Harun with Musa",
+   "d": "A brother who stood beside a prophet and spoke for him."
+  },
+  "داود والقضاء": {
+   "t": "Dawud and judgement",
+   "d": "A prophet and king who judged with justice and praised Allah."
+  },
+  "زكريا ويحيى": {
+   "t": "Zakariyya and Yahya",
+   "d": "A prayer made in secret and answered with a son."
+  },
+  "عيسى والإنجيل": {
+   "t": "Isa and the Gospel",
+   "d": "The book given to Isa, and his call to the children of Israel."
+  },
+  "محمد ﷺ خاتم النبيين": {
+   "t": "Muhammad, the seal of the prophets",
+   "d": "The last messenger, sent to all people."
+  },
+  "دعوة نوح ٩٥٠ سنة": {
+   "t": "Nuh's call for 950 years",
+   "d": "Long patience in calling a people who turned away."
+  },
+  "قوم عاد وثمود": {
+   "t": "The peoples of Ad and Thamud",
+   "d": "Two nations given power and signs, and what they did with them."
+  },
+  "إبراهيم والمنطق": {
+   "t": "Ibrahim and reasoning",
+   "d": "The argument with his people about what deserves worship."
+  },
+  "إبراهيم والهجرة": {
+   "t": "Ibrahim and the migration",
+   "d": "Leaving a land for the sake of faith, and the reward that came with it."
+  },
+  "يوسف كاملًا: الحسد والتمكين": {
+   "t": "Yusuf in full: envy and authority",
+   "d": "The whole story, from the well to forgiveness."
+  },
+  "موسى في قصر فرعون": {
+   "t": "Musa in Pharaoh's palace",
+   "d": "A baby in the river, raised in the house of the tyrant."
+  },
+  "موسى والرسالة": {
+   "t": "Musa and the message",
+   "d": "The burning bush, the call, and the mission to Pharaoh."
+  },
+  "موسى وفرعون والسحرة": {
+   "t": "Musa, Pharaoh and the sorcerers",
+   "d": "The contest of signs and the sorcerers' surrender."
+  },
+  "موسى والخضر": {
+   "t": "Musa and al-Khidr",
+   "d": "A journey that taught a prophet about what he could not see."
+  },
+  "بني إسرائيل بعد موسى": {
+   "t": "The children of Israel after Musa",
+   "d": "A people tested with kings, prophets and warnings."
+  },
+  "داود وسليمان: الملك والنبوة": {
+   "t": "Dawud and Sulayman: kingship and prophethood",
+   "d": "Father and son, given both a kingdom and a message."
+  },
+  "سليمان وملكة سبأ": {
+   "t": "Sulayman and the Queen of Sheba",
+   "d": "A queen led from the sun to the Lord of all worlds."
+  },
+  "يونس ودعاء الكرب": {
+   "t": "Yunus and the prayer of distress",
+   "d": "The words that brought a prophet out of the darkness."
+  },
+  "زكريا ويحيى: الدعاء الخفي": {
+   "t": "Zakariyya and Yahya: the hidden prayer",
+   "d": "A quiet call that changed a family and a nation."
+  },
+  "عيسى والرفع": {
+   "t": "Isa and his raising",
+   "d": "What the Quran says about the end of Isa's time on earth."
+  },
+  "شمائل الأنبياء ووحدتهم": {
+   "t": "The prophets' character and their one message",
+   "d": "One religion, many messengers, and the same call."
   }
  }
 }
