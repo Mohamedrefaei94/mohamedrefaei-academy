@@ -20465,7 +20465,7 @@
      },
      {
       "ar": "وَجَاءَ رَجُلٌ فَقَالَ: يَا رَسُولَ اللهِ، مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟",
-      "en": "A man came and said: messenger of Allah, who deserves most my good company?",
+      "en": "A man came and said: Messenger of Allah, who has the most right to my good companionship?",
       "source": {
        "ar": "صحيح البخاري ٥٩٧١",
        "en": "Sahih al-Bukhari 5971",
@@ -20545,7 +20545,7 @@
       "en": "What did the man who asked the Prophet ﷺ ask?",
       "answer": {
        "ar": "سَأَلَ: مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟",
-       "en": "He asked: who deserves most my good company?"
+       "en": "He asked: who has the most right to my good companionship?"
       }
      },
      {
@@ -20999,7 +20999,7 @@
      },
      {
       "ar": "وَجَاءَ رَجُلٌ فَقَالَ: يَا رَسُولَ اللهِ، مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟",
-      "en": "A man came and said: messenger of Allah, who deserves most my good company?",
+      "en": "A man came and said: Messenger of Allah, who has the most right to my good companionship?",
       "source": {
        "ar": "صحيح البخاري ٥٩٧١",
        "en": "Sahih al-Bukhari 5971",
@@ -21059,7 +21059,7 @@
       "options": [],
       "answer": {
        "ar": "سَأَلَ: مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟",
-       "en": "He asked: who deserves most my good company?"
+       "en": "He asked: who has the most right to my good companionship?"
       }
      },
      {
@@ -21309,7 +21309,7 @@
     },
     {
      "ar": "وَجَاءَ رَجُلٌ فَقَالَ: يَا رَسُولَ اللهِ، مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟",
-     "en": "A man came and said: messenger of Allah, who deserves most my good company?",
+     "en": "A man came and said: Messenger of Allah, who has the most right to my good companionship?",
      "source": {
       "ar": "صحيح البخاري ٥٩٧١",
       "en": "Sahih al-Bukhari 5971",
@@ -39434,7 +39434,7 @@
      },
      {
       "ar": "رَاعٍ",
-      "en": "a shepherd, a guardian",
+      "en": "a shepherd, one in charge",
       "pron": "rāʿin"
      },
      {
@@ -39556,7 +39556,7 @@
      },
      {
       "ar": "وَالأَبُ رَاعٍ فِي بَيْتِهِ: يَسْأَلُ عَنْ دَرْسِ أَوْلَادِهِ، وَيَطْمَئِنُّ عَلَيْهِمْ.",
-      "en": "The father is a guardian in his house: he asks about his children’s lessons and looks after them."
+      "en": "The father is a shepherd over his house: he asks about his children’s lessons and looks after them."
      },
      {
       "ar": "فَمَنْ حَفِظَ أَمَانَتَهُ أَحَبَّهُ النَّاسُ، وَمَنْ ضَيَّعَهَا لَمْ يَثِقْ بِهِ أَحَدٌ.",
@@ -39592,10 +39592,10 @@
     "questions": [
      {
       "ar": "مَنْ رَاعٍ فِي البَيْتِ، وَمَاذَا يَفْعَلُ؟",
-      "en": "Who is a guardian in the house, and what does he do?",
+      "en": "Who is the shepherd over the house, and what does he do?",
       "answer": {
        "ar": "الأَبُ رَاعٍ، يَسْأَلُ عَنْ دَرْسِ أَوْلَادِهِ.",
-       "en": "The father is a guardian; he asks about his children’s lessons."
+       "en": "The father is the shepherd over it; he asks about his children’s lessons."
       }
      },
      {
@@ -39858,7 +39858,7 @@
      },
      {
       "ar": "رَاعٍ",
-      "en": "a shepherd, a guardian",
+      "en": "a shepherd, one in charge",
       "pron": "rāʿin"
      },
      {
@@ -39979,7 +39979,7 @@
      },
      {
       "ar": "وَالأَبُ رَاعٍ فِي بَيْتِهِ: يَسْأَلُ عَنْ دَرْسِ أَوْلَادِهِ، وَيَطْمَئِنُّ عَلَيْهِمْ.",
-      "en": "The father is a guardian in his house: he asks about his children’s lessons and looks after them."
+      "en": "The father is a shepherd over his house: he asks about his children’s lessons and looks after them."
      },
      {
       "ar": "فَمَنْ حَفِظَ أَمَانَتَهُ أَحَبَّهُ النَّاسُ، وَمَنْ ضَيَّعَهَا لَمْ يَثِقْ بِهِ أَحَدٌ.",
@@ -39990,12 +39990,12 @@
      {
       "prompt": {
        "ar": "مَنْ رَاعٍ فِي البَيْتِ، وَمَاذَا يَفْعَلُ؟",
-       "en": "Who is a guardian in the house, and what does he do?"
+       "en": "Who is the shepherd over the house, and what does he do?"
       },
       "options": [],
       "answer": {
        "ar": "الأَبُ رَاعٍ، يَسْأَلُ عَنْ دَرْسِ أَوْلَادِهِ.",
-       "en": "The father is a guardian; he asks about his children’s lessons."
+       "en": "The father is the shepherd over it; he asks about his children’s lessons."
       }
      },
      {
@@ -40321,7 +40321,7 @@
     },
     {
      "ar": "وَالأَبُ رَاعٍ فِي بَيْتِهِ: يَسْأَلُ عَنْ دَرْسِ أَوْلَادِهِ، وَيَطْمَئِنُّ عَلَيْهِمْ.",
-     "en": "The father is a guardian in his house: he asks about his children’s lessons and looks after them."
+     "en": "The father is a shepherd over his house: he asks about his children’s lessons and looks after them."
     },
     {
      "ar": "فَمَنْ حَفِظَ أَمَانَتَهُ أَحَبَّهُ النَّاسُ، وَمَنْ ضَيَّعَهَا لَمْ يَثِقْ بِهِ أَحَدٌ.",
