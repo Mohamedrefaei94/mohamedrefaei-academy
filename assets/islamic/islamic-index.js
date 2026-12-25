@@ -5434,15 +5434,28 @@ window.AG_ISLAMIC_INDEX = {
   "ulum-quran": {
    "title": "Quranic sciences and tajweed",
    "titleAr": "علوم القرآن والتجويد",
-   "available": false,
-   "items": 0,
-   "games": 0,
+   "available": true,
+   "items": 42,
+   "games": 5,
    "counts": {
-    "beginner": 0,
+    "beginner": 42,
     "intermediate": 0,
     "advanced": 0
    },
-   "sections": []
+   "sections": [
+    {
+     "id": "mixed-1",
+     "title": "Quranic sciences and tajweed: Revelation and preservation, Understanding the verses, Recitation and its manners",
+     "items": 42,
+     "levels": {
+      "beginner": {
+       "questions": 42,
+       "games": 5,
+       "files": 1
+      }
+     }
+    }
+   ]
   },
   "qiraat": {
    "title": "Qira'at",
