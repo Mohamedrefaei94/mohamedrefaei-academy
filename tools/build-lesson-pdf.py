@@ -268,7 +268,8 @@ def build_html(lesson, level, total_words, lesson_words, lesson_no, photo=None):
                 body_html = bi(pick(rel_body, "ar"), pick(rel_body, "en"))
             else:
                 body_html = '<div class="bi"><div class="ar-line">%s</div></div>' % esc(str(rel_body))
-            core.append(section("12", "الدرس الديني", "The religious lesson", body_html + source_line(rel), "rel-lesson"))
+            _rt = rel.get("title") or {}
+            core.append(section("12", _rt.get("ar") or "الدرس الديني", _rt.get("en") or "The religious lesson", body_html + source_line(rel), "rel-lesson"))
         rel_q = rel.get("questions") or []
         if rel_q:
             core.append(section("13", "أسئلة الدرس الديني", "Religious lesson questions",

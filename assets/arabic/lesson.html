@@ -369,7 +369,8 @@ function render(lesson,levelData){
       body.appendChild(wordsGrid(rel.vocab,true));
     }
     if(rel.lesson&&rel.lesson.length){
-      head("The religious lesson","الدرس الديني");
+      var relTitle=rel.title||{};
+      head(relTitle.en||"The religious lesson",relTitle.ar||"الدرس الديني");
       var rb=el("div","read-block");
       rel.lesson.forEach(function(l){
         rb.appendChild(biLine(l,"ar","en"));

@@ -49,6 +49,13 @@ def normalise(lesson):
     if not isinstance(ex, dict):
         return lesson
     has_religious = bool(lesson.get("religious"))
+    # a build may name the religious block per lesson in extra.title; the generic
+    # heading is not a title, so only a different one is carried across
+    t = ex.get("title") if isinstance(ex.get("title"), dict) else None
+    if has_religious and t and t.get("en") not in (None, "The religious lesson"):
+        rel = lesson.get("religious")
+        if isinstance(rel, dict) and not rel.get("title"):
+            rel["title"] = t
     for src, dst in EXTRA_MAP.items():
         if has_religious and src in ("text", "memorize"):
             continue
