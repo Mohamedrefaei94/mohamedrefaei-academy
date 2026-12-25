@@ -11,6 +11,7 @@ says «قريبًا» and cannot be tapped.
   python3 tools/sira-plan-page.py            # report only
   python3 tools/sira-plan-page.py --write    # rewrite the section page
 """
+import hashlib
 import html
 import io
 import json
@@ -109,8 +110,11 @@ def image_for(n, published, old_to_new, done_new, unit=None):
     lesson's own cover, and then to the unit picture.
     """
     own = "images/card-%02d.jpg" % n
-    if os.path.exists(os.path.join(SIRA, own)):
-        return own
+    full = os.path.join(SIRA, own)
+    if os.path.exists(full):
+        # a content hash in the URL, so a replaced picture is never served from cache
+        h = hashlib.md5(io.open(full, "rb").read()).hexdigest()[:8]
+        return "%s?v=%s" % (own, h)
     def there(k):
         return os.path.exists(os.path.join(SIRA, "images", "lesson-%02d.jpg" % k))
     if not published:
