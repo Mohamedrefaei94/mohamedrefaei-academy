@@ -56,5 +56,170 @@
   "7-9": "Ages 7-9",
   "10-12": "Ages 10-12"
  },
- "lessons": {}
+ "lessons": {
+  "الله واحد": {
+   "t": "Allah is One",
+   "d": "Allah made everything, and He is one with no partner."
+  },
+  "الله خلقني": {
+   "t": "Allah made me",
+   "d": "Allah made me, and made the heavens, the earth and all people."
+  },
+  "الله يراني": {
+   "t": "Allah sees me",
+   "d": "Allah sees me everywhere, so I am shy to disobey Him in secret."
+  },
+  "الله يسمعني": {
+   "t": "Allah hears me",
+   "d": "Allah hears my prayer and never turns away a servant who calls Him."
+  },
+  "الله يرزقني": {
+   "t": "Allah provides for me",
+   "d": "Food, drink and air come from Allah, so I thank Him with my heart and my tongue."
+  },
+  "الله يحب الصالحين": {
+   "t": "Allah loves the righteous",
+   "d": "Allah loves those who obey Him, and loves children who are truthful and pray."
+  },
+  "كلمة الشهادة": {
+   "t": "The word of testimony",
+   "d": "I say: there is no god but Allah, Muhammad is the Messenger of Allah, and I understand what it means."
+  },
+  "الرحمن الرحيم": {
+   "t": "The Most Merciful",
+   "d": "Among Allah's names are the Most Merciful, the Most Compassionate: He shows mercy to all His servants."
+  },
+  "أركان الإيمان": {
+   "t": "The pillars of faith",
+   "d": "Faith has six pillars, and the first is belief in Allah."
+  },
+  "معنى لا إله إلا الله": {
+   "t": "The meaning of there is no god but Allah",
+   "d": "Nothing deserves worship except Allah, and this is the root of the religion."
+  },
+  "توحيد الربوبية": {
+   "t": "Oneness in Lordship",
+   "d": "Allah alone creates, provides and orders all things, with no partner."
+  },
+  "توحيد الألوهية": {
+   "t": "Oneness in worship",
+   "d": "I give no act of worship, no prayer, no sacrifice, to anyone but Allah."
+  },
+  "أسماء الله وصفاته": {
+   "t": "Allah's names and attributes",
+   "d": "Allah has the most beautiful names and perfect attributes; through them we know Him and love Him."
+  },
+  "الإيمان بالملائكة": {
+   "t": "Belief in the angels",
+   "d": "The angels are made of light; they worship Allah and never disobey Him."
+  },
+  "الإيمان بالكتب": {
+   "t": "Belief in the books",
+   "d": "Allah sent books down to His messengers, and the last of them is the Quran."
+  },
+  "الإيمان بالرسل": {
+   "t": "Belief in the messengers",
+   "d": "Allah sent messengers calling people to worship Allah alone."
+  },
+  "الإيمان باليوم الآخر": {
+   "t": "Belief in the Last Day",
+   "d": "After death comes rising and reckoning, then Paradise or the Fire."
+  },
+  "الإيمان بالقدر": {
+   "t": "Belief in the decree",
+   "d": "Everything that happens is by Allah's decree, and in it is good for the believer."
+  },
+  "الشرك": {
+   "t": "Shirk",
+   "d": "Shirk is the greatest sin: giving worship to other than Allah."
+  },
+  "الجنة": {
+   "t": "Paradise",
+   "d": "Paradise is lasting bliss Allah prepared for the believers, holding what no eye has seen."
+  },
+  "النار": {
+   "t": "The Fire",
+   "d": "The Fire is the home of punishment for those who reject faith, and Allah is just and wrongs no one."
+  },
+  "الدعاء عبادة": {
+   "t": "Supplication is worship",
+   "d": "Supplication is worship; I call on Allah alone in every need."
+  },
+  "أدلة وجود الله": {
+   "t": "Proofs that Allah exists",
+   "d": "The signs in the universe and in the human being point to the Creator."
+  },
+  "أسماء الله الحسنى ومعانيها": {
+   "t": "The beautiful names and their meanings",
+   "d": "Allah's names are revealed, not invented; each name has a meaning that bears fruit in the heart."
+  },
+  "صفات الله تعالى": {
+   "t": "Allah's attributes",
+   "d": "Allah's attributes befit His majesty, without likening Him to anything and without denying them."
+  },
+  "توحيد الربوبية تفصيلًا": {
+   "t": "Oneness in Lordship in detail",
+   "d": "The proofs of Lordship in creation, provision and ordering."
+  },
+  "توحيد الألوهية والعبادات": {
+   "t": "Oneness in worship and its acts",
+   "d": "Worship is every word and deed Allah loves and is pleased with."
+  },
+  "الشرك الأكبر": {
+   "t": "Major shirk",
+   "d": "Its definition, its kinds, and its effect on a deed."
+  },
+  "الشرك الأصغر والرياء": {
+   "t": "Minor shirk and showing off",
+   "d": "The lesser forms of shirk, and what they do to sincerity."
+  },
+  "النفاق الأكبر والأصغر": {
+   "t": "Major and minor hypocrisy",
+   "d": "The signs of hypocrisy and how to cure it in the heart."
+  },
+  "نواقض الإسلام": {
+   "t": "What nullifies Islam",
+   "d": "What takes a person out of the religion, its danger, and the warning against it."
+  },
+  "الإيمان بالملائكة وأعمالهم": {
+   "t": "The angels and their work",
+   "d": "The names of the angels and the work revelation gives them."
+  },
+  "الإيمان بالكتب تفصيلًا": {
+   "t": "The revealed books in detail",
+   "d": "The heavenly books, what remains of them, and what was changed."
+  },
+  "الإيمان بالرسل وخصائصهم": {
+   "t": "The messengers and what marks them",
+   "d": "The messengers of resolve, the marks of prophethood, and its seal with Muhammad, peace be upon him."
+  },
+  "اليوم الآخر: البرزخ": {
+   "t": "The Last Day: the barrier",
+   "d": "The state of people after death until the rising."
+  },
+  "اليوم الآخر: البعث والحشر": {
+   "t": "The Last Day: rising and gathering",
+   "d": "The rising, the gathering, and the terrors of that scene."
+  },
+  "الحساب والميزان والصراط": {
+   "t": "The reckoning, the scales and the bridge",
+   "d": "Deeds laid open, the scales, and the passing over the bridge."
+  },
+  "الشفاعة والحوض": {
+   "t": "Intercession and the pool",
+   "d": "The great intercession, the intercession of the Prophet, peace be upon him, and the pool."
+  },
+  "الجنة والنار تفصيلًا": {
+   "t": "Paradise and the Fire in detail",
+   "d": "Their names, their descriptions and their people."
+  },
+  "القدر: مراتبه": {
+   "t": "The decree and its levels",
+   "d": "Knowledge, writing, will, and creation."
+  },
+  "ثمرات العقيدة": {
+   "t": "What creed gives",
+   "d": "The effect of true belief on safety, contentment and good character."
+  }
+ }
 }

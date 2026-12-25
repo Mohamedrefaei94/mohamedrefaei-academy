@@ -12,6 +12,7 @@ import io, json, os, re, sys, html
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ISL = os.path.join(ROOT, "islamic")
+EN = json.load(io.open(os.path.join(ISL, "en-titles.json"), encoding="utf-8")) if os.path.exists(os.path.join(ISL, "en-titles.json")) else {"lessons": {}}
 SIRA = os.path.join(ISL, "sira")
 
 ICONS = {
@@ -132,7 +133,12 @@ def build(write):
                     f'<p class="note">This section is being written. {len(planned)} lessons are planned.</p>',
                     '<ol class="rows">']
             for i, t in enumerate(planned, 1):
-                body.append(f'<li><span class="n">{i}</span><span><span class="plain">{html.escape(t)}</span> <span class="soon">Soon</span></span></li>')
+                en = EN.get("lessons", {}).get(t, {})
+                title = html.escape(en.get("t") or t)
+                line = f'<span class="plain">{title}</span> <span class="soon">Soon</span>'
+                if en.get("t"):
+                    line += f'<span class="ar" lang="ar" dir="rtl">{html.escape(t)}</span>'
+                body.append(f'<li><span class="n">{i}</span><span>{line}</span></li>')
             body.append("</ol>")
         if slug == "sira":
             continue  # the illustrated cards page is the sira section
