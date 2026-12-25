@@ -5368,15 +5368,28 @@ window.AG_ISLAMIC_INDEX = {
   "aqeedah": {
    "title": "Aqeedah",
    "titleAr": "العقيدة",
-   "available": false,
-   "items": 0,
-   "games": 0,
+   "available": true,
+   "items": 42,
+   "games": 5,
    "counts": {
-    "beginner": 0,
+    "beginner": 42,
     "intermediate": 0,
     "advanced": 0
    },
-   "sections": []
+   "sections": [
+    {
+     "id": "mixed-1",
+     "title": "Aqeedah: Tawhid, Faith, Remembrance and supplication",
+     "items": 42,
+     "levels": {
+      "beginner": {
+       "questions": 42,
+       "games": 5,
+       "files": 1
+      }
+     }
+    }
+   ]
   },
   "firaq": {
    "title": "Sects and religions",
