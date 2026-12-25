@@ -32,8 +32,15 @@ CSS = """<style id="sira-plan-css">
 .card h3{overflow-wrap:anywhere;word-break:break-word}
 .unit-head small{display:block;line-height:1.7;margin:2px 0 0;overflow-wrap:anywhere}
 .line-ar,.unit-head small{padding:0}
-.wrap>nav{flex-wrap:wrap;overflow:visible}
-@media(max-width:699px){.wrap>nav a{font-size:14px;padding:5px 11px}}
+.unit-menu{background:#f4efec;border:1px solid #e3ddcd;border-radius:14px;padding:0;margin:14px 0 4px}
+.unit-menu summary{cursor:pointer;list-style:none;padding:12px 16px;font:700 17px/1.3 Arial,sans-serif;color:#092b24;display:flex;align-items:center;gap:8px}
+.unit-menu summary::-webkit-details-marker{display:none}
+.unit-menu summary:after{content:"▾";margin-inline-start:auto;font-size:15px;color:#8a7b52}
+.unit-menu[open] summary:after{content:"▴"}
+.unit-menu summary .ar{font-family:"Scheherazade New",serif;font-size:19px;color:#4a5a54}
+.unit-links{display:flex;flex-wrap:wrap;gap:8px;padding:0 14px 14px}
+.unit-links a{display:inline-block;text-decoration:none;color:#092b24;background:#fff;border:1px solid #e3ddcd;border-radius:999px;padding:7px 13px;font:600 14px/1.3 Arial,sans-serif}
+.unit-links a:hover{background:#092b24;color:#fff}
 .card-closed h3{color:#3c4a45}
 .line-ar{font-family:"Scheherazade New",serif;font-size:21px;line-height:1.85;margin:6px 0 10px;color:#2b3a35;direction:rtl;text-align:right}
 .badge-live,.badge-soon{display:inline-block;border-radius:999px;padding:3px 12px;font:700 13px/1.7 Arial,sans-serif}
@@ -133,11 +140,15 @@ def main(write):
     head_html = page[:start]
     # keep the wrapper div closed and the menu script loaded
     tail = ('\n</div>\n<script src="/assets/header-nav.js" defer></script>\n</body>\n</html>\n')
+    units_list = plan.get("units") or []
     chips = "".join(
         '<a href="#%s">%s. %s</a>' % (first_id.get(u.get("unit"), "u%s" % u.get("unit")),
                                       u.get("unit"), html.escape(u.get("title_en") or ""))
-        for u in plan.get("units") or [])
-    head_html = re.sub(r'<nav><a href="#u1">.*?</nav>', "<nav>%s</nav>" % chips, head_html, flags=re.S)
+        for u in units_list)
+    menu = ('<details class="unit-menu"><summary>Units · الوحدات (%d) — tap to open</summary>'
+            '<div class="unit-links">%s</div></details>' % (len(units_list), chips))
+    head_html = re.sub(r'<nav><a href="#u1">.*?</nav>|<details class="unit-menu">.*?</details>',
+                       menu, head_html, count=1, flags=re.S)
     page = head_html + sub + "\n" + "\n".join(body) + "\n" + tail
 
     if write:
