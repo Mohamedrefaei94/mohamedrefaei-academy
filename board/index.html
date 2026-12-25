@@ -2118,6 +2118,7 @@ function finalizeRec(st){
     '<video id="recPrev" controls playsinline src="'+url+'" style="width:100%;max-height:38vh;border-radius:12px;background:#000"></video>'+
     '<div style="font-size:15px;color:#3a3a2e;line-height:1.9;margin-top:8px">'+L("Length","المدة")+': '+String(Math.floor(dur/60)).padStart(2,"0")+':'+String(dur%60).padStart(2,"0")+' · '+L("Size","الحجم")+': '+mb+' '+L("MB","ميجا")+'</div>'+
     '<div class="row" style="margin-top:14px"><button id="recDl" style="flex:1;min-height:56px;font-size:18px;font-weight:700">'+L("Download video","حفظ الفيديو")+'</button><button class="ghost" id="recClose" style="min-height:56px">'+L("Done","تم")+'</button></div>'+
+    '<p style="font-size:13px;color:#0a6b57;font-weight:700;margin:10px 0 0">'+L("The video is saved on your device only - it is never stored on the server.","الفيديو بيتحفظ على جهازك بس، ومش بيتخزن على السيرفر.")+'</p>'+
     '<p style="font-size:13px;color:#6b6b5a;margin:10px 0 0">'+L("If the file does not appear, open it once and choose Save to Files / Save video.","لو الملف مش ظاهر: افتحه مرة واحدة واختار حفظ في الملفات / حفظ الفيديو.")+'</p>');
   var name="saboora-"+new Date().toISOString().slice(0,16).replace(/[:T]/g,"-")+(isMp4?".mp4":".webm");
   $("recClose").onclick=closeSheet;
