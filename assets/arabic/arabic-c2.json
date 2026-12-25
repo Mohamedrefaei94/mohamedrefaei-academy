@@ -1,7 +1,7 @@
 {
  "schema": "arabic-course/2",
  "version": "2.0",
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "level": "C2",
  "levelTitle": {
   "ar": "المُسْتَوَى السَّادِس: الإِتْقَان",
@@ -922,7 +922,12 @@
     "surahAr": "سُورَةُ النِّسَاءِ",
     "ayah": 36,
     "ar": "۞ وَٱعْبُدُوا۟ ٱللَّهَ وَلَا تُشْرِكُوا۟ بِهِۦ شَيْـًۭٔا ۖ وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًۭا وَبِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَٱلْجَارِ ذِى ٱلْقُرْبَىٰ وَٱلْجَارِ ٱلْجُنُبِ وَٱلصَّاحِبِ بِٱلْجَنۢبِ وَٱبْنِ ٱلسَّبِيلِ وَمَا مَلَكَتْ أَيْمَٰنُكُمْ ۗ إِنَّ ٱللَّهَ لَا يُحِبُّ مَن كَانَ مُخْتَالًۭا فَخُورًا",
-    "en": "Worship Allah and associate nothing with Him, and to parents do good, and to relatives, orphans, the needy, the near neighbour, the neighbour farther away, the companion at your side, the traveller, and those whom your right hands possess."
+    "en": "Worship Allah and associate nothing with Him, and to parents do good, and to relatives, orphans, the needy, the near neighbour, the neighbour farther away, the companion at your side, the traveller, and those whom your right hands possess.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/4/36"
+    }
    },
    "review": {
     "words": [
@@ -1259,9 +1264,237 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "نَقْد",
+      "en": "criticism",
+      "pron": "naqd"
+     },
+     {
+      "ar": "تَقْيِيم",
+      "en": "evaluation",
+      "pron": "taqyīm"
+     },
+     {
+      "ar": "مِعْيَار",
+      "en": "criterion",
+      "pron": "miʿyār"
+     },
+     {
+      "ar": "تَحْيِيز",
+      "en": "bias",
+      "pron": "taḥyīz"
+     },
+     {
+      "ar": "عِرْض",
+      "en": "honour, reputation",
+      "pron": "ʿirḍ"
+     },
+     {
+      "ar": "تَبَيُّن",
+      "en": "investigating",
+      "pron": "tabayyun"
+     },
+     {
+      "ar": "حُكْم",
+      "en": "judgement",
+      "pron": "ḥukm"
+     },
+     {
+      "ar": "إِنْصَاف",
+      "en": "fairness",
+      "pron": "inṣāf"
+     },
+     {
+      "ar": "ثَنَاء",
+      "en": "praise",
+      "pron": "thanāʾ"
+     },
+     {
+      "ar": "تَجْرِيح",
+      "en": "disparagement",
+      "pron": "tajrīḥ"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "النَّقْدُ حُكْمٌ، وَالحُكْمُ بِلَا تَبَيُّنٍ ظُلْمٌ، وَلَوْ كَانَ صَاحِبُهُ مُحِقًّا.",
+      "en": "Criticism is a judgement, and judgement without investigation is injustice, even if its author is right."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَنْ تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَى مَا فَعَلْتُمْ نَادِمِينَ».",
+      "en": "Allah said: \"If there comes to you a disobedient one with information, investigate, lest you harm a people out of ignorance and become, over what you have done, regretful.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/49/6"
+      }
+     },
+     {
+      "ar": "فَالتَّبَيُّنُ قَبْلَ الحُكْمِ، وَالنَّدَمُ بَعْدَ العَجَلَةِ لَا يُرَدُّ.",
+      "en": "Investigation comes before judgement, and regret after haste cannot be undone."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «بِحَسْبِ امْرِئٍ مِنَ الشَّرِّ أَنْ يَحْقِرَ أَخَاهُ الْمُسْلِمَ، كُلُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ حَرَامٌ دَمُهُ وَمَالُهُ وَعِرْضُهُ».",
+      "en": "The Prophet ﷺ said: \"It is enough evil for a man to look down on his Muslim brother: every Muslim's blood, wealth and honour are sacred to every Muslim.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/muslim:2564"
+      }
+     },
+     {
+      "ar": "فَالعِرْضُ حَرَامٌ كَالدَّمِ، وَنَقْدُ النَّاسِ فِي أَعْرَاضِهِمْ لَيْسَ شَجَاعَةً.",
+      "en": "Honour is sacred like blood, and criticising people in their honour is not courage."
+     },
+     {
+      "ar": "وَالمِعْيَارُ هُوَ الَّذِي يُمَيِّزُ النَّقْدَ مِنَ الهَجَاءِ، فَبِهِ يُعْرَفُ الصَّوَابُ.",
+      "en": "The criterion is what separates criticism from insult, for by it the right is known."
+     },
+     {
+      "ar": "وَيُنْقَدُ العَمَلُ لَا الشَّخْصُ، فَالمَقْصُودُ إِصْلَاحُ مَا يُصْلَحُ.",
+      "en": "The work is criticised, not the person, for the aim is to repair what can be repaired."
+     },
+     {
+      "ar": "وَمَنْ نَقَدَ بِحُبٍّ أَوْ بِبُغْضٍ فَقَدْ خَرَجَ عَنِ العَدْلِ.",
+      "en": "Whoever criticises out of love or out of hatred has left justice behind."
+     },
+     {
+      "ar": "وَيُقَالُ الصَّوَابُ وَلَوْ كَانَ مِنْ صَغِيرٍ، وَيُتْرَكُ الخَطَأُ وَلَوْ كَانَ مِنْ كَبِيرٍ.",
+      "en": "The right is accepted even from a small one, and the wrong is left even from a great one."
+     },
+     {
+      "ar": "وَالثَّنَاءُ يُوزَنُ كَالنَّقْدِ، فَالمُبَالَغَةُ فِيهِ لَا تَخْدُمُ الحَقِيقَةَ.",
+      "en": "Praise is weighed like criticism, for exaggeration in it does not serve the truth."
+     },
+     {
+      "ar": "فَانْقُدْ بِعِلْمٍ وَإِنْصَافٍ، وَاقْبَلِ النَّقْدَ بِرَحْبٍ، فَإِنَّ الحَقَّ ضَالَّةُ المُؤْمِنِ.",
+      "en": "So criticise with knowledge and fairness, and accept criticism openly, for truth is the believer's aim."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا النَّقْدُ فِي الدَّرْسِ؟",
+       "en": "What is criticism in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "حُكْمٌ، وَالحُكْمُ بِلَا تَبَيُّنٍ ظُلْمٌ.",
+       "en": "A judgement, and judgement without investigation is injustice."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا أَمَرَ اللهُ عِنْدَ جَاءَ نَبَإٍ فِي الآيَةِ؟",
+       "en": "What did Allah command when a report comes in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَمَرَ بِالتَّبَيُّنِ.",
+       "en": "He commanded investigation."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يَحْدُثُ لِمَنْ يَحْكُمُ بِجَهَالَةٍ؟",
+       "en": "What happens to one who judges in ignorance?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُصِيبُ قَوْمًا بِجَهَالَةٍ وَيُصْبِحُ نَادِمًا.",
+       "en": "He harms a people out of ignorance and becomes regretful."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الثَّلَاثَةُ الحَرَامُ فِي الحَدِيثِ؟",
+       "en": "What three things are sacred in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الدَّمُ وَالمَالُ وَالعِرْضُ.",
+       "en": "Blood, wealth and honour."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ شُبِّهَ العِرْضُ؟",
+       "en": "To what was honour compared?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِالدَّمِ فِي الحُرْمَةِ.",
+       "en": "To blood in sanctity."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا وَظِيفَةُ المِعْيَارِ؟",
+       "en": "What is the role of the criterion?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُمَيِّزُ النَّقْدَ مِنَ الهَجَاءِ.",
+       "en": "It separates criticism from insult."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الَّذِي يُنْقَدُ؟",
+       "en": "What is criticised?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "العَمَلُ لَا الشَّخْصُ.",
+       "en": "The work, not the person."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَتَى يَخْرُجُ النَّاقِدُ عَنِ العَدْلِ؟",
+       "en": "When does the critic leave justice?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "إِذَا نَقَدَ بِحُبٍّ أَوْ بِبُغْضٍ.",
+       "en": "When he criticises out of love or hatred."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مِمَّنْ يُقْبَلُ الصَّوَابُ؟",
+       "en": "From whom is the right accepted?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مِنْ صَغِيرٍ، وَيُتْرَكُ الخَطَأُ وَلَوْ مِنْ كَبِيرٍ.",
+       "en": "From a small one, and wrong is left even from a great one."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُوزَنُ الثَّنَاءُ؟",
+       "en": "How is praise weighed?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "كَالنَّقْدِ، فَالمُبَالَغَةُ لَا تَخْدُمُ الحَقِيقَةَ.",
+       "en": "Like criticism, for exaggeration does not serve the truth."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خُلَاصَةُ الدَّرْسِ فِي النَّقْدِ؟",
+       "en": "What is the lesson's summary on criticism?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَنْقُدُ بِعِلْمٍ وَإِنْصَافٍ، وَنَقْبَلُ النَّقْدَ بِرَحْبٍ.",
+       "en": "We criticise with knowledge and fairness, and accept criticism openly."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 26,
@@ -2189,7 +2422,12 @@
     "surahAr": "سُورَةُ آلِ عِمۡرَانَ",
     "ayah": 159,
     "ar": "فَبِمَا رَحْمَةٍۢ مِّنَ ٱللَّهِ لِنتَ لَهُمْ ۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ ۖ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
-    "en": "And if you had been rude and harsh in heart, they would have disbanded from about you. So pardon them and ask forgiveness for them and consult them in the matter."
+    "en": "And if you had been rude and harsh in heart, they would have disbanded from about you. So pardon them and ask forgiveness for them and consult them in the matter.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/3/159"
+    }
    },
    "review": {
     "words": [
@@ -2526,9 +2764,237 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "تَحْرِير",
+      "en": "editing",
+      "pron": "taḥrīr"
+     },
+     {
+      "ar": "صِيَاغَة",
+      "en": "drafting, wording",
+      "pron": "ṣiyāgha"
+     },
+     {
+      "ar": "مَسْوَدَّة",
+      "en": "draft",
+      "pron": "muswadda"
+     },
+     {
+      "ar": "تَرَابُط",
+      "en": "cohesion",
+      "pron": "tarābuṭ"
+     },
+     {
+      "ar": "حَشْو",
+      "en": "padding",
+      "pron": "ḥashw"
+     },
+     {
+      "ar": "سَدِيد",
+      "en": "sound, apt",
+      "pron": "sadīd"
+     },
+     {
+      "ar": "إِيجَاز",
+      "en": "brevity",
+      "pron": "ījāz"
+     },
+     {
+      "ar": "إِطْنَاب",
+      "en": "expansion",
+      "pron": "iṭnāb"
+     },
+     {
+      "ar": "مُرَاجَعَة",
+      "en": "revision",
+      "pron": "murājaʿa"
+     },
+     {
+      "ar": "أَمَانَة",
+      "en": "trust",
+      "pron": "amāna"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "التَّحْرِيرُ أَمَانَةٌ: تُنْقَلُ كَلِمَةُ الكَاتِبِ كَمَا هِيَ، وَيُصْلَحُ مَا فَسَدَ مِنْ نَصِّهِ.",
+      "en": "Editing is a trust: the writer's word is carried as it is, and what is spoiled in his text is repaired."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللهَ وَقُولُوا قَوْلًا سَدِيدًا».",
+      "en": "Allah said: \"O you who have believed, fear Allah and speak words of appropriate justice.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/33/70"
+      }
+     },
+     {
+      "ar": "فَالقَوْلُ السَّدِيدُ يُصِيبُ المَعْنَى بِلَا زِيَادَةٍ وَلَا نُقْصَانٍ.",
+      "en": "Sound speech hits the meaning with neither addition nor omission."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «مَنْ كَانَ يُؤْمِنُ بِاللهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ».",
+      "en": "The Prophet ﷺ said: \"Whoever believes in Allah and the Last Day, let him say what is good or keep silent.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:6018"
+      }
+     },
+     {
+      "ar": "فَالصَّمْتُ خَيْرٌ مِنْ كَلَامٍ يُفْسِدُ المَعْنَى، وَالحَشْوُ يُطِيلُ بِلَا فَائِدَةٍ.",
+      "en": "Silence is better than speech that spoils the meaning, and padding lengthens with no benefit."
+     },
+     {
+      "ar": "وَأَوَّلُ التَّحْرِيرِ حَذْفُ الزَّائِدِ، فَالكَلِمَةُ الزَّائِدَةُ تُرْخِي النَّصَّ.",
+      "en": "The first act of editing is cutting the extra, for a surplus word loosens the text."
+     },
+     {
+      "ar": "وَالثَّانِي تَرَابُطُ الجُمَلِ، فَإِنَّ انْقِطَاعَ الرَّبْطِ يُتْعِبُ القَارِئَ.",
+      "en": "The second is cohesion of sentences, for a broken link tires the reader."
+     },
+     {
+      "ar": "وَالثَّالِثُ مُرَاجَعَةُ المَعْنَى بَعْدَ اللَّفْظِ، فَالجُمَلُ تَخْدِمُ الفِكْرَةَ لَا نَفْسَهَا.",
+      "en": "The third is reviewing the meaning after the wording, for sentences serve the idea, not themselves."
+     },
+     {
+      "ar": "وَلَا يُغَيَّرُ كَلَامُ الكَاتِبِ إِلَّا بِإِذْنِهِ، فَالمُحَرِّرُ لَا يُؤَلِّفُ بَدَلًا عَنْهُ.",
+      "en": "The writer's words are not changed without his permission, for an editor does not write in his place."
+     },
+     {
+      "ar": "وَالأَمَانَةُ تَظْهَرُ فِي النَّقْلِ: لَا تَزِدْ وَلَا تَنْقُصْ وَلَا تُقَدِّمْ رَأْيَكَ فِي الخَبَرِ.",
+      "en": "Trust shows in transmission: add nothing, omit nothing, and do not put your opinion inside the report."
+     },
+     {
+      "ar": "فَحَرِّرْ نَصَّكَ بِحَذْفِ الزَّائِدِ وَرَبْطِ الجُمَلِ، وَقُلْ خَيْرًا أَوِ اصْمُتْ.",
+      "en": "So edit your text by cutting the extra and joining the sentences, and say what is good or be silent."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا التَّحْرِيرُ فِي الدَّرْسِ؟",
+       "en": "What is editing in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَمَانَةٌ تُنْقَلُ بِهَا كَلِمَةُ الكَاتِبِ كَمَا هِيَ.",
+       "en": "A trust by which the writer's word is carried as it is."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ أَمَرَ اللهُ فِي الآيَةِ؟",
+       "en": "What did Allah command in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِالتَّقْوَى وَالقَوْلِ السَّدِيدِ.",
+       "en": "Piety and sound speech."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا مَعْنَى القَوْلِ السَّدِيدِ؟",
+       "en": "What does sound speech mean?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُصِيبُ المَعْنَى بِلَا زِيَادَةٍ وَلَا نُقْصَانٍ.",
+       "en": "It hits the meaning with neither addition nor omission."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا بَدِيلُ الكَلَامِ الَّذِي يُفْسِدُ المَعْنَى فِي الحَدِيثِ؟",
+       "en": "What is the alternative to speech that spoils the meaning in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الصَّمْتُ، فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ.",
+       "en": "Silence: let him say what is good or keep silent."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَثَرُ الحَشْوِ؟",
+       "en": "What is the effect of padding?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُطِيلُ بِلَا فَائِدَةٍ.",
+       "en": "It lengthens with no benefit."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَوَّلُ عَمَلٍ فِي التَّحْرِيرِ؟",
+       "en": "What is the first act of editing?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "حَذْفُ الزَّائِدِ.",
+       "en": "Cutting what is extra."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا يُحْذَفُ الزَّائِدُ؟",
+       "en": "Why is the extra cut?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِأَنَّ الكَلِمَةَ الزَّائِدَةَ تُرْخِي النَّصَّ.",
+       "en": "Because a surplus word loosens the text."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا عَمَلُ المُحَرِّرِ بَعْدَ حَذْفِ الزَّائِدِ؟",
+       "en": "What does the editor do after cutting the extra?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَرْبِطُ الجُمَلَ، فَانْقِطَاعُ الرَّبْطِ يُتْعِبُ القَارِئَ.",
+       "en": "He joins the sentences, for a broken link tires the reader."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الَّذِي يُرَاجَعُ بَعْدَ اللَّفْظِ؟",
+       "en": "What is reviewed after the wording?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "المَعْنَى، فَالجُمَلُ تَخْدِمُ الفِكْرَةَ.",
+       "en": "The meaning, for sentences serve the idea."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ يُغَيَّرُ كَلَامُ الكَاتِبِ؟",
+       "en": "Is the writer's text changed?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا إِلَّا بِإِذْنِهِ، فَالمُحَرِّرُ لَا يُؤَلِّفُ بَدَلًا عَنْهُ.",
+       "en": "No, except with his permission; the editor does not write in his place."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تَظْهَرُ الأَمَانَةُ فِي النَّقْلِ؟",
+       "en": "How does trust show in transmission?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا نَزِيدُ وَلَا نَنْقُصُ وَلَا نُقَدِّمُ رَأْيَنَا فِي الخَبَرِ.",
+       "en": "We add nothing, omit nothing, and do not put our opinion in the report."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 26,
@@ -3455,7 +3921,12 @@
     "surahAr": "سُورَةُ الإِسۡرَاءِ",
     "ayah": 70,
     "ar": "۞ وَلَقَدْ كَرَّمْنَا بَنِىٓ ءَادَمَ وَحَمَلْنَٰهُمْ فِى ٱلْبَرِّ وَٱلْبَحْرِ وَرَزَقْنَٰهُم مِّنَ ٱلطَّيِّبَٰتِ وَفَضَّلْنَٰهُمْ عَلَىٰ كَثِيرٍۢ مِّمَّنْ خَلَقْنَا تَفْضِيلًۭا",
-    "en": "And We have certainly honoured the children of Adam and carried them on the land and sea and provided for them of the good things."
+    "en": "And We have certainly honoured the children of Adam and carried them on the land and sea and provided for them of the good things.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/17/70"
+    }
    },
    "review": {
     "words": [
@@ -3792,9 +4263,237 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "تَرَادُف",
+      "en": "synonymy",
+      "pron": "tarāduf"
+     },
+     {
+      "ar": "فَرْق",
+      "en": "difference",
+      "pron": "farq"
+     },
+     {
+      "ar": "دِقَّة",
+      "en": "precision",
+      "pron": "diqqa"
+     },
+     {
+      "ar": "عِلْم",
+      "en": "knowing a fact",
+      "pron": "ʿilm"
+     },
+     {
+      "ar": "مَعْرِفَة",
+      "en": "recognising",
+      "pron": "maʿrifa"
+     },
+     {
+      "ar": "سَمَاع",
+      "en": "hearing",
+      "pron": "samāʿ"
+     },
+     {
+      "ar": "إِنْصَات",
+      "en": "listening attentively",
+      "pron": "inṣāt"
+     },
+     {
+      "ar": "نَظَر",
+      "en": "looking",
+      "pron": "naẓar"
+     },
+     {
+      "ar": "رُؤْيَة",
+      "en": "seeing",
+      "pron": "ruʾya"
+     },
+     {
+      "ar": "تَحْقِيق",
+      "en": "verification",
+      "pron": "taḥqīq"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الكَلِمَاتُ الْمُتَقَارِبَةُ لَيْسَتْ سَوَاءً، وَالدِّقَّةُ فِي الفَرْقِ بَيْنَهَا مِنَ العِلْمِ.",
+      "en": "Words that are close are not equal, and precision in the difference between them is part of knowledge."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «الَّذِينَ يَسْتَمِعُونَ الْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُ أُولَئِكَ الَّذِينَ هَدَاهُمُ اللهُ».",
+      "en": "Allah said: \"Those who listen to speech and follow the best of it, those are the ones Allah has guided.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/39/18"
+      }
+     },
+     {
+      "ar": "فَالاسْتِمَاعُ أَوَّلًا، ثُمَّ التَّمْيِيزُ بَيْنَ الأَقْوَالِ، ثُمَّ اتِّبَاعُ الأَحْسَنِ.",
+      "en": "Listening comes first, then distinguishing between sayings, then following the best."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «مَنْ كَذَبَ عَلَيَّ فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ».",
+      "en": "The Prophet ﷺ said: \"Whoever lies about me, let him take his seat in the Fire.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:107"
+      }
+     },
+     {
+      "ar": "فَنَقْلُ الكَلِمَةِ بِغَيْرِ مَعْنَاهَا كَذِبٌ، وَتَغْيِيرُ لَفْظِ الحَدِيثِ خَطَرٌ عَظِيمٌ.",
+      "en": "Carrying a word with other than its meaning is a lie, and changing the wording of a hadith is a grave matter."
+     },
+     {
+      "ar": "وَ«عَلِمَ» غَيْرُ «عَرَفَ»: الأَوَّلُ إِدْرَاكُ حَقِيقَةِ الشَّيْءِ، وَالثَّانِي إِدْرَاكٌ بَعْدَ جَهْلٍ.",
+      "en": "\"He knew\" is not \"he recognised\": the first is grasping a thing's reality, the second is grasping after ignorance."
+     },
+     {
+      "ar": "وَ«سَمِعَ» غَيْرُ «أَنْصَتَ»: السَّمَاعُ وُصُولُ الصَّوْتِ، وَالإِنْصَاتُ اسْتِمَاعٌ بِقَصْدٍ.",
+      "en": "\"He heard\" is not \"he listened\": hearing is the sound reaching you, and listening is attending on purpose."
+     },
+     {
+      "ar": "وَ«نَظَرَ» غَيْرُ «رَأَى»: النَّظَرُ تَوْجِيهُ العَيْنِ، وَالرُّؤْيَةُ إِدْرَاكُ المَرْئِيِّ.",
+      "en": "\"He looked\" is not \"he saw\": looking is directing the eye, and seeing is perceiving what is seen."
+     },
+     {
+      "ar": "وَمَنْ لَمْ يَعْرِفِ الفَرْقَ لَمْ يَأْمَنْ أَنْ يَضَعَ الكَلِمَةَ فِي غَيْرِ مَوْضِعِهَا.",
+      "en": "Whoever does not know the difference is not safe from putting a word in the wrong place."
+     },
+     {
+      "ar": "وَالمُتَرْجِمُ أَوْلَى النَّاسِ بِهَذَا العِلْمِ، فَخَطَؤُهُ يَنْقُلُ المَعْنَى إِلَى غَيْرِهِ.",
+      "en": "The translator is the most in need of this knowledge, for his error carries the meaning elsewhere."
+     },
+     {
+      "ar": "فَاطْلُبْ دِقَّةَ الكَلِمَةِ، وَتَثَبَّتْ فِي النَّقْلِ، وَاتَّبِعْ أَحْسَنَ مَا تَسْمَعُ.",
+      "en": "So seek the precision of the word, be sure in transmitting, and follow the best of what you hear."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "هَلِ الكَلِمَاتُ المُتَقَارِبَةُ سَوَاءٌ؟",
+       "en": "Are close words equal?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، وَالدِّقَّةُ فِي الفَرْقِ بَيْنَهَا مِنَ العِلْمِ.",
+       "en": "No, and precision in the difference between them is part of knowledge."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الثَّلَاثُ الخُطُوَاتُ فِي الآيَةِ؟",
+       "en": "What are the three steps in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الاسْتِمَاعُ، ثُمَّ التَّمْيِيزُ، ثُمَّ اتِّبَاعُ الأَحْسَنِ.",
+       "en": "Listening, then distinguishing, then following the best."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا جَزَاءُ مَنْ كَذَبَ عَلَى النَّبِيِّ ﷺ؟",
+       "en": "What is the punishment of one who lies about the Prophet ﷺ?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَتَبَوَّأُ مَقْعَدَهُ مِنَ النَّارِ.",
+       "en": "He takes his seat in the Fire."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حُكْمُ نَقْلِ الكَلِمَةِ بِغَيْرِ مَعْنَاهَا؟",
+       "en": "What is carrying a word with other than its meaning?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "كَذِبٌ، وَتَغْيِيرُ لَفْظِ الحَدِيثِ خَطَرٌ عَظِيمٌ.",
+       "en": "A lie, and changing a hadith's wording is a grave matter."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الفَرْقُ بَيْنَ «عَلِمَ» وَ«عَرَفَ»؟",
+       "en": "What is the difference between \"he knew\" and \"he recognised\"?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "«عَلِمَ» إِدْرَاكُ الحَقِيقَةِ، وَ«عَرَفَ» إِدْرَاكٌ بَعْدَ جَهْلٍ.",
+       "en": "\"He knew\" is grasping the reality, and \"he recognised\" is grasping after ignorance."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الفَرْقُ بَيْنَ «سَمِعَ» وَ«أَنْصَتَ»؟",
+       "en": "What is the difference between \"he heard\" and \"he listened\"?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "السَّمَاعُ وُصُولُ الصَّوْتِ، وَالإِنْصَاتُ اسْتِمَاعٌ بِقَصْدٍ.",
+       "en": "Hearing is the sound reaching you, and listening is attending on purpose."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الفَرْقُ بَيْنَ «نَظَرَ» وَ«رَأَى»؟",
+       "en": "What is the difference between \"he looked\" and \"he saw\"?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "النَّظَرُ تَوْجِيهُ العَيْنِ، وَالرُّؤْيَةُ إِدْرَاكُ المَرْئِيِّ.",
+       "en": "Looking is directing the eye, and seeing is perceiving what is seen."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خَطَرُ مَنْ لَا يَعْرِفُ الفَرْقَ؟",
+       "en": "What is the danger for one who does not know the difference?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "قَدْ يَضَعُ الكَلِمَةَ فِي غَيْرِ مَوْضِعِهَا.",
+       "en": "He may put the word in the wrong place."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَنْ أَوْلَى النَّاسِ بِهَذَا العِلْمِ؟",
+       "en": "Who is most in need of this knowledge?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "المُتَرْجِمُ، لِأَنَّ خَطَأَهُ يَنْقُلُ المَعْنَى.",
+       "en": "The translator, because his error carries the meaning elsewhere."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الَّذِي يُطْلَبُ فِي الكَلِمَةِ وَفِي النَّقْلِ؟",
+       "en": "What is sought in the word and in transmission?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "دِقَّةُ الكَلِمَةِ، وَالتَّثَبُّتُ فِي النَّقْلِ.",
+       "en": "Precision of the word, and being sure in transmission."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خُلَاصَةُ الدَّرْسِ؟",
+       "en": "What is the lesson's summary?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَطْلُبُ دِقَّةَ الكَلِمَةِ وَنَتَّبِعُ أَحْسَنَ مَا نَسْمَعُ.",
+       "en": "We seek the precision of the word and follow the best of what we hear."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 26,
@@ -4724,7 +5423,12 @@
     "surahAr": "سُورَةُ الرَّحۡمَٰن",
     "ayah": 9,
     "ar": "وَأَقِيمُوا۟ ٱلْوَزْنَ بِٱلْقِسْطِ وَلَا تُخْسِرُوا۟ ٱلْمِيزَانَ",
-    "en": "And establish weight in justice and do not make deficient the balance."
+    "en": "And establish weight in justice and do not make deficient the balance.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/55/9"
+    }
    },
    "review": {
     "words": [
@@ -5061,9 +5765,237 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "تَعَدٍّ",
+      "en": "transitivity (of a verb)",
+      "pron": "taʿaddin"
+     },
+     {
+      "ar": "حَرْف",
+      "en": "preposition, particle",
+      "pron": "ḥarf"
+     },
+     {
+      "ar": "مَعْنًى",
+      "en": "meaning",
+      "pron": "maʿnan"
+     },
+     {
+      "ar": "تَحْرِيف",
+      "en": "distortion",
+      "pron": "taḥrīf"
+     },
+     {
+      "ar": "مَوْضِع",
+      "en": "place, position",
+      "pron": "mawḍiʿ"
+     },
+     {
+      "ar": "رَغِبَ فِي",
+      "en": "to desire",
+      "pron": "raghiba fī"
+     },
+     {
+      "ar": "رَغِبَ عَنْ",
+      "en": "to turn away from",
+      "pron": "raghiba ʿan"
+     },
+     {
+      "ar": "بَحَثَ عَنْ",
+      "en": "to search for",
+      "pron": "baḥatha ʿan"
+     },
+     {
+      "ar": "بَحَثَ فِي",
+      "en": "to examine",
+      "pron": "baḥatha fī"
+     },
+     {
+      "ar": "دِقَّة",
+      "en": "precision",
+      "pron": "diqqa"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الحَرْفُ فِي العَرَبِيَّةِ لَيْسَ زَائِدًا فِي المَعْنَى، فَتَغْيِيرُهُ يُغَيِّرُ المَعْنَى كُلَّهُ.",
+      "en": "In Arabic a preposition is not extra to the meaning; changing it changes the whole meaning."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «يُحَرِّفُونَ الْكَلِمَ عَنْ مَوَاضِعِهِ».",
+      "en": "Allah said of some: \"They distort words from their proper places.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/4/46"
+      }
+     },
+     {
+      "ar": "فَوَضْعُ الكَلِمَةِ فِي غَيْرِ مَوْضِعِهَا تَحْرِيفٌ، وَالحَرْفُ مِنْ مَوْضِعِهَا.",
+      "en": "Putting a word in other than its place is distortion, and a preposition is part of its place."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «مَنْ كَانَ يُؤْمِنُ بِاللهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ».",
+      "en": "The Prophet ﷺ said: \"Whoever believes in Allah and the Last Day, let him say what is good or keep silent.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:6136"
+      }
+     },
+     {
+      "ar": "فَالكَلَامُ الَّذِي يُغَيِّرُ المَعْنَى شَرٌّ مِنَ الصَّمْتِ.",
+      "en": "Speech that changes the meaning is worse than silence."
+     },
+     {
+      "ar": "وَ«رَغِبَ فِي» طَلَبٌ وَمَحَبَّةٌ، وَ«رَغِبَ عَنْ» إِعْرَاضٌ وَتَرْكٌ.",
+      "en": "\"Desired in\" is seeking and love, while \"turned away from\" is aversion and leaving."
+     },
+     {
+      "ar": "وَ«بَحَثَ عَنْ» طَلَبُ شَيْءٍ ضَائِعٍ، وَ«بَحَثَ فِي» دِرَاسَةُ مَسْأَلَةٍ.",
+      "en": "\"Searched for\" is seeking something lost, while \"examined in\" is studying a question."
+     },
+     {
+      "ar": "وَ«أَمَرَ بِـ» وُجُوبٌ، وَ«نَهَى عَنْ» تَحْرِيمٌ، وَلَا يُبَدَّلُ حَرْفٌ بِآخَرَ.",
+      "en": "\"Commanded with\" is obligation, and \"forbade from\" is prohibition, and one preposition is not exchanged for another."
+     },
+     {
+      "ar": "وَالدِّقَّةُ فِي الحُرُوفِ تَحْفَظُ الحُكْمَ الشَّرْعِيَّ مِنَ الخَطَأِ.",
+      "en": "Precision in prepositions guards a legal ruling from error."
+     },
+     {
+      "ar": "وَمَنْ قَرَأَ النُّصُوصَ بِغَيْرِ دِقَّةٍ أَخْطَأَ فِي الفَهْمِ وَفِي الفَتْوَى.",
+      "en": "Whoever reads texts without precision errs in understanding and in giving judgement."
+     },
+     {
+      "ar": "فَاحْفَظْ مَوْضِعَ الكَلِمَةِ وَحَرْفَهَا، فَإِنَّ المَعْنَى يَتْبَعُ المَوْضِعَ.",
+      "en": "So guard the place of the word and its preposition, for the meaning follows the place."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "هَلِ الحَرْفُ زَائِدٌ فِي المَعْنَى؟",
+       "en": "Is a preposition extra to the meaning?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، تَغْيِيرُهُ يُغَيِّرُ المَعْنَى كُلَّهُ.",
+       "en": "No, changing it changes the whole meaning."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الَّذِي فَعَلَهُ الَّذِينَ ذُكِرُوا فِي الآيَةِ؟",
+       "en": "What did those mentioned in the verse do?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُحَرِّفُونَ الكَلِمَ عَنْ مَوَاضِعِهِ.",
+       "en": "They distort words from their proper places."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا مَعْنَى التَّحْرِيفِ فِي الدَّرْسِ؟",
+       "en": "What does distortion mean in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "وَضْعُ الكَلِمَةِ فِي غَيْرِ مَوْضِعِهَا.",
+       "en": "Putting a word in other than its place."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا أَمَرَ النَّبِيُّ ﷺ فِي الحَدِيثِ؟",
+       "en": "What did the Prophet ﷺ command in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ نَقُولَ خَيْرًا أَوْ نَصْمُتَ.",
+       "en": "That we say what is good or keep silent."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حُكْمُ الكَلَامِ الَّذِي يُغَيِّرُ المَعْنَى؟",
+       "en": "What of speech that changes the meaning?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "هُوَ شَرٌّ مِنَ الصَّمْتِ.",
+       "en": "It is worse than silence."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الفَرْقُ بَيْنَ «رَغِبَ فِي» وَ«رَغِبَ عَنْ»؟",
+       "en": "What is the difference between \"desired in\" and \"turned away from\"?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "«رَغِبَ فِي» طَلَبٌ وَمَحَبَّةٌ، وَ«رَغِبَ عَنْ» إِعْرَاضٌ وَتَرْكٌ.",
+       "en": "\"Desired in\" is seeking and love, and \"turned away from\" is aversion and leaving."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الفَرْقُ بَيْنَ «بَحَثَ عَنْ» وَ«بَحَثَ فِي»؟",
+       "en": "What is the difference between \"searched for\" and \"examined in\"?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "«بَحَثَ عَنْ» طَلَبُ شَيْءٍ ضَائِعٍ، وَ«بَحَثَ فِي» دِرَاسَةُ مَسْأَلَةٍ.",
+       "en": "\"Searched for\" is seeking something lost, and \"examined in\" is studying a question."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا مَعْنَى «أَمَرَ بِـ» وَ«نَهَى عَنْ»؟",
+       "en": "What do \"commanded with\" and \"forbade from\" mean?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "«أَمَرَ بِـ» وُجُوبٌ، وَ«نَهَى عَنْ» تَحْرِيمٌ.",
+       "en": "\"Commanded with\" is obligation, and \"forbade from\" is prohibition."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا تَحْفَظُ الدِّقَّةُ فِي الحُرُوفِ؟",
+       "en": "What does precision in prepositions guard?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تَحْفَظُ الحُكْمَ الشَّرْعِيَّ مِنَ الخَطَأِ.",
+       "en": "It guards a legal ruling from error."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خَطَرُ القِرَاءَةِ بِلَا دِقَّةٍ؟",
+       "en": "What is the danger of reading without precision?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الخَطَأُ فِي الفَهْمِ وَفِي الفَتْوَى.",
+       "en": "Error in understanding and in giving judgement."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خُلَاصَةُ الدَّرْسِ؟",
+       "en": "What is the lesson's summary?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَحْفَظُ مَوْضِعَ الكَلِمَةِ وَحَرْفَهَا، فَالمَعْنَى يَتْبَعُ المَوْضِعَ.",
+       "en": "We guard the place of the word and its preposition, for the meaning follows the place."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 26,
@@ -6118,12 +7050,17 @@
     ]
    },
    "quran": {
-    "ref": "6:162",
-    "surah": "Al-An'aam",
-    "surahAr": "سُورَةُ الأَنۡعَامِ",
-    "ayah": 162,
-    "ar": "قُلْ إِنَّ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-    "en": "Say, Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds."
+    "ref": "21:107",
+    "surah": "Al-Anbiyaa",
+    "surahAr": "سُورَةُ الأَنبِيَاءِ",
+    "ayah": 107,
+    "ar": "وَمَآ أَرْسَلْنَٰكَ إِلَّا رَحْمَةًۭ لِّلْعَٰلَمِينَ",
+    "en": "And We have not sent you, [O Muhammad], except as a mercy to the worlds.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/21/107"
+    }
    },
    "review": {
     "words": [
@@ -6364,9 +7301,237 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "قَصْر",
+      "en": "restriction",
+      "pron": "qaṣr"
+     },
+     {
+      "ar": "تَوْكِيد",
+      "en": "emphasis",
+      "pron": "tawkīd"
+     },
+     {
+      "ar": "حَصْر",
+      "en": "limiting",
+      "pron": "ḥaṣr"
+     },
+     {
+      "ar": "اسْتِثْنَاء",
+      "en": "exception",
+      "pron": "istithnāʾ"
+     },
+     {
+      "ar": "نَفْي",
+      "en": "negation",
+      "pron": "nafy"
+     },
+     {
+      "ar": "إِنَّمَا",
+      "en": "only",
+      "pron": "innamā"
+     },
+     {
+      "ar": "تَخْصِيص",
+      "en": "specification",
+      "pron": "takhṣīṣ"
+     },
+     {
+      "ar": "مُبَالَغَة",
+      "en": "exaggeration, intensity",
+      "pron": "mubālagha"
+     },
+     {
+      "ar": "سُنَّة",
+      "en": "the Prophet's way",
+      "pron": "sunna"
+     },
+     {
+      "ar": "بِدْعَة",
+      "en": "innovation in religion",
+      "pron": "bidʿa"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "القَصْرُ رَبْطُ الحُكْمِ بِشَيْءٍ وَنَفْيُهُ عَنْ غَيْرِهِ، وَبِهِ يُفْهَمُ المَقْصُودُ بِدِقَّةٍ.",
+      "en": "Restriction is tying a judgement to one thing and denying it of everything else, and by it the intent is understood precisely."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «شَهِدَ اللهُ أَنَّهُ لَا إِلَهَ إِلَّا هُوَ وَالْمَلَائِكَةُ وَأُولُو الْعِلْمِ قَائِمًا بِالْقِسْطِ».",
+      "en": "Allah said: \"Allah witnesses that there is no deity except Him, and so do the angels and those of knowledge, maintaining creation in justice.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/3/18"
+      }
+     },
+     {
+      "ar": "فَحَصَرَ اللهُ الأُلُوهِيَّةَ فِي نَفْسِهِ بِنَفْيٍ وَإِثْبَاتٍ: لَا إِلَهَ إِلَّا هُوَ.",
+      "en": "Allah confined divinity to Himself by negation and affirmation: there is no deity except Him."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ».",
+      "en": "The Prophet ﷺ said: \"Whoever introduces into this affair of ours what is not from it, it is rejected.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/muslim:1718"
+      }
+     },
+     {
+      "ar": "فَالعِبَادَةُ مَحْصُورَةٌ فِيمَا شُرِعَ، وَلَيْسَ لِأَحَدٍ أَنْ يَزِيدَ فِيهَا.",
+      "en": "Worship is restricted to what is prescribed, and no one may add to it."
+     },
+     {
+      "ar": "وَالتَّوْكِيدُ تَقْوِيَةُ الكَلَامِ بِمَا يُزِيلُ الشَّكَّ: بِالقَسَمِ، أَوْ بِـ«إِنَّ»، أَوْ بِتَكْرَارِ اللَّفْظِ.",
+      "en": "Emphasis is strengthening speech with what removes doubt: by an oath, by \"inna\", or by repeating the word."
+     },
+     {
+      "ar": "وَلَا يُكْثَرُ التَّوْكِيدُ، فَإِنَّ الزِّيَادَةَ فِيهِ تُرْخِي المَعْنَى.",
+      "en": "Emphasis is not multiplied, for excess in it loosens the meaning."
+     },
+     {
+      "ar": "وَالقَصْرُ يُسْتَعْمَلُ لِرَدِّ خَصْمٍ يَدَّعِي غَيْرَ الحَقِّ.",
+      "en": "Restriction is used to answer an opponent who claims what is not true."
+     },
+     {
+      "ar": "وَيُفْرَقُ بَيْنَ الحَصْرِ الحَقِيقِيِّ وَبَيْنَ المُبَالَغَةِ فِي الوَصْفِ.",
+      "en": "A true restriction is distinguished from exaggeration in description."
+     },
+     {
+      "ar": "وَمَنْ حَصَرَ المَعْنَى فِي غَيْرِ مَوْضِعِهِ فَقَدْ حَرَّفَ الكَلَامَ عَنْ مَقْصُودِهِ.",
+      "en": "Whoever confines a meaning to the wrong place has turned the speech from its intent."
+     },
+     {
+      "ar": "فَاقْصُرِ الحُكْمَ عَلَى مَا دَلَّ عَلَيْهِ الدَّلِيلُ، وَوَكِّدْ حَيْثُ يَحْتَاجُ الكَلَامُ تَوْكِيدًا.",
+      "en": "So restrict a judgement to what the evidence shows, and emphasise where speech needs emphasis."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا القَصْرُ فِي الدَّرْسِ؟",
+       "en": "What is restriction in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "رَبْطُ الحُكْمِ بِشَيْءٍ وَنَفْيُهُ عَنْ غَيْرِهِ.",
+       "en": "Tying a judgement to one thing and denying it of everything else."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ حُصِرَتِ الأُلُوهِيَّةُ فِي الآيَةِ؟",
+       "en": "How was divinity confined in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِنَفْيٍ وَإِثْبَاتٍ: لَا إِلَهَ إِلَّا هُوَ.",
+       "en": "By negation and affirmation: there is no deity except Him."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَنْ شَهِدَ مَعَ اللهِ فِي الآيَةِ؟",
+       "en": "Who bears witness with Allah in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "المَلَائِكَةُ وَأُولُو العِلْمِ.",
+       "en": "The angels and those of knowledge."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حُكْمُ مَا أُحْدِثَ فِي الدِّينِ فِي الحَدِيثِ؟",
+       "en": "What is the ruling on what is introduced into the religion in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "هُوَ رَدٌّ.",
+       "en": "It is rejected."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "فِيمَ العِبَادَةُ مَحْصُورَةٌ؟",
+       "en": "To what is worship restricted?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "فِيمَا شُرِعَ، وَلَيْسَ لِأَحَدٍ أَنْ يَزِيدَ.",
+       "en": "To what is prescribed, and no one may add."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ يَكُونُ التَّوْكِيدُ؟",
+       "en": "By what is emphasis made?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِالقَسَمِ، أَوْ بِـ«إِنَّ»، أَوْ بِتَكْرَارِ اللَّفْظِ.",
+       "en": "By an oath, by \"inna\", or by repeating the word."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ يُكْثَرُ التَّوْكِيدُ؟",
+       "en": "Is emphasis multiplied?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، الزِّيَادَةُ فِيهِ تُرْخِي المَعْنَى.",
+       "en": "No, excess in it loosens the meaning."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا يُسْتَعْمَلُ القَصْرُ؟",
+       "en": "Why is restriction used?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِرَدِّ خَصْمٍ يَدَّعِي غَيْرَ الحَقِّ.",
+       "en": "To answer an opponent who claims what is not true."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بَيْنَ أَيِّ شَيْئَيْنِ يُفْرَقُ فِي القَصْرِ؟",
+       "en": "Between what two things is a distinction made in restriction?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بَيْنَ الحَصْرِ الحَقِيقِيِّ وَالمُبَالَغَةِ فِي الوَصْفِ.",
+       "en": "Between a true restriction and exaggeration in description."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خَطَرُ حَصْرِ المَعْنَى فِي غَيْرِ مَوْضِعِهِ؟",
+       "en": "What is the danger of confining a meaning to the wrong place?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تَحْرِيفُ الكَلَامِ عَنْ مَقْصُودِهِ.",
+       "en": "Turning the speech from its intent."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خُلَاصَةُ الدَّرْسِ؟",
+       "en": "What is the lesson's summary?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَقْصُرُ الحُكْمَ عَلَى مَا دَلَّ عَلَيْهِ الدَّلِيلُ، وَنُوَكِّدُ حَيْثُ يُحْتَاجُ.",
+       "en": "We restrict a judgement to what the evidence shows, and emphasise where needed."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 24,
@@ -7514,12 +8679,17 @@
     ]
    },
    "quran": {
-    "ref": "2:263",
-    "surah": "Al-Baqara",
-    "surahAr": "سُورَةُ البَقَرَةِ",
-    "ayah": 263,
-    "ar": "۞ قَوْلٌۭ مَّعْرُوفٌۭ وَمَغْفِرَةٌ خَيْرٌۭ مِّن صَدَقَةٍۢ يَتْبَعُهَآ أَذًۭى ۗ وَٱللَّهُ غَنِىٌّ حَلِيمٌۭ",
-    "en": "A kind word and forgiveness is better than a charity followed by injury."
+    "ref": "41:3",
+    "surah": "Fussilat",
+    "surahAr": "سُورَةُ فُصِّلَتۡ",
+    "ayah": 3,
+    "ar": "كِتَٰبٌۭ فُصِّلَتْ ءَايَٰتُهُۥ قُرْءَانًا عَرَبِيًّۭا لِّقَوْمٍۢ يَعْلَمُونَ",
+    "en": "A Book whose verses have been detailed, an Arabic Qur'an for a people who know,",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/41/3"
+    }
    },
    "review": {
     "words": [
@@ -7760,9 +8930,237 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "إِيجَاز",
+      "en": "brevity",
+      "pron": "ījāz"
+     },
+     {
+      "ar": "إِطْنَاب",
+      "en": "expansion",
+      "pron": "iṭnāb"
+     },
+     {
+      "ar": "مُسَاوَاة",
+      "en": "parity of words and meaning",
+      "pron": "musāwāh"
+     },
+     {
+      "ar": "اخْتِصَار",
+      "en": "abridgement",
+      "pron": "ikhtiṣār"
+     },
+     {
+      "ar": "حَذْف",
+      "en": "omission",
+      "pron": "ḥadhf"
+     },
+     {
+      "ar": "جَوَامِعُ الكَلِمِ",
+      "en": "comprehensive words",
+      "pron": "jawāmiʿ al-kalim"
+     },
+     {
+      "ar": "مَقَام",
+      "en": "occasion, context",
+      "pron": "maqām"
+     },
+     {
+      "ar": "إِسْهَاب",
+      "en": "prolixity",
+      "pron": "ishāb"
+     },
+     {
+      "ar": "فَصَاحَة",
+      "en": "eloquence",
+      "pron": "faṣāḥa"
+     },
+     {
+      "ar": "اقْتِضَاب",
+      "en": "concise wording",
+      "pron": "iqtidāb"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الكَلَامُ ثَلَاثُ مَرَاتِبَ: إِيجَازٌ، وَمُسَاوَاةٌ، وَإِطْنَابٌ، وَكُلُّهَا بِقَدْرِ المَقَامِ.",
+      "en": "Speech has three ranks: brevity, parity and expansion, and all of them are according to the occasion."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ يَا أُولِي الْأَلْبَابِ».",
+      "en": "Allah said: \"And there is for you in legal retribution a saving of life, O people of understanding.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/2/179"
+      }
+     },
+     {
+      "ar": "فَأَوْجَزَ اللهُ المَعْنَى الكَبِيرَ فِي كَلِمَاتٍ قَلَائِلَ، وَهَذَا أَعْلَى الإِيجَازِ.",
+      "en": "Allah put a great meaning into few words, and this is the highest brevity."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «سَدِّدُوا وَأَبْشِرُوا».",
+      "en": "The Prophet ﷺ said: \"Aim right and be of good cheer.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:6467"
+      }
+     },
+     {
+      "ar": "فَكَلِمَتَانِ جَمَعَتَا الأَمْرَ بِالاسْتِقَامَةِ وَالبِشَارَةَ بِالخَيْرِ.",
+      "en": "Two words joined the command of steadfastness and the good news of good."
+     },
+     {
+      "ar": "وَالإِطْنَابُ يَكُونُ مَحْمُودًا إِذَا احْتَاجَ المَعْنَى إِلَيْهِ، كَالتَّكْرَارِ لِلتَّوْكِيدِ.",
+      "en": "Expansion is praiseworthy when the meaning needs it, such as repetition for emphasis."
+     },
+     {
+      "ar": "وَيَكُونُ مَذْمُومًا إِذَا كَانَ حَشْوًا لَا فَائِدَةَ فِيهِ.",
+      "en": "It is blameworthy when it is padding with no benefit."
+     },
+     {
+      "ar": "وَالمُسَاوَاةُ أَنْ يَكُونَ اللَّفْظُ بِقَدْرِ المَعْنَى لَا أَكْثَرَ وَلَا أَقَلَّ.",
+      "en": "Parity is that the wording equals the meaning, neither more nor less."
+     },
+     {
+      "ar": "وَمَنْ أَطَالَ بِلَا حَاجَةٍ أَتَعَبَ القَارِئَ، وَمَنْ أَوْجَزَ فَوْقَ الحَاجَةِ أَخَلَّ بِالمَعْنَى.",
+      "en": "Whoever lengthens without need tires the reader, and whoever is too brief beyond need spoils the meaning."
+     },
+     {
+      "ar": "وَالقَاعِدَةُ: الكَلَامُ يُقَالُ عَلَى قَدْرِ الحَاجَةِ، فَلِكُلِّ مَقَامٍ كَلَامُهُ.",
+      "en": "The rule is that speech is said according to need, for every occasion has its speech."
+     },
+     {
+      "ar": "فَأَوْجِزْ إِذَا كَفَى الإِيجَازُ، وَأَطْنِبْ إِذَا دَعَا المَقَامُ، وَلَا تَزِدْ بِلَا فَائِدَةٍ.",
+      "en": "So be brief when brevity suffices, expand when the occasion calls, and add nothing without benefit."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا مَرَاتِبُ الكَلَامِ الثَّلَاثُ؟",
+       "en": "What are the three ranks of speech?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الإِيجَازُ وَالمُسَاوَاةُ وَالإِطْنَابُ.",
+       "en": "Brevity, parity and expansion."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ أَوْجَزَ اللهُ المَعْنَى الكَبِيرَ فِي الآيَةِ؟",
+       "en": "In what did Allah put a great meaning in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "فِي كَلِمَاتٍ قَلَائِلَ: «وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ».",
+       "en": "In few words: \"And there is for you in legal retribution a saving of life.\""
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا رُتْبَةُ إِيجَازِ الآيَةِ فِي الدَّرْسِ؟",
+       "en": "What is the rank of the verse's brevity in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَعْلَى الإِيجَازِ.",
+       "en": "The highest brevity."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا جَمَعَتْ كَلِمَتَا الحَدِيثِ؟",
+       "en": "What did the two words of the hadith join?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الأَمْرَ بِالاسْتِقَامَةِ وَالبِشَارَةَ بِالخَيْرِ.",
+       "en": "The command of steadfastness and the good news of good."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَتَى يَكُونُ الإِطْنَابُ مَحْمُودًا؟",
+       "en": "When is expansion praiseworthy?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "إِذَا احْتَاجَ المَعْنَى إِلَيْهِ، كَالتَّكْرَارِ لِلتَّوْكِيدِ.",
+       "en": "When the meaning needs it, such as repetition for emphasis."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَتَى يَكُونُ الإِطْنَابُ مَذْمُومًا؟",
+       "en": "When is expansion blameworthy?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "إِذَا كَانَ حَشْوًا لَا فَائِدَةَ فِيهِ.",
+       "en": "When it is padding with no benefit."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا المُسَاوَاةُ؟",
+       "en": "What is parity?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ يَكُونَ اللَّفْظُ بِقَدْرِ المَعْنَى لَا أَكْثَرَ وَلَا أَقَلَّ.",
+       "en": "That the wording equals the meaning, neither more nor less."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَثَرُ الإِطَالَةِ بِلَا حَاجَةٍ؟",
+       "en": "What is the effect of lengthening without need?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تُتْعِبُ القَارِئَ.",
+       "en": "It tires the reader."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَثَرُ الإِيجَازِ الزَّائِدِ عَنِ الحَاجَةِ؟",
+       "en": "What is the effect of brevity beyond need?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُخِلُّ بِالمَعْنَى.",
+       "en": "It spoils the meaning."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا القَاعِدَةُ الَّتِي خَتَمَ بِهَا الدَّرْسُ؟",
+       "en": "What rule did the lesson close with?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الكَلَامُ يُقَالُ عَلَى قَدْرِ الحَاجَةِ، فَلِكُلِّ مَقَامٍ كَلَامُهُ.",
+       "en": "Speech is said according to need, for every occasion has its speech."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خُلَاصَةُ الدَّرْسِ؟",
+       "en": "What is the lesson's summary?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نُوجِزُ إِذَا كَفَى الإِيجَازُ، وَنُطْنِبُ إِذَا دَعَا المَقَامُ.",
+       "en": "We are brief when brevity suffices, and expand when the occasion calls."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 24,
@@ -8911,12 +10309,17 @@
     ]
    },
    "quran": {
-    "ref": "2:110",
-    "surah": "Al-Baqara",
-    "surahAr": "سُورَةُ البَقَرَةِ",
-    "ayah": 110,
-    "ar": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ۚ وَمَا تُقَدِّمُوا۟ لِأَنفُسِكُم مِّنْ خَيْرٍۢ تَجِدُوهُ عِندَ ٱللَّهِ ۗ إِنَّ ٱللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌۭ",
-    "en": "And establish prayer and give zakah, and whatever good you put forward for yourselves - indeed, you will find it with Allah."
+    "ref": "3:190",
+    "surah": "Aal-i-Imraan",
+    "surahAr": "سُورَةُ آلِ عِمۡرَانَ",
+    "ayah": 190,
+    "ar": "إِنَّ فِى خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَٰفِ ٱلَّيْلِ وَٱلنَّهَارِ لَءَايَٰتٍۢ لِّأُو۟لِى ٱلْأَلْبَٰبِ",
+    "en": "Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/3/190"
+    }
    },
    "review": {
     "words": [
@@ -9157,9 +10560,237 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "خَبَر",
+      "en": "statement",
+      "pron": "khabar"
+     },
+     {
+      "ar": "إِنْشَاء",
+      "en": "non-statement",
+      "pron": "inshāʾ"
+     },
+     {
+      "ar": "صِدْق",
+      "en": "truth",
+      "pron": "ṣidq"
+     },
+     {
+      "ar": "كَذِب",
+      "en": "falsehood",
+      "pron": "kadhib"
+     },
+     {
+      "ar": "أَمْر",
+      "en": "command",
+      "pron": "amr"
+     },
+     {
+      "ar": "نَهْي",
+      "en": "prohibition",
+      "pron": "nahy"
+     },
+     {
+      "ar": "اسْتِفْهَام",
+      "en": "question",
+      "pron": "istifhām"
+     },
+     {
+      "ar": "تَمَنٍّ",
+      "en": "wish",
+      "pron": "tamannin"
+     },
+     {
+      "ar": "قَسَم",
+      "en": "oath",
+      "pron": "qasam"
+     },
+     {
+      "ar": "نِدَاء",
+      "en": "call",
+      "pron": "nidāʾ"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الكَلَامُ خَبَرٌ أَوْ إِنْشَاءٌ: الخَبَرُ يَحْتَمِلُ الصِّدْقَ وَالكَذِبَ، وَالإِنْشَاءُ لَا يَحْتَمِلُهُمَا.",
+      "en": "Speech is either a statement or a non-statement: a statement may be true or false, while a non-statement may not."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِأُولِي الْأَلْبَابِ».",
+      "en": "Allah said: \"Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/3/190"
+      }
+     },
+     {
+      "ar": "فَهَذِهِ جُمْلَةٌ خَبَرِيَّةٌ، تُقْبَلُ أَوْ تُرَدُّ بِالدَّلِيلِ.",
+      "en": "This is a statement, accepted or rejected by evidence."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «قُلْ آمَنْتُ بِاللهِ فَاسْتَقِمْ».",
+      "en": "The Prophet ﷺ said: \"Say: I believe in Allah, then be steadfast.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/muslim:38"
+      }
+     },
+     {
+      "ar": "فَ«آمَنْتُ» خَبَرٌ، وَ«اسْتَقِمْ» أَمْرٌ، وَهُوَ إِنْشَاءٌ لَا يُقَالُ فِيهِ صِدْقٌ أَوْ كَذِبٌ.",
+      "en": "\"I believed\" is a statement, and \"be steadfast\" is a command, which is a non-statement to which truth or falsehood is not applied."
+     },
+     {
+      "ar": "وَالإِنْشَاءُ يَشْمَلُ الأَمْرَ وَالنَّهْيَ وَالاسْتِفْهَامَ وَالنِّدَاءَ وَالقَسَمَ وَالتَّمَنِّيَ.",
+      "en": "Non-statement includes command, prohibition, question, call, oath and wish."
+     },
+     {
+      "ar": "وَالخَبَرُ يُطْلَبُ فِيهِ مُطَابَقَةُ الوَاقِعِ، وَالإِنْشَاءُ يُطْلَبُ فِيهِ تَحْقِيقُ المَقْصُودِ.",
+      "en": "In a statement conformity to reality is sought, and in a non-statement the achieving of the intent is sought."
+     },
+     {
+      "ar": "وَالخَبَرُ قَدْ يُلْقَى لِغَيْرِ الإِخْبَارِ: لِلتَّعَجُّبِ، أَوْ لِلتَّحْسِيرِ، أَوْ لِلتَّهَكُّمِ.",
+      "en": "A statement may be said for other than informing: for wonder, for regret, or for irony."
+     },
+     {
+      "ar": "وَمَنْ لَمْ يَعْرِفْ نَوْعَ الكَلَامِ رُبَّمَا رَدَّ أَمْرًا كَأَنَّهُ خَبَرٌ، فَأَخْطَأَ.",
+      "en": "Whoever does not know the kind of speech may answer a command as if it were a statement, and err."
+     },
+     {
+      "ar": "وَمِنَ الأَدَبِ أَنْ يُطَابِقَ الجَوَابُ نَوْعَ السُّؤَالِ: خَبَرًا لِخَبَرٍ، وَعَمَلًا لِأَمْرٍ.",
+      "en": "Good conduct is that the answer matches the kind of question: a statement for a statement, and action for a command."
+     },
+     {
+      "ar": "فَاعْرِفْ نَوْعَ الكَلَامِ قَبْلَ الجَوَابِ، فَإِنَّ الجَوَابَ عَلَى قَدْرِ السُّؤَالِ.",
+      "en": "So know the kind of speech before answering, for the answer is according to the question."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا نَوْعَا الكَلَامِ فِي الدَّرْسِ؟",
+       "en": "What are the two kinds of speech in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الخَبَرُ وَالإِنْشَاءُ.",
+       "en": "Statement and non-statement."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيُّهُمَا يَحْتَمِلُ الصِّدْقَ وَالكَذِبَ؟",
+       "en": "Which of them may be true or false?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الخَبَرُ يَحْتَمِلُهُمَا، وَالإِنْشَاءُ لَا.",
+       "en": "The statement may be, and the non-statement may not."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا نَوْعُ الجُمْلَةِ فِي الآيَةِ؟",
+       "en": "What kind of sentence is in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "جُمْلَةٌ خَبَرِيَّةٌ تُقْبَلُ أَوْ تُرَدُّ بِالدَّلِيلِ.",
+       "en": "A statement, accepted or rejected by evidence."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا نَوْعُ «آمَنْتُ» وَ«اسْتَقِمْ» فِي الحَدِيثِ؟",
+       "en": "What kind are \"I believed\" and \"be steadfast\" in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "«آمَنْتُ» خَبَرٌ، وَ«اسْتَقِمْ» أَمْرٌ وَهُوَ إِنْشَاءٌ.",
+       "en": "\"I believed\" is a statement, and \"be steadfast\" is a command, a non-statement."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَنْوَاعُ الإِنْشَاءِ؟",
+       "en": "What are the kinds of non-statement?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الأَمْرُ وَالنَّهْيُ وَالاسْتِفْهَامُ وَالنِّدَاءُ وَالقَسَمُ وَالتَّمَنِّي.",
+       "en": "Command, prohibition, question, call, oath and wish."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا المَطْلُوبُ فِي الخَبَرِ؟",
+       "en": "What is sought in a statement?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مُطَابَقَةُ الوَاقِعِ.",
+       "en": "Conformity to reality."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا المَطْلُوبُ فِي الإِنْشَاءِ؟",
+       "en": "What is sought in a non-statement?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تَحْقِيقُ المَقْصُودِ.",
+       "en": "Achieving the intent."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا قَدْ يُلْقَى الخَبَرُ لِغَيْرِ الإِخْبَارِ؟",
+       "en": "Why may a statement be said for other than informing?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِلتَّعَجُّبِ أَوْ لِلتَّحْسِيرِ أَوْ لِلتَّهَكُّمِ.",
+       "en": "For wonder, regret or irony."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خَطَرُ مَنْ لَا يَعْرِفُ نَوْعَ الكَلَامِ؟",
+       "en": "What is the danger for one who does not know the kind of speech?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "قَدْ يَرُدُّ أَمْرًا كَأَنَّهُ خَبَرٌ فَيُخْطِئُ.",
+       "en": "He may answer a command as if it were a statement and err."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُطَابِقُ الجَوَابُ السُّؤَالَ؟",
+       "en": "How does the answer match the question?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "خَبَرًا لِخَبَرٍ، وَعَمَلًا لِأَمْرٍ.",
+       "en": "A statement for a statement, and action for a command."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خُلَاصَةُ الدَّرْسِ؟",
+       "en": "What is the lesson's summary?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَعْرِفُ نَوْعَ الكَلَامِ قَبْلَ الجَوَابِ، فَالجَوَابُ عَلَى قَدْرِ السُّؤَالِ.",
+       "en": "We know the kind of speech before answering, for the answer is according to the question."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 24,
@@ -10308,7 +11939,12 @@
     "surahAr": "سُورَةُ الشَّرۡحِ",
     "ayah": 5,
     "ar": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
-    "en": "For indeed, with hardship will be ease."
+    "en": "For indeed, with hardship will be ease.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/94/5"
+    }
    },
    "review": {
     "words": [
@@ -10549,9 +12185,237 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "بَيْت",
+      "en": "line of poetry",
+      "pron": "bayt"
+     },
+     {
+      "ar": "شَطْر",
+      "en": "half-line",
+      "pron": "shaṭr"
+     },
+     {
+      "ar": "قَافِيَة",
+      "en": "rhyme",
+      "pron": "qāfiya"
+     },
+     {
+      "ar": "عَرُوض",
+      "en": "prosody",
+      "pron": "ʿarūḍ"
+     },
+     {
+      "ar": "بَحْر",
+      "en": "metre",
+      "pron": "baḥr"
+     },
+     {
+      "ar": "مَدْح",
+      "en": "praise",
+      "pron": "madḥ"
+     },
+     {
+      "ar": "هِجَاء",
+      "en": "invective",
+      "pron": "hijāʾ"
+     },
+     {
+      "ar": "حِكْمَة",
+      "en": "wisdom",
+      "pron": "ḥikma"
+     },
+     {
+      "ar": "شَاعِر",
+      "en": "poet",
+      "pron": "shāʿir"
+     },
+     {
+      "ar": "إِنْشَاد",
+      "en": "recitation of verse",
+      "pron": "inshād"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الشِّعْرُ القَدِيمُ فَنٌّ لَهُ مِيزَانُهُ: بَيْتٌ بِشَطْرَيْنِ، وَقَافِيَةٌ، وَبَحْرٌ يُحْفَظُ بِهِ الوَزْنُ.",
+      "en": "Classical poetry is an art with its own measure: a line of two halves, a rhyme, and a metre by which the rhythm is kept."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «وَمَا عَلَّمْنَاهُ الشِّعْرَ وَمَا يَنْبَغِي لَهُ، إِنْ هُوَ إِلَّا ذِكْرٌ وَقُرْآنٌ مُبِينٌ».",
+      "en": "Allah said: \"And We did not teach him poetry, nor is it befitting for him; it is nothing but a reminder and a clear Quran.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/36/69"
+      }
+     },
+     {
+      "ar": "فَنَفَى اللهُ الشِّعْرَ عَنِ النَّبِيِّ ﷺ، وَأَثْبَتَ لَهُ الذِّكْرَ وَالقُرْآنَ.",
+      "en": "Allah denied poetry of the Prophet ﷺ and affirmed for him the reminder and the Quran."
+     },
+     {
+      "ar": "وَقَالَ اللهُ تَعَالَى فِي الشُّعَرَاءِ: «إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَذَكَرُوا اللهَ كَثِيرًا».",
+      "en": "Allah said of the poets: \"Except those who believe and do righteous deeds and remember Allah often.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/26/227"
+      }
+     },
+     {
+      "ar": "فَالشِّعْرُ لَا يُذَمُّ لِنَفْسِهِ، وَإِنَّمَا يُذَمُّ مَا فِيهِ مِنْ كَذِبٍ أَوْ أَذًى.",
+      "en": "Poetry is not blamed in itself; what is blamed is the falsehood or harm in it."
+     },
+     {
+      "ar": "وَالقِرَاءَةُ الجَيِّدَةُ لِلْبَيْتِ تَحْتَاجُ إِلَى مَعْرِفَةِ القَافِيَةِ وَالوَزْنِ.",
+      "en": "Good reading of a line needs knowledge of the rhyme and the metre."
+     },
+     {
+      "ar": "وَيُقْرَأُ الشَّطْرُ الأَوَّلُ، ثُمَّ يُسْكَنُ عَلَى القَافِيَةِ فِي الشَّطْرِ الثَّانِي.",
+      "en": "The first half is read, then a stop is made on the rhyme in the second half."
+     },
+     {
+      "ar": "وَلَا يُقْرَأُ البَيْتُ كَالنَّثْرِ، فَذَلِكَ يُفْسِدُ وَزْنَهُ وَمَعْنَاهُ.",
+      "en": "A line is not read like prose, for that spoils its metre and its meaning."
+     },
+     {
+      "ar": "وَمِنَ الشِّعْرِ حِكْمَةٌ تُحْفَظُ، وَمِنْهُ لَغْوٌ يُتْرَكُ.",
+      "en": "Some poetry is wisdom to be kept, and some is idle talk to be left."
+     },
+     {
+      "ar": "وَالشَّاعِرُ المُؤْمِنُ يُدَافِعُ عَنِ الحَقِّ بِكَلِمَتِهِ، وَلَا يَهْجُو بِلَا حَقٍّ.",
+      "en": "The believing poet defends the truth with his word, and does not satirise without right."
+     },
+     {
+      "ar": "فَاقْرَأِ البَيْتَ بِوَزْنِهِ وَقَافِيَتِهِ، وَخُذْ مِنْهُ الحِكْمَةَ، وَاتْرُكْ لَغْوَهُ.",
+      "en": "So read the line with its metre and rhyme, take its wisdom, and leave its idle talk."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مِمَّ يَتَكَوَّنُ البَيْتُ فِي الشِّعْرِ القَدِيمِ؟",
+       "en": "Of what is a line made in classical poetry?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "شَطْرَيْنِ وَقَافِيَةٍ وَبَحْرٍ.",
+       "en": "Two halves, a rhyme and a metre."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا نَفَى اللهُ عَنِ النَّبِيِّ ﷺ فِي الآيَةِ؟",
+       "en": "What did Allah deny of the Prophet ﷺ in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَفَى عَنْهُ الشِّعْرَ.",
+       "en": "He denied poetry of him."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا أَثْبَتَ اللهُ لَهُ؟",
+       "en": "What did Allah affirm for him?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَثْبَتَ لَهُ الذِّكْرَ وَالقُرْآنَ المُبِينَ.",
+       "en": "He affirmed for him the reminder and the clear Quran."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَنِ اسْتُثْنِيَ مِنَ الشُّعَرَاءِ؟",
+       "en": "Who was excepted among the poets?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَذَكَرُوا اللهَ كَثِيرًا.",
+       "en": "Those who believe, do righteous deeds and remember Allah often."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلِ الشِّعْرُ مَذْمُومٌ لِنَفْسِهِ؟",
+       "en": "Is poetry blameworthy in itself?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، يُذَمُّ مَا فِيهِ مِنْ كَذِبٍ أَوْ أَذًى.",
+       "en": "No, what is blamed is the falsehood or harm in it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الَّذِي تَحْتَاجُهُ القِرَاءَةُ الجَيِّدَةُ لِلْبَيْتِ؟",
+       "en": "What does good reading of a line need?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَعْرِفَةَ القَافِيَةِ وَالوَزْنِ.",
+       "en": "Knowledge of the rhyme and the metre."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُقْرَأُ الشَّطْرَانِ؟",
+       "en": "How are the two halves read?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُقْرَأُ الأَوَّلُ، ثُمَّ يُسْكَنُ عَلَى القَافِيَةِ فِي الثَّانِي.",
+       "en": "The first is read, then a stop is made on the rhyme in the second."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا لَا يُقْرَأُ البَيْتُ كَالنَّثْرِ؟",
+       "en": "Why is a line not read like prose?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِأَنَّ ذَلِكَ يُفْسِدُ وَزْنَهُ وَمَعْنَاهُ.",
+       "en": "Because that spoils its metre and its meaning."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا نَوْعَا الشِّعْرِ فِي الدَّرْسِ؟",
+       "en": "What are the two kinds of poetry in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "حِكْمَةٌ تُحْفَظُ، وَلَغْوٌ يُتْرَكُ.",
+       "en": "Wisdom to be kept, and idle talk to be left."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُدَافِعُ الشَّاعِرُ المُؤْمِنُ؟",
+       "en": "How does the believing poet defend?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِكَلِمَتِهِ عَنِ الحَقِّ، وَلَا يَهْجُو بِلَا حَقٍّ.",
+       "en": "With his word for the truth, and he does not satirise without right."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خُلَاصَةُ الدَّرْسِ؟",
+       "en": "What is the lesson's summary?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَقْرَأُ البَيْتَ بِوَزْنِهِ وَقَافِيَتِهِ، وَنَأْخُذُ حِكْمَتَهُ وَنَتْرُكُ لَغْوَهُ.",
+       "en": "We read the line with its metre and rhyme, take its wisdom and leave its idle talk."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 24,
@@ -11702,7 +13566,12 @@
     "surahAr": "سُورَةُ النَّحۡلِ",
     "ayah": 90,
     "ar": "۞ إِنَّ ٱللَّهَ يَأْمُرُ بِٱلْعَدْلِ وَٱلْإِحْسَٰنِ وَإِيتَآئِ ذِى ٱلْقُرْبَىٰ وَيَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ وَٱلْبَغْىِ ۚ يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ",
-    "en": "Indeed, Allah orders justice and good conduct and giving to relatives and forbids immorality and bad conduct and oppression. He admonishes you that perhaps you will be reminded."
+    "en": "Indeed, Allah orders justice and good conduct and giving to relatives and forbids immorality and bad conduct and oppression. He admonishes you that perhaps you will be reminded.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/16/90"
+    }
    },
    "review": {
     "words": [
@@ -11943,9 +13812,237 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "نَثْر",
+      "en": "prose",
+      "pron": "nathr"
+     },
+     {
+      "ar": "حِكْمَة",
+      "en": "maxim, wisdom",
+      "pron": "ḥikma"
+     },
+     {
+      "ar": "مَثَل",
+      "en": "proverb",
+      "pron": "mathal"
+     },
+     {
+      "ar": "سَجْع",
+      "en": "rhymed prose",
+      "pron": "sajʿ"
+     },
+     {
+      "ar": "مَوْعِظَة",
+      "en": "admonition",
+      "pron": "mawʿiẓa"
+     },
+     {
+      "ar": "إِيجَاز",
+      "en": "brevity",
+      "pron": "ījāz"
+     },
+     {
+      "ar": "تَشْبِيه",
+      "en": "simile",
+      "pron": "tashbīh"
+     },
+     {
+      "ar": "بَلَاغَة",
+      "en": "rhetoric",
+      "pron": "balāgha"
+     },
+     {
+      "ar": "مَقَام",
+      "en": "occasion",
+      "pron": "maqām"
+     },
+     {
+      "ar": "عِظَة",
+      "en": "lesson, warning",
+      "pron": "ʿiẓa"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "النَّثْرُ التُّرَاثِيُّ أَكْثَرُهُ حِكَمٌ وَمَوَاعِظُ، تُحْفَظُ لِقِصَرِهَا وَقُوَّةِ مَعْنَاهَا.",
+      "en": "Classical prose is mostly maxims and admonitions, kept for their brevity and the strength of their meaning."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «وَتِلْكَ الْأَمْثَالُ نَضْرِبُهَا لِلنَّاسِ وَمَا يَعْقِلُهَا إِلَّا الْعَالِمُونَ».",
+      "en": "Allah said: \"And these examples We present to the people, but none will understand them except those of knowledge.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/29/43"
+      }
+     },
+     {
+      "ar": "فَالمَثَلُ يُقَرِّبُ المَعْنَى، وَعَقْلُهُ يَحْتَاجُ إِلَى عِلْمٍ.",
+      "en": "A proverb brings the meaning near, and understanding it needs knowledge."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ».",
+      "en": "The Prophet ﷺ said: \"And a good word is a charity.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:2989"
+      }
+     },
+     {
+      "ar": "فَالكَلِمَةُ القَلِيلَةُ النَّافِعَةُ خَيْرٌ مِنْ كَثِيرٍ لَا يُفِيدُ.",
+      "en": "A few useful words are better than much that does not benefit."
+     },
+     {
+      "ar": "وَالحِكْمَةُ تَجْمَعُ المَعْنَى الكَبِيرَ فِي لَفْظٍ قَصِيرٍ، وَهَذَا سِرُّ بَقَائِهَا.",
+      "en": "A maxim gathers a great meaning in a short wording, and this is the secret of its survival."
+     },
+     {
+      "ar": "وَأَكْثَرُهَا بُنِيَ عَلَى تَشْبِيهٍ أَوْ مُقَابَلَةٍ، فَيَثْبُتُ فِي الذِّكْرِ.",
+      "en": "Most of it is built on a simile or a contrast, so it stays in memory."
+     },
+     {
+      "ar": "وَمِنْهَا مَا جَاءَ مَسْجُوعًا، يُطْرِبُ السَّمْعَ وَلَا يَشْغَلُ المَعْنَى.",
+      "en": "Some of it comes in rhymed prose, pleasing the ear without distracting from the meaning."
+     },
+     {
+      "ar": "وَلَا يُحْفَظُ مِنَ الحِكَمِ إِلَّا مَا صَحَّ مَعْنَاهُ وَلَمْ يُخَالِفْ شَرْعًا.",
+      "en": "Of maxims, only what has a sound meaning and does not oppose the law is kept."
+     },
+     {
+      "ar": "وَالخَطَأُ فِي نَقْلِ الحِكْمَةِ يُفْسِدُهَا، فَتُنْقَلُ بِلَفْظِهَا وَمَعْنَاهَا.",
+      "en": "Error in transmitting a maxim spoils it, so it is carried with its wording and its meaning."
+     },
+     {
+      "ar": "فَاقْرَأِ الحِكَمَ بِتَمَهُّلٍ، وَخُذْ مَا صَحَّ مِنْهَا، وَاعْمَلْ بِهِ قَبْلَ أَنْ تَنْقُلَهُ.",
+      "en": "So read maxims slowly, take what is sound of them, and act on it before transmitting it."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مِمَّ يَتَكَوَّنُ النَّثْرُ التُّرَاثِيُّ فِي الدَّرْسِ؟",
+       "en": "Of what is classical prose made in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مِنْ حِكَمٍ وَمَوَاعِظَ قَصِيرَةٍ قَوِيَّةِ المَعْنَى.",
+       "en": "Of maxims and admonitions, short with strong meaning."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا وَظِيفَةُ المَثَلِ فِي الآيَةِ؟",
+       "en": "What is the role of a proverb in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُضْرَبُ لِلنَّاسِ لِيُقَرِّبَ المَعْنَى، وَلَا يَعْقِلُهُ إِلَّا العَالِمُونَ.",
+       "en": "It is presented to people to bring the meaning near, and none understands it except those of knowledge."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَجْرُ الكَلِمَةِ الطَّيِّبَةِ فِي الحَدِيثِ؟",
+       "en": "What is the reward of a good word in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "هِيَ صَدَقَةٌ.",
+       "en": "It is a charity."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيُّهُمَا خَيْرٌ: كَلِمَةٌ قَلِيلَةٌ نَافِعَةٌ أَمْ كَثِيرٌ لَا يُفِيدُ؟",
+       "en": "Which is better: a few useful words or much that does not benefit?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الكَلِمَةُ القَلِيلَةُ النَّافِعَةُ خَيْرٌ.",
+       "en": "A few useful words are better."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا سِرُّ بَقَاءِ الحِكْمَةِ؟",
+       "en": "What is the secret of a maxim's survival?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تَجْمَعُ المَعْنَى الكَبِيرَ فِي لَفْظٍ قَصِيرٍ.",
+       "en": "It gathers a great meaning in a short wording."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "عَلَى مَاذَا بُنِيَ أَكْثَرُ الحِكَمِ؟",
+       "en": "On what are most maxims built?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "عَلَى تَشْبِيهٍ أَوْ مُقَابَلَةٍ، فَتَثْبُتُ فِي الذِّكْرِ.",
+       "en": "On a simile or a contrast, so they stay in memory."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَثَرُ السَّجْعِ فِي الحِكْمَةِ؟",
+       "en": "What is the effect of rhymed prose in a maxim?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُطْرِبُ السَّمْعَ وَلَا يَشْغَلُ المَعْنَى.",
+       "en": "It pleases the ear without distracting from the meaning."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيُّ حِكْمَةٍ تُحْفَظُ؟",
+       "en": "Which maxim is kept?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَا صَحَّ مَعْنَاهُ وَلَمْ يُخَالِفْ شَرْعًا.",
+       "en": "What has a sound meaning and does not oppose the law."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خَطَرُ الخَطَأِ فِي نَقْلِ الحِكْمَةِ؟",
+       "en": "What is the danger of error in transmitting a maxim?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُفْسِدُهَا، فَتُنْقَلُ بِلَفْظِهَا وَمَعْنَاهَا.",
+       "en": "It spoils it; it is carried with its wording and meaning."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُقْرَأُ الحِكَمُ؟",
+       "en": "How are maxims read?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِتَمَهُّلٍ، وَيُؤْخَذُ الصَّحِيحُ مِنْهَا.",
+       "en": "Slowly, and what is sound is taken."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَتَى تُنْقَلُ الحِكْمَةُ؟",
+       "en": "When is a maxim transmitted?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بَعْدَ العَمَلِ بِهَا.",
+       "en": "After acting on it."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 24,
@@ -13089,12 +15186,17 @@
     ]
    },
    "quran": {
-    "ref": "3:185",
-    "surah": "Aal-i-Imraan",
-    "surahAr": "سُورَةُ آلِ عِمۡرَانَ",
-    "ayah": 185,
-    "ar": "كُلُّ نَفْسٍۢ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ ٱلْقِيَٰمَةِ ۖ فَمَن زُحْزِحَ عَنِ ٱلنَّارِ وَأُدْخِلَ ٱلْجَنَّةَ فَقَدْ فَازَ ۗ وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا مَتَٰعُ ٱلْغُرُورِ",
-    "en": "Every soul will taste death, and you will only be given your full reward on the Day of Resurrection."
+    "ref": "57:20",
+    "surah": "Al-Hadid",
+    "surahAr": "سُورَةُ الحَدِيدِ",
+    "ayah": 20,
+    "ar": "ٱعْلَمُوٓا۟ أَنَّمَا ٱلْحَيَوٰةُ ٱلدُّنْيَا لَعِبٌۭ وَلَهْوٌۭ وَزِينَةٌۭ وَتَفَاخُرٌۢ بَيْنَكُمْ وَتَكَاثُرٌۭ فِى ٱلْأَمْوَٰلِ وَٱلْأَوْلَٰدِ ۖ كَمَثَلِ غَيْثٍ أَعْجَبَ ٱلْكُفَّارَ نَبَاتُهُۥ ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصْفَرًّۭا ثُمَّ يَكُونُ حُطَٰمًۭا ۖ وَفِى ٱلْءَاخِرَةِ عَذَابٌۭ شَدِيدٌۭ وَمَغْفِرَةٌۭ مِّنَ ٱللَّهِ وَرِضْوَٰنٌۭ ۚ وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا مَتَٰعُ ٱلْغُرُورِ",
+    "en": "Know that the life of this world is but amusement and diversion and adornment and boasting to one another and competition in increase of wealth and children - like the example of a rain whose [resulting] plant growth pleases the tillers; then it dries and you see it turned yellow; then it becomes [scattered] debris. And in the Hereafter is severe punishment and forgiveness from Allah and approval. And what is the worldly life except the enjoyment of delusion.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/57/20"
+    }
    },
    "review": {
     "words": [
@@ -13335,9 +15437,237 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "نَثْرٌ مُعَاصِر",
+      "en": "contemporary prose",
+      "pron": "nathr muʿāṣir"
+     },
+     {
+      "ar": "فِقْرَة",
+      "en": "paragraph",
+      "pron": "fiqra"
+     },
+     {
+      "ar": "فِكْرَة",
+      "en": "idea",
+      "pron": "fikra"
+     },
+     {
+      "ar": "تَرَابُط",
+      "en": "cohesion",
+      "pron": "tarābuṭ"
+     },
+     {
+      "ar": "شَاشَة",
+      "en": "screen",
+      "pron": "shāsha"
+     },
+     {
+      "ar": "وَقْت",
+      "en": "time",
+      "pron": "waqt"
+     },
+     {
+      "ar": "فَرَاغ",
+      "en": "free time",
+      "pron": "farāgh"
+     },
+     {
+      "ar": "حَسْرَة",
+      "en": "regret",
+      "pron": "ḥasra"
+     },
+     {
+      "ar": "أَثَر",
+      "en": "effect",
+      "pron": "athar"
+     },
+     {
+      "ar": "تَرْشِيد",
+      "en": "wise management",
+      "pron": "tarshīd"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "النَّثْرُ المُعَاصِرُ فِقْرَةٌ لِفِكْرَةٍ وَاحِدَةٍ، لَا فِكْرَتَانِ فِي فِقْرَةٍ.",
+      "en": "Contemporary prose is one paragraph for one idea, not two ideas in one paragraph."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «نَرْفَعُ دَرَجَاتٍ مَنْ نَشَاءُ وَفَوْقَ كُلِّ ذِي عِلْمٍ عَلِيمٌ».",
+      "en": "Allah said: \"We raise in degrees whom We will, but over every possessor of knowledge is one more knowing.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/12/76"
+      }
+     },
+     {
+      "ar": "فَكُلُّ كَاتِبٍ فَوْقَهُ مَنْ يَعْلَمُ أَكْثَرَ، وَهَذَا يُعِينُ عَلَى التَّوَاضُعِ.",
+      "en": "Every writer has above him one who knows more, and this helps towards humility."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ».",
+      "en": "The Prophet ﷺ said: \"Two blessings in which many people are cheated: health and free time.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:6412"
+      }
+     },
+     {
+      "ar": "فَالوَقْتُ رَأْسُ المَالِ، وَالشَّاشَةُ تَأْخُذُهُ سَاعَاتٍ بِلَا أَثَرٍ.",
+      "en": "Time is capital, and the screen takes it in hours with no trace."
+     },
+     {
+      "ar": "وَالفِقْرَةُ الجَيِّدَةُ تَبْدَأُ بِجُمْلَةٍ تَحْمِلُ الفِكْرَةَ، ثُمَّ تُفَسِّرُهَا، ثُمَّ تُخْتَمُ.",
+      "en": "A good paragraph begins with a sentence carrying the idea, then explains it, then closes."
+     },
+     {
+      "ar": "وَلَا تُخْلَطُ الفِكْرَتَانِ فِي فِقْرَةٍ، فَالقَارِئُ يَتْعَبُ وَيَتْرُكُ النَّصَّ.",
+      "en": "Two ideas are not mixed in one paragraph, for the reader tires and leaves the text."
+     },
+     {
+      "ar": "وَالطُّولُ لَيْسَ فَضِيلَةً، فَرُبَّ نَصٍّ قَصِيرٍ أَبْلَغُ مِنْ طَوِيلٍ.",
+      "en": "Length is not a virtue, for many a short text is more eloquent than a long one."
+     },
+     {
+      "ar": "وَمَنْ كَتَبَ لِلنَّاسِ كَتَبَ بِقَدْرِ عُقُولِهِمْ، وَلَا يَسْتَعْلِي عَلَيْهِمْ بِلُغَتِهِ.",
+      "en": "Whoever writes for people writes according to their understanding, and does not rise above them with his language."
+     },
+     {
+      "ar": "وَالنَّصُّ الجَيِّدُ يُقْرَأُ مَرَّةً ثَانِيَةً، وَالنَّصُّ الرَّدِيءُ يُتْرَكُ فِي أَوَّلِ سَطْرٍ.",
+      "en": "A good text is read a second time, and a bad text is left at the first line."
+     },
+     {
+      "ar": "فَاكْتُبْ فِكْرَةً وَاحِدَةً فِي فِقْرَةٍ، وَاحْفَظْ وَقْتَكَ مِنَ الشَّاشَةِ، وَكُنْ مُتَوَاضِعًا.",
+      "en": "So write one idea in one paragraph, guard your time from the screen, and be humble."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا بِنَاءُ النَّثْرِ المُعَاصِرِ فِي الدَّرْسِ؟",
+       "en": "What is the structure of contemporary prose in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "فِقْرَةٌ لِفِكْرَةٍ وَاحِدَةٍ.",
+       "en": "One paragraph for one idea."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا قَالَ اللهُ عَنْ أَهْلِ العِلْمِ فِي الآيَةِ؟",
+       "en": "What did Allah say about the people of knowledge in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "«وَفَوْقَ كُلِّ ذِي عِلْمٍ عَلِيمٌ».",
+       "en": "\"Over every possessor of knowledge is one more knowing.\""
+      }
+     },
+     {
+      "prompt": {
+       "ar": "إِلَامَ يَدْعُو هَذَا الكَاتِبَ؟",
+       "en": "To what does this call the writer?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "إِلَى التَّوَاضُعِ.",
+       "en": "To humility."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا النِّعْمَتَانِ المَغْبُونُ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ؟",
+       "en": "What are the two blessings in which many are cheated?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الصِّحَّةُ وَالفَرَاغُ.",
+       "en": "Health and free time."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَثَرُ الشَّاشَةِ فِي الوَقْتِ؟",
+       "en": "What is the screen's effect on time?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تَأْخُذُ سَاعَاتٍ بِلَا أَثَرٍ.",
+       "en": "It takes hours with no trace."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُبْنَى الفِقْرَةُ الجَيِّدَةُ؟",
+       "en": "How is a good paragraph built?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "جُمْلَةٌ تَحْمِلُ الفِكْرَةَ، ثُمَّ تَفْسِيرٌ، ثُمَّ خَاتِمَةٌ.",
+       "en": "A sentence carrying the idea, then explanation, then a close."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا لَا تُخْلَطُ الفِكْرَتَانِ فِي فِقْرَةٍ؟",
+       "en": "Why are two ideas not mixed in one paragraph?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِأَنَّ القَارِئَ يَتْعَبُ وَيَتْرُكُ النَّصَّ.",
+       "en": "Because the reader tires and leaves the text."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلِ الطُّولُ فَضِيلَةٌ؟",
+       "en": "Is length a virtue?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، رُبَّ نَصٍّ قَصِيرٍ أَبْلَغُ مِنْ طَوِيلٍ.",
+       "en": "No, many a short text is more eloquent than a long one."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُكْتَبُ لِلنَّاسِ؟",
+       "en": "How does one write for people?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِقَدْرِ عُقُولِهِمْ، بِلَا اسْتِعْلَاءٍ.",
+       "en": "According to their understanding, without rising above them."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُعْرَفُ النَّصُّ الجَيِّدُ مِنَ الرَّدِيءِ؟",
+       "en": "How is a good text known from a bad one?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الجَيِّدُ يُقْرَأُ مَرَّةً ثَانِيَةً، وَالرَّدِيءُ يُتْرَكُ فِي أَوَّلِ سَطْرٍ.",
+       "en": "The good is read a second time, and the bad is left at the first line."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خُلَاصَةُ الدَّرْسِ؟",
+       "en": "What is the lesson's summary?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "فِكْرَةٌ وَاحِدَةٌ فِي فِقْرَةٍ، وَحِفْظُ الوَقْتِ، وَتَوَاضُعٌ.",
+       "en": "One idea in one paragraph, guarding time, and humility."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 24,
@@ -14498,7 +16828,12 @@
     "surahAr": "سُورَةُ طه",
     "ayah": 114,
     "ar": "فَتَعَٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًۭا",
-    "en": "and say, My Lord, increase me in knowledge."
+    "en": "and say, My Lord, increase me in knowledge.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/20/114"
+    }
    },
    "review": {
     "words": [
@@ -14739,9 +17074,237 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "خِطَاب",
+      "en": "speech, address",
+      "pron": "khiṭāb"
+     },
+     {
+      "ar": "مُحَاضَرَة",
+      "en": "lecture",
+      "pron": "muḥāḍara"
+     },
+     {
+      "ar": "مُنَاقَشَة",
+      "en": "discussion",
+      "pron": "munāqasha"
+     },
+     {
+      "ar": "بَيَان",
+      "en": "clear expression",
+      "pron": "bayān"
+     },
+     {
+      "ar": "إِيجَاز",
+      "en": "brevity",
+      "pron": "ījāz"
+     },
+     {
+      "ar": "اسْتِشْهَاد",
+      "en": "citing evidence",
+      "pron": "istishhād"
+     },
+     {
+      "ar": "مُقَدِّمَة",
+      "en": "introduction",
+      "pron": "muqaddima"
+     },
+     {
+      "ar": "خَاتِمَة",
+      "en": "conclusion",
+      "pron": "khātima"
+     },
+     {
+      "ar": "إِصْغَاء",
+      "en": "attentive listening",
+      "pron": "iṣghāʾ"
+     },
+     {
+      "ar": "وَقَار",
+      "en": "dignity",
+      "pron": "waqār"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الكَلَامُ الشَّفَوِيُّ بِنَاءٌ: مُقَدِّمَةٌ، ثُمَّ ثَلَاثُ أَفْكَارٍ، ثُمَّ خَاتِمَةٌ.",
+      "en": "Spoken speech is a structure: an introduction, then three ideas, then a conclusion."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «وَلَا تَسْتَوِي الْحَسَنَةُ وَلَا السَّيِّئَةُ، ادْفَعْ بِالَّتِي هِيَ أَحْسَنُ».",
+      "en": "Allah said: \"And not equal are the good deed and the bad: repel evil by that which is better.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/41/34"
+      }
+     },
+     {
+      "ar": "فَالكَلِمَةُ الحَسَنَةُ تَرُدُّ العَدَاوَةَ، وَالكَلِمَةُ الخَشِنَةُ تُثِيرُهَا.",
+      "en": "A good word repels enmity, and a harsh word stirs it."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «إِنَّ مِنَ الْبَيَانِ لَسِحْرًا».",
+      "en": "The Prophet ﷺ said: \"Indeed some eloquence is magic.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:5767"
+      }
+     },
+     {
+      "ar": "فَالبَيَانُ القَوِيُّ يَأْخُذُ القَلْبَ، فَلْيَكُنْ فِي حَقٍّ لَا فِي بَاطِلٍ.",
+      "en": "Strong expression takes the heart, so let it be in truth, not in falsehood."
+     },
+     {
+      "ar": "وَالثَّلَاثُ دَقَائِقَ تُبْنَى عَلَى ثَلَاثِ أَفْكَارٍ لَا أَكْثَرَ، لِأَنَّ السَّامِعَ لَا يَحْمِلُ أَكْثَرَ.",
+      "en": "Three minutes are built on three ideas no more, for the listener does not carry more."
+     },
+     {
+      "ar": "وَلِكُلِّ فِكْرَةٍ دَلِيلٌ أَوْ مِثَالٌ وَاقِعِيٌّ، فَالكَلَامُ بِلَا دَلِيلٍ دَعْوَى.",
+      "en": "Each idea has evidence or a real example, for speech without evidence is a claim."
+     },
+     {
+      "ar": "وَالإِصْغَاءُ قَبْلَ الكَلَامِ، فَمَنْ لَمْ يَسْمَعْ لَمْ يُحْسِنِ الجَوَابَ.",
+      "en": "Listening comes before speaking, for whoever has not listened does not answer well."
+     },
+     {
+      "ar": "وَلَا يُقَاطِعُ المُتَكَلِّمَ، وَلَا يَرْفَعُ صَوْتَهُ فَوْقَ صَوْتِهِ.",
+      "en": "He does not interrupt the speaker, nor raise his voice above his."
+     },
+     {
+      "ar": "وَالوَقَارُ فِي الحَرَكَةِ وَالصَّوْتِ مِنَ الكَلَامِ الحَسَنِ.",
+      "en": "Dignity in movement and voice is part of good speech."
+     },
+     {
+      "ar": "فَأَعِدَّ ثَلَاثَ أَفْكَارٍ بِأَدِلَّتِهَا، وَتَكَلَّمْ بِوَقَارٍ، وَادْفَعْ بِالَّتِي هِيَ أَحْسَنُ.",
+      "en": "So prepare three ideas with their evidence, speak with dignity, and repel with what is better."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُبْنَى الكَلَامُ الشَّفَوِيُّ؟",
+       "en": "How is spoken speech built?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مُقَدِّمَةٌ، ثُمَّ ثَلَاثُ أَفْكَارٍ، ثُمَّ خَاتِمَةٌ.",
+       "en": "An introduction, then three ideas, then a conclusion."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا أَمَرَ اللهُ فِي الآيَةِ؟",
+       "en": "What did Allah command in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَمَرَ بِدَفْعِ السَّيِّئَةِ بِالَّتِي هِيَ أَحْسَنُ.",
+       "en": "He commanded repelling evil with what is better."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَثَرُ الكَلِمَةِ الحَسَنَةِ وَالخَشِنَةِ؟",
+       "en": "What is the effect of a good word and a harsh one?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الحَسَنَةُ تَرُدُّ العَدَاوَةَ، وَالخَشِنَةُ تُثِيرُهَا.",
+       "en": "The good repels enmity, and the harsh stirs it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ عَنِ البَيَانِ؟",
+       "en": "What did the Prophet ﷺ say about eloquence?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "«إِنَّ مِنَ البَيَانِ لَسِحْرًا».",
+       "en": "\"Indeed some eloquence is magic.\""
+      }
+     },
+     {
+      "prompt": {
+       "ar": "فِيمَ يَكُونُ البَيَانُ القَوِيُّ؟",
+       "en": "In what should strong expression be?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "فِي حَقٍّ لَا فِي بَاطِلٍ.",
+       "en": "In truth, not in falsehood."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا ثَلَاثُ أَفْكَارٍ لَا أَكْثَرَ؟",
+       "en": "Why three ideas and no more?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِأَنَّ السَّامِعَ لَا يَحْمِلُ أَكْثَرَ.",
+       "en": "Because the listener does not carry more."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الَّذِي يُصَاحِبُ كُلَّ فِكْرَةٍ؟",
+       "en": "What accompanies each idea?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "دَلِيلٌ أَوْ مِثَالٌ وَاقِعِيٌّ.",
+       "en": "Evidence or a real example."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الكَلَامُ بِلَا دَلِيلٍ؟",
+       "en": "What is speech without evidence?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "دَعْوَى.",
+       "en": "A claim."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا يُقَدَّمُ الإِصْغَاءُ عَلَى الكَلَامِ؟",
+       "en": "Why is listening put before speaking?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِأَنَّ مَنْ لَمْ يَسْمَعْ لَمْ يُحْسِنِ الجَوَابَ.",
+       "en": "Because whoever has not listened does not answer well."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَدَبُ المُتَكَلِّمِ مَعَ غَيْرِهِ؟",
+       "en": "What is the speaker's conduct with others?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا يُقَاطِعُ وَلَا يَرْفَعُ صَوْتَهُ فَوْقَ صَوْتِهِ.",
+       "en": "He does not interrupt nor raise his voice above his."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مِنْ أَيْنَ يَكُونُ الوَقَارُ؟",
+       "en": "Where does dignity come from?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مِنَ الحَرَكَةِ وَالصَّوْتِ، وَهُوَ مِنَ الكَلَامِ الحَسَنِ.",
+       "en": "From movement and voice, and it is part of good speech."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 24,
@@ -15903,7 +18466,12 @@
     "surahAr": "سُورَةُ الإِسۡرَاءِ",
     "ayah": 53,
     "ar": "وَقُل لِّعِبَادِى يَقُولُوا۟ ٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ ٱلشَّيْطَٰنَ يَنزَغُ بَيْنَهُمْ ۚ إِنَّ ٱلشَّيْطَٰنَ كَانَ لِلْإِنسَٰنِ عَدُوًّۭا مُّبِينًۭا",
-    "en": "And tell My servants to say that which is best. Indeed, Satan induces dissension among them. Indeed ever is Satan, to man, a manifest enemy."
+    "en": "And tell My servants to say that which is best. Indeed, Satan induces dissension among them. Indeed ever is Satan, to man, a manifest enemy.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/17/53"
+    }
    },
    "review": {
     "words": [
@@ -16144,9 +18712,237 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "مَقَال",
+      "en": "essay",
+      "pron": "maqāl"
+     },
+     {
+      "ar": "أُطْرُوحَة",
+      "en": "thesis",
+      "pron": "uṭrūḥa"
+     },
+     {
+      "ar": "حُجَّة",
+      "en": "argument",
+      "pron": "ḥujja"
+     },
+     {
+      "ar": "بُرْهَان",
+      "en": "proof",
+      "pron": "burhān"
+     },
+     {
+      "ar": "دَلِيل",
+      "en": "evidence",
+      "pron": "dalīl"
+     },
+     {
+      "ar": "مُعَارِض",
+      "en": "opponent",
+      "pron": "muʿāriḍ"
+     },
+     {
+      "ar": "تَفْنِيد",
+      "en": "refutation",
+      "pron": "tafnīd"
+     },
+     {
+      "ar": "مُقَدِّمَة",
+      "en": "introduction",
+      "pron": "muqaddima"
+     },
+     {
+      "ar": "نَتِيجَة",
+      "en": "conclusion",
+      "pron": "natīja"
+     },
+     {
+      "ar": "إِنْصَاف",
+      "en": "fairness",
+      "pron": "inṣāf"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "المَقَالُ بِحُجَجٍ بِنَاءٌ: أُطْرُوحَةٌ وَاحِدَةٌ، وَحُجَجٌ مَدْعُومَةٌ، ثُمَّ نَتِيجَةٌ.",
+      "en": "An argumentative essay is a structure: one thesis, supported arguments, then a conclusion."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «قُلْ هَاتُوا بُرْهَانَكُمْ إِنْ كُنْتُمْ صَادِقِينَ».",
+      "en": "Allah said: \"Say: produce your proof, if you should be truthful.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/2/111"
+      }
+     },
+     {
+      "ar": "فَطَلَبَ اللهُ البُرْهَانَ مِنْ كُلِّ مُدَّعٍ، وَالدَّعْوَى بِلَا دَلِيلٍ لَا تُقْبَلُ.",
+      "en": "Allah asked every claimant for proof, and a claim without evidence is not accepted."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «سَدِّدُوا وَأَبْشِرُوا».",
+      "en": "The Prophet ﷺ said: \"Aim right and be of good cheer.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:6467"
+      }
+     },
+     {
+      "ar": "فَالتَّسْدِيدُ طَلَبُ الصَّوَابِ فِي القَوْلِ وَالعَمَلِ، وَهُوَ أَوَّلُ شَرْطِ المُحَاجَّةِ.",
+      "en": "Aiming right is seeking correctness in word and deed, and it is the first condition of argument."
+     },
+     {
+      "ar": "وَالحُجَّةُ ثَلَاثَةُ أَجْزَاءٍ: دَعْوَى، وَتَعْلِيلٌ، وَدَلِيلٌ.",
+      "en": "An argument has three parts: a claim, a reason, and evidence."
+     },
+     {
+      "ar": "وَمَنْ نَاقَضَ خَصْمَهُ بِلَا إِنْصَافٍ فَقَدْ خَرَجَ مِنَ العِلْمِ إِلَى الجَدَلِ.",
+      "en": "Whoever contradicts his opponent without fairness has left knowledge for quarrelling."
+     },
+     {
+      "ar": "وَيُذْكَرُ قَوْلُ الخَصْمِ كَمَا هُوَ، ثُمَّ يُنَاقَشُ، فَتَحْرِيفُ الخَصْمِ خِيَانَةٌ.",
+      "en": "The opponent's position is stated as it is, then discussed, for distorting the opponent is betrayal."
+     },
+     {
+      "ar": "وَلَا يُقْبَلُ الِاسْتِشْهَادُ بِنَصٍّ لَمْ يُتَحَقَّقْ، فَالنَّقْلُ بِغَيْرِ تَثَبُّتٍ يُفْسِدُ المَقَالَ.",
+      "en": "Citing a text that has not been verified is not accepted, for transmitting without care spoils the essay."
+     },
+     {
+      "ar": "وَخَيْرُ المَقَالِ مَا انْتَهَى إِلَى نَتِيجَةٍ تُوَافِقُ الأُطْرُوحَةَ مِنْ غَيْرِ تَكَلُّفٍ.",
+      "en": "The best essay ends in a conclusion that matches the thesis without strain."
+     },
+     {
+      "ar": "فَاكْتُبْ أُطْرُوحَةً وَاحِدَةً، وَادْعُمْهَا بِالدَّلِيلِ، وَأَنْصِفْ خَصْمَكَ، وَاخْتِمْ بِنَتِيجَةٍ.",
+      "en": "So write one thesis, support it with evidence, be fair to your opponent, and close with a conclusion."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُبْنَى المَقَالُ بِحُجَجٍ؟",
+       "en": "How is an argumentative essay built?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أُطْرُوحَةٌ وَاحِدَةٌ، وَحُجَجٌ مَدْعُومَةٌ، ثُمَّ نَتِيجَةٌ.",
+       "en": "One thesis, supported arguments, then a conclusion."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا طَلَبَ اللهُ مِنَ المُدَّعِينَ فِي الآيَةِ؟",
+       "en": "What did Allah ask of claimants in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "طَلَبَ البُرْهَانَ.",
+       "en": "He asked for proof."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ تُقْبَلُ الدَّعْوَى بِلَا دَلِيلٍ؟",
+       "en": "Is a claim without evidence accepted?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، لَا تُقْبَلُ.",
+       "en": "No, it is not accepted."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ فِي الحَدِيثِ؟",
+       "en": "What did the Prophet ﷺ say in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "«سَدِّدُوا وَأَبْشِرُوا».",
+       "en": "\"Aim right and be of good cheer.\""
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا مَعْنَى التَّسْدِيدِ؟",
+       "en": "What does aiming right mean?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "طَلَبُ الصَّوَابِ فِي القَوْلِ وَالعَمَلِ.",
+       "en": "Seeking correctness in word and deed."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَجْزَاءُ الحُجَّةِ الثَّلَاثَةُ؟",
+       "en": "What are the three parts of an argument?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "دَعْوَى، وَتَعْلِيلٌ، وَدَلِيلٌ.",
+       "en": "A claim, a reason, and evidence."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حُكْمُ مُنَاقَضَةِ الخَصْمِ بِلَا إِنْصَافٍ؟",
+       "en": "What of contradicting the opponent without fairness?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "خُرُوجٌ مِنَ العِلْمِ إِلَى الجَدَلِ.",
+       "en": "It is leaving knowledge for quarrelling."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُذْكَرُ قَوْلُ الخَصْمِ؟",
+       "en": "How is the opponent's position stated?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "كَمَا هُوَ، ثُمَّ يُنَاقَشُ، فَتَحْرِيفُهُ خِيَانَةٌ.",
+       "en": "As it is, then discussed, for distorting it is betrayal."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ يُسْتَشْهَدُ بِنَصٍّ لَمْ يُتَحَقَّقْ؟",
+       "en": "Is a text that has not been verified cited?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، فَالنَّقْلُ بِغَيْرِ تَثَبُّتٍ يُفْسِدُ المَقَالَ.",
+       "en": "No, for transmitting without care spoils the essay."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خَيْرُ المَقَالِ؟",
+       "en": "What is the best essay?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَا انْتَهَى إِلَى نَتِيجَةٍ تُوَافِقُ الأُطْرُوحَةَ بِلَا تَكَلُّفٍ.",
+       "en": "One that ends in a conclusion matching the thesis without strain."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خُلَاصَةُ الدَّرْسِ؟",
+       "en": "What is the lesson's summary?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أُطْرُوحَةٌ وَاحِدَةٌ، وَدَلِيلٌ، وَإِنْصَافٌ، وَنَتِيجَةٌ.",
+       "en": "One thesis, evidence, fairness, and a conclusion."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 25,
@@ -16886,7 +19682,12 @@
     "surahAr": "سُورَةُ النَّحۡلِ",
     "ayah": 43,
     "ar": "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ إِلَّا رِجَالًۭا نُّوحِىٓ إِلَيْهِمْ ۚ فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
-    "en": "And We sent not before you, [O Muhammad], except men to whom We revealed [the message], so ask the people of the message if you do not know."
+    "en": "And We sent not before you, [O Muhammad], except men to whom We revealed [the message], so ask the people of the message if you do not know.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/16/43"
+    }
    },
    "review": {
     "words": [
@@ -16941,9 +19742,237 @@
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "إِعْرَاب",
+      "en": "parsing",
+      "pron": "iʿrāb"
+     },
+     {
+      "ar": "مُبْتَدَأ",
+      "en": "subject of a nominal sentence",
+      "pron": "mubtadaʾ"
+     },
+     {
+      "ar": "خَبَر",
+      "en": "predicate",
+      "pron": "khabar"
+     },
+     {
+      "ar": "فَاعِل",
+      "en": "doer",
+      "pron": "fāʿil"
+     },
+     {
+      "ar": "مَفْعُول",
+      "en": "object",
+      "pron": "mafʿūl"
+     },
+     {
+      "ar": "نَعْت",
+      "en": "adjective",
+      "pron": "naʿt"
+     },
+     {
+      "ar": "حَال",
+      "en": "circumstantial accusative",
+      "pron": "ḥāl"
+     },
+     {
+      "ar": "تَمْيِيز",
+      "en": "specifying accusative",
+      "pron": "tamyīz"
+     },
+     {
+      "ar": "لِسَان",
+      "en": "tongue, language",
+      "pron": "lisān"
+     },
+     {
+      "ar": "مُبِين",
+      "en": "clear",
+      "pron": "mubīn"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الإِعْرَابُ رَدُّ الكَلِمَةِ إِلَى مَوْضِعِهَا فِي الجُمْلَةِ، لَا تَشْكِيلُ آخِرِهَا فَقَطْ.",
+      "en": "Parsing is returning a word to its place in the sentence, not merely vowel-marking its end."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «وَهَذَا لِسَانٌ عَرَبِيٌّ مُبِينٌ».",
+      "en": "Allah said: \"And this is a clear Arabic tongue.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/16/103"
+      }
+     },
+     {
+      "ar": "فَوَصَفَ اللهُ القُرْآنَ بِأَنَّهُ بِلِسَانٍ عَرَبِيٍّ مُبِينٍ، فَفَهْمُهُ يَحْتَاجُ هَذِهِ اللُّغَةَ.",
+      "en": "Allah described the Quran as in a clear Arabic tongue, so understanding it needs this language."
+     },
+     {
+      "ar": "وَقَالَ اللهُ تَعَالَى: «قُرْآنًا عَرَبِيًّا غَيْرَ ذِي عِوَجٍ».",
+      "en": "Allah said: \"An Arabic Quran, without any deviance.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/39/28"
+      }
+     },
+     {
+      "ar": "فَلَا عِوَجَ فِي لَفْظِهِ وَلَا فِي مَعْنَاهُ، وَالإِعْرَابُ يَكْشِفُ هَذَا النَّظْمَ.",
+      "en": "There is no deviance in its wording nor its meaning, and parsing uncovers this arrangement."
+     },
+     {
+      "ar": "وَخُطُوَاتُ الإِعْرَابِ أَرْبَعٌ: نَوْعُ الكَلِمَةِ، ثُمَّ وَظِيفَتُهَا، ثُمَّ حَالَتُهَا، ثُمَّ عَلَامَتُهَا.",
+      "en": "The steps of parsing are four: the kind of word, then its function, then its case, then its sign."
+     },
+     {
+      "ar": "وَلَا يُعْرَبُ لَفْظٌ قَبْلَ فَهْمِ المَعْنَى، فَالإِعْرَابُ خِدْمَةٌ لِلْمَعْنَى.",
+      "en": "A word is not parsed before the meaning is understood, for parsing serves the meaning."
+     },
+     {
+      "ar": "وَخَطَأُ الإِعْرَابِ قَدْ يُغَيِّرُ الحُكْمَ، كَمَا فِي «إِنَّ» وَ«أَنَّ».",
+      "en": "An error in parsing may change the ruling, as in \"inna\" and \"anna\"."
+     },
+     {
+      "ar": "وَمَنْ أَعْرَبَ بِلَا عِلْمٍ بِالقَاعِدَةِ خَبَطَ، وَمَنْ حَفِظَ القَاعِدَةَ بِلَا مَعْنًى لَمْ يَفْهَمْ.",
+      "en": "Whoever parses without knowing the rule blunders, and whoever memorises the rule without meaning does not understand."
+     },
+     {
+      "ar": "وَالتَّمَرُّنُ عَلَى الإِعْرَابِ يُثَبِّتُ قَوَاعِدَ النَّحْوِ فِي الذِّهْنِ.",
+      "en": "Practice in parsing fixes the rules of grammar in the mind."
+     },
+     {
+      "ar": "فَأَعْرِبْ بَعْدَ أَنْ تَفْهَمَ، وَاعْلَمْ أَنَّ اللِّسَانَ العَرَبِيَّ خِدْمَةٌ لِكِتَابِ اللهِ.",
+      "en": "So parse after you understand, and know that the Arabic tongue is a service to the Book of Allah."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا الإِعْرَابُ فِي الدَّرْسِ؟",
+       "en": "What is parsing in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "رَدُّ الكَلِمَةِ إِلَى مَوْضِعِهَا فِي الجُمْلَةِ.",
+       "en": "Returning a word to its place in the sentence."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلِ الإِعْرَابُ تَشْكِيلُ آخِرِ الكَلِمَةِ فَقَطْ؟",
+       "en": "Is parsing only vowel-marking the word's end?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، هُوَ بَيَانُ مَوْضِعِهَا، وَالتَّشْكِيلُ بَعْضُهُ.",
+       "en": "No, it is showing its place, and vowel-marking is part of it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ وَصَفَ اللهُ القُرْآنَ فِي الآيَةِ الأُولَى؟",
+       "en": "How did Allah describe the Quran in the first verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِأَنَّهُ بِلِسَانٍ عَرَبِيٍّ مُبِينٍ.",
+       "en": "As in a clear Arabic tongue."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا نَفَى اللهُ عَنِ القُرْآنِ فِي الآيَةِ الثَّانِيَةِ؟",
+       "en": "What did Allah deny of the Quran in the second verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَفَى عَنْهُ العِوَجَ فِي لَفْظِهِ وَمَعْنَاهُ.",
+       "en": "He denied any deviance in its wording and meaning."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خُطُوَاتُ الإِعْرَابِ الأَرْبَعُ؟",
+       "en": "What are the four steps of parsing?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَوْعُ الكَلِمَةِ، ثُمَّ وَظِيفَتُهَا، ثُمَّ حَالَتُهَا، ثُمَّ عَلَامَتُهَا.",
+       "en": "The kind of word, its function, its case, then its sign."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ يُعْرَبُ اللَّفْظُ قَبْلَ فَهْمِ المَعْنَى؟",
+       "en": "Is a word parsed before understanding the meaning?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، فَالإِعْرَابُ خِدْمَةٌ لِلْمَعْنَى.",
+       "en": "No, for parsing serves the meaning."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَثَرُ خَطَأِ الإِعْرَابِ؟",
+       "en": "What is the effect of an error in parsing?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "قَدْ يُغَيِّرُ الحُكْمَ، كَمَا فِي «إِنَّ» وَ«أَنَّ».",
+       "en": "It may change the ruling, as in \"inna\" and \"anna\"."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حَالُ مَنْ أَعْرَبَ بِلَا قَاعِدَةٍ؟",
+       "en": "What of one who parses without a rule?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَخْبِطُ.",
+       "en": "He blunders."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حَالُ مَنْ حَفِظَ القَاعِدَةَ بِلَا مَعْنًى؟",
+       "en": "What of one who memorises the rule without meaning?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا يَفْهَمُ.",
+       "en": "He does not understand."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا فَائِدَةُ التَّمَرُّنِ عَلَى الإِعْرَابِ؟",
+       "en": "What is the benefit of practising parsing?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُثَبِّتُ قَوَاعِدَ النَّحْوِ فِي الذِّهْنِ.",
+       "en": "It fixes the rules of grammar in the mind."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خُلَاصَةُ الدَّرْسِ؟",
+       "en": "What is the lesson's summary?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نُعْرِبُ بَعْدَ الفَهْمِ، وَاللِّسَانُ العَرَبِيُّ خِدْمَةٌ لِكِتَابِ اللهِ.",
+       "en": "We parse after understanding, and the Arabic tongue is a service to the Book of Allah."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 24,
@@ -17696,7 +20725,12 @@
     "surahAr": "سُورَةُ الزُّمَرِ",
     "ayah": 9,
     "ar": "أَمَّنْ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيْلِ سَاجِدًۭا وَقَآئِمًۭا يَحْذَرُ ٱلْءَاخِرَةَ وَيَرْجُوا۟ رَحْمَةَ رَبِّهِۦ ۗ قُلْ هَلْ يَسْتَوِى ٱلَّذِينَ يَعْلَمُونَ وَٱلَّذِينَ لَا يَعْلَمُونَ ۗ إِنَّمَا يَتَذَكَّرُ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
-    "en": "Say, Are those who know equal to those who do not know? Only they will remember [who are] people of understanding."
+    "en": "Say, Are those who know equal to those who do not know? Only they will remember [who are] people of understanding.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/39/9"
+    }
    },
    "review": {
     "words": [
@@ -17751,9 +20785,237 @@
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "مُرَاجَعَة",
+      "en": "review",
+      "pron": "murājaʿa"
+     },
+     {
+      "ar": "ضَبْط",
+      "en": "precision, control",
+      "pron": "ḍabṭ"
+     },
+     {
+      "ar": "قَاعِدَة",
+      "en": "rule",
+      "pron": "qāʿida"
+     },
+     {
+      "ar": "تَطْبِيق",
+      "en": "application",
+      "pron": "taṭbīq"
+     },
+     {
+      "ar": "أَمَانَة",
+      "en": "trust",
+      "pron": "amāna"
+     },
+     {
+      "ar": "تَثَبُّت",
+      "en": "verification",
+      "pron": "tathabbut"
+     },
+     {
+      "ar": "إِتْقَان",
+      "en": "mastery",
+      "pron": "itqān"
+     },
+     {
+      "ar": "نِسْيَان",
+      "en": "forgetting",
+      "pron": "nisyān"
+     },
+     {
+      "ar": "تَكْرَار",
+      "en": "repetition",
+      "pron": "takrār"
+     },
+     {
+      "ar": "عَمَل",
+      "en": "action",
+      "pron": "ʿamal"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "المُرَاجَعَةُ حِفْظٌ لِلْعِلْمِ، وَالعِلْمُ بِلَا مُرَاجَعَةٍ يَذْهَبُ.",
+      "en": "Review keeps knowledge, and knowledge without review goes away."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «سُبْحَانَكَ لَا عِلْمَ لَنَا إِلَّا مَا عَلَّمْتَنَا، إِنَّكَ أَنْتَ الْعَلِيمُ الْحَكِيمُ».",
+      "en": "Allah said: \"Exalted are You; we have no knowledge except what You have taught us. Indeed, it is You who is the Knowing, the Wise.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/2/32"
+      }
+     },
+     {
+      "ar": "فَيُقِرُّ العَالِمُ بِأَنَّ عِلْمَهُ مِنَ اللهِ، وَهَذَا يُثْبِتُهُ عَلَى التَّوَاضُعِ.",
+      "en": "The scholar acknowledges that his knowledge is from Allah, and this keeps him humble."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ».",
+      "en": "The Prophet ﷺ said: \"Whoever introduces into this affair of ours what is not from it, it is rejected.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/muslim:1718"
+      }
+     },
+     {
+      "ar": "فَالمُرَاجَعَةُ تُصَحِّحُ الخَطَأَ، وَمَا خَالَفَ الأَصْلَ يُرَدُّ وَلَوْ كَانَ جَمِيلًا.",
+      "en": "Review corrects error, and what opposes the source is rejected even if it is beautiful."
+     },
+     {
+      "ar": "وَتُرَاجَعُ المَسَائِلُ بِتَكْرَارٍ مُنَظَّمٍ، لَا بِقِرَاءَةٍ سَرِيعَةٍ مَرَّةً وَاحِدَةً.",
+      "en": "Questions are reviewed with organised repetition, not one quick reading."
+     },
+     {
+      "ar": "وَالضَّبْطُ أَنْ تُقَيِّدَ الفَائِدَةَ حِينَ تَسْمَعُهَا، فَإِنَّ العِلْمَ صَيْدٌ وَالكِتَابَةَ قَيْدٌ.",
+      "en": "Precision is that you record a benefit when you hear it, for knowledge is game and writing is the bond."
+     },
+     {
+      "ar": "وَيُرَاجَعُ مَعَ الأَصْحَابِ، فَالمُذَاكَرَةُ تُظْهِرُ مَا خَفِيَ.",
+      "en": "It is reviewed with companions, for study together brings out what was hidden."
+     },
+     {
+      "ar": "وَلَا يُتْرَكُ العَمَلُ بِالعِلْمِ، فَالعِلْمُ بِلَا عَمَلٍ حُجَّةٌ عَلَى صَاحِبِهِ.",
+      "en": "Action on knowledge is not left, for knowledge without action is an argument against its owner."
+     },
+     {
+      "ar": "وَالمُرَاجَعَةُ تَكْشِفُ الخَلَلَ فِي القَاعِدَةِ أَوْ فِي التَّطْبِيقِ، فَيُصْلَحُ.",
+      "en": "Review uncovers the fault in the rule or in its application, so it is repaired."
+     },
+     {
+      "ar": "فَرَاجِعْ بِتَكْرَارٍ وَكِتَابَةٍ وَمُذَاكَرَةٍ وَعَمَلٍ، فَإِنَّ الإِتْقَانَ مَقْصُودُ المُتَعَلِّمِ.",
+      "en": "So review with repetition, writing, study with others and action, for mastery is the learner's aim."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا وَظِيفَةُ المُرَاجَعَةِ؟",
+       "en": "What is the function of review?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "حِفْظُ العِلْمِ، فَالعِلْمُ بِلَا مُرَاجَعَةٍ يَذْهَبُ.",
+       "en": "Keeping knowledge, for knowledge without review goes away."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ أَقَرَّتِ الآيَةُ لِلهِ؟",
+       "en": "What did the verse affirm for Allah?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنَّهُ العَلِيمُ الحَكِيمُ، وَلَا عِلْمَ لَنَا إِلَّا مَا عَلَّمَنَا.",
+       "en": "That He is the Knowing, the Wise, and we have no knowledge except what He taught us."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "عَلَامَ يُثْبِتُ هَذَا الإِقْرَارُ العَالِمَ؟",
+       "en": "On what does this acknowledgement keep the scholar?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "عَلَى التَّوَاضُعِ.",
+       "en": "On humility."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حُكْمُ مَا أُحْدِثَ فِي الدِّينِ فِي الحَدِيثِ؟",
+       "en": "What is the ruling on what is introduced into the religion in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "هُوَ رَدٌّ.",
+       "en": "It is rejected."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا تُصَحِّحُ المُرَاجَعَةُ؟",
+       "en": "What does review correct?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تُصَحِّحُ الخَطَأَ، وَيُرَدُّ مَا خَالَفَ الأَصْلَ.",
+       "en": "It corrects error, and what opposes the source is rejected."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُرَاجَعُ المَسَائِلُ؟",
+       "en": "How are questions reviewed?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِتَكْرَارٍ مُنَظَّمٍ، لَا بِقِرَاءَةٍ سَرِيعَةٍ مَرَّةً وَاحِدَةً.",
+       "en": "With organised repetition, not one quick reading."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الضَّبْطُ فِي الدَّرْسِ؟",
+       "en": "What is precision in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تَقْيِيدُ الفَائِدَةِ حِينَ تُسْمَعُ، فَالعِلْمُ صَيْدٌ وَالكِتَابَةُ قَيْدٌ.",
+       "en": "Recording a benefit when it is heard, for knowledge is game and writing is the bond."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا يُرَاجَعُ مَعَ الأَصْحَابِ؟",
+       "en": "Why is it reviewed with companions?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِأَنَّ المُذَاكَرَةَ تُظْهِرُ مَا خَفِيَ.",
+       "en": "Because study together brings out what was hidden."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حُكْمُ تَرْكِ العَمَلِ بِالعِلْمِ؟",
+       "en": "What of leaving action on knowledge?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "العِلْمُ بِلَا عَمَلٍ حُجَّةٌ عَلَى صَاحِبِهِ.",
+       "en": "Knowledge without action is an argument against its owner."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الَّذِي تَكْشِفُهُ المُرَاجَعَةُ؟",
+       "en": "What does review uncover?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الخَلَلَ فِي القَاعِدَةِ أَوْ فِي التَّطْبِيقِ، فَيُصْلَحُ.",
+       "en": "The fault in the rule or its application, so it is repaired."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ يَكُونُ الإِتْقَانُ؟",
+       "en": "By what is mastery achieved?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِالتَّكْرَارِ وَالكِتَابَةِ وَالمُذَاكَرَةِ وَالعَمَلِ.",
+       "en": "By repetition, writing, studying with others and action."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 24,
@@ -18500,7 +21762,12 @@
     "surahAr": "سُورَةُ البَقَرَةِ",
     "ayah": 269,
     "ar": "يُؤْتِى ٱلْحِكْمَةَ مَن يَشَآءُ ۚ وَمَن يُؤْتَ ٱلْحِكْمَةَ فَقَدْ أُوتِىَ خَيْرًۭا كَثِيرًۭا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
-    "en": "He gives wisdom to whom He wills, and whoever has been given wisdom has certainly been given much good. And none will remember except those of understanding."
+    "en": "He gives wisdom to whom He wills, and whoever has been given wisdom has certainly been given much good. And none will remember except those of understanding.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/2/269"
+    }
    },
    "review": {
     "words": [
@@ -18555,9 +21822,237 @@
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "اِمْتِحَان",
+      "en": "examination",
+      "pron": "imtiḥān"
+     },
+     {
+      "ar": "تَعْلِيمَات",
+      "en": "instructions",
+      "pron": "taʿlīmāt"
+     },
+     {
+      "ar": "مَطْلُوب",
+      "en": "what is required",
+      "pron": "maṭlūb"
+     },
+     {
+      "ar": "تَعْلِيل",
+      "en": "giving a reason",
+      "pron": "taʿlīl"
+     },
+     {
+      "ar": "مُقَارَنَة",
+      "en": "comparison",
+      "pron": "muqārana"
+     },
+     {
+      "ar": "اِسْتِخْرَاج",
+      "en": "extraction",
+      "pron": "istikhrāj"
+     },
+     {
+      "ar": "تَرْتِيب",
+      "en": "ordering",
+      "pron": "tartīb"
+     },
+     {
+      "ar": "مُرَاجَعَة",
+      "en": "checking over",
+      "pron": "murājaʿa"
+     },
+     {
+      "ar": "سُرْعَة",
+      "en": "speed",
+      "pron": "surʿa"
+     },
+     {
+      "ar": "إِتْقَان",
+      "en": "mastery",
+      "pron": "itqān"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الاِمْتِحَانُ قِيَاسُ فَهْمٍ لَا قِيَاسُ حِفْظٍ، وَأَكْثَرُ الخَطَأِ مِنْ قِرَاءَةِ السُّؤَالِ لَا مِنْ نَقْصِ العِلْمِ.",
+      "en": "An examination measures understanding, not memorisation, and most errors come from reading the question, not from lack of knowledge."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «يُؤْتِي الْحِكْمَةَ مَنْ يَشَاءُ، وَمَنْ يُؤْتَ الْحِكْمَةَ فَقَدْ أُوتِيَ خَيْرًا كَثِيرًا».",
+      "en": "Allah said: \"He gives wisdom to whom He wills, and whoever is given wisdom has been given much good.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/2/269"
+      }
+     },
+     {
+      "ar": "فَالحِكْمَةُ خَيْرٌ كَثِيرٌ، وَهِيَ أَنْ تَضَعَ العِلْمَ فِي مَوْضِعِهِ.",
+      "en": "Wisdom is much good, and it is putting knowledge in its place."
+     },
+     {
+      "ar": "وَقَالَ اللهُ تَعَالَى: «وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا».",
+      "en": "Allah said: \"And those who strive for Us, We will surely guide them to Our ways.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/29/69"
+      }
+     },
+     {
+      "ar": "فَالجُهْدُ فِي الطَّلَبِ سَبَبٌ لِلْهِدَايَةِ، وَالاِمْتِحَانُ جُهْدٌ مَشْرُوعٌ.",
+      "en": "Effort in seeking is a cause of guidance, and the examination is a legitimate effort."
+     },
+     {
+      "ar": "وَتُقْرَأُ التَّعْلِيمَاتُ مَرَّتَيْنِ، وَيُحَدَّدُ فِعْلُ السُّؤَالِ: هَلْ يُطْلَبُ تَعْلِيلٌ أَمْ مُقَارَنَةٌ أَمْ اِسْتِخْرَاجٌ؟",
+      "en": "The instructions are read twice, and the question's verb is identified: is a reason, a comparison or an extraction required?"
+     },
+     {
+      "ar": "وَيُتْرَكُ مَا لَا يُطْلَبُ، فَكَثْرَةُ الكَلَامِ فِي الاِمْتِحَانِ تُفْسِدُ الجَوَابَ.",
+      "en": "What is not asked is left, for much speech in an examination spoils the answer."
+     },
+     {
+      "ar": "وَيُبْدَأُ بِمَا يُحْسِنُهُ الطَّالِبُ، ثُمَّ يَرْجِعُ إِلَى مَا يَشُقُّ عَلَيْهِ.",
+      "en": "One begins with what he knows well, then returns to what is difficult for him."
+     },
+     {
+      "ar": "وَيُبْقَى وَقْتٌ لِلْمُرَاجَعَةِ، فَالسُّرْعَةُ بِلَا مُرَاجَعَةٍ تُضِيعُ العَمَلَ.",
+      "en": "Time is left for checking over, for speed without review wastes the work."
+     },
+     {
+      "ar": "وَلَا يُغَشُّ فِي الاِمْتِحَانِ، فَالغِشُّ كَذِبٌ، وَالشَّهَادَةُ بِهِ لَا تَنْفَعُ صَاحِبَهَا.",
+      "en": "There is no cheating in an examination, for cheating is lying, and a certificate by it does not benefit its owner."
+     },
+     {
+      "ar": "فَاقْرَأْ بِتَمَهُّلٍ، وَأَجِبْ بِقَدْرِ السُّؤَالِ، وَاحْفَظْ وَقْتًا لِلْمُرَاجَعَةِ، وَأَتْقِنْ بِلَا غِشٍّ.",
+      "en": "So read slowly, answer to the measure of the question, keep time for checking, and master without cheating."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا الَّذِي يَقِيسُهُ الاِمْتِحَانُ؟",
+       "en": "What does an examination measure?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَقِيسُ الفَهْمَ لَا الحِفْظَ.",
+       "en": "It measures understanding, not memorisation."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مِنْ أَيْنَ يَأْتِي أَكْثَرُ الخَطَأِ؟",
+       "en": "Where does most error come from?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مِنْ قِرَاءَةِ السُّؤَالِ لَا مِنْ نَقْصِ العِلْمِ.",
+       "en": "From reading the question, not from lack of knowledge."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الحِكْمَةُ فِي الآيَةِ؟",
+       "en": "What is wisdom in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "خَيْرٌ كَثِيرٌ، وَهِيَ وَضْعُ العِلْمِ فِي مَوْضِعِهِ.",
+       "en": "Much good, and it is putting knowledge in its place."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا سَبَبُ الهِدَايَةِ فِي الآيَةِ الثَّانِيَةِ؟",
+       "en": "What is the cause of guidance in the second verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الجُهْدُ فِي الطَّلَبِ: «وَالَّذِينَ جَاهَدُوا فِينَا».",
+       "en": "Effort in seeking: \"And those who strive for Us\"."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَمْ مَرَّةً تُقْرَأُ التَّعْلِيمَاتُ؟",
+       "en": "How many times are the instructions read?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَرَّتَيْنِ.",
+       "en": "Twice."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الَّذِي يُحَدَّدُ فِي السُّؤَالِ؟",
+       "en": "What is identified in the question?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "فِعْلُ السُّؤَالِ: تَعْلِيلٌ أَمْ مُقَارَنَةٌ أَمْ اِسْتِخْرَاجٌ.",
+       "en": "The question's verb: a reason, a comparison or an extraction."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا يُتْرَكُ مَا لَا يُطْلَبُ؟",
+       "en": "Why is what is not asked left?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِأَنَّ كَثْرَةَ الكَلَامِ تُفْسِدُ الجَوَابَ.",
+       "en": "Because much speech spoils the answer."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ يُبْدَأُ الجَوَابُ؟",
+       "en": "With what is the answer begun?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِمَا يُحْسِنُهُ الطَّالِبُ، ثُمَّ يَرْجِعُ إِلَى مَا يَشُقُّ عَلَيْهِ.",
+       "en": "With what the student knows well, then he returns to what is difficult."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا يُبْقَى وَقْتٌ لِلْمُرَاجَعَةِ؟",
+       "en": "Why is time left for checking?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِأَنَّ السُّرْعَةَ بِلَا مُرَاجَعَةٍ تُضِيعُ العَمَلَ.",
+       "en": "Because speed without review wastes the work."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حُكْمُ الغِشِّ فِي الاِمْتِحَانِ؟",
+       "en": "What is the ruling on cheating in an examination?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الغِشُّ كَذِبٌ، وَالشَّهَادَةُ بِهِ لَا تَنْفَعُ.",
+       "en": "Cheating is lying, and a certificate by it does not benefit."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خُلَاصَةُ الدَّرْسِ فِي أَرْبَعِ خُطُوَاتٍ؟",
+       "en": "What is the lesson's summary in four steps?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "قِرَاءَةٌ مُتَمَهِّلَةٌ، جَوَابٌ بِقَدْرِ السُّؤَالِ، وَقْتٌ لِلْمُرَاجَعَةِ، إِتْقَانٌ بِلَا غِشٍّ.",
+       "en": "Slow reading, an answer to the measure of the question, time for checking, mastery without cheating."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 24,
