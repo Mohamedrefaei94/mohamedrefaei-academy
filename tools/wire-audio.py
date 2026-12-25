@@ -13,6 +13,24 @@ import json, os, sys
 AR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "arabic")
 
 
+def prune(lesson, have, counter):
+    """Drop an `audio` key whose clip is not on the server: a dead play button is
+    worse than the quiet line that says the recording is coming."""
+    def walk(o):
+        if isinstance(o, dict):
+            a = o.get("audio")
+            if isinstance(a, str) and a and a not in have:
+                o.pop("audio")
+                counter[0] += 1
+            for k, v in o.items():
+                if k != "audio":
+                    walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    walk(lesson)
+
+
 def main():
     totals = {}
     for lv in ["a1", "a2", "b1", "b2", "c1", "c2"]:
@@ -21,14 +39,15 @@ def main():
         if not (os.path.exists(ipath) and os.path.exists(lpath)):
             continue
         idx = json.load(open(ipath, encoding="utf-8"))
-        have = set()
-        for f in idx.get("files", []):
-            if os.path.exists(os.path.join(AR, "audio", f["file"])):
-                have.add(f["file"])
+        disk = set(os.listdir(os.path.join(AR, "audio")))
+        disk.discard("README.txt")
+        have = disk
         d = json.load(open(lpath, encoding="utf-8"))
         wired = 0
+        pruned = [0]
         for l in d.get("lessons", []):
             lid = l["id"]
+            prune(l, have, pruned)
 
             def put(obj, name):
                 nonlocal wired
@@ -52,7 +71,7 @@ def main():
                 put(x, "%s-r%02d.mp3" % (lid, m + 1))
         json.dump(d, open(lpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         totals[lv] = (len(have), wired)
-        print(lv, "clips on disk:", len(have), "| newly wired:", wired)
+        print(lv, "clips on disk:", len(have), "| newly wired:", wired, "| dead keys removed:", pruned[0])
     return 0
 
 
