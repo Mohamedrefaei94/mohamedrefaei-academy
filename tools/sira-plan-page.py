@@ -89,18 +89,22 @@ def main(write):
     rows = []
     for u in plan.get("units") or []:
         for it in u.get("lessons") or []:
-            rows.append((int(it["n"]), u.get("unit"), u.get("title_ar") or "", it))
+            rows.append((int(it["n"]), u.get("unit"), u.get("title_ar") or "", it,
+                         u.get("title_en") or ""))
     rows.sort(key=lambda r: r[0])
 
     body, live, closed, unit_now = [], 0, 0, None
+    unit_en = ""
     seen = set()
-    for n, unit, unit_ar, it in rows:
+    first_id = {}
+    for n, unit, unit_ar, it, unit_en in rows:
         if unit != unit_now:
             unit_now = unit
             more = " (continued)" if unit in seen else ""
             seen.add(unit)
-            body.append('<h2 class="unit-head" id="u%s%s">Unit %s%s%s</h2>'
-                        % (unit, "-" + str(n), unit, more,
+            first_id.setdefault(unit, "u%s%s" % (unit, "" if not more else "-" + str(n)))
+            body.append('<h2 class="unit-head" id="u%s%s">Unit %s — %s%s%s</h2>'
+                        % (unit, "" if not more else "-" + str(n), unit, html.escape(unit_en), more,
                            ("<small lang=\"ar\" dir=\"rtl\">%s</small>" % html.escape(unit_ar)) if unit_ar else ""))
         c = card(it, old_to_new, done_new)
         if 'badge-live' in c:
@@ -123,6 +127,11 @@ def main(write):
     head_html = page[:start]
     # keep the wrapper div closed and the menu script loaded
     tail = ('\n</div>\n<script src="/assets/header-nav.js" defer></script>\n</body>\n</html>\n')
+    chips = "".join(
+        '<a href="#%s">%s. %s</a>' % (first_id.get(u.get("unit"), "u%s" % u.get("unit")),
+                                      u.get("unit"), html.escape(u.get("title_en") or ""))
+        for u in plan.get("units") or [])
+    head_html = re.sub(r'<nav><a href="#u1">.*?</nav>', "<nav>%s</nav>" % chips, head_html, flags=re.S)
     page = head_html + sub + "\n" + "\n".join(body) + "\n" + tail
 
     if write:
