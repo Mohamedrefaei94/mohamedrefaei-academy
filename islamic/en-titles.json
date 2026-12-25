@@ -635,7 +635,7 @@
   },
   "بر الوالدين": {
    "t": "Kindness to parents",
-   "d": "Serving my father and mother, and speaking to them gently."
+   "d": "The right of father and mother in the Sunnah."
   },
   "الرحمة": {
    "t": "Mercy",
@@ -646,8 +646,8 @@
    "d": "A clean body, clean clothes and a clean place."
   },
   "السلام": {
-   "t": "Greeting",
-   "d": "How a Muslim greets, and how he answers a greeting."
+   "t": "As-Salam",
+   "d": "The Source of peace and safety."
   },
   "آداب الطعام": {
    "t": "Table manners",
@@ -675,7 +675,7 @@
   },
   "الحياء": {
    "t": "Modesty",
-   "d": "A shyness that keeps me from what is shameful."
+   "d": "A branch of faith, and what it protects."
   },
   "الوفاء بالوعد": {
    "t": "Keeping a promise",
@@ -687,11 +687,11 @@
   },
   "حق الجار": {
    "t": "The right of a neighbour",
-   "d": "What a neighbour owes a neighbour in Islam."
+   "d": "What the Prophet taught about living beside people."
   },
   "آداب المسجد": {
    "t": "Mosque manners",
-   "d": "Entering with calm, praying, and keeping the mosque clean."
+   "d": "Entering, sitting and keeping the mosque in order."
   },
   "آداب الكلام": {
    "t": "Manners of speech",
@@ -784,6 +784,434 @@
   "الطهارة واللسان واليد": {
    "t": "Purity, the tongue and the hand",
    "d": "Three things a Muslim keeps clean and harmless."
+  },
+  "إنما الأعمال بالنيات": {
+   "t": "Deeds are by intentions",
+   "d": "The hadith that every action is judged by what it was meant for."
+  },
+  "من غشنا فليس منا": {
+   "t": "Whoever cheats us is not one of us",
+   "d": "Honesty in trade, in work and in play."
+  },
+  "الكلمة الطيبة صدقة": {
+   "t": "A good word is charity",
+   "d": "Kind speech costs nothing and counts as giving."
+  },
+  "تبسمك في وجه أخيك صدقة": {
+   "t": "Your smile to your brother is charity",
+   "d": "The smallest kindness the Prophet counted as giving."
+  },
+  "الطهور شطر الإيمان": {
+   "t": "Purity is half of faith",
+   "d": "Cleanliness as part of belief, not just habit."
+  },
+  "خيركم من تعلم القرآن وعلمه": {
+   "t": "The best of you learn the Quran and teach it",
+   "d": "Why learning and teaching the Book is the highest rank."
+  },
+  "من لا يرحم لا يُرحم": {
+   "t": "Whoever shows no mercy receives none",
+   "d": "Mercy to children, to people and to animals."
+  },
+  "المسلم من سلم المسلمون من لسانه ويده": {
+   "t": "A Muslim is one whom people are safe from",
+   "d": "The tongue and the hand as the measure of a Muslim."
+  },
+  "الدين النصيحة": {
+   "t": "Religion is sincere advice",
+   "d": "What it means to wish good for others and say it well."
+  },
+  "فليقل خيرًا أو ليصمت": {
+   "t": "Speak good, or stay silent",
+   "d": "The rule that guards the tongue."
+  },
+  "حتى يحب لأخيه ما يحب لنفسه": {
+   "t": "Love for your brother what you love for yourself",
+   "d": "The heart of good character with people."
+  },
+  "إماطة الأذى عن الطريق": {
+   "t": "Removing harm from the road",
+   "d": "A small act that counts as a branch of faith."
+  },
+  "الصدق يهدي إلى البر": {
+   "t": "Truth leads to righteousness",
+   "d": "Where truthfulness takes a person."
+  },
+  "اليد العليا خير من اليد السفلى": {
+   "t": "The giving hand is better than the receiving hand",
+   "d": "Giving with dignity, and the manners of asking."
+  },
+  "من سلك طريقًا يلتمس فيه علمًا": {
+   "t": "Whoever walks a path seeking knowledge",
+   "d": "The reward promised to a learner."
+  },
+  "لا تغضب": {
+   "t": "Do not become angry",
+   "d": "The Prophet's advice, repeated, and how to hold anger back."
+  },
+  "من صام رمضان إيمانًا واحتسابًا": {
+   "t": "Whoever fasts Ramadan in faith",
+   "d": "What makes a fast more than hunger."
+  },
+  "من قام ليلة القدر": {
+   "t": "Whoever stands in the Night of Decree",
+   "d": "The night better than a thousand months."
+  },
+  "حديث جبريل": {
+   "t": "The hadith of Jibril",
+   "d": "Islam, faith and excellence, taught by a visitor."
+  },
+  "أركان الإسلام": {
+   "t": "The pillars of Islam",
+   "d": "Five acts on which the religion is built."
+  },
+  "فضل الذكر": {
+   "t": "The worth of remembrance",
+   "d": "How remembering Allah weighs in the scales."
+  },
+  "الكبائر": {
+   "t": "The major sins",
+   "d": "The sins the Prophet warned against most."
+  },
+  "حسن الخلق": {
+   "t": "Good character",
+   "d": "What the Prophet said about the weight of good manners."
+  },
+  "السبع الموبقات": {
+   "t": "The seven destructive sins",
+   "d": "The seven the Prophet named, and why they destroy."
+  },
+  "من حسن إسلام المرء": {
+   "t": "A sign of good Islam",
+   "d": "Leaving alone what does not concern him."
+  },
+  "آية المنافق": {
+   "t": "The mark of the hypocrite",
+   "d": "What the Prophet said about promises and trust."
+  },
+  "الصدقة على الفقير": {
+   "t": "Charity to the poor",
+   "d": "Who deserves it, and how to give it well."
+  },
+  "أصحاب الفيل": {
+   "t": "The people of the elephant",
+   "d": "The army that came for the House, and what happened to it."
+  },
+  "النمل والهدهد": {
+   "t": "The ant and the hoopoe",
+   "d": "Sulayman's army, a small ant, and a bird with news."
+  },
+  "أصحاب الكهف": {
+   "t": "The people of the cave",
+   "d": "Young men who fled for their faith."
+  },
+  "مريم وابنها": {
+   "t": "Maryam and her son",
+   "d": "A sincere woman, a miracle, and a sign for people."
+  },
+  "طالوت وجالوت": {
+   "t": "Talut and Jalut",
+   "d": "A small army and a giant, and victory from Allah."
+  },
+  "لقمان وابنه": {
+   "t": "Luqman and his son",
+   "d": "A father's advice on faith, manners and patience."
+  },
+  "أصحاب الكهف ١: الفتية والفرار بدينهم": {
+   "t": "The people of the cave 1: the young men",
+   "d": "Why they left their town for the sake of their faith."
+  },
+  "أصحاب الكهف ٢: النوم الطويل": {
+   "t": "The people of the cave 2: the long sleep",
+   "d": "Years passing while they slept in Allah's care."
+  },
+  "أصحاب الكهف ٣: الاستيقاظ والعبرة": {
+   "t": "The people of the cave 3: waking up",
+   "d": "What they found when they woke, and the lesson."
+  },
+  "أصحاب الجنة": {
+   "t": "The owners of the garden",
+   "d": "A garden lost in one night, and the lesson of gratitude."
+  },
+  "صاحب الجنتين": {
+   "t": "The man of two gardens",
+   "d": "Two gardens, a proud owner, and what he forgot."
+  },
+  "قارون": {
+   "t": "Qarun",
+   "d": "Wealth that did not save its owner."
+  },
+  "ذو القرنين": {
+   "t": "Dhul-Qarnayn",
+   "d": "A just ruler who built a barrier for the weak."
+  },
+  "يأجوج ومأجوج": {
+   "t": "Ya'juj and Ma'juj",
+   "d": "A people behind a barrier, and what the Quran says of them."
+  },
+  "أصحاب الأخدود": {
+   "t": "The people of the trench",
+   "d": "Faith that stood firm against a fire."
+  },
+  "أصحاب السبت": {
+   "t": "The people of the Sabbath",
+   "d": "A test in a town by the sea."
+  },
+  "الرجلان: المؤمن والكافر": {
+   "t": "The two men: believer and rejecter",
+   "d": "Two men, two attitudes to what they were given."
+  },
+  "هامان وفرعون": {
+   "t": "Haman and Pharaoh",
+   "d": "Power that fought a messenger and lost."
+  },
+  "الرحمن": {
+   "t": "Ar-Rahman",
+   "d": "The Most Merciful, whose mercy covers all creation."
+  },
+  "الرحيم": {
+   "t": "Ar-Rahim",
+   "d": "The Most Compassionate to the believers."
+  },
+  "الخالق": {
+   "t": "Al-Khaliq",
+   "d": "The Creator who made everything from nothing."
+  },
+  "الرزاق": {
+   "t": "Ar-Razzaq",
+   "d": "The Provider who gives every creature its food."
+  },
+  "السميع": {
+   "t": "As-Sami",
+   "d": "The All-Hearing who hears every voice."
+  },
+  "البصير": {
+   "t": "Al-Basir",
+   "d": "The All-Seeing who sees everything."
+  },
+  "العليم": {
+   "t": "Al-Alim",
+   "d": "The All-Knowing who knows what is hidden."
+  },
+  "الحكيم": {
+   "t": "Al-Hakim",
+   "d": "The Wise in what He makes and what He decides."
+  },
+  "الغفور": {
+   "t": "Al-Ghafur",
+   "d": "The Forgiving who forgives those who return to Him."
+  },
+  "الودود": {
+   "t": "Al-Wadud",
+   "d": "The Loving who loves the righteous."
+  },
+  "الشكور": {
+   "t": "Ash-Shakur",
+   "d": "The Appreciative who rewards a little deed greatly."
+  },
+  "الحليم": {
+   "t": "Al-Halim",
+   "d": "The Forbearing who does not hurry to punish."
+  },
+  "الملك": {
+   "t": "Al-Malik",
+   "d": "The King who owns everything."
+  },
+  "القدوس": {
+   "t": "Al-Quddus",
+   "d": "The Most Holy, far above any fault."
+  },
+  "المؤمن": {
+   "t": "Al-Mu'min",
+   "d": "The Giver of security to His creation."
+  },
+  "العزيز": {
+   "t": "Al-Aziz",
+   "d": "The Almighty whom nothing overcomes."
+  },
+  "اللطيف": {
+   "t": "Al-Latif",
+   "d": "The Subtle who reaches His servant gently."
+  },
+  "الطهارة": {
+   "t": "Purity",
+   "d": "Why cleanliness is the first condition of prayer."
+  },
+  "الوضوء خطوة خطوة": {
+   "t": "Wudu step by step",
+   "d": "The ablution, in order, with what is said."
+  },
+  "المسح والغسل": {
+   "t": "Wiping and washing",
+   "d": "What is wiped, what is washed, and the limits of each."
+  },
+  "الأذان": {
+   "t": "The call to prayer",
+   "d": "The words of the adhan and the iqamah."
+  },
+  "أوقات الصلاة": {
+   "t": "Prayer times",
+   "d": "The five prayers and their times."
+  },
+  "أركان الصلاة": {
+   "t": "The pillars of prayer",
+   "d": "The parts a prayer cannot stand without."
+  },
+  "ما يبطل الصلاة": {
+   "t": "What breaks the prayer",
+   "d": "The acts that end a prayer and what to do."
+  },
+  "شروط الوضوء": {
+   "t": "Conditions of wudu",
+   "d": "What must be true before the ablution counts."
+  },
+  "نواقض الوضوء": {
+   "t": "What breaks wudu",
+   "d": "The things that end the ablution."
+  },
+  "الغسل من الجنابة": {
+   "t": "The full bath",
+   "d": "When it is due and how it is done."
+  },
+  "التيمم": {
+   "t": "Dry ablution",
+   "d": "What to do when water cannot be used."
+  },
+  "شروط الصلاة": {
+   "t": "Conditions of prayer",
+   "d": "Time, direction, purity and clothing."
+  },
+  "سنن الصلاة": {
+   "t": "Sunnahs of prayer",
+   "d": "The acts the Prophet did in prayer that are not pillars."
+  },
+  "سجود السهو": {
+   "t": "Prostration for forgetfulness",
+   "d": "What to do when a mistake happens in prayer."
+  },
+  "صلاة الجماعة": {
+   "t": "Praying in congregation",
+   "d": "The reward of praying together and its rules."
+  },
+  "صلاة الجمعة": {
+   "t": "The Friday prayer",
+   "d": "The Friday prayer and what comes before it."
+  },
+  "معنى الصيام": {
+   "t": "The meaning of fasting",
+   "d": "More than leaving food: the purpose of the fast."
+  },
+  "ما يُفطر الصائم": {
+   "t": "What breaks the fast",
+   "d": "The acts that end a fast."
+  },
+  "معنى الزكاة": {
+   "t": "The meaning of zakat",
+   "d": "The right of the poor in what Allah gave."
+  },
+  "معنى الحج": {
+   "t": "The meaning of Hajj",
+   "d": "The journey to the House and its purpose."
+  },
+  "العمرة": {
+   "t": "Umrah",
+   "d": "The lesser pilgrimage and its steps."
+  },
+  "أحكام الطهارة الكاملة": {
+   "t": "Purity in full",
+   "d": "The rules of purity gathered in one lesson."
+  },
+  "صلاة المسافر": {
+   "t": "The traveller's prayer",
+   "d": "Shortening and joining the prayer on a journey."
+  },
+  "صلاة المريض": {
+   "t": "The sick person's prayer",
+   "d": "How to pray when standing is hard."
+  },
+  "صلاة النافلة": {
+   "t": "The voluntary prayer",
+   "d": "The extra prayers the Prophet kept to."
+  },
+  "زكاة المال": {
+   "t": "Zakat on wealth",
+   "d": "Who pays it, on what, and how much."
+  },
+  "زكاة الفطر": {
+   "t": "Zakat al-fitr",
+   "d": "The giving due at the end of Ramadan."
+  },
+  "أحكام الصيام الكاملة": {
+   "t": "The rules of fasting in full",
+   "d": "The whole chapter, gathered for the reader."
+  },
+  "الاعتكاف": {
+   "t": "Staying in the mosque",
+   "d": "The last ten nights and what they are for."
+  },
+  "مناسك الحج والعمرة": {
+   "t": "The rites of Hajj and Umrah",
+   "d": "Every step of the journey in order."
+  },
+  "الأضحية": {
+   "t": "The sacrifice",
+   "d": "The offering of Eid al-Adha and its rules."
+  },
+  "البيع والربا": {
+   "t": "Trade and usury",
+   "d": "What makes a sale sound, and what riba is."
+  },
+  "آداب الطعام والشراب": {
+   "t": "Manners of eating and drinking",
+   "d": "The manners of the table, in detail."
+  },
+  "رمضان": {
+   "t": "Ramadan",
+   "d": "The month of fasting and its place in the year."
+  },
+  "صلاة العيد": {
+   "t": "The Eid prayer",
+   "d": "How the Eid prayer is prayed and heard."
+  },
+  "عيد الأضحى": {
+   "t": "Eid al-Adha",
+   "d": "The day of sacrifice and what is done in it."
+  },
+  "يوم الجمعة": {
+   "t": "Friday",
+   "d": "The best day of the week and its manners."
+  },
+  "ليلة القدر": {
+   "t": "The Night of Decree",
+   "d": "The night better than a thousand months."
+  },
+  "العشر من ذي الحجة": {
+   "t": "The first ten of Dhu al-Hijjah",
+   "d": "The best days for good deeds."
+  },
+  "يوم عرفة": {
+   "t": "The day of Arafah",
+   "d": "The standing at Arafah and the fasting of that day."
+  },
+  "عاشوراء": {
+   "t": "Ashura",
+   "d": "The tenth of Muharram and what is recommended in it."
+  },
+  "هدي النبي ﷺ في رمضان": {
+   "t": "The Prophet's Ramadan",
+   "d": "How he fasted, prayed and gave in the month."
+  },
+  "أحكام العيدين": {
+   "t": "The rules of the two Eids",
+   "d": "What is required, what is recommended, and what is not."
+  },
+  "العشر الأواخر والاعتكاف": {
+   "t": "The last ten nights",
+   "d": "What the Prophet did in the last ten nights."
+  },
+  "الأشهر الحرم ومحرم": {
+   "t": "The sacred months and Muharram",
+   "d": "The months of peace and the start of the year."
   }
  }
 }
