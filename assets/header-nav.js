@@ -11,7 +11,13 @@
     { label: "Stories of the Quran", href: "/islamic#s7" },
     { label: "The Beautiful Names", href: "/islamic#s8" },
     { label: "Practical Worship", href: "/islamic#s9" },
-    { label: "Festivals and Seasons", href: "/islamic#s10" }
+    { label: "Festivals and Seasons", href: "/islamic#s10" },
+    { label: "Lives of the Companions", href: "/islamic/companions" },
+    { label: "Islamic History", href: "/islamic/history" },
+    { label: "Duas and Adhkar", href: "/islamic/duas" },
+    { label: "Fiqh for Kids", href: "/islamic/fiqh-kids" },
+    { label: "Tajweed", href: "/islamic/tajweed" },
+    { label: "Stories of the Followers", href: "/islamic/followers" }
   ];
   var CSS = ""
     + "header.site nav{direction:ltr}"

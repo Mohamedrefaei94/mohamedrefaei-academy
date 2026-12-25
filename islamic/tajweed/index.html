@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tajweed — Islamic Studies</title>
+<style>
+@font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
+:root{--teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddcd;--soft:#eef3ee}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helvetica,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:26px 5% 70px}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.25;margin:6px 0 4px;color:var(--teal)}
+.ar-name{font-size:20px;color:var(--ink2);margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px;margin:22px 0 10px}
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px 10px;background:#fff;border:1px solid var(--line);border-radius:16px;text-decoration:none;color:var(--teal);text-align:center;transition:border-color .15s,transform .15s}
+.tile:hover{border-color:var(--gold);transform:translateY(-2px)}
+.tile svg{width:38px;height:38px;stroke:var(--teal);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tile b{font-size:15px;font-weight:700;line-height:1.3}
+.tile .badge{font-size:12px;color:var(--ink2);background:var(--soft);border-radius:999px;padding:2px 9px}
+.tile .badge.live{background:var(--teal);color:#fff}
+.rows{list-style:none;padding:0;margin:18px 0}
+.rows li{display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+.rows .n{width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;font:700 15px/34px Arial;text-align:center}
+.rows a{color:var(--teal);text-decoration:none;font-weight:700;font-size:18px}
+.rows a:hover{text-decoration:underline}
+.rows .ar{display:block;font-family:"Scheherazade New",serif;font-size:20px;color:var(--ink2);direction:rtl;text-align:right;margin-top:4px}
+.rows .soon{font-size:13px;color:#8a7b52;background:#f4ecd8;border-radius:999px;padding:1px 9px;margin-left:8px}
+.rows .plain{font-weight:700;font-size:18px;color:var(--ink)}
+.cta{display:inline-block;margin:8px 0 0;padding:11px 18px;border-radius:12px;background:var(--gold);color:var(--teal);font-weight:700;text-decoration:none}
+.note{color:var(--ink2);font-size:16px;margin:10px 0 0}
+.note a{color:var(--teal)}
+.back{display:inline-block;margin:0 0 6px;color:var(--teal);text-decoration:none;font-weight:700}
+@media(max-width:640px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.tile{padding:16px 8px}.tile svg{width:32px;height:32px}.rows li{grid-template-columns:38px 1fr}.rows .n{width:30px;height:30px;line-height:30px;font-size:14px}}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-180-v2.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#092b24">
+<style>
+/* ---- the academy header, kept apart from the page's own styles ---- */
+header.site{background:#092b24;color:#fff;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;position:relative;z-index:10}
+header.site .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#d6ad58;font-weight:bold;font-size:22px;line-height:1}
+header.site .logo-mark{height:52px;width:52px;border-radius:50%;object-fit:cover;background:#0d3a30}
+header.site .logo-text{display:flex;flex-direction:column;line-height:1.02;gap:2px}
+header.site .logo-text .lg-academy{font-size:.80em;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
+header.site .logo-text .lg-name{font-family:"Great Vibes","Segoe Script","Brush Script MT",cursive;font-size:1.12em;font-weight:400;color:#d6ad58;direction:ltr}
+header.site nav{position:static;display:flex;gap:14px;flex-wrap:wrap;align-items:center;background:none;border:0;margin:0;padding:0;overflow:visible;justify-content:center}
+header.site nav a{color:#fff;text-decoration:none;font-size:16px;background:none;border:0;border-radius:0;padding:0;white-space:nowrap}
+header.site nav a:hover{color:#d6ad58}
+header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9px;padding:8px 14px;font-weight:bold;font-size:15px;cursor:pointer;font-family:inherit}
+@media(max-width:640px){
+  header.site{padding:12px 5%;justify-content:center;text-align:center}
+  header.site .logo{font-size:15px;gap:8px}
+  header.site .logo-mark{height:38px;width:38px;flex:0 0 38px}
+  header.site .logo-text .lg-academy{font-size:11px;letter-spacing:.09em;white-space:nowrap}
+  header.site .logo-text .lg-name{font-size:15px;white-space:nowrap}
+  header.site nav a{font-size:14px}
+  header.site nav{gap:10px}
+}
+</style>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="/#home" aria-label="ELREFAEI ACADEMY - home">
+    <img class="logo-mark" src="/assets/logo-mark.webp" alt="" width="512" height="512">
+    <span class="logo-text"><span class="lg-academy">ELREFAEI ACADEMY</span><span class="lg-name">Imam Mohamed Refaei</span></span>
+  </a>
+  <nav>
+    <a href="/islamic">Islamic Studies</a>
+    <a href="/arabic">Learn Arabic</a>
+    <a href="/books">Library</a>
+    <a href="/games">Games</a>
+    <a href="/#contact">Contact</a>
+    <button class="lang-btn" onclick="location.href='/'">Home</button>
+  </nav>
+</header>
+
+<div class="wrap">
+<a class="back" href="/islamic">← All sections</a>
+<h1>Tajweed</h1>
+<p class="ar-name" lang="ar" dir="rtl">التجويد</p>
+<p class="note">This section is being written. 0 lessons are planned.</p>
+<ol class="rows">
+</ol>
+</div>
+<script src="/assets/header-nav.js" defer></script>
+</body>
+</html>

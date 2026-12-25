@@ -16,6 +16,12 @@ EN = json.load(io.open(os.path.join(ISL, "en-titles.json"), encoding="utf-8")) i
 SIRA = os.path.join(ISL, "sira")
 
 ICONS = {
+    "companions": '<circle cx="9" cy="8" r="3"/><path d="M3 20v-1.5A4.5 4.5 0 0 1 7.5 14h3A4.5 4.5 0 0 1 15 18.5V20"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14h1.6a3.9 3.9 0 0 1 3.9 3.9V20"/>',
+    "history": '<path d="M3 21h18"/><path d="M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/><path d="M12 3v3"/>',
+    "duas": '<path d="M6 20c0-3 2-4 3-6s1-4 1-6"/><path d="M18 20c0-3-2-4-3-6s-1-4-1-6"/><path d="M12 4v3"/><path d="M4 20h16"/>',
+    "tajweed": '<path d="M5 4h9a3 3 0 0 1 0 6H5z"/><path d="M5 10h11a3 3 0 0 1 0 6H5z"/><path d="M5 16h6"/><circle cx="19" cy="18" r="2"/>',
+    "followers": '<circle cx="12" cy="6" r="2.6"/><path d="M7 21v-2a5 5 0 0 1 5-5 5 5 0 0 1 5 5v2"/><path d="M4 12l2 2M20 12l-2 2"/>',
+    "fiqh-kids": '<path d="M12 3v18"/><path d="M5 7h14"/><path d="M7 7l-3 6h6L7 7zM17 7l-3 6h6l-3-6z"/><path d="M9 21h6"/>',
     "aqeedah": '<path d="M12 3l7 3v6c0 4.2-2.9 7.4-7 9-4.1-1.6-7-4.8-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/>',
     "quran": '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M19 18v3H6.5"/><path d="M9 7h6M9 10h6"/>',
     "sira": '<path d="M12 3.2a2.4 2.4 0 0 1 0 4.8"/><path d="M5 20.5h14"/><path d="M7 20.5v-5a5 5 0 0 1 10 0v5"/><path d="M10.4 9.6h3.2"/><path d="M10.6 20.5v-3a1.4 1.4 0 0 1 2.8 0v3"/>',
@@ -39,6 +45,12 @@ SECTIONS = [
     ("8", "names", "The Beautiful Names", "أسماء الله الحسنى"),
     ("9", "fiqh", "Practical Worship", "الفقه"),
     ("10", "seasons", "Festivals and Seasons", "الأعياد والمواسم"),
+    ("11", "companions", "Lives of the Companions", "حياة الصحابة"),
+    ("12", "history", "Islamic History", "التاريخ الإسلامي"),
+    ("13", "duas", "Duas and Adhkar", "الأدعية والأذكار"),
+    ("14", "fiqh-kids", "Fiqh for Kids", "الفقه للصغار"),
+    ("15", "tajweed", "Tajweed", "التجويد"),
+    ("16", "followers", "Stories of the Followers", "قصص التابعين"),
 ]
 
 CSS = """
@@ -102,7 +114,10 @@ def sira_rows():
     return rows
 
 def planned_rows(section_no):
-    d = json.load(io.open(os.path.join(ISL, "sec-%d.json" % section_no), encoding="utf-8"))
+    path = os.path.join(ISL, "sec-%d.json" % section_no)
+    if not os.path.exists(path):
+        return []
+    d = json.load(io.open(path, encoding="utf-8"))
     out = []
     for b in d["bands"]:
         for l in b["lessons"]:
