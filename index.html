@@ -343,6 +343,13 @@ img{max-width:100%}
 }
 </script>
 <script defer src="/assets/pwa.js"></script>
+<style id="is-sections-css">
+.is-sections{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px auto 0;max-width:900px;padding:0 6%}
+.is-chip{display:inline-block;padding:7px 13px;border:1px solid rgba(214,173,88,.55);border-radius:999px;color:#d6ad58;text-decoration:none;font:600 13px/1 Arial,sans-serif;background:rgba(214,173,88,.06)}
+.is-chip:hover{background:#d6ad58;color:#092b24}
+.is-chip-main{border-color:#d6ad58;background:#d6ad58;color:#092b24;font-weight:700}
+@media(max-width:640px){.is-chip{font-size:12px;padding:6px 11px}.is-sections{gap:6px}}
+</style>
 </head>
 <body>
 <header>
@@ -351,7 +358,7 @@ img{max-width:100%}
 <nav>
 <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
 <a href="#about" data-en="About" data-ar="من أنا">About</a>
-<a href="#academy" data-en="Academy" data-ar="الأكاديمية">Academy</a>
+<a href="#academy" data-en="Academy" data-ar="الأكاديمية">Academy</a><a href="/islamic" data-en="Islamic Studies" data-ar="الدراسات الإسلامية">Islamic Studies</a>
 <a href="#library" data-en="Library" data-ar="المكتبة">Library</a>
 <a href="/read" data-en="Learn to Read" data-ar="تعلّم القراءة">Learn to Read</a>
 <a href="/arabic" data-en="Learn Arabic" data-ar="تعلّم العربية">Learn Arabic</a>
@@ -386,6 +393,18 @@ img{max-width:100%}
 <a class="ql" href="/read"><span class="ql-ico"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H11v18H5.5A2.5 2.5 0 0 1 3 18.5z"/><path d="M21 5.5A2.5 2.5 0 0 0 18.5 3H13v18h5.5A2.5 2.5 0 0 0 21 18.5z"/><path d="M6.5 7.5h2M15.5 7.5h2"/></svg></span><b data-en="Learn to Read" data-ar="تعلّم القراءة">Learn to Read</b><span class="ql-ar" data-en="تعلّم القراءة" data-ar="تعلّم القراءة">تعلّم القراءة</span></a>
 <a class="ql" href="/library"><span class="ql-ico"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h4v16H4zM10 4h4v16h-4z"/><path d="M16.2 5.2l3.6 1-3 14.2-3.6-1z"/></svg></span><b data-en="Library" data-ar="المكتبة">Library</b><span class="ql-ar" data-en="المكتبة" data-ar="المكتبة">المكتبة</span></a><a class="ql" href="/arabic"><span class="ql-ico"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11M9.5 5v14M6 19h7"/><path d="M17 8.5c1.6 0 2.6 1.1 2.6 2.5s-1 2.5-2.6 2.5M17 15.5c1.6 0 2.6 1.1 2.6 2.5"/></svg></span><b data-en="Learn Arabic" data-ar="تعلّم العربية">Learn Arabic</b><span class="ql-ar" data-en="تعلّم العربية" data-ar="تعلّم العربية">تعلّم العربية</span></a>
 <a class="ql is" href="/islamic"><span class="ql-ico"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20.2h16"/><path d="M6.2 20.2v-5.1a5.8 5.8 0 0 1 11.6 0v5.1"/><path d="M12 3.1a2.5 2.5 0 0 1 0 4.8"/><path d="M10.5 9.6h3"/><path d="M10.6 20.2v-3.3a1.4 1.4 0 0 1 2.8 0v3.3"/></svg></span><b data-en="Islamic Studies" data-ar="الدراسات الإسلامية">Islamic Studies</b><span class="ql-ar" data-en="الدراسات الإسلامية" data-ar="الدراسات الإسلامية">الدراسات الإسلامية</span></a>
+</div>
+<div class="is-sections" aria-label="Islamic Studies sections">
+  <a class="is-chip is-chip-main" href="/islamic/sira">Seerah</a>
+  <a class="is-chip" href="/islamic#s1">Creed</a>
+  <a class="is-chip" href="/islamic#s2">Quran</a>
+  <a class="is-chip" href="/islamic#s4">Stories of the Prophets</a>
+  <a class="is-chip" href="/islamic#s5">Manners and Morals</a>
+  <a class="is-chip" href="/islamic#s6">Hadith</a>
+  <a class="is-chip" href="/islamic#s7">Stories of the Quran</a>
+  <a class="is-chip" href="/islamic#s8">The Beautiful Names</a>
+  <a class="is-chip" href="/islamic#s9">Practical Worship</a>
+  <a class="is-chip" href="/islamic#s10">Festivals and Seasons</a>
 </div>
 </section>
 
@@ -803,5 +822,6 @@ form.addEventListener("submit",function(e){
 })();
 </script>
 <script defer src="/assets/header-hide.js"></script>
+<script src="/assets/header-nav.js" defer></script>
 </body>
 </html>
