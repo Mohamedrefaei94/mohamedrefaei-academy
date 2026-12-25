@@ -37,7 +37,7 @@ def render(url, out, width=1080, port=10190):
             r = cmd("Runtime.evaluate", {"expression": e, "returnByValue": True})
             return r.get("result", {}).get("value")
         cmd("Page.enable"); cmd("Runtime.enable")
-        cmd("Emulation.setDeviceMetricsOverride", {"width": 430, "height": 900, "deviceScaleFactor": 1, "mobile": True})
+        cmd("Emulation.setDeviceMetricsOverride", {"width": 430, "height": 900, "deviceScaleFactor": 2, "mobile": True})
         cmd("Page.navigate", {"url": url + ("&" if "?" in url else "?") + "cb=%d" % int(time.time() * 1000)})
         time.sleep(6)
         info = ev("""(function(){
@@ -50,15 +50,31 @@ def render(url, out, width=1080, port=10190):
             f.textContent='ELREFAEI ACADEMY \\u00b7 mohamedrefaei.com';
             card.appendChild(f);
           }
-          var r=card.getBoundingClientRect();
-          return {w:Math.round(r.width),h:Math.round(r.height),x:Math.round(r.x+window.scrollX),y:Math.round(r.y+window.scrollY)};
+          var keep=card;
+          document.body.innerHTML='';
+          document.body.appendChild(keep);
+          document.body.style.margin='0';
+          document.body.style.padding='10px 10px 14px';
+          keep.style.margin='0';
+          window.scrollTo(0,0);
+          var r=keep.getBoundingClientRect();
+          return {w:Math.round(r.width),h:Math.round(r.height),x:Math.round(r.x),y:Math.round(r.y)};
         })()""")
         if not isinstance(info, dict):
             raise SystemExit("card not found: %r" % (info,))
+        # the lesson pages are RTL, and CDP reads a clip's x from the page's own origin,
+        # which lands off the card there. So capture the whole page and cut the card out.
         shot = cmd("Page.captureScreenshot", {"format": "png", "captureBeyondViewport": True,
-                                              "clip": {"x": info["x"], "y": info["y"], "width": info["w"],
-                                                       "height": info["h"], "scale": float(width) / info["w"]}})
+                                              "clip": {"x": max(0, info["x"] - 8), "y": max(0, info["y"] - 8),
+                                                       "width": info["w"] + 16, "height": info["h"] + 22,
+                                                       "scale": 1}})
         data = base64.b64decode(shot["data"])
+        from PIL import Image
+        import io as _io
+        im = Image.open(_io.BytesIO(data))
+        if im.width != width:
+            im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
+        buf = _io.BytesIO(); im.save(buf, "PNG"); data = buf.getvalue()
         os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
         open(out, "wb").write(data)
         print("wrote %s (%d bytes, card %dx%d css)" % (out, len(data), info["w"], info["h"]))
