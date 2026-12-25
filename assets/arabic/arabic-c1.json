@@ -13317,8 +13317,278 @@
      }
     }
    ],
-   "dialogue": [],
-   "reading": [],
+   "dialogue": [
+    {
+     "title": {
+      "ar": "بَيْنَ جَارَيْنِ",
+      "en": "Between two neighbours"
+     },
+     "lines": [
+      {
+       "ar": "الجَارُ الغَنِيُّ: أَرَاكَ تَعْمَلُ كُلَّ يَوْمٍ وَلَا تَشْكُو.",
+       "en": "The rich neighbour: I see you work every day and do not complain."
+      },
+      {
+       "ar": "الجَارُ الفَقِيرُ: أَعْمَلُ وَأَشْكُرُ اللهَ، فَالكَفَافُ نِعْمَةٌ.",
+       "en": "The poor neighbour: I work and thank Allah, for sufficiency is a blessing."
+      },
+      {
+       "ar": "الغَنِيُّ: لَكِنَّ مَالِي أَكْثَرُ مِنْ مَالِكَ.",
+       "en": "The rich: but my wealth is more than yours."
+      },
+      {
+       "ar": "الفَقِيرُ: وَقَلْبِي أَقَلُّ هَمًّا مِنْ قَلْبِكَ، وَهَذَا غِنًى.",
+       "en": "The poor: and my heart carries less worry than yours, and that is wealth."
+      },
+      {
+       "ar": "الغَنِيُّ: صَدَقْتَ، فَأَنَا أَخَافُ عَلَى مَالِي كُلَّ لَيْلَةٍ.",
+       "en": "The rich: you are right, for I fear for my wealth every night."
+      },
+      {
+       "ar": "الفَقِيرُ: فَأَعْطِ حَقَّ اللهِ فِي مَالِكَ، يَأْمَنْ قَلْبُكَ.",
+       "en": "The poor: then give Allah's right in your wealth, and your heart will be safe."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "كَفَاف",
+       "en": "sufficiency"
+      },
+      {
+       "ar": "هَمّ",
+       "en": "worry"
+      },
+      {
+       "ar": "حَقّ",
+       "en": "right"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "بِمَ يَشْكُرُ الجَارُ الفَقِيرُ؟",
+        "en": "With what does the poor neighbour give thanks?"
+       },
+       "answer": {
+        "ar": "يَشْكُرُ اللهَ عَلَى الكَفَافِ.",
+        "en": "He thanks Allah for sufficiency."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَاذَا يَخَافُ الغَنِيُّ؟",
+        "en": "What does the rich man fear?"
+       },
+       "answer": {
+        "ar": "يَخَافُ عَلَى مَالِهِ كُلَّ لَيْلَةٍ.",
+        "en": "He fears for his wealth every night."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "فِي مَكْتَبِ الجَمْعِيَّةِ",
+      "en": "In the charity office"
+     },
+     "lines": [
+      {
+       "ar": "مُتَبَرِّعٌ: أُرِيدُ أَنْ أُعْطِيَ صَدَقَةً وَلَا يَعْلَمَ أَحَدٌ.",
+       "en": "A donor: I want to give charity and let no one know."
+      },
+      {
+       "ar": "المُوَظَّفُ: تُعْطَى بِسِتْرٍ، وَلَا تُذْكَرُ فِي سِجِلٍّ عَامٍّ.",
+       "en": "The clerk: it is given discreetly and is not entered in a public record."
+      },
+      {
+       "ar": "مُتَبَرِّعٌ: وَهَلْ أَعْرِفُ مَنْ يَأْخُذُهَا؟",
+       "en": "A donor: and do I know who receives it?"
+      },
+      {
+       "ar": "المُوَظَّفُ: نَعْرِفُ الحَاجَةَ وَلَا نُحْرِجُ أَحَدًا.",
+       "en": "The clerk: we know the need and embarrass no one."
+      },
+      {
+       "ar": "مُتَبَرِّعٌ: وَإِنْ كَانَ الفَقِيرُ لَا يَسْأَلُ؟",
+       "en": "A donor: and if the poor one does not ask?"
+      },
+      {
+       "ar": "المُوَظَّفُ: نَسْأَلُ عَنْهُ وَلَا نَنْتَظِرُ سُؤَالَهُ، فَالعِفَّةُ تُخْفِي الحَاجَةَ.",
+       "en": "The clerk: we ask about him and do not wait for his asking, for dignity hides need."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "سِتْر",
+       "en": "discretion"
+      },
+      {
+       "ar": "حَاجَة",
+       "en": "need"
+      },
+      {
+       "ar": "عِفَّة",
+       "en": "dignity"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "كَيْفَ تُعْطَى الصَّدَقَةُ فِي الحِوَارِ؟",
+        "en": "How is charity given in the dialogue?"
+       },
+       "answer": {
+        "ar": "بِسِتْرٍ وَلَا تُذْكَرُ فِي سِجِلٍّ عَامٍّ.",
+        "en": "Discreetly, and not entered in a public record."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "لِمَاذَا يُسْأَلُ عَنِ الفَقِيرِ الَّذِي لَا يَسْأَلُ؟",
+        "en": "Why is the poor person who does not ask sought out?"
+       },
+       "answer": {
+        "ar": "لِأَنَّ العِفَّةَ تُخْفِي الحَاجَةَ.",
+        "en": "Because dignity hides need."
+       }
+      }
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "title": {
+      "ar": "الكَفَافُ وَالقِنَاعَةُ",
+      "en": "Sufficiency and contentment"
+     },
+     "text": [
+      {
+       "ar": "الكَفَافُ أَنْ يَكْفِيَكَ مَا عِنْدَكَ يَوْمَكَ، وَلَا تَحْتَاجَ إِلَى النَّاسِ.",
+       "en": "Sufficiency is that what you have covers your day, and you need no one."
+      },
+      {
+       "ar": "وَالقِنَاعَةُ أَنْ تَرْضَى بِمَا قَسَمَ اللهُ لَكَ.",
+       "en": "Contentment is that you are satisfied with what Allah has apportioned to you."
+      },
+      {
+       "ar": "وَلَيْسَ الفَقِيرُ مَنْ قَلَّ مَالُهُ، بَلْ مَنْ قَلَّ رِضَاهُ.",
+       "en": "The poor one is not he whose wealth is little, but he whose contentment is little."
+      },
+      {
+       "ar": "وَكَثِيرٌ مِنَ النَّاسِ عِنْدَهُمُ المَالُ وَعِنْدَهُمُ الهَمُّ.",
+       "en": "Many people have wealth and have worry."
+      },
+      {
+       "ar": "وَالزَّكَاةُ تُطَهِّرُ المَالَ، وَتُعِينُ الفَقِيرَ، وَتُطْمِئِنُّ الغَنِيَّ.",
+       "en": "Zakah purifies wealth, helps the poor, and calms the rich."
+      },
+      {
+       "ar": "فَاطْلُبِ الكَفَافَ، وَاشْكُرْ عَلَى مَا أُعْطِيتَ، فَإِنَّ الشُّكْرَ يَزِيدُ النِّعْمَةَ.",
+       "en": "So seek sufficiency and give thanks for what you were given, for thankfulness increases the blessing."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "قَسَمَ",
+       "en": "to apportion"
+      },
+      {
+       "ar": "رِضًا",
+       "en": "contentment"
+      },
+      {
+       "ar": "طَهَّرَ",
+       "en": "to purify"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَا تَعْرِيفُ الكَفَافِ فِي النَّصِّ؟",
+        "en": "How is sufficiency defined in the text?"
+       },
+       "answer": {
+        "ar": "أَنْ يَكْفِيَكَ مَا عِنْدَكَ يَوْمَكَ وَلَا تَحْتَاجَ إِلَى النَّاسِ.",
+        "en": "That what you have covers your day and you need no one."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَنْ هُوَ الفَقِيرُ الحَقِيقِيُّ؟",
+        "en": "Who is the truly poor one?"
+       },
+       "answer": {
+        "ar": "مَنْ قَلَّ رِضَاهُ لَا مَنْ قَلَّ مَالُهُ.",
+        "en": "He whose contentment is little, not he whose wealth is little."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "الصَّدَقَةُ وَالمِنَّةُ",
+      "en": "Charity and the favour"
+     },
+     "text": [
+      {
+       "ar": "الصَّدَقَةُ تُعْطَى لِوَجْهِ اللهِ، لَا لِشُكْرِ النَّاسِ.",
+       "en": "Charity is given for the sake of Allah, not for people's thanks."
+      },
+      {
+       "ar": "وَمَنْ أَعْطَى ثُمَّ أَذْكَرَ بِعَطِيَّتِهِ فَقَدْ أَبْطَلَ أَجْرَهُ.",
+       "en": "Whoever gives and then reminds of his gift has cancelled his reward."
+      },
+      {
+       "ar": "وَخَيْرُ الصَّدَقَةِ مَا كَانَ فِي السِّرِّ، فَإِنَّ السِّرَّ أَبْعَدُ عَنِ الرِّيَاءِ.",
+       "en": "The best charity is what is in secret, for secrecy is further from showing off."
+      },
+      {
+       "ar": "وَالكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ، وَالإِشَارَةُ فِي حَاجَةٍ صَدَقَةٌ.",
+       "en": "A good word is charity, and help in a need is charity."
+      },
+      {
+       "ar": "فَأَعْطِ وَلَا تُؤْذِ، وَاسْتُرْ وَلَا تُذِعْ.",
+       "en": "So give without harm, and cover without making known."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "مِنَّة",
+       "en": "favour reminded of"
+      },
+      {
+       "ar": "رِيَاء",
+       "en": "showing off"
+      },
+      {
+       "ar": "أَبْطَلَ",
+       "en": "to cancel"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَا الَّذِي يُبْطِلُ الأَجْرَ؟",
+        "en": "What cancels the reward?"
+       },
+       "answer": {
+        "ar": "أَنْ يُذَكِّرَ بِعَطِيَّتِهِ.",
+        "en": "Reminding of one's gift."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "لِمَاذَا السِّرُّ أَفْضَلُ؟",
+        "en": "Why is secrecy better?"
+       },
+       "answer": {
+        "ar": "لِأَنَّهُ أَبْعَدُ عَنِ الرِّيَاءِ.",
+        "en": "Because it is further from showing off."
+       }
+      }
+     ]
+    }
+   ],
    "extra": {
     "title": {
      "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
@@ -13617,7 +13887,267 @@
     "total": 2833,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2833 كَلِمَةً.",
     "en": "You have learned 22 new words in this lesson, and your total is now 2833."
-   }
+   },
+   "stories": [
+    {
+     "title": {
+      "ar": "الغَنِيُّ الَّذِي لَمْ يَشْعُرْ",
+      "en": "The rich man who did not notice"
+     },
+     "lines": [
+      {
+       "ar": "كَانَ فِي الحَيِّ رَجُلٌ غَنِيٌّ، لَا يَرَى فِي الطَّرِيقِ إِلَّا مَتَاعَهُ.",
+       "en": "In the neighbourhood was a rich man who saw nothing on the road but his own goods."
+      },
+      {
+       "ar": "وَكَانَ بَجَانِبِهِ جَارٌ فَقِيرٌ، يَشْكُو مِنْ ثِيَابٍ قَدِيمَةٍ.",
+       "en": "Beside him was a poor neighbour complaining of old clothes."
+      },
+      {
+       "ar": "فَقَالَ لَهُ الفَقِيرُ: لَوْ أَعْطَيْتَنِي ثَوْبًا لَمْ يَنْقُصْ مِنْ مَالِكَ شَيْءٌ.",
+       "en": "The poor man said to him: if you gave me a garment, nothing of your wealth would be less."
+      },
+      {
+       "ar": "فَسَكَتَ الغَنِيُّ، ثُمَّ قَالَ: مَا شَعَرْتُ أَنَّ لِي جَارًا.",
+       "en": "The rich man was silent, then said: I did not notice that I had a neighbour."
+      }
+     ],
+     "takeaway": {
+      "ar": "الغِنَى الحَقِيقِيُّ أَنْ تَشْعُرَ بِمَنْ حَوْلَكَ.",
+      "en": "True wealth is to notice those around you."
+     },
+     "glossary": [
+      {
+       "ar": "مَتَاع",
+       "en": "goods"
+      },
+      {
+       "ar": "شَعَرَ بِـ",
+       "en": "to notice"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "بِمَ كَانَ يَشْكُو الفَقِيرُ؟",
+        "en": "What was the poor man complaining of?"
+       },
+       "answer": {
+        "ar": "مِنْ ثِيَابٍ قَدِيمَةٍ.",
+        "en": "Old clothes."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا الَّذِي لَمْ يَشْعُرْ بِهِ الغَنِيُّ؟",
+        "en": "What did the rich man fail to notice?"
+       },
+       "answer": {
+        "ar": "أَنَّ لَهُ جَارًا فَقِيرًا.",
+        "en": "That he had a poor neighbour."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "الكَفَافُ وَالقَلْبُ الرَّاضِي",
+      "en": "Sufficiency and a content heart"
+     },
+     "lines": [
+      {
+       "ar": "جَاءَ رَجُلٌ إِلَى صَاحِبِهِ يَشْكُو قِلَّةَ المَالِ.",
+       "en": "A man came to his friend complaining of little money."
+      },
+      {
+       "ar": "فَقَالَ لَهُ: كَمْ تَأْكُلُ فِي اليَوْمِ؟ قَالَ: أَكْلَةً وَاحِدَةً.",
+       "en": "He said: how much do you eat a day? He said: one meal."
+      },
+      {
+       "ar": "قَالَ: فَأَنْتَ أَغْنَى مِنْ رَجُلٍ يَأْكُلُ ثَلَاثًا وَلَا يَشْبَعُ.",
+       "en": "He said: then you are richer than a man who eats three and is not satisfied."
+      },
+      {
+       "ar": "فَضَحِكَ الرَّجُلُ، وَعَلِمَ أَنَّ الغِنَى غِنَى النَّفْسِ.",
+       "en": "The man laughed, and knew that wealth is the wealth of the soul."
+      }
+     ],
+     "takeaway": {
+      "ar": "مَنْ قَنِعَ بِالكَفَافِ رَأَى نِعْمَةً حَيْثُ يَرَى غَيْرُهُ فَقْرًا.",
+      "en": "Whoever is content with sufficiency sees a blessing where another sees poverty."
+     },
+     "glossary": [
+      {
+       "ar": "قَنِعَ",
+       "en": "to be content"
+      },
+      {
+       "ar": "شَبِعَ",
+       "en": "to be satisfied"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "كَمْ أَكْلَةً كَانَ يَأْكُلُ فِي اليَوْمِ؟",
+        "en": "How many meals did he eat a day?"
+       },
+       "answer": {
+        "ar": "أَكْلَةً وَاحِدَةً.",
+        "en": "One meal."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَنْ أَغْنَى: صَاحِبُ الأَكْلَةِ أَمْ صَاحِبُ الثَّلَاثِ؟",
+        "en": "Who is richer: the one with one meal or the one with three?"
+       },
+       "answer": {
+        "ar": "صَاحِبُ الأَكْلَةِ، لِأَنَّهُ رَاضٍ.",
+        "en": "The one with one meal, because he is content."
+       }
+      }
+     ]
+    }
+   ],
+   "extra_vocab": [
+    {
+     "ar": "مِنَّة",
+     "en": "a favour done to someone",
+     "pron": "minna"
+    },
+    {
+     "ar": "عِفَّة",
+     "en": "keeping one's dignity",
+     "pron": "ʿiffa"
+    },
+    {
+     "ar": "سِتْر",
+     "en": "covering, discretion",
+     "pron": "sitr"
+    },
+    {
+     "ar": "جُوع",
+     "en": "hunger",
+     "pron": "jūʿ"
+    },
+    {
+     "ar": "كَسْب",
+     "en": "earning",
+     "pron": "kasb"
+    },
+    {
+     "ar": "شُحّ",
+     "en": "stinginess",
+     "pron": "shuḥḥ"
+    },
+    {
+     "ar": "بَذْل",
+     "en": "giving freely",
+     "pron": "badhl"
+    },
+    {
+     "ar": "حَاجَة",
+     "en": "need",
+     "pron": "ḥāja"
+    }
+   ],
+   "practice": [
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ إِذَا رَأَيْتَ فَقِيرًا فِي الطَّرِيقِ.",
+      "en": "Say what you do when you see a poor man on the road."
+     },
+     "answer": {
+      "ar": "أُسَلِّمُ عَلَيْهِ وَأُعْطِيهِ مَا أَقْدِرُ عَلَيْهِ.",
+      "en": "I greet him and give him what I can."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اسْأَلْ صَدِيقَكَ: هَلْ يَرَى نَفْسَهُ غَنِيًّا أَمْ فَقِيرًا؟",
+      "en": "Ask your friend whether he sees himself as rich or poor."
+     },
+     "answer": {
+      "ar": "هَلْ تَرَى نَفْسَكَ غَنِيًّا أَمْ فَقِيرًا؟",
+      "en": "Do you see yourself as rich or poor?"
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ كَلِمَةً طَيِّبَةً لِمَنْ لَا يَجِدُ مَا يُنْفِقُهُ.",
+      "en": "Say a good word to one who finds nothing to spend."
+     },
+     "answer": {
+      "ar": "أَنْتَ فِي عَافِيَةٍ، وَاللهُ يَرْزُقُ.",
+      "en": "You are in good health, and Allah provides."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَتَى تُعْطِي الزَّكَاةَ.",
+      "en": "Say when you give zakah."
+     },
+     "answer": {
+      "ar": "أُعْطِيهَا إِذَا حَالَ الحَوْلُ عَلَى مَالِي.",
+      "en": "I give it when a year passes over my wealth."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَقُولُ إِذَا أَعْطَاكَ أَحَدٌ صَدَقَةً.",
+      "en": "Say what you say when someone gives you charity."
+     },
+     "answer": {
+      "ar": "أَشْكُرُكَ، جَزَاكَ اللهُ خَيْرًا.",
+      "en": "I thank you; may Allah reward you with good."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ لِمَاذَا لَا تُبَاهِي بِمَا تُعْطِي.",
+      "en": "Say why you do not boast about what you give."
+     },
+     "answer": {
+      "ar": "لِأَنَّ البَذْلَ لِلهِ، وَالمِنَّةَ تُبْطِلُ الأَجْرَ.",
+      "en": "Because giving is for Allah, and reminding of a favour cancels the reward."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "نَقُولُ: أَعْطَيْتُهُ لِأَنِّي أَكْرَمُ مِنْهُ.",
+     "right": "نَقُولُ: أَعْطَيْتُهُ لِوَجْهِ اللهِ.",
+     "note": {
+      "ar": "المِنَّةُ تُبْطِلُ الأَجْرَ، وَالكِبْرُ يُفْسِدُ العَمَلَ.",
+      "en": "Reminding of a favour cancels the reward, and pride spoils the deed."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: الفَقِيرُ مُقَصِّرٌ لِأَنَّهُ فَقِيرٌ.",
+     "right": "نَقُولُ: الفَقِيرُ قَدْ يَكُونُ أَكْرَمَ مِنَ الغَنِيِّ.",
+     "note": {
+      "ar": "الفَقْرُ لَيْسَ عَيْبًا، وَالمِيزَانُ التَّقْوَى.",
+      "en": "Poverty is not a defect; the measure is piety."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: الزَّكَاةُ تَفَضُّلٌ مِنَ الغَنِيِّ.",
+     "right": "نَقُولُ: الزَّكَاةُ حَقٌّ لِلْفَقِيرِ.",
+     "note": {
+      "ar": "الزَّكَاةُ حَقٌّ مُقَدَّرٌ، لَا صَدَقَةً عَلَى الفَقِيرِ.",
+      "en": "Zakah is a fixed right, not a charity to the poor."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: الغِنَى كَثْرَةُ المَالِ.",
+     "right": "نَقُولُ: الغِنَى غِنَى النَّفْسِ.",
+     "note": {
+      "ar": "كَثْرَةُ المَالِ قَدْ تَكُونُ مَعَ فَقْرٍ إِلَى النَّاسِ.",
+      "en": "Much wealth may come with need of people."
+     }
+    }
+   ]
   },
   {
    "id": "c1-10",
@@ -14030,8 +14560,278 @@
      }
     }
    ],
-   "dialogue": [],
-   "reading": [],
+   "dialogue": [
+    {
+     "title": {
+      "ar": "فِي الحَمَّامِ",
+      "en": "In the bathroom"
+     },
+     "lines": [
+      {
+       "ar": "الابْنُ: أَغْسِلُ يَدَيَّ بِمَاءٍ كَثِيرٍ.",
+       "en": "The son: I wash my hands with much water."
+      },
+      {
+       "ar": "الأَبُ: لَا تُسْرِفْ، فَالمَاءُ نِعْمَةٌ، وَالإِسْرَافُ لَا يُحِبُّهُ اللهُ.",
+       "en": "The father: do not waste, for water is a blessing, and Allah does not love waste."
+      },
+      {
+       "ar": "الابْنُ: كَمْ أَحْتَاجُ مِنَ المَاءِ؟",
+       "en": "The son: how much water do I need?"
+      },
+      {
+       "ar": "الأَبُ: قَدْرَ الكَفِّ، وَأَغْلِقِ الصَّنْبُورَ بَعْدَ الغَسْلِ.",
+       "en": "The father: the measure of a palm, and close the tap after washing."
+      },
+      {
+       "ar": "الابْنُ: وَمَاذَا عَنِ الصَّابُونِ؟",
+       "en": "The son: and what about soap?"
+      },
+      {
+       "ar": "الأَبُ: يَكْفِي قَلِيلٌ مَعَ فَرْكِ اليَدِ، فَالنَّظَافَةُ لَيْسَتْ كَثْرَةَ المَاءِ.",
+       "en": "The father: a little with rubbing the hand is enough, for cleanliness is not much water."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "صَنْبُور",
+       "en": "tap"
+      },
+      {
+       "ar": "فَرْك",
+       "en": "rubbing"
+      },
+      {
+       "ar": "كَفّ",
+       "en": "palm"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا نَهَى الأَبُ عَنْهُ؟",
+        "en": "What did the father forbid?"
+       },
+       "answer": {
+        "ar": "نَهَى عَنِ الإِسْرَافِ فِي المَاءِ.",
+        "en": "He forbade waste in water."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "كَيْفَ يَكُونُ الغَسْلُ؟",
+        "en": "How should washing be?"
+       },
+       "answer": {
+        "ar": "بِقَدْرِ الكَفِّ مَعَ إِغْلَاقِ الصَّنْبُورِ.",
+        "en": "With the measure of a palm, closing the tap."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "فِي المَدْرَسَةِ",
+      "en": "At school"
+     },
+     "lines": [
+      {
+       "ar": "المُعَلِّمُ: مَنْ يَعْرِفُ لِمَاذَا نَغْسِلُ اليَدَيْنِ؟",
+       "en": "The teacher: who knows why we wash our hands?"
+      },
+      {
+       "ar": "طَالِبٌ: لِأَنَّ الأَيْدِيَ تَنْقُلُ المِيكْرُوبَ إِلَى الفَمِ.",
+       "en": "A student: because hands carry microbes to the mouth."
+      },
+      {
+       "ar": "المُعَلِّمُ: وَمَتَى نَغْسِلُهُمَا؟",
+       "en": "The teacher: and when do we wash them?"
+      },
+      {
+       "ar": "طَالِبَةٌ: قَبْلَ الطَّعَامِ وَبَعْدَهُ، وَبَعْدَ الخَلَاءِ، وَبَعْدَ اللَّعِبِ.",
+       "en": "A student: before food and after it, after the toilet, and after play."
+      },
+      {
+       "ar": "المُعَلِّمُ: وَهَلْ نُسْرِفُ فِي المَاءِ؟",
+       "en": "The teacher: and do we waste water?"
+      },
+      {
+       "ar": "الطُّلَّابُ: لَا، نَقْتَصِدُ، فَالمَاءُ نِعْمَةٌ.",
+       "en": "The students: no, we are thrifty, for water is a blessing."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "مِيكْرُوب",
+       "en": "microbe"
+      },
+      {
+       "ar": "اِقْتَصَدَ",
+       "en": "to be thrifty"
+      },
+      {
+       "ar": "لَعِب",
+       "en": "play"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "لِمَاذَا تُغْسَلُ اليَدَانِ؟",
+        "en": "Why are the hands washed?"
+       },
+       "answer": {
+        "ar": "لِأَنَّ الأَيْدِيَ تَنْقُلُ المِيكْرُوبَ إِلَى الفَمِ.",
+        "en": "Because hands carry microbes to the mouth."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَتَى تُغْسَلُ اليَدَانِ فِي الحِوَارِ؟",
+        "en": "When are the hands washed in the dialogue?"
+       },
+       "answer": {
+        "ar": "قَبْلَ الطَّعَامِ وَبَعْدَهُ، وَبَعْدَ الخَلَاءِ وَاللَّعِبِ.",
+        "en": "Before food and after it, and after the toilet and play."
+       }
+      }
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "title": {
+      "ar": "النَّظَافَةُ فِي الإِسْلَامِ",
+      "en": "Cleanliness in Islam"
+     },
+     "text": [
+      {
+       "ar": "النَّظَافَةُ فِي الإِسْلَامِ لَيْسَتْ عَادَةً اجْتِمَاعِيَّةً فَقَطْ، بَلْ عِبَادَةٌ.",
+       "en": "Cleanliness in Islam is not merely a social habit, but worship."
+      },
+      {
+       "ar": "فَالطَّهَارَةُ شَرْطٌ لِلصَّلَاةِ، وَالصَّلَاةُ لَا تَصِحُّ بِثَوْبٍ نَجِسٍ أَوْ بَدَنٍ نَجِسٍ.",
+       "en": "Purity is a condition of prayer, and prayer is not valid with impure clothes or body."
+      },
+      {
+       "ar": "وَمِنَ الفِطْرَةِ خَمْسٌ: الخِتَانُ، وَالِاسْتِحْدَادُ، وَنَتْفُ الإِبْطِ، وَتَقْلِيمُ الأَظْفَارِ، وَقَصُّ الشَّارِبِ.",
+       "en": "Of the natural disposition are five: circumcision, shaving the pubic hair, plucking the armpit hair, trimming the nails, and cutting the moustache."
+      },
+      {
+       "ar": "وَالسِّوَاكُ يُطَهِّرُ الفَمَ، وَالفَمُ بَابُ البَدَنِ.",
+       "en": "The tooth-stick purifies the mouth, and the mouth is the gate of the body."
+      },
+      {
+       "ar": "وَنَظَافَةُ المَكَانِ مِنَ الدِّينِ، فَمَنْ نَظَّفَ حَوْلَهُ رَاحَ النَّاسُ عِنْدَهُ.",
+       "en": "Cleaning the place is part of the religion, for whoever cleans around him puts people at ease with him."
+      },
+      {
+       "ar": "وَلَا يُسْرَفُ فِي المَاءِ، فَالإِسْرَافُ فِي الطَّهَارَةِ خِلَافُ الطَّهَارَةِ.",
+       "en": "Water is not wasted, for waste in purification is against purification."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "شَرْط",
+       "en": "condition"
+      },
+      {
+       "ar": "نَجِس",
+       "en": "impure"
+      },
+      {
+       "ar": "ثَوْب",
+       "en": "garment"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَا شَرْطُ صِحَّةِ الصَّلَاةِ فِي النَّصِّ؟",
+        "en": "What is a condition of valid prayer in the text?"
+       },
+       "answer": {
+        "ar": "الطَّهَارَةُ فِي البَدَنِ وَالثَّوْبِ.",
+        "en": "Purity of body and clothes."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "عَدِّدْ ثَلَاثًا مِنَ الخَمْسِ الَّتِي مِنَ الفِطْرَةِ.",
+        "en": "List three of the five things of the natural disposition."
+       },
+       "answer": {
+        "ar": "الخِتَانُ، وَتَقْلِيمُ الأَظْفَارِ، وَقَصُّ الشَّارِبِ.",
+        "en": "Circumcision, trimming the nails, cutting the moustache."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "الطَّهَارَةُ وَالوُضُوءُ",
+      "en": "Purity and ablution"
+     },
+     "text": [
+      {
+       "ar": "الوُضُوءُ طَهَارَةٌ لِلْأَعْضَاءِ قَبْلَ الصَّلَاةِ.",
+       "en": "Ablution is purification of the limbs before prayer."
+      },
+      {
+       "ar": "وَيُبْدَأُ بِاليَدَيْنِ، ثُمَّ الفَمِ وَالأَنْفِ، ثُمَّ الوَجْهِ، ثُمَّ الذِّرَاعَيْنِ، ثُمَّ الرَّأْسِ، ثُمَّ الرِّجْلَيْنِ.",
+       "en": "It begins with the hands, then the mouth and nose, then the face, then the arms, then the head, then the feet."
+      },
+      {
+       "ar": "وَلَا يُسْرَفُ فِي المَاءِ، فَقَدْ نُهِيَ عَنِ الإِسْرَافِ وَلَوْ كَانَ عَلَى نَهْرٍ جَارٍ.",
+       "en": "Water is not wasted, for waste was forbidden even at a flowing river."
+      },
+      {
+       "ar": "وَمَنْ لَمْ يَجِدْ مَاءً تَيَمَّمَ بِالصَّعِيدِ الطَّيِّبِ.",
+       "en": "Whoever finds no water performs dry ablution with clean earth."
+      },
+      {
+       "ar": "فَالطَّهَارَةُ تَيْسِيرٌ لَا تَعْسِيرٌ، وَالمَاءُ نِعْمَةٌ تُحْفَظُ.",
+       "en": "Purity is ease, not hardship, and water is a blessing to be guarded."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "وُضُوء",
+       "en": "ablution"
+      },
+      {
+       "ar": "ذِرَاع",
+       "en": "forearm"
+      },
+      {
+       "ar": "تَيَمَّمَ",
+       "en": "dry ablution"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "بِمَ يَبْدَأُ الوُضُوءُ؟",
+        "en": "With what does ablution begin?"
+       },
+       "answer": {
+        "ar": "بِاليَدَيْنِ.",
+        "en": "With the hands."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَاذَا يَفْعَلُ مَنْ لَمْ يَجِدْ مَاءً؟",
+        "en": "What does one who finds no water do?"
+       },
+       "answer": {
+        "ar": "يَتَيَمَّمُ بِالصَّعِيدِ الطَّيِّبِ.",
+        "en": "He performs dry ablution with clean earth."
+       }
+      }
+     ]
+    }
+   ],
    "extra": {
     "title": {
      "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
@@ -14330,7 +15130,267 @@
     "total": 2855,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2855 كَلِمَةً.",
     "en": "You have learned 22 new words in this lesson, and your total is now 2855."
-   }
+   },
+   "stories": [
+    {
+     "title": {
+      "ar": "اليَدُ قَبْلَ الطَّعَامِ",
+      "en": "The hand before the food"
+     },
+     "lines": [
+      {
+       "ar": "جَلَسَ أَبٌ وَابْنُهُ إِلَى الطَّعَامِ، فَمَدَّ الابْنُ يَدَهُ.",
+       "en": "A father and his son sat down to eat, and the son reached out his hand."
+      },
+      {
+       "ar": "فَقَالَ الأَبُ: أَيْنَ اليَدُ قَبْلَ الطَّعَامِ؟ فَذَهَبَ الابْنُ فَغَسَلَهَا.",
+       "en": "The father said: where is the hand before the food? The son went and washed it."
+      },
+      {
+       "ar": "ثُمَّ قَالَ الأَبُ: وَبَعْدَ الطَّعَامِ أَيْضًا، فَالنَّظَافَةُ عَادَةٌ لَا يَوْمٌ.",
+       "en": "Then the father said: and after the food too, for cleanliness is a habit, not a day."
+      },
+      {
+       "ar": "فَصَارَ الابْنُ يُذَكِّرُ أَخَاهُ بِذَلِكَ بَعْدَ سَنَوَاتٍ.",
+       "en": "The son came to remind his brother of that after years."
+      }
+     ],
+     "takeaway": {
+      "ar": "الطَّهَارَةُ عِبَادَةٌ، وَالعَادَةُ تَحْتَاجُ صَبْرًا فِي أَوَّلِهَا.",
+      "en": "Purity is worship, and a habit needs patience at its start."
+     },
+     "glossary": [
+      {
+       "ar": "مَدَّ",
+       "en": "to stretch out"
+      },
+      {
+       "ar": "عَادَة",
+       "en": "habit"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا قَالَ الأَبُ لِابْنِهِ قَبْلَ الطَّعَامِ؟",
+        "en": "What did the father say to his son before the food?"
+       },
+       "answer": {
+        "ar": "أَيْنَ اليَدُ قَبْلَ الطَّعَامِ؟",
+        "en": "Where is the hand before the food?"
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَتَى تُغْسَلُ اليَدُ؟",
+        "en": "When is the hand washed?"
+       },
+       "answer": {
+        "ar": "قَبْلَ الطَّعَامِ وَبَعْدَهُ.",
+        "en": "Before the food and after it."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "السِّوَاكُ فِي المَسْجِدِ",
+      "en": "The tooth-stick in the mosque"
+     },
+     "lines": [
+      {
+       "ar": "جَاءَ رَجُلٌ إِلَى المَسْجِدِ وَرِيحُ فَمِهِ شَدِيدَةٌ.",
+       "en": "A man came to the mosque with a strong smell from his mouth."
+      },
+      {
+       "ar": "فَلَمْ يَتَكَلَّمْ مَعَهُ أَحَدٌ، فَفَهِمَ السَّبَبَ.",
+       "en": "No one spoke with him, and he understood the reason."
+      },
+      {
+       "ar": "فَاشْتَرَى سِوَاكًا، وَصَارَ لَا يَدْخُلُ المَسْجِدَ إِلَّا بَعْدَ سِوَاكٍ.",
+       "en": "He bought a tooth-stick, and would not enter the mosque except after using it."
+      },
+      {
+       "ar": "فَلَمَّا رَآهُ النَّاسُ قَالُوا: هَذَا أَدَبٌ لَا كِبْرٌ.",
+       "en": "When people saw him they said: this is good conduct, not pride."
+      }
+     ],
+     "takeaway": {
+      "ar": "النَّظَافَةُ أَدَبٌ مَعَ النَّاسِ وَمَعَ مَلَائِكَةِ اللهِ.",
+      "en": "Cleanliness is good conduct with people and with the angels of Allah."
+     },
+     "glossary": [
+      {
+       "ar": "رِيح",
+       "en": "smell"
+      },
+      {
+       "ar": "سِوَاك",
+       "en": "tooth-stick"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "لِمَاذَا لَمْ يُكَلِّمْ أَحَدٌ الرَّجُلَ؟",
+        "en": "Why did no one speak to the man?"
+       },
+       "answer": {
+        "ar": "لِأَنَّ رِيحَ فَمِهِ كَانَتْ شَدِيدَةً.",
+        "en": "Because the smell from his mouth was strong."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا الَّذِي فَعَلَهُ بَعْدَ ذَلِكَ؟",
+        "en": "What did he do after that?"
+       },
+       "answer": {
+        "ar": "اشْتَرَى سِوَاكًا وَلَا يَدْخُلُ المَسْجِدَ إِلَّا بَعْدَ سِوَاكٍ.",
+        "en": "He bought a tooth-stick and does not enter the mosque except after using it."
+       }
+      }
+     ]
+    }
+   ],
+   "extra_vocab": [
+    {
+     "ar": "أَظْفَار",
+     "en": "nails",
+     "pron": "aẓfār"
+    },
+    {
+     "ar": "شَارِب",
+     "en": "moustache",
+     "pron": "shārib"
+    },
+    {
+     "ar": "إِبْط",
+     "en": "armpit",
+     "pron": "ibṭ"
+    },
+    {
+     "ar": "ثَوْب",
+     "en": "garment",
+     "pron": "thawb"
+    },
+    {
+     "ar": "رَائِحَة",
+     "en": "smell, odour",
+     "pron": "rāʾiḥa"
+    },
+    {
+     "ar": "مِرْفَق",
+     "en": "elbow",
+     "pron": "mirfaq"
+    },
+    {
+     "ar": "خَلَاء",
+     "en": "toilet",
+     "pron": "khalāʾ"
+    },
+    {
+     "ar": "مَاء",
+     "en": "water",
+     "pron": "māʾ"
+    }
+   ],
+   "practice": [
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ قَبْلَ الطَّعَامِ.",
+      "en": "Say what you do before food."
+     },
+     "answer": {
+      "ar": "أَغْسِلُ يَدَيَّ وَأُسَمِّي.",
+      "en": "I wash my hands and say the name of Allah."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اسْأَلْ صَدِيقَكَ عَنْ نَظَافَةِ ثَوْبِهِ.",
+      "en": "Ask your friend about the cleanliness of his clothes."
+     },
+     "answer": {
+      "ar": "هَلْ ثَوْبُكَ نَظِيفٌ لِلصَّلَاةِ؟",
+      "en": "Are your clothes clean for prayer?"
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ بَعْدَ الخُرُوجِ مِنَ الخَلَاءِ.",
+      "en": "Say what you do after leaving the toilet."
+     },
+     "answer": {
+      "ar": "أَغْسِلُ يَدَيَّ بِالمَاءِ وَالصَّابُونِ.",
+      "en": "I wash my hands with water and soap."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ لِمَاذَا لَا تُسْرِفُ فِي المَاءِ.",
+      "en": "Say why you do not waste water."
+     },
+     "answer": {
+      "ar": "لِأَنَّ المَاءَ نِعْمَةٌ، وَالإِسْرَافُ لَا يُحِبُّهُ اللهُ.",
+      "en": "Because water is a blessing, and Allah does not love waste."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ كَيْفَ تُنَظِّفُ مَكَانَكَ.",
+      "en": "Say how you clean your place."
+     },
+     "answer": {
+      "ar": "أَرْفَعُ الأَذَى وَأُهَوِّي الغُرْفَةَ كُلَّ يَوْمٍ.",
+      "en": "I remove harm and air the room every day."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَقُولُ لِمَنْ ثَوْبُهُ وَسِخٌ.",
+      "en": "Say what you say to one whose clothes are dirty."
+     },
+     "answer": {
+      "ar": "ثَوْبُكَ يَحْتَاجُ غَسْلًا لِلصَّلَاةِ، وَأَنَا أُعِينُكَ.",
+      "en": "Your clothes need washing for prayer, and I will help you."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "نَقُولُ: النَّظَافَةُ عَادَةٌ اجْتِمَاعِيَّةٌ فَقَطْ.",
+     "right": "نَقُولُ: النَّظَافَةُ عِبَادَةٌ وَعَادَةٌ.",
+     "note": {
+      "ar": "الطَّهَارَةُ شَرْطٌ لِلصَّلَاةِ، فَهِيَ عِبَادَةٌ قَبْلَ أَنْ تَكُونَ عَادَةً.",
+      "en": "Purity is a condition of prayer, so it is worship before being a habit."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: السِّوَاكُ لِلْجَمَالِ فَقَطْ.",
+     "right": "نَقُولُ: السِّوَاكُ لِلْفَمِ وَلِرِيحِهِ.",
+     "note": {
+      "ar": "الرِّيحُ الخَبِيثَةُ تُؤْذِي المَلَائِكَةَ وَالنَّاسَ.",
+      "en": "A bad smell harms the angels and people."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: نُسْرِفُ فِي المَاءِ لِأَنَّهُ كَثِيرٌ.",
+     "right": "نَقُولُ: نَقْتَصِدُ فِي المَاءِ وَلَوْ كَانَ كَثِيرًا.",
+     "note": {
+      "ar": "الإِسْرَافُ فِي الطَّهَارَةِ خِلَافُ الطَّهَارَةِ.",
+      "en": "Waste in purification is against purification."
+     }
+    },
+    {
+     "wrong": "نَقُولُ لِلْمُقَصِّرِ: أَنْتَ وَسِخٌ.",
+     "right": "نَقُولُ لَهُ: ثَوْبُكَ يَحْتَاجُ غَسْلًا.",
+     "note": {
+      "ar": "التَّعْيِيرُ يُفْسِدُ النَّصِيحَةَ، وَالرِّفْقُ يُصْلِحُ.",
+      "en": "Shaming spoils advice, and gentleness repairs."
+     }
+    }
+   ]
   },
   {
    "id": "c1-11",
@@ -14742,8 +15802,278 @@
      }
     }
    ],
-   "dialogue": [],
-   "reading": [],
+   "dialogue": [
+    {
+     "title": {
+      "ar": "فِي المَكْتَبَةِ",
+      "en": "In the library"
+     },
+     "lines": [
+      {
+       "ar": "طَالِبٌ: وَجَدْتُ خَبَرًا فِي كِتَابٍ لَا أَعْرِفُ مُؤَلِّفَهُ.",
+       "en": "A student: I found a report in a book whose author I do not know."
+      },
+      {
+       "ar": "البَاحِثُ: وَلَا تَنْقُلْهُ حَتَّى تَعْرِفَ مَصْدَرَهُ.",
+       "en": "The researcher: do not transmit it until you know its source."
+      },
+      {
+       "ar": "طَالِبٌ: وَإِنْ كَانَ فِيهِ حِكْمَةٌ؟",
+       "en": "A student: even if it contains wisdom?"
+      },
+      {
+       "ar": "البَاحِثُ: الحِكْمَةُ تُؤْخَذُ، وَلَا يُنْسَبُ لِلنَّبِيِّ ﷺ مَا لَمْ يَثْبُتْ.",
+       "en": "The researcher: the wisdom is taken, but nothing is attributed to the Prophet ﷺ that is not established."
+      },
+      {
+       "ar": "طَالِبٌ: كَيْفَ أَتَحَقَّقُ؟",
+       "en": "A student: how do I verify?"
+      },
+      {
+       "ar": "البَاحِثُ: تَرْجِعُ إِلَى كِتَابِ الحَدِيثِ، وَتَقْرَأُ سَنَدَهُ وَحُكْمَ أَهْلِ العِلْمِ عَلَيْهِ.",
+       "en": "The researcher: you return to a book of hadith, read its chain, and the verdict of the people of knowledge on it."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "سَنَد",
+       "en": "chain of transmission"
+      },
+      {
+       "ar": "ثَبَتَ",
+       "en": "to be established"
+      },
+      {
+       "ar": "نَسَبَ",
+       "en": "to attribute"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَا شَرْطُ نَقْلِ الخَبَرِ؟",
+        "en": "What is the condition for transmitting a report?"
+       },
+       "answer": {
+        "ar": "مَعْرِفَةُ مَصْدَرِهِ وَالتَّحَقُّقُ مِنْهُ.",
+        "en": "Knowing its source and verifying it."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "كَيْفَ يُتَحَقَّقُ مِنْ حَدِيثٍ؟",
+        "en": "How is a hadith verified?"
+       },
+       "answer": {
+        "ar": "بِالرُّجُوعِ إِلَى كُتُبِ الحَدِيثِ وَقِرَاءَةِ السَّنَدِ وَحُكْمِ أَهْلِ العِلْمِ.",
+        "en": "By returning to books of hadith, reading the chain and the verdict of the people of knowledge."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "بَيْنَ مُحَرِّرٍ وَبَاحِثٍ",
+      "en": "Between an editor and a researcher"
+     },
+     "lines": [
+      {
+       "ar": "المُحَرِّرُ: جَاءَنَا خَبَرٌ عَنْ حَادِثٍ فِي الحَيِّ.",
+       "en": "The editor: a report reached us about an incident in the neighbourhood."
+      },
+      {
+       "ar": "البَاحِثُ: مَنْ أَخْبَرَ بِهِ؟",
+       "en": "The researcher: who reported it?"
+      },
+      {
+       "ar": "المُحَرِّرُ: رَجُلٌ لَا نَعْرِفُهُ، أَرْسَلَ رِسَالَةً.",
+       "en": "The editor: a man we do not know, who sent a message."
+      },
+      {
+       "ar": "البَاحِثُ: لَا نَنْشُرْهُ حَتَّى نُرْسِلَ مَنْ يَرَى المَكَانَ.",
+       "en": "The researcher: let us not publish it until we send someone to see the place."
+      },
+      {
+       "ar": "المُحَرِّرُ: وَإِنْ كَانَ الخَبَرُ صَحِيحًا وَتَأَخَّرْنَا؟",
+       "en": "The editor: and if the report is true and we are late?"
+      },
+      {
+       "ar": "البَاحِثُ: التَّأَخُّرُ أَهْوَنُ مِنْ نَشْرِ خَبَرٍ يُظْلِمُ النَّاسَ.",
+       "en": "The researcher: being late is lighter than publishing a report that wrongs people."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "نَشَرَ",
+       "en": "to publish"
+      },
+      {
+       "ar": "حَادِث",
+       "en": "incident"
+      },
+      {
+       "ar": "أَظْلَمَ",
+       "en": "to wrong"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَنْ أَخْبَرَ بِالخَبَرِ؟",
+        "en": "Who reported the news?"
+       },
+       "answer": {
+        "ar": "رَجُلٌ لَا يَعْرِفُونَهُ، أَرْسَلَ رِسَالَةً.",
+        "en": "A man they do not know, who sent a message."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَاذَا قَالَ البَاحِثُ عَنِ التَّأَخُّرِ؟",
+        "en": "What did the researcher say about being late?"
+       },
+       "answer": {
+        "ar": "التَّأَخُّرُ أَهْوَنُ مِنْ نَشْرِ خَبَرٍ يُظْلِمُ النَّاسَ.",
+        "en": "Being late is lighter than publishing a report that wrongs people."
+       }
+      }
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "title": {
+      "ar": "كَيْفَ نَتَحَقَّقُ مِنْ خَبَرٍ",
+      "en": "How we verify a report"
+     },
+     "text": [
+      {
+       "ar": "الخَبَرُ يُتَحَقَّقُ مِنْهُ بِأَرْبَعِ خُطُوَاتٍ.",
+       "en": "A report is verified in four steps."
+      },
+      {
+       "ar": "الأُولَى: مَنْ قَالَهُ؟ فَإِنْ كَانَ مَجْهُولًا لَمْ يُقْبَلْ.",
+       "en": "The first: who said it? If he is unknown, it is not accepted."
+      },
+      {
+       "ar": "الثَّانِيَةُ: مَتَى قَالَهُ؟ فَالتَّارِيخُ يَكْشِفُ كَثِيرًا.",
+       "en": "The second: when did he say it? For the date reveals much."
+      },
+      {
+       "ar": "الثَّالِثَةُ: هَلْ يُعَارِضُ مَا هُوَ أَثْبَتُ مِنْهُ؟ فَالمُعَارَضَةُ عَلَامَةُ خَلَلٍ.",
+       "en": "The third: does it oppose what is better established? For opposition is a sign of fault."
+      },
+      {
+       "ar": "الرَّابِعَةُ: مَا سِيَاقُ الكَلَامِ؟ فَالكَلِمَةُ تُفْهَمُ بِمَا حَوْلَهَا.",
+       "en": "The fourth: what is the context of the speech? For a word is understood by what surrounds it."
+      },
+      {
+       "ar": "وَمَنْ نَقَلَ بِلَا تَحَقُّقٍ حَمَلَ إِثْمَ نَقْلِهِ، وَلَوْ كَانَ حَسَنَ النِّيَّةِ.",
+       "en": "Whoever transmits without verification bears the sin of his transmission, even if his intention was good."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "مَجْهُول",
+       "en": "unknown"
+      },
+      {
+       "ar": "مُعَارَضَة",
+       "en": "opposition"
+      },
+      {
+       "ar": "سِيَاق",
+       "en": "context"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَا الخُطْوَةُ الثَّالِثَةُ فِي التَّحَقُّقِ؟",
+        "en": "What is the third step in verification?"
+       },
+       "answer": {
+        "ar": "هَلْ يُعَارِضُ مَا هُوَ أَثْبَتُ مِنْهُ؟",
+        "en": "Does it oppose what is better established?"
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا حُكْمُ مَنْ نَقَلَ بِلَا تَحَقُّقٍ؟",
+        "en": "What is the ruling on one who transmits without verification?"
+       },
+       "answer": {
+        "ar": "يَحْمِلُ إِثْمَ نَقْلِهِ وَلَوْ كَانَ حَسَنَ النِّيَّةِ.",
+        "en": "He bears the sin of his transmission even with a good intention."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "الصِّدْقُ فِي النَّقْلِ",
+      "en": "Truthfulness in transmission"
+     },
+     "text": [
+      {
+       "ar": "الصِّدْقُ فِي النَّقْلِ أَنْ تَنْقُلَ الكَلَامَ كَمَا قِيلَ، لَا كَمَا تُحِبُّ.",
+       "en": "Truthfulness in transmission is to carry the words as they were said, not as you wish."
+      },
+      {
+       "ar": "وَمَنْ زَادَ فِي خَبَرٍ أَوْ نَقَصَ فَقَدْ غَيَّرَ المَعْنَى.",
+       "en": "Whoever adds to a report or omits from it has changed the meaning."
+      },
+      {
+       "ar": "وَلَا يُقْطَعُ الكَلَامُ عَنْ سِيَاقِهِ، فَالكَلِمَةُ خَارِجَ مَوْضِعِهَا تُفْهَمُ خَطَأً.",
+       "en": "Speech is not cut from its context, for a word outside its place is understood wrongly."
+      },
+      {
+       "ar": "وَالنَّقْلُ بِالمَعْنَى يَجُوزُ فِي غَيْرِ النُّصُوصِ، أَمَّا النُّصُوصُ فَبِلَفْظِهَا.",
+       "en": "Transmitting by meaning is allowed outside texts, but texts are carried in their own words."
+      },
+      {
+       "ar": "فَتَثَبَّتْ قَبْلَ أَنْ تَنْقُلَ، فَالكَلِمَةُ أَمَانَةٌ.",
+       "en": "So verify before you transmit, for a word is a trust."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "سِيَاق",
+       "en": "context"
+      },
+      {
+       "ar": "نَصّ",
+       "en": "text"
+      },
+      {
+       "ar": "أَمَانَة",
+       "en": "trust"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا يَحْدُثُ إِذَا زَادَ النَّاقِلُ أَوْ نَقَصَ؟",
+        "en": "What happens if the transmitter adds or omits?"
+       },
+       "answer": {
+        "ar": "يُغَيِّرُ المَعْنَى.",
+        "en": "He changes the meaning."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "كَيْفَ تُنْقَلُ النُّصُوصُ؟",
+        "en": "How are texts transmitted?"
+       },
+       "answer": {
+        "ar": "بِلَفْظِهَا لَا بِالمَعْنَى.",
+        "en": "In their own words, not by meaning."
+       }
+      }
+     ]
+    }
+   ],
    "extra": {
     "title": {
      "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
@@ -15042,7 +16372,267 @@
     "total": 2877,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2877 كَلِمَةً.",
     "en": "You have learned 22 new words in this lesson, and your total is now 2877."
-   }
+   },
+   "stories": [
+    {
+     "title": {
+      "ar": "الخَبَرُ الَّذِي سَبَقَ التَّحَقُّقَ",
+      "en": "The report that outran verification"
+     },
+     "lines": [
+      {
+       "ar": "سَمِعَ رَجُلٌ أَنَّ جَارَهُ أَخَذَ مَالَهُ، فَأَخْبَرَ النَّاسَ قَبْلَ أَنْ يَسْأَلَ.",
+       "en": "A man heard that his neighbour had taken his money, so he told people before asking."
+      },
+      {
+       "ar": "فَلَمَّا سَأَلَهُ وَجَدَ المَالَ فِي صُنْدُوقِهِ، نَسِيَ أَنَّهُ وَضَعَهُ فِيهِ.",
+       "en": "When he asked him, he found the money in his own box; he had forgotten that he put it there."
+      },
+      {
+       "ar": "فَقَالَ لَهُ الجَارُ: قَدْ أَخَذْتَ عِرْضِي قَبْلَ أَنْ تَأْخُذَ مَالَكَ.",
+       "en": "The neighbour said: you took my honour before you took your money."
+      },
+      {
+       "ar": "فَاعْتَذَرَ الرَّجُلُ، وَعَلِمَ أَنَّ التَّبَيُّنَ قَبْلَ الحُكْمِ.",
+       "en": "The man apologised, and knew that investigation comes before judgement."
+      }
+     ],
+     "takeaway": {
+      "ar": "الخَبَرُ الَّذِي لَا يُتَحَقَّقُ مِنْهُ يُتْلِفُ عِرْضًا لَا يُرَدُّ.",
+      "en": "A report not verified destroys an honour that cannot be restored."
+     },
+     "glossary": [
+      {
+       "ar": "صُنْدُوق",
+       "en": "box"
+      },
+      {
+       "ar": "عِرْض",
+       "en": "honour"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا فَعَلَ الرَّجُلُ قَبْلَ أَنْ يَسْأَلَ؟",
+        "en": "What did the man do before asking?"
+       },
+       "answer": {
+        "ar": "أَخْبَرَ النَّاسَ.",
+        "en": "He told people."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "أَيْنَ كَانَ المَالُ؟",
+        "en": "Where was the money?"
+       },
+       "answer": {
+        "ar": "فِي صُنْدُوقِهِ، نَسِيَ أَنَّهُ وَضَعَهُ فِيهِ.",
+        "en": "In his own box; he had forgotten that he put it there."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "الرُّجُوعُ بَعْدَ ظُهُورِ الحَقِّ",
+      "en": "Returning after the truth appears"
+     },
+     "lines": [
+      {
+       "ar": "قَالَ رَجُلٌ فِي مَجْلِسٍ رَأْيًا، فَرَدَّ عَلَيْهِ آخَرُ بِدَلِيلٍ.",
+       "en": "A man gave an opinion in a gathering, and another answered him with evidence."
+      },
+      {
+       "ar": "فَسَكَتَ الأَوَّلُ، ثُمَّ قَالَ: صَدَقْتَ، أَرْجِعُ إِلَى قَوْلِكَ.",
+       "en": "The first was silent, then said: you are right, I return to your word."
+      },
+      {
+       "ar": "فَقَالَ الحَاضِرُونَ: مَا رَأَيْنَا أَشْرَفَ مِنْ رُجُوعِكَ.",
+       "en": "Those present said: we have not seen anything more honourable than your returning."
+      },
+      {
+       "ar": "قَالَ: الحَقُّ أَحَقُّ أَنْ يُتَّبَعَ.",
+       "en": "He said: the truth is more worthy of being followed."
+      }
+     ],
+     "takeaway": {
+      "ar": "الرُّجُوعُ إِلَى الحَقِّ شَرَفٌ، وَالإِصْرَارُ عَلَى الخَطَأِ نَقْصٌ.",
+      "en": "Returning to the truth is honour, and persisting in error is a defect."
+     },
+     "glossary": [
+      {
+       "ar": "أَصَرَّ",
+       "en": "to persist"
+      },
+      {
+       "ar": "دَلِيل",
+       "en": "evidence"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "بِمَ رَدَّ الآخَرُ عَلَيْهِ؟",
+        "en": "With what did the other answer him?"
+       },
+       "answer": {
+        "ar": "بِدَلِيلٍ.",
+        "en": "With evidence."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "كَيْفَ وَصَفَ الحَاضِرُونَ رُجُوعَهُ؟",
+        "en": "How did those present describe his returning?"
+       },
+       "answer": {
+        "ar": "قَالُوا: مَا رَأَيْنَا أَشْرَفَ مِنْهُ.",
+        "en": "They said: we have not seen anything more honourable."
+       }
+      }
+     ]
+    }
+   ],
+   "extra_vocab": [
+    {
+     "ar": "ظَنّ",
+     "en": "suspicion",
+     "pron": "ẓann"
+    },
+    {
+     "ar": "يَقِين",
+     "en": "certainty",
+     "pron": "yaqīn"
+    },
+    {
+     "ar": "شَائِعَة",
+     "en": "rumour",
+     "pron": "shāʾiʿa"
+    },
+    {
+     "ar": "مَصْدَر",
+     "en": "source",
+     "pron": "maṣdar"
+    },
+    {
+     "ar": "تَثَبُّت",
+     "en": "checking carefully",
+     "pron": "tathabbut"
+    },
+    {
+     "ar": "اعْتِذَار",
+     "en": "apology",
+     "pron": "iʿtidhār"
+    },
+    {
+     "ar": "إِنْصَاف",
+     "en": "fairness",
+     "pron": "inṣāf"
+    },
+    {
+     "ar": "حُجَّة",
+     "en": "argument",
+     "pron": "ḥujja"
+    }
+   ],
+   "practice": [
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ إِذَا سَمِعْتَ خَبَرًا عَنْ صَدِيقِكَ.",
+      "en": "Say what you do when you hear a report about your friend."
+     },
+     "answer": {
+      "ar": "أَسْأَلُهُ وَأَتَحَقَّقُ قَبْلَ أَنْ أُصَدِّقَ.",
+      "en": "I ask him and verify before believing."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اسْأَلْ صَدِيقَكَ: مَنْ أَخْبَرَكَ؟",
+      "en": "Ask your friend: who told you?"
+     },
+     "answer": {
+      "ar": "مَنْ أَخْبَرَكَ بِهَذَا الخَبَرِ؟",
+      "en": "Who told you this report?"
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ كَيْفَ تَرُدُّ عَلَى رَأْيٍ خَاطِئٍ.",
+      "en": "Say how you answer a wrong opinion."
+     },
+     "answer": {
+      "ar": "بِدَلِيلٍ وَرِفْقٍ، لَا بِتَعْيِيرٍ.",
+      "en": "With evidence and gentleness, not with shaming."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَقُولُ إِذَا ظَهَرَ أَنَّكَ أَخْطَأْتَ.",
+      "en": "Say what you say when it appears you were wrong."
+     },
+     "answer": {
+      "ar": "أَرْجِعُ إِلَى الحَقِّ، وَالحَقُّ أَحَقُّ أَنْ يُتَّبَعَ.",
+      "en": "I return to the truth, and the truth is more worthy of being followed."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ قَبْلَ نَقْلِ خَبَرٍ.",
+      "en": "Say what you do before passing on a report."
+     },
+     "answer": {
+      "ar": "أَعْرِفُ مَصْدَرَهُ وَأَتَأَكَّدُ مِنْهُ.",
+      "en": "I know its source and make sure of it."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ لِمَاذَا لَا يُحْكَمُ بِالظَّنِّ.",
+      "en": "Say why people are not judged on suspicion."
+     },
+     "answer": {
+      "ar": "لِأَنَّ الظَّنَّ لَيْسَ عِلْمًا وَلَا حُجَّةً.",
+      "en": "Because suspicion is neither knowledge nor proof."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "نَقُولُ: سَمِعْتُ فَأَخْبَرْتُ.",
+     "right": "نَقُولُ: سَمِعْتُ فَتَحَقَّقْتُ ثُمَّ أَخْبَرْتُ.",
+     "note": {
+      "ar": "النَّقْلُ بِلَا تَحَقُّقٍ يُوقِعُ فِي الظُّلْمِ.",
+      "en": "Transmitting without verification leads to injustice."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: مَنْ خَالَفَنِي فَهُوَ خَصْمِي.",
+     "right": "نَقُولُ: مَنْ خَالَفَنِي بِدَلِيلٍ فَهُوَ مُعِينِي عَلَى الحَقِّ.",
+     "note": {
+      "ar": "المُنَاظَرَةُ طَلَبُ حَقٍّ لَا مُغَالَبَةُ خَصْمٍ.",
+      "en": "Debate is seeking truth, not defeating an opponent."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: الرُّجُوعُ عَنِ الرَّأْيِ ضَعْفٌ.",
+     "right": "نَقُولُ: الرُّجُوعُ إِلَى الحَقِّ قُوَّةٌ.",
+     "note": {
+      "ar": "الإِصْرَارُ عَلَى الخَطَأِ يُفْسِدُ الثِّقَةَ.",
+      "en": "Persisting in error destroys trust."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: الظَّنُّ القَوِيُّ يَقُومُ مَقَامَ الدَّلِيلِ.",
+     "right": "نَقُولُ: لَا يُقْبَلُ إِلَّا الدَّلِيلُ.",
+     "note": {
+      "ar": "الظَّنُّ لَيْسَ عِلْمًا، وَالحُكْمُ يَحْتَاجُ بَيَانًا.",
+      "en": "Suspicion is not knowledge, and judgement needs clarity."
+     }
+    }
+   ]
   },
   {
    "id": "c1-12",
@@ -15454,8 +17044,278 @@
      }
     }
    ],
-   "dialogue": [],
-   "reading": [],
+   "dialogue": [
+    {
+     "title": {
+      "ar": "بَيْنَ صَدِيقَيْنِ",
+      "en": "Between two friends"
+     },
+     "lines": [
+      {
+       "ar": "خَالِدٌ: لِمَاذَا تَرَكْتَ صَدِيقَنَا عُمَرَ؟",
+       "en": "Khalid: why did you leave our friend Umar?"
+      },
+      {
+       "ar": "سَعِيدٌ: كَادَ أَنْ يُضَيِّعَ وَقْتِي، فَأَبْعَدْتُ نَفْسِي قَلِيلًا.",
+       "en": "Saeed: he nearly wasted my time, so I kept myself away a little."
+      },
+      {
+       "ar": "خَالِدٌ: وَهَلْ نَصَحْتَهُ قَبْلَ الهَجْرِ؟",
+       "en": "Khalid: and did you advise him before keeping away?"
+      },
+      {
+       "ar": "سَعِيدٌ: عَاتَبْتُهُ مَرَّتَيْنِ فِي السِّرِّ.",
+       "en": "Saeed: I reproached him twice in private."
+      },
+      {
+       "ar": "خَالِدٌ: فَالهَجْرُ آخِرُ الدَّوَاءِ، وَعَسَى أَنْ يَعُودَ.",
+       "en": "Khalid: keeping away is the last remedy, and perhaps he will return."
+      },
+      {
+       "ar": "سَعِيدٌ: أَرْجُو ذَلِكَ، فَالصَّدِيقُ الصَّالِحُ لَا يُسْتَغْنَى عَنْهُ.",
+       "en": "Saeed: I hope so, for a good friend cannot be done without."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "عَاتَبَ",
+       "en": "to reproach"
+      },
+      {
+       "ar": "هَجْر",
+       "en": "keeping away"
+      },
+      {
+       "ar": "دَوَاء",
+       "en": "remedy"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "كَمْ مَرَّةً عَاتَبَهُ سَعِيدٌ؟",
+        "en": "How many times did Saeed reproach him?"
+       },
+       "answer": {
+        "ar": "مَرَّتَيْنِ فِي السِّرِّ.",
+        "en": "Twice, in private."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا حُكْمُ الهَجْرِ فِي الحِوَارِ؟",
+        "en": "What is the ruling on keeping away in the dialogue?"
+       },
+       "answer": {
+        "ar": "هُوَ آخِرُ الدَّوَاءِ بَعْدَ النَّصِيحَةِ.",
+        "en": "It is the last remedy after advice."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "فِي دَرْسِ النَّحْوِ",
+      "en": "In the grammar lesson"
+     },
+     "lines": [
+      {
+       "ar": "الطَّالِبُ: كَادَ الوَقْتُ يَنْتَهِي وَلَمْ أَفْهَمِ القَاعِدَةَ.",
+       "en": "The student: the time nearly ended and I did not understand the rule."
+      },
+      {
+       "ar": "المُعَلِّمُ: «كَادَ» تَرْفَعُ الِاسْمَ وَتَنْصِبُ الخَبَرَ، فَمَا مِثَالُكَ؟",
+       "en": "The teacher: \"kāda\" puts the noun in the nominative and the predicate in the accusative; what is your example?"
+      },
+      {
+       "ar": "الطَّالِبُ: كَادَ الطَّالِبُ يَنْجَحُ.",
+       "en": "The student: the student nearly passed."
+      },
+      {
+       "ar": "المُعَلِّمُ: أَحْسَنْتَ، فَـ«الطَّالِبُ» فَاعِلٌ مَرْفُوعٌ، وَ«يَنْجَحُ» فِي مَحَلِّ نَصْبٍ.",
+       "en": "The teacher: well done; \"the student\" is a nominative doer, and \"pass\" is in the accusative place."
+      },
+      {
+       "ar": "الطَّالِبُ: فَهَلْ تَأْتِي «كَادَ» لِلنَّفْيِ؟",
+       "en": "The student: and does \"kāda\" come for negation?"
+      },
+      {
+       "ar": "المُعَلِّمُ: نَعَمْ، كَقَوْلِهِ: لَمْ يَكَدْ يَفْهَمُ، وَمَعْنَاهُ أَنَّهُ فَهِمَ بَعْدَ جُهْدٍ.",
+       "en": "The teacher: yes, as in \"he scarcely understood\", which means he understood after effort."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "مَحَلّ",
+       "en": "grammatical place"
+      },
+      {
+       "ar": "جُهْد",
+       "en": "effort"
+      },
+      {
+       "ar": "نَفْي",
+       "en": "negation"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَا عَمَلُ «كَادَ»؟",
+        "en": "What is the function of \"kāda\"?"
+       },
+       "answer": {
+        "ar": "تَرْفَعُ الِاسْمَ وَتَنْصِبُ الخَبَرَ.",
+        "en": "It puts the noun in the nominative and the predicate in the accusative."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا مَعْنَى «لَمْ يَكَدْ يَفْهَمُ»؟",
+        "en": "What does \"he scarcely understood\" mean?"
+       },
+       "answer": {
+        "ar": "فَهِمَ بَعْدَ جُهْدٍ.",
+        "en": "He understood after effort."
+       }
+      }
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "title": {
+      "ar": "طَبَقَاتُ الأَصْدِقَاءِ",
+      "en": "The classes of friends"
+     },
+     "text": [
+      {
+       "ar": "الأَصْدِقَاءُ ثَلَاثُ طَبَقَاتٍ.",
+       "en": "Friends are of three classes."
+      },
+      {
+       "ar": "الأُولَى: صَدِيقُ مَنْفَعَةٍ، يَبْقَى مَا بَقِيَتِ المَنْفَعَةُ.",
+       "en": "The first: a friend of benefit, who stays as long as the benefit stays."
+      },
+      {
+       "ar": "الثَّانِيَةُ: صَدِيقُ لَذَّةٍ، يَجْمَعُكُمَا الضَّحِكُ فَقَطْ.",
+       "en": "The second: a friend of pleasure, whom only laughter joins."
+      },
+      {
+       "ar": "الثَّالِثَةُ: صَدِيقُ فَضِيلَةٍ، يُذَكِّرُكَ بِاللهِ إِذَا نَسِيتَ.",
+       "en": "The third: a friend of virtue, who reminds you of Allah when you forget."
+      },
+      {
+       "ar": "فَالأُولَى تَنْقَطِعُ، وَالثَّانِيَةُ تَنْقَطِعُ، وَالثَّالِثَةُ تَبْقَى فِي الدُّنْيَا وَالآخِرَةِ.",
+       "en": "The first ends, the second ends, and the third remains in this world and the next."
+      },
+      {
+       "ar": "فَاخْتَرْ صَدِيقًا يُعِينُكَ عَلَى الطَّاعَةِ، وَكُنْ أَنْتَ كَذَلِكَ لِغَيْرِكَ.",
+       "en": "So choose a friend who helps you towards obedience, and be that for others."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "مَنْفَعَة",
+       "en": "benefit"
+      },
+      {
+       "ar": "لَذَّة",
+       "en": "pleasure"
+      },
+      {
+       "ar": "فَضِيلَة",
+       "en": "virtue"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَا طَبَقَاتُ الأَصْدِقَاءِ الثَّلَاثُ؟",
+        "en": "What are the three classes of friends?"
+       },
+       "answer": {
+        "ar": "صَدِيقُ مَنْفَعَةٍ، وَصَدِيقُ لَذَّةٍ، وَصَدِيقُ فَضِيلَةٍ.",
+        "en": "A friend of benefit, a friend of pleasure, and a friend of virtue."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "أَيُّهَا يَبْقَى؟",
+        "en": "Which of them remains?"
+       },
+       "answer": {
+        "ar": "صَدِيقُ الفَضِيلَةِ.",
+        "en": "The friend of virtue."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "حُقُوقُ الصُّحْبَةِ",
+      "en": "The rights of companionship"
+     },
+     "text": [
+      {
+       "ar": "لِلصُّحْبَةِ حُقُوقٌ: النَّصِيحَةُ فِي السِّرِّ، وَالسَّتْرُ عَلَى العَيْبِ.",
+       "en": "Companionship has rights: advice in private, and covering a fault."
+      },
+      {
+       "ar": "وَأَنْ تَدْفَعَ عَنْهُ فِي غِيَابِهِ، وَلَا تَذْكُرَهُ بِمَا يَكْرَهُ.",
+       "en": "And that you defend him in his absence, and do not mention him with what he dislikes."
+      },
+      {
+       "ar": "وَأَنْ تَعُودَهُ إِذَا مَرِضَ، وَتُعِينَهُ إِذَا احْتَاجَ.",
+       "en": "And that you visit him when he is ill, and help him when he needs it."
+      },
+      {
+       "ar": "وَأَنْ تَصْبِرَ عَلَى خُلُقِهِ، فَلَا صَدِيقَ بِلَا عَيْبٍ.",
+       "en": "And that you are patient with his character, for no friend is without a fault."
+      },
+      {
+       "ar": "فَمَنْ حَفِظَ هَذِهِ الحُقُوقَ بَقِيَتْ صَدَاقَتُهُ.",
+       "en": "Whoever keeps these rights, his friendship remains."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "سَتْر",
+       "en": "covering"
+      },
+      {
+       "ar": "عَادَ المَرِيضَ",
+       "en": "to visit the sick"
+      },
+      {
+       "ar": "خُلُق",
+       "en": "character"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "أَيْنَ تَكُونُ النَّصِيحَةُ؟",
+        "en": "Where is advice given?"
+       },
+       "answer": {
+        "ar": "فِي السِّرِّ.",
+        "en": "In private."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "هَلْ يُوجَدُ صَدِيقٌ بِلَا عَيْبٍ؟",
+        "en": "Is there a friend without a fault?"
+       },
+       "answer": {
+        "ar": "لَا، فَيُصْبَرُ عَلَى خُلُقِهِ.",
+        "en": "No, so one is patient with his character."
+       }
+      }
+     ]
+    }
+   ],
    "extra": {
     "title": {
      "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
@@ -15750,7 +17610,267 @@
     "total": 2899,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2899 كَلِمَةً.",
     "en": "You have learned 22 new words in this lesson, and your total is now 2899."
-   }
+   },
+   "stories": [
+    {
+     "title": {
+      "ar": "الصَّدِيقُ الَّذِي ذَكَّرَ",
+      "en": "The friend who reminded"
+     },
+     "lines": [
+      {
+       "ar": "كَانَ رَجُلٌ يُصَلِّي فِي آخِرِ الوَقْتِ دَائِمًا.",
+       "en": "A man used to pray at the very end of the time."
+      },
+      {
+       "ar": "فَقَالَ لَهُ صَدِيقُهُ فِي السِّرِّ: أُحِبُّكَ، وَأَخَافُ عَلَيْكَ مِنْ هَذَا.",
+       "en": "His friend said to him in private: I love you, and I fear for you in this."
+      },
+      {
+       "ar": "فَقَالَ: لِمَاذَا لَمْ تَقُلْ لِي قَبْلَ اليَوْمِ؟",
+       "en": "He said: why did you not tell me before today?"
+      },
+      {
+       "ar": "قَالَ: لِأَنِّي أَرَدْتُ أَنْ أَنْصَحَكَ وَلَا أُخْجِلَكَ.",
+       "en": "He said: because I wanted to advise you without shaming you."
+      }
+     ],
+     "takeaway": {
+      "ar": "النَّصِيحَةُ فِي السِّرِّ حِفْظٌ لِلصَّدَاقَةِ.",
+      "en": "Advice in private preserves friendship."
+     },
+     "glossary": [
+      {
+       "ar": "أَخْجَلَ",
+       "en": "to shame"
+      },
+      {
+       "ar": "وَقْت",
+       "en": "time (of prayer)"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا كَانَ يَفْعَلُ الرَّجُلُ؟",
+        "en": "What did the man used to do?"
+       },
+       "answer": {
+        "ar": "يُصَلِّي فِي آخِرِ الوَقْتِ دَائِمًا.",
+        "en": "He used to pray at the very end of the time."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "لِمَاذَا نَصَحَهُ فِي السِّرِّ؟",
+        "en": "Why did he advise him in private?"
+       },
+       "answer": {
+        "ar": "لِيَنْصَحَهُ وَلَا يُخْجِلَهُ.",
+        "en": "To advise him without shaming him."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "الجَلِيسُ الَّذِي غَيَّرَ حَالَهُ",
+      "en": "The companion who changed his state"
+     },
+     "lines": [
+      {
+       "ar": "جَلَسَ شَابٌّ مَعَ أَصْحَابٍ يُضَيِّعُونَ الوَقْتَ فِي اللَّغْوِ.",
+       "en": "A young man sat with companions wasting time in idle talk."
+      },
+      {
+       "ar": "ثُمَّ جَلَسَ مَعَ آخَرِينَ يَتَذَاكَرُونَ العِلْمَ، فَتَغَيَّرَ كَلَامُهُ.",
+       "en": "Then he sat with others studying knowledge, and his speech changed."
+      },
+      {
+       "ar": "فَقَالَ: مَا رَأَيْتُ أَثَرًا فِي نَفْسِي كَأَثَرِ الجَلِيسِ.",
+       "en": "He said: I have seen no effect on myself like the effect of a companion."
+      },
+      {
+       "ar": "فَصَارَ يَخْتَارُ مَنْ يَجْلِسُ مَعَهُ.",
+       "en": "He came to choose whom he sat with."
+      }
+     ],
+     "takeaway": {
+      "ar": "الصُّحْبَةُ تُغَيِّرُ اللِّسَانَ وَالقَلْبَ، فَاخْتَرْ مَنْ يُذَكِّرُكَ.",
+      "en": "Companionship changes the tongue and the heart, so choose one who reminds you."
+     },
+     "glossary": [
+      {
+       "ar": "لَغْو",
+       "en": "idle talk"
+      },
+      {
+       "ar": "تَذَاكَرَ",
+       "en": "to study together"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَعَ مَنْ جَلَسَ الشَّابُّ أَوَّلًا؟",
+        "en": "With whom did the young man sit first?"
+       },
+       "answer": {
+        "ar": "مَعَ أَصْحَابٍ يُضَيِّعُونَ الوَقْتَ فِي اللَّغْوِ.",
+        "en": "With companions wasting time in idle talk."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا الَّذِي رَآهُ فِي نَفْسِهِ؟",
+        "en": "What did he see in himself?"
+       },
+       "answer": {
+        "ar": "أَثَرَ الجَلِيسِ.",
+        "en": "The effect of the companion."
+       }
+      }
+     ]
+    }
+   ],
+   "extra_vocab": [
+    {
+     "ar": "خَلِيل",
+     "en": "close friend",
+     "pron": "khalīl"
+    },
+    {
+     "ar": "مُجَامَلَة",
+     "en": "flattery",
+     "pron": "mujāmala"
+    },
+    {
+     "ar": "هِجْرَان",
+     "en": "keeping away",
+     "pron": "hijrān"
+    },
+    {
+     "ar": "عِتَاب",
+     "en": "gentle reproach",
+     "pron": "ʿitāb"
+    },
+    {
+     "ar": "سِرّ",
+     "en": "secret",
+     "pron": "sirr"
+    },
+    {
+     "ar": "ثِقَة",
+     "en": "trust",
+     "pron": "thiqa"
+    },
+    {
+     "ar": "غِيبَة",
+     "en": "backbiting",
+     "pron": "ghība"
+    },
+    {
+     "ar": "مُؤَاخَاة",
+     "en": "brotherhood",
+     "pron": "muʾākhāh"
+    }
+   ],
+   "practice": [
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ إِذَا رَأَيْتَ خَطَأَ صَدِيقِكَ.",
+      "en": "Say what you do when you see your friend's error."
+     },
+     "answer": {
+      "ar": "أُبَيِّنُ لَهُ فِي السِّرِّ بِرِفْقٍ.",
+      "en": "I show it to him in private, gently."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اسْأَلْ صَدِيقَكَ: مَنْ أَصْدِقَاؤُهُ؟",
+      "en": "Ask your friend who his friends are."
+     },
+     "answer": {
+      "ar": "مَنْ أَصْدِقَاؤُكَ، وَمَاذَا تَسْتَفِيدُ مِنْهُمْ؟",
+      "en": "Who are your friends, and what do you gain from them?"
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ كَيْفَ تَخْتَارُ صَدِيقَكَ.",
+      "en": "Say how you choose your friend."
+     },
+     "answer": {
+      "ar": "أَخْتَارُ مَنْ يُذَكِّرُنِي بِاللهِ وَيُعِينُنِي عَلَى الخَيْرِ.",
+      "en": "I choose one who reminds me of Allah and helps me towards good."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَقُولُ لِصَدِيقٍ يُغْتَابُ النَّاسَ.",
+      "en": "Say what you say to a friend who backbites people."
+     },
+     "answer": {
+      "ar": "لَا تَذْكُرِ الغَائِبَ، فَإِنَّ ذَلِكَ يُفْسِدُ القَلْبَ.",
+      "en": "Do not mention the absent one, for that spoils the heart."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ إِذَا أَسَاءَ إِلَيْكَ صَدِيقٌ.",
+      "en": "Say what you do when a friend treats you badly."
+     },
+     "answer": {
+      "ar": "أَعْتَبُهُ بِرِفْقٍ، وَالهَجْرُ آخِرُ الدَّوَاءِ.",
+      "en": "I reproach him gently, and keeping away is the last remedy."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ لِمَاذَا تُحْفَظُ أَسْرَارُ الصَّدِيقِ.",
+      "en": "Say why a friend's secrets are kept."
+     },
+     "answer": {
+      "ar": "لِأَنَّ حِفْظَ السِّرِّ مِنَ الأَمَانَةِ.",
+      "en": "Because keeping a secret is part of trust."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "نَقُولُ: أَنْصَحُهُ أَمَامَ النَّاسِ.",
+     "right": "نَقُولُ: أَنْصَحُهُ فِي السِّرِّ.",
+     "note": {
+      "ar": "النَّصِيحَةُ أَمَامَ النَّاسِ تَجْرَحُ وَلَا تُصْلِحُ.",
+      "en": "Advice before people wounds and does not repair."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: الصَّدِيقُ يُوَافِقُنِي فِي كُلِّ شَيْءٍ.",
+     "right": "نَقُولُ: الصَّدِيقُ يُوَافِقُنِي فِي الحَقِّ وَيَرُدُّنِي عَنِ الخَطَأِ.",
+     "note": {
+      "ar": "المُوَافَقَةُ عَلَى الخَطَأِ خِيَانَةٌ.",
+      "en": "Agreeing with error is betrayal."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: الغِيبَةُ حَدِيثٌ عَادِيٌّ.",
+     "right": "نَقُولُ: الغِيبَةُ ذِكْرُ أَخِيكَ بِمَا يَكْرَهُ.",
+     "note": {
+      "ar": "الغِيبَةُ تُفْسِدُ الصَّدَاقَةَ وَتَأْكُلُ الحَسَنَاتِ.",
+      "en": "Backbiting spoils friendship and eats good deeds."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: مَنْ أَخْطَأَ مَرَّةً لَا يُصَاحَبُ.",
+     "right": "نَقُولُ: يُنْصَحُ وَيُعَانُ عَلَى التَّرْكِ.",
+     "note": {
+      "ar": "الهَجْرُ آخِرُ الدَّوَاءِ لَا أَوَّلُهُ.",
+      "en": "Keeping away is the last remedy, not the first."
+     }
+    }
+   ]
   },
   {
    "id": "c1-13",
@@ -16167,8 +18287,278 @@
      }
     }
    ],
-   "dialogue": [],
-   "reading": [],
+   "dialogue": [
+    {
+     "title": {
+      "ar": "فِي مَعْرِضِ الخَطِّ",
+      "en": "In the calligraphy exhibition"
+     },
+     "lines": [
+      {
+       "ar": "زَائِرٌ: لِمَاذَا كُتِبَ المُصْحَفُ فِي سَنَةٍ كَامِلَةٍ؟",
+       "en": "A visitor: why was the Quran written in a whole year?"
+      },
+      {
+       "ar": "الخَطَّاطُ: لِأَنَّ الحَرْفَ يُحْسَبُ، وَالخَطَأَ لَا يُصْلَحُ فِي الوَرَقِ.",
+       "en": "The calligrapher: because the letter is measured, and an error is not repaired on the paper."
+      },
+      {
+       "ar": "زَائِرٌ: وَمَا أَثَرُ هَذَا فِي الثَّقَافَةِ؟",
+       "en": "A visitor: and what is its effect on culture?"
+      },
+      {
+       "ar": "الخَطَّاطُ: الإِتْقَانُ أَثَرٌ يَبْقَى بَعْدَ صَاحِبِهِ.",
+       "en": "The calligrapher: mastery is a trace that remains after its owner."
+      },
+      {
+       "ar": "زَائِرٌ: فَهَلْ كُلُّ قَدِيمٍ يُقَلَّدُ؟",
+       "en": "A visitor: then is everything old imitated?"
+      },
+      {
+       "ar": "الخَطَّاطُ: لَا، يُؤْخَذُ النَّافِعُ وَيُتْرَكُ مَا خَالَفَ الدِّينَ.",
+       "en": "The calligrapher: no, the beneficial is taken and what opposes the religion is left."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "حَرْف",
+       "en": "letter"
+      },
+      {
+       "ar": "أَثَر",
+       "en": "trace"
+      },
+      {
+       "ar": "قَلَّدَ",
+       "en": "to imitate"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "لِمَاذَا لَا يُصْلَحُ الخَطَأُ فِي الخَطِّ؟",
+        "en": "Why is an error not repaired in calligraphy?"
+       },
+       "answer": {
+        "ar": "لِأَنَّ الكِتَابَةَ بِالحِبْرِ لَا تَقْبَلُ المَحْوَ.",
+        "en": "Because writing in ink does not accept erasure."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا الَّذِي يُؤْخَذُ مِنَ القَدِيمِ؟",
+        "en": "What is taken from the old?"
+       },
+       "answer": {
+        "ar": "النَّافِعُ، وَيُتْرَكُ مَا خَالَفَ الدِّينَ.",
+        "en": "The beneficial, and what opposes the religion is left."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "فِي قَاعَةِ الدَّرْسِ",
+      "en": "In the classroom"
+     },
+     "lines": [
+      {
+       "ar": "الطَّالِبُ: كَيْفَ خَدَمَتِ الثَّقَافَةُ الإِسْلَامِيَّةُ النَّحْوَ؟",
+       "en": "The student: how did Islamic culture serve grammar?"
+      },
+      {
+       "ar": "المُعَلِّمُ: لِأَنَّ فَهْمَ القُرْآنِ احْتَاجَ ضَبْطَ أَوَاخِرِ الكَلِمَاتِ.",
+       "en": "The teacher: because understanding the Quran needed the endings of words to be fixed."
+      },
+      {
+       "ar": "الطَّالِبُ: وَالخَطُّ؟",
+       "en": "The student: and calligraphy?"
+      },
+      {
+       "ar": "المُعَلِّمُ: كُتِبَ المُصْحَفُ بِخَطٍّ يُحْفَظُ بِهِ النَّصُّ مِنَ التَّغْيِيرِ.",
+       "en": "The teacher: the Quran was written in a script that guards the text from change."
+      },
+      {
+       "ar": "الطَّالِبُ: فَهَلْ نَأْخُذُ كُلَّ مَا جَاءَ فِي التُّرَاثِ؟",
+       "en": "The student: then do we take all that came in the heritage?"
+      },
+      {
+       "ar": "المُعْلِّمُ: نَأْخُذُ مَا صَحَّ دَلِيلُهُ، وَنَتْرُكُ مَا خَالَفَ الشَّرْعَ.",
+       "en": "The teacher: we take what has sound evidence and leave what opposes the law."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "ضَبْط",
+       "en": "fixing, precision"
+      },
+      {
+       "ar": "تُرَاث",
+       "en": "heritage"
+      },
+      {
+       "ar": "شَرْع",
+       "en": "divine law"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "لِمَاذَا احْتَاجَ فَهْمُ القُرْآنِ إِلَى النَّحْوِ؟",
+        "en": "Why did understanding the Quran need grammar?"
+       },
+       "answer": {
+        "ar": "لِضَبْطِ أَوَاخِرِ الكَلِمَاتِ.",
+        "en": "To fix the endings of words."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا الَّذِي يُتْرَكُ مِنَ التُّرَاثِ؟",
+        "en": "What is left of the heritage?"
+       },
+       "answer": {
+        "ar": "مَا خَالَفَ الشَّرْعَ.",
+        "en": "What opposes the divine law."
+       }
+      }
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "title": {
+      "ar": "أَثَرُ الثَّقَافَةِ فِي العُلُومِ",
+      "en": "The effect of culture on the sciences"
+     },
+     "text": [
+      {
+       "ar": "الثَّقَافَةُ الإِسْلَامِيَّةُ لَمْ تَكُنْ زِينَةً، بَلْ دَافِعًا لِلْعِلْمِ.",
+       "en": "Islamic culture was not an ornament, but a motive for knowledge."
+      },
+      {
+       "ar": "فَالحَاجَةُ إِلَى قِرَاءَةِ القُرْآنِ دَفَعَتْ إِلَى النَّحْوِ وَالخَطِّ.",
+       "en": "The need to read the Quran drove the growth of grammar and calligraphy."
+      },
+      {
+       "ar": "وَالْحَاجَةُ إِلَى مَعْرِفَةِ المَوَارِيثِ دَفَعَتْ إِلَى الحِسَابِ.",
+       "en": "The need to know inheritances drove the growth of arithmetic."
+      },
+      {
+       "ar": "وَالْحَاجَةُ إِلَى مَعْرِفَةِ الأَوْقَاتِ دَفَعَتْ إِلَى الفَلَكِ.",
+       "en": "The need to know times drove the growth of astronomy."
+      },
+      {
+       "ar": "فَالْعِلْمُ فِي هَذِهِ الأُمَّةِ بُنِيَ عَلَى خِدْمَةِ نَصٍّ، لَا عَلَى زِينَةٍ.",
+       "en": "Knowledge in this community was built on serving a text, not on ornament."
+      },
+      {
+       "ar": "وَمَنْ أَرَادَ أَنْ يَبْنِيَ فَلْيَبْنِ عَلَى حَاجَةٍ حَقِيقِيَّةٍ.",
+       "en": "Whoever wants to build, let him build on a real need."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "دَافِع",
+       "en": "motive"
+      },
+      {
+       "ar": "فَلَك",
+       "en": "astronomy"
+      },
+      {
+       "ar": "مَوَارِيث",
+       "en": "inheritances"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَا الَّذِي دَفَعَ إِلَى النَّحْوِ وَالخَطِّ؟",
+        "en": "What drove the growth of grammar and calligraphy?"
+       },
+       "answer": {
+        "ar": "الحَاجَةُ إِلَى قِرَاءَةِ القُرْآنِ.",
+        "en": "The need to read the Quran."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "عَلَى أَيِّ شَيْءٍ بُنِيَ العِلْمُ فِي هَذِهِ الأُمَّةِ؟",
+        "en": "On what was knowledge in this community built?"
+       },
+       "answer": {
+        "ar": "عَلَى خِدْمَةِ نَصٍّ لَا عَلَى زِينَةٍ.",
+        "en": "On serving a text, not on ornament."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "التَّرْجَمَةُ أَمَانَةٌ",
+      "en": "Translation is a trust"
+     },
+     "text": [
+      {
+       "ar": "المُتَرْجِمُ نَاقِلُ مَعْنًى لَا نَاقِلُ لَفْظٍ فَقَطْ.",
+       "en": "The translator carries a meaning, not merely a wording."
+      },
+      {
+       "ar": "فَإِنْ نَقَلَ اللَّفْظَ وَأَهْمَلَ المَعْنَى خَانَ النَّصَّ.",
+       "en": "If he carries the wording and neglects the meaning, he betrays the text."
+      },
+      {
+       "ar": "وَيَجِبُ أَنْ يَعْرِفَ الفَرْقَ بَيْنَ الكَلِمَاتِ المُتَقَارِبَةِ.",
+       "en": "He must know the difference between close words."
+      },
+      {
+       "ar": "وَلَا يَزِيدُ فِي النَّصِّ لِيُجَمِّلَهُ، فَالتَّجْمِيلُ تَغْيِيرٌ.",
+       "en": "He does not add to the text to beautify it, for beautifying is changing."
+      },
+      {
+       "ar": "فَالتَّرْجَمَةُ أَمَانَةٌ، وَالخِيَانَةُ فِيهَا تَنْقُلُ المَعْنَى إِلَى غَيْرِ أَهْلِهِ.",
+       "en": "Translation is a trust, and betrayal in it carries the meaning to other than its people."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "خَانَ",
+       "en": "to betray"
+      },
+      {
+       "ar": "جَمَّلَ",
+       "en": "to beautify"
+      },
+      {
+       "ar": "مَعْنًى",
+       "en": "meaning"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَا الَّذِي يَنْقُلُهُ المُتَرْجِمُ؟",
+        "en": "What does the translator carry?"
+       },
+       "answer": {
+        "ar": "مَعْنًى، لَا لَفْظًا فَقَطْ.",
+        "en": "A meaning, not merely a wording."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "لِمَاذَا لَا يَزِيدُ فِي النَّصِّ؟",
+        "en": "Why does he not add to the text?"
+       },
+       "answer": {
+        "ar": "لِأَنَّ التَّجْمِيلَ تَغْيِيرٌ.",
+        "en": "Because beautifying is changing."
+       }
+      }
+     ]
+    }
+   ],
    "extra": {
     "title": {
      "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
@@ -16467,7 +18857,267 @@
     "total": 2921,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2921 كَلِمَةً.",
     "en": "You have learned 22 new words in this lesson, and your total is now 2921."
-   }
+   },
+   "stories": [
+    {
+     "title": {
+      "ar": "الخَطُّ الَّذِي بَقِيَ",
+      "en": "The calligraphy that remained"
+     },
+     "lines": [
+      {
+       "ar": "كَتَبَ خَطَّاطٌ مُصْحَفًا فِي سَنَةٍ كَامِلَةٍ.",
+       "en": "A calligrapher wrote a copy of the Quran in a whole year."
+      },
+      {
+       "ar": "فَسَأَلَهُ رَجُلٌ: لِمَاذَا لَا تَكْتُبُهُ فِي شَهْرٍ؟",
+       "en": "A man asked him: why do you not write it in a month?"
+      },
+      {
+       "ar": "قَالَ: لِأَنَّ مَا كُتِبَ فِي شَهْرٍ يُنْسَى فِي شَهْرٍ.",
+       "en": "He said: because what is written in a month is forgotten in a month."
+      },
+      {
+       "ar": "فَبَقِيَ خَطُّهُ يُقْرَأُ بَعْدَ مِائَةِ سَنَةٍ.",
+       "en": "His writing was still read after a hundred years."
+      }
+     ],
+     "takeaway": {
+      "ar": "الإِتْقَانُ يُبْقِي الأَثَرَ، وَالعَجَلَةُ تَذْهَبُ بِهِ.",
+      "en": "Mastery leaves a trace, and haste takes it away."
+     },
+     "glossary": [
+      {
+       "ar": "خَطَّاط",
+       "en": "calligrapher"
+      },
+      {
+       "ar": "أَثَر",
+       "en": "trace"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "كَمْ سَنَةً كَتَبَ المُصْحَفَ؟",
+        "en": "In how many years did he write the Quran?"
+       },
+       "answer": {
+        "ar": "فِي سَنَةٍ كَامِلَةٍ.",
+        "en": "In a whole year."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "لِمَاذَا لَمْ يَكْتُبْهُ فِي شَهْرٍ؟",
+        "en": "Why did he not write it in a month?"
+       },
+       "answer": {
+        "ar": "لِأَنَّ مَا كُتِبَ فِي شَهْرٍ يُنْسَى فِي شَهْرٍ.",
+        "en": "Because what is written in a month is forgotten in a month."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "الطَّبِيبُ الَّذِي تَعَلَّمَ العَرَبِيَّةَ",
+      "en": "The doctor who learned Arabic"
+     },
+     "lines": [
+      {
+       "ar": "جَاءَ طَبِيبٌ مِنْ بِلَادٍ بَعِيدَةٍ لِيَعْمَلَ فِي مَدِينَةٍ عَرَبِيَّةٍ.",
+       "en": "A doctor came from a far country to work in an Arab city."
+      },
+      {
+       "ar": "فَكَانَ يَحْتَاجُ مُتَرْجِمًا فِي كُلِّ مَرِيضٍ.",
+       "en": "He needed a translator with every patient."
+      },
+      {
+       "ar": "فَتَعَلَّمَ العَرَبِيَّةَ سَنَتَيْنِ، ثُمَّ كَلَّمَ المَرْضَى بِنَفْسِهِ.",
+       "en": "He learned Arabic for two years, then spoke to patients himself."
+      },
+      {
+       "ar": "فَقَالَ: اللُّغَةُ نِصْفُ الطِّبِّ.",
+       "en": "He said: language is half of medicine."
+      }
+     ],
+     "takeaway": {
+      "ar": "مَنْ تَعَلَّمَ لُغَةَ قَوْمٍ نَفَعَهُمْ بِنَفْسِهِ.",
+      "en": "Whoever learns a people's language benefits them himself."
+     },
+     "glossary": [
+      {
+       "ar": "مُتَرْجِم",
+       "en": "translator"
+      },
+      {
+       "ar": "مَرِيض",
+       "en": "patient"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا كَانَ يَحْتَاجُ الطَّبِيبُ أَوَّلًا؟",
+        "en": "What did the doctor need at first?"
+       },
+       "answer": {
+        "ar": "مُتَرْجِمًا فِي كُلِّ مَرِيضٍ.",
+        "en": "A translator with every patient."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "كَمْ سَنَةً تَعَلَّمَ العَرَبِيَّةَ؟",
+        "en": "How many years did he learn Arabic?"
+       },
+       "answer": {
+        "ar": "سَنَتَيْنِ.",
+        "en": "Two years."
+       }
+      }
+     ]
+    }
+   ],
+   "extra_vocab": [
+    {
+     "ar": "تُرَاث",
+     "en": "heritage",
+     "pron": "turāth"
+    },
+    {
+     "ar": "مَخْطُوط",
+     "en": "manuscript",
+     "pron": "makhṭūṭ"
+    },
+    {
+     "ar": "تَرْجَمَة",
+     "en": "translation",
+     "pron": "tarjama"
+    },
+    {
+     "ar": "مُؤَلَّف",
+     "en": "authored work",
+     "pron": "muʾallaf"
+    },
+    {
+     "ar": "نَقْش",
+     "en": "inscription",
+     "pron": "naqsh"
+    },
+    {
+     "ar": "زُخْرُف",
+     "en": "ornament",
+     "pron": "zukhruf"
+    },
+    {
+     "ar": "مَهَارَة",
+     "en": "skill",
+     "pron": "mahāra"
+    },
+    {
+     "ar": "دِقَّة",
+     "en": "precision",
+     "pron": "diqqa"
+    }
+   ],
+   "practice": [
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَعَلَّمْتَ مِنَ الثَّقَافَةِ الإِسْلَامِيَّةِ.",
+      "en": "Say what you learned from Islamic culture."
+     },
+     "answer": {
+      "ar": "تَعَلَّمْتُ الإِتْقَانَ وَالأَمَانَةَ.",
+      "en": "I learned mastery and trust."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اسْأَلْ صَدِيقَكَ عَنْ كِتَابٍ قَرَأَهُ.",
+      "en": "Ask your friend about a book he read."
+     },
+     "answer": {
+      "ar": "مَا الكِتَابُ الَّذِي قَرَأْتَهُ، وَمَاذَا اسْتَفَدْتَ؟",
+      "en": "What book did you read, and what did you gain?"
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ كَيْفَ تَنْقُلُ عِلْمًا إِلَى النَّاسِ.",
+      "en": "Say how you carry knowledge to people."
+     },
+     "answer": {
+      "ar": "أَنْقُلُهُ بِلُغَةٍ وَاضِحَةٍ وَبِدَلِيلٍ.",
+      "en": "I carry it in clear language and with evidence."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ إِذَا رَأَيْتَ نَقْلًا خَاطِئًا لِحَدِيثٍ.",
+      "en": "Say what you do when you see a hadith transmitted wrongly."
+     },
+     "answer": {
+      "ar": "أُبَيِّنُ الصَّوَابَ وَأَرْجِعُ إِلَى المَصْدَرِ.",
+      "en": "I show the correct wording and return to the source."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ لِمَاذَا تُتْقِنُ عَمَلَكَ.",
+      "en": "Say why you do your work well."
+     },
+     "answer": {
+      "ar": "لِأَنَّ الإِتْقَانَ يُبْقِي الأَثَرَ وَيَنْفَعُ النَّاسَ.",
+      "en": "Because mastery leaves a trace and benefits people."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَأْخُذُ مِنْ ثَقَافَةِ غَيْرِكَ.",
+      "en": "Say what you take from the culture of others."
+     },
+     "answer": {
+      "ar": "آخُذُ مَا يُصْلِحُ وَلَا يُخَالِفُ دِينِي.",
+      "en": "I take what reforms and does not oppose my religion."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "نَقُولُ: كُلُّ قَدِيمٍ صَحِيحٌ لِأَنَّهُ قَدِيمٌ.",
+     "right": "نَقُولُ: يُقْبَلُ القَدِيمُ إِذَا صَحَّ دَلِيلُهُ.",
+     "note": {
+      "ar": "القِدَمُ لَيْسَ دَلِيلًا، وَالتَّحْقِيقُ هُوَ الحُجَّةُ.",
+      "en": "Age is not evidence; verification is the proof."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: نَقْلُ الحَدِيثِ بِالمَعْنَى دَائِمًا.",
+     "right": "نَقُولُ: يُنْقَلُ بِلَفْظِهِ إِذَا أَمْكَنَ.",
+     "note": {
+      "ar": "تَغْيِيرُ اللَّفْظِ قَدْ يُغَيِّرُ الحُكْمَ.",
+      "en": "Changing the wording may change the ruling."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: ثَقَافَةُ غَيْرِنَا لَا تُؤْخَذُ أَبَدًا.",
+     "right": "نَقُولُ: نَأْخُذُ النَّافِعَ وَنَتْرُكُ المُخَالِفَ.",
+     "note": {
+      "ar": "الحِكْمَةُ يُنْتَفَعُ بِهَا حَيْثُ وُجِدَتْ.",
+      "en": "Wisdom is used wherever it is found."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: العَجَلَةُ تُنْجِزُ أَكْثَرَ.",
+     "right": "نَقُولُ: الإِتْقَانُ يُنْجِزُ مَا يَبْقَى.",
+     "note": {
+      "ar": "مَا بُنِيَ بِعَجَلَةٍ يُهْدَمُ بِسُرْعَةٍ.",
+      "en": "What is built in haste is torn down quickly."
+     }
+    }
+   ]
   },
   {
    "id": "c1-14",
@@ -16877,8 +19527,278 @@
      }
     }
    ],
-   "dialogue": [],
-   "reading": [],
+   "dialogue": [
+    {
+     "title": {
+      "ar": "فِي مَجْلِسِ الحَيِّ",
+      "en": "In the neighbourhood meeting"
+     },
+     "lines": [
+      {
+       "ar": "أَحَدُ الجِيرَانِ: كَثُرَ السَّرَقُ فِي الحَيِّ.",
+       "en": "One neighbour: theft has increased in the neighbourhood."
+      },
+      {
+       "ar": "الشَّيْخُ: فَمَاذَا اقْتَرَحْتُمْ؟",
+       "en": "The elder: so what have you proposed?"
+      },
+      {
+       "ar": "الجَارُ: نَجْلِسُ لِلْحِرَاسَةِ كُلَّ لَيْلَةٍ.",
+       "en": "The neighbour: we sit to guard every night."
+      },
+      {
+       "ar": "الشَّيْخُ: وَمَنْ يَسْأَلُ عَنِ الفَقِيرِ فِينَا؟",
+       "en": "The elder: and who asks about the poor among us?"
+      },
+      {
+       "ar": "الجَارُ: لَمْ نُفَكِّرْ فِي هَذَا.",
+       "en": "The neighbour: we did not think of that."
+      },
+      {
+       "ar": "الشَّيْخُ: الأَمْنُ بَابٌ يُغْلَقُ وَحَاجَةٌ تُسَدُّ، فَابْدَءُوا بِالحَاجَةِ.",
+       "en": "The elder: security is a gate closed and a need met, so begin with the need."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "حِرَاسَة",
+       "en": "guarding"
+      },
+      {
+       "ar": "اقْتَرَحَ",
+       "en": "to propose"
+      },
+      {
+       "ar": "سَدَّ",
+       "en": "to block, to meet (a need)"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا اقْتَرَحَ الجَارُ؟",
+        "en": "What did the neighbour propose?"
+       },
+       "answer": {
+        "ar": "الجُلُوسَ لِلْحِرَاسَةِ كُلَّ لَيْلَةٍ.",
+        "en": "Sitting to guard every night."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "بِمَ أَمَرَ الشَّيْخُ؟",
+        "en": "What did the elder command?"
+       },
+       "answer": {
+        "ar": "بِسَدِّ حَاجَةِ الفَقِيرِ مَعَ الحِرَاسَةِ.",
+        "en": "Meeting the poor person's need along with guarding."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "فِي الشُّرْطَةِ",
+      "en": "At the police station"
+     },
+     "lines": [
+      {
+       "ar": "رَجُلٌ: سُرِقَ بَابِي وَأَنَا نَائِمٌ.",
+       "en": "A man: my door was robbed while I was asleep."
+      },
+      {
+       "ar": "الضَّابِطُ: مَتَى رَأَيْتَ البَابَ مَفْتُوحًا؟",
+       "en": "The officer: when did you see the door open?"
+      },
+      {
+       "ar": "رَجُلٌ: عِنْدَ الفَجْرِ، وَقَدْ أُخِذَ صُنْدُوقٌ صَغِيرٌ.",
+       "en": "A man: at dawn, and a small box was taken."
+      },
+      {
+       "ar": "الضَّابِطُ: نَكْتُبُ الوَصْفَ، وَنَسْأَلُ الجِيرَانَ، وَلَا نَتَّهِمُ أَحَدًا بِلَا دَلِيلٍ.",
+       "en": "The officer: we write the description, ask the neighbours, and accuse no one without evidence."
+      },
+      {
+       "ar": "رَجُلٌ: وَإِنْ كَانَ جَارِي هُوَ الَّذِي أَخَذَهُ؟",
+       "en": "A man: and if my neighbour is the one who took it?"
+      },
+      {
+       "ar": "الضَّابِطُ: نَتَحَقَّقُ أَوَّلًا، فَالاتِّهَامُ بِلَا بَيِّنَةٍ ظُلْمٌ.",
+       "en": "The officer: we verify first, for accusation without proof is injustice."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "وَصْف",
+       "en": "description"
+      },
+      {
+       "ar": "اِتَّهَمَ",
+       "en": "to accuse"
+      },
+      {
+       "ar": "بَيِّنَة",
+       "en": "proof"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "بِمَ بَدَأَ الضَّابِطُ؟",
+        "en": "With what did the officer begin?"
+       },
+       "answer": {
+        "ar": "بِكِتَابَةِ الوَصْفِ وَسُؤَالِ الجِيرَانِ.",
+        "en": "Writing the description and asking the neighbours."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا حُكْمُ الاتِّهَامِ بِلَا بَيِّنَةٍ؟",
+        "en": "What is the ruling on accusation without proof?"
+       },
+       "answer": {
+        "ar": "هُوَ ظُلْمٌ، فَيُتَحَقَّقُ أَوَّلًا.",
+        "en": "It is injustice, so verification comes first."
+       }
+      }
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "title": {
+      "ar": "الأَمْنُ وَالعَدْلُ",
+      "en": "Security and justice"
+     },
+     "text": [
+      {
+       "ar": "الأَمْنُ لَا يَقُومُ بِالحِرَاسَةِ وَحْدَهَا، بَلْ بِالعَدْلِ قَبْلَهَا.",
+       "en": "Security does not stand on guarding alone, but on justice before it."
+      },
+      {
+       "ar": "فَإِذَا رَأَى النَّاسُ العَدْلَ ثِقُوا، وَإِذَا ثِقُوا سَكَنُوا.",
+       "en": "When people see justice they trust, and when they trust they are at rest."
+      },
+      {
+       "ar": "وَالظُّلْمُ يُولِدُ الخَوْفَ فِي القَلْبِ وَلَوْ كَانَ البَابُ مُغْلَقًا.",
+       "en": "Injustice breeds fear in the heart even if the gate is closed."
+      },
+      {
+       "ar": "وَالنَّبِيُّ ﷺ حَرَّمَ الدَّمَ وَالمَالَ وَالعِرْضَ، فَحِفْظُهَا أَسَاسُ الأَمْنِ.",
+       "en": "The Prophet ﷺ made blood, wealth and honour sacred, so guarding them is the foundation of security."
+      },
+      {
+       "ar": "وَالخَوْفُ مِنَ اللهِ يُثْمِرُ أَمْنًا فِي القَلْبِ، فَمَنْ خَافَ اللهَ أَمِنَ النَّاسَ.",
+       "en": "Fear of Allah yields security in the heart: whoever fears Allah is safe from people."
+      },
+      {
+       "ar": "فَاطْلُبِ العَدْلَ، وَاحْفَظْ حُرْمَةَ النَّاسِ، فَإِنَّ الأَمْنَ أَسَاسُ العِمَارَةِ.",
+       "en": "So seek justice and guard people's sanctity, for security is the foundation of building."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "ظُلْم",
+       "en": "injustice"
+      },
+      {
+       "ar": "ثِقَة",
+       "en": "trust"
+      },
+      {
+       "ar": "عِمَارَة",
+       "en": "building, construction"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "عَلَامَ يَقُومُ الأَمْنُ قَبْلَ الحِرَاسَةِ؟",
+        "en": "On what does security stand before guarding?"
+       },
+       "answer": {
+        "ar": "عَلَى العَدْلِ.",
+        "en": "On justice."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا أَثَرُ الظُّلْمِ فِي القَلْبِ؟",
+        "en": "What is the effect of injustice on the heart?"
+       },
+       "answer": {
+        "ar": "يُولِدُ الخَوْفَ وَلَوْ كَانَ البَابُ مُغْلَقًا.",
+        "en": "It breeds fear even if the gate is closed."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "أَسْبَابُ الأَمْنِ",
+      "en": "The causes of security"
+     },
+     "text": [
+      {
+       "ar": "الأَمْنُ ثَمَرَةُ أَسْبَابٍ: عَدْلٌ فِي الحُكْمِ، وَرَحْمَةٌ بَيْنَ النَّاسِ.",
+       "en": "Security is the fruit of causes: justice in judgement, and mercy between people."
+      },
+      {
+       "ar": "وَكِفَايَةٌ فِي الرِّزْقِ، فَالحَاجَةُ تَدْفَعُ إِلَى الشَّرِّ.",
+       "en": "And sufficiency in provision, for need drives to evil."
+      },
+      {
+       "ar": "وَتَعْلِيمٌ يُبْصِرُ النَّاسَ بِحُقُوقِهِمْ وَحُدُودِهِمْ.",
+       "en": "And education that makes people see their rights and their limits."
+      },
+      {
+       "ar": "وَعُقُوبَةٌ عَادِلَةٌ تَرْدَعُ المُعْتَدِيَ وَلَا تَظْلِمُهُ.",
+       "en": "And a just punishment that restrains the aggressor without wronging him."
+      },
+      {
+       "ar": "فَمَنْ أَرَادَ الأَمْنَ فَلْيَبْنِهِ عَلَى هَذِهِ الأَسْبَابِ لَا عَلَى الخَوْفِ وَحْدَهُ.",
+       "en": "Whoever wants security, let him build it on these causes, not on fear alone."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "رَدَعَ",
+       "en": "to restrain"
+      },
+      {
+       "ar": "مُعْتَدٍ",
+       "en": "aggressor"
+      },
+      {
+       "ar": "كِفَايَة",
+       "en": "sufficiency"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "عَدِّدْ سَبَبَيْنِ لِلْأَمْنِ.",
+        "en": "List two causes of security."
+       },
+       "answer": {
+        "ar": "العَدْلُ فِي الحُكْمِ، وَكِفَايَةُ الرِّزْقِ.",
+        "en": "Justice in judgement, and sufficiency of provision."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "عَلَامَ لَا يُبْنَى الأَمْنُ وَحْدَهُ؟",
+        "en": "On what alone is security not built?"
+       },
+       "answer": {
+        "ar": "عَلَى الخَوْفِ وَحْدَهُ.",
+        "en": "On fear alone."
+       }
+      }
+     ]
+    }
+   ],
    "extra": {
     "title": {
      "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
@@ -17177,7 +20097,267 @@
     "total": 2943,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2943 كَلِمَةً.",
     "en": "You have learned 22 new words in this lesson, and your total is now 2943."
-   }
+   },
+   "stories": [
+    {
+     "title": {
+      "ar": "البَابُ الَّذِي لَمْ يُغْلَقْ",
+      "en": "The door that was not closed"
+     },
+     "lines": [
+      {
+       "ar": "كَانَ أَهْلُ حَيٍّ يَتْرُكُونَ بَابَ السَّاحَةِ مَفْتُوحًا لَيْلًا.",
+       "en": "The people of a neighbourhood used to leave the yard gate open at night."
+      },
+      {
+       "ar": "فَدَخَلَ غَرِيبٌ وَسَرَقَ حَاجَةً صَغِيرَةً.",
+       "en": "A stranger came in and stole a small thing."
+      },
+      {
+       "ar": "فَاجْتَمَعُوا وَقَالُوا: نُغْلِقُ البَابَ وَنَجْلِسُ لِلْحِرَاسَةِ.",
+       "en": "They gathered and said: we will close the gate and sit to guard."
+      },
+      {
+       "ar": "فَقَالَ أَكْبَرُهُمْ: بَلْ نُغْلِقُ البَابَ وَنُصْلِحُ حَالَ الفَقِيرِ فِينَا، فَالحَاجَةُ تَدْفَعُ إِلَى الشَّرِّ.",
+       "en": "Their eldest said: rather we close the gate and improve the state of the poor among us, for need drives to evil."
+      }
+     ],
+     "takeaway": {
+      "ar": "الأَمْنُ بَابٌ يُغْلَقُ وَحَاجَةٌ تُسَدُّ.",
+      "en": "Security is a gate that is closed and a need that is met."
+     },
+     "glossary": [
+      {
+       "ar": "حِرَاسَة",
+       "en": "guarding"
+      },
+      {
+       "ar": "حَاجَة",
+       "en": "need"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا فَعَلَ الغَرِيبُ؟",
+        "en": "What did the stranger do?"
+       },
+       "answer": {
+        "ar": "دَخَلَ وَسَرَقَ حَاجَةً صَغِيرَةً.",
+        "en": "He came in and stole a small thing."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَاذَا قَالَ أَكْبَرُهُمْ؟",
+        "en": "What did their eldest say?"
+       },
+       "answer": {
+        "ar": "نُغْلِقُ البَابَ وَنُصْلِحُ حَالَ الفَقِيرِ.",
+        "en": "We close the gate and improve the state of the poor."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "العَدْلُ بَيْنَ الجَارَيْنِ",
+      "en": "Justice between two neighbours"
+     },
+     "lines": [
+      {
+       "ar": "تَخَاصَمَ جَارَانِ فِي حَدِّ بَيْتٍ، فَذَهَبَا إِلَى القَاضِي.",
+       "en": "Two neighbours disputed over a boundary, so they went to the judge."
+      },
+      {
+       "ar": "فَسَأَلَ القَاضِي كُلَّ وَاحِدٍ، ثُمَّ ذَهَبَ بِنَفْسِهِ إِلَى الأَرْضِ.",
+       "en": "The judge asked each of them, then went himself to the land."
+      },
+      {
+       "ar": "فَوَجَدَ الحَقَّ لِلْأَضْعَفِ، فَحَكَمَ لَهُ.",
+       "en": "He found the right with the weaker one, and judged for him."
+      },
+      {
+       "ar": "فَقَالَ القَوِيُّ: عَدْلٌ، وَلَوْ كَانَ عَلَيَّ.",
+       "en": "The stronger said: justice, even against me."
+      }
+     ],
+     "takeaway": {
+      "ar": "العَدْلُ يُطْمِئِنُّ القَوِيَّ وَالضَّعِيفَ جَمِيعًا.",
+      "en": "Justice calms the strong and the weak alike."
+     },
+     "glossary": [
+      {
+       "ar": "تَخَاصَمَ",
+       "en": "to dispute"
+      },
+      {
+       "ar": "حَدّ",
+       "en": "boundary"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "إِلَى مَنْ ذَهَبَ الجَارَانِ؟",
+        "en": "To whom did the two neighbours go?"
+       },
+       "answer": {
+        "ar": "إِلَى القَاضِي.",
+        "en": "To the judge."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "لِمَنْ حَكَمَ القَاضِي؟",
+        "en": "For whom did the judge rule?"
+       },
+       "answer": {
+        "ar": "لِلْأَضْعَفِ، لِأَنَّ الحَقَّ كَانَ لَهُ.",
+        "en": "For the weaker one, because the right was his."
+       }
+      }
+     ]
+    }
+   ],
+   "extra_vocab": [
+    {
+     "ar": "سِرْب",
+     "en": "safety, peace",
+     "pron": "sirb"
+    },
+    {
+     "ar": "رَوْع",
+     "en": "fright",
+     "pron": "rawʿ"
+    },
+    {
+     "ar": "جِوَار",
+     "en": "protection of a neighbour",
+     "pron": "jiwār"
+    },
+    {
+     "ar": "حِمَى",
+     "en": "protected precinct",
+     "pron": "ḥimā"
+    },
+    {
+     "ar": "جَرِيمَة",
+     "en": "crime",
+     "pron": "jarīma"
+    },
+    {
+     "ar": "عُقُوبَة",
+     "en": "punishment",
+     "pron": "ʿuqūba"
+    },
+    {
+     "ar": "صُلْح",
+     "en": "reconciliation",
+     "pron": "ṣulḥ"
+    },
+    {
+     "ar": "ثِقَة",
+     "en": "trust",
+     "pron": "thiqa"
+    }
+   ],
+   "practice": [
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ إِذَا رَأَيْتَ بَابًا مَفْتُوحًا لَيْلًا.",
+      "en": "Say what you do when you see a gate open at night."
+     },
+     "answer": {
+      "ar": "أُخْبِرُ أَهْلَهُ وَلَا أَدْخُلُ.",
+      "en": "I tell its people and do not enter."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اسْأَلْ صَدِيقَكَ: مَاذَا يَجْعَلُ الحَيَّ آمِنًا؟",
+      "en": "Ask your friend what makes a neighbourhood safe."
+     },
+     "answer": {
+      "ar": "مَا الَّذِي يَجْعَلُ حَيَّنَا آمِنًا؟",
+      "en": "What makes our neighbourhood safe?"
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ كَيْفَ تَحْفَظُ حُرْمَةَ جَارِكَ.",
+      "en": "Say how you guard your neighbour's sanctity."
+     },
+     "answer": {
+      "ar": "لَا أُؤْذِيهِ وَلَا أُطْلِعُ عَلَى بَيْتِهِ.",
+      "en": "I do not harm him nor look into his house."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَقُولُ لِمَنْ ظَلَمَ جَارَهُ.",
+      "en": "Say what you say to one who wronged his neighbour."
+     },
+     "answer": {
+      "ar": "رُدَّ الحَقَّ إِلَى صَاحِبِهِ، فَالعَدْلُ أَمْنٌ.",
+      "en": "Return the right to its owner, for justice is security."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ لِمَاذَا يُعَاقَبُ المُعْتَدِي.",
+      "en": "Say why the aggressor is punished."
+     },
+     "answer": {
+      "ar": "لِيَرْتَدِعَ وَيَأْمَنَ النَّاسُ.",
+      "en": "So that he desists and people are safe."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ إِذَا اشْتَبَكَ جَارَانِ.",
+      "en": "Say what you do when two neighbours clash."
+     },
+     "answer": {
+      "ar": "أُصْلِحُ بَيْنَهُمَا وَلَا أَزِيدُ النَّارَ.",
+      "en": "I reconcile them and do not add to the fire."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "نَقُولُ: الأَمْنُ خَوْفٌ يُبْقِي النَّاسَ سَاكِتِينَ.",
+     "right": "نَقُولُ: الأَمْنُ ثِقَةٌ وَعَدْلٌ، لَا خَوْفٌ.",
+     "note": {
+      "ar": "الخَوْفُ يُظْهِرُ الطَّاعَةَ وَيُخْفِي الفَوْضَى.",
+      "en": "Fear shows obedience and hides chaos."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: القَوِيُّ لَا يُحَاسَبُ.",
+     "right": "نَقُولُ: القَوِيُّ وَالضَّعِيفُ سَوَاءٌ أَمَامَ القَانُونِ.",
+     "note": {
+      "ar": "القَانُونُ يُطَبَّقُ عَلَى الجَمِيعِ، وَإِلَّا فَهُوَ ظُلْمٌ.",
+      "en": "The law applies to all; otherwise it is injustice."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: لَا نَتَدَخَّلُ إِذَا رَأَيْنَا مُنْكَرًا.",
+     "right": "نَقُولُ: نُنْكِرُ بِلِسَانِنَا أَوْ بِقَلْبِنَا وَلَا نَكُونُ سَبَبًا فِي فَوْضَى.",
+     "note": {
+      "ar": "السُّكُوتُ عَنِ المُنْكَرِ يُفْسِدُ الأَمْنَ.",
+      "en": "Silence about a wrong spoils security."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: الأَمْنُ مَسْؤُولِيَّةُ النَّاسِ وَحْدَهُمْ.",
+     "right": "نَقُولُ: الأَمْنُ مَسْؤُولِيَّةُ الجَمِيعِ، وَالفَقِيرُ يُسَدُّ حَاجَتُهُ.",
+     "note": {
+      "ar": "الحَاجَةُ تَدْفَعُ إِلَى الشَّرِّ، وَسَدُّهَا حِفْظٌ لِلْأَمْنِ.",
+      "en": "Need drives to evil, and meeting it guards security."
+     }
+    }
+   ]
   },
   {
    "id": "c1-15",
@@ -17594,8 +20774,278 @@
      }
     }
    ],
-   "dialogue": [],
-   "reading": [],
+   "dialogue": [
+    {
+     "title": {
+      "ar": "فِي حَدِيقَةِ الحَيِّ",
+      "en": "In the neighbourhood garden"
+     },
+     "lines": [
+      {
+       "ar": "الابْنُ: لِمَاذَا لَا نَحْرِقُ النَّفَايَاتِ هُنَا؟",
+       "en": "The son: why do we not burn the waste here?"
+      },
+      {
+       "ar": "الأَبُ: لِأَنَّ الدُّخَانَ يُؤْذِي الصِّغَارَ وَالمَرْضَى.",
+       "en": "The father: because the smoke harms the young and the sick."
+      },
+      {
+       "ar": "الابْنُ: فَأَيْنَ نَضَعُهَا؟",
+       "en": "The son: then where do we put it?"
+      },
+      {
+       "ar": "الأَبُ: فِي المَوْضِعِ الَّذِي جَعَلَتْهُ البَلَدِيَّةُ بَعِيدًا عَنِ البُيُوتِ.",
+       "en": "The father: in the place the municipality made far from the houses."
+      },
+      {
+       "ar": "الابْنُ: وَمَاذَا نَفْعَلُ بِالمَاءِ؟",
+       "en": "The son: and what do we do with water?"
+      },
+      {
+       "ar": "الأَبُ: لَا نُسْرِفُ فِيهِ، فَالمَاءُ نِعْمَةٌ وَحِفْظُهُ مِنَ الشُّكْرِ.",
+       "en": "The father: we do not waste it, for water is a blessing and guarding it is part of thankfulness."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "حَرَقَ",
+       "en": "to burn"
+      },
+      {
+       "ar": "بَلَدِيَّة",
+       "en": "municipality"
+      },
+      {
+       "ar": "نِعْمَة",
+       "en": "blessing"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "لِمَاذَا لَا تُحْرَقُ النَّفَايَاتُ فِي الحَيِّ؟",
+        "en": "Why is waste not burnt in the neighbourhood?"
+       },
+       "answer": {
+        "ar": "لِأَنَّ الدُّخَانَ يُؤْذِي الصِّغَارَ وَالمَرْضَى.",
+        "en": "Because the smoke harms the young and the sick."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "كَيْفَ نُعَامِلُ المَاءَ؟",
+        "en": "How do we treat water?"
+       },
+       "answer": {
+        "ar": "لَا نُسْرِفُ فِيهِ، فَحِفْظُهُ مِنَ الشُّكْرِ.",
+        "en": "We do not waste it, for guarding it is part of thankfulness."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "بَيْنَ فَلَّاحَيْنِ",
+      "en": "Between two farmers"
+     },
+     "lines": [
+      {
+       "ar": "الأَوَّلُ: أَحْرَقْتُ بَقَايَا الزَّرْعِ فِي الأَرْضِ.",
+       "en": "The first: I burnt the crop remains in the field."
+      },
+      {
+       "ar": "الثَّانِي: وَمَاذَا صَنَعَ الدُّخَانُ بِالجِيرَانِ؟",
+       "en": "The second: and what did the smoke do to the neighbours?"
+      },
+      {
+       "ar": "الأَوَّلُ: سَعَلَ الصِّغَارُ فِي اللَّيْلِ.",
+       "en": "The first: the children coughed in the night."
+      },
+      {
+       "ar": "الثَّانِي: فَاجْمَعْهَا وَاجْعَلْهَا سَمَادًا، فَتَرْبَحْ وَلَا تُؤْذِ.",
+       "en": "The second: then gather it and make it fertiliser, so you profit and do not harm."
+      },
+      {
+       "ar": "الأَوَّلُ: وَهَلْ يَنْفَعُ ذَلِكَ الأَرْضَ؟",
+       "en": "The first: and does that benefit the soil?"
+      },
+      {
+       "ar": "الثَّانِي: نَعَمْ، وَيَحْفَظُ الهَوَاءَ، وَفِيهِ نَفْعٌ لِلْجَمِيعِ.",
+       "en": "The second: yes, and it guards the air, and in it is benefit for all."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "بَقَايَا",
+       "en": "remains"
+      },
+      {
+       "ar": "سَمَاد",
+       "en": "fertiliser"
+      },
+      {
+       "ar": "سَعَلَ",
+       "en": "to cough"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا حَدَثَ لِلصِّغَارِ؟",
+        "en": "What happened to the children?"
+       },
+       "answer": {
+        "ar": "سَعَلُوا فِي اللَّيْلِ مِنَ الدُّخَانِ.",
+        "en": "They coughed in the night from the smoke."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا بَدِيلُ الحَرْقِ فِي الحِوَارِ؟",
+        "en": "What is the alternative to burning in the dialogue?"
+       },
+       "answer": {
+        "ar": "جَمْعُ البَقَايَا وَجَعْلُهَا سَمَادًا.",
+        "en": "Gathering the remains and making them fertiliser."
+       }
+      }
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "title": {
+      "ar": "حِفْظُ البِيئَةِ",
+      "en": "Guarding the environment"
+     },
+     "text": [
+      {
+       "ar": "البِيئَةُ أَمَانَةٌ فِي أَيْدِي النَّاسِ.",
+       "en": "The environment is a trust in people's hands."
+      },
+      {
+       "ar": "وَالفَسَادُ فِي البَرِّ وَالبَحْرِ نَتِيجَةُ عَمَلِ النَّاسِ، لَا عَمَلِ غَيْرِهِمْ.",
+       "en": "Corruption in land and sea is the result of people's own deeds, not of anyone else's."
+      },
+      {
+       "ar": "وَالغَرْسُ صَدَقَةٌ، فَكُلُّ مَنْ أَكَلَ مِنْ ثَمَرِهِ كُتِبَ لِلْغَارِسِ أَجْرٌ.",
+       "en": "Planting is charity: everyone who eats of its fruit, a reward is written for the planter."
+      },
+      {
+       "ar": "وَإِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ مِنَ الإِيمَانِ.",
+       "en": "Removing harm from the road is part of faith."
+      },
+      {
+       "ar": "وَالإِسْرَافُ فِي المَاءِ خِلَافُ الشُّكْرِ، فَالمَاءُ نِعْمَةٌ تُحْفَظُ لَا تُبَذَّرُ.",
+       "en": "Waste in water is against thankfulness, for water is a blessing to be guarded, not scattered."
+      },
+      {
+       "ar": "فَاحْفَظِ الأَرْضَ وَالمَاءَ وَالهَوَاءَ، فَإِنَّ ذَلِكَ مِنْ شُكْرِ نِعَمِ اللهِ.",
+       "en": "So guard the earth, the water and the air, for that is part of thanking Allah's blessings."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "أَمَانَة",
+       "en": "trust"
+      },
+      {
+       "ar": "بَذَّرَ",
+       "en": "to scatter, waste"
+      },
+      {
+       "ar": "غَارِس",
+       "en": "planter"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَا أَثَرُ الغَرْسِ فِي النَّصِّ؟",
+        "en": "What is the effect of planting in the text?"
+       },
+       "answer": {
+        "ar": "الغَرْسُ صَدَقَةٌ، وَلِلْغَارِسِ أَجْرٌ عَلَى مَا يُؤْكَلُ مِنْهُ.",
+        "en": "Planting is charity, and the planter has a reward for what is eaten of it."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا حُكْمُ الإِسْرَافِ فِي المَاءِ؟",
+        "en": "What is the ruling on waste in water?"
+       },
+       "answer": {
+        "ar": "خِلَافُ الشُّكْرِ، فَالمَاءُ نِعْمَةٌ تُحْفَظُ.",
+        "en": "It is against thankfulness, for water is a blessing to be guarded."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "التَّلَوُّثُ وَالصِّحَّةُ",
+      "en": "Pollution and health"
+     },
+     "text": [
+      {
+       "ar": "التَّلَوُّثُ يُصِيبُ الصِّحَّةَ قَبْلَ أَنْ يُصِيبَ الأَرْضَ.",
+       "en": "Pollution harms health before it harms the earth."
+      },
+      {
+       "ar": "فَالهَوَاءُ المُلَوَّثُ يُتْعِبُ الصَّدْرَ، وَالمَاءُ المُلَوَّثُ يَنْقُلُ المَرَضَ.",
+       "en": "Polluted air tires the chest, and polluted water carries disease."
+      },
+      {
+       "ar": "وَأَكْثَرُ التَّلَوُّثِ مِنْ عَمَلِ النَّاسِ أَنْفُسِهِمْ.",
+       "en": "Most pollution comes from people's own doing."
+      },
+      {
+       "ar": "فَتَقْلِيلُ النَّفَايَاتِ وَتَرْشِيدُ الاِسْتِهْلَاكِ حِفْظٌ لِلصِّحَّةِ.",
+       "en": "So reducing waste and controlling consumption guards health."
+      },
+      {
+       "ar": "وَمَنْ حَفِظَ بِيئَتَهُ فَقَدْ حَفِظَ نَفْسَهُ وَمَنْ بَعْدَهُ.",
+       "en": "Whoever guards his environment has guarded himself and those after him."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "مُلَوَّث",
+       "en": "polluted"
+      },
+      {
+       "ar": "صَدْر",
+       "en": "chest"
+      },
+      {
+       "ar": "تَرْشِيد",
+       "en": "wise management"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "عَلَى أَيِّ شَيْءٍ يُؤَثِّرُ التَّلَوُّثُ قَبْلَ الأَرْضِ؟",
+        "en": "What does pollution affect before the earth?"
+       },
+       "answer": {
+        "ar": "الصِّحَّةَ.",
+        "en": "Health."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا أَثَرُ المَاءِ المُلَوَّثِ؟",
+        "en": "What is the effect of polluted water?"
+       },
+       "answer": {
+        "ar": "يَنْقُلُ المَرَضَ.",
+        "en": "It carries disease."
+       }
+      }
+     ]
+    }
+   ],
    "extra": {
     "title": {
      "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
@@ -17894,7 +21344,267 @@
     "total": 2965,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2965 كَلِمَةً.",
     "en": "You have learned 22 new words in this lesson, and your total is now 2965."
-   }
+   },
+   "stories": [
+    {
+     "title": {
+      "ar": "النَّهْرُ الَّذِي عَادَ نَقِيًّا",
+      "en": "The river that became clean again"
+     },
+     "lines": [
+      {
+       "ar": "كَانَ نَهْرٌ فِي قَرْيَةٍ يُلْقَى فِيهِ وَسَخُ البُيُوتِ.",
+       "en": "A river in a village had household waste thrown into it."
+      },
+      {
+       "ar": "فَتَغَيَّرَ لَوْنُهُ وَمَاتَتْ أَسْمَاكُهُ، وَمَرِضَ الصِّغَارُ.",
+       "en": "Its colour changed, its fish died, and the children fell ill."
+      },
+      {
+       "ar": "فَاجْتَمَعَ أَهْلُ القَرْيَةِ، فَجَعَلُوا مَوْضِعًا لِلنَّفَايَاتِ بَعِيدًا عَنِ النَّهْرِ.",
+       "en": "The people gathered and made a place for waste far from the river."
+      },
+      {
+       "ar": "فَرَجَعَ المَاءُ نَقِيًّا بَعْدَ سَنَةٍ، وَقَالُوا: كُنَّا نُفْسِدُ مَا نَشْرَبُ.",
+       "en": "The water returned clean after a year, and they said: we were spoiling what we drink."
+      }
+     ],
+     "takeaway": {
+      "ar": "إِفْسَادُ البِيئَةِ إِفْسَادٌ لِحَيَاةِ النَّاسِ أَنْفُسِهِمْ.",
+      "en": "Spoiling the environment spoils people's own life."
+     },
+     "glossary": [
+      {
+       "ar": "نَهْر",
+       "en": "river"
+      },
+      {
+       "ar": "نَفَايَات",
+       "en": "waste"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا حَدَثَ لِلنَّهْرِ؟",
+        "en": "What happened to the river?"
+       },
+       "answer": {
+        "ar": "تَغَيَّرَ لَوْنُهُ وَمَاتَتْ أَسْمَاكُهُ.",
+        "en": "Its colour changed and its fish died."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَاذَا فَعَلَ أَهْلُ القَرْيَةِ؟",
+        "en": "What did the village people do?"
+       },
+       "answer": {
+        "ar": "جَعَلُوا مَوْضِعًا لِلنَّفَايَاتِ بَعِيدًا عَنِ النَّهْرِ.",
+        "en": "They made a place for waste far from the river."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "الشَّجَرَةُ فِي الطَّرِيقِ",
+      "en": "The tree on the road"
+     },
+     "lines": [
+      {
+       "ar": "غَرَسَ رَجُلٌ شَجَرَةً فِي طَرِيقٍ يَمُرُّ بِهِ النَّاسُ.",
+       "en": "A man planted a tree on a road people pass by."
+      },
+      {
+       "ar": "فَقَالَ لَهُ جَارُهُ: سَتُؤْذِي النَّاسَ بِغُصُونِهَا.",
+       "en": "His neighbour said: it will harm people with its branches."
+      },
+      {
+       "ar": "قَالَ: سَأَرْفَعُ غُصُونَهَا كُلَّ سَنَةٍ، وَيَجْلِسُ النَّاسُ فِي ظِلِّهَا.",
+       "en": "He said: I will lift its branches every year, and people will sit in its shade."
+      },
+      {
+       "ar": "فَصَارَتِ الشَّجَرَةُ مَكَانًا يَتَحَدَّثُ فِيهِ النَّاسُ.",
+       "en": "The tree became a place where people talk."
+      }
+     ],
+     "takeaway": {
+      "ar": "النَّفْعُ لَا يَكُونُ إِلَّا بِحِفْظِ حَقِّ النَّاسِ فِي الطَّرِيقِ.",
+      "en": "Benefit is only with guarding people's right on the road."
+     },
+     "glossary": [
+      {
+       "ar": "غُصْن",
+       "en": "branch"
+      },
+      {
+       "ar": "ظِلّ",
+       "en": "shade"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا قَالَ الجَارُ؟",
+        "en": "What did the neighbour say?"
+       },
+       "answer": {
+        "ar": "إِنَّ الشَّجَرَةَ سَتُؤْذِي النَّاسَ بِغُصُونِهَا.",
+        "en": "That the tree would harm people with its branches."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "كَيْفَ حَلَّ الرَّجُلُ الأَمْرَ؟",
+        "en": "How did the man solve the matter?"
+       },
+       "answer": {
+        "ar": "رَفَعَ غُصُونَهَا كُلَّ سَنَةٍ.",
+        "en": "He lifted its branches every year."
+       }
+      }
+     ]
+    }
+   ],
+   "extra_vocab": [
+    {
+     "ar": "دُخَان",
+     "en": "smoke",
+     "pron": "dukhān"
+    },
+    {
+     "ar": "عَادِم",
+     "en": "exhaust",
+     "pron": "ʿādim"
+    },
+    {
+     "ar": "مَصْنَع",
+     "en": "factory",
+     "pron": "maṣnaʿ"
+    },
+    {
+     "ar": "بِئْر",
+     "en": "well",
+     "pron": "biʾr"
+    },
+    {
+     "ar": "صَرْف",
+     "en": "drainage",
+     "pron": "ṣarf"
+    },
+    {
+     "ar": "إِعَادَة",
+     "en": "recycling, returning",
+     "pron": "iʿāda"
+    },
+    {
+     "ar": "حِفْظ",
+     "en": "guarding",
+     "pron": "ḥifẓ"
+    },
+    {
+     "ar": "تَوْعِيَة",
+     "en": "awareness",
+     "pron": "tawʿiya"
+    }
+   ],
+   "practice": [
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ بِنَفَايَةٍ فِي الطَّرِيقِ.",
+      "en": "Say what you do with a piece of waste on the road."
+     },
+     "answer": {
+      "ar": "أَرْفَعُهَا وَأَضَعُهَا فِي مَوْضِعِهَا.",
+      "en": "I pick it up and put it in its place."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اسْأَلْ صَدِيقَكَ: مَاذَا يُلَوِّثُ حَيَّهُ؟",
+      "en": "Ask your friend what pollutes his neighbourhood."
+     },
+     "answer": {
+      "ar": "مَا الَّذِي يُلَوِّثُ حَيَّنَا؟",
+      "en": "What pollutes our neighbourhood?"
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ كَيْفَ تُوَفِّرُ المَاءَ.",
+      "en": "Say how you save water."
+     },
+     "answer": {
+      "ar": "أُغْلِقُ الصَّنْبُورَ وَلَا أُطِيلُ الوُضُوءَ.",
+      "en": "I close the tap and do not take long in ablution."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَقُولُ لِمَنْ يَرْمِي الأَذَى فِي الطَّرِيقِ.",
+      "en": "Say what you say to one who throws harm in the road."
+     },
+     "answer": {
+      "ar": "إِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ مِنَ الإِيمَانِ.",
+      "en": "Removing harm from the road is part of faith."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ لِمَاذَا نَغْرِسُ الشَّجَرَ.",
+      "en": "Say why we plant trees."
+     },
+     "answer": {
+      "ar": "لِلظِّلِّ وَالهَوَاءِ النَّقِيِّ وَالأَجْرِ.",
+      "en": "For shade, clean air and reward."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ لِتُقَلِّلَ التَّلَوُّثَ فِي بَيْتِكَ.",
+      "en": "Say what you do to reduce pollution in your home."
+     },
+     "answer": {
+      "ar": "أُهَوِّي الغُرْفَةَ وَلَا أُشْعِلُ النَّارَ قُرْبَ الصِّغَارِ.",
+      "en": "I air the room and do not light fire near the children."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "نَقُولُ: الأَرْضُ كَبِيرَةٌ فَلَا يَضُرُّ وَسَخُنَا.",
+     "right": "نَقُولُ: الأَرْضُ أَمَانَةٌ، وَالقَلِيلُ يَجْتَمِعُ.",
+     "note": {
+      "ar": "الفَسَادُ يَظْهَرُ بِمَا كَسَبَتْ أَيْدِي النَّاسِ.",
+      "en": "Corruption appears by what people's hands have earned."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: النَّظَافَةُ مَسْؤُولِيَّةُ العُمَّالِ فَقَطْ.",
+     "right": "نَقُولُ: النَّظَافَةُ مَسْؤُولِيَّةُ الجَمِيعِ.",
+     "note": {
+      "ar": "كُلُّ وَاحِدٍ يَحْفَظُ مَا حَوْلَهُ.",
+      "en": "Each one guards what is around him."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: نُسْرِفُ فِي المَاءِ لِأَنَّهُ رَخِيصٌ.",
+     "right": "نَقُولُ: نَقْتَصِدُ فِي المَاءِ وَلَوْ كَانَ رَخِيصًا.",
+     "note": {
+      "ar": "الإِسْرَافُ لَا يُحِبُّهُ اللهُ.",
+      "en": "Allah does not love waste."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: الشَّجَرُ يُقْطَعُ لِأَنَّهُ يَأْخُذُ المَاءَ.",
+     "right": "نَقُولُ: الشَّجَرُ يُحْفَظُ لِأَنَّهُ ظِلٌّ وَهَوَاءٌ وَأَجْرٌ.",
+     "note": {
+      "ar": "الغَرْسُ صَدَقَةٌ، وَالقَطْعُ خُسْرَانٌ.",
+      "en": "Planting is charity, and cutting is loss."
+     }
+    }
+   ]
   },
   {
    "id": "c1-16",
@@ -18312,8 +22022,278 @@
      }
     }
    ],
-   "dialogue": [],
-   "reading": [],
+   "dialogue": [
+    {
+     "title": {
+      "ar": "فِي المَصْنَعِ",
+      "en": "In the factory"
+     },
+     "lines": [
+      {
+       "ar": "العَامِلُ: يَخْرُجُ البُخَارُ بِلَا فَائِدَةٍ.",
+       "en": "The worker: the steam escapes with no use."
+      },
+      {
+       "ar": "المُدِيرُ: وَمَا رَأْيُكَ؟",
+       "en": "The manager: and what is your view?"
+      },
+      {
+       "ar": "العَامِلُ: نُوصِلُهُ بِآلَةٍ تُسَخِّنُ المَاءَ، فَنُوَفِّرُ الوُقُودَ.",
+       "en": "The worker: we connect it to a device that heats the water, and save fuel."
+      },
+      {
+       "ar": "المُدِيرُ: وَكَمْ نُوَفِّرُ فِي الشَّهْرِ؟",
+       "en": "The manager: and how much do we save in a month?"
+      },
+      {
+       "ar": "العَامِلُ: حَسَبَ الحِسَابِ، قَدْرُ عُشْرِ الوُقُودِ.",
+       "en": "The worker: by the calculation, about a tenth of the fuel."
+      },
+      {
+       "ar": "المُدِيرُ: فَابْدَأْ بِالتَّجْرِبَةِ، وَسَجِّلِ النَّتِيجَةَ.",
+       "en": "The manager: then begin the experiment, and record the result."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "بُخَار",
+       "en": "steam"
+      },
+      {
+       "ar": "وُقُود",
+       "en": "fuel"
+      },
+      {
+       "ar": "سَجَّلَ",
+       "en": "to record"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَا اقْتَرَحَ العَامِلُ؟",
+        "en": "What did the worker propose?"
+       },
+       "answer": {
+        "ar": "أَنْ يُوصَلَ البُخَارُ بِآلَةٍ تُسَخِّنُ المَاءَ.",
+        "en": "That the steam be connected to a device that heats the water."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "كَمْ يُوَفِّرُونَ فِي الشَّهْرِ؟",
+        "en": "How much do they save in a month?"
+       },
+       "answer": {
+        "ar": "قَدْرُ عُشْرِ الوُقُودِ.",
+        "en": "About a tenth of the fuel."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "فِي البَيْتِ",
+      "en": "At home"
+     },
+     "lines": [
+      {
+       "ar": "الأُمُّ: لِمَاذَا أَغْلَقْتَ المَصَابِيحَ كُلَّهَا؟",
+       "en": "The mother: why did you switch off all the lights?"
+      },
+      {
+       "ar": "الابْنُ: لِأَنَّنَا خَارِجُونَ، وَلَا حَاجَةَ لَهَا.",
+       "en": "The son: because we are going out, and there is no need for them."
+      },
+      {
+       "ar": "الأُمُّ: وَالمُكَيِّفُ؟",
+       "en": "The mother: and the air conditioner?"
+      },
+      {
+       "ar": "الابْنُ: أَقْطَعْتُ التَّيَّارَ عَنْهُ، فَالتَّوْفِيرُ فِكْرَةٌ قَبْلَ أَنْ يَكُونَ مَالًا.",
+       "en": "The son: I cut the power to it, for saving is an idea before it is money."
+      },
+      {
+       "ar": "الأُمُّ: وَمَنْ عَلَّمَكَ هَذَا؟",
+       "en": "The mother: and who taught you this?"
+      },
+      {
+       "ar": "الابْنُ: دَرْسٌ فِي الطَّاقَةِ، وَفِيهِ أَنَّ الشُّكْرَ حِفْظُ النِّعْمَةِ.",
+       "en": "The son: a lesson on energy, and in it that thankfulness is guarding the blessing."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "مُكَيِّف",
+       "en": "air conditioner"
+      },
+      {
+       "ar": "تَيَّار",
+       "en": "electric current"
+      },
+      {
+       "ar": "تَوْفِير",
+       "en": "saving"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا أَغْلَقَ الابْنُ؟",
+        "en": "What did the son switch off?"
+       },
+       "answer": {
+        "ar": "المَصَابِيحَ وَقَطَعَ التَّيَّارَ عَنِ المُكَيِّفِ.",
+        "en": "The lights, and he cut power to the air conditioner."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا مَعْنَى الشُّكْرِ فِي الحِوَارِ؟",
+        "en": "What does thankfulness mean in the dialogue?"
+       },
+       "answer": {
+        "ar": "حِفْظُ النِّعْمَةِ.",
+        "en": "Guarding the blessing."
+       }
+      }
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "title": {
+      "ar": "الطَّاقَةُ نِعْمَةٌ",
+      "en": "Energy is a blessing"
+     },
+     "text": [
+      {
+       "ar": "الطَّاقَةُ مِنْ نِعَمِ اللهِ الَّتِي سَخَّرَهَا لِلنَّاسِ.",
+       "en": "Energy is among Allah's blessings that He made available to people."
+      },
+      {
+       "ar": "وَالشَّمْسُ تَجْرِي بِأَمْرِ اللهِ، وَمِنْهَا الطَّاقَةُ الَّتِي يَنْتَفِعُ بِهَا النَّاسُ.",
+       "en": "The sun runs by Allah's command, and from it comes the energy people use."
+      },
+      {
+       "ar": "وَالنَّفْطُ وَالغَازُ وَالفَحْمُ مَصَادِرُ لَا تَنْفَدُ إِلَّا بِإِذْنِ اللهِ.",
+       "en": "Oil, gas and coal are sources that do not run out except by Allah's leave."
+      },
+      {
+       "ar": "وَالنَّهْيُ عَنِ الإِسْرَافِ يَشْمَلُ الطَّعَامَ وَالمَاءَ وَالكَهْرَبَاءَ.",
+       "en": "The prohibition of waste covers food, water and electricity."
+      },
+      {
+       "ar": "وَمَنْ أَسْرَفَ فَقَدْ خَالَفَ أَمْرَ اللهِ، وَلَوْ كَانَ غَنِيًّا.",
+       "en": "Whoever is excessive has opposed Allah's command, even if he is rich."
+      },
+      {
+       "ar": "فَاسْتَعْمِلِ الطَّاقَةَ بِاعْتِدَالٍ، فَإِنَّ الشُّكْرَ عَلَى النِّعْمَةِ حِفْظُهَا.",
+       "en": "So use energy with moderation, for thankfulness for a blessing is guarding it."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "مَصْدَر",
+       "en": "source"
+      },
+      {
+       "ar": "اعْتِدَال",
+       "en": "moderation"
+      },
+      {
+       "ar": "سَخَّرَ",
+       "en": "to make available"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مِمَّ تَأْتِي الطَّاقَةُ فِي النَّصِّ؟",
+        "en": "Where does energy come from in the text?"
+       },
+       "answer": {
+        "ar": "مِنَ الشَّمْسِ وَالنَّفْطِ وَالغَازِ وَالفَحْمِ.",
+        "en": "From the sun, oil, gas and coal."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا مَعْنَى الشُّكْرِ عَلَى النِّعْمَةِ؟",
+        "en": "What does thankfulness for a blessing mean?"
+       },
+       "answer": {
+        "ar": "حِفْظُهَا وَعَدَمُ إِسْرَافِهَا.",
+        "en": "Guarding it and not wasting it."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "مَصَادِرُ الطَّاقَةِ",
+      "en": "Sources of energy"
+     },
+     "text": [
+      {
+       "ar": "الطَّاقَةُ نَوْعَانِ: نَافِدَةٌ كَالنَّفْطِ وَالغَازِ وَالفَحْمِ، وَمُتَجَدِّدَةٌ كَالشَّمْسِ وَالرِّيَاحِ.",
+       "en": "Energy is of two kinds: exhaustible, like oil, gas and coal, and renewable, like the sun and the winds."
+      },
+      {
+       "ar": "وَالنَّافِدَةُ تَحْتَاجُ تَدْبِيرًا، فَلَيْسَتْ بَاقِيَةً لِلْأَجْيَالِ.",
+       "en": "The exhaustible kind needs management, for it does not remain for generations."
+      },
+      {
+       "ar": "وَالمُتَجَدِّدَةُ عَطَاءٌ يَتَكَرَّرُ بِإِذْنِ اللهِ.",
+       "en": "The renewable kind is a gift that repeats by Allah's leave."
+      },
+      {
+       "ar": "وَكِلَاهُمَا أَمَانَةٌ، لَا يُسْرَفُ فِيهِ وَلَا يُحْجَبُ عَنْ مُحْتَاجٍ.",
+       "en": "Both are a trust: not wasted, and not withheld from one in need."
+      },
+      {
+       "ar": "فَاسْتَعْمِلِ الطَّاقَةَ بِاعْتِدَالٍ، وَاشْكُرْ لِمَنْ سَخَّرَهَا.",
+       "en": "So use energy with moderation, and thank the One who made it available."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "نَافِدَة",
+       "en": "exhaustible"
+      },
+      {
+       "ar": "مُتَجَدِّدَة",
+       "en": "renewable"
+      },
+      {
+       "ar": "تَدْبِير",
+       "en": "management"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَا نَوْعَا الطَّاقَةِ؟",
+        "en": "What are the two kinds of energy?"
+       },
+       "answer": {
+        "ar": "نَافِدَةٌ وَمُتَجَدِّدَةٌ.",
+        "en": "Exhaustible and renewable."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "كَيْفَ تُسْتَعْمَلُ الطَّاقَةُ؟",
+        "en": "How is energy used?"
+       },
+       "answer": {
+        "ar": "بِاعْتِدَالٍ، وَلَا تُحْجَبُ عَنْ مُحْتَاجٍ.",
+        "en": "With moderation, and not withheld from one in need."
+       }
+      }
+     ]
+    }
+   ],
    "extra": {
     "title": {
      "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
@@ -18612,7 +22592,267 @@
     "total": 2987,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2987 كَلِمَةً.",
     "en": "You have learned 22 new words in this lesson, and your total is now 2987."
-   }
+   },
+   "stories": [
+    {
+     "title": {
+      "ar": "المِصْبَاحُ الَّذِي نُسِيَ",
+      "en": "The light that was forgotten"
+     },
+     "lines": [
+      {
+       "ar": "خَرَجَتْ أُسْرَةٌ مِنْ بَيْتِهَا وَتَرَكَتْ ثَلَاثَةَ مَصَابِيحَ.",
+       "en": "A family left its home leaving three lights on."
+      },
+      {
+       "ar": "فَلَمَّا رَجَعَتْ بَعْدَ سَاعَاتٍ، رَأَتْ فَاتُورَةَ الشَّهْرِ قَدْ زَادَتْ.",
+       "en": "When it returned after hours, it saw the month's bill had risen."
+      },
+      {
+       "ar": "فَقَالَ الأَبُ: كُلُّ مِصْبَاحٍ نَنْسَاهُ نَدْفَعُ ثَمَنَهُ.",
+       "en": "The father said: every light we forget, we pay its price."
+      },
+      {
+       "ar": "فَصَارُوا يُغْلِقُونَ المَصَابِيحَ قَبْلَ الخُرُوجِ.",
+       "en": "They came to switch off the lights before leaving."
+      }
+     ],
+     "takeaway": {
+      "ar": "الإِسْرَافُ صَغِيرٌ فِي أَوَّلِهِ، كَبِيرٌ فِي آخِرِهِ.",
+      "en": "Waste is small at its start and great at its end."
+     },
+     "glossary": [
+      {
+       "ar": "فَاتُورَة",
+       "en": "bill"
+      },
+      {
+       "ar": "ثَمَن",
+       "en": "price"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "كَمْ مِصْبَاحًا تُرِكَ؟",
+        "en": "How many lights were left on?"
+       },
+       "answer": {
+        "ar": "ثَلَاثَةَ مَصَابِيحَ.",
+        "en": "Three lights."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَاذَا فَعَلَتِ الأُسْرَةُ بَعْدَ ذَلِكَ؟",
+        "en": "What did the family do after that?"
+       },
+       "answer": {
+        "ar": "صَارُوا يُغْلِقُونَ المَصَابِيحَ قَبْلَ الخُرُوجِ.",
+        "en": "They came to switch off the lights before leaving."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "العَامِلُ الَّذِي وَفَّرَ",
+      "en": "The worker who saved"
+     },
+     "lines": [
+      {
+       "ar": "عَامِلٌ فِي مَصْنَعٍ رَأَى بُخَارَ المَاءِ يَخْرُجُ بِلَا فَائِدَةٍ.",
+       "en": "A worker in a factory saw steam escaping with no use."
+      },
+      {
+       "ar": "فَاقْتَرَحَ أَنْ يُوصَلَ البُخَارُ إِلَى آلَةٍ تُسَخِّنُ المَاءَ.",
+       "en": "He proposed that the steam be connected to a device that heats the water."
+      },
+      {
+       "ar": "فَوَفَّرَ المَصْنَعُ وُقُودًا كَثِيرًا، فَكَافَأَهُ صَاحِبُهُ.",
+       "en": "The factory saved much fuel, and its owner rewarded him."
+      },
+      {
+       "ar": "قَالَ: الوَفْرُ فِكْرَةٌ قَبْلَ أَنْ يَكُونَ مَالًا.",
+       "en": "He said: saving is an idea before it is money."
+      }
+     ],
+     "takeaway": {
+      "ar": "التَّوْفِيرُ فِكْرَةٌ، وَالعَقْلُ نِعْمَةٌ تُسْتَعْمَلُ.",
+      "en": "Saving is an idea, and the mind is a blessing to be used."
+     },
+     "glossary": [
+      {
+       "ar": "بُخَار",
+       "en": "steam"
+      },
+      {
+       "ar": "وُقُود",
+       "en": "fuel"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا رَأَى العَامِلُ؟",
+        "en": "What did the worker see?"
+       },
+       "answer": {
+        "ar": "بُخَارَ المَاءِ يَخْرُجُ بِلَا فَائِدَةٍ.",
+        "en": "Steam escaping with no use."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَاذَا اقْتَرَحَ؟",
+        "en": "What did he propose?"
+       },
+       "answer": {
+        "ar": "أَنْ يُوصَلَ البُخَارُ إِلَى آلَةٍ تُسَخِّنُ المَاءَ.",
+        "en": "That the steam be connected to a device that heats the water."
+       }
+      }
+     ]
+    }
+   ],
+   "extra_vocab": [
+    {
+     "ar": "مَصْبَاح",
+     "en": "lamp",
+     "pron": "miṣbāḥ"
+    },
+    {
+     "ar": "وُقُود",
+     "en": "fuel",
+     "pron": "wuqūd"
+    },
+    {
+     "ar": "فَاتُورَة",
+     "en": "bill",
+     "pron": "fātūra"
+    },
+    {
+     "ar": "شَبَكَة",
+     "en": "grid, network",
+     "pron": "shabaka"
+    },
+    {
+     "ar": "مَوْلِد",
+     "en": "generator",
+     "pron": "mawlid"
+    },
+    {
+     "ar": "تَنْمِيَة",
+     "en": "development",
+     "pron": "tanmiya"
+    },
+    {
+     "ar": "اسْتِهْلَاك",
+     "en": "consumption",
+     "pron": "istihlāk"
+    },
+    {
+     "ar": "بَدِيل",
+     "en": "alternative",
+     "pron": "badīl"
+    }
+   ],
+   "practice": [
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ قَبْلَ الخُرُوجِ مِنَ البَيْتِ.",
+      "en": "Say what you do before leaving the house."
+     },
+     "answer": {
+      "ar": "أُغْلِقُ المَصَابِيحَ وَأَقْطَعُ التَّيَّارَ عَنِ الزَّائِدِ.",
+      "en": "I switch off the lights and cut power to what is not needed."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اسْأَلْ صَدِيقَكَ كَيْفَ يُوَفِّرُ الكَهْرَبَاءَ.",
+      "en": "Ask your friend how he saves electricity."
+     },
+     "answer": {
+      "ar": "كَيْفَ تُوَفِّرُ الكَهْرَبَاءَ فِي بَيْتِكَ؟",
+      "en": "How do you save electricity in your home?"
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ إِذَا رَأَيْتَ صَنْبُورًا مَفْتُوحًا.",
+      "en": "Say what you do when you see an open tap."
+     },
+     "answer": {
+      "ar": "أُغْلِقُهُ، فَالمَاءُ نِعْمَةٌ.",
+      "en": "I close it, for water is a blessing."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ لِمَاذَا لَا نُسْرِفُ فِي الطَّعَامِ.",
+      "en": "Say why we do not waste food."
+     },
+     "answer": {
+      "ar": "لِأَنَّ الإِسْرَافَ حَرَامٌ، وَلِأَنَّ فِيهِ حَقَّ غَيْرِنَا.",
+      "en": "Because waste is forbidden, and because others have a right in it."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَقُولُ لِمَنْ يَتْرُكُ الأَنْوَارَ نَهَارًا.",
+      "en": "Say what you say to one who leaves lights on by day."
+     },
+     "answer": {
+      "ar": "أَغْلِقْهَا، فَالإِسْرَافُ فِي مَالِ النَّاسِ جَمِيعًا.",
+      "en": "Switch them off, for waste is in the wealth of all people."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ كَيْفَ تَشْكُرُ اللهَ عَلَى نِعْمَةِ الطَّاقَةِ.",
+      "en": "Say how you thank Allah for the blessing of energy."
+     },
+     "answer": {
+      "ar": "أَسْتَعْمِلُهَا بِاعْتِدَالٍ وَلَا أُضِيعُهَا.",
+      "en": "I use it with moderation and do not waste it."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "نَقُولُ: الكَهْرَبَاءُ رَخِيصَةٌ فَلَا يَضُرُّ الإِسْرَافُ.",
+     "right": "نَقُولُ: الإِسْرَافُ خِلَافُ أَمْرِ اللهِ وَلَوْ كَانَ رَخِيصًا.",
+     "note": {
+      "ar": "النَّهْيُ عَنِ الإِسْرَافِ لَا يَتَعَلَّقُ بِالسِّعْرِ.",
+      "en": "The prohibition of waste does not depend on the price."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: المَصْنَعُ يُنْتِجُ وَلَا عَلَيْهِ حِفْظُ البِيئَةِ.",
+     "right": "نَقُولُ: المَصْنَعُ يُنْتِجُ وَيَحْفَظُ الهَوَاءَ وَالمَاءَ.",
+     "note": {
+      "ar": "إِفْسَادُ البِيئَةِ يُصِيبُ النَّاسَ جَمِيعًا.",
+      "en": "Spoiling the environment harms all people."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: الطَّاقَةُ مِلْكٌ خَاصٌّ نَفْعَلُ بِهَا مَا نَشَاءُ.",
+     "right": "نَقُولُ: الطَّاقَةُ نِعْمَةٌ تُسْتَعْمَلُ بِاعْتِدَالٍ.",
+     "note": {
+      "ar": "الشُّكْرُ حِفْظُ النِّعْمَةِ وَلَا إِضَاعَتُهَا.",
+      "en": "Thankfulness is guarding the blessing and not wasting it."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: العَامِلُ لَا رَأْيَ لَهُ فِي التَّوْفِيرِ.",
+     "right": "نَقُولُ: رَأْيُ العَامِلِ يُسْمَعُ، فَهُوَ يَرَى مَا لَا يَرَاهُ غَيْرُهُ.",
+     "note": {
+      "ar": "التَّجْرِبَةُ عِلْمٌ، وَالمَشُورَةُ خَيْرٌ.",
+      "en": "Experience is knowledge, and consultation is good."
+     }
+    }
+   ]
   }
  ]
 }

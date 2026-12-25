@@ -20075,6 +20075,170 @@
       "en": "A word takes its case from its place in the sentence."
      }
     }
+   ],
+   "stories": [
+    {
+     "title": {
+      "ar": "الحَرْفُ الَّذِي غَيَّرَ الحُكْمَ",
+      "en": "The particle that changed the ruling"
+     },
+     "lines": [
+      {
+       "ar": "قَرَأَ طَالِبٌ آيَةً فَقَالَ: «إِنَّ اللهَ غَفُورٌ رَحِيمٌ» بِكَسْرِ الهَمْزَةِ.",
+       "en": "A student read a verse and said \"inna Allāha ghafūrun raḥīm\" with the hamza in the kasra form."
+      },
+      {
+       "ar": "فَقَالَ الشَّيْخُ: أَحْسَنْتَ، فَهَذِهِ جُمْلَةٌ مُبْتَدَأَةٌ.",
+       "en": "The teacher said: you did well, for this is a new sentence."
+      },
+      {
+       "ar": "ثُمَّ قَرَأَ آخَرُ: «أَنَّ اللهَ غَفُورٌ رَحِيمٌ» بِفَتْحِ الهَمْزَةِ فِي مَوْضِعِ نَصْبٍ.",
+       "en": "Then another read \"anna Allāha\" with the hamza in the fatha form, in the accusative place."
+      },
+      {
+       "ar": "فَقَالَ: لَا تَقْرَأْهَا مُبْتَدَأَةً، فَالمَوْضِعُ يَغَيَّرُ بِالحَرْفِ.",
+       "en": "He said: do not read it as a new sentence, for the place changes with the particle."
+      }
+     ],
+     "takeaway": {
+      "ar": "حَرْفٌ وَاحِدٌ يُغَيِّرُ إِعْرَابَ الجُمْلَةِ كُلِّهَا.",
+      "en": "One particle changes the parsing of the whole sentence."
+     },
+     "glossary": [
+      {
+       "ar": "هَمْزَة",
+       "en": "hamza"
+      },
+      {
+       "ar": "مَوْضِع",
+       "en": "place (in parsing)"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا قَرَأَ الطَّالِبُ الأَوَّلُ؟",
+        "en": "What did the first student read?"
+       },
+       "answer": {
+        "ar": "«إِنَّ اللهَ غَفُورٌ رَحِيمٌ» بِكَسْرِ الهَمْزَةِ.",
+        "en": "\"Inna Allāha ghafūrun raḥīm\" with the hamza in the kasra form."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "لِمَاذَا لَا تُقْرَأُ الثَّانِيَةُ مُبْتَدَأَةً؟",
+        "en": "Why is the second not read as a new sentence?"
+       },
+       "answer": {
+        "ar": "لِأَنَّهَا بِفَتْحِ الهَمْزَةِ فِي مَوْضِعِ نَصْبٍ.",
+        "en": "Because it is with the hamza in the fatha form, in the accusative place."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "الإِعْرَابُ بَعْدَ الفَهْمِ",
+      "en": "Parsing after understanding"
+     },
+     "lines": [
+      {
+       "ar": "جَاءَ رَجُلٌ إِلَى مُعَلِّمٍ يَسْأَلُ عَنْ إِعْرَابِ كَلِمَةٍ فِي جُمْلَةٍ.",
+       "en": "A man came to a teacher asking about parsing a word in a sentence."
+      },
+      {
+       "ar": "فَسَأَلَهُ المُعَلِّمُ: مَا مَعْنَى الجُمْلَةِ؟ فَلَمْ يُجِبْ.",
+       "en": "The teacher asked him: what is the meaning of the sentence? He did not answer."
+      },
+      {
+       "ar": "فَقَالَ: اِفْهَمِ المَعْنَى أَوَّلًا، ثُمَّ اسْأَلْ عَنِ الإِعْرَابِ.",
+       "en": "He said: understand the meaning first, then ask about the parsing."
+      },
+      {
+       "ar": "فَفَهِمَ الرَّجُلُ، ثُمَّ أَعْرَبَ فَأَصَابَ.",
+       "en": "The man understood, then parsed and was right."
+      }
+     ],
+     "takeaway": {
+      "ar": "الإِعْرَابُ خِدْمَةٌ لِلْمَعْنَى، فَمَنْ لَمْ يَفْهَمْ لَمْ يُعْرِبْ.",
+      "en": "Parsing serves the meaning, so whoever has not understood has not parsed."
+     },
+     "glossary": [
+      {
+       "ar": "مُعَلِّم",
+       "en": "teacher"
+      },
+      {
+       "ar": "أَصَابَ",
+       "en": "to be right"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا سَأَلَ المُعَلِّمُ الرَّجُلَ؟",
+        "en": "What did the teacher ask the man?"
+       },
+       "answer": {
+        "ar": "سَأَلَهُ عَنْ مَعْنَى الجُمْلَةِ.",
+        "en": "He asked him about the meaning of the sentence."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَاذَا قَالَ المُعَلِّمُ بَعْدَ ذَلِكَ؟",
+        "en": "What did the teacher say after that?"
+       },
+       "answer": {
+        "ar": "اِفْهَمِ المَعْنَى أَوَّلًا ثُمَّ اسْأَلْ عَنِ الإِعْرَابِ.",
+        "en": "Understand the meaning first, then ask about the parsing."
+       }
+      }
+     ]
+    }
+   ],
+   "extra_vocab": [
+    {
+     "ar": "مَرْفُوع",
+     "en": "in the nominative",
+     "pron": "marfūʿ"
+    },
+    {
+     "ar": "مَنْصُوب",
+     "en": "in the accusative",
+     "pron": "manṣūb"
+    },
+    {
+     "ar": "مَجْرُور",
+     "en": "in the genitive",
+     "pron": "majrūr"
+    },
+    {
+     "ar": "مَجْزُوم",
+     "en": "in the jussive",
+     "pron": "majzūm"
+    },
+    {
+     "ar": "عَلَامَة",
+     "en": "sign (of case)",
+     "pron": "ʿalāma"
+    },
+    {
+     "ar": "جُمْلَة",
+     "en": "sentence",
+     "pron": "jumla"
+    },
+    {
+     "ar": "مَحَلّ",
+     "en": "grammatical place",
+     "pron": "maḥall"
+    },
+    {
+     "ar": "تَقْدِير",
+     "en": "implied form",
+     "pron": "taqdīr"
+    }
    ]
   },
   {
@@ -21118,6 +21282,170 @@
       "en": "Few words carrying much meaning with no deletion is brevity by compression."
      }
     }
+   ],
+   "stories": [
+    {
+     "title": {
+      "ar": "المُرَاجَعَةُ الَّتِي أَنْقَذَتِ العَمَلَ",
+      "en": "The review that saved the work"
+     },
+     "lines": [
+      {
+       "ar": "أَرْسَلَ كَاتِبٌ مَقَالَهُ إِلَى مَجَلَّةٍ وَلَمْ يُرَاجِعْهُ.",
+       "en": "A writer sent his essay to a journal and did not review it."
+      },
+      {
+       "ar": "فَرَجَعَ إِلَيْهِ بِخَطَأٍ فِي اسْمِ عَالِمٍ ذَكَرَهُ.",
+       "en": "It came back to him with an error in the name of a scholar he had mentioned."
+      },
+      {
+       "ar": "فَرَاجَعَ مَا كَتَبَ، فَوَجَدَ ثَلَاثَةَ أَخْطَاءٍ أُخْرَى.",
+       "en": "He reviewed what he had written and found three other errors."
+      },
+      {
+       "ar": "فَقَالَ: لَوْ رَاجَعْتُ قَبْلَ الإِرْسَالِ لَسَلِمْتُ.",
+       "en": "He said: had I reviewed before sending, I would have been safe."
+      }
+     ],
+     "takeaway": {
+      "ar": "المُرَاجَعَةُ قَبْلَ النَّشْرِ أَرْخَصُ مِنَ الاعْتِذَارِ بَعْدَهُ.",
+      "en": "Review before publishing is cheaper than apology after it."
+     },
+     "glossary": [
+      {
+       "ar": "مَقَال",
+       "en": "essay"
+      },
+      {
+       "ar": "اعْتِذَار",
+       "en": "apology"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "كَمْ خَطَأً وَجَدَ بَعْدَ المُرَاجَعَةِ؟",
+        "en": "How many errors did he find after reviewing?"
+       },
+       "answer": {
+        "ar": "ثَلَاثَةَ أَخْطَاءٍ أُخْرَى.",
+        "en": "Three other errors."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَاذَا قَالَ فِي آخِرِ الأَمْرِ؟",
+        "en": "What did he say in the end?"
+       },
+       "answer": {
+        "ar": "لَوْ رَاجَعْتُ قَبْلَ الإِرْسَالِ لَسَلِمْتُ.",
+        "en": "Had I reviewed before sending, I would have been safe."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "الطَّالِبُ الَّذِي كَتَبَ",
+      "en": "The student who wrote"
+     },
+     "lines": [
+      {
+       "ar": "طَالِبٌ كَانَ يَقْرَأُ الدَّرْسَ مَرَّةً وَاحِدَةً، فَيَنْسَاهُ بَعْدَ أُسْبُوعٍ.",
+       "en": "A student used to read the lesson once, and forget it after a week."
+      },
+      {
+       "ar": "فَنَصَحَهُ صَدِيقُهُ أَنْ يَكْتُبَ الفَوَائِدَ وَيُرَاجِعَهَا.",
+       "en": "His friend advised him to write the benefits down and review them."
+      },
+      {
+       "ar": "فَكَتَبَ، ثُمَّ رَاجَعَ مَعَ أَصْحَابِهِ كُلَّ جُمُعَةٍ.",
+       "en": "He wrote, then reviewed with his companions every Friday."
+      },
+      {
+       "ar": "فَحَفِظَ الدَّرْسَ بَعْدَ شَهْرٍ بِلَا تَعَبٍ.",
+       "en": "He kept the lesson after a month without hardship."
+      }
+     ],
+     "takeaway": {
+      "ar": "الكِتَابَةُ تَقْيِدُ العِلْمَ، وَالمُذَاكَرَةُ تُثْبِتُهُ.",
+      "en": "Writing binds knowledge, and studying with others fixes it."
+     },
+     "glossary": [
+      {
+       "ar": "فَائِدَة",
+       "en": "benefit"
+      },
+      {
+       "ar": "جُمُعَة",
+       "en": "Friday, week"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا نَصَحَهُ صَدِيقُهُ؟",
+        "en": "What did his friend advise him?"
+       },
+       "answer": {
+        "ar": "أَنْ يَكْتُبَ الفَوَائِدَ وَيُرَاجِعَهَا.",
+        "en": "To write the benefits down and review them."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَتَى كَانَ يُرَاجِعُ مَعَ أَصْحَابِهِ؟",
+        "en": "When did he review with his companions?"
+       },
+       "answer": {
+        "ar": "كُلَّ جُمُعَةٍ.",
+        "en": "Every Friday."
+       }
+      }
+     ]
+    }
+   ],
+   "extra_vocab": [
+    {
+     "ar": "مُذَاكَرَة",
+     "en": "studying together",
+     "pron": "mudhākara"
+    },
+    {
+     "ar": "تَقْيِيد",
+     "en": "writing down",
+     "pron": "taqyīd"
+    },
+    {
+     "ar": "فَائِدَة",
+     "en": "benefit",
+     "pron": "fāʾida"
+    },
+    {
+     "ar": "خُلَاصَة",
+     "en": "summary",
+     "pron": "khulāṣa"
+    },
+    {
+     "ar": "اِخْتِبَار",
+     "en": "test",
+     "pron": "ikhtibār"
+    },
+    {
+     "ar": "ثَبَات",
+     "en": "firmness",
+     "pron": "thabāt"
+    },
+    {
+     "ar": "تَرْتِيب",
+     "en": "ordering",
+     "pron": "tartīb"
+    },
+    {
+     "ar": "إِشَارَة",
+     "en": "note, marking",
+     "pron": "ishāra"
+    }
    ]
   },
   {
@@ -22154,6 +22482,170 @@
       "ar": "الجَوَابُ الزَّائِدُ يُضَيِّعُ الوَقْتَ وَلَا يَزِيدُ الدَّرَجَةَ.",
       "en": "An answer longer than asked wastes time and adds no mark."
      }
+    }
+   ],
+   "stories": [
+    {
+     "title": {
+      "ar": "الطَّالِبُ الَّذِي قَرَأَ التَّعْلِيمَاتِ",
+      "en": "The student who read the instructions"
+     },
+     "lines": [
+      {
+       "ar": "دَخَلَ طُلَّابٌ الاِمْتِحَانَ، فَبَدَأَ أَحَدُهُمْ بِالكِتَابَةِ فَوْرًا.",
+       "en": "Students entered the examination, and one of them began writing at once."
+      },
+      {
+       "ar": "وَقَرَأَ آخَرُ التَّعْلِيمَاتِ مَرَّتَيْنِ، فَعَلِمَ أَنَّ سُؤَالًا وَاحِدًا يُطْلَبُ فِيهِ التَّعْلِيلُ لَا الذِّكْرُ.",
+       "en": "Another read the instructions twice, and knew that one question asked for a reason, not a list."
+      },
+      {
+       "ar": "فَلَمَّا انْتَهَى الوَقْتُ، كَانَ الأَوَّلُ قَدْ كَتَبَ كَثِيرًا فِي غَيْرِ المَطْلُوبِ.",
+       "en": "When the time ended, the first had written much on what was not asked."
+      },
+      {
+       "ar": "فَقَالَ الثَّانِي: القِرَاءَةُ نِصْفُ الجَوَابِ.",
+       "en": "The second said: reading is half the answer."
+      }
+     ],
+     "takeaway": {
+      "ar": "قِرَاءَةُ التَّعْلِيمَاتِ مَرَّتَيْنِ تُوَفِّرُ نِصْفَ الوَقْتِ.",
+      "en": "Reading the instructions twice saves half the time."
+     },
+     "glossary": [
+      {
+       "ar": "تَعْلِيمَات",
+       "en": "instructions"
+      },
+      {
+       "ar": "تَعْلِيل",
+       "en": "giving a reason"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا فَعَلَ الطَّالِبُ الأَوَّلُ؟",
+        "en": "What did the first student do?"
+       },
+       "answer": {
+        "ar": "بَدَأَ بِالكِتَابَةِ فَوْرًا.",
+        "en": "He began writing at once."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَاذَا عَلِمَ الطَّالِبُ الثَّانِي؟",
+        "en": "What did the second student learn?"
+       },
+       "answer": {
+        "ar": "أَنَّ سُؤَالًا وَاحِدًا يُطْلَبُ فِيهِ التَّعْلِيلُ لَا الذِّكْرُ.",
+        "en": "That one question asked for a reason, not a list."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "الأَمِينُ فِي الاِمْتِحَانِ",
+      "en": "The trustworthy one in the examination"
+     },
+     "lines": [
+      {
+       "ar": "جَلَسَ طَالِبَانِ فِي الاِمْتِحَانِ مُتَجَاوِرَيْنِ، فَهَمَسَ أَحَدُهُمَا بِالجَوَابِ.",
+       "en": "Two students sat next to each other in the examination, and one whispered the answer."
+      },
+      {
+       "ar": "فَلَمْ يَنْظُرْ إِلَيْهِ الآخَرُ، وَأَكْمَلَ وَرَقَتَهُ بِنَفْسِهِ.",
+       "en": "The other did not look at him, and completed his paper himself."
+      },
+      {
+       "ar": "فَجَاءَتْ نَتِيجَتُهُ أَقَلَّ مِنْ صَاحِبِهِ، فَقَالَ: لَكِنَّهَا نَتِيجَتِي.",
+       "en": "His result came lower than his companion's, and he said: but it is my result."
+      },
+      {
+       "ar": "فَقَالَ المُعَلِّمُ: هَذَا هُوَ النَّجَاحُ الحَقِيقِيُّ.",
+       "en": "The teacher said: this is true success."
+      }
+     ],
+     "takeaway": {
+      "ar": "الأَمَانَةُ فِي الاِمْتِحَانِ نَجَاحٌ قَبْلَ النَّتِيجَةِ.",
+      "en": "Trustworthiness in the examination is success before the result."
+     },
+     "glossary": [
+      {
+       "ar": "هَمَسَ",
+       "en": "to whisper"
+      },
+      {
+       "ar": "وَرَقَة",
+       "en": "paper"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا فَعَلَ الطَّالِبُ الثَّانِي؟",
+        "en": "What did the second student do?"
+       },
+       "answer": {
+        "ar": "لَمْ يَنْظُرْ إِلَيْهِ وَأَكْمَلَ وَرَقَتَهُ بِنَفْسِهِ.",
+        "en": "He did not look at him and completed his paper himself."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَاذَا قَالَ المُعَلِّمُ؟",
+        "en": "What did the teacher say?"
+       },
+       "answer": {
+        "ar": "هَذَا هُوَ النَّجَاحُ الحَقِيقِيُّ.",
+        "en": "This is true success."
+       }
+      }
+     ]
+    }
+   ],
+   "extra_vocab": [
+    {
+     "ar": "وَرَقَة",
+     "en": "paper, sheet",
+     "pron": "waraqa"
+    },
+    {
+     "ar": "نَتِيجَة",
+     "en": "result",
+     "pron": "natīja"
+    },
+    {
+     "ar": "دَرَجَة",
+     "en": "mark, grade",
+     "pron": "daraja"
+    },
+    {
+     "ar": "وَقْت",
+     "en": "time",
+     "pron": "waqt"
+    },
+    {
+     "ar": "سُؤَال",
+     "en": "question",
+     "pron": "suʾāl"
+    },
+    {
+     "ar": "جَوَاب",
+     "en": "answer",
+     "pron": "jawāb"
+    },
+    {
+     "ar": "نَجَاح",
+     "en": "success",
+     "pron": "najāḥ"
+    },
+    {
+     "ar": "أَمَانَة",
+     "en": "trustworthiness",
+     "pron": "amāna"
     }
    ]
   }
