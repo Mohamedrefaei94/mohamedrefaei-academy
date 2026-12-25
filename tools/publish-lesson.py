@@ -79,6 +79,8 @@ def publish(zip_path, n):
     print("page ->", os.path.relpath(os.path.join(dest, "index.html"), ROOT))
 
     run([sys.executable, "tools/add-site-header.py", os.path.join(dest, "index.html")])
+    # «أسئلة عقلية» — rendered from the lesson's own data, absent when the build has none
+    run([sys.executable, "tools/mind-questions.py", "--write", "lesson-%02d" % n])
     if n <= 3:
         run([sys.executable, "tools/seo-lessons.py"])
     # the section page and the old-link forwards read this list

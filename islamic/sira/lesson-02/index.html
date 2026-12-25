@@ -249,6 +249,23 @@ h2 .en-lbl{margin-top:2px;font-size:.8em;color:#4a5a54}
     if(h&&h.indexOf(tag)>-1)location.replace(t);
   }).catch(function(){});
 })();</script>
+<style id="mind-css">
+.mind{margin:26px 0 10px;border:1px solid #e3ddcd;border-radius:14px;background:#fbfaf6;padding:6px 16px 12px}
+.mind h2.mindh{margin:10px 0 4px;font-size:20px;color:#092b24;border:0;padding:0}
+.mind h2.mindh .ar-lbl{display:block;font-family:"Scheherazade New",serif;font-size:23px;color:#092b24}
+.mind h2.mindh .en-lbl{display:block;font:700 14px/1.5 Arial,sans-serif;color:#8a7b52;letter-spacing:.4px;text-transform:uppercase;margin-top:2px}
+.mind ol.mindlist{list-style:none;margin:6px 0 0;padding:0;counter-reset:mq}
+.mind ol.mindlist>li{counter-increment:mq;position:relative;padding:14px 0 12px 0;border-top:1px solid #e9e3d6}
+.mind ol.mindlist>li:first-child{border-top:0}
+.mind ol.mindlist>li:before{content:counter(mq);position:absolute;top:14px;left:0;width:26px;height:26px;border-radius:50%;background:#092b24;color:#fff;font:700 14px/26px Arial,sans-serif;text-align:center}
+.mind ol.mindlist>li>*{margin-left:38px}
+.mind .q-ar,.mind .a-ar{font-family:"Scheherazade New",serif;font-size:20px;line-height:1.95;direction:rtl;text-align:right;margin:0 0 2px}
+.mind .q-ar{color:#092b24}
+.mind .a-ar{color:#3c4a45}
+.mind .q-en,.mind .a-en{font:400 14px/1.6 Arial,sans-serif;color:#4a5a54;margin:0 0 8px}
+.mind .a-en{color:#6a7a74}
+.mind .mref{display:none}
+</style>
 </head><body>
 <header class="site">
   <a class="logo" href="/#home" aria-label="ELREFAEI ACADEMY - home">
