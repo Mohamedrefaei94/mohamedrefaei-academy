@@ -13453,6 +13453,66 @@
        }
       }
      ]
+    },
+    {
+     "title": {
+      "ar": "فِي السُّوقِ",
+      "en": "In the market"
+     },
+     "lines": [
+      {
+       "ar": "البَائِعُ: هَذَا الثَّوْبُ رَخِيصٌ، لَكِنَّ صَنْعَتَهُ ضَعِيفَةٌ.",
+       "en": "The seller: this garment is cheap, but its making is weak."
+      },
+      {
+       "ar": "المُشْتَرِي: أُرِيدُ ثَوْبًا يَبْقَى سَنَتَيْنِ وَلَوْ كَانَ أَغْلَى.",
+       "en": "The buyer: I want a garment that lasts two years, even if it costs more."
+      },
+      {
+       "ar": "البَائِعُ: فَهَذَا هُوَ، وَثَمَنُهُ زِيَادَةٌ قَلِيلَةٌ.",
+       "en": "The seller: then this is it, and its price is a little more."
+      },
+      {
+       "ar": "المُشْتَرِي: الرَّخِيصُ يُكَرَّرُ شِرَاؤُهُ، وَالقَوِيُّ يُشْتَرَى مَرَّةً.",
+       "en": "The buyer: the cheap is bought again and again, and the strong is bought once."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "صَنْعَة",
+       "en": "making, craft"
+      },
+      {
+       "ar": "ثَمَن",
+       "en": "price"
+      },
+      {
+       "ar": "اِقْتَصَدَ",
+       "en": "to be thrifty"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "أَيُّهُمَا أَرْخَصُ عَلَى طُولِ الأَيَّامِ؟",
+        "en": "Which is cheaper over the long run?"
+       },
+       "answer": {
+        "ar": "القَوِيُّ الَّذِي يُشْتَرَى مَرَّةً.",
+        "en": "The strong one, bought once."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا شَرْطُ المُشْتَرِي؟",
+        "en": "What is the buyer's condition?"
+       },
+       "answer": {
+        "ar": "أَنْ يَبْقَى الثَّوْبُ سَنَتَيْنِ وَلَوْ كَانَ أَغْلَى.",
+        "en": "That the garment last two years even if it costs more."
+       }
+      }
+     ]
     }
    ],
    "reading": [
@@ -14693,6 +14753,66 @@
        "answer": {
         "ar": "قَبْلَ الطَّعَامِ وَبَعْدَهُ، وَبَعْدَ الخَلَاءِ وَاللَّعِبِ.",
         "en": "Before food and after it, and after the toilet and play."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "فِي العِيَادَةِ",
+      "en": "At the clinic"
+     },
+     "lines": [
+      {
+       "ar": "الطَّبِيبُ: مَاذَا تَأْكُلُ فِي اليَوْمِ؟",
+       "en": "The doctor: what do you eat in a day?"
+      },
+      {
+       "ar": "المَرِيضُ: طَعَامًا مِنَ الطَّرِيقِ كُلَّ يَوْمٍ.",
+       "en": "The patient: street food every day."
+      },
+      {
+       "ar": "الطَّبِيبُ: وَمَتَى تَغْسِلُ يَدَيْكَ؟",
+       "en": "The doctor: and when do you wash your hands?"
+      },
+      {
+       "ar": "المَرِيضُ: قَلِيلًا، فَقَالَ الطَّبِيبُ: اِبْدَأْ بِالنَّظَافَةِ قَبْلَ الدَّوَاءِ.",
+       "en": "The patient: rarely. The doctor said: begin with cleanliness before medicine."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "عِيَادَة",
+       "en": "clinic"
+      },
+      {
+       "ar": "طَعَامُ الطَّرِيقِ",
+       "en": "street food"
+      },
+      {
+       "ar": "دَوَاء",
+       "en": "medicine"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "بِمَ بَدَأَ الطَّبِيبُ؟",
+        "en": "With what did the doctor begin?"
+       },
+       "answer": {
+        "ar": "بِالنَّظَافَةِ قَبْلَ الدَّوَاءِ.",
+        "en": "With cleanliness before medicine."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَاذَا كَانَ يَأْكُلُ المَرِيضُ؟",
+        "en": "What did the patient eat?"
+       },
+       "answer": {
+        "ar": "طَعَامًا مِنَ الطَّرِيقِ كُلَّ يَوْمٍ.",
+        "en": "Street food every day."
        }
       }
      ]
@@ -15938,6 +16058,66 @@
        }
       }
      ]
+    },
+    {
+     "title": {
+      "ar": "بَيْنَ أَبٍ وَابْنِهِ",
+      "en": "Between a father and his son"
+     },
+     "lines": [
+      {
+       "ar": "الابْنُ: وَجَدْتُ فِي الهَاتِفِ خَبَرًا عَجِيبًا، سَأَنْشُرُهُ.",
+       "en": "The son: I found strange news on the phone; I will share it."
+      },
+      {
+       "ar": "الأَبُ: مَنْ أَرْسَلَهُ؟",
+       "en": "The father: who sent it?"
+      },
+      {
+       "ar": "الابْنُ: لَا أَعْرِفُ.",
+       "en": "The son: I do not know."
+      },
+      {
+       "ar": "الأَبُ: فَلَا تَنْشُرْ مَا لَا تَعْرِفُ مَصْدَرَهُ، فَالخَبَرُ أَمَانَةٌ.",
+       "en": "The father: then do not share what you do not know the source of, for a report is a trust."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "مَصْدَر",
+       "en": "source"
+      },
+      {
+       "ar": "نَشَرَ",
+       "en": "to share, publish"
+      },
+      {
+       "ar": "أَمَانَة",
+       "en": "trust"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا أَرَادَ الابْنُ أَنْ يَفْعَلَ؟",
+        "en": "What did the son want to do?"
+       },
+       "answer": {
+        "ar": "أَنْ يَنْشُرَ خَبَرًا لَا يَعْرِفُ مَصْدَرَهُ.",
+        "en": "To share news whose source he does not know."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا نَصِيحَةُ الأَبِ؟",
+        "en": "What is the father's advice?"
+       },
+       "answer": {
+        "ar": "لَا تَنْشُرْ مَا لَا تَعْرِفُ مَصْدَرَهُ.",
+        "en": "Do not share what you do not know the source of."
+       }
+      }
+     ]
     }
    ],
    "reading": [
@@ -17177,6 +17357,66 @@
        "answer": {
         "ar": "فَهِمَ بَعْدَ جُهْدٍ.",
         "en": "He understood after effort."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "فِي المَسْجِدِ",
+      "en": "In the mosque"
+     },
+     "lines": [
+      {
+       "ar": "رَجُلٌ: أُرِيدُ أَنْ أَهْجُرَ أَخِي، فَقَدْ كَادَ يَقْطَعُ رَحِمِي.",
+       "en": "A man: I want to keep away from my brother, for he nearly cut my ties."
+      },
+      {
+       "ar": "المُصَلِّي: وَهَلْ نَصَحْتَهُ؟",
+       "en": "The worshipper: and did you advise him?"
+      },
+      {
+       "ar": "رَجُلٌ: لَا.",
+       "en": "A man: no."
+      },
+      {
+       "ar": "المُصَلِّي: فَابْدَأْ بِالنَّصِيحَةِ، فَالهَجْرُ آخِرُ الدَّوَاءِ، وَصِلْ وَلَوْ قَطَعَ.",
+       "en": "The worshipper: then begin with advice, for keeping away is the last remedy; and keep the tie even if he cuts it."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "رَحِم",
+       "en": "kinship tie"
+      },
+      {
+       "ar": "وَصَلَ",
+       "en": "to keep ties"
+      },
+      {
+       "ar": "قَطَعَ",
+       "en": "to cut"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "هَلْ نَصَحَ الرَّجُلُ أَخَاهُ؟",
+        "en": "Did the man advise his brother?"
+       },
+       "answer": {
+        "ar": "لَا، لَمْ يَنْصَحْهُ.",
+        "en": "No, he did not advise him."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا أَمْرُ المُصَلِّي؟",
+        "en": "What did the worshipper command?"
+       },
+       "answer": {
+        "ar": "أَنْ يَصِلَ وَلَوْ قَطَعَ، وَأَنْ يَبْدَأَ بِالنَّصِيحَةِ.",
+        "en": "To keep the tie even if he cuts it, and to begin with advice."
        }
       }
      ]
@@ -18423,6 +18663,66 @@
        }
       }
      ]
+    },
+    {
+     "title": {
+      "ar": "فِي المَكْتَبَةِ العَامَّةِ",
+      "en": "In the public library"
+     },
+     "lines": [
+      {
+       "ar": "قَارِئٌ: هَذَا الكِتَابُ قَدِيمٌ، لِمَاذَا نَقْرَؤُهُ؟",
+       "en": "A reader: this book is old; why do we read it?"
+      },
+      {
+       "ar": "الأَمِينُ: لِأَنَّ فِيهِ عِلْمًا صَحَّ دَلِيلُهُ.",
+       "en": "The librarian: because in it is knowledge whose evidence is sound."
+      },
+      {
+       "ar": "قَارِئٌ: وَمَا الَّذِي نَتْرُكُهُ مِنْهُ؟",
+       "en": "A reader: and what do we leave of it?"
+      },
+      {
+       "ar": "الأَمِينُ: مَا خَالَفَ الشَّرْعَ أَوْ لَمْ يَثْبُتْ، فَالقَدِيمُ لَيْسَ حُجَّةً.",
+       "en": "The librarian: what opposes the law or is not established, for being old is not proof."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "أَمِين",
+       "en": "librarian"
+      },
+      {
+       "ar": "ثَبَتَ",
+       "en": "to be established"
+      },
+      {
+       "ar": "حُجَّة",
+       "en": "proof"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "لِمَاذَا نَقْرَأُ الكِتَابَ القَدِيمَ؟",
+        "en": "Why do we read an old book?"
+       },
+       "answer": {
+        "ar": "لِمَا فِيهِ مِنْ عِلْمٍ صَحَّ دَلِيلُهُ.",
+        "en": "For the knowledge in it whose evidence is sound."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "هَلِ القِدَمُ حُجَّةٌ؟",
+        "en": "Is being old a proof?"
+       },
+       "answer": {
+        "ar": "لَا، القَدِيمُ لَيْسَ حُجَّةً.",
+        "en": "No, being old is not proof."
+       }
+      }
+     ]
     }
    ],
    "reading": [
@@ -19663,6 +19963,66 @@
        }
       }
      ]
+    },
+    {
+     "title": {
+      "ar": "بَيْنَ جَارَيْنِ فِي المَسَاءِ",
+      "en": "Between two neighbours in the evening"
+     },
+     "lines": [
+      {
+       "ar": "جَارٌ: أَرَى شَابًّا يَقِفُ أَمَامَ البَابِ كُلَّ لَيْلَةٍ.",
+       "en": "A neighbour: I see a young man standing before the door every night."
+      },
+      {
+       "ar": "جَارٌ آخَرُ: هَلْ تَأَكَّدْتَ أَنَّهُ يَقِفُ لِسُوءٍ؟",
+       "en": "Another neighbour: have you made sure he stands for something wrong?"
+      },
+      {
+       "ar": "الأَوَّلُ: لَا، لَكِنَّ الشَّكْلَ يُرِيبُ.",
+       "en": "The first: no, but the appearance raises doubt."
+      },
+      {
+       "ar": "الثَّانِي: فَاسْأَلْهُ، فَالاتِّهَامُ بِلَا بَيِّنَةٍ ظُلْمٌ، وَرُبَّمَا كَانَ يَنْتَظِرُ سَيَّارَةً.",
+       "en": "The second: then ask him, for accusation without proof is injustice, and perhaps he waits for a car."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "اِتَّهَام",
+       "en": "accusation"
+      },
+      {
+       "ar": "بَيِّنَة",
+       "en": "proof"
+      },
+      {
+       "ar": "أَرَابَ",
+       "en": "to raise doubt"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "مَاذَا قَالَ الجَارُ الأَوَّلُ؟",
+        "en": "What did the first neighbour say?"
+       },
+       "answer": {
+        "ar": "أَنَّ الشَّكْلَ يُرِيبُ.",
+        "en": "That the appearance raises doubt."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا نَصِيحَةُ الجَارِ الثَّانِي؟",
+        "en": "What is the second neighbour's advice?"
+       },
+       "answer": {
+        "ar": "أَنْ يَسْأَلَهُ، فَالاتِّهَامُ بِلَا بَيِّنَةٍ ظُلْمٌ.",
+        "en": "To ask him, for accusation without proof is injustice."
+       }
+      }
+     ]
     }
    ],
    "reading": [
@@ -19689,8 +20049,8 @@
        "en": "The Prophet ﷺ made blood, wealth and honour sacred, so guarding them is the foundation of security."
       },
       {
-       "ar": "وَالخَوْفُ مِنَ اللهِ يُثْمِرُ أَمْنًا فِي القَلْبِ، فَمَنْ خَافَ اللهَ أَمِنَ النَّاسَ.",
-       "en": "Fear of Allah yields security in the heart: whoever fears Allah is safe from people."
+       "ar": "وَمَنْ أَمِنَ النَّاسُ فِي طَرِيقِهِ فَذَلِكَ ثَمَرَةُ عَدْلٍ قَامَ فِي الحَيِّ.",
+       "en": "When people are safe on his road, that is the fruit of a justice established in the neighbourhood."
       },
       {
        "ar": "فَاطْلُبِ العَدْلَ، وَاحْفَظْ حُرْمَةَ النَّاسِ، فَإِنَّ الأَمْنَ أَسَاسُ العِمَارَةِ.",
@@ -20910,6 +21270,66 @@
        }
       }
      ]
+    },
+    {
+     "title": {
+      "ar": "فِي الحَدِيقَةِ",
+      "en": "In the garden"
+     },
+     "lines": [
+      {
+       "ar": "زَائِرٌ: مَنْ يَسْقِي هَذِهِ الأَشْجَارَ؟",
+       "en": "A visitor: who waters these trees?"
+      },
+      {
+       "ar": "البُسْتَانِيُّ: نَسْقِيهَا بِقَطَرَاتٍ، لَا بِمَاءٍ كَثِيرٍ.",
+       "en": "The gardener: we water them by drops, not with much water."
+      },
+      {
+       "ar": "زَائِرٌ: لِمَاذَا؟",
+       "en": "A visitor: why?"
+      },
+      {
+       "ar": "البُسْتَانِيُّ: لِنُوَفِّرَ المَاءَ وَنَحْفَظَ الشَّجَرَ، فَالإِسْرَافُ يُتْعِبُ الأَرْضَ.",
+       "en": "The gardener: to save water and guard the trees, for waste tires the earth."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "قَطَرَات",
+       "en": "drops, drip irrigation"
+      },
+      {
+       "ar": "بُسْتَانِيّ",
+       "en": "gardener"
+      },
+      {
+       "ar": "وَفَّرَ",
+       "en": "to save"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "كَيْفَ تُسْقَى الأَشْجَارُ؟",
+        "en": "How are the trees watered?"
+       },
+       "answer": {
+        "ar": "بِقَطَرَاتٍ لَا بِمَاءٍ كَثِيرٍ.",
+        "en": "By drops, not with much water."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "لِمَاذَا يُوَفَّرُ المَاءُ؟",
+        "en": "Why is water saved?"
+       },
+       "answer": {
+        "ar": "لِنُوَفِّرَ المَاءَ وَنَحْفَظَ الشَّجَرَ.",
+        "en": "To save water and guard the trees."
+       }
+      }
+     ]
     }
    ],
    "reading": [
@@ -20940,8 +21360,8 @@
        "en": "Waste in water is against thankfulness, for water is a blessing to be guarded, not scattered."
       },
       {
-       "ar": "فَاحْفَظِ الأَرْضَ وَالمَاءَ وَالهَوَاءَ، فَإِنَّ ذَلِكَ مِنْ شُكْرِ نِعَمِ اللهِ.",
-       "en": "So guard the earth, the water and the air, for that is part of thanking Allah's blessings."
+       "ar": "وَمَنْ حَفِظَ نِعْمَةَ اللهِ فِي مَائِهِ وَهَوَائِهِ شَكَرَ بِلِسَانِهِ وَعَمَلِهِ.",
+       "en": "Whoever guards Allah's blessing in his water and his air gives thanks with tongue and deed."
       }
      ],
      "glossary": [
@@ -22158,6 +22578,66 @@
        }
       }
      ]
+    },
+    {
+     "title": {
+      "ar": "فِي مَحَطَّةِ الوَقُودِ",
+      "en": "At the fuel station"
+     },
+     "lines": [
+      {
+       "ar": "سَائِقٌ: أَمْلَأُ الخَزَّانَ كَامِلًا كُلَّ أُسْبُوعٍ.",
+       "en": "A driver: I fill the tank completely every week."
+      },
+      {
+       "ar": "العَامِلُ: وَهَلْ تَحْتَاجُ كُلَّ هَذَا؟",
+       "en": "The attendant: and do you need all of this?"
+      },
+      {
+       "ar": "سَائِقٌ: لَا، لَكِنِّي أُحِبُّ الِامْتِلَاءَ.",
+       "en": "A driver: no, but I like it full."
+      },
+      {
+       "ar": "العَامِلُ: فَالامْتِلَاءُ الزَّائِدُ وَزْنٌ زَائِدٌ وَاسْتِهْلَاكٌ زَائِدٌ، وَالاعْتِدَالُ أَوْفَرُ.",
+       "en": "The attendant: extra fullness is extra weight and extra consumption, and moderation is more saving."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "خَزَّان",
+       "en": "tank"
+      },
+      {
+       "ar": "اِسْتِهْلَاك",
+       "en": "consumption"
+      },
+      {
+       "ar": "اِعْتِدَال",
+       "en": "moderation"
+      }
+     ],
+     "questions": [
+      {
+       "prompt": {
+        "ar": "لِمَاذَا يَمْلَأُ السَّائِقُ الخَزَّانَ؟",
+        "en": "Why does the driver fill the tank?"
+       },
+       "answer": {
+        "ar": "لِأَنَّهُ يُحِبُّ الِامْتِلَاءَ لَا لِحَاجَةٍ.",
+        "en": "Because he likes it full, not out of need."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَا نَصِيحَةُ العَامِلِ؟",
+        "en": "What is the attendant's advice?"
+       },
+       "answer": {
+        "ar": "الاعْتِدَالُ أَوْفَرُ، فَالامْتِلَاءُ الزَّائِدُ اسْتِهْلَاكٌ زَائِدٌ.",
+        "en": "Moderation is more saving; extra fullness is extra consumption."
+       }
+      }
+     ]
     }
    ],
    "reading": [
@@ -22184,8 +22664,8 @@
        "en": "The prohibition of waste covers food, water and electricity."
       },
       {
-       "ar": "وَمَنْ أَسْرَفَ فَقَدْ خَالَفَ أَمْرَ اللهِ، وَلَوْ كَانَ غَنِيًّا.",
-       "en": "Whoever is excessive has opposed Allah's command, even if he is rich."
+       "ar": "فَالإِسْرَافُ خِلَافُ الشُّكْرِ، وَالشُّكْرُ حِفْظُ النِّعْمَةِ بِلَا إِضَاعَةٍ.",
+       "en": "Excess is against thankfulness, and thankfulness is guarding the blessing without wasting it."
       },
       {
        "ar": "فَاسْتَعْمِلِ الطَّاقَةَ بِاعْتِدَالٍ، فَإِنَّ الشُّكْرَ عَلَى النِّعْمَةِ حِفْظُهَا.",
