@@ -22,7 +22,49 @@
     clearTimeout(t._h);
     t._h = setTimeout(function () { t.style.opacity = "0"; }, 2200);
   }
+  function cardPath(btn) {
+    if (!btn) return null;
+    var c = btn.getAttribute("data-share-card");
+    if (c) return c;
+    var card = btn.closest ? btn.closest("[data-share-card]") : null;
+    return card ? card.getAttribute("data-share-card") : null;
+  }
+  function fileName(path, title) {
+    var base = (title || "card").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40);
+    return (base || "card") + ".png";
+  }
+  function shareImage(btn, path) {
+    var url = new URL(path, location.href).href;
+    var title = (btn && btn.getAttribute("data-share-title")) || pageTitle();
+    var text = (btn && btn.getAttribute("data-share-text")) || "";
+    fetch(url).then(function (r) {
+      if (!r.ok) throw new Error("card " + r.status);
+      return r.blob();
+    }).then(function (blob) {
+      var file = new File([blob], fileName(path, title), { type: "image/png" });
+      if (navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
+        return navigator.share({ files: [file], title: title, text: text }).catch(function (err) {
+          if (err && err.name === "AbortError") return;
+          downloadImage(blob, file.name);
+        });
+      }
+      downloadImage(blob, file.name);
+    }).catch(function () {
+      toast("The image is not ready yet. Use Copy link for now.");
+    });
+  }
+  function downloadImage(blob, name) {
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+    toast("Image saved to your device. Attach it in WhatsApp.");
+  }
   function share(btn) {
+    var card = cardPath(btn);
+    if (card) { shareImage(btn, card); return; }
     var url = (btn && btn.getAttribute("data-share-url")) || pageUrl();
     var title = (btn && btn.getAttribute("data-share-title")) || pageTitle();
     var text = (btn && btn.getAttribute("data-share-text")) || "";
@@ -45,7 +87,7 @@
   function copyLink(url) {
     try {
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(function () { toast("اتنسخ لينك الدرس"); }, function () { toast(url); });
+        navigator.clipboard.writeText(url).then(function () { toast("Lesson link copied"); }, function () { toast(url); });
         return true;
       }
     } catch (e) {}
