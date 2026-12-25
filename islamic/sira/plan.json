@@ -1,0 +1,2128 @@
+{
+ "units": [
+  {
+   "unit": 1,
+   "title_ar": "قَبْلَ النُّبُوَّة",
+   "title_en": "Before Prophethood",
+   "lessons": [
+    {
+     "n": 1,
+     "title_ar": "العالم قبل النبي صلى الله عليه وسلم",
+     "title_en": "The world before the Prophet",
+     "published": true
+    },
+    {
+     "n": 2,
+     "title_ar": "أَصْحَابُ الْفِيلِ وَحِمَايَةُ الْبَيْتِ",
+     "title_en": "The People of the Elephant and the Protection of the House",
+     "published": false
+    },
+    {
+     "n": 3,
+     "title_ar": "بيت الله وذرية إسماعيل",
+     "title_en": "The House of Allah and the line of Ishmael",
+     "published": true
+    },
+    {
+     "n": 4,
+     "title_ar": "قُصَيٌّ وَعَبْدُ مَنَافٍ وَهَاشِمٌ وَعَبْدُ الْمُطَّلِبِ",
+     "title_en": "Qusayy, Abd Manaf, Hashim and Abd al-Muttalib",
+     "published": false
+    },
+    {
+     "n": 5,
+     "title_ar": "نَذْرُ عَبْدِ الْمُطَّلِبِ وَقِصَّةُ عَبْدِ اللهِ",
+     "title_en": "Abd al-Muttalib's Vow and the Story of Abdullah",
+     "published": false
+    },
+    {
+     "n": 6,
+     "title_ar": "زواج عبد الله بآمنة ونسب النبي إلى عدنان",
+     "title_en": "Abdullah's Marriage and the Prophet's Lineage to Adnan",
+     "published": false
+    },
+    {
+     "n": 7,
+     "title_ar": "الْحَمْسُ وَالْحُدُودُ وَسُنَنُ الْجَاهِلِيَّة",
+     "title_en": "Al-Hums, the Sacred Boundaries and the Customs of Ignorance",
+     "published": false
+    },
+    {
+     "n": 8,
+     "title_ar": "مولد النبي صلى الله عليه وسلم",
+     "title_en": "The birth of the Prophet",
+     "published": true
+    },
+    {
+     "n": 9,
+     "title_ar": "مَا وَرَدَ فِي آثَارِ مَوْلِدِهِ وَمَا ظَهَرَ يَوْمَهُ",
+     "title_en": "Reports of His Birth and What Appeared on That Day",
+     "published": false
+    },
+    {
+     "n": 10,
+     "title_ar": "رَضَاعَتُهُ وَحَلِيمَةُ السَّعْدِيَّةُ",
+     "title_en": "His nursing and Halima al-Sa'diyya",
+     "published": true
+    },
+    {
+     "n": 11,
+     "title_ar": "شَقُّ الصَّدْرِ فِي الصِّغَر",
+     "title_en": "The Splitting of the Chest in Childhood",
+     "published": false
+    },
+    {
+     "n": 12,
+     "title_ar": "وَفَاةُ أَبِيهِ ثُمَّ أُمِّهِ ثُمَّ جَدِّهِ",
+     "title_en": "The death of his father, then his mother, then his grandfather",
+     "published": false
+    },
+    {
+     "n": 13,
+     "title_ar": "كَفَالَةُ أَبِي طَالِبٍ",
+     "title_en": "The guardianship of Abu Talib",
+     "published": false
+    },
+    {
+     "n": 14,
+     "title_ar": "رَعْيُهُ الْغَنَمَ",
+     "title_en": "Tending the sheep",
+     "published": false
+    },
+    {
+     "n": 15,
+     "title_ar": "شَبَابُهُ وَسَفَرُهُ مَعَ أَبِي طَالِبٍ إِلَى الشَّامِ",
+     "title_en": "His youth and his journey to Syria with Abu Talib",
+     "published": false
+    },
+    {
+     "n": 16,
+     "title_ar": "عُمُومَتُهُ وَعَمَّاتُهُ",
+     "title_en": "His uncles and aunts",
+     "published": false
+    },
+    {
+     "n": 17,
+     "title_ar": "تِجَارَتُهُ فِي مَالِ خَدِيجَةَ",
+     "title_en": "His trade with Khadija's wealth",
+     "published": true
+    },
+    {
+     "n": 18,
+     "title_ar": "زَوَاجُهُ بِخَدِيجَةَ",
+     "title_en": "His marriage to Khadija",
+     "published": false
+    },
+    {
+     "n": 19,
+     "title_ar": "حرب الفجار وحلف الفضول",
+     "title_en": "The Sacrilegious War and the League of the Virtuous",
+     "published": false
+    },
+    {
+     "n": 20,
+     "title_ar": "إِعَادَةُ بِنَاءِ الْكَعْبَةِ",
+     "title_en": "Rebuilding the Kaaba",
+     "published": true
+    },
+    {
+     "n": 21,
+     "title_ar": "زَيْدُ بْنُ عَمْرِو بْنِ نُفَيْلٍ وَالْبَحْثُ عَنْ دِينِ إِبْرَاهِيم",
+     "title_en": "Zayd ibn Amr ibn Nufayl and the Search for the Religion of Ibrahim",
+     "published": false
+    },
+    {
+     "n": 22,
+     "title_ar": "إِخْبَارُ الْكُهَّانِ وَالْأَحْبَارِ وَالرُّهْبَانِ بِهِ قَبْلَ الْبَعْثَة",
+     "title_en": "The Soothsayers, Rabbis and Monks Foretelling Him Before the Mission",
+     "published": false
+    },
+    {
+     "n": 23,
+     "title_ar": "إِنْذَارُ يَهُودَ بِرَسُولِ اللهِ",
+     "title_en": "The Warning of the Jews About the Messenger of Allah",
+     "published": false
+    },
+    {
+     "n": 24,
+     "title_ar": "تَحَنُّثُهُ فِي الْغَارِ وَالرُّؤْيَا الصَّادِقَةُ",
+     "title_en": "His retreat in the cave and the true dream",
+     "published": false
+    },
+    {
+     "n": 25,
+     "title_ar": "أَوَّلُ الْوَحْيِ",
+     "title_en": "The first revelation",
+     "published": false
+    },
+    {
+     "n": 26,
+     "title_ar": "وَرَقَةُ بْنُ نَوْفَلٍ وَخَدِيجَةُ تَخْتَبِرُ الْوَحْي",
+     "title_en": "Waraqah ibn Nawfal and Khadija Testing the Revelation",
+     "published": false
+    },
+    {
+     "n": 27,
+     "title_ar": "فترة الوحي",
+     "title_en": "The Pause of Revelation",
+     "published": false
+    },
+    {
+     "n": 28,
+     "title_ar": "صِفَتُهُ الْخَلْقِيَّةُ",
+     "title_en": "His physical description",
+     "published": false
+    },
+    {
+     "n": 29,
+     "title_ar": "أَسْمَاؤُهُ وَكُنْيَتُهُ",
+     "title_en": "His names and his kunya",
+     "published": false
+    },
+    {
+     "n": 30,
+     "title_ar": "خَاتَمُ النُّبُوَّةِ",
+     "title_en": "The seal of prophethood",
+     "published": false
+    },
+    {
+     "n": 31,
+     "title_ar": "عرض النبي نفسه على القبائل",
+     "title_en": "Offering Himself to the Tribes",
+     "published": false
+    },
+    {
+     "n": 32,
+     "title_ar": "إِخْبَارُ أَهْلِ الْكِتَابِ بِهِ قَبْلَ الْبَعْثَةِ وَتَحَرِّي ذَلِك",
+     "title_en": "The People of the Book Foretelling Him and the Search for That",
+     "published": false
+    }
+   ]
+  },
+  {
+   "unit": 2,
+   "title_ar": "بِدَايَةُ الدَّعْوَةِ وَالْبَيْعَات",
+   "title_en": "The Beginning of the Call and the Pledges",
+   "lessons": [
+    {
+     "n": 33,
+     "title_ar": "بداية الدعوة",
+     "title_en": "The call begins",
+     "published": true
+    },
+    {
+     "n": 34,
+     "title_ar": "الجهر بالدعوة",
+     "title_en": "The call made public",
+     "published": true
+    },
+    {
+     "n": 35,
+     "title_ar": "الْوَلِيدُ بْنُ الْمُغِيرَةِ وَاسْتِمَاعُ قُرَيْشٍ لِلْقُرْآن",
+     "title_en": "Al-Walid ibn al-Mughirah and Quraysh Listening to the Quran",
+     "published": false
+    },
+    {
+     "n": 36,
+     "title_ar": "أَوَّلُ مَنْ جَهَرَ بِالْقُرْآنِ بِمَكَّة",
+     "title_en": "The First to Recite the Quran Openly in Makkah",
+     "published": false
+    },
+    {
+     "n": 37,
+     "title_ar": "صبر المسلمين على الأذى",
+     "title_en": "The Muslims bear harm with patience",
+     "published": true
+    },
+    {
+     "n": 38,
+     "title_ar": "تَعْذِيبُ الْمُسْتَضْعَفِينَ: بِلَالٌ وَعَمَّارٌ وَسُمَيَّة",
+     "title_en": "The Torture of the Weak: Bilal, Ammar and Sumayyah",
+     "published": false
+    },
+    {
+     "n": 39,
+     "title_ar": "إسلام حمزة وعمر",
+     "title_en": "Hamza and Umar Embrace Islam",
+     "published": false
+    },
+    {
+     "n": 40,
+     "title_ar": "إِسْلَامُ الطُّفَيْلِ الدَّوْسِيِّ وَأَهْلِ دَوْس",
+     "title_en": "The Islam of Tufayl al-Dawsi and the People of Daws",
+     "published": false
+    },
+    {
+     "n": 41,
+     "title_ar": "إِسْلَامُ أَبِي ذَرٍّ الْغِفَارِيّ",
+     "title_en": "The Islam of Abu Dharr al-Ghifari",
+     "published": false
+    },
+    {
+     "n": 42,
+     "title_ar": "أول من أسلم من أهل بيته",
+     "title_en": "The First Believers of His Household",
+     "published": false
+    },
+    {
+     "n": 43,
+     "title_ar": "إِسْلَامُ أَبِي بَكْرٍ وَدَعْوَتُهُ",
+     "title_en": "The Islam of Abu Bakr and His Call",
+     "published": false
+    },
+    {
+     "n": 44,
+     "title_ar": "ابْتِدَاءُ فَرْضِ الصَّلَاة",
+     "title_en": "The Beginning of the Obligation of Prayer",
+     "published": false
+    },
+    {
+     "n": 45,
+     "title_ar": "الهجرة إلى الحبشة",
+     "title_en": "The migration to Abyssinia",
+     "published": true
+    },
+    {
+     "n": 46,
+     "title_ar": "المقاطعة وعام الحزن",
+     "title_en": "The boycott and the year of sorrow",
+     "published": true
+    },
+    {
+     "n": 47,
+     "title_ar": "الذهاب إلى الطائف",
+     "title_en": "The journey to Ta'if",
+     "published": true
+    },
+    {
+     "n": 48,
+     "title_ar": "وَفْدُ الْجِنِّ وَاسْتِمَاعُهُمُ الْقُرْآن",
+     "title_en": "The Delegation of the Jinn and Their Hearing of the Quran",
+     "published": false
+    },
+    {
+     "n": 49,
+     "title_ar": "الهجرة الثانية إلى الحبشة وكتاب النجاشي",
+     "title_en": "The Second Migration to Abyssinia",
+     "published": false
+    },
+    {
+     "n": 50,
+     "title_ar": "خِطْبَتُهُ لِعَائِشَةَ وَبِنَاؤُهُ بِهَا",
+     "title_en": "His Proposal to Aisha and His Marriage to Her",
+     "published": false
+    },
+    {
+     "n": 51,
+     "title_ar": "الإسراء والمعراج",
+     "title_en": "The night journey and the ascent",
+     "published": true
+    },
+    {
+     "n": 52,
+     "title_ar": "الْمِعْرَاجُ وَفَرْضُ الصَّلَوَاتِ الْخَمْس",
+     "title_en": "The Night Journey and the Obligation of the Five Prayers",
+     "published": false
+    },
+    {
+     "n": 53,
+     "title_ar": "بيعتا العقبة",
+     "title_en": "The two pledges of Aqaba",
+     "published": true
+    },
+    {
+     "n": 54,
+     "title_ar": "مؤامرة دار الندوة",
+     "title_en": "The Plot at Dar al-Nadwa",
+     "published": false
+    },
+    {
+     "n": 55,
+     "title_ar": "هجرة المسلمين إلى المدينة قبل النبي",
+     "title_en": "The Muslims' Migration to Madinah",
+     "published": false
+    }
+   ]
+  },
+  {
+   "unit": 3,
+   "title_ar": "الْهِجْرَةُ وَالْمَدِينَة",
+   "title_en": "The Migration and Madinah",
+   "lessons": [
+    {
+     "n": 56,
+     "title_ar": "الهجرة وغار ثور",
+     "title_en": "The migration and the cave of Thawr",
+     "published": true
+    },
+    {
+     "n": 57,
+     "title_ar": "سُرَاقَةُ بْنُ مَالِكٍ فِي أَثَرِ النَّبِيّ",
+     "title_en": "Suraqah ibn Malik in Pursuit of the Prophet",
+     "published": false
+    },
+    {
+     "n": 58,
+     "title_ar": "أُمُّ مَعْبَدٍ وَشَاةُ الْبَرَكَة",
+     "title_en": "Umm Ma'bad and the Blessed Sheep",
+     "published": false
+    },
+    {
+     "n": 59,
+     "title_ar": "مَسْجِدُ قُبَاءٍ وَأَوَّلُ جُمُعَةٍ فِي الْإِسْلَام",
+     "title_en": "The Mosque of Quba and the First Friday Prayer in Islam",
+     "published": false
+    },
+    {
+     "n": 60,
+     "title_ar": "اسْتِقْبَالُ أَهْلِ الْمَدِينَةِ وَنُزُولُهُ فِي دَارِ أَبِي أَيُّوب",
+     "title_en": "The People of Madinah Receive Him and His Stay at Abu Ayyub's House",
+     "published": false
+    },
+    {
+     "n": 61,
+     "title_ar": "بناء المسجد والمؤاخاة",
+     "title_en": "Building the mosque and pairing the believers",
+     "published": true
+    },
+    {
+     "n": 62,
+     "title_ar": "الأذان وتحويل القبلة",
+     "title_en": "The call to prayer and the change of direction",
+     "published": true
+    },
+    {
+     "n": 63,
+     "title_ar": "صِفَتُهُ الْخُلُقِيَّةُ",
+     "title_en": "His character",
+     "published": false
+    },
+    {
+     "n": 64,
+     "title_ar": "زُهْدُهُ وَتَوَاضُعُهُ",
+     "title_en": "His detachment and humility",
+     "published": false
+    },
+    {
+     "n": 65,
+     "title_ar": "رَحْمَتُهُ بِالصِّغَارِ وَالضُّعَفَاءِ",
+     "title_en": "His mercy to the young and the weak",
+     "published": false
+    },
+    {
+     "n": 66,
+     "title_ar": "شَجَاعَتُهُ وَعَدْلُهُ",
+     "title_en": "His courage and his justice",
+     "published": false
+    },
+    {
+     "n": 67,
+     "title_ar": "حَيَاؤُهُ وَمُزَاحُهُ",
+     "title_en": "His modesty and his humour",
+     "published": false
+    },
+    {
+     "n": 68,
+     "title_ar": "أهل الصفة والمنافقون",
+     "title_en": "The people of the bench and the hypocrites",
+     "published": true
+    },
+    {
+     "n": 69,
+     "title_ar": "خَدَمُهُ وَمَوَالِيهِ",
+     "title_en": "His servants",
+     "published": false
+    },
+    {
+     "n": 70,
+     "title_ar": "دلائل النبوة ومعجزاته",
+     "title_en": "Signs of Prophethood and His Miracles",
+     "published": false
+    },
+    {
+     "n": 71,
+     "title_ar": "فَرْضُ صَوْمِ رَمَضَانَ وَالزَّكَاةِ وَالْأَعْيَاد",
+     "title_en": "The Obligation of the Fast of Ramadan, Zakat and the Two Eids",
+     "published": false
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title_ar": "بَدْرٌ وَمَا بَعْدَهَا",
+   "title_en": "Badr and After",
+   "lessons": [
+    {
+     "n": 72,
+     "title_ar": "الطريق إلى بدر",
+     "title_en": "The road to Badr",
+     "published": true
+    },
+    {
+     "n": 73,
+     "title_ar": "سرية سيف البحر",
+     "title_en": "The Expedition of Sayf al-Bahr",
+     "published": false
+    },
+    {
+     "n": 74,
+     "title_ar": "سرية رابغ",
+     "title_en": "The Expedition of Rabigh",
+     "published": false
+    },
+    {
+     "n": 75,
+     "title_ar": "سرية الخرار",
+     "title_en": "The Expedition of al-Kharrar",
+     "published": false
+    },
+    {
+     "n": 76,
+     "title_ar": "غزوة الأبواء وودان",
+     "title_en": "The Expedition of al-Abwa and Waddan",
+     "published": false
+    },
+    {
+     "n": 77,
+     "title_ar": "غزوة بواط",
+     "title_en": "The Expedition of Buwat",
+     "published": false
+    },
+    {
+     "n": 78,
+     "title_ar": "غزوة سفوان — بدر الأولى",
+     "title_en": "The Expedition of Safwan, the First Badr",
+     "published": false
+    },
+    {
+     "n": 79,
+     "title_ar": "غزوة ذي العشيرة",
+     "title_en": "The Expedition of Dhu al-Ashira",
+     "published": false
+    },
+    {
+     "n": 80,
+     "title_ar": "سرية نخلة",
+     "title_en": "The Expedition of Nakhlah",
+     "published": false
+    },
+    {
+     "n": 81,
+     "title_ar": "بدر الكبرى",
+     "title_en": "The great battle of Badr",
+     "published": true
+    },
+    {
+     "n": 82,
+     "title_ar": "الأسرى والغنائم",
+     "title_en": "The captives and the spoils",
+     "published": true
+    },
+    {
+     "n": 83,
+     "title_ar": "غزوة بني سليم بالكدر",
+     "title_en": "The Expedition of Banu Sulaym at al-Kudr",
+     "published": false
+    },
+    {
+     "n": 84,
+     "title_ar": "غزوة بني قينقاع",
+     "title_en": "The Expedition of Banu Qaynuqa",
+     "published": false
+    },
+    {
+     "n": 85,
+     "title_ar": "غزوة ذي أمر",
+     "title_en": "The Expedition of Dhu Amr",
+     "published": false
+    },
+    {
+     "n": 86,
+     "title_ar": "غزوة بحران",
+     "title_en": "The Expedition of Bahran",
+     "published": false
+    },
+    {
+     "n": 87,
+     "title_ar": "سرية زيد بن حارثة إلى القردة",
+     "title_en": "Zayd's Expedition to al-Qarda",
+     "published": false
+    },
+    {
+     "n": 88,
+     "title_ar": "غزوة السويق",
+     "title_en": "The expedition of Suwayq",
+     "published": true
+    },
+    {
+     "n": 89,
+     "title_ar": "غزوة أحد",
+     "title_en": "The battle of Uhud",
+     "published": true
+    },
+    {
+     "n": 90,
+     "title_ar": "ثبات النبي صلى الله عليه وسلم في أحد",
+     "title_en": "The Prophet stands firm at Uhud",
+     "published": true
+    },
+    {
+     "n": 91,
+     "title_ar": "شهداء أحد",
+     "title_en": "The martyrs of Uhud",
+     "published": true
+    },
+    {
+     "n": 92,
+     "title_ar": "غزوة حمراء الأسد",
+     "title_en": "The Expedition of Hamra' al-Asad",
+     "published": false
+    },
+    {
+     "n": 93,
+     "title_ar": "سرية ابن أنيس لقتل خالد بن سفيان",
+     "title_en": "Ibn Anis Sent against Khalid ibn Sufyan",
+     "published": false
+    },
+    {
+     "n": 94,
+     "title_ar": "الرجيع وبئر معونة",
+     "title_en": "Al-Raji' and the well of Ma'una",
+     "published": true
+    },
+    {
+     "n": 95,
+     "title_ar": "إجلاء بني النضير",
+     "title_en": "The departure of Banu Nadir",
+     "published": true
+    },
+    {
+     "n": 96,
+     "title_ar": "بدر الموعد وذات الرقاع",
+     "title_en": "The promised Badr and Dhat al-Riqa'",
+     "published": true
+    },
+    {
+     "n": 97,
+     "title_ar": "غَزْوَةُ ذَاتِ الرِّقَاع",
+     "title_en": "The Expedition of Dhat al-Riqa",
+     "published": false
+    },
+    {
+     "n": 98,
+     "title_ar": "غَزْوَةُ بَنِي لِحْيَان",
+     "title_en": "The Expedition of Banu Lihyan",
+     "published": false
+    },
+    {
+     "n": 99,
+     "title_ar": "بعث عمرو بن أمية الضمري",
+     "title_en": "The Mission of Amr ibn Umayya",
+     "published": false
+    },
+    {
+     "n": 100,
+     "title_ar": "غزوة دومة الجندل",
+     "title_en": "The Expedition of Dumat al-Jandal",
+     "published": false
+    },
+    {
+     "n": 101,
+     "title_ar": "سرية عبد الرحمن بن عوف إلى دومة الجندل",
+     "title_en": "Abd al-Rahman ibn Awf's Expedition",
+     "published": false
+    },
+    {
+     "n": 102,
+     "title_ar": "سرية كرز بن جابر",
+     "title_en": "Kurz ibn Jabir's Expedition",
+     "published": false
+    },
+    {
+     "n": 103,
+     "title_ar": "غزوة بني المصطلق",
+     "title_en": "The expedition of Banu Mustaliq",
+     "published": true
+    },
+    {
+     "n": 104,
+     "title_ar": "وفاة النجاشي",
+     "title_en": "The death of the Negus",
+     "published": true
+    }
+   ]
+  },
+  {
+   "unit": 5,
+   "title_ar": "الْخَنْدَقُ وَمَا بَعْدَهُ",
+   "title_en": "The Trench and After",
+   "lessons": [
+    {
+     "n": 105,
+     "title_ar": "غزوة الخندق",
+     "title_en": "The Battle of the Trench",
+     "published": true
+    },
+    {
+     "n": 106,
+     "title_ar": "حصار المدينة",
+     "title_en": "The siege of Medina",
+     "published": true
+    },
+    {
+     "n": 107,
+     "title_ar": "انصراف الأحزاب",
+     "title_en": "The armies withdraw",
+     "published": true
+    },
+    {
+     "n": 108,
+     "title_ar": "بشارة النبي صلى الله عليه وسلم",
+     "title_en": "The Prophet's good news",
+     "published": true
+    },
+    {
+     "n": 109,
+     "title_ar": "بني قريظة",
+     "title_en": "Banu Qurayza",
+     "published": true
+    },
+    {
+     "n": 110,
+     "title_ar": "سرية ابن أنيس إلى سفيان بن خالد",
+     "title_en": "Ibn Anis Sent against Sufyan ibn Khalid",
+     "published": false
+    },
+    {
+     "n": 111,
+     "title_ar": "غزوة زيد بن حارثة إلى بني فزارة",
+     "title_en": "Zayd's Expedition to Banu Fazara",
+     "published": false
+    },
+    {
+     "n": 112,
+     "title_ar": "غزوة زيد بن حارثة إلى جذام",
+     "title_en": "Zayd's Expedition to Judham",
+     "published": false
+    },
+    {
+     "n": 113,
+     "title_ar": "حديث الإفك",
+     "title_en": "The story of the slander",
+     "published": true
+    },
+    {
+     "n": 114,
+     "title_ar": "اللعان والحكم",
+     "title_en": "The oath and the ruling",
+     "published": true
+    },
+    {
+     "n": 115,
+     "title_ar": "العفو بعد البراءة",
+     "title_en": "Forgiveness after the truth",
+     "published": true
+    },
+    {
+     "n": 116,
+     "title_ar": "أَزْوَاجُهُ أُمَّهَاتُ الْمُؤْمِنِينَ — الْجُزْءُ الْأَوَّلُ",
+     "title_en": "The mothers of the believers, part one",
+     "published": false
+    },
+    {
+     "n": 117,
+     "title_ar": "أَزْوَاجُهُ أُمَّهَاتُ الْمُؤْمِنِينَ — الْجُزْءُ الثَّانِي",
+     "title_en": "The mothers of the believers, part two",
+     "published": false
+    },
+    {
+     "n": 118,
+     "title_ar": "سرية زيد بن حارثة إلى مدين",
+     "title_en": "Zayd's Expedition to Madyan",
+     "published": false
+    },
+    {
+     "n": 119,
+     "title_ar": "غزوة ذي قرد — الغابة",
+     "title_en": "The Expedition of Dhu Qarad",
+     "published": false
+    },
+    {
+     "n": 120,
+     "title_ar": "سرية ابن رواحة إلى خيبر",
+     "title_en": "Ibn Rawaha's Expedition to Khaybar",
+     "published": false
+    },
+    {
+     "n": 121,
+     "title_ar": "مؤتة والحديبية",
+     "title_en": "Mu'ta and Hudaybiyya",
+     "published": true
+    },
+    {
+     "n": 122,
+     "title_ar": "بيعة الرضوان",
+     "title_en": "The pledge of goodwill",
+     "published": true
+    },
+    {
+     "n": 123,
+     "title_ar": "صلح الحديبية",
+     "title_en": "The treaty of Hudaybiyya",
+     "published": true
+    },
+    {
+     "n": 124,
+     "title_ar": "عمرة القضاء",
+     "title_en": "The Compensatory Umrah",
+     "published": false
+    },
+    {
+     "n": 125,
+     "title_ar": "سرية ذات السلاسل",
+     "title_en": "The Expedition of Dhat al-Salasil",
+     "published": false
+    },
+    {
+     "n": 126,
+     "title_ar": "إنفاق عثمان في جيش العسرة",
+     "title_en": "Uthman's giving for the army",
+     "published": true
+    }
+   ]
+  },
+  {
+   "unit": 6,
+   "title_ar": "بَعْدَ الْهُدْنَةِ",
+   "title_en": "After the Truce",
+   "lessons": [
+    {
+     "n": 127,
+     "title_ar": "رسالة النبي صلى الله عليه وسلم إلى كسرى",
+     "title_en": "The Prophet's letter to the emperor",
+     "published": true
+    },
+    {
+     "n": 128,
+     "title_ar": "غزوة خيبر",
+     "title_en": "The expedition of Khaybar",
+     "published": true
+    },
+    {
+     "n": 129,
+     "title_ar": "فتح خيبر",
+     "title_en": "The fall of Khaybar",
+     "published": false
+    },
+    {
+     "n": 130,
+     "title_ar": "غزوة وادي القرى وتيماء",
+     "title_en": "The Expedition of Wadi al-Qura and Tayma",
+     "published": false
+    },
+    {
+     "n": 131,
+     "title_ar": "قَدُومُ جَعْفَرٍ وَالْأَشْعَرِيِّينَ مِنَ الْحَبَشَة",
+     "title_en": "The Arrival of Ja'far and the Ash'arites from Abyssinia",
+     "published": false
+    },
+    {
+     "n": 132,
+     "title_ar": "هدم العزى وسواع ومناة",
+     "title_en": "Destroying the Great Idols",
+     "published": false
+    },
+    {
+     "n": 133,
+     "title_ar": "السم والسرايا",
+     "title_en": "The poisoned meal and the expeditions",
+     "published": false
+    },
+    {
+     "n": 134,
+     "title_ar": "غزوة مؤتة",
+     "title_en": "The battle of Mu'ta",
+     "published": false
+    },
+    {
+     "n": 135,
+     "title_ar": "بعد مؤتة",
+     "title_en": "After Mu'ta",
+     "published": false
+    },
+    {
+     "n": 136,
+     "title_ar": "نقض الحديبية",
+     "title_en": "The breaking of the treaty",
+     "published": false
+    },
+    {
+     "n": 137,
+     "title_ar": "الخروج إلى مكة",
+     "title_en": "Setting out for Mecca",
+     "published": false
+    },
+    {
+     "n": 138,
+     "title_ar": "فتح مكة",
+     "title_en": "The opening of Mecca",
+     "published": false
+    },
+    {
+     "n": 139,
+     "title_ar": "بعد الفتح",
+     "title_en": "After the opening",
+     "published": false
+    },
+    {
+     "n": 140,
+     "title_ar": "بلال على الكعبة",
+     "title_en": "Bilal on the Kaaba",
+     "published": false
+    },
+    {
+     "n": 141,
+     "title_ar": "هدم الأصنام",
+     "title_en": "The idols are removed",
+     "published": false
+    },
+    {
+     "n": 142,
+     "title_ar": "وقعة الخندمة",
+     "title_en": "The Clash at al-Khandama",
+     "published": false
+    },
+    {
+     "n": 143,
+     "title_ar": "سرية أوطاس",
+     "title_en": "The Expedition of Awtas",
+     "published": false
+    },
+    {
+     "n": 144,
+     "title_ar": "غزوة حنين",
+     "title_en": "The battle of Hunayn",
+     "published": false
+    },
+    {
+     "n": 145,
+     "title_ar": "حصار الطائف",
+     "title_en": "The siege of Ta'if",
+     "published": false
+    }
+   ]
+  },
+  {
+   "unit": 7,
+   "title_ar": "الْفَتْحُ وَمَا بَعْدَهُ",
+   "title_en": "The Conquest and After",
+   "lessons": [
+    {
+     "n": 146,
+     "title_ar": "قول النبي صلى الله عليه وسلم في ثقيف",
+     "title_en": "The Prophet's word about Ta'if",
+     "published": false
+    },
+    {
+     "n": 147,
+     "title_ar": "وُفُودُ الْعَرَبِ عَلَيْهِ",
+     "title_en": "The delegations of the Arabs",
+     "published": false
+    },
+    {
+     "n": 148,
+     "title_ar": "وفد ثقيف وإسلامهم",
+     "title_en": "The Delegation of Thaqif",
+     "published": false
+    },
+    {
+     "n": 149,
+     "title_ar": "وفد هوازن وسبايا حنين",
+     "title_en": "The Hawazin Delegation and the Captives",
+     "published": false
+    },
+    {
+     "n": 150,
+     "title_ar": "عام الوفود",
+     "title_en": "The Year of Delegations",
+     "published": false
+    },
+    {
+     "n": 151,
+     "title_ar": "سرية علي إلى الفلس",
+     "title_en": "Ali Sent to Destroy the Idol of Tayy",
+     "published": false
+    },
+    {
+     "n": 152,
+     "title_ar": "غزوة تبوك",
+     "title_en": "The expedition of Tabuk",
+     "published": false
+    },
+    {
+     "n": 153,
+     "title_ar": "صلح أهل أيلة",
+     "title_en": "The peace with Ayla",
+     "published": false
+    },
+    {
+     "n": 154,
+     "title_ar": "أحكام بعد تبوك",
+     "title_en": "Rulings after Tabuk",
+     "published": false
+    },
+    {
+     "n": 155,
+     "title_ar": "مسجد الضرار",
+     "title_en": "The Mosque of Dissension",
+     "published": false
+    },
+    {
+     "n": 156,
+     "title_ar": "سَرِيَّةُ عَمْرِو بْنِ الْعَاصِ إِلَى سَلَاسِلَ وَمَا جَرَى فِيهَا",
+     "title_en": "The Detachment of Amr ibn al-As to Salasil and What Happened",
+     "published": false
+    },
+    {
+     "n": 157,
+     "title_ar": "كعب بن مالك والثلاثة الذين خُلِّفوا",
+     "title_en": "Ka'b ibn Malik and the Three Who Stayed Behind",
+     "published": false
+    },
+    {
+     "n": 158,
+     "title_ar": "غزوة صرد بن عبد الله لجرش",
+     "title_en": "Surd's Expedition to Jurash",
+     "published": false
+    },
+    {
+     "n": 159,
+     "title_ar": "وفود نجران",
+     "title_en": "The delegation of Najran",
+     "published": false
+    },
+    {
+     "n": 160,
+     "title_ar": "وَفْدُ بَنِي حَنِيفَة",
+     "title_en": "The Delegation of Banu Hanifah",
+     "published": false
+    },
+    {
+     "n": 161,
+     "title_ar": "وَفْدُ طَيٍّ وَبَنِي عَامِرٍ وَبَنِي تَمِيمٍ وَعَبْدِ الْقَيْس",
+     "title_en": "The Delegations of Tayy, Banu Amir, Banu Tamim and Abd al-Qays",
+     "published": false
+    },
+    {
+     "n": 162,
+     "title_ar": "مسيلمة الكذاب",
+     "title_en": "Musaylima the liar",
+     "published": false
+    },
+    {
+     "n": 163,
+     "title_ar": "بيت النبي صلى الله عليه وسلم",
+     "title_en": "The Prophet's household",
+     "published": false
+    },
+    {
+     "n": 164,
+     "title_ar": "قصة جابر وأبيه",
+     "title_en": "Jabir and his father",
+     "published": false
+    },
+    {
+     "n": 165,
+     "title_ar": "ضمام بن ثعلبة",
+     "title_en": "Damam ibn Tha'laba",
+     "published": false
+    },
+    {
+     "n": 166,
+     "title_ar": "رسائل النبي صلى الله عليه وسلم إلى الملوك",
+     "title_en": "Letters to kings and tribes",
+     "published": false
+    },
+    {
+     "n": 167,
+     "title_ar": "دَوَابُّهُ",
+     "title_en": "His mounts",
+     "published": false
+    },
+    {
+     "n": 168,
+     "title_ar": "سِلَاحُهُ",
+     "title_en": "His weapons",
+     "published": false
+    },
+    {
+     "n": 169,
+     "title_ar": "خَاتَمُهُ وَثِيَابُهُ وَبُرْدُهُ",
+     "title_en": "His ring, his clothes and his cloak",
+     "published": false
+    },
+    {
+     "n": 170,
+     "title_ar": "كُتَّابُهُ وَرُسُلُهُ",
+     "title_en": "His scribes and his messengers",
+     "published": false
+    },
+    {
+     "n": 171,
+     "title_ar": "سرية عيينة بن حصن إلى بني تميم",
+     "title_en": "Uyayna's Expedition to Banu Tamim",
+     "published": false
+    },
+    {
+     "n": 172,
+     "title_ar": "سرية قطبة بن عامر إلى خثعم",
+     "title_en": "Qutba's Expedition to Khath'am",
+     "published": false
+    },
+    {
+     "n": 173,
+     "title_ar": "سرية الضحاك بن سفيان إلى بني كلاب",
+     "title_en": "Al-Dahhak's Expedition to Banu Kilab",
+     "published": false
+    },
+    {
+     "n": 174,
+     "title_ar": "سرية علقمة بن مجزز إلى سواحل جدة",
+     "title_en": "Alqama's Expedition to the Coast of Jeddah",
+     "published": false
+    },
+    {
+     "n": 175,
+     "title_ar": "حجة الوداع والخطبة",
+     "title_en": "The farewell pilgrimage and sermon",
+     "published": false
+    },
+    {
+     "n": 176,
+     "title_ar": "عُمْرُهُ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+     "title_en": "His age",
+     "published": false
+    },
+    {
+     "n": 177,
+     "title_ar": "حَجَّةُ الْوَدَاعِ بِتَفَاصِيلِهَا وَخُطْبَتِهَا",
+     "title_en": "The farewell pilgrimage in detail, and its sermon",
+     "published": false
+    },
+    {
+     "n": 178,
+     "title_ar": "مناسك الحج",
+     "title_en": "The rites of pilgrimage",
+     "published": false
+    },
+    {
+     "n": 179,
+     "title_ar": "حَجُّ أَبِي بَكْرٍ بِالنَّاسِ سَنَةَ تِسْع",
+     "title_en": "Abu Bakr Leading the People in Hajj in the Year Nine",
+     "published": false
+    },
+    {
+     "n": 180,
+     "title_ar": "عُمْرَةُ الْجِعْرَانَة",
+     "title_en": "The Umrah of al-Ji'ranah",
+     "published": false
+    },
+    {
+     "n": 181,
+     "title_ar": "بعوث اليمن",
+     "title_en": "Teachers sent to Yemen",
+     "published": false
+    },
+    {
+     "n": 182,
+     "title_ar": "غزوة علي بن أبي طالب اليمن",
+     "title_en": "Ali's Expeditions to Yemen",
+     "published": false
+    }
+   ]
+  },
+  {
+   "unit": 8,
+   "title_ar": "الْوَدَاعُ وَالصَّحَابَة",
+   "title_en": "The Farewell and the Companions",
+   "lessons": [
+    {
+     "n": 183,
+     "title_ar": "مقتل الأسود ومسيلمة",
+     "title_en": "The end of the false prophets",
+     "published": false
+    },
+    {
+     "n": 184,
+     "title_ar": "وصية النبي صلى الله عليه وسلم بالأنصار",
+     "title_en": "The Prophet's care for the Ansar",
+     "published": false
+    },
+    {
+     "n": 185,
+     "title_ar": "حديث القرطاس والدواة",
+     "title_en": "The pen and the paper",
+     "published": false
+    },
+    {
+     "n": 186,
+     "title_ar": "تخيير النبي صلى الله عليه وسلم",
+     "title_en": "The choice offered to the Prophet",
+     "published": false
+    },
+    {
+     "n": 187,
+     "title_ar": "الصلاة عليه وتجهيزه",
+     "title_en": "Prayer upon him and his preparation",
+     "published": false
+    },
+    {
+     "n": 188,
+     "title_ar": "تَغْسِيلُهُ وَدَفْنُهُ",
+     "title_en": "His washing and his burial",
+     "published": false
+    },
+    {
+     "n": 189,
+     "title_ar": "أَثَرُهُ فِي الصَّحَابَةِ بَعْدَ وَفَاتِهِ",
+     "title_en": "His effect on the companions after his death",
+     "published": false
+    },
+    {
+     "n": 190,
+     "title_ar": "بعث أسامة بن زيد",
+     "title_en": "The Mission of Usama ibn Zayd",
+     "published": false
+    },
+    {
+     "n": 191,
+     "title_ar": "بيعة أبي بكر الصديق",
+     "title_en": "The pledge to Abu Bakr",
+     "published": false
+    },
+    {
+     "n": 192,
+     "title_ar": "خديجة بنت خويلد",
+     "title_en": "Khadija bint Khuwaylid",
+     "published": false
+    },
+    {
+     "n": 193,
+     "title_ar": "سلام بن أبي الحقيق",
+     "title_en": "Sallam ibn Abi al-Huqayq",
+     "published": false
+    },
+    {
+     "n": 194,
+     "title_ar": "أولاد النبي صلى الله عليه وسلم",
+     "title_en": "The children of the Prophet",
+     "published": false
+    },
+    {
+     "n": 195,
+     "title_ar": "أَحْفَادُهُ: الْحَسَنُ وَالْحُسَيْنُ",
+     "title_en": "His grandsons: al-Hasan and al-Husayn",
+     "published": false
+    },
+    {
+     "n": 196,
+     "title_ar": "وفاة ابن النبي صلى الله عليه وسلم",
+     "title_en": "The death of the Prophet's son",
+     "published": false
+    },
+    {
+     "n": 197,
+     "title_ar": "بيت النبي صلى الله عليه وسلم ومرضه",
+     "title_en": "His household and his last illness",
+     "published": false
+    },
+    {
+     "n": 198,
+     "title_ar": "أقارب النبي صلى الله عليه وسلم وكتّاب الوحي",
+     "title_en": "His family and the scribes of revelation",
+     "published": false
+    },
+    {
+     "n": 199,
+     "title_ar": "أصحاب النبي صلى الله عليه وسلم",
+     "title_en": "The companions of the Prophet",
+     "published": false
+    },
+    {
+     "n": 200,
+     "title_ar": "الْعَشَرَةُ الْمُبَشَّرُونَ بِالْجَنَّةِ",
+     "title_en": "The ten given glad tidings of paradise",
+     "published": false
+    },
+    {
+     "n": 201,
+     "title_ar": "أَهْلُ بَدْرٍ",
+     "title_en": "The people of Badr",
+     "published": false
+    },
+    {
+     "n": 202,
+     "title_ar": "الشُّهَدَاءُ",
+     "title_en": "The martyrs",
+     "published": false
+    },
+    {
+     "n": 203,
+     "title_ar": "مَشَاهِيرُ الصَّحَابَةِ وَمَوَاقِفُهُمْ — ١",
+     "title_en": "Famous companions and their stands, part one",
+     "published": false
+    },
+    {
+     "n": 204,
+     "title_ar": "مَشَاهِيرُ الصَّحَابَةِ وَمَوَاقِفُهُمْ — ٢",
+     "title_en": "Famous companions and their stands, part two",
+     "published": false
+    },
+    {
+     "n": 205,
+     "title_ar": "عثمان في جيش العسرة",
+     "title_en": "Uthman and the army of hardship",
+     "published": false
+    },
+    {
+     "n": 206,
+     "title_ar": "سلمان الفارسي",
+     "title_en": "Salman the Persian",
+     "published": false
+    },
+    {
+     "n": 207,
+     "title_ar": "أعلام الصحابة",
+     "title_en": "Great companions",
+     "published": false
+    }
+   ]
+  },
+  {
+   "unit": 9,
+   "title_ar": "الشَّمَائِلُ وَالْخَصَائِصُ وَالْحُقُوق",
+   "title_en": "Character, Distinctive Traits and Rights",
+   "lessons": [
+    {
+     "n": 208,
+     "title_ar": "شَعْرُهُ وَطِيبُهُ وَلِبَاسُه",
+     "title_en": "His Hair, His Perfume and His Clothing",
+     "published": false
+    },
+    {
+     "n": 209,
+     "title_ar": "مَشْيُهُ وَكَلَامُهُ وَضَحِكُه",
+     "title_en": "His Walking, His Speech and His Laughter",
+     "published": false
+    },
+    {
+     "n": 210,
+     "title_ar": "صَوْتُهُ وَقِرَاءَتُهُ وَبُكَاؤُه",
+     "title_en": "His Voice, His Recitation and His Weeping",
+     "published": false
+    },
+    {
+     "n": 211,
+     "title_ar": "نَعْلُهُ وَخُفُّهُ وَعِمَامَتُهُ وَفِرَاشُه",
+     "title_en": "His Sandals, His Boots, His Turban and His Bed",
+     "published": false
+    },
+    {
+     "n": 212,
+     "title_ar": "جُودُهُ وَكَرَمُه وَوَفَاؤُه",
+     "title_en": "His Generosity, His Kindness and His Fidelity",
+     "published": false
+    },
+    {
+     "n": 213,
+     "title_ar": "صَبْرُهُ وَحِلْمُهُ وَعَفْوُه",
+     "title_en": "His Patience, His Forbearance and His Pardon",
+     "published": false
+    },
+    {
+     "n": 214,
+     "title_ar": "أَمَانَتُهُ وَصِدْقُهُ قَبْلَ الْبَعْثَةِ وَبَعْدَهَا",
+     "title_en": "His Trustworthiness and Truthfulness Before and After the Mission",
+     "published": false
+    },
+    {
+     "n": 215,
+     "title_ar": "عِبَادَتُهُ وَقِيَامُهُ بِاللَّيْلِ",
+     "title_en": "His Worship and His Standing in Prayer at Night",
+     "published": false
+    },
+    {
+     "n": 216,
+     "title_ar": "مَعْنَى الْخَصَائِصِ وَأَنْوَاعُهَا",
+     "title_en": "The Meaning of His Unique Privileges and Their Kinds",
+     "published": false
+    },
+    {
+     "n": 217,
+     "title_ar": "ثَنَاءُ اللهِ عَلَيْهِ فِي كِتَابِه",
+     "title_en": "Allah's Praise of Him in His Book",
+     "published": false
+    },
+    {
+     "n": 218,
+     "title_ar": "تَكْمِيلُ اللهِ لَهُ الْمَحَاسِنَ خَلْقًا وَخُلُقًا",
+     "title_en": "Allah Perfecting Him in Form and Character",
+     "published": false
+    },
+    {
+     "n": 219,
+     "title_ar": "تَفْضِيلُهُ عَلَى سَائِرِ الْأَنْبِيَاءِ وَأَخْذُ الْمِيثَاقِ عَلَيْهِمْ لَهُ",
+     "title_en": "His Excellence Over the Other Prophets and the Covenant Taken From Them",
+     "published": false
+    },
+    {
+     "n": 220,
+     "title_ar": "الشَّفَاعَةُ الْعُظْمَى وَالْمَقَامُ الْمَحْمُود",
+     "title_en": "The Great Intercession and the Praised Station",
+     "published": false
+    },
+    {
+     "n": 221,
+     "title_ar": "الْحَوْضُ وَالشُّرْبُ مِنْه",
+     "title_en": "The Basin and Drinking From It",
+     "published": false
+    },
+    {
+     "n": 222,
+     "title_ar": "الْعِصْمَةُ مِنَ الذُّنُوبِ وَمِنَ الشَّيْطَان",
+     "title_en": "His Protection From Sins and From Satan",
+     "published": false
+    },
+    {
+     "n": 223,
+     "title_ar": "عِلْمُهُ بِالْغَيْبِ بِمَا أَطْلَعَهُ اللهُ عَلَيْه",
+     "title_en": "His Knowledge of the Unseen as Allah Informed Him",
+     "published": false
+    },
+    {
+     "n": 224,
+     "title_ar": "إِخْبَارُهُ عَنِ الْمُغَيَّبَاتِ وَصِدْقُ خَبَرِه",
+     "title_en": "His Reports of Things to Come and the Truth of His News",
+     "published": false
+    },
+    {
+     "n": 225,
+     "title_ar": "خَصَائِصُهُ فِي النِّكَاحِ وَفِي نِسَائِه",
+     "title_en": "His Special Rulings on Marriage and His Wives",
+     "published": false
+    },
+    {
+     "n": 226,
+     "title_ar": "تَحْرِيمُ الزَّكَاةِ عَلَيْهِ وَعَلَى آلِه",
+     "title_en": "Zakat Being Forbidden for Him and His Family",
+     "published": false
+    },
+    {
+     "n": 227,
+     "title_ar": "وُجُوبُ الصَّلَاةِ وَالسَّلَامِ عَلَيْه",
+     "title_en": "The Obligation of Praying for Him and Greeting Him",
+     "published": false
+    },
+    {
+     "n": 228,
+     "title_ar": "خَصَائِصُ يَوْمِ الْجُمُعَةِ وَخَصَائِصُ أُمَّتِه",
+     "title_en": "The Privileges of Friday and the Privileges of His Community",
+     "published": false
+    },
+    {
+     "n": 229,
+     "title_ar": "خَزَائِنُ الْأَرْضِ وَالْفَيْءُ وَالْخُمُسُ لَه",
+     "title_en": "The Treasures of the Earth, the Fay' and the Khums for Him",
+     "published": false
+    },
+    {
+     "n": 230,
+     "title_ar": "رُؤْيَتُهُ فِي الْمَنَام",
+     "title_en": "Seeing Him in a Dream",
+     "published": false
+    },
+    {
+     "n": 231,
+     "title_ar": "عَرْضُ أَعْمَالِ الْأُمَّةِ عَلَيْه",
+     "title_en": "The Presentation of the Community's Deeds to Him",
+     "published": false
+    },
+    {
+     "n": 232,
+     "title_ar": "حُرْمَةُ الْمَدِينَةِ وَمَا خَصَّهُ اللهُ بِهَا",
+     "title_en": "The Sanctity of Madinah and What Allah Favoured It With",
+     "published": false
+    },
+    {
+     "n": 233,
+     "title_ar": "فَرْضُ الْإِيمَانِ بِهِ وَمَعْنَاه",
+     "title_en": "The Obligation of Faith in Him and Its Meaning",
+     "published": false
+    },
+    {
+     "n": 234,
+     "title_ar": "وُجُوبُ طَاعَتِهِ وَالِانْقِيَادُ لِحُكْمِه",
+     "title_en": "The Obligation of Obeying Him and Submitting to His Judgement",
+     "published": false
+    },
+    {
+     "n": 235,
+     "title_ar": "اتِّبَاعُ سُنَّتِهِ وَلُزُومُهَا",
+     "title_en": "Following His Sunnah and Holding to It",
+     "published": false
+    },
+    {
+     "n": 236,
+     "title_ar": "مَحَبَّتُهُ وَحَقِيقَتُهَا وَعَلَامَاتُهَا",
+     "title_en": "Love of Him: Its Reality and Its Signs",
+     "published": false
+    },
+    {
+     "n": 237,
+     "title_ar": "تَعْظِيمُهُ وَتَوْقِيرُهُ وَبِرُّه",
+     "title_en": "Honouring Him, Reverence for Him and Kindness to Him",
+     "published": false
+    },
+    {
+     "n": 238,
+     "title_ar": "الصَّلَاةُ عَلَيْهِ وَفَضْلُهَا وَآدَابُهَا",
+     "title_en": "Prayer Upon Him: Its Virtue and Its Etiquette",
+     "published": false
+    },
+    {
+     "n": 239,
+     "title_ar": "حُقُوقُ آلِ بَيْتِهِ وَأَزْوَاجِه",
+     "title_en": "The Rights of His Family and His Wives",
+     "published": false
+    },
+    {
+     "n": 240,
+     "title_ar": "حُقُوقُ أَصْحَابِهِ وَالْكَفُّ عَنْ مَسَاوِيهِم",
+     "title_en": "The Rights of His Companions and Refraining From Their Faults",
+     "published": false
+    },
+    {
+     "n": 241,
+     "title_ar": "بِرُّ أَوْلَادِهِ وَذُرِّيَّتِه",
+     "title_en": "Kindness to His Children and Descendants",
+     "published": false
+    },
+    {
+     "n": 242,
+     "title_ar": "حُرْمَةُ حَدِيثِهِ وَسُنَّتِه",
+     "title_en": "The Sanctity of His Speech and His Sunnah",
+     "published": false
+    },
+    {
+     "n": 243,
+     "title_ar": "مَا يَجِبُ لَهُ فِي الْأُمُورِ الدِّينِيَّةِ وَاسْتِحَالَةُ مَا يُنَافِي كَمَالَه",
+     "title_en": "What Is Due to Him in Religion and the Impossibility of What Contradicts His Perfection",
+     "published": false
+    },
+    {
+     "n": 244,
+     "title_ar": "الْأُمُورُ الْبَشَرِيَّةُ الَّتِي تَطْرَأُ عَلَيْه",
+     "title_en": "Human Matters That Happened to Him",
+     "published": false
+    },
+    {
+     "n": 245,
+     "title_ar": "تَعْرِيفُ السَّبِّ وَالنَّقْصِ فِي حَقِّه",
+     "title_en": "Defining Insult and Disparagement of Him",
+     "published": false
+    },
+    {
+     "n": 246,
+     "title_ar": "حُكْمُ مَنْ سَبَّهُ أَوْ تَنَقَّصَه",
+     "title_en": "The Ruling on One Who Insults or Disparages Him",
+     "published": false
+    },
+    {
+     "n": 306,
+     "title_ar": "بَابُ مَا جَاءَ فِي شَعْرِهِ وَتَرْجِيلِه",
+     "title_en": "What Is Reported on His Hair and Its Combing",
+     "published": false
+    },
+    {
+     "n": 307,
+     "title_ar": "بَابُ مَا جَاءَ فِي خِضَابِه وَطِيبِه",
+     "title_en": "What Is Reported on His Dye and His Perfume",
+     "published": false
+    },
+    {
+     "n": 308,
+     "title_ar": "بَابُ مَا جَاءَ فِي عِمَامَتِه وَلِبَاسِه",
+     "title_en": "What Is Reported on His Turban and His Clothing",
+     "published": false
+    },
+    {
+     "n": 309,
+     "title_ar": "بَابُ مَا جَاءَ فِي نَعْلِه وَخُفِّه",
+     "title_en": "What Is Reported on His Sandals and His Boots",
+     "published": false
+    },
+    {
+     "n": 310,
+     "title_ar": "بَابُ مَا جَاءَ فِي خَاتَمِه وَمَا نُقِشَ عَلَيْه",
+     "title_en": "What Is Reported on His Ring and Its Inscription",
+     "published": false
+    },
+    {
+     "n": 311,
+     "title_ar": "بَابُ مَا جَاءَ فِي فِرَاشِه وَنَوْمِه",
+     "title_en": "What Is Reported on His Bed and His Sleep",
+     "published": false
+    },
+    {
+     "n": 312,
+     "title_ar": "بَابُ مَا جَاءَ فِي طَعَامِه وَشَرَابِه",
+     "title_en": "What Is Reported on His Food and Drink",
+     "published": false
+    },
+    {
+     "n": 313,
+     "title_ar": "بَابُ مَا جَاءَ فِي كَلَامِه وَضَحِكِه",
+     "title_en": "What Is Reported on His Speech and Laughter",
+     "published": false
+    },
+    {
+     "n": 314,
+     "title_ar": "بَابُ مَا جَاءَ فِي بُكَائِه وَخَشْيَتِه",
+     "title_en": "What Is Reported on His Weeping and His Awe",
+     "published": false
+    },
+    {
+     "n": 315,
+     "title_ar": "بَابُ مَا جَاءَ فِي مَشْيِه وَجِلْسَتِه",
+     "title_en": "What Is Reported on His Walking and His Sitting",
+     "published": false
+    },
+    {
+     "n": 316,
+     "title_ar": "بَابُ مَا جَاءَ فِي صِفَةِ وَجْهِهِ وَعَيْنَيْه",
+     "title_en": "What Is Reported on the Description of His Face and His Eyes",
+     "published": false
+    },
+    {
+     "n": 317,
+     "title_ar": "بَابُ مَا جَاءَ فِي عَرَقِه وَبَرَكَةِ لَمْسِه",
+     "title_en": "What Is Reported on His Sweat and the Blessing of His Touch",
+     "published": false
+    },
+    {
+     "n": 318,
+     "title_ar": "بَابُ مَا جَاءَ فِي عَصَاهُ وَمِخْصَرَتِهِ وَمِنْدِيلِه",
+     "title_en": "What Is Reported on His Staff, His Rod and His Handkerchief",
+     "published": false
+    },
+    {
+     "n": 319,
+     "title_ar": "بَابُ مَا جَاءَ فِي أَوَانِيهِ وَمَتَاعِ بَيْتِه",
+     "title_en": "What Is Reported on His Vessels and the Furniture of His House",
+     "published": false
+    },
+    {
+     "n": 320,
+     "title_ar": "صِفَتُهُ فِي التَّوْرَاةِ وَالْإِنْجِيلِ وَبِشَارَةُ الْأَنْبِيَاءِ بِه",
+     "title_en": "His Description in the Torah and the Gospel and the Prophets' Glad Tidings of Him",
+     "published": false
+    },
+    {
+     "n": 321,
+     "title_ar": "أَسْمَاؤُهُ الشَّرِيفَةُ وَمَعَانِيهَا",
+     "title_en": "His Noble Names and Their Meanings",
+     "published": false
+    },
+    {
+     "n": 322,
+     "title_ar": "خَصَائِصُهُ فِي الْقُرْآنِ وَمَا اخْتَصَّهُ اللهُ بِهِ مِنَ الْفَضَائِل",
+     "title_en": "His Privileges in the Quran and the Virtues Allah Singled Him Out With",
+     "published": false
+    },
+    {
+     "n": 323,
+     "title_ar": "خَصَائِصُ أُمَّتِهِ وَتَفْضِيلُهَا عَلَى الْأُمَم",
+     "title_en": "The Privileges of His Community and Its Excellence Over Other Nations",
+     "published": false
+    }
+   ]
+  },
+  {
+   "unit": 10,
+   "title_ar": "دَلَائِلُ النُّبُوَّةِ وَالْمُعْجِزَات",
+   "title_en": "Proofs of Prophethood and Miracles",
+   "lessons": [
+    {
+     "n": 247,
+     "title_ar": "الْقُرْآنُ الْكَرِيمُ أَعْظَمُ الْمُعْجِزَات",
+     "title_en": "The Noble Quran as the Greatest Miracle",
+     "published": false
+    },
+    {
+     "n": 248,
+     "title_ar": "عَلَامَاتُ النُّبُوَّةِ قَبْلَ الْبَعْثَة",
+     "title_en": "Signs of Prophethood Before the Mission",
+     "published": false
+    },
+    {
+     "n": 249,
+     "title_ar": "مَا حَدَثَ عِنْدَ مَوْلِدِه",
+     "title_en": "What Happened at His Birth",
+     "published": false
+    },
+    {
+     "n": 250,
+     "title_ar": "انْشِقَاقُ الْقَمَر",
+     "title_en": "The Splitting of the Moon",
+     "published": false
+    },
+    {
+     "n": 251,
+     "title_ar": "تَكْثِيرُ الطَّعَام",
+     "title_en": "The Multiplication of Food",
+     "published": false
+    },
+    {
+     "n": 252,
+     "title_ar": "تَكْثِيرُ الْمَاءِ وَبَرَكَتُه",
+     "title_en": "The Multiplication of Water and Its Blessing",
+     "published": false
+    },
+    {
+     "n": 253,
+     "title_ar": "حَنِينُ الْجِذْعِ إِلَيْه",
+     "title_en": "The Palm Trunk Crying for Him",
+     "published": false
+    },
+    {
+     "n": 254,
+     "title_ar": "شَكْوَى الْجَمَلِ وَالْبَعِيرِ إِلَيْه",
+     "title_en": "The Camel Complaining to Him",
+     "published": false
+    },
+    {
+     "n": 255,
+     "title_ar": "إِبْرَاءُ الْمَرْضَى وَذَوِي الْعَاهَات",
+     "title_en": "Healing the Sick and the Afflicted",
+     "published": false
+    },
+    {
+     "n": 256,
+     "title_ar": "رَدُّ الْعَيْنِ وَالْيَدِ وَالشِّفَاءُ بِرِيقِه",
+     "title_en": "Restoring the Eye and the Hand and Healing With His Saliva",
+     "published": false
+    },
+    {
+     "n": 257,
+     "title_ar": "بَرَكَةُ شَعْرِهِ وَمَائِه",
+     "title_en": "The Blessing of His Hair and His Water",
+     "published": false
+    },
+    {
+     "n": 258,
+     "title_ar": "دُعَاؤُهُ الْمُسْتَجَاب",
+     "title_en": "His Answered Prayer",
+     "published": false
+    },
+    {
+     "n": 259,
+     "title_ar": "إِخْبَارُهُ بِالْفِتَنِ وَالْمَلَاحِمِ وَمَا يَكُونُ بَعْدَه",
+     "title_en": "His Reports of Trials, Great Battles and What Comes After",
+     "published": false
+    },
+    {
+     "n": 260,
+     "title_ar": "إِخْبَارُهُ عَنْ أَحْوَالِ أُمَّتِهِ بَعْدَه",
+     "title_en": "His Reports of the States of His Community After Him",
+     "published": false
+    },
+    {
+     "n": 261,
+     "title_ar": "شَهَادَةُ الْحَجَرِ وَالشَّجَرِ وَالْحَيَوَانِ لَه",
+     "title_en": "The Testimony of Stones, Trees and Animals for Him",
+     "published": false
+    },
+    {
+     "n": 262,
+     "title_ar": "كَثْرَةُ الْمَلَائِكَةِ وَنُزُولُهَا فِي غَزَوَاتِه",
+     "title_en": "The Abundance of Angels and Their Descent in His Battles",
+     "published": false
+    },
+    {
+     "n": 263,
+     "title_ar": "نَصْرُهُ بِالرُّعْبِ وَقِلَّةُ عَدَدِهِ وَكَثْرَةُ عَدُوِّه",
+     "title_en": "His Victory Through Fear, the Smallness of His Numbers and the Multitude of His Enemies",
+     "published": false
+    },
+    {
+     "n": 264,
+     "title_ar": "إِخْبَارُ الرُّهْبَانِ وَالْأَحْبَارِ بِهِ وَإِسْلَامُ مَنْ عَرَفَه",
+     "title_en": "The Monks and Rabbis Foretelling Him and the Islam of Those Who Knew Him",
+     "published": false
+    },
+    {
+     "n": 265,
+     "title_ar": "عِصْمَتُهُ مِنَ النَّاسِ وَحِفْظُ اللهِ لَه",
+     "title_en": "His Protection From People and Allah's Guarding of Him",
+     "published": false
+    },
+    {
+     "n": 266,
+     "title_ar": "مَا ظَهَرَ فِي مَرَضِهِ وَوَفَاتِه مِنْ دَلَائِل",
+     "title_en": "Signs That Appeared in His Illness and Death",
+     "published": false
+    },
+    {
+     "n": 267,
+     "title_ar": "اسْتِجَابَةُ دُعَائِهِ عَلَى أَعْدَائِه",
+     "title_en": "The Answering of His Prayer Against His Enemies",
+     "published": false
+    },
+    {
+     "n": 268,
+     "title_ar": "بَرَكَةُ بَيْتِهِ وَطَعَامِ أَهْلِه",
+     "title_en": "The Blessing of His House and the Food of His Family",
+     "published": false
+    },
+    {
+     "n": 269,
+     "title_ar": "مَا رَآهُ الصَّحَابَةُ مِنْ آثَارِ النُّبُوَّةِ فِي وَجْهِه",
+     "title_en": "What the Companions Saw of the Marks of Prophethood in His Face",
+     "published": false
+    },
+    {
+     "n": 324,
+     "title_ar": "إِخْبَارُهُ بِأَحْوَالِ الْمُنَافِقِينَ وَمَا فِي قُلُوبِهِم",
+     "title_en": "His Reports of the Hypocrites and What Was in Their Hearts",
+     "published": false
+    },
+    {
+     "n": 325,
+     "title_ar": "اسْتِجَابَةُ دُعَائِهِ فِي الْمَطَرِ وَالْجَدْبِ وَالْخَصْب",
+     "title_en": "The Answering of His Prayer for Rain, Drought and Plenty",
+     "published": false
+    },
+    {
+     "n": 326,
+     "title_ar": "شَهَادَةُ الْحَيَوَانَاتِ: الذِّئْبُ وَالظَّبْيَةُ وَالْجَمَل",
+     "title_en": "The Testimony of Animals: the Wolf, the Gazelle and the Camel",
+     "published": false
+    },
+    {
+     "n": 327,
+     "title_ar": "عِلْمُهُ بِمَا سَيَقَعُ لِأَهْلِ بَيْتِه وَأَصْحَابِه",
+     "title_en": "His Knowledge of What Would Befall His Family and Companions",
+     "published": false
+    }
+   ]
+  },
+  {
+   "unit": 11,
+   "title_ar": "أَصْحَابُهُ وَحَيَاتُهُم",
+   "title_en": "His Companions and Their Lives",
+   "lessons": [
+    {
+     "n": 270,
+     "title_ar": "السَّابِقُونَ الْأَوَّلُونَ إِلَى الْإِسْلَام",
+     "title_en": "The First to Enter Islam",
+     "published": false
+    },
+    {
+     "n": 271,
+     "title_ar": "الْمُهَاجِرُونَ وَالْأَنْصَارُ وَالْمُؤَاخَاةُ بَيْنَهُم",
+     "title_en": "The Emigrants, the Helpers and the Brotherhood Between Them",
+     "published": false
+    },
+    {
+     "n": 272,
+     "title_ar": "أَهْلُ بَيْعَةِ الرِّضْوَان",
+     "title_en": "The People of the Pledge of Ridwan",
+     "published": false
+    },
+    {
+     "n": 273,
+     "title_ar": "الصَّحَابِيَّاتُ الْفَاضِلَات: عَائِشَةُ وَأَسْمَاءُ وَأُمُّ سَلَمَة",
+     "title_en": "The Virtuous Women Companions: Aisha, Asma and Umm Salamah",
+     "published": false
+    },
+    {
+     "n": 274,
+     "title_ar": "الْإِيثَارُ وَالْمُؤَاخَاةُ فِي حَيَاةِ الصَّحَابَة",
+     "title_en": "Selflessness and Brotherhood in the Life of the Companions",
+     "published": false
+    },
+    {
+     "n": 275,
+     "title_ar": "الزُّهْدُ وَالِاسْتِغْنَاءُ فِي حَيَاةِ الصَّحَابَة",
+     "title_en": "Asceticism and Contentment in the Life of the Companions",
+     "published": false
+    },
+    {
+     "n": 276,
+     "title_ar": "الْعِلْمُ وَالتَّعْلِيمُ فِي حَيَاةِ الصَّحَابَة",
+     "title_en": "Knowledge and Teaching in the Life of the Companions",
+     "published": false
+    },
+    {
+     "n": 277,
+     "title_ar": "الدَّعْوَةُ إِلَى اللهِ فِي حَيَاةِ الصَّحَابَة",
+     "title_en": "Calling to Allah in the Life of the Companions",
+     "published": false
+    },
+    {
+     "n": 278,
+     "title_ar": "الثَّبَاتُ وَتَحَمُّلُ الشَّدَائِدِ فِي حَيَاةِ الصَّحَابَة",
+     "title_en": "Steadfastness and Bearing Hardship in the Life of the Companions",
+     "published": false
+    },
+    {
+     "n": 279,
+     "title_ar": "أَخْلَاقُ الصَّحَابَةِ مَعَ النَّاسِ وَمَعَ غَيْرِ الْمُسْلِمِين",
+     "title_en": "The Companions' Character With People and With Non-Muslims",
+     "published": false
+    },
+    {
+     "n": 280,
+     "title_ar": "عِبَادَةُ الصَّحَابَةِ وَذِكْرُهُم",
+     "title_en": "The Worship of the Companions and Their Remembrance",
+     "published": false
+    },
+    {
+     "n": 281,
+     "title_ar": "بَرَكَةُ صُحْبَةِ النَّبِيِّ وَأَثَرُهَا فِيهِم",
+     "title_en": "The Blessing of the Prophet's Company and Its Effect on Them",
+     "published": false
+    },
+    {
+     "n": 282,
+     "title_ar": "عُمُومَتُهُ وَمَوَاقِفُهُمْ: الْعَبَّاسُ وَأَبُو طَالِبٍ وَأَبُو لَهَب",
+     "title_en": "His Uncles and Their Stances: al-Abbas, Abu Talib and Abu Lahab",
+     "published": false
+    },
+    {
+     "n": 283,
+     "title_ar": "مَارِيَةُ الْقِبْطِيَّةُ وَوَلَدُه إِبْرَاهِيم",
+     "title_en": "Mariyah the Copt and Her Son Ibrahim",
+     "published": false
+    },
+    {
+     "n": 284,
+     "title_ar": "فَاطِمَةُ بِنْتُ النَّبِيّ",
+     "title_en": "Fatimah, the Daughter of the Prophet",
+     "published": false
+    },
+    {
+     "n": 328,
+     "title_ar": "أَخْوَالُهُ وَأَخَوَاتُهُ مِنَ الرَّضَاعَة",
+     "title_en": "His Maternal Uncles and His Foster Sisters",
+     "published": false
+    },
+    {
+     "n": 329,
+     "title_ar": "تَرَاجِمُ الصَّحَابَةِ فِي الْإِصَابَةِ وَالِاسْتِيعَابِ وَمَنْهَجُهُمَا",
+     "title_en": "The Biographies of the Companions in al-Isabah and al-Isti'ab and Their Method",
+     "published": false
+    },
+    {
+     "n": 330,
+     "title_ar": "الْمُهَاجِرُونَ الْأَوَّلُونَ إِلَى الْحَبَشَة",
+     "title_en": "The First Emigrants to Abyssinia",
+     "published": false
+    },
+    {
+     "n": 331,
+     "title_ar": "أَصْحَابُ الْمَشَاهِدِ الْكُبْرَى: بَدْرٌ وَأُحُدٌ وَالْخَنْدَقُ وَخَيْبَر",
+     "title_en": "The People of the Great Battles: Badr, Uhud, the Trench and Khaybar",
+     "published": false
+    },
+    {
+     "n": 332,
+     "title_ar": "الرُّوَاةُ الْمُكْثِرُونَ مِنَ الْحَدِيثِ مِنَ الصَّحَابَة",
+     "title_en": "The Companions Who Narrated Many Hadiths",
+     "published": false
+    },
+    {
+     "n": 333,
+     "title_ar": "الصَّحَابَةُ الَّذِينَ اسْتُشْهِدُوا بَعْدَ النَّبِيّ",
+     "title_en": "The Companions Who Were Martyred After the Prophet",
+     "published": false
+    },
+    {
+     "n": 334,
+     "title_ar": "مَوَالِي الصَّحَابَةِ وَأَهْلُ الصُّفَّةِ مِنْ غَيْرِ الْعَرَب",
+     "title_en": "The Freed Slaves of the Companions and the People of the Bench Among Non-Arabs",
+     "published": false
+    },
+    {
+     "n": 335,
+     "title_ar": "نِسَاءُ الصَّحَابَةِ فِي الْجِهَادِ وَالتَّمْرِيضِ وَالرِّوَايَة",
+     "title_en": "The Women Companions in Jihad, Nursing and Narration",
+     "published": false
+    },
+    {
+     "n": 336,
+     "title_ar": "أَبْنَاءُ الصَّحَابَةِ وَالتَّابِعُونَ لَهُم",
+     "title_en": "The Children of the Companions and the Successors After Them",
+     "published": false
+    }
+   ]
+  },
+  {
+   "unit": 12,
+   "title_ar": "هَدْيُهُ فِي حَيَاتِهِ الْيَوْمِيَّة",
+   "title_en": "His Daily Guidance",
+   "lessons": [
+    {
+     "n": 285,
+     "title_ar": "هَدْيُهُ فِي الطَّهَارَةِ وَالْوُضُوء",
+     "title_en": "His Guidance in Purity and Ablution",
+     "published": false
+    },
+    {
+     "n": 286,
+     "title_ar": "هَدْيُهُ فِي الصَّلَاةِ الْمَفْرُوضَة",
+     "title_en": "His Guidance in the Obligatory Prayer",
+     "published": false
+    },
+    {
+     "n": 287,
+     "title_ar": "هَدْيُهُ فِي صَلَاةِ اللَّيْلِ وَالْوِتْر",
+     "title_en": "His Guidance in the Night Prayer and Witr",
+     "published": false
+    },
+    {
+     "n": 288,
+     "title_ar": "هَدْيُهُ فِي الْجُمُعَةِ وَالْعِيدَيْن",
+     "title_en": "His Guidance on Friday and the Two Eids",
+     "published": false
+    },
+    {
+     "n": 289,
+     "title_ar": "هَدْيُهُ فِي الْكُسُوفِ وَالِاسْتِسْقَاء",
+     "title_en": "His Guidance in Eclipse and Rain Prayers",
+     "published": false
+    },
+    {
+     "n": 290,
+     "title_ar": "هَدْيُهُ فِي الصِّيَامِ وَالِاعْتِكَاف",
+     "title_en": "His Guidance in Fasting and I'tikaf",
+     "published": false
+    },
+    {
+     "n": 291,
+     "title_ar": "هَدْيُهُ فِي الْأُضْحِيَةِ وَالْهَدْي",
+     "title_en": "His Guidance in Sacrifice and Offering",
+     "published": false
+    },
+    {
+     "n": 292,
+     "title_ar": "هَدْيُهُ فِي الطَّعَامِ وَالشَّرَاب",
+     "title_en": "His Guidance in Food and Drink",
+     "published": false
+    },
+    {
+     "n": 293,
+     "title_ar": "هَدْيُهُ فِي اللِّبَاسِ وَالزِّينَة",
+     "title_en": "His Guidance in Clothing and Adornment",
+     "published": false
+    },
+    {
+     "n": 294,
+     "title_ar": "هَدْيُهُ فِي النَّوْمِ وَالْيَقَظَة",
+     "title_en": "His Guidance in Sleep and Waking",
+     "published": false
+    },
+    {
+     "n": 295,
+     "title_ar": "هَدْيُهُ فِي السَّفَر",
+     "title_en": "His Guidance in Travel",
+     "published": false
+    },
+    {
+     "n": 296,
+     "title_ar": "هَدْيُهُ فِي الذِّكْرِ وَالدُّعَاء",
+     "title_en": "His Guidance in Remembrance and Supplication",
+     "published": false
+    },
+    {
+     "n": 297,
+     "title_ar": "هَدْيُهُ فِي الِاسْتِغْفَارِ وَالتَّوْبَة",
+     "title_en": "His Guidance in Seeking Forgiveness and Repentance",
+     "published": false
+    },
+    {
+     "n": 298,
+     "title_ar": "هَدْيُهُ فِي الصَّدَقَةِ وَالْإِنْفَاق",
+     "title_en": "His Guidance in Charity and Spending",
+     "published": false
+    },
+    {
+     "n": 299,
+     "title_ar": "هَدْيُهُ فِي الْبُيُوعِ وَالْمُعَامَلَات",
+     "title_en": "His Guidance in Trade and Transactions",
+     "published": false
+    },
+    {
+     "n": 300,
+     "title_ar": "هَدْيُهُ فِي النِّكَاحِ وَالْمُعَاشَرَة",
+     "title_en": "His Guidance in Marriage and Companionship",
+     "published": false
+    },
+    {
+     "n": 301,
+     "title_ar": "هَدْيُهُ فِي الْقَضَاءِ وَالْخُصُومَات",
+     "title_en": "His Guidance in Judgement and Disputes",
+     "published": false
+    },
+    {
+     "n": 302,
+     "title_ar": "هَدْيُهُ فِي الطِّبِّ وَالْعِلَاج",
+     "title_en": "His Guidance in Medicine and Treatment",
+     "published": false
+    },
+    {
+     "n": 303,
+     "title_ar": "هَدْيُهُ فِي الْجِهَادِ وَالْحَرْب",
+     "title_en": "His Guidance in Jihad and War",
+     "published": false
+    },
+    {
+     "n": 304,
+     "title_ar": "هَدْيُهُ فِي الشُّورَى وَالْوِلَايَةِ وَالْبُعُوث",
+     "title_en": "His Guidance in Consultation, Leadership and Sending Missions",
+     "published": false
+    },
+    {
+     "n": 305,
+     "title_ar": "هَدْيُهُ فِي التَّعَامُلِ مَعَ أَهْلِ الْكِتَابِ وَالْمُشْرِكِين",
+     "title_en": "His Guidance in Dealing With the People of the Book and the Polytheists",
+     "published": false
+    },
+    {
+     "n": 337,
+     "title_ar": "هَدْيُهُ فِي الْخُطْبَةِ وَالْخِطَاب",
+     "title_en": "His Guidance in the Sermon and in Address",
+     "published": false
+    },
+    {
+     "n": 338,
+     "title_ar": "هَدْيُهُ فِي التَّعْلِيمِ وَتَرْبِيَةِ أَصْحَابِه",
+     "title_en": "His Guidance in Teaching and Raising His Companions",
+     "published": false
+    },
+    {
+     "n": 339,
+     "title_ar": "هَدْيُهُ فِي مُعَامَلَةِ الْخَدَمِ وَالضُّعَفَاء",
+     "title_en": "His Guidance in Dealing With Servants and the Weak",
+     "published": false
+    },
+    {
+     "n": 340,
+     "title_ar": "هَدْيُهُ فِي الْوَفَاءِ بِالْعَهْدِ وَالْأَمَانَة",
+     "title_en": "His Guidance in Keeping Covenants and Trusts",
+     "published": false
+    }
+   ]
+  }
+ ]
+}

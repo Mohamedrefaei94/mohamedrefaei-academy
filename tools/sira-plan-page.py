@@ -1,22 +1,12 @@
 #!/usr/bin/env python3
-"""Render the whole Seerah plan on the section page: every lesson, in order.
+"""Put the whole Seerah plan on the section page: every lesson, in order.
 
-Input: islamic/sira/plan.json
+Input: islamic/sira/plan.json  (12 units, 340 lessons, each with n, title_ar,
+title_en, published) and islamic/sira/number-map.json (old 85 -> new 340), so a
+published lesson that still lives at its old address is linked where it really is.
 
-  {
-    "units": [
-      { "unit": "Unit 1: Before Prophethood",
-        "lessons": [ {"n": 1, "ar": "…", "en": "…"}, … ] },
-      …
-    ]
-  }
-
-A lesson is:
-  published  when islamic/sira/lesson-<n>/index.html exists  -> card links to it
-  queued     when its zip is waiting in /workspace/staged/sira -> card says so
-  soon       otherwise                                       -> closed card, «قريبًا»
-
-Closed cards are not links and cannot be tapped.
+A lesson with published=true gets a link; every other lesson is a closed card that
+says «قريبًا» and cannot be tapped.
 
   python3 tools/sira-plan-page.py            # report only
   python3 tools/sira-plan-page.py --write    # rewrite the section page
@@ -32,93 +22,112 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SIRA = os.path.join(ROOT, "islamic", "sira")
 PAGE = os.path.join(SIRA, "index.html")
 PLAN = os.path.join(SIRA, "plan.json")
-STAGED = "/workspace/staged/sira"
+MAP = os.path.join(SIRA, "number-map.json")
+
+CSS = """<style id="sira-plan-css">
+.unit-head{font-size:23px;margin:34px 0 12px;color:#d6ad58;border-bottom:1px solid #e3ddcd;padding-bottom:6px}
+.unit-head small{display:block;font-size:17px;color:#4a5a54;font-family:"Scheherazade New",serif}
+.card-closed{background:#fbfaf6;border-style:dashed}
+.card-closed h3{color:#3c4a45}
+.line-ar{font-family:"Scheherazade New",serif;font-size:21px;line-height:1.85;margin:6px 0 10px;color:#2b3a35;direction:rtl;text-align:right}
+.badge-live,.badge-soon{display:inline-block;border-radius:999px;padding:3px 12px;font:700 13px/1.7 Arial,sans-serif}
+.badge-live{background:#092b24;color:#fff}
+.badge-soon{background:#eef3ee;color:#4a5a54;border:1px solid #d9e3da}
+</style>"""
 
 
 def published_new():
-    """Numbers really published under the new numbering (publish-lesson.py keeps this list)."""
     f = os.path.join(SIRA, "published.json")
     if not os.path.exists(f):
         return set()
     return set(json.load(io.open(f, encoding="utf-8")).get("new", []))
 
 
-PUBLISHED = set()
+def lesson_url(n, old_to_new, done_new):
+    """Where lesson n really is today.
+
+    A lesson republished under its new number lives at that number. Until then it
+    still sits at its old address, so the link goes there (that page forwards on its
+    own once the new one is published). A page that merely happens to carry the new
+    number is a different lesson and must never be used.
+    """
+    def there(k):
+        return os.path.exists(os.path.join(SIRA, "lesson-%02d" % k, "index.html"))
+
+    if n in done_new and there(n):
+        return "lesson-%02d/" % n
+    for old, new in old_to_new.items():
+        if new == n and there(old):
+            return "lesson-%02d/" % old
+    return None
 
 
-def published(n):
-    return n in PUBLISHED and os.path.exists(os.path.join(SIRA, "lesson-%02d" % n, "index.html"))
-
-
-def queued(n):
-    return os.path.isdir(os.path.join(STAGED, "lesson-%02d" % n))
-
-
-def card(item, unit_start):
-    n = int(item["n"])
-    ar = item.get("ar", "")
-    en = item.get("en", "")
-    head = ('<div class="chead"><span class="num">%d</span><h3>%s</h3></div>'
-            % (n, html.escape(en or "Lesson %d" % n)))
-    arline = '<p class="line-ar" lang="ar" dir="rtl">%s</p>' % html.escape(ar) if ar else ""
-    if published(n):
-        badge = '<span class="badge-live">Published</span>'
-        link = '<a class="more" href="lesson-%02d/">Full lesson →</a>' % n
-        return ('<article class="card" id="l%d">\n  <div class="cbody">\n    %s%s%s%s\n  </div>\n</article>'
-                % (n, head, arline, badge, link))
-    if queued(n):
-        badge = '<span class="badge-queued">In the queue · في الطابور</span>'
-    else:
-        badge = '<span class="badge-soon">قريبًا · Soon</span>'
-    return ('<article class="card card-closed" id="l%d">\n  <div class="cbody">\n    %s%s%s\n  </div>\n</article>'
-            % (n, head, arline, badge))
-
-
-CSS = """<style id="sira-plan-css">
-.card-closed{background:#fbfaf6}
-.card-closed h3{color:#4a5a54}
-.line-ar{font-family:"Scheherazade New",serif;font-size:21px;line-height:1.8;margin:6px 0 10px;color:#2b3a35}
-.badge-live,.badge-queued,.badge-soon{display:inline-block;border-radius:999px;padding:3px 11px;font:700 13px/1.6 Arial,sans-serif}
-.badge-live{background:#092b24;color:#fff}
-.badge-queued{background:#f4ecd8;color:#8a7b52}
-.badge-soon{background:#eef3ee;color:#4a5a54}
-</style>"""
+def card(it, old_to_new, done_new):
+    n = int(it["n"])
+    en = (it.get("title_en") or "").strip() or "Lesson %d" % n
+    ar = (it.get("title_ar") or "").strip()
+    head = '<div class="chead"><span class="num">%d</span><h3>%s</h3></div>' % (n, html.escape(en))
+    arline = '<p class="line-ar" lang="ar">%s</p>' % html.escape(ar) if ar else ""
+    if it.get("published"):
+        url = lesson_url(n, old_to_new, done_new)
+        if url:
+            return ('<article class="card" id="l%d">\n  <div class="cbody">\n    %s%s'
+                    '<span class="badge-live">Published</span>\n    '
+                    '<a class="more" href="%s">Full lesson →</a>\n  </div>\n</article>'
+                    % (n, head, arline, url))
+    return ('<article class="card card-closed" id="l%d">\n  <div class="cbody">\n    %s%s'
+            '<span class="badge-soon">قريبًا · Soon</span>\n  </div>\n</article>'
+            % (n, head, arline))
 
 
 def main(write):
-    if not os.path.exists(PLAN):
-        print("no plan yet: %s" % PLAN)
-        return 1
-    PUBLISHED.update(published_new())
     plan = json.load(io.open(PLAN, encoding="utf-8"))
-    units = plan.get("units") or []
-    total = sum(len(u.get("lessons") or []) for u in units)
-    body = []
-    pub = closed = 0
-    for u in units:
-        body.append('<section class="unit"><h2>%s</h2>' % html.escape(u.get("unit", "")))
-        for it in u.get("lessons") or []:
-            body.append(card(it, 0))
-            if published(int(it["n"])):
-                pub += 1
-            else:
-                closed += 1
-        body.append("</section>")
+    old_to_new = {int(k): int(v) for k, v in
+                  json.load(io.open(MAP, encoding="utf-8"))["old_to_new"].items()}
 
-    html_out = io.open(PAGE, encoding="utf-8").read()
-    html_out = re.sub(r'<style id="sira-plan-css">.*?</style>', '', html_out, flags=re.S)
-    html_out = html_out.replace("</head>", CSS + "</head>", 1)
-    start = html_out.find('<p class="sub">')
-    end = html_out.rfind("</body>")
-    sub = re.search(r'<p class="sub">.*?</p>', html_out, re.S).group(0)
-    head = html_out[:start]
-    tail = html_out[end:]
-    html_out = head + sub + "\n" + "\n".join(body) + "\n" + tail
+    done_new = published_new()
+    rows = []
+    for u in plan.get("units") or []:
+        for it in u.get("lessons") or []:
+            rows.append((int(it["n"]), u.get("unit"), u.get("title_ar") or "", it))
+    rows.sort(key=lambda r: r[0])
+
+    body, live, closed, unit_now = [], 0, 0, None
+    seen = set()
+    for n, unit, unit_ar, it in rows:
+        if unit != unit_now:
+            unit_now = unit
+            more = " (continued)" if unit in seen else ""
+            seen.add(unit)
+            body.append('<h2 class="unit-head" id="u%s%s">Unit %s%s%s</h2>'
+                        % (unit, "-" + str(n), unit, more,
+                           ("<small lang=\"ar\" dir=\"rtl\">%s</small>" % html.escape(unit_ar)) if unit_ar else ""))
+        c = card(it, old_to_new, done_new)
+        if 'badge-live' in c:
+            live += 1
+        else:
+            closed += 1
+        body.append(c)
+
+    total = len(rows)
+    sub = ('<p class="sub">%d lessons in %d units — %d published so far. Every lesson has a '
+           'picture, one sentence, and a verse or hadith with its reference.</p>'
+           % (total, len(plan.get("units") or []), live))
+    title = "The Prophet's Life for Children — %d lessons" % total
+
+    page = io.open(PAGE, encoding="utf-8").read()
+    page = re.sub(r"<title>.*?</title>", "<title>%s</title>" % title, page, count=1, flags=re.S)
+    page = re.sub(r'<style id="sira-plan-css">.*?</style>', '', page, flags=re.S)
+    page = page.replace("</head>", CSS + "</head>", 1)
+    start = page.find('<p class="sub">')
+    head_html = page[:start]
+    # keep the wrapper div closed and the menu script loaded
+    tail = ('\n</div>\n<script src="/assets/header-nav.js" defer></script>\n</body>\n</html>\n')
+    page = head_html + sub + "\n" + "\n".join(body) + "\n" + tail
 
     if write:
-        io.open(PAGE, "w", encoding="utf-8").write(html_out)
-    print("%s: %d lessons in %d units | published %d | closed %d"
-          % ("written" if write else "to write", total, len(units), pub, closed))
+        io.open(PAGE, "w", encoding="utf-8").write(page)
+    print("%s: %d cards | published %d | closed %d" % ("written" if write else "to write", total, live, closed))
     return 0
 
 
