@@ -221,8 +221,11 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 </style>
 <link rel="canonical" href="https://mohamedrefaei.com/islamic/sira/lesson-77/">
 <script id="sira-forward">(function(){
-  var t="/islamic/sira/lesson-77/";
-  fetch(t,{method:"HEAD"}).then(function(r){if(r.ok)location.replace(t);}).catch(function(){});
+  /* forward only when the new page is really there: it carries this marker */
+  var t="/islamic/sira/lesson-77/", tag='name="sira-lesson" content="77"';
+  fetch(t).then(function(r){return r.ok?r.text():"";}).then(function(h){
+    if(h&&h.indexOf(tag)>-1)location.replace(t);
+  }).catch(function(){});
 })();</script>
 </head><body>
 <header class="site">

@@ -26,8 +26,11 @@ MARK = "sira-forward"
 
 SNIPPET = """<link rel="canonical" href="https://mohamedrefaei.com/islamic/sira/lesson-{new:02d}/">
 <script id="{mark}">(function(){{
-  var t="/islamic/sira/lesson-{new:02d}/";
-  fetch(t,{{method:"HEAD"}}).then(function(r){{if(r.ok)location.replace(t);}}).catch(function(){{}});
+  /* forward only when the new page is really there: it carries this marker */
+  var t="/islamic/sira/lesson-{new:02d}/", tag='name="sira-lesson" content="{new}"';
+  fetch(t).then(function(r){{return r.ok?r.text():"";}}).then(function(h){{
+    if(h&&h.indexOf(tag)>-1)location.replace(t);
+  }}).catch(function(){{}});
 }})();</script>
 """
 

@@ -8,7 +8,7 @@ images into the section's shared folders, opens source links in a new tab, adds 
 site header, the SEO block, the card-image share attribute, then commits and pushes.
 After the deploy lands, run tools/make-card-png.py to refresh card.png.
 """
-import io, os, re, shutil, subprocess, sys, tempfile, zipfile
+import json, io, os, re, shutil, subprocess, sys, tempfile, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SIRA = os.path.join(ROOT, "islamic", "sira")
@@ -71,6 +71,8 @@ def publish(zip_path, n):
                lambda m: m.group(0) if 'target=' in m.group(0) else m.group(0)[:-1] + ' target="_blank" rel="noopener">', s)
     s = s.replace('<button class="pcshare" type="button" data-share>',
                   '<button class="pcshare" type="button" data-share data-share-card="card.png">', 1)
+    if '<meta name="sira-lesson"' not in s:
+        s = s.replace("</head>", '<meta name="sira-lesson" content="%d">\n</head>' % n, 1)
     if "src-link-color" not in s and "</head>" in s:
         s = s.replace("</head>", LINK_CSS + "</head>", 1)
     io.open(os.path.join(dest, "index.html"), "w", encoding="utf-8").write(s)
@@ -79,6 +81,16 @@ def publish(zip_path, n):
     run([sys.executable, "tools/add-site-header.py", os.path.join(dest, "index.html")])
     if n <= 3:
         run([sys.executable, "tools/seo-lessons.py"])
+    # the section page and the old-link forwards read this list
+    pub = os.path.join(SIRA, "published.json")
+    try:
+        d = json.load(io.open(pub, encoding="utf-8")) if os.path.exists(pub) else {"new": []}
+    except Exception:
+        d = {"new": []}
+    if n not in d.get("new", []):
+        d.setdefault("new", []).append(n)
+        d["new"] = sorted(set(d["new"]))
+        io.open(pub, "w", encoding="utf-8").write(json.dumps(d, indent=0))
     print("published lesson", n, "from", os.path.basename(zip_path))
 
 if __name__ == "__main__":
