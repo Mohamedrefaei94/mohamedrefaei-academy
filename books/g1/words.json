@@ -6,8 +6,7 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "تُفَّاح",
@@ -39,8 +38,7 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "بَيْت",
@@ -58,8 +56,7 @@
     "w": "وَرْدَة",
     "tr": "warda",
     "en": "a rose",
-    "key": "g1-w14",
-    "status": "pending-record"
+    "key": "g1-w14"
    },
    {
     "w": "شَجَرَة",
@@ -73,8 +70,7 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "كِتَاب",
@@ -86,15 +82,13 @@
     "w": "نَحْلَة",
     "tr": "naḥla",
     "en": "a bee",
-    "key": "g1-w13",
-    "status": "pending-record"
+    "key": "g1-w13"
    },
    {
     "w": "وَرْدَة",
     "tr": "warda",
     "en": "a rose",
-    "key": "g1-w14",
-    "status": "pending-record"
+    "key": "g1-w14"
    },
    {
     "w": "بَاب",
@@ -108,22 +102,19 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "زَرَافَة",
     "tr": "zarāfa",
     "en": "a giraffe",
-    "key": "g1-w05",
-    "status": "pending-record"
+    "key": "g1-w05"
    },
    {
     "w": "سَمَكَة",
     "tr": "samaka",
     "en": "a fish",
-    "key": "g1-w06",
-    "status": "pending-record"
+    "key": "g1-w06"
    },
    {
     "w": "قَمَر",
@@ -143,15 +134,13 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "زَرَافَة",
     "tr": "zarāfa",
     "en": "a giraffe",
-    "key": "g1-w05",
-    "status": "pending-record"
+    "key": "g1-w05"
    }
   ],
   "26": [
@@ -159,8 +148,7 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "جَمَل",
@@ -178,8 +166,7 @@
     "w": "دِيك",
     "tr": "dīk",
     "en": "a rooster",
-    "key": "g1-w02",
-    "status": "pending-record"
+    "key": "g1-w02"
    }
   ],
   "29": [
@@ -187,8 +174,7 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "جَمَل",
@@ -202,8 +188,7 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "جَمَل",
@@ -221,22 +206,19 @@
     "w": "زَرَافَة",
     "tr": "zarāfa",
     "en": "a giraffe",
-    "key": "g1-w05",
-    "status": "pending-record"
+    "key": "g1-w05"
    },
    {
     "w": "فِيل",
     "tr": "fīl",
     "en": "an elephant",
-    "key": "g1-w11",
-    "status": "pending-record"
+    "key": "g1-w11"
    },
    {
     "w": "نَحْلَة",
     "tr": "naḥla",
     "en": "a bee",
-    "key": "g1-w13",
-    "status": "pending-record"
+    "key": "g1-w13"
    }
   ],
   "33": [
@@ -244,8 +226,7 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "جَمَل",
@@ -257,43 +238,37 @@
     "w": "ذِئْب",
     "tr": "dhiʾb",
     "en": "a wolf",
-    "key": "g1-w03",
-    "status": "pending-record"
+    "key": "g1-w03"
    },
    {
     "w": "زَرَافَة",
     "tr": "zarāfa",
     "en": "a giraffe",
-    "key": "g1-w05",
-    "status": "pending-record"
+    "key": "g1-w05"
    },
    {
     "w": "سَمَكَة",
     "tr": "samaka",
     "en": "a fish",
-    "key": "g1-w06",
-    "status": "pending-record"
+    "key": "g1-w06"
    },
    {
     "w": "صَقْر",
     "tr": "ṣaqr",
     "en": "a falcon",
-    "key": "g1-w07",
-    "status": "pending-record"
+    "key": "g1-w07"
    },
    {
     "w": "فِيل",
     "tr": "fīl",
     "en": "an elephant",
-    "key": "g1-w11",
-    "status": "pending-record"
+    "key": "g1-w11"
    },
    {
     "w": "نَحْلَة",
     "tr": "naḥla",
     "en": "a bee",
-    "key": "g1-w13",
-    "status": "pending-record"
+    "key": "g1-w13"
    },
    {
     "w": "سَمَك",
@@ -307,8 +282,7 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "حِصَان",
@@ -322,8 +296,7 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "بَيْت",
@@ -335,8 +308,7 @@
     "w": "زَرَافَة",
     "tr": "zarāfa",
     "en": "a giraffe",
-    "key": "g1-w05",
-    "status": "pending-record"
+    "key": "g1-w05"
    },
    {
     "w": "كِتَاب",
@@ -348,8 +320,7 @@
     "w": "وَرْدَة",
     "tr": "warda",
     "en": "a rose",
-    "key": "g1-w14",
-    "status": "pending-record"
+    "key": "g1-w14"
    },
    {
     "w": "بَاب",
@@ -369,15 +340,13 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "زَرَافَة",
     "tr": "zarāfa",
     "en": "a giraffe",
-    "key": "g1-w05",
-    "status": "pending-record"
+    "key": "g1-w05"
    }
   ],
   "96": [
@@ -385,8 +354,7 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "بَيْت",
@@ -439,14 +407,14 @@
    {
     "w": "حَلِيب",
     "tr": "ḥalīb",
-    "en": "",
+    "en": "milk",
     "key": "a2-16-w19"
    },
    {
     "w": "دَفْتَر",
     "tr": "daftar",
     "en": "a notebook",
-    "key": ""
+    "key": "a2-18-m10"
    },
    {
     "w": "حَقِيبَة",
@@ -460,8 +428,7 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "بَيْت",
@@ -473,8 +440,7 @@
     "w": "زَرَافَة",
     "tr": "zarāfa",
     "en": "a giraffe",
-    "key": "g1-w05",
-    "status": "pending-record"
+    "key": "g1-w05"
    },
    {
     "w": "قَمَر",
@@ -485,7 +451,7 @@
    {
     "w": "حَلِيب",
     "tr": "ḥalīb",
-    "en": "",
+    "en": "milk",
     "key": "a2-16-w19"
    }
   ],
@@ -494,8 +460,7 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "بَيْت",
@@ -521,8 +486,7 @@
     "w": "أَسَد",
     "tr": "asad",
     "en": "a lion",
-    "key": "g1-w01",
-    "status": "pending-record"
+    "key": "g1-w01"
    },
    {
     "w": "بَيْت",
@@ -552,7 +516,7 @@
     "w": "دَفْتَر",
     "tr": "daftar",
     "en": "a notebook",
-    "key": ""
+    "key": "a2-18-m10"
    }
   ],
   "2": [
@@ -836,8 +800,7 @@
     "w": "وَرْدَة",
     "tr": "warda",
     "en": "a rose",
-    "key": "g1-w14",
-    "status": "pending-record"
+    "key": "g1-w14"
    },
    {
     "w": "شَجَرَة",
@@ -849,7 +812,7 @@
     "w": "دَفْتَر",
     "tr": "daftar",
     "en": "a notebook",
-    "key": ""
+    "key": "a2-18-m10"
    }
   ],
   "36": [
@@ -869,15 +832,13 @@
     "w": "عِنَب",
     "tr": "ʿinab",
     "en": "grapes",
-    "key": "g1-w09",
-    "status": "pending-record"
+    "key": "g1-w09"
    },
    {
     "w": "لَيْمُون",
     "tr": "laymūn",
     "en": "a lemon",
-    "key": "g1-w12",
-    "status": "pending-record"
+    "key": "g1-w12"
    }
   ],
   "41": [
@@ -891,13 +852,12 @@
     "w": "رُمَّان",
     "tr": "rummān",
     "en": "a pomegranate",
-    "key": "g1-w04",
-    "status": "pending-record"
+    "key": "g1-w04"
    },
    {
     "w": "حَلِيب",
     "tr": "ḥalīb",
-    "en": "",
+    "en": "milk",
     "key": "a2-16-w19"
    },
    {
@@ -924,22 +884,19 @@
     "w": "رُمَّان",
     "tr": "rummān",
     "en": "a pomegranate",
-    "key": "g1-w04",
-    "status": "pending-record"
+    "key": "g1-w04"
    },
    {
     "w": "عِنَب",
     "tr": "ʿinab",
     "en": "grapes",
-    "key": "g1-w09",
-    "status": "pending-record"
+    "key": "g1-w09"
    },
    {
     "w": "لَيْمُون",
     "tr": "laymūn",
     "en": "a lemon",
-    "key": "g1-w12",
-    "status": "pending-record"
+    "key": "g1-w12"
    },
    {
     "w": "مَوْز",
@@ -951,13 +908,12 @@
     "w": "بُرْتُقَال",
     "tr": "burtuqāl",
     "en": "an orange",
-    "key": "g1-w16",
-    "status": "pending-record"
+    "key": "g1-w16"
    },
    {
     "w": "حَلِيب",
     "tr": "ḥalīb",
-    "en": "",
+    "en": "milk",
     "key": "a2-16-w19"
    }
   ],
@@ -972,13 +928,12 @@
     "w": "وَرْدَة",
     "tr": "warda",
     "en": "a rose",
-    "key": "g1-w14",
-    "status": "pending-record"
+    "key": "g1-w14"
    },
    {
     "w": "حَلِيب",
     "tr": "ḥalīb",
-    "en": "",
+    "en": "milk",
     "key": "a2-16-w19"
    },
    {
@@ -1011,8 +966,7 @@
     "w": "دِيك",
     "tr": "dīk",
     "en": "a rooster",
-    "key": "g1-w02",
-    "status": "pending-record"
+    "key": "g1-w02"
    },
    {
     "w": "يَد",
@@ -1050,8 +1004,7 @@
     "w": "وَرْدَة",
     "tr": "warda",
     "en": "a rose",
-    "key": "g1-w14",
-    "status": "pending-record"
+    "key": "g1-w14"
    },
    {
     "w": "بَاب",
@@ -1091,13 +1044,12 @@
     "w": "عِنَب",
     "tr": "ʿinab",
     "en": "grapes",
-    "key": "g1-w09",
-    "status": "pending-record"
+    "key": "g1-w09"
    },
    {
     "w": "حَلِيب",
     "tr": "ḥalīb",
-    "en": "",
+    "en": "milk",
     "key": "a2-16-w19"
    },
    {
@@ -1118,13 +1070,12 @@
     "w": "عِنَب",
     "tr": "ʿinab",
     "en": "grapes",
-    "key": "g1-w09",
-    "status": "pending-record"
+    "key": "g1-w09"
    },
    {
     "w": "حَلِيب",
     "tr": "ḥalīb",
-    "en": "",
+    "en": "milk",
     "key": "a2-16-w19"
    },
    {
@@ -1139,22 +1090,19 @@
     "w": "ذِئْب",
     "tr": "dhiʾb",
     "en": "a wolf",
-    "key": "g1-w03",
-    "status": "pending-record"
+    "key": "g1-w03"
    },
    {
     "w": "رُمَّان",
     "tr": "rummān",
     "en": "a pomegranate",
-    "key": "g1-w04",
-    "status": "pending-record"
+    "key": "g1-w04"
    },
    {
     "w": "زَرَافَة",
     "tr": "zarāfa",
     "en": "a giraffe",
-    "key": "g1-w05",
-    "status": "pending-record"
+    "key": "g1-w05"
    },
    {
     "w": "يَد",
@@ -1174,29 +1122,25 @@
     "w": "ذِئْب",
     "tr": "dhiʾb",
     "en": "a wolf",
-    "key": "g1-w03",
-    "status": "pending-record"
+    "key": "g1-w03"
    },
    {
     "w": "زَرَافَة",
     "tr": "zarāfa",
     "en": "a giraffe",
-    "key": "g1-w05",
-    "status": "pending-record"
+    "key": "g1-w05"
    },
    {
     "w": "سَمَكَة",
     "tr": "samaka",
     "en": "a fish",
-    "key": "g1-w06",
-    "status": "pending-record"
+    "key": "g1-w06"
    },
    {
     "w": "ضِفْدَع",
     "tr": "ḍifdaʿ",
     "en": "a frog",
-    "key": "g1-w08",
-    "status": "pending-record"
+    "key": "g1-w08"
    },
    {
     "w": "سَمَك",
@@ -1210,29 +1154,25 @@
     "w": "ذِئْب",
     "tr": "dhiʾb",
     "en": "a wolf",
-    "key": "g1-w03",
-    "status": "pending-record"
+    "key": "g1-w03"
    },
    {
     "w": "غَزَال",
     "tr": "ghazāl",
     "en": "a gazelle",
-    "key": "g1-w10",
-    "status": "pending-record"
+    "key": "g1-w10"
    },
    {
     "w": "فِيل",
     "tr": "fīl",
     "en": "an elephant",
-    "key": "g1-w11",
-    "status": "pending-record"
+    "key": "g1-w11"
    },
    {
     "w": "نَحْلَة",
     "tr": "naḥla",
     "en": "a bee",
-    "key": "g1-w13",
-    "status": "pending-record"
+    "key": "g1-w13"
    }
   ],
   "37": [
@@ -1240,8 +1180,7 @@
     "w": "رُمَّان",
     "tr": "rummān",
     "en": "a pomegranate",
-    "key": "g1-w04",
-    "status": "pending-record"
+    "key": "g1-w04"
    },
    {
     "w": "مَوْز",
@@ -1253,13 +1192,12 @@
     "w": "بُرْتُقَال",
     "tr": "burtuqāl",
     "en": "an orange",
-    "key": "g1-w16",
-    "status": "pending-record"
+    "key": "g1-w16"
    },
    {
     "w": "حَلِيب",
     "tr": "ḥalīb",
-    "en": "",
+    "en": "milk",
     "key": "a2-16-w19"
    }
   ],
@@ -1268,15 +1206,13 @@
     "w": "زَرَافَة",
     "tr": "zarāfa",
     "en": "a giraffe",
-    "key": "g1-w05",
-    "status": "pending-record"
+    "key": "g1-w05"
    },
    {
     "w": "سَمَكَة",
     "tr": "samaka",
     "en": "a fish",
-    "key": "g1-w06",
-    "status": "pending-record"
+    "key": "g1-w06"
    },
    {
     "w": "سَمَك",
@@ -1296,15 +1232,13 @@
     "w": "صَقْر",
     "tr": "ṣaqr",
     "en": "a falcon",
-    "key": "g1-w07",
-    "status": "pending-record"
+    "key": "g1-w07"
    },
    {
     "w": "ضِفْدَع",
     "tr": "ḍifdaʿ",
     "en": "a frog",
-    "key": "g1-w08",
-    "status": "pending-record"
+    "key": "g1-w08"
    },
    {
     "w": "طَاوِلَة",
@@ -1336,15 +1270,13 @@
     "w": "هِلَال",
     "tr": "hilāl",
     "en": "a crescent",
-    "key": "g1-w22",
-    "status": "pending-record"
+    "key": "g1-w22"
    },
    {
     "w": "وَرْدَة",
     "tr": "warda",
     "en": "a rose",
-    "key": "g1-w14",
-    "status": "pending-record"
+    "key": "g1-w14"
    }
   ],
   "50": [
@@ -1370,8 +1302,7 @@
     "w": "جَبَل",
     "tr": "jabal",
     "en": "a mountain",
-    "key": "g1-w17",
-    "status": "pending-record"
+    "key": "g1-w17"
    }
   ],
   "28": [
@@ -1379,29 +1310,25 @@
     "w": "صَقْر",
     "tr": "ṣaqr",
     "en": "a falcon",
-    "key": "g1-w07",
-    "status": "pending-record"
+    "key": "g1-w07"
    },
    {
     "w": "غَزَال",
     "tr": "ghazāl",
     "en": "a gazelle",
-    "key": "g1-w10",
-    "status": "pending-record"
+    "key": "g1-w10"
    },
    {
     "w": "فِيل",
     "tr": "fīl",
     "en": "an elephant",
-    "key": "g1-w11",
-    "status": "pending-record"
+    "key": "g1-w11"
    },
    {
     "w": "نَحْلَة",
     "tr": "naḥla",
     "en": "a bee",
-    "key": "g1-w13",
-    "status": "pending-record"
+    "key": "g1-w13"
    }
   ],
   "11": [
@@ -1415,22 +1342,19 @@
     "w": "عِنَب",
     "tr": "ʿinab",
     "en": "grapes",
-    "key": "g1-w09",
-    "status": "pending-record"
+    "key": "g1-w09"
    },
    {
     "w": "غَزَال",
     "tr": "ghazāl",
     "en": "a gazelle",
-    "key": "g1-w10",
-    "status": "pending-record"
+    "key": "g1-w10"
    },
    {
     "w": "فِيل",
     "tr": "fīl",
     "en": "an elephant",
-    "key": "g1-w11",
-    "status": "pending-record"
+    "key": "g1-w11"
    },
    {
     "w": "يَد",
@@ -1444,8 +1368,7 @@
     "w": "فِيل",
     "tr": "fīl",
     "en": "an elephant",
-    "key": "g1-w11",
-    "status": "pending-record"
+    "key": "g1-w11"
    },
    {
     "w": "قَمَر",
@@ -1483,8 +1406,7 @@
     "w": "لَيْمُون",
     "tr": "laymūn",
     "en": "a lemon",
-    "key": "g1-w12",
-    "status": "pending-record"
+    "key": "g1-w12"
    },
    {
     "w": "مِفْتَاح",
@@ -1518,8 +1440,7 @@
     "w": "وَرْدَة",
     "tr": "warda",
     "en": "a rose",
-    "key": "g1-w14",
-    "status": "pending-record"
+    "key": "g1-w14"
    },
    {
     "w": "مَطَر",
@@ -1531,8 +1452,7 @@
     "w": "جَبَل",
     "tr": "jabal",
     "en": "a mountain",
-    "key": "g1-w17",
-    "status": "pending-record"
+    "key": "g1-w17"
    }
   ],
   "64": [
@@ -1546,7 +1466,7 @@
     "w": "دَفْتَر",
     "tr": "daftar",
     "en": "a notebook",
-    "key": ""
+    "key": "a2-18-m10"
    },
    {
     "w": "حَقِيبَة",
@@ -1566,7 +1486,7 @@
     "w": "دَفْتَر",
     "tr": "daftar",
     "en": "a notebook",
-    "key": ""
+    "key": "a2-18-m10"
    },
    {
     "w": "حَقِيبَة",
@@ -1660,22 +1580,19 @@
     "w": "نَحْلَة",
     "tr": "naḥla",
     "en": "a bee",
-    "key": "g1-w13",
-    "status": "pending-record"
+    "key": "g1-w13"
    },
    {
     "w": "هِلَال",
     "tr": "hilāl",
     "en": "a crescent",
-    "key": "g1-w22",
-    "status": "pending-record"
+    "key": "g1-w22"
    },
    {
     "w": "وَرْدَة",
     "tr": "warda",
     "en": "a rose",
-    "key": "g1-w14",
-    "status": "pending-record"
+    "key": "g1-w14"
    },
    {
     "w": "يَد",
@@ -1689,8 +1606,7 @@
     "w": "وَرْدَة",
     "tr": "warda",
     "en": "a rose",
-    "key": "g1-w14",
-    "status": "pending-record"
+    "key": "g1-w14"
    },
    {
     "w": "مَوْز",
@@ -1701,7 +1617,7 @@
    {
     "w": "حَلِيب",
     "tr": "ḥalīb",
-    "en": "",
+    "en": "milk",
     "key": "a2-16-w19"
    },
    {
@@ -1746,8 +1662,7 @@
     "w": "جَبَل",
     "tr": "jabal",
     "en": "a mountain",
-    "key": "g1-w17",
-    "status": "pending-record"
+    "key": "g1-w17"
    }
   ],
   "69": [
@@ -1760,7 +1675,7 @@
    {
     "w": "حَلِيب",
     "tr": "ḥalīb",
-    "en": "",
+    "en": "milk",
     "key": "a2-16-w19"
    },
    {
@@ -1792,7 +1707,7 @@
    {
     "w": "حَلِيب",
     "tr": "ḥalīb",
-    "en": "",
+    "en": "milk",
     "key": "a2-16-w19"
    }
   ],
@@ -1800,7 +1715,7 @@
    {
     "w": "حَلِيب",
     "tr": "ḥalīb",
-    "en": "",
+    "en": "milk",
     "key": "a2-16-w19"
    },
    {
@@ -1821,8 +1736,7 @@
     "w": "جَبَل",
     "tr": "jabal",
     "en": "a mountain",
-    "key": "g1-w17",
-    "status": "pending-record"
+    "key": "g1-w17"
    }
   ],
   "5": [
@@ -1830,7 +1744,7 @@
     "w": "دَفْتَر",
     "tr": "daftar",
     "en": "a notebook",
-    "key": ""
+    "key": "a2-18-m10"
    },
    {
     "w": "ثَمَانِيَةٌ",
@@ -1844,7 +1758,7 @@
     "w": "دَفْتَر",
     "tr": "daftar",
     "en": "a notebook",
-    "key": ""
+    "key": "a2-18-m10"
    },
    {
     "w": "حَقِيبَة",
@@ -1856,15 +1770,13 @@
     "w": "مِقَصّ",
     "tr": "miqaṣṣ",
     "en": "scissors",
-    "key": "g1-w18",
-    "status": "pending-record"
+    "key": "g1-w18"
    },
    {
     "w": "قَلَم رَصَاص",
     "tr": "qalam raṣāṣ",
     "en": "a pencil",
-    "key": "b1-10-w23",
-    "status": "pending-record"
+    "key": ""
    }
   ],
   "62": [
@@ -1872,7 +1784,7 @@
     "w": "دَفْتَر",
     "tr": "daftar",
     "en": "a notebook",
-    "key": ""
+    "key": "a2-18-m10"
    },
    {
     "w": "حَقِيبَة",
@@ -1886,7 +1798,7 @@
     "w": "دَفْتَر",
     "tr": "daftar",
     "en": "a notebook",
-    "key": ""
+    "key": "a2-18-m10"
    },
    {
     "w": "حَقِيبَة",
@@ -1898,15 +1810,13 @@
     "w": "مِقَصّ",
     "tr": "miqaṣṣ",
     "en": "scissors",
-    "key": "g1-w18",
-    "status": "pending-record"
+    "key": "g1-w18"
    },
    {
     "w": "قَلَم رَصَاص",
     "tr": "qalam raṣāṣ",
     "en": "a pencil",
-    "key": "b1-10-w23",
-    "status": "pending-record"
+    "key": ""
    }
   ],
   "93": [
@@ -2106,8 +2016,7 @@
     "w": "مَا اسْمُكَ",
     "tr": "mā ismuka",
     "en": "what is your name?",
-    "key": "g1-w21",
-    "status": "pending-record"
+    "key": "g1-w21"
    },
    {
     "w": "مَعَ السَّلَامَةِ",
@@ -2139,8 +2048,7 @@
     "w": "مَا اسْمُكَ",
     "tr": "mā ismuka",
     "en": "what is your name?",
-    "key": "g1-w21",
-    "status": "pending-record"
+    "key": "g1-w21"
    },
    {
     "w": "مَعَ السَّلَامَةِ",
@@ -2178,8 +2086,7 @@
     "w": "مَا اسْمُكَ",
     "tr": "mā ismuka",
     "en": "what is your name?",
-    "key": "g1-w21",
-    "status": "pending-record"
+    "key": "g1-w21"
    }
   ],
   "1": [
