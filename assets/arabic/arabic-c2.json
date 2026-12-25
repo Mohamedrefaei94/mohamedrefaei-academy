@@ -1554,7 +1554,11 @@
        "en": "We criticise with knowledge and fairness, and accept criticism openly."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 26,
@@ -3115,7 +3119,11 @@
        "en": "We add nothing, omit nothing, and do not put our opinion in the report."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 26,
@@ -4684,7 +4692,11 @@
        "en": "We seek the precision of the word and follow the best of what we hear."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 26,
@@ -6252,7 +6264,11 @@
        "en": "We guard the place of the word and its preposition, for the meaning follows the place."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 26,
@@ -7848,7 +7864,11 @@
        "en": "We restrict a judgement to what the evidence shows, and emphasise where needed."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 24,
@@ -9537,7 +9557,11 @@
        "en": "We are brief when brevity suffices, and expand when the occasion calls."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 24,
@@ -11238,7 +11262,11 @@
        "en": "We know the kind of speech before answering, for the answer is according to the question."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 24,
@@ -12923,7 +12951,11 @@
        "en": "We read the line with its metre and rhyme, take its wisdom and leave its idle talk."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 24,
@@ -14614,7 +14646,11 @@
        "en": "After acting on it."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 24,
@@ -16294,7 +16330,11 @@
        "en": "One idea in one paragraph, guarding time, and humility."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 24,
@@ -17987,7 +18027,11 @@
        "en": "From movement and voice, and it is part of good speech."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 24,
@@ -19685,7 +19729,11 @@
        "en": "One thesis, evidence, fairness, and a conclusion."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 25,
@@ -20899,7 +20947,11 @@
        "en": "We parse after understanding, and the Arabic tongue is a service to the Book of Allah."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 24,
@@ -21089,8 +21141,8 @@
        "en": "The teacher asked him: what is the meaning of the sentence? He did not answer."
       },
       {
-       "ar": "فَقَالَ: اِفْهَمِ المَعْنَى أَوَّلًا، ثُمَّ اسْأَلْ عَنِ الإِعْرَابِ.",
-       "en": "He said: understand the meaning first, then ask about the parsing."
+       "ar": "فَقَالَ المُعَلِّمُ: اِفْهَمِ المَعْنَى أَوَّلًا، ثُمَّ اسْأَلْ عَنِ الإِعْرَابِ.",
+       "en": "The teacher said: understand the meaning first, then ask about the parsing."
       },
       {
        "ar": "فَفَهِمَ الرَّجُلُ، ثُمَّ أَعْرَبَ فَأَصَابَ.",
@@ -22304,7 +22356,11 @@
        "en": "By repetition, writing, studying with others and action."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 24,
@@ -23693,7 +23749,11 @@
        "en": "Slow reading, an answer to the measure of the question, time for checking, mastery without cheating."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 24,
