@@ -24,6 +24,14 @@ PAGE = os.path.join(SIRA, "index.html")
 PLAN = os.path.join(SIRA, "plan.json")
 MAP = os.path.join(SIRA, "number-map.json")
 
+AR2LAT = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
+
+
+def latin(t):
+    """Every number on the site is a Latin number, even inside an Arabic title."""
+    return (t or "").translate(AR2LAT)
+
+
 CSS = """<style id="sira-plan-css">
 .unit-head{font-size:23px;margin:34px 0 12px;color:#d6ad58;border-bottom:1px solid #e3ddcd;padding-bottom:6px}
 .unit-head small{display:block;font-size:17px;color:#4a5a54;font-family:"Scheherazade New",serif}
@@ -93,8 +101,8 @@ def image_for(n, published, old_to_new, done_new):
 
 def card(it, old_to_new, done_new):
     n = int(it["n"])
-    en = (it.get("title_en") or "").strip() or "Lesson %d" % n
-    ar = (it.get("title_ar") or "").strip()
+    en = latin((it.get("title_en") or "").strip()) or "Lesson %d" % n
+    ar = latin((it.get("title_ar") or "").strip())
     head = '<div class="chead"><span class="num">%d</span><h3>%s</h3></div>' % (n, html.escape(en))
     arline = '<p class="line-ar" lang="ar" dir="rtl">%s</p>' % html.escape(ar) if ar else ""
     img = '<img src="%s" alt="" loading="lazy">' % image_for(n, bool(it.get("published")), old_to_new, done_new)
