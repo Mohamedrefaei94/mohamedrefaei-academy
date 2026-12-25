@@ -572,16 +572,20 @@ window.addEventListener("load",function(){
 #expLayer.on{display:block}
 #expCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
 #expLayer.pass #expCanvas{pointer-events:none;touch-action:auto;cursor:default}
-#expBar{position:fixed;inset-inline:0;bottom:0;z-index:9600;display:flex;gap:4px;align-items:center;padding:8px 6px calc(8px + env(safe-area-inset-bottom));background:rgba(9,43,36,.95);backdrop-filter:blur(4px)}
+#expBar{position:fixed;inset-inline:0;bottom:0;z-index:9600;display:flex;gap:3px;align-items:center;justify-content:center;padding:6px 4px calc(6px + env(safe-area-inset-bottom));background:rgba(9,43,36,.95);backdrop-filter:blur(4px)}
+#expRow2,#expRow3{position:fixed;inset-inline:0;z-index:9600;display:none;gap:4px;align-items:center;justify-content:center;padding:6px 4px;background:rgba(9,43,36,.97)}
+#expRow2.on,#expRow3.on{display:flex}
+#expRow2{bottom:62px}
+#expRow3{bottom:62px}
 #expScroll{display:flex;gap:4px;align-items:center;flex:1 1 auto;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 #expScroll::-webkit-scrollbar{display:none}
 #expEnds{display:flex;gap:4px;align-items:center;flex:0 0 auto}
 #expBar::-webkit-scrollbar{display:none}
 #expBar.hide{display:none}
-#expBar button{flex:0 0 auto;min-width:44px;min-height:44px;border:0;border-radius:12px;background:rgba(255,255,255,.10);color:#faf8f1;font:600 13px Arial,sans-serif;padding:0 8px;cursor:pointer;touch-action:manipulation;display:inline-flex;align-items:center;justify-content:center}
-#expBar button.on{background:#d6ad58;color:#092b24}
-#expBar button svg{width:22px;height:22px;display:block}
-#expBar [data-pen]{min-width:40px;padding:0 4px}
+#expBar button,#expRow2 button,#expRow3 button{flex:0 0 auto;min-width:40px;min-height:44px;border:0;border-radius:12px;background:rgba(255,255,255,.10);color:#faf8f1;font:600 13px Arial,sans-serif;padding:0 8px;cursor:pointer;touch-action:manipulation;display:inline-flex;align-items:center;justify-content:center}
+#expBar button.on,#expRow2 button.on,#expRow3 button.on{background:#d6ad58;color:#092b24}
+#expBar button svg,#expRow2 button svg,#expRow3 button svg{width:22px;height:22px;display:block}
+#expRow2 [data-pen]{min-width:44px;padding:0 4px}
 #expBar .sep{flex:0 0 auto;width:1px;height:28px;background:rgba(250,248,241,.22)}
 </style>
 <button id="expFab" type="button" aria-label="Explain" title="شرح">
@@ -589,6 +593,8 @@ window.addEventListener("load",function(){
 </button>
 <div id="expLayer" aria-hidden="true">
   <canvas id="expCanvas"></canvas>
+  <div id="expRow2"></div>
+  <div id="expRow3"></div>
   <div id="expBar"></div>
   <input id="expImg" type="file" accept="image/*" style="display:none">
 </div>
@@ -601,6 +607,8 @@ window.addEventListener("load",function(){
       layer=document.getElementById("expLayer"),
       canvas=document.getElementById("expCanvas"),
       bar=document.getElementById("expBar"),
+      row2=document.getElementById("expRow2"),
+      row3=document.getElementById("expRow3"),
       fileIn=document.getElementById("expImg");
   if(!fab||!layer||!canvas||!bar) return;
   var ctx=canvas.getContext("2d"), dpr=Math.max(1,window.devicePixelRatio||1);
@@ -632,28 +640,29 @@ window.addEventListener("load",function(){
     return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l4.6 8.2H7.4L12 2.5z" fill="'+c+'"/><path d="M7.4 10.7h9.2l-1 6.2H8.4l-1-6.2z" fill="#faf8f1" stroke="'+c+'" stroke-width="1.2"/><path d="M9.6 16.9h4.8l-1 3.1h-2.8l-1-3.1z" fill="'+c+'"/></svg>';
   }
   function build(){
-    var ends='<button type="button" data-act="undo" title="Undo">'+svg(ICON.undo)+'</button>';
-    ends+='<button type="button" data-act="redo" title="Redo">'+svg(ICON.redo)+'</button>';
-    ends+='<button type="button" data-act="close" title="Done">'+svg(ICON.close)+'</button>';
-    var mid="";
+    var h='<button type="button" data-act="undo" title="Undo">'+svg(ICON.undo)+'</button>';
+    h+='<button type="button" data-act="redo" title="Redo">'+svg(ICON.redo)+'</button>';
+    h+='<button type="button" data-act="colors" class="on" title="Pens">'+penIcon(color)+'</button>';
+    h+='<button type="button" data-tool="hl" title="Highlighter">'+svg(ICON.hl)+'</button>';
+    h+='<button type="button" data-tool="arrow" title="Arrow">'+svg(ICON.arrow)+'</button>';
+    h+='<button type="button" data-tool="eraser" title="Eraser">'+svg(ICON.eraser)+'</button>';
+    h+='<button type="button" data-act="clear" title="Clear all">'+svg(ICON.clear)+'</button>';
+    h+='<button type="button" data-act="more" title="More">'+svg(ICON.more)+'</button>';
+    h+='<button type="button" data-act="close" title="Done">'+svg(ICON.close)+'</button>';
+    bar.innerHTML=h;
+    var c2="";
     PEN_COLORS.forEach(function(c,i){
-      mid+='<button type="button" data-pen="'+c+'" class="'+(i===0?"on":"")+'" aria-label="pen '+c+'">'+penIcon(c)+'</button>';
+      c2+='<button type="button" data-pen="'+c+'" class="'+(c===color?"on":"")+'" aria-label="pen '+c+'">'+penIcon(c)+'</button>';
     });
-    mid+='<span class="sep"></span>';
-    mid+='<button type="button" data-tool="hl" title="Highlighter">'+svg(ICON.hl)+'</button>';
-    mid+='<button type="button" data-tool="arrow" title="Arrow">'+svg(ICON.arrow)+'</button>';
-    mid+='<button type="button" data-tool="eraser" title="Eraser">'+svg(ICON.eraser)+'</button>';
-    mid+='<button type="button" data-act="clear" title="Clear all">'+svg(ICON.clear)+'</button>';
-    mid+='<span class="sep"></span>';
-    mid+='<button type="button" data-tool="lasso" title="Select">'+svg(ICON.lasso)+'</button>';
-    mid+='<button type="button" data-act="image" title="Image">'+svg(ICON.image)+'</button>';
-    mid+='<button type="button" data-act="del" title="Delete selected" disabled>'+svg(ICON.trash)+'</button>';
-    bar.innerHTML='<span id="expEnds">'+ends+'</span><div id="expScroll">'+mid+'</div>';
+    row2.innerHTML=c2;
+    row3.innerHTML='<button type="button" data-tool="lasso" title="Select">'+svg(ICON.lasso)+'</button>'
+      +'<button type="button" data-act="image" title="Image">'+svg(ICON.image)+'</button>'
+      +'<button type="button" data-act="del" title="Delete selected" disabled>'+svg(ICON.trash)+'</button>';
   }
   function syncButtons(){
     bar.querySelector('[data-act="undo"]').disabled=!past.length;
     bar.querySelector('[data-act="redo"]').disabled=!future.length;
-    bar.querySelector('[data-act="del"]').disabled=!sel;
+    var d=row3.querySelector('[data-act="del"]'); if(d) d.disabled=!sel;
   }
 
   /* ---------- drawing ---------- */
@@ -762,18 +771,20 @@ window.addEventListener("load",function(){
   canvas.addEventListener("pointercancel",up);
   canvas.addEventListener("contextmenu",function(e){e.preventDefault();});
 
-  bar.addEventListener("click",function(e){
+  function onClick(e){
     var b=e.target.closest("button"); if(!b) return;
     if(b.dataset.pen){
       color=b.dataset.pen; tool="pen";
-      [].forEach.call(bar.querySelectorAll("[data-pen]"),function(x){x.classList.toggle("on",x===b);});
+      [].forEach.call(row2.querySelectorAll("[data-pen]"),function(x){x.classList.toggle("on",x===b);});
+      bar.querySelector('[data-act="colors"]').innerHTML=penIcon(color);
       [].forEach.call(bar.querySelectorAll("[data-tool]"),function(x){x.classList.remove("on");});
+      row2.classList.remove("on");
       return;
     }
     if(b.dataset.tool){
       tool=b.dataset.tool; sel=null;
       [].forEach.call(bar.querySelectorAll("[data-tool]"),function(x){x.classList.toggle("on",x===b);});
-      [].forEach.call(bar.querySelectorAll("[data-pen]"),function(x){x.classList.remove("on");});
+      bar.querySelector('[data-act="colors"]').classList.remove("on");
       redraw(); syncButtons(); return;
     }
     var a=b.dataset.act;
@@ -783,8 +794,13 @@ window.addEventListener("load",function(){
     if(a==="del"){ if(sel){ pushHistory(); state.strokes=state.strokes.filter(function(s){return s!==sel;});
         state.images=state.images.filter(function(im){return im!==sel;}); sel=null; redraw(); syncButtons(); } return; }
     if(a==="image"){ fileIn.click(); return; }
+    if(a==="colors"){ row3.classList.remove("on"); row2.classList.toggle("on"); return; }
+    if(a==="more"){ row2.classList.remove("on"); row3.classList.toggle("on"); return; }
     if(a==="close"){ closeAll(); return; }
-  });
+  }
+  bar.addEventListener("click",onClick);
+  row2.addEventListener("click",onClick);
+  row3.addEventListener("click",onClick);
 
   fileIn.addEventListener("change",function(){
     var f=fileIn.files&&fileIn.files[0]; if(!f) return;
@@ -808,6 +824,7 @@ window.addEventListener("load",function(){
   }
   function hideBar(){
     barOn=false; bar.classList.add("hide");
+    row2.classList.remove("on"); row3.classList.remove("on");
     layer.classList.add("pass");
     document.documentElement.style.overflow="";
     fab.classList.remove("on");
@@ -817,6 +834,7 @@ window.addEventListener("load",function(){
     layerOn=false; barOn=false;
     layer.classList.remove("on"); layer.setAttribute("aria-hidden","true");
     bar.classList.add("hide");
+    row2.classList.remove("on"); row3.classList.remove("on");
     document.documentElement.style.overflow="";
     fab.classList.remove("on");
   }
