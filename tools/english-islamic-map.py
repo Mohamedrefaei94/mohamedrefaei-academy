@@ -35,14 +35,13 @@ def band_en(s):
     return EN.get("bands", {}).get(s.strip(), s)
 
 NAV = """<nav>
-    <a href="/#academy">Academy</a>
-    <a href="/read">Learn to Read</a>
-    <a href="/arabic">Learn Arabic</a>
-    <a href="/islamic">Islamic Studies</a>
-    <a href="/games">Games</a>
-    <a href="/books">Library</a>
-    <a href="/#contact">Contact</a>
-    <button class="lang-btn" onclick="location.href='/'">Home</button>
+    <a href="/islamic">الدراسات الإسلامية</a>
+    <a href="/islamic/sira">السيرة</a>
+    <a href="/arabic">تعلّم العربية</a>
+    <a href="/books">المكتبة</a>
+    <a href="/games">الألعاب</a>
+    <a href="/#contact">تواصل</a>
+    <button class="lang-btn" onclick="location.href='/'">الرئيسية</button>
   </nav>"""
 
 
