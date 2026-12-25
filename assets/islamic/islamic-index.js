@@ -5603,15 +5603,28 @@ window.AG_ISLAMIC_INDEX = {
   "arabic": {
    "title": "Arabic language",
    "titleAr": "اللغة العربية",
-   "available": false,
-   "items": 0,
-   "games": 0,
+   "available": true,
+   "items": 41,
+   "games": 5,
    "counts": {
-    "beginner": 0,
+    "beginner": 41,
     "intermediate": 0,
     "advanced": 0
    },
-   "sections": []
+   "sections": [
+    {
+     "id": "arabic",
+     "title": "Grammar: the word, the sentence and its signs",
+     "items": 41,
+     "levels": {
+      "beginner": {
+       "questions": 41,
+       "games": 5,
+       "files": 1
+      }
+     }
+    }
+   ]
   },
   "dawah": {
    "title": "Dawah and khutbah",
