@@ -366,7 +366,7 @@ function render(lesson,levelData){
     var rel=lesson.religious;
     if(rel.vocab&&rel.vocab.length){
       head("Words to memorise","مفردات للحفظ");
-      body.appendChild(wordsGrid(rel.vocab,false));
+      body.appendChild(wordsGrid(rel.vocab,true));
     }
     if(rel.lesson&&rel.lesson.length){
       head("The religious lesson","الدرس الديني");
