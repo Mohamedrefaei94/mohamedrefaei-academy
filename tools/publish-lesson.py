@@ -30,9 +30,12 @@ def publish(zip_path, n):
     os.makedirs(dest, exist_ok=True)
     os.makedirs(os.path.join(SIRA, "audio"), exist_ok=True)
     os.makedirs(os.path.join(SIRA, "images"), exist_ok=True)
-    tmp = tempfile.mkdtemp()
-    with zipfile.ZipFile(zip_path) as z:
-        z.extractall(tmp)
+    if os.path.isdir(zip_path):
+        tmp = zip_path          # an already-unpacked lesson folder
+    else:
+        tmp = tempfile.mkdtemp()
+        with zipfile.ZipFile(zip_path) as z:
+            z.extractall(tmp)
     # the lesson html: prefer lessons/lesson-NN.html, else any html that is not an index
     html = None
     for base, _, files in os.walk(tmp):
