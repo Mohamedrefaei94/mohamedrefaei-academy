@@ -20118,9 +20118,69 @@
      "en": "a tale",
      "pron": "ḥikāya",
      "audio": "b2-13-w22.mp3"
+    },
+    {
+     "ar": "مَمْنُوعٌ مِنَ الصَّرْفِ",
+     "en": "the diptote noun",
+     "pron": "mamnūʿun mina al-ṣarf"
+    },
+    {
+     "ar": "مَسَاجِد",
+     "en": "mosques",
+     "pron": "masājid"
+    },
+    {
+     "ar": "مَصَابِيح",
+     "en": "lamps",
+     "pron": "maṣābīḥ"
     }
    ],
-   "context": [],
+   "context": [
+    {
+     "ar": "فِي الْحَيِّ مَسَاجِدُ كَثِيرَةٌ.",
+     "en": "In the district are many mosques."
+    },
+    {
+     "ar": "أُضِيئَتْ مَصَابِيحُ الْمَسْجِدِ قَبْلَ الْمَغْرِبِ.",
+     "en": "The mosque's lamps were lit before sunset."
+    },
+    {
+     "ar": "سَافَرَ أَحْمَدُ إِلَى مَكَّةَ.",
+     "en": "Ahmad travelled to Makkah."
+    },
+    {
+     "ar": "قَرَأْتُ كِتَابًا عَنْ عُثْمَانَ بْنِ عَفَّانَ.",
+     "en": "I read a book about Uthman ibn Affan."
+    },
+    {
+     "ar": "زُرْتُ مَدَائِنَ قَدِيمَةً فِي مِصْرَ.",
+     "en": "I visited old cities in Egypt."
+    },
+    {
+     "ar": "فَاطِمَةُ بِنْتُ النَّبِيِّ ﷺ سَيِّدَةُ نِسَاءِ الْعَالَمِينَ.",
+     "en": "Fatimah, the Prophet's ﷺ daughter, is the lady of the women of the worlds."
+    },
+    {
+     "ar": "مَرَرْتُ بِمَسَاجِدَ ثَلَاثَةٍ فِي طَرِيقِي.",
+     "en": "I passed by three mosques on my way."
+    },
+    {
+     "ar": "فِي الْبَيْتِ مَصَابِيحُ جَدِيدَةٌ.",
+     "en": "In the house are new lamps."
+    },
+    {
+     "ar": "سَلَّمْتُ عَلَى إِبْرَاهِيمَ وَأَخِيهِ.",
+     "en": "I greeted Ibrahim and his brother."
+    },
+    {
+     "ar": "هَذِهِ مَدَائِنُ عَظِيمَةٌ فِي بِلَادِنَا.",
+     "en": "These are great cities in our country."
+    },
+    {
+     "ar": "ابْتَسَمَ الْمُعَلِّمُ فِي وَجْهِ طُلَّابِهِ.",
+     "en": "The teacher smiled in the faces of his students."
+    }
+   ],
    "rule": {
     "title": {
      "ar": "الاِسْمُ المَمْنُوعُ مِنَ الصَّرْفِ",
@@ -20162,6 +20222,22 @@
      {
       "ar": "أَحْبَبْتُ حَدِيثَهُ عَنْ يَثْرِبَ.",
       "en": "I liked his talk about Yathrib."
+     },
+     {
+      "ar": "صَلَّيْتُ فِي مَسَاجِدَ كَثِيرَةٍ.",
+      "en": "I prayed in many mosques."
+     },
+     {
+      "ar": "جَلَسَ عُمَرُ مَعَ أَحْمَدَ.",
+      "en": "Umar sat with Ahmad."
+     },
+     {
+      "ar": "أَحْبَبْتُ مَكَّةَ وَالْمَدِينَةَ.",
+      "en": "I loved Makkah and Madinah."
+     },
+     {
+      "ar": "فِي الْمَسْجِدِ مَصَابِيحُ كَثِيرَةٌ.",
+      "en": "In the mosque are many lamps."
      }
     ]
    },
@@ -20391,19 +20467,717 @@
      }
     }
    ],
-   "dialogue": [],
-   "reading": [],
+   "dialogue": [
+    {
+     "title": {
+      "ar": "فِي مَجْلِسٍ طَرِيفٍ",
+      "en": "In a pleasant gathering"
+     },
+     "lines": [
+      {
+       "ar": "حَدِّثْنَا بِنَادِرَةٍ يَا أَبَا عُمَرَ.",
+       "en": "Tell us a rare story, Abu Umar."
+      },
+      {
+       "ar": "جَاءَ طُفَيْلِيٌّ إِلَى وَلِيمَةٍ بِلَا دَعْوَةٍ.",
+       "en": "An uninvited guest came to a banquet without invitation."
+      },
+      {
+       "ar": "وَمَاذَا فَعَلَ صَاحِبُ الْبَيْتِ؟",
+       "en": "And what did the host do?"
+      },
+      {
+       "ar": "قَالَ لَهُ: أَنْتَ فِي بَيْتِكَ.",
+       "en": "He said to him: you are in your own house."
+      },
+      {
+       "ar": "فَضَحِكَ الْقَوْمُ وَابْتَسَمُوا.",
+       "en": "The people laughed and smiled."
+      },
+      {
+       "ar": "وَهَلْ هَذَا مِنَ الْمَدِيحِ أَمْ مِنَ الطُّرْفَةِ؟",
+       "en": "And is this praise or a witticism?"
+      },
+      {
+       "ar": "هُوَ طُرْفَةٌ لَطِيفَةٌ بِلَا إِسَاءَةٍ.",
+       "en": "It is a gentle witticism without offence."
+      },
+      {
+       "ar": "وَالنَّبِيُّ ﷺ كَانَ يَبْتَسِمُ فِي وُجُوهِ أَصْحَابِهِ.",
+       "en": "The Prophet ﷺ used to smile in the faces of his companions."
+      },
+      {
+       "ar": "فَاسْمَعْ مِثْلَ هَذِهِ النَّوَادِرِ فِي مَجَالِسِ الْخَيْرِ.",
+       "en": "Then hear such rare stories in gatherings of good."
+      },
+      {
+       "ar": "سَمِعْتُ وَفَهِمْتُ، وَسَأَحْكِيهَا لِأَهْلِي.",
+       "en": "I heard and understood, and I will tell it to my family."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "نَادِرَة",
+       "en": "a rare story"
+      },
+      {
+       "ar": "طُفَيْلِيّ",
+       "en": "an uninvited guest"
+      },
+      {
+       "ar": "لَطِيفَة",
+       "en": "gentle"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَنْ جَاءَ إِلَى الْوَلِيمَةِ؟",
+       "en": "Who came to the banquet?",
+       "answer": {
+        "ar": "طُفَيْلِيٌّ بِلَا دَعْوَةٍ.",
+        "en": "An uninvited guest."
+       }
+      },
+      {
+       "ar": "مَاذَا قَالَ لَهُ صَاحِبُ الْبَيْتِ؟",
+       "en": "What did the host say to him?",
+       "answer": {
+        "ar": "أَنْتَ فِي بَيْتِكَ.",
+        "en": "You are in your own house."
+       }
+      },
+      {
+       "ar": "كَيْفَ كَانَ النَّبِيُّ ﷺ مَعَ أَصْحَابِهِ؟",
+       "en": "How was the Prophet ﷺ with his companions?",
+       "answer": {
+        "ar": "يَبْتَسِمُ فِي وُجُوهِهِمْ.",
+        "en": "He smiled in their faces."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "فِي الطَّرِيقِ إِلَى مَكَّةَ",
+      "en": "On the way to Makkah"
+     },
+     "lines": [
+      {
+       "ar": "أَيْنَ نَزَلْنَا أَمْسِ؟",
+       "en": "Where did we stay yesterday?"
+      },
+      {
+       "ar": "نَزَلْنَا فِي مَدِينَةٍ صَغِيرَةٍ بَيْنَ مَكَّةَ وَالْمَدِينَةِ.",
+       "en": "We stayed in a small city between Makkah and Madinah."
+      },
+      {
+       "ar": "وَهَلْ رَأَيْتَ مَسَاجِدَ كَثِيرَةً؟",
+       "en": "And did you see many mosques?"
+      },
+      {
+       "ar": "رَأَيْتُ مَسَاجِدَ عَظِيمَةً وَمَصَابِيحَ مُضِيئَةً.",
+       "en": "I saw great mosques and shining lamps."
+      },
+      {
+       "ar": "وَمَرَرْتَ بِمَدَائِنَ أُخْرَى؟",
+       "en": "And did you pass other cities?"
+      },
+      {
+       "ar": "نَعَمْ، مَرَرْتُ بِمَدَائِنَ ثَلَاثٍ.",
+       "en": "Yes, I passed three cities."
+      },
+      {
+       "ar": "سَلَّمْتَ عَلَى أَحْمَدَ وَإِبْرَاهِيمَ؟",
+       "en": "Did you greet Ahmad and Ibrahim?"
+      },
+      {
+       "ar": "سَلَّمْتُ عَلَيْهِمَا وَابْتَسَمْتُ فِي وُجُوهِهِمَا.",
+       "en": "I greeted them and smiled in their faces."
+      },
+      {
+       "ar": "فَالِابْتِسَامَةُ صَدَقَةٌ.",
+       "en": "For a smile is a charity."
+      },
+      {
+       "ar": "بَارَكَ اللهُ فِيكَ.",
+       "en": "May Allah bless you."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "نَزَلْنَا",
+       "en": "we stayed"
+      },
+      {
+       "ar": "مُضِيئَة",
+       "en": "shining"
+      },
+      {
+       "ar": "عَلَيْهِمَا",
+       "en": "to both of them"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "أَيْنَ نَزَلُوا؟",
+       "en": "Where did they stay?",
+       "answer": {
+        "ar": "فِي مَدِينَةٍ صَغِيرَةٍ.",
+        "en": "In a small city."
+       }
+      },
+      {
+       "ar": "بِكَمْ مَدِينَةٍ مَرُّوا؟",
+       "en": "How many cities did they pass?",
+       "answer": {
+        "ar": "بِمَدَائِنَ ثَلَاثٍ.",
+        "en": "Three cities."
+       }
+      },
+      {
+       "ar": "مَا الْعَمَلُ الَّذِي ذُكِرَ فِي آخِرِ الْحِوَارِ؟",
+       "en": "What deed is mentioned at the end of the dialogue?",
+       "answer": {
+        "ar": "الِابْتِسَامَةُ صَدَقَةٌ.",
+        "en": "A smile is a charity."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "فِي الْمَسْجِدِ",
+      "en": "In the mosque"
+     },
+     "lines": [
+      {
+       "ar": "كَمْ مِصْبَاحًا فِي الْمَسْجِدِ؟",
+       "en": "How many lamps are in the mosque?"
+      },
+      {
+       "ar": "فِيهِ مَصَابِيحُ كَثِيرَةٌ.",
+       "en": "In it are many lamps."
+      },
+      {
+       "ar": "وَمَنْ أَضَاءَهَا؟",
+       "en": "And who lit them?"
+      },
+      {
+       "ar": "أَضَاءَهَا خَادِمُ الْمَسْجِدِ قَبْلَ الْمَغْرِبِ.",
+       "en": "The mosque's attendant lit them before sunset."
+      },
+      {
+       "ar": "وَهَلْ فِي الْحَيِّ مَسَاجِدُ أُخْرَى؟",
+       "en": "And are there other mosques in the district?"
+      },
+      {
+       "ar": "نَعَمْ، فِيهِ مَسَاجِدُ ثَلَاثَةٌ.",
+       "en": "Yes, in it are three mosques."
+      },
+      {
+       "ar": "وَمَنْ بَنَاهَا؟",
+       "en": "And who built them?"
+      },
+      {
+       "ar": "بَنَاهَا أَهْلُ الْحَيِّ مَعًا.",
+       "en": "The people of the district built them together."
+      },
+      {
+       "ar": "فَالْعَمَلُ الْجَمَاعِيُّ يُبْنَى بِهِ الْخَيْرُ.",
+       "en": "For collective work builds good."
+      },
+      {
+       "ar": "أَسْأَلُ اللهَ أَنْ يَرْحَمَهُمْ.",
+       "en": "I ask Allah to have mercy on them."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "خَادِم",
+       "en": "attendant"
+      },
+      {
+       "ar": "أَضَاءَهَا",
+       "en": "lit them"
+      },
+      {
+       "ar": "بَنَاهَا",
+       "en": "built them"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "كَمْ مِصْبَاحًا فِي الْمَسْجِدِ؟",
+       "en": "How many lamps are in the mosque?",
+       "answer": {
+        "ar": "مَصَابِيحُ كَثِيرَةٌ.",
+        "en": "Many lamps."
+       }
+      },
+      {
+       "ar": "كَمْ مَسْجِدًا فِي الْحَيِّ؟",
+       "en": "How many mosques are in the district?",
+       "answer": {
+        "ar": "ثَلَاثَةٌ.",
+        "en": "Three."
+       }
+      },
+      {
+       "ar": "مَنْ بَنَى الْمَسَاجِدَ؟",
+       "en": "Who built the mosques?",
+       "answer": {
+        "ar": "أَهْلُ الْحَيِّ.",
+        "en": "The people of the district."
+       }
+      }
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "title": {
+      "ar": "الطُّرْفَةُ اللَّطِيفَةُ",
+      "en": "The gentle witticism"
+     },
+     "text": [
+      {
+       "ar": "الضَّحِكُ الْقَلِيلُ يَرِيحُ الْقَلْبَ إِذَا كَانَ بِلَا إِسَاءَةٍ.",
+       "en": "A little laughter rests the heart if it is without offence."
+      },
+      {
+       "ar": "وَكَانَ النَّبِيُّ ﷺ يَبْتَسِمُ فِي وُجُوهِ أَصْحَابِهِ.",
+       "en": "The Prophet ﷺ used to smile in the faces of his companions."
+      },
+      {
+       "ar": "وَقَالَ: تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ.",
+       "en": "He said: your smile in your brother's face is a charity for you."
+      },
+      {
+       "ar": "وَالنَّوَادِرُ اللَّطِيفَةُ تُقَرِّبُ الْقُلُوبَ بَيْنَ النَّاسِ.",
+       "en": "Gentle rare stories bring hearts closer between people."
+      },
+      {
+       "ar": "وَلَكِنَّ السُّخْرِيَةَ تُؤْذِي وَلَا تُضْحِكُ.",
+       "en": "But mockery harms and does not amuse."
+      },
+      {
+       "ar": "فَلَا تَضْحَكْ مِنْ عَيْبِ أَحَدٍ، وَاضْحَكْ مَعَ النَّاسِ لَا عَلَيْهِمْ.",
+       "en": "So do not laugh at anyone's fault, and laugh with people, not at them."
+      },
+      {
+       "ar": "وَفِي مَكَّةَ وَالْمَدِينَةِ مَسَاجِدُ عَظِيمَةٌ وَمَصَابِيحُ مُضِيئَةٌ.",
+       "en": "In Makkah and Madinah are great mosques and shining lamps."
+      },
+      {
+       "ar": "وَزَارَ النَّاسُ مَدَائِنَ كَثِيرَةً فِي بِلَادِنَا.",
+       "en": "People visited many cities in our country."
+      },
+      {
+       "ar": "فَاجْعَلْ مَجْلِسَكَ مَجْلِسَ عِلْمٍ وَطَرَفٍ لَطِيفٍ.",
+       "en": "So make your gathering a gathering of knowledge and gentle pleasantry."
+      },
+      {
+       "ar": "وَلَا تَنْسَ الِابْتِسَامَةَ، فَإِنَّهَا أَقْرَبُ الطُّرُقِ إِلَى الْقُلُوبِ.",
+       "en": "And do not forget the smile, for it is the nearest road to hearts."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "يَرِيحُ",
+       "en": "rests"
+      },
+      {
+       "ar": "السُّخْرِيَة",
+       "en": "mockery"
+      },
+      {
+       "ar": "الطُّرَف",
+       "en": "pleasantries"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَا أَثَرُ الضَّحِكِ الْقَلِيلِ؟",
+       "en": "What is the effect of a little laughter?",
+       "answer": {
+        "ar": "يُرِيحُ الْقَلْبَ.",
+        "en": "It rests the heart."
+       }
+      },
+      {
+       "ar": "مَا جَزَاءُ الِابْتِسَامَةِ؟",
+       "en": "What is the reward of a smile?",
+       "answer": {
+        "ar": "صَدَقَةٌ.",
+        "en": "A charity."
+       }
+      },
+      {
+       "ar": "مَا الَّذِي يُؤْذِي وَلَا يُضْحِكُ؟",
+       "en": "What harms and does not amuse?",
+       "answer": {
+        "ar": "السُّخْرِيَةُ.",
+        "en": "Mockery."
+       }
+      },
+      {
+       "ar": "مَا فِي مَكَّةَ وَالْمَدِينَةِ؟",
+       "en": "What is in Makkah and Madinah?",
+       "answer": {
+        "ar": "مَسَاجِدُ عَظِيمَةٌ وَمَصَابِيحُ مُضِيئَةٌ.",
+        "en": "Great mosques and shining lamps."
+       }
+      }
+     ]
+    }
+   ],
    "extra": {
     "title": {
-     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
-     "en": "An extension for whoever wants more"
+     "ar": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ صَدَقَةٌ",
+     "en": "Your smile in your brother's face is a charity"
     },
+    "label": {
+     "ar": "دَرْسٌ دِينِيٌّ إِضَافِيٌّ",
+     "en": "An additional religious lesson"
+    },
+    "memorize": [
+     {
+      "ar": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ.",
+      "en": "Your smile in your brother's face is a charity for you.",
+      "pron": "tabassumuka fī wajhi akhīka laka ṣadaqa"
+     },
+     {
+      "ar": "الصَّدَقَةُ لَيْسَتْ مَالًا فَقَطْ.",
+      "en": "Charity is not only money.",
+      "pron": "al-ṣadaqatu laysat mālan faqaṭ"
+     },
+     {
+      "ar": "الِابْتِسَامَةُ طَرِيقٌ إِلَى الْقُلُوبِ.",
+      "en": "A smile is a road to hearts.",
+      "pron": "al-ibtisāmato ṭarīqun ilā al-qulūb"
+     },
+     {
+      "ar": "لَا تَسْخَرْ مِنْ أَحَدٍ.",
+      "en": "Do not mock anyone.",
+      "pron": "lā taskhar min aḥad"
+     },
+     {
+      "ar": "الْمِزَاحُ بِلَا كَذِبٍ.",
+      "en": "Joking without lying.",
+      "pron": "al-mizāḥu bilā kadhib"
+     },
+     {
+      "ar": "إِمَاطَةُ الْأَذَى صَدَقَةٌ.",
+      "en": "Removing harm is a charity.",
+      "pron": "imāṭatu al-adhā ṣadaqa"
+     },
+     {
+      "ar": "النَّاسُ سَوَاءٌ فِي الْخَلْقِ.",
+      "en": "People are equal in creation.",
+      "pron": "al-nāsu sawāʾun fī al-khalq"
+     },
+     {
+      "ar": "حُسْنُ الْخُلُقِ ثَقِيلٌ فِي الْمِيزَانِ.",
+      "en": "Good character is heavy in the balance.",
+      "pron": "ḥusnu al-khuluqi thaqīlun fī al-mīzān"
+     }
+    ],
     "kind": "article",
-    "text": [],
-    "glossary": [],
-    "questions": [],
-    "practice": [],
-    "mistakes": []
+    "text": [
+     {
+      "ar": "الِابْتِسَامَةُ أَقْرَبُ طَرِيقٍ إِلَى قَلْبِ الْإِنْسَانِ.",
+      "en": "A smile is the nearest road to a person's heart."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ، وَأَمْرُكَ بِالْمَعْرُوفِ وَنَهْيُكَ عَنِ الْمُنْكَرِ صَدَقَةٌ، وَإِمَاطَتُكَ الْحَجَرَ وَالشَّوْكَةَ وَالْعَظْمَ عَنِ الطَّرِيقِ لَكَ صَدَقَةٌ.",
+      "en": "The Prophet ﷺ said: your smile in your brother's face is a charity for you, your commanding good and forbidding wrong is a charity, and your removing the stone, the thorn and the bone from the road is a charity for you.",
+      "source": {
+       "ar": "جامع الترمذي ١٩٥٦",
+       "en": "Jamiʿ at-Tirmidhi 1956",
+       "url": "https://sunnah.com/tirmidhi:1956"
+      }
+     },
+     {
+      "ar": "فَالصَّدَقَةُ لَيْسَتْ مَالًا فَقَطْ، بَلْ كَلِمَةٌ وَابْتِسَامَةٌ وَعَمَلٌ صَغِيرٌ.",
+      "en": "Charity is not only money, but a word, a smile and a small deed."
+     },
+     {
+      "ar": "وَالْمِزَاحُ الْمُبَاحُ يُرِيحُ الْقَلْبَ إِذَا صَحِبَهُ صِدْقٌ.",
+      "en": "Permissible joking rests the heart when truth accompanies it."
+     },
+     {
+      "ar": "وَلَكِنَّ الْكَذِبَ فِي الْمِزَاحِ لَا يَجُوزُ.",
+      "en": "But lying in joking is not allowed."
+     },
+     {
+      "ar": "وَالسُّخْرِيَةُ مِنْ عَيْبِ النَّاسِ ظُلْمٌ.",
+      "en": "Mocking people's faults is injustice."
+     },
+     {
+      "ar": "فَاضْحَكْ وَلَا تُؤْذِ، وَمَازِحْ وَلَا تَكْذِبْ.",
+      "en": "So laugh and do not harm, and joke and do not lie."
+     },
+     {
+      "ar": "وَاعْلَمْ أَنَّ أَخَاكَ يَذْكُرُ مِنْكَ مَا تَقُولُ فِيهِ.",
+      "en": "Know that your brother remembers of you what you say of him."
+     },
+     {
+      "ar": "فَاجْعَلْ مَجْلِسَكَ رَاحَةً لَا غِيبَةً.",
+      "en": "So make your gathering a rest, not backbiting."
+     },
+     {
+      "ar": "وَلَا تَسْخَرْ مِنْ شَكْلِ أَحَدٍ وَلَا مِنْ لَوْنِهِ.",
+      "en": "Do not mock anyone's shape or colour."
+     },
+     {
+      "ar": "فَإِنَّ النَّاسَ سَوَاءٌ فِي الْخَلْقِ.",
+      "en": "For people are equal in creation."
+     },
+     {
+      "ar": "وَادْعُ اللهَ أَنْ يُحْسِنَ خُلُقَنَا كَمَا أَحْسَنَ خَلْقَنَا.",
+      "en": "And ask Allah to make our character good as He made our creation good."
+     },
+     {
+      "ar": "فَإِنَّ حُسْنَ الْخُلُقِ مِنْ أَثْقَلِ مَا فِي الْمِيزَانِ.",
+      "en": "For good character is among the heaviest things in the balance."
+     }
+    ],
+    "glossary": [
+     {
+      "ar": "الْمُنْكَر",
+      "en": "wrong"
+     },
+     {
+      "ar": "الشَّوْكَة",
+      "en": "the thorn"
+     },
+     {
+      "ar": "الْمِيزَان",
+      "en": "the balance"
+     }
+    ],
+    "questions": [
+     {
+      "ar": "مَا الْحَدِيثُ فِي الدَّرْسِ؟",
+      "en": "What is the hadith in the lesson?",
+      "answer": {
+       "ar": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ.",
+       "en": "Your smile in your brother's face is a charity for you."
+      }
+     },
+     {
+      "ar": "مَا الصَّدَقَةُ فِي الْحَدِيثِ؟",
+      "en": "What is charity in the hadith?",
+      "answer": {
+       "ar": "الِابْتِسَامَةُ وَالْأَمْرُ بِالْمَعْرُوفِ وَإِمَاطَةُ الْأَذَى.",
+       "en": "The smile, commanding good and removing harm."
+      }
+     },
+     {
+      "ar": "مَاذَا نُزِيلُ عَنِ الطَّرِيقِ؟",
+      "en": "What do we remove from the road?",
+      "answer": {
+       "ar": "الْحَجَرَ وَالشَّوْكَةَ وَالْعَظْمَ.",
+       "en": "The stone, the thorn and the bone."
+      }
+     },
+     {
+      "ar": "هَلِ الصَّدَقَةُ مَالٌ فَقَطْ؟",
+      "en": "Is charity only money?",
+      "answer": {
+       "ar": "لَا، بَلْ كَلِمَةٌ وَابْتِسَامَةٌ وَعَمَلٌ صَغِيرٌ.",
+       "en": "No, but a word, a smile and a small deed."
+      }
+     },
+     {
+      "ar": "مَتَى يُرِيحُ الْمِزَاحُ الْقَلْبَ؟",
+      "en": "When does joking rest the heart?",
+      "answer": {
+       "ar": "إِذَا صَحِبَهُ صِدْقٌ.",
+       "en": "When truth accompanies it."
+      }
+     },
+     {
+      "ar": "هَلْ يَجُوزُ الْكَذِبُ فِي الْمِزَاحِ؟",
+      "en": "Is lying in joking allowed?",
+      "answer": {
+       "ar": "لَا.",
+       "en": "No."
+      }
+     },
+     {
+      "ar": "مَا حُكْمُ السُّخْرِيَةِ مِنْ عَيْبِ النَّاسِ؟",
+      "en": "What is the ruling on mocking people's faults?",
+      "answer": {
+       "ar": "ظُلْمٌ.",
+       "en": "Injustice."
+      }
+     },
+     {
+      "ar": "مَا يَذْكُرُهُ أَخُوكَ عَنْكَ؟",
+      "en": "What does your brother remember about you?",
+      "answer": {
+       "ar": "مَا تَقُولُ فِيهِ.",
+       "en": "What you say of him."
+      }
+     },
+     {
+      "ar": "كَيْفَ يَكُونُ الْمَجْلِسُ؟",
+      "en": "How should the gathering be?",
+      "answer": {
+       "ar": "رَاحَةً لَا غِيبَةً.",
+       "en": "A rest, not backbiting."
+      }
+     },
+     {
+      "ar": "هَلْ نَسْخَرُ مِنْ لَوْنِ أَحَدٍ؟",
+      "en": "Do we mock anyone's colour?",
+      "answer": {
+       "ar": "لَا، فَالنَّاسُ سَوَاءٌ فِي الْخَلْقِ.",
+       "en": "No, for people are equal in creation."
+      }
+     },
+     {
+      "ar": "مَاذَا نَسْأَلُ اللهَ فِي الْخُلُقِ؟",
+      "en": "What do we ask Allah about character?",
+      "answer": {
+       "ar": "أَنْ يُحْسِنَ خُلُقَنَا.",
+       "en": "To make our character good."
+      }
+     },
+     {
+      "ar": "مَا مَنْزِلَةُ حُسْنِ الْخُلُقِ فِي الْمِيزَانِ؟",
+      "en": "What is the rank of good character in the balance?",
+      "answer": {
+       "ar": "مِنْ أَثْقَلِ مَا فِيهِ.",
+       "en": "Among the heaviest in it."
+      }
+     },
+     {
+      "ar": "كَيْفَ يَكُونُ الضَّحِكُ؟",
+      "en": "How should laughter be?",
+      "answer": {
+       "ar": "قَلِيلًا بِلَا إِسَاءَةٍ.",
+       "en": "Little and without offence."
+      }
+     }
+    ],
+    "practice": [
+     {
+      "prompt": {
+       "ar": "جَلَسَ مَعَكُمْ رَجُلٌ ثَقِيلُ الطَّبْعِ، مَاذَا تَفْعَلُ؟",
+       "en": "A man of heavy temperament sat with you; what do you do?"
+      },
+      "answer": {
+       "ar": "أَبْتَسِمُ وَأُحْسِنُ الْكَلَامَ وَلَا أَسْخَرُ.",
+       "en": "I smile, speak well and do not mock."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "قَالَ لَكَ صَاحِبٌ: سَأَحْكِي نَادِرَةً عَلَى زَمِيلِنَا، مَاذَا تَقُولُ؟",
+       "en": "A friend said: I will tell a story about our colleague; what do you say?"
+      },
+      "answer": {
+       "ar": "لَا نَتَكَلَّمُ فِي غَيْبَةِ أَحَدٍ.",
+       "en": "We do not speak in anyone's absence."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تَسْتَقْبِلُ ضَيْفَكَ؟",
+       "en": "How do you receive your guest?"
+      },
+      "answer": {
+       "ar": "بِابْتِسَامَةٍ وَكَلِمَةٍ طَيِّبَةٍ.",
+       "en": "With a smile and a kind word."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَخُوكَ حَزِينٌ، مَاذَا تَفْعَلُ؟",
+       "en": "Your brother is sad; what do you do?"
+      },
+      "answer": {
+       "ar": "أُحَاوِرُهُ بِلُطْفٍ وَأُضْحِكُهُ بِلَا كَذِبٍ.",
+       "en": "I talk with him gently and amuse him without lying."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا تَقُولُ لِمَنْ يَسْخَرُ مِنْ شَكْلِ النَّاسِ؟",
+       "en": "What do you say to one who mocks people's appearance?"
+      },
+      "answer": {
+       "ar": "اِتَّقِ اللهَ، فَالنَّاسُ سَوَاءٌ فِي الْخَلْقِ.",
+       "en": "Fear Allah, for people are equal in creation."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُعَلِّمُ ابْنَكَ الِابْتِسَامَ؟",
+       "en": "How do you teach your son to smile?"
+      },
+      "answer": {
+       "ar": "أَبْتَسِمُ لَهُ كُلَّ صَبَاحٍ.",
+       "en": "I smile at him every morning."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا تَقُولُ لِمَنْ يَقُولُ: الْمِزَاحُ يُذْهِبُ الْهَيْبَةَ؟",
+       "en": "What do you say to one who says: joking removes dignity?"
+      },
+      "answer": {
+       "ar": "الْمِزَاحُ الْقَلِيلُ الصَّادِقُ لَا يَنْقُصُ الْقَدْرَ.",
+       "en": "Little truthful joking does not diminish standing."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُنَظِّفُ الطَّرِيقَ؟",
+       "en": "How do you clean the road?"
+      },
+      "answer": {
+       "ar": "أَرْفَعُ الْحَجَرَ وَالشَّوْكَةَ.",
+       "en": "I remove the stone and the thorn."
+      }
+     }
+    ],
+    "mistakes": [
+     {
+      "wrong": "السُّخْرِيَةُ مِنَ النَّاسِ مُزَاحٌ.",
+      "right": "السُّخْرِيَةُ ظُلْمٌ وَأَذًى.",
+      "note": {
+       "ar": "السُّخْرِيَةُ ظُلْمٌ وَأَذًى.",
+       "en": "Mockery is injustice and harm."
+      }
+     },
+     {
+      "wrong": "يَجُوزُ الْكَذِبُ فِي الْمِزَاحِ.",
+      "right": "لَا يَجُوزُ الْكَذِبُ فِي الْمِزَاحِ.",
+      "note": {
+       "ar": "لَا يَجُوزُ الْكَذِبُ فِي الْمِزَاحِ.",
+       "en": "Lying in joking is not allowed."
+      }
+     },
+     {
+      "wrong": "الِابْتِسَامَةُ لَا قِيمَةَ لَهَا.",
+      "right": "الِابْتِسَامَةُ صَدَقَةٌ.",
+      "note": {
+       "ar": "الِابْتِسَامَةُ صَدَقَةٌ.",
+       "en": "A smile is a charity."
+      }
+     },
+     {
+      "wrong": "الْمِزَاحُ الْكَثِيرُ يَرْفَعُ الْقَدْرَ.",
+      "right": "الْمِزَاحُ الْكَثِيرُ يُذْهِبُ الْهَيْبَةَ.",
+      "note": {
+       "ar": "الْمِزَاحُ الْكَثِيرُ يُذْهِبُ الْهَيْبَةَ.",
+       "en": "Much joking removes dignity."
+      }
+     }
+    ]
    },
    "quran": {
     "ref": "7:73",
@@ -20416,37 +21190,471 @@
    "review": {
     "words": [
      {
-      "ar": "حِكَايَة",
-      "en": "a tale"
+      "ar": "نَادِرَة",
+      "en": "a rare story"
      },
      {
-      "ar": "ضَحِك",
-      "en": "laughter"
+      "ar": "طُرْفَة",
+      "en": "a witticism"
      },
      {
-      "ar": "كَرِيم",
-      "en": "generous"
+      "ar": "طُفَيْلِيّ",
+      "en": "an uninvited guest"
      },
      {
-      "ar": "ذَكَاء",
-      "en": "intelligence"
+      "ar": "وَلِيمَة",
+      "en": "a banquet"
+     },
+     {
+      "ar": "مَدِيح",
+      "en": "praise"
+     },
+     {
+      "ar": "مَمْنُوعٌ مِنَ الصَّرْفِ",
+      "en": "the diptote"
+     },
+     {
+      "ar": "مَسَاجِد",
+      "en": "mosques"
+     },
+     {
+      "ar": "مَصَابِيح",
+      "en": "lamps"
      }
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": [],
+    "vocab": [
+     {
+      "ar": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ.",
+      "en": "Your smile in your brother's face is a charity for you.",
+      "pron": "tabassumuka fī wajhi akhīka laka ṣadaqa"
+     },
+     {
+      "ar": "الصَّدَقَةُ لَيْسَتْ مَالًا فَقَطْ.",
+      "en": "Charity is not only money.",
+      "pron": "al-ṣadaqatu laysat mālan faqaṭ"
+     },
+     {
+      "ar": "الِابْتِسَامَةُ طَرِيقٌ إِلَى الْقُلُوبِ.",
+      "en": "A smile is a road to hearts.",
+      "pron": "al-ibtisāmato ṭarīqun ilā al-qulūb"
+     },
+     {
+      "ar": "لَا تَسْخَرْ مِنْ أَحَدٍ.",
+      "en": "Do not mock anyone.",
+      "pron": "lā taskhar min aḥad"
+     },
+     {
+      "ar": "الْمِزَاحُ بِلَا كَذِبٍ.",
+      "en": "Joking without lying.",
+      "pron": "al-mizāḥu bilā kadhib"
+     },
+     {
+      "ar": "إِمَاطَةُ الْأَذَى صَدَقَةٌ.",
+      "en": "Removing harm is a charity.",
+      "pron": "imāṭatu al-adhā ṣadaqa"
+     },
+     {
+      "ar": "النَّاسُ سَوَاءٌ فِي الْخَلْقِ.",
+      "en": "People are equal in creation.",
+      "pron": "al-nāsu sawāʾun fī al-khalq"
+     },
+     {
+      "ar": "حُسْنُ الْخُلُقِ ثَقِيلٌ فِي الْمِيزَانِ.",
+      "en": "Good character is heavy in the balance.",
+      "pron": "ḥusnu al-khuluqi thaqīlun fī al-mīzān"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الِابْتِسَامَةُ أَقْرَبُ طَرِيقٍ إِلَى قَلْبِ الْإِنْسَانِ.",
+      "en": "A smile is the nearest road to a person's heart."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ، وَأَمْرُكَ بِالْمَعْرُوفِ وَنَهْيُكَ عَنِ الْمُنْكَرِ صَدَقَةٌ، وَإِمَاطَتُكَ الْحَجَرَ وَالشَّوْكَةَ وَالْعَظْمَ عَنِ الطَّرِيقِ لَكَ صَدَقَةٌ.",
+      "en": "The Prophet ﷺ said: your smile in your brother's face is a charity for you, your commanding good and forbidding wrong is a charity, and your removing the stone, the thorn and the bone from the road is a charity for you.",
+      "source": {
+       "ar": "جامع الترمذي ١٩٥٦",
+       "en": "Jamiʿ at-Tirmidhi 1956",
+       "url": "https://sunnah.com/tirmidhi:1956"
+      }
+     },
+     {
+      "ar": "فَالصَّدَقَةُ لَيْسَتْ مَالًا فَقَطْ، بَلْ كَلِمَةٌ وَابْتِسَامَةٌ وَعَمَلٌ صَغِيرٌ.",
+      "en": "Charity is not only money, but a word, a smile and a small deed."
+     },
+     {
+      "ar": "وَالْمِزَاحُ الْمُبَاحُ يُرِيحُ الْقَلْبَ إِذَا صَحِبَهُ صِدْقٌ.",
+      "en": "Permissible joking rests the heart when truth accompanies it."
+     },
+     {
+      "ar": "وَلَكِنَّ الْكَذِبَ فِي الْمِزَاحِ لَا يَجُوزُ.",
+      "en": "But lying in joking is not allowed."
+     },
+     {
+      "ar": "وَالسُّخْرِيَةُ مِنْ عَيْبِ النَّاسِ ظُلْمٌ.",
+      "en": "Mocking people's faults is injustice."
+     },
+     {
+      "ar": "فَاضْحَكْ وَلَا تُؤْذِ، وَمَازِحْ وَلَا تَكْذِبْ.",
+      "en": "So laugh and do not harm, and joke and do not lie."
+     },
+     {
+      "ar": "وَاعْلَمْ أَنَّ أَخَاكَ يَذْكُرُ مِنْكَ مَا تَقُولُ فِيهِ.",
+      "en": "Know that your brother remembers of you what you say of him."
+     },
+     {
+      "ar": "فَاجْعَلْ مَجْلِسَكَ رَاحَةً لَا غِيبَةً.",
+      "en": "So make your gathering a rest, not backbiting."
+     },
+     {
+      "ar": "وَلَا تَسْخَرْ مِنْ شَكْلِ أَحَدٍ وَلَا مِنْ لَوْنِهِ.",
+      "en": "Do not mock anyone's shape or colour."
+     },
+     {
+      "ar": "فَإِنَّ النَّاسَ سَوَاءٌ فِي الْخَلْقِ.",
+      "en": "For people are equal in creation."
+     },
+     {
+      "ar": "وَادْعُ اللهَ أَنْ يُحْسِنَ خُلُقَنَا كَمَا أَحْسَنَ خَلْقَنَا.",
+      "en": "And ask Allah to make our character good as He made our creation good."
+     },
+     {
+      "ar": "فَإِنَّ حُسْنَ الْخُلُقِ مِنْ أَثْقَلِ مَا فِي الْمِيزَانِ.",
+      "en": "For good character is among the heaviest things in the balance."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا الْحَدِيثُ فِي الدَّرْسِ؟",
+       "en": "What is the hadith in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ.",
+       "en": "Your smile in your brother's face is a charity for you."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الصَّدَقَةُ فِي الْحَدِيثِ؟",
+       "en": "What is charity in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الِابْتِسَامَةُ وَالْأَمْرُ بِالْمَعْرُوفِ وَإِمَاطَةُ الْأَذَى.",
+       "en": "The smile, commanding good and removing harm."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا نُزِيلُ عَنِ الطَّرِيقِ؟",
+       "en": "What do we remove from the road?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الْحَجَرَ وَالشَّوْكَةَ وَالْعَظْمَ.",
+       "en": "The stone, the thorn and the bone."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلِ الصَّدَقَةُ مَالٌ فَقَطْ؟",
+       "en": "Is charity only money?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، بَلْ كَلِمَةٌ وَابْتِسَامَةٌ وَعَمَلٌ صَغِيرٌ.",
+       "en": "No, but a word, a smile and a small deed."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَتَى يُرِيحُ الْمِزَاحُ الْقَلْبَ؟",
+       "en": "When does joking rest the heart?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "إِذَا صَحِبَهُ صِدْقٌ.",
+       "en": "When truth accompanies it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ يَجُوزُ الْكَذِبُ فِي الْمِزَاحِ؟",
+       "en": "Is lying in joking allowed?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا.",
+       "en": "No."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حُكْمُ السُّخْرِيَةِ مِنْ عَيْبِ النَّاسِ؟",
+       "en": "What is the ruling on mocking people's faults?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "ظُلْمٌ.",
+       "en": "Injustice."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا يَذْكُرُهُ أَخُوكَ عَنْكَ؟",
+       "en": "What does your brother remember about you?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَا تَقُولُ فِيهِ.",
+       "en": "What you say of him."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يَكُونُ الْمَجْلِسُ؟",
+       "en": "How should the gathering be?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "رَاحَةً لَا غِيبَةً.",
+       "en": "A rest, not backbiting."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ نَسْخَرُ مِنْ لَوْنِ أَحَدٍ؟",
+       "en": "Do we mock anyone's colour?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، فَالنَّاسُ سَوَاءٌ فِي الْخَلْقِ.",
+       "en": "No, for people are equal in creation."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا نَسْأَلُ اللهَ فِي الْخُلُقِ؟",
+       "en": "What do we ask Allah about character?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ يُحْسِنَ خُلُقَنَا.",
+       "en": "To make our character good."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا مَنْزِلَةُ حُسْنِ الْخُلُقِ فِي الْمِيزَانِ؟",
+       "en": "What is the rank of good character in the balance?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مِنْ أَثْقَلِ مَا فِيهِ.",
+       "en": "Among the heaviest in it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يَكُونُ الضَّحِكُ؟",
+       "en": "How should laughter be?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "قَلِيلًا بِلَا إِسَاءَةٍ.",
+       "en": "Little and without offence."
+      }
+     }
+    ],
     "title": {
-     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
-     "en": "An extension for whoever wants more"
+     "ar": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ صَدَقَةٌ",
+     "en": "Your smile in your brother's face is a charity"
     }
    },
+   "practice": [
+    {
+     "prompt": {
+      "ar": "جَلَسَ مَعَكُمْ رَجُلٌ ثَقِيلُ الطَّبْعِ، مَاذَا تَفْعَلُ؟",
+      "en": "A man of heavy temperament sat with you; what do you do?"
+     },
+     "answer": {
+      "ar": "أَبْتَسِمُ وَأُحْسِنُ الْكَلَامَ وَلَا أَسْخَرُ.",
+      "en": "I smile, speak well and do not mock."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قَالَ لَكَ صَاحِبٌ: سَأَحْكِي نَادِرَةً عَلَى زَمِيلِنَا، مَاذَا تَقُولُ؟",
+      "en": "A friend said: I will tell a story about our colleague; what do you say?"
+     },
+     "answer": {
+      "ar": "لَا نَتَكَلَّمُ فِي غَيْبَةِ أَحَدٍ.",
+      "en": "We do not speak in anyone's absence."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "كَيْفَ تَسْتَقْبِلُ ضَيْفَكَ؟",
+      "en": "How do you receive your guest?"
+     },
+     "answer": {
+      "ar": "بِابْتِسَامَةٍ وَكَلِمَةٍ طَيِّبَةٍ.",
+      "en": "With a smile and a kind word."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "أَخُوكَ حَزِينٌ، مَاذَا تَفْعَلُ؟",
+      "en": "Your brother is sad; what do you do?"
+     },
+     "answer": {
+      "ar": "أُحَاوِرُهُ بِلُطْفٍ وَأُضْحِكُهُ بِلَا كَذِبٍ.",
+      "en": "I talk with him gently and amuse him without lying."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "مَا تَقُولُ لِمَنْ يَسْخَرُ مِنْ شَكْلِ النَّاسِ؟",
+      "en": "What do you say to one who mocks people's appearance?"
+     },
+     "answer": {
+      "ar": "اِتَّقِ اللهَ، فَالنَّاسُ سَوَاءٌ فِي الْخَلْقِ.",
+      "en": "Fear Allah, for people are equal in creation."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "كَيْفَ تُعَلِّمُ ابْنَكَ الِابْتِسَامَ؟",
+      "en": "How do you teach your son to smile?"
+     },
+     "answer": {
+      "ar": "أَبْتَسِمُ لَهُ كُلَّ صَبَاحٍ.",
+      "en": "I smile at him every morning."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "مَا تَقُولُ لِمَنْ يَقُولُ: الْمِزَاحُ يُذْهِبُ الْهَيْبَةَ؟",
+      "en": "What do you say to one who says: joking removes dignity?"
+     },
+     "answer": {
+      "ar": "الْمِزَاحُ الْقَلِيلُ الصَّادِقُ لَا يَنْقُصُ الْقَدْرَ.",
+      "en": "Little truthful joking does not diminish standing."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "كَيْفَ تُنَظِّفُ الطَّرِيقَ؟",
+      "en": "How do you clean the road?"
+     },
+     "answer": {
+      "ar": "أَرْفَعُ الْحَجَرَ وَالشَّوْكَةَ.",
+      "en": "I remove the stone and the thorn."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "السُّخْرِيَةُ مِنَ النَّاسِ مُزَاحٌ.",
+     "right": "السُّخْرِيَةُ ظُلْمٌ وَأَذًى.",
+     "note": {
+      "ar": "السُّخْرِيَةُ ظُلْمٌ وَأَذًى.",
+      "en": "Mockery is injustice and harm."
+     }
+    },
+    {
+     "wrong": "يَجُوزُ الْكَذِبُ فِي الْمِزَاحِ.",
+     "right": "لَا يَجُوزُ الْكَذِبُ فِي الْمِزَاحِ.",
+     "note": {
+      "ar": "لَا يَجُوزُ الْكَذِبُ فِي الْمِزَاحِ.",
+      "en": "Lying in joking is not allowed."
+     }
+    },
+    {
+     "wrong": "الِابْتِسَامَةُ لَا قِيمَةَ لَهَا.",
+     "right": "الِابْتِسَامَةُ صَدَقَةٌ.",
+     "note": {
+      "ar": "الِابْتِسَامَةُ صَدَقَةٌ.",
+      "en": "A smile is a charity."
+     }
+    },
+    {
+     "wrong": "الْمِزَاحُ الْكَثِيرُ يَرْفَعُ الْقَدْرَ.",
+     "right": "الْمِزَاحُ الْكَثِيرُ يُذْهِبُ الْهَيْبَةَ.",
+     "note": {
+      "ar": "الْمِزَاحُ الْكَثِيرُ يُذْهِبُ الْهَيْبَةَ.",
+      "en": "Much joking removes dignity."
+     }
+    }
+   ],
+   "extra_text": [
+    {
+     "ar": "الِابْتِسَامَةُ أَقْرَبُ طَرِيقٍ إِلَى قَلْبِ الْإِنْسَانِ.",
+     "en": "A smile is the nearest road to a person's heart."
+    },
+    {
+     "ar": "وَقَالَ النَّبِيُّ ﷺ: تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ، وَأَمْرُكَ بِالْمَعْرُوفِ وَنَهْيُكَ عَنِ الْمُنْكَرِ صَدَقَةٌ، وَإِمَاطَتُكَ الْحَجَرَ وَالشَّوْكَةَ وَالْعَظْمَ عَنِ الطَّرِيقِ لَكَ صَدَقَةٌ.",
+     "en": "The Prophet ﷺ said: your smile in your brother's face is a charity for you, your commanding good and forbidding wrong is a charity, and your removing the stone, the thorn and the bone from the road is a charity for you.",
+     "source": {
+      "ar": "جامع الترمذي ١٩٥٦",
+      "en": "Jamiʿ at-Tirmidhi 1956",
+      "url": "https://sunnah.com/tirmidhi:1956"
+     }
+    },
+    {
+     "ar": "فَالصَّدَقَةُ لَيْسَتْ مَالًا فَقَطْ، بَلْ كَلِمَةٌ وَابْتِسَامَةٌ وَعَمَلٌ صَغِيرٌ.",
+     "en": "Charity is not only money, but a word, a smile and a small deed."
+    },
+    {
+     "ar": "وَالْمِزَاحُ الْمُبَاحُ يُرِيحُ الْقَلْبَ إِذَا صَحِبَهُ صِدْقٌ.",
+     "en": "Permissible joking rests the heart when truth accompanies it."
+    },
+    {
+     "ar": "وَلَكِنَّ الْكَذِبَ فِي الْمِزَاحِ لَا يَجُوزُ.",
+     "en": "But lying in joking is not allowed."
+    },
+    {
+     "ar": "وَالسُّخْرِيَةُ مِنْ عَيْبِ النَّاسِ ظُلْمٌ.",
+     "en": "Mocking people's faults is injustice."
+    },
+    {
+     "ar": "فَاضْحَكْ وَلَا تُؤْذِ، وَمَازِحْ وَلَا تَكْذِبْ.",
+     "en": "So laugh and do not harm, and joke and do not lie."
+    },
+    {
+     "ar": "وَاعْلَمْ أَنَّ أَخَاكَ يَذْكُرُ مِنْكَ مَا تَقُولُ فِيهِ.",
+     "en": "Know that your brother remembers of you what you say of him."
+    },
+    {
+     "ar": "فَاجْعَلْ مَجْلِسَكَ رَاحَةً لَا غِيبَةً.",
+     "en": "So make your gathering a rest, not backbiting."
+    },
+    {
+     "ar": "وَلَا تَسْخَرْ مِنْ شَكْلِ أَحَدٍ وَلَا مِنْ لَوْنِهِ.",
+     "en": "Do not mock anyone's shape or colour."
+    },
+    {
+     "ar": "فَإِنَّ النَّاسَ سَوَاءٌ فِي الْخَلْقِ.",
+     "en": "For people are equal in creation."
+    },
+    {
+     "ar": "وَادْعُ اللهَ أَنْ يُحْسِنَ خُلُقَنَا كَمَا أَحْسَنَ خَلْقَنَا.",
+     "en": "And ask Allah to make our character good as He made our creation good."
+    },
+    {
+     "ar": "فَإِنَّ حُسْنَ الْخُلُقِ مِنْ أَثْقَلِ مَا فِي الْمِيزَانِ.",
+     "en": "For good character is among the heaviest things in the balance."
+    }
+   ],
    "vocabStat": {
-    "new": 22,
-    "total": 2314,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2314 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2314."
+    "new": 25,
+    "total": 2317,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 25 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2317 كَلِمَةً.",
+    "en": "You have learned 25 new words in this lesson, and your total is now 2317."
    }
   },
   {
@@ -20590,9 +21798,69 @@
      "en": "he eats, he takes",
      "pron": "yatanāwalu",
      "audio": "b2-14-w22.mp3"
+    },
+    {
+     "ar": "بَدَل",
+     "en": "the appositive substitute",
+     "pron": "badal"
+    },
+    {
+     "ar": "مُبْدَلٌ مِنْهُ",
+     "en": "the substituted noun",
+     "pron": "mubdalun minhu"
+    },
+    {
+     "ar": "اِبْتَسَمَ",
+     "en": "he smiled",
+     "pron": "ibtasama"
     }
    ],
-   "context": [],
+   "context": [
+    {
+     "ar": "جَاءَ أَخُوكَ مُحَمَّدٌ.",
+     "en": "Your brother Muhammad came."
+    },
+    {
+     "ar": "رَأَيْتُ الْمُعَلِّمَ خَالِدًا فِي الْمَكْتَبَةِ.",
+     "en": "I saw the teacher Khalid in the library."
+    },
+    {
+     "ar": "أَحْبَبْتُ صَدِيقِي عُمَرَ.",
+     "en": "I loved my friend Umar."
+    },
+    {
+     "ar": "قَرَأْتُ الْكِتَابَ الْأَوَّلَ بَدْءًا مِنْ صَفْحَتِهِ الْأُولَى.",
+     "en": "I read the first book starting from its first page."
+    },
+    {
+     "ar": "الْمُدِيرُ سَعِيدٌ رَجُلٌ كَرِيمٌ.",
+     "en": "The director Saeed is a generous man."
+    },
+    {
+     "ar": "يَضْحَكُ الطِّفْلُ وَيَمْزَحُ بِلَا إِسَاءَةٍ.",
+     "en": "The child laughs and jokes without offence."
+    },
+    {
+     "ar": "يَحْكِي الْجَدُّ نَادِرَةً وَيَرْوِي حِكَايَةً.",
+     "en": "The grandfather tells a rare story and narrates a tale."
+    },
+    {
+     "ar": "ابْتَسَمَ النَّبِيُّ ﷺ فِي وَجْهِ أَصْحَابِهِ.",
+     "en": "The Prophet ﷺ smiled in the faces of his companions."
+    },
+    {
+     "ar": "أَكْرَمْتُ الضَّيْفَ عَبْدَ اللهِ.",
+     "en": "I honoured the guest Abdullah."
+    },
+    {
+     "ar": "سَلَّمْتُ عَلَى الْجَارِ إِبْرَاهِيمَ.",
+     "en": "I greeted the neighbour Ibrahim."
+    },
+    {
+     "ar": "الْكِتَابُ الثَّانِي أَحَبُّ إِلَيَّ مِنَ الْأَوَّلِ.",
+     "en": "The second book is dearer to me than the first."
+    }
+   ],
    "rule": {
     "title": {
      "ar": "البَدَلُ",
@@ -20634,6 +21902,22 @@
      {
       "ar": "سَأَلْتُ أَخَاكَ عَنْ حَالِهِ.",
       "en": "I asked your brother about his condition."
+     },
+     {
+      "ar": "حَضَرَ الْأُسْتَاذُ عَلِيٌّ.",
+      "en": "The professor Ali attended."
+     },
+     {
+      "ar": "شَكَرْتُ أَخِي أَحْمَدَ.",
+      "en": "I thanked my brother Ahmad."
+     },
+     {
+      "ar": "أَعْجَبَنِي الشَّاعِرُ الْمِصْرِيُّ حَافِظٌ.",
+      "en": "I admired the Egyptian poet Hafiz."
+     },
+     {
+      "ar": "زُرْتُ الْمَدِينَةَ الْقَاهِرَةَ.",
+      "en": "I visited the city Cairo."
      }
     ]
    },
@@ -20863,19 +22147,705 @@
      }
     }
    ],
-   "dialogue": [],
-   "reading": [],
+   "dialogue": [
+    {
+     "title": {
+      "ar": "مَعَ الضَّيْفِ",
+      "en": "With the guest"
+     },
+     "lines": [
+      {
+       "ar": "مَنْ هَذَا يَا أَبِي؟",
+       "en": "Who is this, my father?"
+      },
+      {
+       "ar": "هَذَا أَخِي إِبْرَاهِيمُ.",
+       "en": "This is my brother Ibrahim."
+      },
+      {
+       "ar": "أَهْلًا بِالْأَخِ الْكَرِيمِ إِبْرَاهِيمَ.",
+       "en": "Welcome to the generous brother Ibrahim."
+      },
+      {
+       "ar": "شُكْرًا، وَقَدْ سَمِعْتُ عَنْكَ كَثِيرًا يَا صَدِيقَ أَبِي.",
+       "en": "Thank you, and I have heard much about you, my father's friend."
+      },
+      {
+       "ar": "وَمَاذَا سَمِعْتَ؟",
+       "en": "And what did you hear?"
+      },
+      {
+       "ar": "سَمِعْتُ أَنَّكَ تَحْكِي نَوَادِرَ طَيِّبَةً.",
+       "en": "I heard that you tell good rare stories."
+      },
+      {
+       "ar": "نَعَمْ، أَحْكِي وَلَا أُسِيءُ.",
+       "en": "Yes, I tell and do not offend."
+      },
+      {
+       "ar": "فَاحْكِ لَنَا نَادِرَةً بَعْدَ الْعَشَاءِ.",
+       "en": "Then tell us a story after dinner."
+      },
+      {
+       "ar": "بِسُرُورٍ، فَالضَّحِكُ الْقَلِيلُ يُرِيحُ الْقَلْبَ.",
+       "en": "With pleasure, for a little laughter rests the heart."
+      },
+      {
+       "ar": "وَالنَّبِيُّ ﷺ كَانَ أَحْسَنَ النَّاسِ خُلُقًا.",
+       "en": "And the Prophet ﷺ was the best of people in character."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "أَهْلًا",
+       "en": "welcome"
+      },
+      {
+       "ar": "نَوَادِر",
+       "en": "rare stories"
+      },
+      {
+       "ar": "بِسُرُورٍ",
+       "en": "with pleasure"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَنْ هَذَا الضَّيْفُ؟",
+       "en": "Who is this guest?",
+       "answer": {
+        "ar": "أَخُو الْأَبِ إِبْرَاهِيمُ.",
+        "en": "The father's brother Ibrahim."
+       }
+      },
+      {
+       "ar": "مَاذَا يَحْكِي؟",
+       "en": "What does he tell?",
+       "answer": {
+        "ar": "نَوَادِرَ طَيِّبَةً.",
+        "en": "Good rare stories."
+       }
+      },
+      {
+       "ar": "مَتَى يَحْكِي؟",
+       "en": "When does he tell?",
+       "answer": {
+        "ar": "بَعْدَ الْعَشَاءِ.",
+        "en": "After dinner."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "فِي الْمَدْرَسَةِ",
+      "en": "At school"
+     },
+     "lines": [
+      {
+       "ar": "مَنِ الْمُعَلِّمُ الْجَدِيدُ؟",
+       "en": "Who is the new teacher?"
+      },
+      {
+       "ar": "الْمُعَلِّمُ الْجَدِيدُ سَامِي.",
+       "en": "The new teacher is Sami."
+      },
+      {
+       "ar": "وَهَلْ يَمْزَحُ مَعَكُمْ؟",
+       "en": "And does he joke with you?"
+      },
+      {
+       "ar": "نَعَمْ، يَمْزَحُ وَلَا يُسِيءُ.",
+       "en": "Yes, he jokes and does not offend."
+      },
+      {
+       "ar": "وَهَلْ يَحْكِي قِصَصًا؟",
+       "en": "And does he tell stories?"
+      },
+      {
+       "ar": "يَحْكِي كَثِيرًا عَنِ الْعُلَمَاءِ.",
+       "en": "He tells much about scholars."
+      },
+      {
+       "ar": "أَحْسَنْتَ، فَالْمَعْلُومَةُ فِي قِصَّةٍ تُحْفَظُ سَرِيعًا.",
+       "en": "Well done, for information in a story is memorised quickly."
+      },
+      {
+       "ar": "سَأَحْكِي لِأَخِي مَا سَمِعْتُ.",
+       "en": "I will tell my brother what I heard."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "سَامِي",
+       "en": "Sami"
+      },
+      {
+       "ar": "يُسِيءُ",
+       "en": "offends"
+      },
+      {
+       "ar": "تُحْفَظُ",
+       "en": "is memorised"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَنِ الْمُعَلِّمُ الْجَدِيدُ؟",
+       "en": "Who is the new teacher?",
+       "answer": {
+        "ar": "سَامِي.",
+        "en": "Sami."
+       }
+      },
+      {
+       "ar": "هَلْ يَمْزَحُ؟",
+       "en": "Does he joke?",
+       "answer": {
+        "ar": "نَعَمْ، وَلَا يُسِيءُ.",
+        "en": "Yes, and he does not offend."
+       }
+      },
+      {
+       "ar": "عَمَّنْ يَحْكِي؟",
+       "en": "About whom does he tell?",
+       "answer": {
+        "ar": "عَنِ الْعُلَمَاءِ.",
+        "en": "About scholars."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "بَيْنَ صَدِيقَيْنِ",
+      "en": "Between two friends"
+     },
+     "lines": [
+      {
+       "ar": "مَنِ الْفَائِزُ فِي الْمُسَابَقَةِ؟",
+       "en": "Who is the winner in the competition?"
+      },
+      {
+       "ar": "الْفَائِزُ أَخُونَا يُوسُفُ.",
+       "en": "The winner is our brother Yusuf."
+      },
+      {
+       "ar": "وَهَلْ يَضْحَكُ كَثِيرًا؟",
+       "en": "And does he laugh much?"
+      },
+      {
+       "ar": "يَضْحَكُ قَلِيلًا وَيَعْمَلُ كَثِيرًا.",
+       "en": "He laughs little and works much."
+      },
+      {
+       "ar": "فَأَكْرِمْهُ يَا صَدِيقِي.",
+       "en": "Then honour him, my friend."
+      },
+      {
+       "ar": "سَأُهَنِّئُ الْفَائِزَ يُوسُفَ بِنَفْسِي.",
+       "en": "I will congratulate the winner Yusuf myself."
+      },
+      {
+       "ar": "وَهَلْ تَرْوِي لَنَا مَا فَعَلَ؟",
+       "en": "And will you narrate to us what he did?"
+      },
+      {
+       "ar": "نَعَمْ، أَرْوِي لَكُمُ الْحِكَايَةَ كَامِلَةً.",
+       "en": "Yes, I will narrate the story to you in full."
+      },
+      {
+       "ar": "أَحْسَنْتَ، فَالْحِكَايَةُ تُقَرِّبُ الْقُلُوبَ.",
+       "en": "Well done, for a story brings hearts closer."
+      },
+      {
+       "ar": "وَالْأَخْلَاقُ أَفْضَلُ مِنَ الْجَوَائِزِ.",
+       "en": "And character is better than prizes."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "الْفَائِز",
+       "en": "the winner"
+      },
+      {
+       "ar": "أُهَنِّئُ",
+       "en": "I congratulate"
+      },
+      {
+       "ar": "الْجَوَائِز",
+       "en": "prizes"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَنِ الْفَائِزُ؟",
+       "en": "Who is the winner?",
+       "answer": {
+        "ar": "يُوسُفُ.",
+        "en": "Yusuf."
+       }
+      },
+      {
+       "ar": "كَيْفَ يَضْحَكُ يُوسُفُ؟",
+       "en": "How does Yusuf laugh?",
+       "answer": {
+        "ar": "قَلِيلًا وَيَعْمَلُ كَثِيرًا.",
+        "en": "Little, and he works much."
+       }
+      },
+      {
+       "ar": "مَا أَفْضَلُ مِنَ الْجَوَائِزِ؟",
+       "en": "What is better than prizes?",
+       "answer": {
+        "ar": "الْأَخْلَاقُ.",
+        "en": "Character."
+       }
+      }
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "title": {
+      "ar": "الْأَخْلَاقُ الْحَسَنَةُ",
+      "en": "Good character"
+     },
+     "text": [
+      {
+       "ar": "كَانَ النَّبِيُّ ﷺ أَحْسَنَ النَّاسِ خُلُقًا.",
+       "en": "The Prophet ﷺ was the best of people in character."
+      },
+      {
+       "ar": "وَقَالَ: إِنَّ خِيَارَكُمْ أَحَاسِنُكُمْ أَخْلَاقًا.",
+       "en": "He said: the best of you are the best of you in character."
+      },
+      {
+       "ar": "وَكَانَ يَبْتَسِمُ فِي وُجُوهِ أَصْحَابِهِ، وَيَمْزَحُ وَلَا يَقُولُ إِلَّا حَقًّا.",
+       "en": "He used to smile in the faces of his companions, and joke and say only truth."
+      },
+      {
+       "ar": "وَلَمْ يَكُنْ فَاحِشًا وَلَا مُتَفَحِّشًا.",
+       "en": "He was neither obscene nor coarse."
+      },
+      {
+       "ar": "وَالْأَبُ يَحْكِي لِأَوْلَادِهِ نَوَادِرَ نَافِعَةً.",
+       "en": "The father tells his children beneficial rare stories."
+      },
+      {
+       "ar": "وَالْمُعَلِّمُ يَرْوِي حِكَايَةً فَيُعَلِّمُ الْأَخْلَاقَ.",
+       "en": "The teacher narrates a story and teaches character."
+      },
+      {
+       "ar": "فَالضَّحِكُ الْقَلِيلُ يُرِيحُ الْقَلْبَ وَلَا يُؤْذِي أَحَدًا.",
+       "en": "A little laughter rests the heart and harms no one."
+      },
+      {
+       "ar": "وَالسُّخْرِيَةُ تُؤْذِي وَلَا تَبْنِي.",
+       "en": "Mockery harms and does not build."
+      },
+      {
+       "ar": "فَاجْعَلْ مَجْلِسَكَ مَجْلِسَ ذِكْرٍ وَأَدَبٍ.",
+       "en": "So make your gathering a gathering of remembrance and manners."
+      },
+      {
+       "ar": "وَاعْلَمْ أَنَّ الْأَخْلَاقَ أَفْضَلُ مَا يُعْطِيهِ الْأَبُ لِأَبْنَائِهِ.",
+       "en": "Know that character is the best thing a father gives his sons."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "أَحَاسِن",
+       "en": "the best"
+      },
+      {
+       "ar": "فَاحِش",
+       "en": "obscene"
+      },
+      {
+       "ar": "مُتَفَحِّش",
+       "en": "coarse"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "كَيْفَ كَانَ خُلُقُ النَّبِيِّ ﷺ؟",
+       "en": "How was the Prophet's ﷺ character?",
+       "answer": {
+        "ar": "أَحْسَنَ خُلُقٍ.",
+        "en": "The best character."
+       }
+      },
+      {
+       "ar": "مَنْ خِيَارُ النَّاسِ؟",
+       "en": "Who are the best of people?",
+       "answer": {
+        "ar": "أَحَاسِنُهُمْ أَخْلَاقًا.",
+        "en": "The best of them in character."
+       }
+      },
+      {
+       "ar": "هَلْ كَانَ يَمْزَحُ بِلَا حَقٍّ؟",
+       "en": "Did he joke without truth?",
+       "answer": {
+        "ar": "لَا، يَمْزَحُ وَلَا يَقُولُ إِلَّا حَقًّا.",
+        "en": "No, he joked and said only truth."
+       }
+      },
+      {
+       "ar": "مَا أَثَرُ الضَّحِكِ الْقَلِيلِ؟",
+       "en": "What is the effect of a little laughter?",
+       "answer": {
+        "ar": "يُرِيحُ الْقَلْبَ.",
+        "en": "It rests the heart."
+       }
+      }
+     ]
+    }
+   ],
    "extra": {
     "title": {
-     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
-     "en": "An extension for whoever wants more"
+     "ar": "إِنَّ خِيَارَكُمْ أَحَاسِنُكُمْ أَخْلَاقًا",
+     "en": "The best of you are the best in character"
     },
+    "label": {
+     "ar": "دَرْسٌ دِينِيٌّ إِضَافِيٌّ",
+     "en": "An additional religious lesson"
+    },
+    "memorize": [
+     {
+      "ar": "إِنَّ خِيَارَكُمْ أَحَاسِنُكُمْ أَخْلَاقًا.",
+      "en": "The best of you are the best of you in character.",
+      "pron": "inna khiyārakum aḥāsinukum akhlāqan"
+     },
+     {
+      "ar": "لَمْ يَكُنْ رَسُولُ اللَّهِ ﷺ فَاحِشًا وَلَا مُتَفَحِّشًا.",
+      "en": "The Messenger of Allah ﷺ was neither obscene nor coarse.",
+      "pron": "lam yakun rasūlu allāhi fāḥishan wa lā mutafaḥḥishan"
+     },
+     {
+      "ar": "الْأَخْلَاقُ أَثْقَلُ مَا فِي الْمِيزَانِ.",
+      "en": "Character is the heaviest in the balance.",
+      "pron": "al-akhlāqu athqalu mā fī al-mīzān"
+     },
+     {
+      "ar": "الضَّحِكُ الْقَلِيلُ يُرِيحُ الْقَلْبَ.",
+      "en": "A little laughter rests the heart.",
+      "pron": "al-ḍaḥiku al-qalīlu yurīḥu al-qalb"
+     },
+     {
+      "ar": "لَا نَسْخَرُ مِنْ أَحَدٍ.",
+      "en": "We do not mock anyone.",
+      "pron": "lā naskhar min aḥad"
+     },
+     {
+      "ar": "الْغِيبَةُ حَرَامٌ.",
+      "en": "Backbiting is forbidden.",
+      "pron": "al-ghībatu ḥarām"
+     },
+     {
+      "ar": "حُسْنُ الْخُلُقِ أَسَاسُ الْعَيْشِ.",
+      "en": "Good character is the foundation of living.",
+      "pron": "ḥusnu al-khuluqi asāsu al-ʿaysh"
+     },
+     {
+      "ar": "الْكَلِمَةُ تَبْقَى بَعْدَ صَاحِبِهَا.",
+      "en": "A word remains after its owner.",
+      "pron": "al-kalimatu tabqā baʿda ṣāḥibihā"
+     }
+    ],
     "kind": "article",
-    "text": [],
-    "glossary": [],
-    "questions": [],
-    "practice": [],
-    "mistakes": []
+    "text": [
+     {
+      "ar": "الْأَخْلَاقُ أَثْقَلُ مَا فِي مِيزَانِ الْعَبْدِ.",
+      "en": "Character is the heaviest thing in the servant's balance."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: لَمْ يَكُنْ رَسُولُ اللَّهِ ﷺ فَاحِشًا وَلَا مُتَفَحِّشًا، وَإِنَّهُ كَانَ يَقُولُ: إِنَّ خِيَارَكُمْ أَحَاسِنُكُمْ أَخْلَاقًا.",
+      "en": "The Prophet ﷺ was not obscene nor coarse, and he used to say: the best of you are the best of you in character.",
+      "source": {
+       "ar": "صحيح البخاري ٦٠٣٥",
+       "en": "Sahih al-Bukhari 6035",
+       "url": "https://sunnah.com/bukhari:6035"
+      }
+     },
+     {
+      "ar": "فَالْخُلُقُ الْحَسَنُ يُثْقِلُ الْمِيزَانَ يَوْمَ الْقِيَامَةِ.",
+      "en": "Good character weighs down the balance on the Day of Resurrection."
+     },
+     {
+      "ar": "وَالضَّحِكُ الْقَلِيلُ يُرِيحُ، وَالسُّخْرِيَةُ تُؤْذِي.",
+      "en": "A little laughter rests, and mockery harms."
+     },
+     {
+      "ar": "وَالنَّادِرَةُ الطَّيِّبَةُ تُقَرِّبُ الْقُلُوبَ.",
+      "en": "A good rare story brings hearts closer."
+     },
+     {
+      "ar": "فَاحْكِ وَلَا تَكْذِبْ، وَاضْحَكْ وَلَا تُؤْذِ.",
+      "en": "So tell and do not lie, and laugh and do not harm."
+     },
+     {
+      "ar": "وَلَا تَحْكِ حِكَايَةً فِيهَا إِسَاءَةٌ إِلَى أَحَدٍ.",
+      "en": "And do not tell a story containing offence to anyone."
+     },
+     {
+      "ar": "وَاعْلَمْ أَنَّ الْكَلِمَةَ تَبْقَى بَعْدَ صَاحِبِهَا.",
+      "en": "Know that a word remains after its owner."
+     },
+     {
+      "ar": "فَأَحْسِنْ كَلِمَتَكَ، فَإِنَّهَا إِمَّا لَكَ أَوْ عَلَيْكَ.",
+      "en": "So make your word good, for it is either for you or against you."
+     },
+     {
+      "ar": "وَادْعُ اللهَ أَنْ يُحْسِنَ خُلُقَكَ كَمَا أَحْسَنَ خَلْقَكَ.",
+      "en": "And ask Allah to make your character good as He made your creation good."
+     },
+     {
+      "ar": "فَإِنَّ حُسْنَ الْخُلُقِ أَسَاسُ الْعَيْشِ بَيْنَ النَّاسِ.",
+      "en": "For good character is the foundation of living among people."
+     },
+     {
+      "ar": "وَمَنْ حَسُنَ خُلُقُهُ حَبَّهُ النَّاسُ وَرَضِيَ عَنْهُ رَبُّهُ.",
+      "en": "Whoever's character is good, people love him and his Lord is pleased with him."
+     }
+    ],
+    "glossary": [
+     {
+      "ar": "مِيزَان",
+      "en": "balance"
+     },
+     {
+      "ar": "إِسَاءَة",
+      "en": "offence"
+     },
+     {
+      "ar": "رَضِيَ",
+      "en": "was pleased"
+     }
+    ],
+    "questions": [
+     {
+      "ar": "مَا أَثْقَلُ مَا فِي الْمِيزَانِ؟",
+      "en": "What is the heaviest in the balance?",
+      "answer": {
+       "ar": "الْأَخْلَاقُ.",
+       "en": "Character."
+      }
+     },
+     {
+      "ar": "مَا الْحَدِيثُ فِي الدَّرْسِ؟",
+      "en": "What is the hadith in the lesson?",
+      "answer": {
+       "ar": "إِنَّ خِيَارَكُمْ أَحَاسِنُكُمْ أَخْلَاقًا.",
+       "en": "The best of you are the best of you in character."
+      }
+     },
+     {
+      "ar": "هَلْ كَانَ النَّبِيُّ ﷺ فَاحِشًا؟",
+      "en": "Was the Prophet ﷺ obscene?",
+      "answer": {
+       "ar": "لَا، وَلَا مُتَفَحِّشًا.",
+       "en": "No, nor coarse."
+      }
+     },
+     {
+      "ar": "مَا أَثَرُ الضَّحِكِ الْقَلِيلِ؟",
+      "en": "What is the effect of a little laughter?",
+      "answer": {
+       "ar": "يُرِيحُ الْقَلْبَ.",
+       "en": "It rests the heart."
+      }
+     },
+     {
+      "ar": "وَمَا أَثَرُ السُّخْرِيَةِ؟",
+      "en": "And what is the effect of mockery?",
+      "answer": {
+       "ar": "تُؤْذِي وَلَا تَبْنِي.",
+       "en": "It harms and does not build."
+      }
+     },
+     {
+      "ar": "مَاذَا تَفْعَلُ النَّادِرَةُ الطَّيِّبَةُ؟",
+      "en": "What does a good rare story do?",
+      "answer": {
+       "ar": "تُقَرِّبُ الْقُلُوبَ.",
+       "en": "It brings hearts closer."
+      }
+     },
+     {
+      "ar": "كَيْفَ نَحْكِي؟",
+      "en": "How do we tell?",
+      "answer": {
+       "ar": "نَحْكِي وَلَا نَكْذِبُ.",
+       "en": "We tell and do not lie."
+      }
+     },
+     {
+      "ar": "هَلْ نَحْكِي حِكَايَةً فِيهَا إِسَاءَةٌ؟",
+      "en": "Do we tell a story containing offence?",
+      "answer": {
+       "ar": "لَا.",
+       "en": "No."
+      }
+     },
+     {
+      "ar": "مَا يَبْقَى بَعْدَ صَاحِبِ الْكَلِمَةِ؟",
+      "en": "What remains after the speaker of a word?",
+      "answer": {
+       "ar": "الْكَلِمَةُ.",
+       "en": "The word."
+      }
+     },
+     {
+      "ar": "مَاذَا نَسْأَلُ اللهَ فِي الْخُلُقِ؟",
+      "en": "What do we ask Allah about character?",
+      "answer": {
+       "ar": "أَنْ يُحْسِنَ خُلُقَنَا.",
+       "en": "To make our character good."
+      }
+     },
+     {
+      "ar": "مَا أَسَاسُ الْعَيْشِ بَيْنَ النَّاسِ؟",
+      "en": "What is the foundation of living among people?",
+      "answer": {
+       "ar": "حُسْنُ الْخُلُقِ.",
+       "en": "Good character."
+      }
+     },
+     {
+      "ar": "مَاذَا يَنَالُ مَنْ حَسُنَ خُلُقُهُ؟",
+      "en": "What does one of good character obtain?",
+      "answer": {
+       "ar": "مَحَبَّةَ النَّاسِ وَرِضَا رَبِّهِ.",
+       "en": "People's love and his Lord's pleasure."
+      }
+     },
+     {
+      "ar": "كَيْفَ يُعَامَلُ الضَّيْفُ؟",
+      "en": "How is the guest treated?",
+      "answer": {
+       "ar": "بِالْإِكْرَامِ وَالِابْتِسَامِ.",
+       "en": "With honour and a smile."
+      }
+     }
+    ],
+    "practice": [
+     {
+      "prompt": {
+       "ar": "قَالَ لَكَ صَاحِبٌ: سَأَحْكِي نَادِرَةً فِيهَا سُخْرِيَةٌ، مَاذَا تَقُولُ؟",
+       "en": "A friend said: I will tell a story with mockery in it; what do you say?"
+      },
+      "answer": {
+       "ar": "لَا نَسْخَرُ، فَالْحِكَايَةُ بِلَا إِسَاءَةٍ.",
+       "en": "We do not mock, so the story is without offence."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "ضَيْفٌ جَاءَكَ، كَيْفَ تُكْرِمُهُ؟",
+       "en": "A guest came; how do you honour him?"
+      },
+      "answer": {
+       "ar": "أَبْتَسِمُ وَأُقَدِّمُ لَهُ الطَّعَامَ.",
+       "en": "I smile and offer him food."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُعَلِّمُ ابْنَكَ حُسْنَ الْخُلُقِ؟",
+       "en": "How do you teach your son good character?"
+      },
+      "answer": {
+       "ar": "بِالْقُدْوَةِ وَالْحِكَايَةِ الطَّيِّبَةِ.",
+       "en": "By example and a good story."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَخُوكَ أَخْطَأَ فِي حَقِّكَ، مَاذَا تَفْعَلُ؟",
+       "en": "Your brother wronged you; what do you do?"
+      },
+      "answer": {
+       "ar": "أَعْفُو عَنْهُ وَأُحْسِنُ إِلَيْهِ.",
+       "en": "I pardon him and treat him well."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا تَقُولُ لِمَنْ يَحْكِي عَنْ عُيُوبِ النَّاسِ؟",
+       "en": "What do you say to one who tells of people's faults?"
+      },
+      "answer": {
+       "ar": "اِتَّقِ اللهَ، فَالْغِيبَةُ حَرَامٌ.",
+       "en": "Fear Allah, for backbiting is forbidden."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تَرُدُّ عَلَى مَنْ يُسِيءُ إِلَيْكَ؟",
+       "en": "How do you reply to one who treats you badly?"
+      },
+      "answer": {
+       "ar": "بِالْإِحْسَانِ وَالْكَلَامِ الطَّيِّبِ.",
+       "en": "With good and kind words."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا تَقُولُ لِمَنْ يَقُولُ: الضَّحِكُ الْكَثِيرُ خُلُقٌ حَسَنٌ؟",
+       "en": "What do you say to one who says: much laughter is good character?"
+      },
+      "answer": {
+       "ar": "الضَّحِكُ الْكَثِيرُ يُذْهِبُ الْهَيْبَةَ، وَالْقَلِيلُ يُرِيحُ.",
+       "en": "Much laughter removes dignity, and a little rests."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تَجْعَلُ مَجْلِسَكَ مَجْلِسَ أَدَبٍ؟",
+       "en": "How do you make your gathering a gathering of manners?"
+      },
+      "answer": {
+       "ar": "بِالْكَلَامِ الطَّيِّبِ وَتَرْكِ الْغِيبَةِ.",
+       "en": "With kind words and leaving backbiting."
+      }
+     }
+    ],
+    "mistakes": [
+     {
+      "wrong": "السُّخْرِيَةُ خُلُقٌ حَسَنٌ.",
+      "right": "السُّخْرِيَةُ أَذًى لَا خُلُقٌ.",
+      "note": {
+       "ar": "السُّخْرِيَةُ أَذًى لَا خُلُقٌ.",
+       "en": "Mockery is harm, not character."
+      }
+     },
+     {
+      "wrong": "الضَّحِكُ الْكَثِيرُ يَرْفَعُ الْقَدْرَ.",
+      "right": "الضَّحِكُ الْكَثِيرُ يُذْهِبُ الْهَيْبَةَ.",
+      "note": {
+       "ar": "الضَّحِكُ الْكَثِيرُ يُذْهِبُ الْهَيْبَةَ.",
+       "en": "Much laughter removes dignity."
+      }
+     },
+     {
+      "wrong": "الْغِيبَةُ حَدِيثٌ مُمْتِعٌ.",
+      "right": "الْغِيبَةُ حَرَامٌ.",
+      "note": {
+       "ar": "الْغِيبَةُ حَرَامٌ.",
+       "en": "Backbiting is forbidden."
+      }
+     },
+     {
+      "wrong": "الْخُلُقُ لَا يُؤَثِّرُ فِي الْمِيزَانِ.",
+      "right": "الْخُلُقُ أَثْقَلُ مَا فِي الْمِيزَانِ.",
+      "note": {
+       "ar": "الْخُلُقُ أَثْقَلُ مَا فِي الْمِيزَانِ.",
+       "en": "Character is the heaviest in the balance."
+      }
+     }
+    ]
    },
    "quran": {
     "ref": "19:2",
@@ -20888,37 +22858,463 @@
    "review": {
     "words": [
      {
-      "ar": "نَادِرَة",
-      "en": "an anecdote"
+      "ar": "بَدَل",
+      "en": "the appositive"
      },
      {
-      "ar": "حِكَايَة",
-      "en": "a tale"
+      "ar": "مُبْدَلٌ مِنْهُ",
+      "en": "the substituted noun"
      },
      {
-      "ar": "مِزَاح",
+      "ar": "يَضْحَكُ",
+      "en": "he laughs"
+     },
+     {
+      "ar": "يَمْزَحُ",
+      "en": "he jokes"
+     },
+     {
+      "ar": "يَحْكِي",
+      "en": "he tells"
+     },
+     {
+      "ar": "يَرْوِي",
+      "en": "he narrates"
+     },
+     {
+      "ar": "أَخْلَاق",
+      "en": "character"
+     },
+     {
+      "ar": "مُزَاح",
       "en": "joking"
-     },
-     {
-      "ar": "ذَكَاء",
-      "en": "intelligence"
      }
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": [],
+    "vocab": [
+     {
+      "ar": "إِنَّ خِيَارَكُمْ أَحَاسِنُكُمْ أَخْلَاقًا.",
+      "en": "The best of you are the best of you in character.",
+      "pron": "inna khiyārakum aḥāsinukum akhlāqan"
+     },
+     {
+      "ar": "لَمْ يَكُنْ رَسُولُ اللَّهِ ﷺ فَاحِشًا وَلَا مُتَفَحِّشًا.",
+      "en": "The Messenger of Allah ﷺ was neither obscene nor coarse.",
+      "pron": "lam yakun rasūlu allāhi fāḥishan wa lā mutafaḥḥishan"
+     },
+     {
+      "ar": "الْأَخْلَاقُ أَثْقَلُ مَا فِي الْمِيزَانِ.",
+      "en": "Character is the heaviest in the balance.",
+      "pron": "al-akhlāqu athqalu mā fī al-mīzān"
+     },
+     {
+      "ar": "الضَّحِكُ الْقَلِيلُ يُرِيحُ الْقَلْبَ.",
+      "en": "A little laughter rests the heart.",
+      "pron": "al-ḍaḥiku al-qalīlu yurīḥu al-qalb"
+     },
+     {
+      "ar": "لَا نَسْخَرُ مِنْ أَحَدٍ.",
+      "en": "We do not mock anyone.",
+      "pron": "lā naskhar min aḥad"
+     },
+     {
+      "ar": "الْغِيبَةُ حَرَامٌ.",
+      "en": "Backbiting is forbidden.",
+      "pron": "al-ghībatu ḥarām"
+     },
+     {
+      "ar": "حُسْنُ الْخُلُقِ أَسَاسُ الْعَيْشِ.",
+      "en": "Good character is the foundation of living.",
+      "pron": "ḥusnu al-khuluqi asāsu al-ʿaysh"
+     },
+     {
+      "ar": "الْكَلِمَةُ تَبْقَى بَعْدَ صَاحِبِهَا.",
+      "en": "A word remains after its owner.",
+      "pron": "al-kalimatu tabqā baʿda ṣāḥibihā"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الْأَخْلَاقُ أَثْقَلُ مَا فِي مِيزَانِ الْعَبْدِ.",
+      "en": "Character is the heaviest thing in the servant's balance."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: لَمْ يَكُنْ رَسُولُ اللَّهِ ﷺ فَاحِشًا وَلَا مُتَفَحِّشًا، وَإِنَّهُ كَانَ يَقُولُ: إِنَّ خِيَارَكُمْ أَحَاسِنُكُمْ أَخْلَاقًا.",
+      "en": "The Prophet ﷺ was not obscene nor coarse, and he used to say: the best of you are the best of you in character.",
+      "source": {
+       "ar": "صحيح البخاري ٦٠٣٥",
+       "en": "Sahih al-Bukhari 6035",
+       "url": "https://sunnah.com/bukhari:6035"
+      }
+     },
+     {
+      "ar": "فَالْخُلُقُ الْحَسَنُ يُثْقِلُ الْمِيزَانَ يَوْمَ الْقِيَامَةِ.",
+      "en": "Good character weighs down the balance on the Day of Resurrection."
+     },
+     {
+      "ar": "وَالضَّحِكُ الْقَلِيلُ يُرِيحُ، وَالسُّخْرِيَةُ تُؤْذِي.",
+      "en": "A little laughter rests, and mockery harms."
+     },
+     {
+      "ar": "وَالنَّادِرَةُ الطَّيِّبَةُ تُقَرِّبُ الْقُلُوبَ.",
+      "en": "A good rare story brings hearts closer."
+     },
+     {
+      "ar": "فَاحْكِ وَلَا تَكْذِبْ، وَاضْحَكْ وَلَا تُؤْذِ.",
+      "en": "So tell and do not lie, and laugh and do not harm."
+     },
+     {
+      "ar": "وَلَا تَحْكِ حِكَايَةً فِيهَا إِسَاءَةٌ إِلَى أَحَدٍ.",
+      "en": "And do not tell a story containing offence to anyone."
+     },
+     {
+      "ar": "وَاعْلَمْ أَنَّ الْكَلِمَةَ تَبْقَى بَعْدَ صَاحِبِهَا.",
+      "en": "Know that a word remains after its owner."
+     },
+     {
+      "ar": "فَأَحْسِنْ كَلِمَتَكَ، فَإِنَّهَا إِمَّا لَكَ أَوْ عَلَيْكَ.",
+      "en": "So make your word good, for it is either for you or against you."
+     },
+     {
+      "ar": "وَادْعُ اللهَ أَنْ يُحْسِنَ خُلُقَكَ كَمَا أَحْسَنَ خَلْقَكَ.",
+      "en": "And ask Allah to make your character good as He made your creation good."
+     },
+     {
+      "ar": "فَإِنَّ حُسْنَ الْخُلُقِ أَسَاسُ الْعَيْشِ بَيْنَ النَّاسِ.",
+      "en": "For good character is the foundation of living among people."
+     },
+     {
+      "ar": "وَمَنْ حَسُنَ خُلُقُهُ حَبَّهُ النَّاسُ وَرَضِيَ عَنْهُ رَبُّهُ.",
+      "en": "Whoever's character is good, people love him and his Lord is pleased with him."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا أَثْقَلُ مَا فِي الْمِيزَانِ؟",
+       "en": "What is the heaviest in the balance?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الْأَخْلَاقُ.",
+       "en": "Character."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الْحَدِيثُ فِي الدَّرْسِ؟",
+       "en": "What is the hadith in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "إِنَّ خِيَارَكُمْ أَحَاسِنُكُمْ أَخْلَاقًا.",
+       "en": "The best of you are the best of you in character."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ كَانَ النَّبِيُّ ﷺ فَاحِشًا؟",
+       "en": "Was the Prophet ﷺ obscene?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، وَلَا مُتَفَحِّشًا.",
+       "en": "No, nor coarse."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَثَرُ الضَّحِكِ الْقَلِيلِ؟",
+       "en": "What is the effect of a little laughter?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُرِيحُ الْقَلْبَ.",
+       "en": "It rests the heart."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "وَمَا أَثَرُ السُّخْرِيَةِ؟",
+       "en": "And what is the effect of mockery?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تُؤْذِي وَلَا تَبْنِي.",
+       "en": "It harms and does not build."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا تَفْعَلُ النَّادِرَةُ الطَّيِّبَةُ؟",
+       "en": "What does a good rare story do?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تُقَرِّبُ الْقُلُوبَ.",
+       "en": "It brings hearts closer."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ نَحْكِي؟",
+       "en": "How do we tell?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَحْكِي وَلَا نَكْذِبُ.",
+       "en": "We tell and do not lie."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ نَحْكِي حِكَايَةً فِيهَا إِسَاءَةٌ؟",
+       "en": "Do we tell a story containing offence?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا.",
+       "en": "No."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا يَبْقَى بَعْدَ صَاحِبِ الْكَلِمَةِ؟",
+       "en": "What remains after the speaker of a word?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الْكَلِمَةُ.",
+       "en": "The word."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا نَسْأَلُ اللهَ فِي الْخُلُقِ؟",
+       "en": "What do we ask Allah about character?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ يُحْسِنَ خُلُقَنَا.",
+       "en": "To make our character good."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَسَاسُ الْعَيْشِ بَيْنَ النَّاسِ؟",
+       "en": "What is the foundation of living among people?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "حُسْنُ الْخُلُقِ.",
+       "en": "Good character."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يَنَالُ مَنْ حَسُنَ خُلُقُهُ؟",
+       "en": "What does one of good character obtain?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَحَبَّةَ النَّاسِ وَرِضَا رَبِّهِ.",
+       "en": "People's love and his Lord's pleasure."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُعَامَلُ الضَّيْفُ؟",
+       "en": "How is the guest treated?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِالْإِكْرَامِ وَالِابْتِسَامِ.",
+       "en": "With honour and a smile."
+      }
+     }
+    ],
     "title": {
-     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
-     "en": "An extension for whoever wants more"
+     "ar": "إِنَّ خِيَارَكُمْ أَحَاسِنُكُمْ أَخْلَاقًا",
+     "en": "The best of you are the best in character"
     }
    },
+   "practice": [
+    {
+     "prompt": {
+      "ar": "قَالَ لَكَ صَاحِبٌ: سَأَحْكِي نَادِرَةً فِيهَا سُخْرِيَةٌ، مَاذَا تَقُولُ؟",
+      "en": "A friend said: I will tell a story with mockery in it; what do you say?"
+     },
+     "answer": {
+      "ar": "لَا نَسْخَرُ، فَالْحِكَايَةُ بِلَا إِسَاءَةٍ.",
+      "en": "We do not mock, so the story is without offence."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "ضَيْفٌ جَاءَكَ، كَيْفَ تُكْرِمُهُ؟",
+      "en": "A guest came; how do you honour him?"
+     },
+     "answer": {
+      "ar": "أَبْتَسِمُ وَأُقَدِّمُ لَهُ الطَّعَامَ.",
+      "en": "I smile and offer him food."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "كَيْفَ تُعَلِّمُ ابْنَكَ حُسْنَ الْخُلُقِ؟",
+      "en": "How do you teach your son good character?"
+     },
+     "answer": {
+      "ar": "بِالْقُدْوَةِ وَالْحِكَايَةِ الطَّيِّبَةِ.",
+      "en": "By example and a good story."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "أَخُوكَ أَخْطَأَ فِي حَقِّكَ، مَاذَا تَفْعَلُ؟",
+      "en": "Your brother wronged you; what do you do?"
+     },
+     "answer": {
+      "ar": "أَعْفُو عَنْهُ وَأُحْسِنُ إِلَيْهِ.",
+      "en": "I pardon him and treat him well."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "مَا تَقُولُ لِمَنْ يَحْكِي عَنْ عُيُوبِ النَّاسِ؟",
+      "en": "What do you say to one who tells of people's faults?"
+     },
+     "answer": {
+      "ar": "اِتَّقِ اللهَ، فَالْغِيبَةُ حَرَامٌ.",
+      "en": "Fear Allah, for backbiting is forbidden."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "كَيْفَ تَرُدُّ عَلَى مَنْ يُسِيءُ إِلَيْكَ؟",
+      "en": "How do you reply to one who treats you badly?"
+     },
+     "answer": {
+      "ar": "بِالْإِحْسَانِ وَالْكَلَامِ الطَّيِّبِ.",
+      "en": "With good and kind words."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "مَاذَا تَقُولُ لِمَنْ يَقُولُ: الضَّحِكُ الْكَثِيرُ خُلُقٌ حَسَنٌ؟",
+      "en": "What do you say to one who says: much laughter is good character?"
+     },
+     "answer": {
+      "ar": "الضَّحِكُ الْكَثِيرُ يُذْهِبُ الْهَيْبَةَ، وَالْقَلِيلُ يُرِيحُ.",
+      "en": "Much laughter removes dignity, and a little rests."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "كَيْفَ تَجْعَلُ مَجْلِسَكَ مَجْلِسَ أَدَبٍ؟",
+      "en": "How do you make your gathering a gathering of manners?"
+     },
+     "answer": {
+      "ar": "بِالْكَلَامِ الطَّيِّبِ وَتَرْكِ الْغِيبَةِ.",
+      "en": "With kind words and leaving backbiting."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "السُّخْرِيَةُ خُلُقٌ حَسَنٌ.",
+     "right": "السُّخْرِيَةُ أَذًى لَا خُلُقٌ.",
+     "note": {
+      "ar": "السُّخْرِيَةُ أَذًى لَا خُلُقٌ.",
+      "en": "Mockery is harm, not character."
+     }
+    },
+    {
+     "wrong": "الضَّحِكُ الْكَثِيرُ يَرْفَعُ الْقَدْرَ.",
+     "right": "الضَّحِكُ الْكَثِيرُ يُذْهِبُ الْهَيْبَةَ.",
+     "note": {
+      "ar": "الضَّحِكُ الْكَثِيرُ يُذْهِبُ الْهَيْبَةَ.",
+      "en": "Much laughter removes dignity."
+     }
+    },
+    {
+     "wrong": "الْغِيبَةُ حَدِيثٌ مُمْتِعٌ.",
+     "right": "الْغِيبَةُ حَرَامٌ.",
+     "note": {
+      "ar": "الْغِيبَةُ حَرَامٌ.",
+      "en": "Backbiting is forbidden."
+     }
+    },
+    {
+     "wrong": "الْخُلُقُ لَا يُؤَثِّرُ فِي الْمِيزَانِ.",
+     "right": "الْخُلُقُ أَثْقَلُ مَا فِي الْمِيزَانِ.",
+     "note": {
+      "ar": "الْخُلُقُ أَثْقَلُ مَا فِي الْمِيزَانِ.",
+      "en": "Character is the heaviest in the balance."
+     }
+    }
+   ],
+   "extra_text": [
+    {
+     "ar": "الْأَخْلَاقُ أَثْقَلُ مَا فِي مِيزَانِ الْعَبْدِ.",
+     "en": "Character is the heaviest thing in the servant's balance."
+    },
+    {
+     "ar": "وَقَالَ النَّبِيُّ ﷺ: لَمْ يَكُنْ رَسُولُ اللَّهِ ﷺ فَاحِشًا وَلَا مُتَفَحِّشًا، وَإِنَّهُ كَانَ يَقُولُ: إِنَّ خِيَارَكُمْ أَحَاسِنُكُمْ أَخْلَاقًا.",
+     "en": "The Prophet ﷺ was not obscene nor coarse, and he used to say: the best of you are the best of you in character.",
+     "source": {
+      "ar": "صحيح البخاري ٦٠٣٥",
+      "en": "Sahih al-Bukhari 6035",
+      "url": "https://sunnah.com/bukhari:6035"
+     }
+    },
+    {
+     "ar": "فَالْخُلُقُ الْحَسَنُ يُثْقِلُ الْمِيزَانَ يَوْمَ الْقِيَامَةِ.",
+     "en": "Good character weighs down the balance on the Day of Resurrection."
+    },
+    {
+     "ar": "وَالضَّحِكُ الْقَلِيلُ يُرِيحُ، وَالسُّخْرِيَةُ تُؤْذِي.",
+     "en": "A little laughter rests, and mockery harms."
+    },
+    {
+     "ar": "وَالنَّادِرَةُ الطَّيِّبَةُ تُقَرِّبُ الْقُلُوبَ.",
+     "en": "A good rare story brings hearts closer."
+    },
+    {
+     "ar": "فَاحْكِ وَلَا تَكْذِبْ، وَاضْحَكْ وَلَا تُؤْذِ.",
+     "en": "So tell and do not lie, and laugh and do not harm."
+    },
+    {
+     "ar": "وَلَا تَحْكِ حِكَايَةً فِيهَا إِسَاءَةٌ إِلَى أَحَدٍ.",
+     "en": "And do not tell a story containing offence to anyone."
+    },
+    {
+     "ar": "وَاعْلَمْ أَنَّ الْكَلِمَةَ تَبْقَى بَعْدَ صَاحِبِهَا.",
+     "en": "Know that a word remains after its owner."
+    },
+    {
+     "ar": "فَأَحْسِنْ كَلِمَتَكَ، فَإِنَّهَا إِمَّا لَكَ أَوْ عَلَيْكَ.",
+     "en": "So make your word good, for it is either for you or against you."
+    },
+    {
+     "ar": "وَادْعُ اللهَ أَنْ يُحْسِنَ خُلُقَكَ كَمَا أَحْسَنَ خَلْقَكَ.",
+     "en": "And ask Allah to make your character good as He made your creation good."
+    },
+    {
+     "ar": "فَإِنَّ حُسْنَ الْخُلُقِ أَسَاسُ الْعَيْشِ بَيْنَ النَّاسِ.",
+     "en": "For good character is the foundation of living among people."
+    },
+    {
+     "ar": "وَمَنْ حَسُنَ خُلُقُهُ حَبَّهُ النَّاسُ وَرَضِيَ عَنْهُ رَبُّهُ.",
+     "en": "Whoever's character is good, people love him and his Lord is pleased with him."
+    }
+   ],
    "vocabStat": {
-    "new": 22,
-    "total": 2336,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2336 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2336."
+    "new": 25,
+    "total": 2342,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 25 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2342 كَلِمَةً.",
+    "en": "You have learned 25 new words in this lesson, and your total is now 2342."
    }
   },
   {
@@ -21062,9 +23458,69 @@
      "en": "exaggeration",
      "pron": "mubālagha",
      "audio": "b2-15-w22.mp3"
+    },
+    {
+     "ar": "تَوْكِيد",
+     "en": "emphasis",
+     "pron": "tawkīd"
+    },
+    {
+     "ar": "مُؤَكَّد",
+     "en": "the emphasized word",
+     "pron": "muʾakkad"
+    },
+    {
+     "ar": "نَفْس",
+     "en": "self, the very",
+     "pron": "nafs"
     }
    ],
-   "context": [],
+   "context": [
+    {
+     "ar": "جَاءَ الْأَمِيرُ نَفْسُهُ.",
+     "en": "The prince himself came."
+    },
+    {
+     "ar": "قَرَأْتُ الْكِتَابَ كُلَّهُ.",
+     "en": "I read the whole book."
+    },
+    {
+     "ar": "حَضَرَ الطُّلَّابُ جَمِيعُهُمْ.",
+     "en": "The students, all of them, attended."
+    },
+    {
+     "ar": "إِنَّ الْعِلْمَ نُورٌ، إِنَّ الْعِلْمَ نُورٌ.",
+     "en": "Knowledge is light, knowledge is light."
+    },
+    {
+     "ar": "رَأَيْتُ الْمُعَلِّمَ نَفْسَهُ فِي الْمَكْتَبَةِ.",
+     "en": "I saw the teacher himself in the library."
+    },
+    {
+     "ar": "سَافَرَ الْحَجُّ كِلَاهُمَا.",
+     "en": "Both of the pilgrims travelled."
+    },
+    {
+     "ar": "قَدْ قَامَ الْمُسَافِرُ، قَدْ قَامَ.",
+     "en": "The traveller stood, he stood."
+    },
+    {
+     "ar": "الْبَيْتُ كُلُّهُ نَظِيفٌ.",
+     "en": "The whole house is clean."
+    },
+    {
+     "ar": "جَاءَ الضَّيْفَانِ كِلَاهُمَا.",
+     "en": "Both guests came."
+    },
+    {
+     "ar": "إِنَّ الصَّلَاةَ عِمَادُ الدِّينِ.",
+     "en": "Prayer is the pillar of the religion."
+    },
+    {
+     "ar": "أَكْرَمْتُ الْجِيرَانَ أَجْمَعِينَ.",
+     "en": "I honoured the neighbours, all of them."
+    }
+   ],
    "rule": {
     "title": {
      "ar": "التَّوْكِيدُ",
@@ -21106,6 +23562,22 @@
      {
       "ar": "حَفِظَ الطُّلَّابُ القُرْآنَ كُلَّهُ.",
       "en": "The students memorised the whole Quran."
+     },
+     {
+      "ar": "حَضَرَ الْمُدِيرُ نَفْسُهُ.",
+      "en": "The director himself attended."
+     },
+     {
+      "ar": "قَرَأْتُ الْقُرْآنَ كُلَّهُ.",
+      "en": "I read the whole Quran."
+     },
+     {
+      "ar": "إِنَّ اللهَ غَفُورٌ رَحِيمٌ.",
+      "en": "Allah is forgiving, merciful."
+     },
+     {
+      "ar": "جَاءَ الصَّحَابَةُ أَجْمَعُونَ.",
+      "en": "The companions came, all of them."
      }
     ]
    },
@@ -21335,19 +23807,697 @@
      }
     }
    ],
-   "dialogue": [],
-   "reading": [],
+   "dialogue": [
+    {
+     "title": {
+      "ar": "فِي الْمَجْلِسِ",
+      "en": "In the gathering"
+     },
+     "lines": [
+      {
+       "ar": "هَلْ حَضَرَ الشَّيْخُ؟",
+       "en": "Did the sheikh attend?"
+      },
+      {
+       "ar": "نَعَمْ، حَضَرَ الشَّيْخُ نَفْسُهُ.",
+       "en": "Yes, the sheikh himself attended."
+      },
+      {
+       "ar": "وَهَلْ قَرَأَ الْكِتَابَ كُلَّهُ؟",
+       "en": "And did he read the whole book?"
+      },
+      {
+       "ar": "قَرَأَهُ كُلَّهُ وَلَمْ يَتْرُكْ صَفْحَةً.",
+       "en": "He read it all and left no page."
+      },
+      {
+       "ar": "وَهَلْ جَاءَ الطُّلَّابُ جَمِيعُهُمْ؟",
+       "en": "And did the students, all of them, come?"
+      },
+      {
+       "ar": "جَاءُوا أَجْمَعُونَ.",
+       "en": "They came, all of them."
+      },
+      {
+       "ar": "أَحْسَنْتَ، فَالتَّوْكِيدُ يُثَبِّتُ الْمَعْنَى فِي الْقَلْبِ.",
+       "en": "Well done, for emphasis fixes the meaning in the heart."
+      },
+      {
+       "ar": "وَهَلْ نُؤَكِّدُ بِالتَّكْرَارِ أَيْضًا؟",
+       "en": "And do we also emphasise by repetition?"
+      },
+      {
+       "ar": "نَعَمْ، نَقُولُ: إِنَّ الْعِلْمَ نُورٌ، إِنَّ الْعِلْمَ نُورٌ.",
+       "en": "Yes, we say: knowledge is light, knowledge is light."
+      },
+      {
+       "ar": "فَهِمْتُ الْقَاعِدَةَ.",
+       "en": "I have understood the rule."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "حَضَرَ",
+       "en": "attended"
+      },
+      {
+       "ar": "يُثَبِّتُ",
+       "en": "fixes"
+      },
+      {
+       "ar": "نُؤَكِّدُ",
+       "en": "we emphasise"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَنْ حَضَرَ؟",
+       "en": "Who attended?",
+       "answer": {
+        "ar": "الشَّيْخُ نَفْسُهُ.",
+        "en": "The sheikh himself."
+       }
+      },
+      {
+       "ar": "كَيْفَ قَرَأَ الْكِتَابَ؟",
+       "en": "How did he read the book?",
+       "answer": {
+        "ar": "قَرَأَهُ كُلَّهُ.",
+        "en": "He read it all."
+       }
+      },
+      {
+       "ar": "بِمَ نُؤَكِّدُ أَيْضًا؟",
+       "en": "With what else do we emphasise?",
+       "answer": {
+        "ar": "بِالتَّكْرَارِ.",
+        "en": "By repetition."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "فِي الْمَدْرَسَةِ",
+      "en": "At school"
+     },
+     "lines": [
+      {
+       "ar": "هَلْ فَهِمَ الطُّلَّابُ الدَّرْسَ كُلَّهُ؟",
+       "en": "Did the students understand the whole lesson?"
+      },
+      {
+       "ar": "نَعَمْ، فَهِمُوهُ كُلَّهُ.",
+       "en": "Yes, they understood it all."
+      },
+      {
+       "ar": "وَمَنْ شَرَحَهُ لَهُمْ؟",
+       "en": "And who explained it to them?"
+      },
+      {
+       "ar": "الْمُعَلِّمُ نَفْسُهُ شَرَحَهُ.",
+       "en": "The teacher himself explained it."
+      },
+      {
+       "ar": "وَهَلْ حَضَرَ الْمُدِيرُ؟",
+       "en": "And did the director attend?"
+      },
+      {
+       "ar": "حَضَرَ هُوَ نَفْسُهُ وَأَثْنَى عَلَيْهِمْ.",
+       "en": "He himself attended and praised them."
+      },
+      {
+       "ar": "أَحْسَنْتُمْ جَمِيعًا.",
+       "en": "Well done, all of you."
+      },
+      {
+       "ar": "شُكْرًا، وَسَنُرَاجِعُ الدَّرْسَ كُلَّهُ غَدًا.",
+       "en": "Thank you, and we will review the whole lesson tomorrow."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "شَرَحَهُ",
+       "en": "explained it"
+      },
+      {
+       "ar": "أَثْنَى",
+       "en": "praised"
+      },
+      {
+       "ar": "نُرَاجِعُ",
+       "en": "we review"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "هَلْ فَهِمُوا الدَّرْسَ كُلَّهُ؟",
+       "en": "Did they understand the whole lesson?",
+       "answer": {
+        "ar": "نَعَمْ.",
+        "en": "Yes."
+       }
+      },
+      {
+       "ar": "مَنْ شَرَحَهُ؟",
+       "en": "Who explained it?",
+       "answer": {
+        "ar": "الْمُعَلِّمُ نَفْسُهُ.",
+        "en": "The teacher himself."
+       }
+      },
+      {
+       "ar": "مَاذَا فَعَلَ الْمُدِيرُ؟",
+       "en": "What did the director do?",
+       "answer": {
+        "ar": "حَضَرَ وَأَثْنَى عَلَيْهِمْ.",
+        "en": "He attended and praised them."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "ar": "بَيْنَ أَخَوَيْنِ",
+      "en": "Between two brothers"
+     },
+     "lines": [
+      {
+       "ar": "هَلْ نَظَّفْتَ الْبَيْتَ كُلَّهُ؟",
+       "en": "Did you clean the whole house?"
+      },
+      {
+       "ar": "نَظَّفْتُهُ كُلَّهُ بِنَفْسِي.",
+       "en": "I cleaned it all myself."
+      },
+      {
+       "ar": "وَهَلْ سَاعَدَكَ أَحَدٌ؟",
+       "en": "And did anyone help you?"
+      },
+      {
+       "ar": "سَاعَدَنِي أَخِي نَفْسُهُ.",
+       "en": "My brother himself helped me."
+      },
+      {
+       "ar": "أَحْسَنْتُمَا جَمِيعًا.",
+       "en": "Well done, both of you."
+      },
+      {
+       "ar": "وَسَنُسَاعِدُ أُمَّنَا كِلَانَا.",
+       "en": "And both of us will help our mother."
+      },
+      {
+       "ar": "بَارَكَ اللهُ فِيكُمَا.",
+       "en": "May Allah bless you both."
+      },
+      {
+       "ar": "وَفِيكُمَا بَارَكَ اللهُ.",
+       "en": "And may Allah bless you both."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "نَظَّفْتُهُ",
+       "en": "I cleaned it"
+      },
+      {
+       "ar": "كِلَانَا",
+       "en": "both of us"
+      },
+      {
+       "ar": "فِيكُمَا",
+       "en": "in you both"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَنْ نَظَّفَ الْبَيْتَ؟",
+       "en": "Who cleaned the house?",
+       "answer": {
+        "ar": "الْأَخُ بِنَفْسِهِ.",
+        "en": "The brother himself."
+       }
+      },
+      {
+       "ar": "مَنْ سَاعَدَهُ؟",
+       "en": "Who helped him?",
+       "answer": {
+        "ar": "أَخُوهُ نَفْسُهُ.",
+        "en": "His brother himself."
+       }
+      },
+      {
+       "ar": "مَاذَا سَيَفْعَلَانِ لِأُمِّهِمَا؟",
+       "en": "What will they do for their mother?",
+       "answer": {
+        "ar": "يُسَاعِدَانِهَا كِلَاهُمَا.",
+        "en": "Both will help her."
+       }
+      }
+     ]
+    }
+   ],
+   "reading": [
+    {
+     "title": {
+      "ar": "التَّوْكِيدُ يُثَبِّتُ الْمَعْنَى",
+      "en": "Emphasis fixes the meaning"
+     },
+     "text": [
+      {
+       "ar": "التَّوْكِيدُ تَابِعٌ يُثَبِّتُ الْمَعْنَى فِي نَفْسِ السَّامِعِ.",
+       "en": "Emphasis is a follower word that fixes the meaning in the listener's mind."
+      },
+      {
+       "ar": "وَيَكُونُ لَفْظِيًّا بِتَكْرَارِ اللَّفْظِ نَفْسِهِ.",
+       "en": "It is verbal by repeating the word itself."
+      },
+      {
+       "ar": "كَقَوْلِنَا: قَدْ قَامَ الْمُسَافِرُ، قَدْ قَامَ.",
+       "en": "As in our saying: the traveller stood, he stood."
+      },
+      {
+       "ar": "وَيَكُونُ مَعْنَوِيًّا بِأَلْفَاظٍ مَعْلُومَةٍ: نَفْسُ، عَيْنُ، كُلُّ، جَمِيعُ.",
+       "en": "It is meaning-based with known words: nafs, ʿayn, kull, jamīʿ."
+      },
+      {
+       "ar": "فَنَقُولُ: حَضَرَ الْمُدِيرُ نَفْسُهُ.",
+       "en": "We say: the director himself attended."
+      },
+      {
+       "ar": "وَنَقُولُ: قَرَأْتُ الْكِتَابَ كُلَّهُ.",
+       "en": "We say: I read the whole book."
+      },
+      {
+       "ar": "وَنَقُولُ: جَاءَ الطُّلَّابُ أَجْمَعُونَ.",
+       "en": "We say: the students came, all of them."
+      },
+      {
+       "ar": "وَالْقُرْآنُ يُؤَكِّدُ الْمَعَانِيَ الْعَظِيمَةَ، كَقَوْلِهِ: إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ.",
+       "en": "The Quran emphasises great meanings, as in His saying: Allah is forgiving, merciful."
+      },
+      {
+       "ar": "وَقَالَ النَّبِيُّ ﷺ: إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ.",
+       "en": "The Prophet ﷺ said: Allah is beautiful and loves beauty."
+      },
+      {
+       "ar": "فَالتَّوْكِيدُ يُقَوِّي الْكَلَامَ وَلَا يُطِيلُهُ بِلَا فَائِدَةٍ.",
+       "en": "Emphasis strengthens speech and does not lengthen it without benefit."
+      }
+     ],
+     "glossary": [
+      {
+       "ar": "السَّامِع",
+       "en": "the listener"
+      },
+      {
+       "ar": "أَلْفَاظ",
+       "en": "words"
+      },
+      {
+       "ar": "يُقَوِّي",
+       "en": "strengthens"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَا التَّوْكِيدُ؟",
+       "en": "What is emphasis?",
+       "answer": {
+        "ar": "تَابِعٌ يُثَبِّتُ الْمَعْنَى.",
+        "en": "A follower that fixes the meaning."
+       }
+      },
+      {
+       "ar": "كَيْفَ يَكُونُ التَّوْكِيدُ اللَّفْظِيُّ؟",
+       "en": "How is verbal emphasis?",
+       "answer": {
+        "ar": "بِتَكْرَارِ اللَّفْظِ.",
+        "en": "By repeating the word."
+       }
+      },
+      {
+       "ar": "مَا أَلْفَاظُ التَّوْكِيدِ الْمَعْنَوِيِّ؟",
+       "en": "What are the words of meaning-based emphasis?",
+       "answer": {
+        "ar": "نَفْسُ وَعَيْنُ وَكُلُّ وَجَمِيعُ.",
+        "en": "Nafs, ʿayn, kull and jamīʿ."
+       }
+      },
+      {
+       "ar": "مَا الْحَدِيثُ فِي الدَّرْسِ؟",
+       "en": "What is the hadith in the lesson?",
+       "answer": {
+        "ar": "إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ.",
+        "en": "Allah is beautiful and loves beauty."
+       }
+      }
+     ]
+    }
+   ],
    "extra": {
     "title": {
-     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
-     "en": "An extension for whoever wants more"
+     "ar": "إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ",
+     "en": "Allah is beautiful and loves beauty"
     },
+    "label": {
+     "ar": "دَرْسٌ دِينِيٌّ إِضَافِيٌّ",
+     "en": "An additional religious lesson"
+    },
+    "memorize": [
+     {
+      "ar": "إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ.",
+      "en": "Allah is beautiful and loves beauty.",
+      "pron": "inna allāha jamīlun yuḥibbu al-jamāl"
+     },
+     {
+      "ar": "لَا يَدْخُلُ الْجَنَّةَ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ ذَرَّةٍ مِنْ كِبْرٍ.",
+      "en": "He will not enter Paradise in whose heart is the weight of an atom of arrogance.",
+      "pron": "lā yadkhulu al-jannata man kāna fī qalbihi mithqālu dharratin min kibr"
+     },
+     {
+      "ar": "الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ.",
+      "en": "Arrogance is rejecting the truth and despising people.",
+      "pron": "al-kibru baṭaru al-ḥaqqi wa ghamṭu al-nās"
+     },
+     {
+      "ar": "التَّوَاضُعُ يَرْفَعُ صَاحِبَهُ.",
+      "en": "Humility raises its owner.",
+      "pron": "al-tawāḍuʿu yarfaʿu ṣāḥibah"
+     },
+     {
+      "ar": "الْعِلْمُ يُزِيدُ التَّوَاضُعَ.",
+      "en": "Knowledge increases humility.",
+      "pron": "al-ʿilmu yazīdu al-tawāḍuʿ"
+     },
+     {
+      "ar": "لَا تَحْقِرْ أَحَدًا.",
+      "en": "Do not despise anyone.",
+      "pron": "lā taḥqir aḥadan"
+     },
+     {
+      "ar": "الْجَمَالُ جَمَالُ الْخُلُقِ.",
+      "en": "Beauty is the beauty of character.",
+      "pron": "al-jamālu jamālu al-khuluq"
+     },
+     {
+      "ar": "الْقَلْبُ السَّلِيمُ يَدْخُلُ بِهِ الْعَبْدُ عَلَى رَبِّهِ.",
+      "en": "By the sound heart the servant enters upon his Lord.",
+      "pron": "al-qalbu al-salīmu yadkhulu bihi al-ʿabdu ʿalā rabbih"
+     }
+    ],
     "kind": "article",
-    "text": [],
-    "glossary": [],
-    "questions": [],
-    "practice": [],
-    "mistakes": []
+    "text": [
+     {
+      "ar": "التَّوْكِيدُ يُثَبِّتُ الْمَعْنَى وَيَدْفَعُ الشَّكَّ عَنِ السَّامِعِ.",
+      "en": "Emphasis fixes the meaning and removes doubt from the listener."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: لَا يَدْخُلُ الْجَنَّةَ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ ذَرَّةٍ مِنْ كِبْرٍ، إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ، الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ.",
+      "en": "The Prophet ﷺ said: he will not enter Paradise in whose heart is the weight of an atom of arrogance; Allah is beautiful and loves beauty; arrogance is rejecting the truth and despising people.",
+      "source": {
+       "ar": "صحيح مسلم ٩١",
+       "en": "Sahih Muslim 91",
+       "url": "https://sunnah.com/muslim:91"
+      }
+     },
+     {
+      "ar": "فَانْظُرْ كَيْفَ أُكِّدَ الْكَلَامُ بِـ«إِنَّ».",
+      "en": "Look at how the speech was emphasised with inna."
+     },
+     {
+      "ar": "وَالْكِبْرُ يُفْسِدُ الْقَلْبَ وَيُفَرِّقُ النَّاسَ.",
+      "en": "Arrogance spoils the heart and separates people."
+     },
+     {
+      "ar": "وَالتَّوَاضُعُ يَرْفَعُ صَاحِبَهُ بَيْنَ النَّاسِ.",
+      "en": "Humility raises its owner among people."
+     },
+     {
+      "ar": "فَتَوَاضَعْ وَلَوْ كُنْتَ عَالِمًا، فَإِنَّ الْعِلْمَ يُزِيدُ التَّوَاضُعَ.",
+      "en": "So be humble even if you are a scholar, for knowledge increases humility."
+     },
+     {
+      "ar": "وَاعْلَمْ أَنَّ الْجَمَالَ الَّذِي يُحِبُّهُ اللهُ هُوَ جَمَالُ الْخُلُقِ.",
+      "en": "Know that the beauty Allah loves is the beauty of character."
+     },
+     {
+      "ar": "فَنَظِّفْ ثَوْبَكَ وَلَا تَكْبُرْ.",
+      "en": "So clean your clothes and do not be arrogant."
+     },
+     {
+      "ar": "وَلَا تَحْقِرْ أَحَدًا فِي الطَّرِيقِ وَلَا فِي الْمَجْلِسِ.",
+      "en": "Do not despise anyone in the road or in the gathering."
+     },
+     {
+      "ar": "وَادْعُ اللهَ أَنْ يُطَهِّرَ قَلْبَكَ مِنَ الْكِبْرِ.",
+      "en": "And ask Allah to purify your heart from arrogance."
+     },
+     {
+      "ar": "فَإِنَّ الْقَلْبَ السَّلِيمَ هُوَ الَّذِي يَدْخُلُ بِهِ الْعَبْدُ عَلَى رَبِّهِ.",
+      "en": "For the sound heart is that by which the servant enters upon his Lord."
+     },
+     {
+      "ar": "وَاعْلَمْ أَنَّ التَّوَاضُعَ أَعْلَى مَا يَبْلُغُهُ الْإِنْسَانُ.",
+      "en": "Know that humility is the highest a person reaches."
+     }
+    ],
+    "glossary": [
+     {
+      "ar": "مِثْقَال",
+      "en": "weight"
+     },
+     {
+      "ar": "بَطَرُ الْحَقّ",
+      "en": "rejecting the truth"
+     },
+     {
+      "ar": "غَمْط",
+      "en": "despising"
+     }
+    ],
+    "questions": [
+     {
+      "ar": "مَنْ لَا يَدْخُلُ الْجَنَّةَ؟",
+      "en": "Who will not enter Paradise?",
+      "answer": {
+       "ar": "مَنْ فِي قَلْبِهِ مِثْقَالُ ذَرَّةٍ مِنْ كِبْرٍ.",
+       "en": "One in whose heart is the weight of an atom of arrogance."
+      }
+     },
+     {
+      "ar": "كَيْفَ وَصَفَ النَّبِيُّ ﷺ رَبَّهُ؟",
+      "en": "How did the Prophet ﷺ describe his Lord?",
+      "answer": {
+       "ar": "إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ.",
+       "en": "Allah is beautiful and loves beauty."
+      }
+     },
+     {
+      "ar": "مَا الْكِبْرُ فِي الْحَدِيثِ؟",
+      "en": "What is arrogance in the hadith?",
+      "answer": {
+       "ar": "بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ.",
+       "en": "Rejecting the truth and despising people."
+      }
+     },
+     {
+      "ar": "بِمَ أُكِّدَ الْكَلَامُ فِي الْحَدِيثِ؟",
+      "en": "With what was the speech emphasised in the hadith?",
+      "answer": {
+       "ar": "بِـ«إِنَّ».",
+       "en": "With inna."
+      }
+     },
+     {
+      "ar": "مَا أَثَرُ الْكِبْرِ؟",
+      "en": "What is the effect of arrogance?",
+      "answer": {
+       "ar": "يُفْسِدُ الْقَلْبَ وَيُفَرِّقُ النَّاسَ.",
+       "en": "It spoils the heart and separates people."
+      }
+     },
+     {
+      "ar": "مَا أَثَرُ التَّوَاضُعِ؟",
+      "en": "What is the effect of humility?",
+      "answer": {
+       "ar": "يَرْفَعُ صَاحِبَهُ.",
+       "en": "It raises its owner."
+      }
+     },
+     {
+      "ar": "هَلِ الْعِلْمُ يُزِيدُ الْكِبْرَ؟",
+      "en": "Does knowledge increase arrogance?",
+      "answer": {
+       "ar": "لَا، بَلْ يُزِيدُ التَّوَاضُعَ.",
+       "en": "No, it increases humility."
+      }
+     },
+     {
+      "ar": "مَا الْجَمَالُ الَّذِي يُحِبُّهُ اللهُ؟",
+      "en": "What beauty does Allah love?",
+      "answer": {
+       "ar": "جَمَالُ الْخُلُقِ.",
+       "en": "The beauty of character."
+      }
+     },
+     {
+      "ar": "مَاذَا نَفْعَلُ بِثِيَابِنَا؟",
+      "en": "What do we do with our clothes?",
+      "answer": {
+       "ar": "نُنَظِّفُهَا وَلَا نَكْبُرُ.",
+       "en": "We clean them and do not act arrogantly."
+      }
+     },
+     {
+      "ar": "مَنْ لَا نَحْقِرُ؟",
+      "en": "Whom do we not despise?",
+      "answer": {
+       "ar": "أَحَدًا فِي الطَّرِيقِ وَلَا فِي الْمَجْلِسِ.",
+       "en": "Anyone in the road or the gathering."
+      }
+     },
+     {
+      "ar": "مَاذَا نَسْأَلُ اللهَ فِي قُلُوبِنَا؟",
+      "en": "What do we ask Allah about our hearts?",
+      "answer": {
+       "ar": "أَنْ يُطَهِّرَهَا مِنَ الْكِبْرِ.",
+       "en": "To purify them from arrogance."
+      }
+     },
+     {
+      "ar": "مَا الْقَلْبُ السَّلِيمُ؟",
+      "en": "What is the sound heart?",
+      "answer": {
+       "ar": "الَّذِي يَدْخُلُ بِهِ الْعَبْدُ عَلَى رَبِّهِ.",
+       "en": "That by which the servant enters upon his Lord."
+      }
+     },
+     {
+      "ar": "مَا أَعْلَى مَا يَبْلُغُهُ الْإِنْسَانُ؟",
+      "en": "What is the highest a person reaches?",
+      "answer": {
+       "ar": "التَّوَاضُعُ.",
+       "en": "Humility."
+      }
+     }
+    ],
+    "practice": [
+     {
+      "prompt": {
+       "ar": "مَدَحَكَ النَّاسُ، مَاذَا تَقُولُ؟",
+       "en": "People praised you; what do you say?"
+      },
+      "answer": {
+       "ar": "الْحَمْدُ لِلَّهِ، وَأَنَا أَقَلُّ مِنْ ذَلِكَ.",
+       "en": "Praise be to Allah, and I am less than that."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "قَالَ لَكَ صَاحِبٌ: أَنَا أَفْضَلُ مِنْ زَمِيلِنَا، مَاذَا تَرُدُّ؟",
+       "en": "A friend said: I am better than our colleague; what do you reply?"
+      },
+      "answer": {
+       "ar": "اِتَّقِ اللهَ، فَالْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ.",
+       "en": "Fear Allah, for arrogance is rejecting the truth and despising people."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُؤَكِّدُ كَلَامَكَ فِي الْجَدَلِ؟",
+       "en": "How do you emphasise your words in an argument?"
+      },
+      "answer": {
+       "ar": "بِالْأَدِلَّةِ لَا بِرَفْعِ الصَّوْتِ.",
+       "en": "With evidence, not raising the voice."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا تَقُولُ لِمَنْ يَحْتَقِرُ الْعَامِلَ؟",
+       "en": "What do you say to one who despises the worker?"
+      },
+      "answer": {
+       "ar": "الْعَمَلُ كَرَامَةٌ، وَلَا تَحْقِرْ أَحَدًا.",
+       "en": "Work is dignity, and do not despise anyone."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُنَظِّفُ ثَوْبَكَ لِلصَّلَاةِ؟",
+       "en": "How do you clean your clothes for prayer?"
+      },
+      "answer": {
+       "ar": "أَغْسِلُهُ وَأُرَتِّبُهُ، فَاللهُ جَمِيلٌ يُحِبُّ الْجَمَالَ.",
+       "en": "I wash and arrange them, for Allah is beautiful and loves beauty."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَخُوكَ تَكَبَّرَ عَلَى النَّاسِ، مَاذَا تَنْصَحُهُ؟",
+       "en": "Your brother became arrogant with people; what do you advise him?"
+      },
+      "answer": {
+       "ar": "التَّوَاضُعُ يَرْفَعُكَ، وَالْكِبْرُ يَضَعُكَ.",
+       "en": "Humility raises you, and arrogance lowers you."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُعَلِّمُ ابْنَكَ التَّوَاضُعَ؟",
+       "en": "How do you teach your son humility?"
+      },
+      "answer": {
+       "ar": "بِالْعَمَلِ مَعَهُ وَعَدَمِ احْتِقَارِ أَحَدٍ.",
+       "en": "By working with him and despising no one."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا تَقُولُ لِمَنْ يَقُولُ: الْكِبْرُ عِزَّةٌ؟",
+       "en": "What do you say to one who says: arrogance is honour?"
+      },
+      "answer": {
+       "ar": "الْعِزَّةُ فِي الطَّاعَةِ، وَالْكِبْرُ يُفْسِدُ الْقَلْبَ.",
+       "en": "Honour is in obedience, and arrogance spoils the heart."
+      }
+     }
+    ],
+    "mistakes": [
+     {
+      "wrong": "الْكِبْرُ عِزَّةٌ.",
+      "right": "الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ.",
+      "note": {
+       "ar": "الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ.",
+       "en": "Arrogance is rejecting the truth and despising people."
+      }
+     },
+     {
+      "wrong": "الْعِلْمُ يُزِيدُ الْكِبْرَ.",
+      "right": "الْعِلْمُ يُزِيدُ التَّوَاضُعَ.",
+      "note": {
+       "ar": "الْعِلْمُ يُزِيدُ التَّوَاضُعَ.",
+       "en": "Knowledge increases humility."
+      }
+     },
+     {
+      "wrong": "الْجَمَالُ الْمَطْلُوبُ جَمَالُ الثِّيَابِ فَقَطْ.",
+      "right": "الْجَمَالُ الْمَطْلُوبُ جَمَالُ الْخُلُقِ.",
+      "note": {
+       "ar": "الْجَمَالُ الْمَطْلُوبُ جَمَالُ الْخُلُقِ.",
+       "en": "The sought beauty is the beauty of character."
+      }
+     },
+     {
+      "wrong": "يَجُوزُ احْتِقَارُ الْعَامِلِ.",
+      "right": "لَا يَجُوزُ احْتِقَارُ أَحَدٍ.",
+      "note": {
+       "ar": "لَا يَجُوزُ احْتِقَارُ أَحَدٍ.",
+       "en": "Despising anyone is not allowed."
+      }
+     }
+    ]
    },
    "quran": {
     "ref": "15:30",
@@ -21360,37 +24510,463 @@
    "review": {
     "words": [
      {
-      "ar": "كُلّ",
-      "en": "all"
+      "ar": "تَوْكِيد",
+      "en": "emphasis"
+     },
+     {
+      "ar": "مُؤَكَّد",
+      "en": "the emphasized"
+     },
+     {
+      "ar": "تَابِع",
+      "en": "a follower word"
+     },
+     {
+      "ar": "لَفْظِيّ",
+      "en": "verbal"
+     },
+     {
+      "ar": "مَعْنَوِيّ",
+      "en": "meaning-based"
      },
      {
       "ar": "نَفْس",
       "en": "self"
      },
      {
-      "ar": "جُمْلَة",
-      "en": "a sentence"
+      "ar": "كُلّ",
+      "en": "all"
      },
      {
-      "ar": "مَعْنَى",
-      "en": "meaning"
+      "ar": "أَجْمَع",
+      "en": "altogether"
      }
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": [],
+    "vocab": [
+     {
+      "ar": "إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ.",
+      "en": "Allah is beautiful and loves beauty.",
+      "pron": "inna allāha jamīlun yuḥibbu al-jamāl"
+     },
+     {
+      "ar": "لَا يَدْخُلُ الْجَنَّةَ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ ذَرَّةٍ مِنْ كِبْرٍ.",
+      "en": "He will not enter Paradise in whose heart is the weight of an atom of arrogance.",
+      "pron": "lā yadkhulu al-jannata man kāna fī qalbihi mithqālu dharratin min kibr"
+     },
+     {
+      "ar": "الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ.",
+      "en": "Arrogance is rejecting the truth and despising people.",
+      "pron": "al-kibru baṭaru al-ḥaqqi wa ghamṭu al-nās"
+     },
+     {
+      "ar": "التَّوَاضُعُ يَرْفَعُ صَاحِبَهُ.",
+      "en": "Humility raises its owner.",
+      "pron": "al-tawāḍuʿu yarfaʿu ṣāḥibah"
+     },
+     {
+      "ar": "الْعِلْمُ يُزِيدُ التَّوَاضُعَ.",
+      "en": "Knowledge increases humility.",
+      "pron": "al-ʿilmu yazīdu al-tawāḍuʿ"
+     },
+     {
+      "ar": "لَا تَحْقِرْ أَحَدًا.",
+      "en": "Do not despise anyone.",
+      "pron": "lā taḥqir aḥadan"
+     },
+     {
+      "ar": "الْجَمَالُ جَمَالُ الْخُلُقِ.",
+      "en": "Beauty is the beauty of character.",
+      "pron": "al-jamālu jamālu al-khuluq"
+     },
+     {
+      "ar": "الْقَلْبُ السَّلِيمُ يَدْخُلُ بِهِ الْعَبْدُ عَلَى رَبِّهِ.",
+      "en": "By the sound heart the servant enters upon his Lord.",
+      "pron": "al-qalbu al-salīmu yadkhulu bihi al-ʿabdu ʿalā rabbih"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "التَّوْكِيدُ يُثَبِّتُ الْمَعْنَى وَيَدْفَعُ الشَّكَّ عَنِ السَّامِعِ.",
+      "en": "Emphasis fixes the meaning and removes doubt from the listener."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: لَا يَدْخُلُ الْجَنَّةَ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ ذَرَّةٍ مِنْ كِبْرٍ، إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ، الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ.",
+      "en": "The Prophet ﷺ said: he will not enter Paradise in whose heart is the weight of an atom of arrogance; Allah is beautiful and loves beauty; arrogance is rejecting the truth and despising people.",
+      "source": {
+       "ar": "صحيح مسلم ٩١",
+       "en": "Sahih Muslim 91",
+       "url": "https://sunnah.com/muslim:91"
+      }
+     },
+     {
+      "ar": "فَانْظُرْ كَيْفَ أُكِّدَ الْكَلَامُ بِـ«إِنَّ».",
+      "en": "Look at how the speech was emphasised with inna."
+     },
+     {
+      "ar": "وَالْكِبْرُ يُفْسِدُ الْقَلْبَ وَيُفَرِّقُ النَّاسَ.",
+      "en": "Arrogance spoils the heart and separates people."
+     },
+     {
+      "ar": "وَالتَّوَاضُعُ يَرْفَعُ صَاحِبَهُ بَيْنَ النَّاسِ.",
+      "en": "Humility raises its owner among people."
+     },
+     {
+      "ar": "فَتَوَاضَعْ وَلَوْ كُنْتَ عَالِمًا، فَإِنَّ الْعِلْمَ يُزِيدُ التَّوَاضُعَ.",
+      "en": "So be humble even if you are a scholar, for knowledge increases humility."
+     },
+     {
+      "ar": "وَاعْلَمْ أَنَّ الْجَمَالَ الَّذِي يُحِبُّهُ اللهُ هُوَ جَمَالُ الْخُلُقِ.",
+      "en": "Know that the beauty Allah loves is the beauty of character."
+     },
+     {
+      "ar": "فَنَظِّفْ ثَوْبَكَ وَلَا تَكْبُرْ.",
+      "en": "So clean your clothes and do not be arrogant."
+     },
+     {
+      "ar": "وَلَا تَحْقِرْ أَحَدًا فِي الطَّرِيقِ وَلَا فِي الْمَجْلِسِ.",
+      "en": "Do not despise anyone in the road or in the gathering."
+     },
+     {
+      "ar": "وَادْعُ اللهَ أَنْ يُطَهِّرَ قَلْبَكَ مِنَ الْكِبْرِ.",
+      "en": "And ask Allah to purify your heart from arrogance."
+     },
+     {
+      "ar": "فَإِنَّ الْقَلْبَ السَّلِيمَ هُوَ الَّذِي يَدْخُلُ بِهِ الْعَبْدُ عَلَى رَبِّهِ.",
+      "en": "For the sound heart is that by which the servant enters upon his Lord."
+     },
+     {
+      "ar": "وَاعْلَمْ أَنَّ التَّوَاضُعَ أَعْلَى مَا يَبْلُغُهُ الْإِنْسَانُ.",
+      "en": "Know that humility is the highest a person reaches."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَنْ لَا يَدْخُلُ الْجَنَّةَ؟",
+       "en": "Who will not enter Paradise?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَنْ فِي قَلْبِهِ مِثْقَالُ ذَرَّةٍ مِنْ كِبْرٍ.",
+       "en": "One in whose heart is the weight of an atom of arrogance."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ وَصَفَ النَّبِيُّ ﷺ رَبَّهُ؟",
+       "en": "How did the Prophet ﷺ describe his Lord?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ.",
+       "en": "Allah is beautiful and loves beauty."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الْكِبْرُ فِي الْحَدِيثِ؟",
+       "en": "What is arrogance in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ.",
+       "en": "Rejecting the truth and despising people."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ أُكِّدَ الْكَلَامُ فِي الْحَدِيثِ؟",
+       "en": "With what was the speech emphasised in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِـ«إِنَّ».",
+       "en": "With inna."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَثَرُ الْكِبْرِ؟",
+       "en": "What is the effect of arrogance?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُفْسِدُ الْقَلْبَ وَيُفَرِّقُ النَّاسَ.",
+       "en": "It spoils the heart and separates people."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَثَرُ التَّوَاضُعِ؟",
+       "en": "What is the effect of humility?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَرْفَعُ صَاحِبَهُ.",
+       "en": "It raises its owner."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلِ الْعِلْمُ يُزِيدُ الْكِبْرَ؟",
+       "en": "Does knowledge increase arrogance?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، بَلْ يُزِيدُ التَّوَاضُعَ.",
+       "en": "No, it increases humility."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الْجَمَالُ الَّذِي يُحِبُّهُ اللهُ؟",
+       "en": "What beauty does Allah love?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "جَمَالُ الْخُلُقِ.",
+       "en": "The beauty of character."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا نَفْعَلُ بِثِيَابِنَا؟",
+       "en": "What do we do with our clothes?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نُنَظِّفُهَا وَلَا نَكْبُرُ.",
+       "en": "We clean them and do not act arrogantly."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَنْ لَا نَحْقِرُ؟",
+       "en": "Whom do we not despise?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَحَدًا فِي الطَّرِيقِ وَلَا فِي الْمَجْلِسِ.",
+       "en": "Anyone in the road or the gathering."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا نَسْأَلُ اللهَ فِي قُلُوبِنَا؟",
+       "en": "What do we ask Allah about our hearts?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ يُطَهِّرَهَا مِنَ الْكِبْرِ.",
+       "en": "To purify them from arrogance."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الْقَلْبُ السَّلِيمُ؟",
+       "en": "What is the sound heart?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الَّذِي يَدْخُلُ بِهِ الْعَبْدُ عَلَى رَبِّهِ.",
+       "en": "That by which the servant enters upon his Lord."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَعْلَى مَا يَبْلُغُهُ الْإِنْسَانُ؟",
+       "en": "What is the highest a person reaches?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "التَّوَاضُعُ.",
+       "en": "Humility."
+      }
+     }
+    ],
     "title": {
-     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
-     "en": "An extension for whoever wants more"
+     "ar": "إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ",
+     "en": "Allah is beautiful and loves beauty"
     }
    },
+   "practice": [
+    {
+     "prompt": {
+      "ar": "مَدَحَكَ النَّاسُ، مَاذَا تَقُولُ؟",
+      "en": "People praised you; what do you say?"
+     },
+     "answer": {
+      "ar": "الْحَمْدُ لِلَّهِ، وَأَنَا أَقَلُّ مِنْ ذَلِكَ.",
+      "en": "Praise be to Allah, and I am less than that."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قَالَ لَكَ صَاحِبٌ: أَنَا أَفْضَلُ مِنْ زَمِيلِنَا، مَاذَا تَرُدُّ؟",
+      "en": "A friend said: I am better than our colleague; what do you reply?"
+     },
+     "answer": {
+      "ar": "اِتَّقِ اللهَ، فَالْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ.",
+      "en": "Fear Allah, for arrogance is rejecting the truth and despising people."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "كَيْفَ تُؤَكِّدُ كَلَامَكَ فِي الْجَدَلِ؟",
+      "en": "How do you emphasise your words in an argument?"
+     },
+     "answer": {
+      "ar": "بِالْأَدِلَّةِ لَا بِرَفْعِ الصَّوْتِ.",
+      "en": "With evidence, not raising the voice."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "مَا تَقُولُ لِمَنْ يَحْتَقِرُ الْعَامِلَ؟",
+      "en": "What do you say to one who despises the worker?"
+     },
+     "answer": {
+      "ar": "الْعَمَلُ كَرَامَةٌ، وَلَا تَحْقِرْ أَحَدًا.",
+      "en": "Work is dignity, and do not despise anyone."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "كَيْفَ تُنَظِّفُ ثَوْبَكَ لِلصَّلَاةِ؟",
+      "en": "How do you clean your clothes for prayer?"
+     },
+     "answer": {
+      "ar": "أَغْسِلُهُ وَأُرَتِّبُهُ، فَاللهُ جَمِيلٌ يُحِبُّ الْجَمَالَ.",
+      "en": "I wash and arrange them, for Allah is beautiful and loves beauty."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "أَخُوكَ تَكَبَّرَ عَلَى النَّاسِ، مَاذَا تَنْصَحُهُ؟",
+      "en": "Your brother became arrogant with people; what do you advise him?"
+     },
+     "answer": {
+      "ar": "التَّوَاضُعُ يَرْفَعُكَ، وَالْكِبْرُ يَضَعُكَ.",
+      "en": "Humility raises you, and arrogance lowers you."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "كَيْفَ تُعَلِّمُ ابْنَكَ التَّوَاضُعَ؟",
+      "en": "How do you teach your son humility?"
+     },
+     "answer": {
+      "ar": "بِالْعَمَلِ مَعَهُ وَعَدَمِ احْتِقَارِ أَحَدٍ.",
+      "en": "By working with him and despising no one."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "مَا تَقُولُ لِمَنْ يَقُولُ: الْكِبْرُ عِزَّةٌ؟",
+      "en": "What do you say to one who says: arrogance is honour?"
+     },
+     "answer": {
+      "ar": "الْعِزَّةُ فِي الطَّاعَةِ، وَالْكِبْرُ يُفْسِدُ الْقَلْبَ.",
+      "en": "Honour is in obedience, and arrogance spoils the heart."
+     }
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "الْكِبْرُ عِزَّةٌ.",
+     "right": "الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ.",
+     "note": {
+      "ar": "الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ.",
+      "en": "Arrogance is rejecting the truth and despising people."
+     }
+    },
+    {
+     "wrong": "الْعِلْمُ يُزِيدُ الْكِبْرَ.",
+     "right": "الْعِلْمُ يُزِيدُ التَّوَاضُعَ.",
+     "note": {
+      "ar": "الْعِلْمُ يُزِيدُ التَّوَاضُعَ.",
+      "en": "Knowledge increases humility."
+     }
+    },
+    {
+     "wrong": "الْجَمَالُ الْمَطْلُوبُ جَمَالُ الثِّيَابِ فَقَطْ.",
+     "right": "الْجَمَالُ الْمَطْلُوبُ جَمَالُ الْخُلُقِ.",
+     "note": {
+      "ar": "الْجَمَالُ الْمَطْلُوبُ جَمَالُ الْخُلُقِ.",
+      "en": "The sought beauty is the beauty of character."
+     }
+    },
+    {
+     "wrong": "يَجُوزُ احْتِقَارُ الْعَامِلِ.",
+     "right": "لَا يَجُوزُ احْتِقَارُ أَحَدٍ.",
+     "note": {
+      "ar": "لَا يَجُوزُ احْتِقَارُ أَحَدٍ.",
+      "en": "Despising anyone is not allowed."
+     }
+    }
+   ],
+   "extra_text": [
+    {
+     "ar": "التَّوْكِيدُ يُثَبِّتُ الْمَعْنَى وَيَدْفَعُ الشَّكَّ عَنِ السَّامِعِ.",
+     "en": "Emphasis fixes the meaning and removes doubt from the listener."
+    },
+    {
+     "ar": "وَقَالَ النَّبِيُّ ﷺ: لَا يَدْخُلُ الْجَنَّةَ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ ذَرَّةٍ مِنْ كِبْرٍ، إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ، الْكِبْرُ بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ.",
+     "en": "The Prophet ﷺ said: he will not enter Paradise in whose heart is the weight of an atom of arrogance; Allah is beautiful and loves beauty; arrogance is rejecting the truth and despising people.",
+     "source": {
+      "ar": "صحيح مسلم ٩١",
+      "en": "Sahih Muslim 91",
+      "url": "https://sunnah.com/muslim:91"
+     }
+    },
+    {
+     "ar": "فَانْظُرْ كَيْفَ أُكِّدَ الْكَلَامُ بِـ«إِنَّ».",
+     "en": "Look at how the speech was emphasised with inna."
+    },
+    {
+     "ar": "وَالْكِبْرُ يُفْسِدُ الْقَلْبَ وَيُفَرِّقُ النَّاسَ.",
+     "en": "Arrogance spoils the heart and separates people."
+    },
+    {
+     "ar": "وَالتَّوَاضُعُ يَرْفَعُ صَاحِبَهُ بَيْنَ النَّاسِ.",
+     "en": "Humility raises its owner among people."
+    },
+    {
+     "ar": "فَتَوَاضَعْ وَلَوْ كُنْتَ عَالِمًا، فَإِنَّ الْعِلْمَ يُزِيدُ التَّوَاضُعَ.",
+     "en": "So be humble even if you are a scholar, for knowledge increases humility."
+    },
+    {
+     "ar": "وَاعْلَمْ أَنَّ الْجَمَالَ الَّذِي يُحِبُّهُ اللهُ هُوَ جَمَالُ الْخُلُقِ.",
+     "en": "Know that the beauty Allah loves is the beauty of character."
+    },
+    {
+     "ar": "فَنَظِّفْ ثَوْبَكَ وَلَا تَكْبُرْ.",
+     "en": "So clean your clothes and do not be arrogant."
+    },
+    {
+     "ar": "وَلَا تَحْقِرْ أَحَدًا فِي الطَّرِيقِ وَلَا فِي الْمَجْلِسِ.",
+     "en": "Do not despise anyone in the road or in the gathering."
+    },
+    {
+     "ar": "وَادْعُ اللهَ أَنْ يُطَهِّرَ قَلْبَكَ مِنَ الْكِبْرِ.",
+     "en": "And ask Allah to purify your heart from arrogance."
+    },
+    {
+     "ar": "فَإِنَّ الْقَلْبَ السَّلِيمَ هُوَ الَّذِي يَدْخُلُ بِهِ الْعَبْدُ عَلَى رَبِّهِ.",
+     "en": "For the sound heart is that by which the servant enters upon his Lord."
+    },
+    {
+     "ar": "وَاعْلَمْ أَنَّ التَّوَاضُعَ أَعْلَى مَا يَبْلُغُهُ الْإِنْسَانُ.",
+     "en": "Know that humility is the highest a person reaches."
+    }
+   ],
    "vocabStat": {
-    "new": 22,
-    "total": 2358,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2358 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2358."
+    "new": 25,
+    "total": 2367,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 25 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2367 كَلِمَةً.",
+    "en": "You have learned 25 new words in this lesson, and your total is now 2367."
    }
   },
   {
@@ -21860,9 +25436,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2380,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2380 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2380."
+    "total": 2389,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2389 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2389."
    }
   },
   {
@@ -22333,9 +25909,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2402,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2402 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2402."
+    "total": 2411,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2411 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2411."
    }
   },
   {
@@ -22806,9 +26382,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2424,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2424 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2424."
+    "total": 2433,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2433 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2433."
    }
   },
   {
@@ -23278,9 +26854,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2446,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2446 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2446."
+    "total": 2455,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2455 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2455."
    }
   },
   {
@@ -23752,9 +27328,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2468,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2468 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2468."
+    "total": 2477,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2477 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2477."
    }
   },
   {
@@ -24218,9 +27794,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2490,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2490 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2490."
+    "total": 2499,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2499 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2499."
    }
   },
   {
@@ -24692,9 +28268,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2512,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2512 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2512."
+    "total": 2521,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2521 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2521."
    }
   },
   {
@@ -25163,9 +28739,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2534,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2534 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2534."
+    "total": 2543,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2543 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2543."
    }
   },
   {
@@ -25637,9 +29213,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2556,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2556 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2556."
+    "total": 2565,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2565 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2565."
    }
   },
   {
@@ -26109,9 +29685,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2578,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2578 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2578."
+    "total": 2587,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2587 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2587."
    }
   },
   {
@@ -26580,9 +30156,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2600,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2600 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2600."
+    "total": 2609,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2609 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2609."
    }
   },
   {
@@ -27054,9 +30630,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2622,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2622 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2622."
+    "total": 2631,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2631 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2631."
    }
   },
   {
@@ -27526,9 +31102,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2644,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2644 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2644."
+    "total": 2653,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2653 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2653."
    }
   },
   {
@@ -28000,9 +31576,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2666,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2666 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2666."
+    "total": 2675,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2675 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2675."
    }
   },
   {
@@ -28466,9 +32042,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2688,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2688 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2688."
+    "total": 2697,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2697 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2697."
    }
   },
   {
@@ -28941,9 +32517,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2710,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2710 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2710."
+    "total": 2719,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2719 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2719."
    }
   },
   {
@@ -29410,9 +32986,9 @@
    },
    "vocabStat": {
     "new": 22,
-    "total": 2732,
-    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2732 كَلِمَةً.",
-    "en": "You have learned 22 new words in this lesson, and your total is now 2732."
+    "total": 2741,
+    "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 2741 كَلِمَةً.",
+    "en": "You have learned 22 new words in this lesson, and your total is now 2741."
    }
   }
  ]
