@@ -25,6 +25,7 @@ PAGE = os.path.join(SIRA, "index.html")
 PLAN = os.path.join(SIRA, "plan.json")
 MAP = os.path.join(SIRA, "number-map.json")
 TITLES = os.path.join(SIRA, "titles-ar.json")
+CARDT = os.path.join(SIRA, "card-titles.json")
 
 AR2LAT = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
 
@@ -131,8 +132,12 @@ SAW = "صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ"
 SAW_ALT = "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ"
 
 
-def ar_title(it, titles):
-    """The lesson's fully vocalized Arabic title (titles-ar.json), never a bare one."""
+def ar_title(it, titles, cardt=None):
+    """The title of the page the card opens (card-titles.json) while the lesson still
+    lives at its old address; otherwise the new plan's vocalized title."""
+    c = (cardt or {}).get(str(int(it["n"])))
+    if c and c.get("ar"):
+        return latin(c["ar"].strip())
     t = (titles or {}).get(str(int(it["n"]))) or (it.get("title_ar") or "")
     return latin(t.strip())
 
@@ -146,10 +151,11 @@ def protect(escaped):
     return escaped
 
 
-def card(it, old_to_new, done_new, unit=None, titles=None):
+def card(it, old_to_new, done_new, unit=None, titles=None, cardt=None):
     n = int(it["n"])
-    en = latin((it.get("title_en") or "").strip()) or "Lesson %d" % n
-    ar = ar_title(it, titles)
+    c = (cardt or {}).get(str(n)) or {}
+    en = latin((c.get("en") or it.get("title_en") or "").strip()) or "Lesson %d" % n
+    ar = ar_title(it, titles, cardt)
     head = '<div class="chead"><span class="num">%d</span><h3>%s</h3></div>' % (n, html.escape(en))
     arline = '<p class="line-ar" lang="ar" dir="rtl">%s</p>' % protect(html.escape(ar)) if ar else ""
     img = '<img src="%s" alt="" loading="lazy">' % image_for(n, bool(it.get("published")), old_to_new, done_new, unit)
@@ -173,6 +179,9 @@ def main(write):
         unit_titles = tdoc.get("units") or {}
     else:
         unit_titles = {}
+    cardt = {}
+    if os.path.exists(CARDT):
+        cardt = json.load(io.open(CARDT, encoding="utf-8"))
     old_to_new = {int(k): int(v) for k, v in
                   json.load(io.open(MAP, encoding="utf-8"))["old_to_new"].items()}
 
@@ -198,7 +207,7 @@ def main(write):
             body.append('<h2 class="unit-head" id="u%s%s">Unit %s — %s%s%s</h2>'
                         % (unit, "" if not more else "-" + str(n), unit, html.escape(unit_en), more,
                            ("<small lang=\"ar\" dir=\"rtl\">%s</small>" % protect(html.escape(unit_ar))) if unit_ar else ""))
-        c = card(it, old_to_new, done_new, unit, titles)
+        c = card(it, old_to_new, done_new, unit, titles, cardt)
         if it.get("published") and 'class="more"' in c:
             live += 1
         else:
