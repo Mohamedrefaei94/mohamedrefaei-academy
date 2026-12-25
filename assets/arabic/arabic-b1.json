@@ -1269,52 +1269,62 @@
      {
       "ar": "صِحَّة",
       "en": "health",
-      "pron": "ṣiḥḥa"
+      "pron": "ṣiḥḥa",
+      "audio": "b1-01-m01.mp3"
      },
      {
       "ar": "دَاء",
       "en": "disease",
-      "pron": "dāʾ"
+      "pron": "dāʾ",
+      "audio": "b1-01-m02.mp3"
      },
      {
       "ar": "دَوَاء",
       "en": "medicine",
-      "pron": "dawāʾ"
+      "pron": "dawāʾ",
+      "audio": "b1-01-m03.mp3"
      },
      {
       "ar": "عِلَاج",
       "en": "treatment",
-      "pron": "ʿilāj"
+      "pron": "ʿilāj",
+      "audio": "b1-01-m04.mp3"
      },
      {
       "ar": "طَبِيب",
       "en": "doctor",
-      "pron": "ṭabīb"
+      "pron": "ṭabīb",
+      "audio": "b1-01-m05.mp3"
      },
      {
       "ar": "أَمَانَة",
       "en": "a trust",
-      "pron": "amāna"
+      "pron": "amāna",
+      "audio": "b1-01-m06.mp3"
      },
      {
       "ar": "عَافِيَة",
       "en": "well-being",
-      "pron": "ʿāfiya"
+      "pron": "ʿāfiya",
+      "audio": "b1-01-m07.mp3"
      },
      {
       "ar": "شُكْر",
       "en": "thankfulness",
-      "pron": "shukr"
+      "pron": "shukr",
+      "audio": "b1-01-m08.mp3"
      },
      {
       "ar": "وِقَايَة",
       "en": "prevention",
-      "pron": "wiqāya"
+      "pron": "wiqāya",
+      "audio": "b1-01-m09.mp3"
      },
      {
       "ar": "حَقّ",
       "en": "a right",
-      "pron": "ḥaqq"
+      "pron": "ḥaqq",
+      "audio": "b1-01-m10.mp3"
      }
     ],
     "lesson": [
@@ -3013,52 +3023,62 @@
      {
       "ar": "مَرَض",
       "en": "illness",
-      "pron": "maraḍ"
+      "pron": "maraḍ",
+      "audio": "b1-02-m01.mp3"
      },
      {
       "ar": "صَبْر",
       "en": "patience",
-      "pron": "ṣabr"
+      "pron": "ṣabr",
+      "audio": "b1-02-m02.mp3"
      },
      {
       "ar": "جَزَع",
       "en": "impatience",
-      "pron": "jazaʿ"
+      "pron": "jazaʿ",
+      "audio": "b1-02-m03.mp3"
      },
      {
       "ar": "أَجْر",
       "en": "reward",
-      "pron": "ajr"
+      "pron": "ajr",
+      "audio": "b1-02-m04.mp3"
      },
      {
       "ar": "شَكْوَى",
       "en": "complaint",
-      "pron": "shakwā"
+      "pron": "shakwā",
+      "audio": "b1-02-m05.mp3"
      },
      {
       "ar": "عِيَادَة",
       "en": "visit (to the sick)",
-      "pron": "ʿiyāda"
+      "pron": "ʿiyāda",
+      "audio": "b1-02-m06.mp3"
      },
      {
       "ar": "وِقَايَة",
       "en": "prevention",
-      "pron": "wiqāya"
+      "pron": "wiqāya",
+      "audio": "b1-02-m07.mp3"
      },
      {
       "ar": "رَاحَة",
       "en": "rest",
-      "pron": "rāḥa"
+      "pron": "rāḥa",
+      "audio": "b1-02-m08.mp3"
      },
      {
       "ar": "عَافِيَة",
       "en": "well-being",
-      "pron": "ʿāfiya"
+      "pron": "ʿāfiya",
+      "audio": "b1-02-m09.mp3"
      },
      {
       "ar": "تَطْهِير",
       "en": "purification",
-      "pron": "taṭhīr"
+      "pron": "taṭhīr",
+      "audio": "b1-02-m10.mp3"
      }
     ],
     "lesson": [
@@ -4734,52 +4754,62 @@
      {
       "ar": "رَاحَة",
       "en": "rest",
-      "pron": "rāḥa"
+      "pron": "rāḥa",
+      "audio": "b1-03-m01.mp3"
      },
      {
       "ar": "تَرْوِيح",
       "en": "relaxation",
-      "pron": "tarwīḥ"
+      "pron": "tarwīḥ",
+      "audio": "b1-03-m02.mp3"
      },
      {
       "ar": "نَشَاط",
       "en": "energy",
-      "pron": "nashāṭ"
+      "pron": "nashāṭ",
+      "audio": "b1-03-m03.mp3"
      },
      {
       "ar": "غِيبَة",
       "en": "backbiting",
-      "pron": "ghība"
+      "pron": "ghība",
+      "audio": "b1-03-m04.mp3"
      },
      {
       "ar": "سُخْرِيَة",
       "en": "mockery",
-      "pron": "sukhriyya"
+      "pron": "sukhriyya",
+      "audio": "b1-03-m05.mp3"
      },
      {
       "ar": "مُزَاح",
       "en": "joking",
-      "pron": "muzāḥ"
+      "pron": "muzāḥ",
+      "audio": "b1-03-m06.mp3"
      },
      {
       "ar": "أَهْل",
       "en": "family",
-      "pron": "ahl"
+      "pron": "ahl",
+      "audio": "b1-03-m07.mp3"
      },
      {
       "ar": "حَقّ",
       "en": "a right",
-      "pron": "ḥaqq"
+      "pron": "ḥaqq",
+      "audio": "b1-03-m08.mp3"
      },
      {
       "ar": "اعْتَدَلَ",
       "en": "to be balanced",
-      "pron": "iʿtadala"
+      "pron": "iʿtadala",
+      "audio": "b1-03-m09.mp3"
      },
      {
       "ar": "نَدَامَة",
       "en": "regret",
-      "pron": "nadāma"
+      "pron": "nadāma",
+      "audio": "b1-03-m10.mp3"
      }
     ],
     "lesson": [
@@ -6406,42 +6436,50 @@
      {
       "ar": "أُحِبُّ أَنْ أَقْرَأَ كُلَّ يَوْمٍ.",
       "en": "I love to read every day.",
-      "pron": "uḥibbu an aqraʾa kulla yawm"
+      "pron": "uḥibbu an aqraʾa kulla yawm",
+      "audio": "b1-04-m01.mp3"
      },
      {
       "ar": "أُرِيدُ أَنْ أَسْتَرِيحَ بَعْدَ العَمَلِ.",
       "en": "I want to rest after work.",
-      "pron": "urīdu an astarīḥa baʿda l-ʿamal"
+      "pron": "urīdu an astarīḥa baʿda l-ʿamal",
+      "audio": "b1-04-m02.mp3"
      },
      {
       "ar": "أُفَضِّلُ أَنْ أَمْشِيَ بَعْدَ العَصْرِ.",
       "en": "I prefer to walk after the afternoon prayer.",
-      "pron": "ufaḍḍilu an amshiya baʿda l-ʿaṣr"
+      "pron": "ufaḍḍilu an amshiya baʿda l-ʿaṣr",
+      "audio": "b1-04-m03.mp3"
      },
      {
       "ar": "أَتَمَنَّى أَنْ أَزُورَ المَدِينَةَ.",
       "en": "I wish to visit Madinah.",
-      "pron": "atamannā an azūra l-madīna"
+      "pron": "atamannā an azūra l-madīna",
+      "audio": "b1-04-m04.mp3"
      },
      {
       "ar": "أَسْتَطِيعُ أَنْ أَقْرَأَ العَرَبِيَّةَ.",
       "en": "I can read Arabic.",
-      "pron": "astaṭīʿu an aqraʾa l-ʿarabiyya"
+      "pron": "astaṭīʿu an aqraʾa l-ʿarabiyya",
+      "audio": "b1-04-m05.mp3"
      },
      {
       "ar": "نُفَضِّلُ أَنْ نَخْرُجَ فِي نُزْهَةٍ.",
       "en": "We prefer to go out on a picnic.",
-      "pron": "nufaḍḍilu an nakhruja fī nuzha"
+      "pron": "nufaḍḍilu an nakhruja fī nuzha",
+      "audio": "b1-04-m06.mp3"
      },
      {
       "ar": "هَذِهِ بِتِلْكَ.",
       "en": "This is for that.",
-      "pron": "hādhihi bi-tilka"
+      "pron": "hādhihi bi-tilka",
+      "audio": "b1-04-m07.mp3"
      },
      {
       "ar": "خَيْرُ الأُمُورِ أَوْسَطُهَا.",
       "en": "The best of matters is the middle.",
-      "pron": "khayru l-umūri awsaṭuhā"
+      "pron": "khayru l-umūri awsaṭuhā",
+      "audio": "b1-04-m08.mp3"
      }
     ],
     "lesson": [
@@ -8075,42 +8113,50 @@
      {
       "ar": "يَا مَعْشَرَ الشَّبَابِ، مَنِ اسْتَطَاعَ مِنْكُمُ البَاءَةَ فَلْيَتَزَوَّجْ.",
       "en": "O young people, whoever among you is able to marry, let him marry.",
-      "pron": "yā maʿshara sh-shabābi man istaṭāʿa minkumu l-bāʾata fal-yatazawwaj"
+      "pron": "yā maʿshara sh-shabābi man istaṭāʿa minkumu l-bāʾata fal-yatazawwaj",
+      "audio": "b1-05-m01.mp3"
      },
      {
       "ar": "فَإِنَّهُ أَغَضُّ لِلْبَصَرِ وَأَحْصَنُ لِلْفَرْجِ.",
       "en": "For it lowers the gaze and guards chastity.",
-      "pron": "fa-innahu aghaḍḍu li-l-baṣari wa-aḥṣanu li-l-farj"
+      "pron": "fa-innahu aghaḍḍu li-l-baṣari wa-aḥṣanu li-l-farj",
+      "audio": "b1-05-m02.mp3"
      },
      {
       "ar": "وَمَنْ لَمْ يَسْتَطِعْ فَعَلَيْهِ بِالصَّوْمِ.",
       "en": "And whoever is not able must fast.",
-      "pron": "wa-man lam yastaṭiʿ fa-ʿalayhi bi-ṣ-ṣawm"
+      "pron": "wa-man lam yastaṭiʿ fa-ʿalayhi bi-ṣ-ṣawm",
+      "audio": "b1-05-m03.mp3"
      },
      {
       "ar": "الدِّينُ وَالخُلُقُ أَوَّلُ الصِّفَاتِ.",
       "en": "Religion and character are the first of qualities.",
-      "pron": "ad-dīnu wa-l-khuluqu awwalu ṣ-ṣifāt"
+      "pron": "ad-dīnu wa-l-khuluqu awwalu ṣ-ṣifāt",
+      "audio": "b1-05-m04.mp3"
      },
      {
       "ar": "بَيْنَ الزَّوْجَيْنِ مَوَدَّةٌ وَرَحْمَةٌ.",
       "en": "Between the spouses are affection and mercy.",
-      "pron": "bayna z-zawjayni mawaddatun wa-raḥma"
+      "pron": "bayna z-zawjayni mawaddatun wa-raḥma",
+      "audio": "b1-05-m05.mp3"
      },
      {
       "ar": "أَنْصَحُكَ بِأَنْ تَسْتَشِيرَ أُمَّكَ.",
       "en": "I advise you to consult your mother.",
-      "pron": "anṣaḥuka bi-an tastashīra ummaka"
+      "pron": "anṣaḥuka bi-an tastashīra ummaka",
+      "audio": "b1-05-m06.mp3"
      },
      {
       "ar": "لَا زَوَاجَ بِغَيْرِ رِضَاهَا.",
       "en": "There is no marriage without her consent.",
-      "pron": "lā zawāja bi-ghayri riḍāhā"
+      "pron": "lā zawāja bi-ghayri riḍāhā",
+      "audio": "b1-05-m07.mp3"
      },
      {
       "ar": "اتَّقِ اللهَ فِي أَهْلِكَ.",
       "en": "Fear Allah regarding your family.",
-      "pron": "ittaqi llāha fī ahlik"
+      "pron": "ittaqi llāha fī ahlik",
+      "audio": "b1-05-m08.mp3"
      }
     ],
     "lesson": [
@@ -9734,42 +9780,50 @@
      {
       "ar": "وَاسْتَوْصُوا بِالنِّسَاءِ خَيْرًا.",
       "en": "I advise you to take care of the women.",
-      "pron": "wa-stawṣū bi-n-nisāʾi khayrā"
+      "pron": "wa-stawṣū bi-n-nisāʾi khayrā",
+      "audio": "b1-06-m01.mp3"
      },
      {
       "ar": "الخُلُقُ أَهَمُّ مِنَ المَالِ.",
       "en": "Character is more important than money.",
-      "pron": "al-khuluqu ahammu mina l-māl"
+      "pron": "al-khuluqu ahammu mina l-māl",
+      "audio": "b1-06-m02.mp3"
      },
      {
       "ar": "الصِّدْقُ أَفْضَلُ مِنَ الكَذِبِ.",
       "en": "Truth is better than lying.",
-      "pron": "aṣ-ṣidqu afḍalu mina l-kadhib"
+      "pron": "aṣ-ṣidqu afḍalu mina l-kadhib",
+      "audio": "b1-06-m03.mp3"
      },
      {
       "ar": "الرِّفْقُ أَقْرَبُ إِلَى القَلْبِ مِنَ الجَدَلِ.",
       "en": "Gentleness is nearer to the heart than argument.",
-      "pron": "ar-rifqu aqrabu ila l-qalbi mina l-jadal"
+      "pron": "ar-rifqu aqrabu ila l-qalbi mina l-jadal",
+      "audio": "b1-06-m04.mp3"
      },
      {
       "ar": "الصَّبْرُ أَقْصَرُ طَرِيقٍ إِلَى الفَرَجِ.",
       "en": "Patience is the shortest road to relief.",
-      "pron": "aṣ-ṣabru aqṣaru ṭarīqin ila l-faraj"
+      "pron": "aṣ-ṣabru aqṣaru ṭarīqin ila l-faraj",
+      "audio": "b1-06-m05.mp3"
      },
      {
       "ar": "بَيْنَ الرِّفْقِ وَالضَّعْفِ فَرْقٌ كَبِيرٌ.",
       "en": "Between gentleness and weakness is a great difference.",
-      "pron": "bayna r-rifqi wa-ḍ-ḍaʿfi farqun kabīr"
+      "pron": "bayna r-rifqi wa-ḍ-ḍaʿfi farqun kabīr",
+      "audio": "b1-06-m06.mp3"
      },
      {
       "ar": "لَا تُقَارِنْ بَيْنَ النَّاسِ.",
       "en": "Do not compare between people.",
-      "pron": "lā tuqārin bayna n-nās"
+      "pron": "lā tuqārin bayna n-nās",
+      "audio": "b1-06-m07.mp3"
      },
      {
       "ar": "أَحْسَنُ الكَلَامِ أَقَلُّهُ وَأَنْفَعُهُ.",
       "en": "The best speech is the least and the most useful.",
-      "pron": "aḥsanu l-kalāmi aqalluhu wa-anfaʿuh"
+      "pron": "aḥsanu l-kalāmi aqalluhu wa-anfaʿuh",
+      "audio": "b1-06-m08.mp3"
      }
     ],
     "lesson": [
@@ -11406,42 +11460,50 @@
      {
       "ar": "مَا زَالَ جِبْرِيلُ يُوصِينِي بِالجَارِ.",
       "en": "Gabriel kept advising me about the neighbour.",
-      "pron": "mā zāla jibrīlu yūṣīnī bi-l-jār"
+      "pron": "mā zāla jibrīlu yūṣīnī bi-l-jār",
+      "audio": "b1-07-m01.mp3"
      },
      {
       "ar": "مَنْ كَانَ يُؤْمِنُ بِاللهِ وَاليَوْمِ الآخِرِ فَلَا يُؤْذِي جَارَهُ.",
       "en": "Whoever believes in Allah and the Last Day, let him not harm his neighbour.",
-      "pron": "man kāna yuʾminu bi-llāhi wa-l-yawmi l-ākhiri falā yuʾdhī jārah"
+      "pron": "man kāna yuʾminu bi-llāhi wa-l-yawmi l-ākhiri falā yuʾdhī jārah",
+      "audio": "b1-07-m02.mp3"
      },
      {
       "ar": "تُوجَدُ فِي مَدِينَتِي مَسَاجِدُ كَثِيرَةٌ.",
       "en": "In my city there are many mosques.",
-      "pron": "tūjadu fī madīnatī masājidu kathīra"
+      "pron": "tūjadu fī madīnatī masājidu kathīra",
+      "audio": "b1-07-m03.mp3"
      },
      {
       "ar": "فِي القَرْيَةِ هُدُوءٌ، وَفِي المَدِينَةِ خِدْمَاتٌ.",
       "en": "In the village calm, and in the city services.",
-      "pron": "fī l-qaryati hudūʾun wa-fī l-madīnati khidmāt"
+      "pron": "fī l-qaryati hudūʾun wa-fī l-madīnati khidmāt",
+      "audio": "b1-07-m04.mp3"
      },
      {
       "ar": "اِنْتَقَلْتُ مِنَ القَرْيَةِ إِلَى المَدِينَةِ لِلْعَمَلِ.",
       "en": "I moved from the village to the city for work.",
-      "pron": "intaqaltu mina l-qaryati ila l-madīnati li-l-ʿamal"
+      "pron": "intaqaltu mina l-qaryati ila l-madīnati li-l-ʿamal",
+      "audio": "b1-07-m05.mp3"
      },
      {
       "ar": "يُوجَدُ فِي الحَيِّ سُوقٌ قَدِيمٌ.",
       "en": "In the district there is an old market.",
-      "pron": "yūjadu fī l-ḥayyi sūqun qadīm"
+      "pron": "yūjadu fī l-ḥayyi sūqun qadīm",
+      "audio": "b1-07-m06.mp3"
      },
      {
       "ar": "الجَارُ حَقٌّ عَظِيمٌ.",
       "en": "The neighbour is a great right.",
-      "pron": "al-jāru ḥaqqun ʿaẓīm"
+      "pron": "al-jāru ḥaqqun ʿaẓīm",
+      "audio": "b1-07-m07.mp3"
      },
      {
       "ar": "اِتَّقِ اللهَ فِي جَارِكَ.",
       "en": "Fear Allah regarding your neighbour.",
-      "pron": "ittaqi llāha fī jārik"
+      "pron": "ittaqi llāha fī jārik",
+      "audio": "b1-07-m08.mp3"
      }
     ],
     "lesson": [
@@ -13072,42 +13134,50 @@
      {
       "ar": "وَيُمِيطُ الأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ.",
       "en": "And he removes harm from the road as a charity.",
-      "pron": "wa-yumīṭu l-adhā ʿani ṭ-ṭarīqi ṣadaqa"
+      "pron": "wa-yumīṭu l-adhā ʿani ṭ-ṭarīqi ṣadaqa",
+      "audio": "b1-08-m01.mp3"
      },
      {
       "ar": "وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ.",
       "en": "And the good word is a charity.",
-      "pron": "wa-l-kalimatu ṭ-ṭayyibatu ṣadaqa"
+      "pron": "wa-l-kalimatu ṭ-ṭayyibatu ṣadaqa",
+      "audio": "b1-08-m02.mp3"
      },
      {
       "ar": "سُكَّانُ المَدِينَةِ كَثِيرُونَ.",
       "en": "The inhabitants of the city are many.",
-      "pron": "sukkānu l-madīnati kathīrūn"
+      "pron": "sukkānu l-madīnati kathīrūn",
+      "audio": "b1-08-m03.mp3"
      },
      {
       "ar": "شَوَارِعُ الحَيِّ وَاسِعَةٌ.",
       "en": "The streets of the district are wide.",
-      "pron": "shawāriʿu l-ḥayyi wāsiʿa"
+      "pron": "shawāriʿu l-ḥayyi wāsiʿa",
+      "audio": "b1-08-m04.mp3"
      },
      {
       "ar": "مَرْكَزُ البَلَدِ قَرِيبٌ مِنَ المَسْجِدِ.",
       "en": "The centre of the town is near the mosque.",
-      "pron": "markazu l-baladi qarībun mina l-masjid"
+      "pron": "markazu l-baladi qarībun mina l-masjid",
+      "audio": "b1-08-m05.mp3"
      },
      {
       "ar": "أَهْلُ القَرْيَةِ طَيِّبُونَ.",
       "en": "The people of the village are good.",
-      "pron": "ahlu l-qaryati ṭayyibūn"
+      "pron": "ahlu l-qaryati ṭayyibūn",
+      "audio": "b1-08-m06.mp3"
      },
      {
       "ar": "هَوَاءُ المَدِينَةِ فِيهِ تَلَوُّثٌ.",
       "en": "The air of the city has pollution.",
-      "pron": "hawāʾu l-madīnati fīhi talawwuth"
+      "pron": "hawāʾu l-madīnati fīhi talawwuth",
+      "audio": "b1-08-m07.mp3"
      },
      {
       "ar": "خِدْمَاتُ المَرْكَزِ مُخْتَلِفَةٌ.",
       "en": "The services of the centre are various.",
-      "pron": "khidmātu l-markazi mukhtalifa"
+      "pron": "khidmātu l-markazi mukhtalifa",
+      "audio": "b1-08-m08.mp3"
      }
     ],
     "lesson": [
@@ -14750,42 +14820,50 @@
      {
       "ar": "وَمَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ.",
       "en": "Whoever walks a road seeking knowledge in it, Allah eases for him by it a road to Paradise.",
-      "pron": "wa-man salaka ṭarīqan yaltamisu fīhi ʿilman sahhalallāhu lahu bihi ṭarīqan ila l-janna"
+      "pron": "wa-man salaka ṭarīqan yaltamisu fīhi ʿilman sahhalallāhu lahu bihi ṭarīqan ila l-janna",
+      "audio": "b1-09-m01.mp3"
      },
      {
       "ar": "الاِجْتِهَادُ طَرِيقُ النَّجَاحِ.",
       "en": "Diligence is the road of success.",
-      "pron": "al-ijtihādu ṭarīqu n-najāḥ"
+      "pron": "al-ijtihādu ṭarīqu n-najāḥ",
+      "audio": "b1-09-m02.mp3"
      },
      {
       "ar": "أَدْرُسُ فِي كُلِّيَّةِ عِلْمِ الحَاسُوبِ.",
       "en": "I study in the faculty of computer science.",
-      "pron": "adrusu fī kulliyyati ʿilmi l-ḥāsūb"
+      "pron": "adrusu fī kulliyyati ʿilmi l-ḥāsūb",
+      "audio": "b1-09-m03.mp3"
      },
      {
       "ar": "مَكْتَبَةُ الجَامِعَةِ كَبِيرَةٌ.",
       "en": "The university library is large.",
-      "pron": "maktabatu l-jāmiʿati kabīra"
+      "pron": "maktabatu l-jāmiʿati kabīra",
+      "audio": "b1-09-m04.mp3"
      },
      {
       "ar": "عِنْدِي اِمْتِحَانٌ فِي مَادَّةِ النَّحْوِ.",
       "en": "I have an exam in the subject of grammar.",
-      "pron": "ʿindī imtiḥānun fī māddati n-naḥw"
+      "pron": "ʿindī imtiḥānun fī māddati n-naḥw",
+      "audio": "b1-09-m05.mp3"
      },
      {
       "ar": "العُلَمَاءُ يُعَلِّمُونَ النَّاسَ.",
       "en": "The scholars teach people.",
-      "pron": "al-ʿulamāʾu yuʿallimūna n-nās"
+      "pron": "al-ʿulamāʾu yuʿallimūna n-nās",
+      "audio": "b1-09-m06.mp3"
      },
      {
       "ar": "أَحْتَاجُ إِلَى مُذَاكَرَةٍ كَثِيرَةٍ.",
       "en": "I need much revision.",
-      "pron": "aḥtāju ila mudhākaratin kathīra"
+      "pron": "aḥtāju ila mudhākaratin kathīra",
+      "audio": "b1-09-m07.mp3"
      },
      {
       "ar": "طَلَبُ العِلْمِ عِبَادَةٌ.",
       "en": "Seeking knowledge is worship.",
-      "pron": "ṭalabu l-ʿilmi ʿibāda"
+      "pron": "ṭalabu l-ʿilmi ʿibāda",
+      "audio": "b1-09-m08.mp3"
      }
     ],
     "lesson": [
@@ -16402,42 +16480,50 @@
      {
       "ar": "مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ.",
       "en": "Whoever Allah wishes good for, He makes him understand the religion.",
-      "pron": "man yuridi llāhu bihi khayran yufaqqihhu fī d-dīn"
+      "pron": "man yuridi llāhu bihi khayran yufaqqihhu fī d-dīn",
+      "audio": "b1-10-m01.mp3"
      },
      {
       "ar": "الطُّلَّابُ فِي المَكْتَبَةِ.",
       "en": "The students are in the library.",
-      "pron": "aṭ-ṭullābu fī l-maktaba"
+      "pron": "aṭ-ṭullābu fī l-maktaba",
+      "audio": "b1-10-m02.mp3"
      },
      {
       "ar": "المُعَلِّمَاتُ فِي الفَصْلِ.",
       "en": "The female teachers are in the class.",
-      "pron": "al-muʿallimātu fī l-faṣl"
+      "pron": "al-muʿallimātu fī l-faṣl",
+      "audio": "b1-10-m03.mp3"
      },
      {
       "ar": "عِنْدِي ثَلَاثَةُ أَقْلَامٍ.",
       "en": "I have three pens.",
-      "pron": "ʿindī thalāthatu aqlām"
+      "pron": "ʿindī thalāthatu aqlām",
+      "audio": "b1-10-m04.mp3"
      },
      {
       "ar": "فِي الحَيِّ بُيُوتٌ قَدِيمَةٌ.",
       "en": "In the district there are old houses.",
-      "pron": "fī l-ḥayyi buyūtun qadīma"
+      "pron": "fī l-ḥayyi buyūtun qadīma",
+      "audio": "b1-10-m05.mp3"
      },
      {
       "ar": "مَدَارِسُ القَرْيَةِ قَلِيلَةٌ.",
       "en": "The village's schools are few.",
-      "pron": "madārisu l-qaryati qalīla"
+      "pron": "madārisu l-qaryati qalīla",
+      "audio": "b1-10-m06.mp3"
      },
      {
       "ar": "السُّؤَالُ مِفْتَاحُ العِلْمِ.",
       "en": "The question is the key of knowledge.",
-      "pron": "as-suʾālu miftāḥu l-ʿilm"
+      "pron": "as-suʾālu miftāḥu l-ʿilm",
+      "audio": "b1-10-m07.mp3"
      },
      {
       "ar": "العِلْمُ نُورٌ.",
       "en": "Knowledge is light.",
-      "pron": "al-ʿilmu nūr"
+      "pron": "al-ʿilmu nūr",
+      "audio": "b1-10-m08.mp3"
      }
     ],
     "lesson": [
@@ -18081,42 +18167,50 @@
      {
       "ar": "مَا أَكَلَ أَحَدٌ طَعَامًا قَطُّ خَيْرًا مِنْ أَنْ يَأْكُلَ مِنْ عَمَلِ يَدِهِ.",
       "en": "No one has ever eaten a better food than what he eats from the work of his hand.",
-      "pron": "mā akala aḥadun ṭaʿāman qaṭṭu khayran min an yaʾkula min ʿamali yadih"
+      "pron": "mā akala aḥadun ṭaʿāman qaṭṭu khayran min an yaʾkula min ʿamali yadih",
+      "audio": "b1-11-m01.mp3"
      },
      {
       "ar": "وَمَنْ لَمْ يَجِدْ عَمَلًا فَلْيَتَدَرَّبْ.",
       "en": "Whoever does not find work, let him train.",
-      "pron": "wa-man lam yajid ʿamalan fal-yatadarrab"
+      "pron": "wa-man lam yajid ʿamalan fal-yatadarrab",
+      "audio": "b1-11-m02.mp3"
      },
      {
       "ar": "لَا يَعْمَلُ أَخِي فِي المَصْنَعِ.",
       "en": "My brother does not work in the factory.",
-      "pron": "lā yaʿmalu akhī fī l-maṣnaʿ"
+      "pron": "lā yaʿmalu akhī fī l-maṣnaʿ",
+      "audio": "b1-11-m03.mp3"
      },
      {
       "ar": "لَمْ يَجِدْ خَالِدٌ عَمَلًا.",
       "en": "Khalid did not find work.",
-      "pron": "lam yajid khālidun ʿamalā"
+      "pron": "lam yajid khālidun ʿamalā",
+      "audio": "b1-11-m04.mp3"
      },
      {
       "ar": "لَنْ أَتْرُكَ الجَامِعَةَ.",
       "en": "I will not leave the university.",
-      "pron": "lan atruka l-jāmiʿa"
+      "pron": "lan atruka l-jāmiʿa",
+      "audio": "b1-11-m05.mp3"
      },
      {
       "ar": "لَيْسَ فِي الشَّرِكَةِ مُدِيرٌ.",
       "en": "There is no director in the company.",
-      "pron": "laysa fī sh-sharikati mudīr"
+      "pron": "laysa fī sh-sharikati mudīr",
+      "audio": "b1-11-m06.mp3"
      },
      {
       "ar": "العَمَلُ شَرَفٌ.",
       "en": "Work is honour.",
-      "pron": "al-ʿamalu sharaf"
+      "pron": "al-ʿamalu sharaf",
+      "audio": "b1-11-m07.mp3"
      },
      {
       "ar": "الرِّزْقُ بِيَدِ اللهِ.",
       "en": "Provision is in Allah's hand.",
-      "pron": "ar-rizqu bi-yadi llāh"
+      "pron": "ar-rizqu bi-yadi llāh",
+      "audio": "b1-11-m08.mp3"
      }
     ],
     "lesson": [
@@ -19785,42 +19879,50 @@
      {
       "ar": "مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
       "en": "Whoever cheats us is not one of us.",
-      "pron": "man ghashshanā falaysa minnā"
+      "pron": "man ghashshanā falaysa minnā",
+      "audio": "b1-12-m01.mp3"
      },
      {
       "ar": "يَبْحَثُ أَخِي عَنْ عَمَلٍ.",
       "en": "My brother looks for work.",
-      "pron": "yabḥathu akhī ʿan ʿamal"
+      "pron": "yabḥathu akhī ʿan ʿamal",
+      "audio": "b1-12-m02.mp3"
      },
      {
       "ar": "يَحْتَاجُ المَصْنَعُ إِلَى عُمَّالٍ.",
       "en": "The factory needs workers.",
-      "pron": "yaḥtāju l-maṣnaʿu ila ʿummāl"
+      "pron": "yaḥtāju l-maṣnaʿu ila ʿummāl",
+      "audio": "b1-12-m03.mp3"
      },
      {
       "ar": "يَبْنِي النَّجَّارُ بَابًا.",
       "en": "The carpenter builds a door.",
-      "pron": "yabnī n-najjāru bāban"
+      "pron": "yabnī n-najjāru bāban",
+      "audio": "b1-12-m04.mp3"
      },
      {
       "ar": "يَرْجِعُ أَبِي مِنَ العَمَلِ مَسَاءً.",
       "en": "My father returns from work in the evening.",
-      "pron": "yarjiʿu abī mina l-ʿamali masāʾan"
+      "pron": "yarjiʿu abī mina l-ʿamali masāʾan",
+      "audio": "b1-12-m05.mp3"
      },
      {
       "ar": "يَزْرَعُ الفَلَّاحُ القَمْحَ.",
       "en": "The farmer plants wheat.",
-      "pron": "yazraʿu l-fallāḥu l-qamḥ"
+      "pron": "yazraʿu l-fallāḥu l-qamḥ",
+      "audio": "b1-12-m06.mp3"
      },
      {
       "ar": "العَمَلُ أَمَانَةٌ.",
       "en": "Work is a trust.",
-      "pron": "al-ʿamalu amāna"
+      "pron": "al-ʿamalu amāna",
+      "audio": "b1-12-m07.mp3"
      },
      {
       "ar": "الإِتْقَانُ عِبَادَةٌ.",
       "en": "Perfecting is worship.",
-      "pron": "al-itqānu ʿibāda"
+      "pron": "al-itqānu ʿibāda",
+      "audio": "b1-12-m08.mp3"
      }
     ],
     "lesson": [
@@ -20988,7 +21090,8 @@
         "ar": "صحيح مسلم ٢٦٩٩",
         "en": "Sahih Muslim 2699",
         "url": "https://sunnah.com/muslim:2699"
-       }
+       },
+       "audio": "b1-09-m01.mp3"
       },
       {
        "ar": "وَلَا تُتْرَكُ اللُّغَةُ لِلْفَرَاغِ، بَلْ تُؤْخَذُ بِالتَّعَلُّمِ وَالمُمَارَسَةِ.",
@@ -21458,42 +21561,50 @@
      {
       "ar": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ.",
       "en": "The best of you is the one who learns the Quran and teaches it.",
-      "pron": "khayrukum man taʿallama l-qurʾāna wa-ʿallamah"
+      "pron": "khayrukum man taʿallama l-qurʾāna wa-ʿallamah",
+      "audio": "b1-13-m01.mp3"
      },
      {
       "ar": "الطَّالِبُ الَّذِي يَجْتَهِدُ يَنْجَحُ.",
       "en": "The student who strives succeeds.",
-      "pron": "aṭ-ṭālibu lladhī yajtahidu yanjaḥ"
+      "pron": "aṭ-ṭālibu lladhī yajtahidu yanjaḥ",
+      "audio": "b1-13-m02.mp3"
      },
      {
       "ar": "الطَّالِبَةُ الَّتِي تَقْرَأُ دَرْسَهَا تَنْجَحُ.",
       "en": "The (female) student who reads her lesson succeeds.",
-      "pron": "aṭ-ṭālibatu llatī taqraʾu darsahā tanjaḥ"
+      "pron": "aṭ-ṭālibatu llatī taqraʾu darsahā tanjaḥ",
+      "audio": "b1-13-m03.mp3"
      },
      {
       "ar": "أُحِبُّ الَّذِينَ يَتَعَلَّمُونَ اللُّغَةَ العَرَبِيَّةَ.",
       "en": "I love those who learn the Arabic language.",
-      "pron": "uḥibbu lladhīna yataʿallamūna l-lughata l-ʿarabiyya"
+      "pron": "uḥibbu lladhīna yataʿallamūna l-lughata l-ʿarabiyya",
+      "audio": "b1-13-m04.mp3"
      },
      {
       "ar": "هَذِهِ هِيَ الكَلِمَةُ الَّتِي لَمْ أَفْهَمْهَا.",
       "en": "This is the word that I did not understand.",
-      "pron": "hādhihi hiya l-kalimatu llatī lam afhamhā"
+      "pron": "hādhihi hiya l-kalimatu llatī lam afhamhā",
+      "audio": "b1-13-m05.mp3"
      },
      {
       "ar": "اللُّغَةُ العَرَبِيَّةُ لُغَةُ القُرْآنِ.",
       "en": "The Arabic language is the language of the Quran.",
-      "pron": "al-lughatu l-ʿarabiyyatu lughatu l-qurʾān"
+      "pron": "al-lughatu l-ʿarabiyyatu lughatu l-qurʾān",
+      "audio": "b1-13-m06.mp3"
      },
      {
       "ar": "التَّرْجَمَةُ نَقْلُ المَعْنَى.",
       "en": "Translation is transferring the meaning.",
-      "pron": "at-tarjamatu naqlu l-maʿnā"
+      "pron": "at-tarjamatu naqlu l-maʿnā",
+      "audio": "b1-13-m07.mp3"
      },
      {
       "ar": "الكِتَابَةُ تُثَبِّتُ العِلْمَ.",
       "en": "Writing fixes knowledge.",
-      "pron": "al-kitābatu tuthabbitu l-ʿilm"
+      "pron": "al-kitābatu tuthabbitu l-ʿilm",
+      "audio": "b1-13-m08.mp3"
      }
     ],
     "lesson": [
@@ -23122,42 +23233,50 @@
      {
       "ar": "وَمَنْ كَذَبَ عَلَيَّ مُتَعَمِّدًا فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ.",
       "en": "Whoever lies against me deliberately, let him occupy his seat in the Fire.",
-      "pron": "wa-man kadhaba ʿalayya mutaʿammidan fal-yatabawwaʾ maqʿadahu mina n-nār"
+      "pron": "wa-man kadhaba ʿalayya mutaʿammidan fal-yatabawwaʾ maqʿadahu mina n-nār",
+      "audio": "b1-14-m01.mp3"
      },
      {
       "ar": "كَانَ الشِّعْرُ قَدِيمًا.",
       "en": "The poetry was ancient.",
-      "pron": "kāna sh-shiʿru qadīman"
+      "pron": "kāna sh-shiʿru qadīman",
+      "audio": "b1-14-m02.mp3"
      },
      {
       "ar": "صَارَتِ اللُّغَةُ العَرَبِيَّةُ عَالَمِيَّةً.",
       "en": "The Arabic language became global.",
-      "pron": "ṣārati l-lughatu l-ʿarabiyyatu ʿālamiyya"
+      "pron": "ṣārati l-lughatu l-ʿarabiyyatu ʿālamiyya",
+      "audio": "b1-14-m03.mp3"
      },
      {
       "ar": "مَا زَالَ العَرَبِيُّ نَاطِقًا بِالفُصْحَى.",
       "en": "The Arab is still speaking in classical Arabic.",
-      "pron": "mā zāla l-ʿarabiyyu nāṭiqan bi-l-fuṣḥā"
+      "pron": "mā zāla l-ʿarabiyyu nāṭiqan bi-l-fuṣḥā",
+      "audio": "b1-14-m04.mp3"
      },
      {
       "ar": "لَيْسَ الاِمْتِحَانُ سَهْلًا.",
       "en": "The exam is not easy.",
-      "pron": "laysa l-imtiḥānu sahlan"
+      "pron": "laysa l-imtiḥānu sahlan",
+      "audio": "b1-14-m05.mp3"
      },
      {
       "ar": "ظَلَّ النَّحْوُ قَاعِدَةً ثَابِتَةً.",
       "en": "Grammar remained a fixed rule.",
-      "pron": "ẓalla n-naḥwu qāʿidatan thābita"
+      "pron": "ẓalla n-naḥwu qāʿidatan thābita",
+      "audio": "b1-14-m06.mp3"
      },
      {
       "ar": "اللُّغَةُ لِسَانُ العِلْمِ.",
       "en": "The language is the tongue of knowledge.",
-      "pron": "al-lughatu lisānu l-ʿilm"
+      "pron": "al-lughatu lisānu l-ʿilm",
+      "audio": "b1-14-m07.mp3"
      },
      {
       "ar": "النَّقْلُ أَمَانَةٌ.",
       "en": "Transmission is a trust.",
-      "pron": "an-naqlu amāna"
+      "pron": "an-naqlu amāna",
+      "audio": "b1-14-m08.mp3"
      }
     ],
     "lesson": [
@@ -24799,42 +24918,50 @@
      {
       "ar": "مَنْ صَنَعَ إِلَيْكُمْ مَعْرُوفًا فَكَافِئُوهُ.",
       "en": "Whoever does you a kindness, reward him.",
-      "pron": "man ṣanaʿa ilaykum maʿrūfan fakāfiʾūh"
+      "pron": "man ṣanaʿa ilaykum maʿrūfan fakāfiʾūh",
+      "audio": "b1-15-m01.mp3"
      },
      {
       "ar": "وَإِنْ لَمْ تَجِدُوا فَادْعُوا لَهُ.",
       "en": "And if you do not find, then supplicate for him.",
-      "pron": "wa-in lam tajidū fādʿū lah"
+      "pron": "wa-in lam tajidū fādʿū lah",
+      "audio": "b1-15-m02.mp3"
      },
      {
       "ar": "الفَائِزُ فِي المُسَابَقَةِ طَالِبٌ مُتَمَيِّزٌ.",
       "en": "The winner in the competition is a distinguished student.",
-      "pron": "al-fāʾizu fī l-musābaqati ṭālibun mutamayyiz"
+      "pron": "al-fāʾizu fī l-musābaqati ṭālibun mutamayyiz",
+      "audio": "b1-15-m03.mp3"
      },
      {
       "ar": "أَخِي نَاجِحٌ فِي دِرَاسَاتِهِ.",
       "en": "My brother is successful in his studies.",
-      "pron": "akhī nājiḥun fī dirāsātih"
+      "pron": "akhī nājiḥun fī dirāsātih",
+      "audio": "b1-15-m04.mp3"
      },
      {
       "ar": "جَاءَ الفَائِزُونَ إِلَى حَفْلِ التَّكْرِيمِ.",
       "en": "The winners came to the ceremony of honouring.",
-      "pron": "jāʾa l-fāʾizūna ila ḥafli t-takrīm"
+      "pron": "jāʾa l-fāʾizūna ila ḥafli t-takrīm",
+      "audio": "b1-15-m05.mp3"
      },
      {
       "ar": "هَذَا عَامِلٌ مُجْتَهِدٌ.",
       "en": "This is a diligent worker.",
-      "pron": "hādhā ʿāmilun mujtahid"
+      "pron": "hādhā ʿāmilun mujtahid",
+      "audio": "b1-15-m06.mp3"
      },
      {
       "ar": "الشُّكْرُ لِلنَّاسِ مِنْ شُكْرِ اللهِ.",
       "en": "Thanking people is part of thanking Allah.",
-      "pron": "ash-shukru li-n-nāsi min shukri llāh"
+      "pron": "ash-shukru li-n-nāsi min shukri llāh",
+      "audio": "b1-15-m07.mp3"
      },
      {
       "ar": "التَّكْرِيمُ عَلَى العَمَلِ لَا عَلَى المَظْهَرِ.",
       "en": "Honouring is for the deed, not appearance.",
-      "pron": "at-takrīmu ʿala l-ʿamali lā ʿala l-maẓhar"
+      "pron": "at-takrīmu ʿala l-ʿamali lā ʿala l-maẓhar",
+      "audio": "b1-15-m08.mp3"
      }
     ],
     "lesson": [
@@ -26471,42 +26598,50 @@
      {
       "ar": "مَنْ لَا يَشْكُرُ النَّاسَ لَا يَشْكُرُ اللهَ.",
       "en": "Whoever does not thank people does not thank Allah.",
-      "pron": "man lā yashkuru n-nāsa lā yashkuru llāh"
+      "pron": "man lā yashkuru n-nāsa lā yashkuru llāh",
+      "audio": "b1-16-m01.mp3"
      },
      {
       "ar": "كَرَّمَ المُدِيرُ الفَائِزَ.",
       "en": "The director honoured the winner.",
-      "pron": "karrama l-mudīru l-fāʾiz"
+      "pron": "karrama l-mudīru l-fāʾiz",
+      "audio": "b1-16-m02.mp3"
      },
      {
       "ar": "حَصَلَ أَخِي عَلَى المِيدَالِيَّةِ.",
       "en": "My brother obtained the medal.",
-      "pron": "ḥaṣala akhī ʿala l-mīdāliyya"
+      "pron": "ḥaṣala akhī ʿala l-mīdāliyya",
+      "audio": "b1-16-m03.mp3"
      },
      {
       "ar": "شَارَكَ الطُّلَّابُ فِي المُسَابَقَةِ.",
       "en": "The students took part in the competition.",
-      "pron": "shāraka ṭ-ṭullābu fī l-musābaqa"
+      "pron": "shāraka ṭ-ṭullābu fī l-musābaqa",
+      "audio": "b1-16-m04.mp3"
      },
      {
       "ar": "قَدَّمَ الأُسْتَاذُ خِطَابَةً قَصِيرَةً.",
       "en": "The teacher gave a short speech.",
-      "pron": "qaddama l-ustādhu khiṭābatan qaṣīra"
+      "pron": "qaddama l-ustādhu khiṭābatan qaṣīra",
+      "audio": "b1-16-m05.mp3"
      },
      {
       "ar": "الحَمْدُ لِلَّهِ عَلَى نِعْمَةِ العِلْمِ.",
       "en": "Praise be to Allah for the blessing of knowledge.",
-      "pron": "al-ḥamdu li-llāhi ʿala niʿmati l-ʿilm"
+      "pron": "al-ḥamdu li-llāhi ʿala niʿmati l-ʿilm",
+      "audio": "b1-16-m06.mp3"
      },
      {
       "ar": "الشُّكْرُ يَزِيدُ النِّعْمَةَ.",
       "en": "Thanks increases the blessing.",
-      "pron": "ash-shukru yazīdu n-niʿma"
+      "pron": "ash-shukru yazīdu n-niʿma",
+      "audio": "b1-16-m07.mp3"
      },
      {
       "ar": "جَزَاكَ اللهُ خَيْرًا.",
       "en": "May Allah reward you with good.",
-      "pron": "jazāka llāhu khayrā"
+      "pron": "jazāka llāhu khayrā",
+      "audio": "b1-16-m08.mp3"
      }
     ],
     "lesson": [
@@ -28150,42 +28285,50 @@
      {
       "ar": "مَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُمِهِمْ مَثَلُ الْجَسَدِ.",
       "en": "The likeness of the believers in their mutual love and mercy is that of one body.",
-      "pron": "mathalu l-muʾminīna fī tawāddihim wa-tarāḥumihim mathalu l-jasad"
+      "pron": "mathalu l-muʾminīna fī tawāddihim wa-tarāḥumihim mathalu l-jasad",
+      "audio": "b1-17-m01.mp3"
      },
      {
       "ar": "إِذَا اشْتَكَى مِنْهُ عُضْوٌ تَدَاعَى لَهُ سَائِرُ الْجَسَدِ.",
       "en": "When one limb of it aches, the rest of the body answers it.",
-      "pron": "idhā shtakā minhu ʿuḍwun tadāʿā lahu sāʾiru l-jasad"
+      "pron": "idhā shtakā minhu ʿuḍwun tadāʿā lahu sāʾiru l-jasad",
+      "audio": "b1-17-m02.mp3"
      },
      {
       "ar": "كَتَبْتُ رِسَالَةً إِلَى أَخِي.",
       "en": "I wrote a letter to my brother.",
-      "pron": "katabtu risālatan ila akhī"
+      "pron": "katabtu risālatan ila akhī",
+      "audio": "b1-17-m03.mp3"
      },
      {
       "ar": "سَافَرْنَا إِلَى بَلَدٍ بَعِيدٍ.",
       "en": "We travelled to a distant country.",
-      "pron": "sāfarnā ila baladin baʿīd"
+      "pron": "sāfarnā ila baladin baʿīd",
+      "audio": "b1-17-m04.mp3"
      },
      {
       "ar": "كَتَبُوا إِلَى أَهْلِهِمْ.",
       "en": "They wrote to their families.",
-      "pron": "katabū ila ahlihim"
+      "pron": "katabū ila ahlihim",
+      "audio": "b1-17-m05.mp3"
      },
      {
       "ar": "العَالَمُ قَرْيَةٌ صَغِيرَةٌ.",
       "en": "The world is a small village.",
-      "pron": "al-ʿālamu qaryatun ṣaghīra"
+      "pron": "al-ʿālamu qaryatun ṣaghīra",
+      "audio": "b1-17-m06.mp3"
      },
      {
       "ar": "الغِيبَةُ حَرَامٌ فِي كُلِّ مَكَانٍ.",
       "en": "Backbiting is forbidden everywhere.",
-      "pron": "al-ghībatu ḥarāmun fī kulli makān"
+      "pron": "al-ghībatu ḥarāmun fī kulli makān",
+      "audio": "b1-17-m07.mp3"
      },
      {
       "ar": "التَّثَبُّتُ قَبْلَ النَّقْلِ.",
       "en": "Verification before transmission.",
-      "pron": "at-tathabbutu qabla n-naql"
+      "pron": "at-tathabbutu qabla n-naql",
+      "audio": "b1-17-m08.mp3"
      }
     ],
     "lesson": [
@@ -29819,42 +29962,50 @@
      {
       "ar": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ.",
       "en": "Whoever believes in Allah and the Last Day, let him speak good or be silent.",
-      "pron": "man kāna yuʾminu bi-llāhi wa-l-yawmi l-ākhiri fal-yaqul khayran aw li-yaṣmut"
+      "pron": "man kāna yuʾminu bi-llāhi wa-l-yawmi l-ākhiri fal-yaqul khayran aw li-yaṣmut",
+      "audio": "b1-18-m01.mp3"
      },
      {
       "ar": "أَكْتُبُ الدَّرْسَ الآنَ.",
       "en": "I am writing the lesson now.",
-      "pron": "aktubu d-darsa l-ān"
+      "pron": "aktubu d-darsa l-ān",
+      "audio": "b1-18-m02.mp3"
      },
      {
       "ar": "نَتَعَلَّمُ اللُّغَةَ العَرَبِيَّةَ.",
       "en": "We learn the Arabic language.",
-      "pron": "nataʿallamu l-lughata l-ʿarabiyya"
+      "pron": "nataʿallamu l-lughata l-ʿarabiyya",
+      "audio": "b1-18-m03.mp3"
      },
      {
       "ar": "يُسَافِرُ أَبِي غَدًا.",
       "en": "My father travels tomorrow.",
-      "pron": "yusāfiru abī ghadan"
+      "pron": "yusāfiru abī ghadan",
+      "audio": "b1-18-m04.mp3"
      },
      {
       "ar": "سَافَرَ أَبِي أَمْسِ.",
       "en": "My father travelled yesterday.",
-      "pron": "sāfara abī amsi"
+      "pron": "sāfara abī amsi",
+      "audio": "b1-18-m05.mp3"
      },
      {
       "ar": "الكَلِمَةُ أَمَانَةٌ.",
       "en": "The word is a trust.",
-      "pron": "al-kalimatu amāna"
+      "pron": "al-kalimatu amāna",
+      "audio": "b1-18-m06.mp3"
      },
      {
       "ar": "الكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ.",
       "en": "The good word is a charity.",
-      "pron": "al-kalimatu ṭ-ṭayyibatu ṣadaqa"
+      "pron": "al-kalimatu ṭ-ṭayyibatu ṣadaqa",
+      "audio": "b1-18-m07.mp3"
      },
      {
       "ar": "الصَّمْتُ فِيمَا لَا يَعْنِيكَ سَلَامَةٌ.",
       "en": "Silence in what does not concern you is safety.",
-      "pron": "aṣ-ṣamtu fīmā lā yaʿnīka salāma"
+      "pron": "aṣ-ṣamtu fīmā lā yaʿnīka salāma",
+      "audio": "b1-18-m08.mp3"
      }
     ],
     "lesson": [
@@ -31510,42 +31661,50 @@
      {
       "ar": "الْفِطْرَةُ خَمْسٌ: الْخِتَانُ، وَالاِسْتِحْدَادُ، وَقَصُّ الشَّارِبِ، وَتَقْلِيمُ الأَظْفَارِ، وَنَتْفُ الآبَاطِ.",
       "en": "The natural disposition is five: circumcision, shaving the pubic hair, trimming the moustache, clipping the nails, and plucking the armpits.",
-      "pron": "al-fiṭratu khams: al-khitān, wa-l-istiḥdād, wa-qaṣṣu sh-shārib, wa-taqlīmu l-aẓāfir, wa-natfu l-ābāṭ"
+      "pron": "al-fiṭratu khams: al-khitān, wa-l-istiḥdād, wa-qaṣṣu sh-shārib, wa-taqlīmu l-aẓāfir, wa-natfu l-ābāṭ",
+      "audio": "b1-19-m01.mp3"
      },
      {
       "ar": "النَّظَافَةُ مِنَ الإِيمَانِ.",
       "en": "Cleanliness is part of faith.",
-      "pron": "an-naẓāfatu mina l-īmān"
+      "pron": "an-naẓāfatu mina l-īmān",
+      "audio": "b1-19-m02.mp3"
      },
      {
       "ar": "مَنْ يُنَظِّفُ البَيْتَ؟",
       "en": "Who cleans the house?",
-      "pron": "man yunaẓẓifu l-bayt"
+      "pron": "man yunaẓẓifu l-bayt",
+      "audio": "b1-19-m03.mp3"
      },
      {
       "ar": "مَتَى تَغْسِلُ يَدَيْكَ؟",
       "en": "When do you wash your hands?",
-      "pron": "matā taghsilu yadayk"
+      "pron": "matā taghsilu yadayk",
+      "audio": "b1-19-m04.mp3"
      },
      {
       "ar": "أَيْنَ المَنْشَفَةُ؟",
       "en": "Where is the towel?",
-      "pron": "ayna l-manshafa"
+      "pron": "ayna l-manshafa",
+      "audio": "b1-19-m05.mp3"
      },
      {
       "ar": "الجَرَاثِيمُ تَنْتَقِلُ بِالأَيْدِي الوَسِخَةِ.",
       "en": "Germs transfer by dirty hands.",
-      "pron": "al-jarāthīmu tantaqilu bi-l-aydī l-wasikha"
+      "pron": "al-jarāthīmu tantaqilu bi-l-aydī l-wasikha",
+      "audio": "b1-19-m06.mp3"
      },
      {
       "ar": "الطَّهَارَةُ شَرْطٌ لِلصَّلَاةِ.",
       "en": "Purity is a condition for prayer.",
-      "pron": "aṭ-ṭahāratu shartun li-ṣ-ṣalāh"
+      "pron": "aṭ-ṭahāratu shartun li-ṣ-ṣalāh",
+      "audio": "b1-19-m07.mp3"
      },
      {
       "ar": "الصِّحَّةُ نِعْمَةٌ.",
       "en": "Health is a blessing.",
-      "pron": "aṣ-ṣiḥḥatu niʿma"
+      "pron": "aṣ-ṣiḥḥatu niʿma",
+      "audio": "b1-19-m08.mp3"
      }
     ],
     "lesson": [
@@ -33185,42 +33344,50 @@
      {
       "ar": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ.",
       "en": "Two blessings in which many people are deceived: health and free time.",
-      "pron": "niʿmatāni maghbūnun fīhimā kathīrun mina n-nās: aṣ-ṣiḥḥatu wa-l-farāgh"
+      "pron": "niʿmatāni maghbūnun fīhimā kathīrun mina n-nās: aṣ-ṣiḥḥatu wa-l-farāgh",
+      "audio": "b1-20-m01.mp3"
      },
      {
       "ar": "غَسَلْتُ يَدَيَّ قَبْلَ الطَّعَامِ.",
       "en": "I washed my hands before food.",
-      "pron": "ghasaltu yadayya qabla ṭ-ṭaʿām"
+      "pron": "ghasaltu yadayya qabla ṭ-ṭaʿām",
+      "audio": "b1-20-m02.mp3"
      },
      {
       "ar": "عِنْدِي كِتَابَانِ جَدِيدَانِ.",
       "en": "I have two new books.",
-      "pron": "ʿindī kitābāni jadīdāni"
+      "pron": "ʿindī kitābāni jadīdāni",
+      "audio": "b1-20-m03.mp3"
      },
      {
       "ar": "جَاءَتْ طَالِبَتَانِ.",
       "en": "Two female students came.",
-      "pron": "jāʾat ṭālibatāni"
+      "pron": "jāʾat ṭālibatāni",
+      "audio": "b1-20-m04.mp3"
      },
      {
       "ar": "بَقِيَ أُسْبُوعَانِ عَلَى الاِمْتِحَانِ.",
       "en": "Two weeks remain until the exam.",
-      "pron": "baqiya usbūʿāni ʿala l-imtiḥān"
+      "pron": "baqiya usbūʿāni ʿala l-imtiḥān",
+      "audio": "b1-20-m05.mp3"
      },
      {
       "ar": "لِلْإِنْسَانِ عَيْنَانِ وَأُذُنَانِ.",
       "en": "A person has two eyes and two ears.",
-      "pron": "li-l-insāni ʿaynāni wa-udhunāni"
+      "pron": "li-l-insāni ʿaynāni wa-udhunāni",
+      "audio": "b1-20-m06.mp3"
      },
      {
       "ar": "الجَسَدُ أَمَانَةٌ.",
       "en": "The body is a trust.",
-      "pron": "al-jasadu amāna"
+      "pron": "al-jasadu amāna",
+      "audio": "b1-20-m07.mp3"
      },
      {
       "ar": "الصِّحَّةُ نِعْمَةٌ.",
       "en": "Health is a blessing.",
-      "pron": "aṣ-ṣiḥḥatu niʿma"
+      "pron": "aṣ-ṣiḥḥatu niʿma",
+      "audio": "b1-20-m08.mp3"
      }
     ],
     "lesson": [
@@ -34866,42 +35033,50 @@
      {
       "ar": "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ.",
       "en": "Islam is built on five.",
-      "pron": "buniya l-islāmu ʿala khams"
+      "pron": "buniya l-islāmu ʿala khams",
+      "audio": "b1-21-m01.mp3"
      },
      {
       "ar": "الْإِسْلَامُ دِينُ الرَّحْمَةِ وَالْعَدْلِ.",
       "en": "Islam is the religion of mercy and justice.",
-      "pron": "al-islāmu dīnu r-raḥmati wa-l-ʿadl"
+      "pron": "al-islāmu dīnu r-raḥmati wa-l-ʿadl",
+      "audio": "b1-21-m02.mp3"
      },
      {
       "ar": "الْإِيمَانُ فِي الْقَلْبِ، وَالْعَمَلُ يُصَدِّقُهُ.",
       "en": "Faith is in the heart, and the deed confirms it.",
-      "pron": "al-īmānu fī l-qalbi wa-l-ʿamalu yuṣaddiquh"
+      "pron": "al-īmānu fī l-qalbi wa-l-ʿamalu yuṣaddiquh",
+      "audio": "b1-21-m03.mp3"
      },
      {
       "ar": "الْأُمَّةُ وَاحِدَةٌ.",
       "en": "The community is one.",
-      "pron": "al-ummatu wāḥida"
+      "pron": "al-ummatu wāḥida",
+      "audio": "b1-21-m04.mp3"
      },
      {
       "ar": "يَدْعُو الدَّاعِيَةُ النَّاسَ بِالْحِكْمَةِ.",
       "en": "The caller invites people with wisdom.",
-      "pron": "yadʿū d-dāʿiyatu n-nāsa bi-l-ḥikma"
+      "pron": "yadʿū d-dāʿiyatu n-nāsa bi-l-ḥikma",
+      "audio": "b1-21-m05.mp3"
      },
      {
       "ar": "التَّسَامُحُ مِنْ أَخْلَاقِ الْمُسْلِمِ.",
       "en": "Tolerance is among the Muslim's character.",
-      "pron": "at-tasāmuḥu min akhlāqi l-muslim"
+      "pron": "at-tasāmuḥu min akhlāqi l-muslim",
+      "audio": "b1-21-m06.mp3"
      },
      {
       "ar": "الْعَدْلُ أَسَاسُ الْمُلْكِ.",
       "en": "Justice is the foundation of rule.",
-      "pron": "al-ʿadlu asāsu l-mulk"
+      "pron": "al-ʿadlu asāsu l-mulk",
+      "audio": "b1-21-m07.mp3"
      },
      {
       "ar": "الرَّحْمَةُ بَيْنَ الْمُسْلِمِينَ وَاجِبَةٌ.",
       "en": "Mercy between Muslims is a duty.",
-      "pron": "ar-raḥmatu bayna l-muslimīna wājiba"
+      "pron": "ar-raḥmatu bayna l-muslimīna wājiba",
+      "audio": "b1-21-m08.mp3"
      }
     ],
     "lesson": [
@@ -42525,7 +42700,8 @@
       },
       {
        "ar": "جَزَاكَ اللهُ خَيْرًا.",
-       "en": "May Allah reward you with good."
+       "en": "May Allah reward you with good.",
+       "audio": "b1-16-m08.mp3"
       }
      ],
      "glossary": [
