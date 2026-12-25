@@ -65,13 +65,13 @@ body{font-family:Arial,sans-serif;background:#2b1a10;color:#faf8f1;min-height:10
     if(!list.length){ row.innerHTML='<div class="empty">مفيش كتب بالاسم ده.</div>'; return; }
     list.forEach(function(b){
       var a=document.createElement("a");
-      a.className="book"; a.href="/library/books/reader/?book="+encodeURIComponent(b.id);
-      a.innerHTML='<div class="cv"><img src="/library/books/'+(b.cover||"")+'" alt="" loading="lazy"></div>'
+      a.className="book"; a.href="/books/reader/?book="+encodeURIComponent(b.id);
+      a.innerHTML='<div class="cv"><img src="/books/'+(b.cover||"")+'" alt="" loading="lazy"></div>'
         +'<div class="nm">'+(b.titleAr||b.title||b.id)+'</div><span class="pg">'+(b.pages||0)+' صفحة</span>';
       row.appendChild(a);
     });
   }
-  fetch("/library/books/books.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){
+  fetch("/books/books.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){
     books=(d.books||[]); draw();
   }).catch(function(){ row.innerHTML='<div class="empty">تعذر تحميل قائمة الكتب.</div>'; });
   q.addEventListener("input",draw); sort.addEventListener("change",draw);

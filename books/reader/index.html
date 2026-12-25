@@ -51,7 +51,7 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
 </style>
 </head>
 <body>
-<div id="top"><a href="/library/books/">‹ المكتبة</a><div class="ttl" id="ttl">…</div><a href="#" id="fs2">ملء</a></div>
+<div id="top"><a href="/books/">‹ المكتبة</a><div class="ttl" id="ttl">…</div><a href="#" id="fs2">ملء</a></div>
 <div id="stage"><div id="zoomWrap"><div id="book"><div class="leaf" id="leafA"></div><div id="spine"></div><div class="leaf" id="leafB"></div></div></div></div>
 <div id="thumbs"></div>
 <canvas id="penLayer"></canvas>
@@ -73,7 +73,7 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
 (function(){
   var q=new URLSearchParams(location.search);
   var bookId=(q.get("book")||"demo").replace(/[^a-z0-9_-]/gi,"");
-  var base="/library/books/"+bookId+"/";
+  var base="/books/"+bookId+"/";
   var book=null,pages=[],page=1,spread=1,zoom=1,penOn=false;
   var leafA=document.getElementById("leafA"),leafB=document.getElementById("leafB"),
       bookEl=document.getElementById("book"),spine=document.getElementById("spine"),
