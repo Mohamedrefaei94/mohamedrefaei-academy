@@ -1019,51 +1019,63 @@
     "words": [
      {
       "ar": "تَدْخِين",
-      "en": "smoking"
+      "en": "smoking",
+      "audio": "c1-01-wr01.mp3"
      },
      {
       "ar": "رِئَة",
-      "en": "a lung"
+      "en": "a lung",
+      "audio": "c1-01-wr02.mp3"
      },
      {
       "ar": "إِدْمَان",
-      "en": "addiction"
+      "en": "addiction",
+      "audio": "c1-01-wr03.mp3"
      },
      {
       "ar": "نَصِيحَة",
-      "en": "advice"
+      "en": "advice",
+      "audio": "c1-01-wr04.mp3"
      },
      {
       "ar": "صِحَّة",
-      "en": "health"
+      "en": "health",
+      "audio": "c1-01-wr05.mp3"
      },
      {
       "ar": "هَوَاء",
-      "en": "air"
+      "en": "air",
+      "audio": "c1-01-wr06.mp3"
      },
      {
       "ar": "وِقَايَة",
-      "en": "prevention"
+      "en": "prevention",
+      "audio": "c1-01-wr07.mp3"
      },
      {
       "ar": "مُجْتَمَع",
-      "en": "society"
+      "en": "society",
+      "audio": "c1-01-wr08.mp3"
      },
      {
       "ar": "تَوْعِيَة",
-      "en": "awareness"
+      "en": "awareness",
+      "audio": "c1-01-wr09.mp3"
      },
      {
       "ar": "ضَرَر",
-      "en": "harm"
+      "en": "harm",
+      "audio": "c1-01-wr10.mp3"
      },
      {
       "ar": "مَنْفَعَة",
-      "en": "benefit"
+      "en": "benefit",
+      "audio": "c1-01-wr11.mp3"
      },
      {
       "ar": "إِقْلَاع",
-      "en": "quitting"
+      "en": "quitting",
+      "audio": "c1-01-wr12.mp3"
      }
     ]
    },
@@ -1388,52 +1400,62 @@
      {
       "ar": "ضَرَر",
       "en": "harm",
-      "pron": "ḍarar"
+      "pron": "ḍarar",
+      "audio": "c1-01-m01.mp3"
      },
      {
       "ar": "ضِرَار",
       "en": "returning harm for harm",
-      "pron": "ḍirār"
+      "pron": "ḍirār",
+      "audio": "c1-01-m02.mp3"
      },
      {
       "ar": "تَدْخِين",
       "en": "smoking",
-      "pron": "tadkhīn"
+      "pron": "tadkhīn",
+      "audio": "c1-01-m03.mp3"
      },
      {
       "ar": "سُمّ",
       "en": "poison",
-      "pron": "summ"
+      "pron": "summ",
+      "audio": "c1-01-m04.mp3"
      },
      {
       "ar": "رِئَة",
       "en": "lung",
-      "pron": "riʾa"
+      "pron": "riʾa",
+      "audio": "c1-01-m05.mp3"
      },
      {
       "ar": "نَفَس",
       "en": "breath",
-      "pron": "nafas"
+      "pron": "nafas",
+      "audio": "c1-01-m06.mp3"
      },
      {
       "ar": "أَذِيَّة",
       "en": "injury, annoyance",
-      "pron": "adhiyya"
+      "pron": "adhiyya",
+      "audio": "c1-01-m07.mp3"
      },
      {
       "ar": "حُرْمَة",
       "en": "sanctity",
-      "pron": "ḥurma"
+      "pron": "ḥurma",
+      "audio": "c1-01-m08.mp3"
      },
      {
       "ar": "إِثْم",
       "en": "sin",
-      "pron": "ithm"
+      "pron": "ithm",
+      "audio": "c1-01-m09.mp3"
      },
      {
       "ar": "تَوْبَة",
       "en": "repentance",
-      "pron": "tawba"
+      "pron": "tawba",
+      "audio": "c1-01-m10.mp3"
      }
     ],
     "lesson": [
@@ -1641,52 +1663,62 @@
     {
      "ar": "كَحَّة",
      "en": "a cough",
-     "pron": "kaḥḥa"
+     "pron": "kaḥḥa",
+     "audio": "c1-01-x01.mp3"
     },
     {
      "ar": "عُلْبَة",
      "en": "a pack, a tin",
-     "pron": "ʿulba"
+     "pron": "ʿulba",
+     "audio": "c1-01-x02.mp3"
     },
     {
      "ar": "ضِيق",
      "en": "tightness",
-     "pron": "ḍīq"
+     "pron": "ḍīq",
+     "audio": "c1-01-x03.mp3"
     },
     {
      "ar": "أُسْبُوع",
      "en": "a week",
-     "pron": "usbūʿ"
+     "pron": "usbūʿ",
+     "audio": "c1-01-x04.mp3"
     },
     {
      "ar": "رَائِحَة",
      "en": "a smell",
-     "pron": "rāʾiḥa"
+     "pron": "rāʾiḥa",
+     "audio": "c1-01-x05.mp3"
     },
     {
      "ar": "ثِيَاب",
      "en": "clothes",
-     "pron": "thiyāb"
+     "pron": "thiyāb",
+     "audio": "c1-01-x06.mp3"
     },
     {
      "ar": "لَطِيف",
      "en": "gentle",
-     "pron": "laṭīf"
+     "pron": "laṭīf",
+     "audio": "c1-01-x07.mp3"
     },
     {
      "ar": "جُهْد",
      "en": "an effort",
-     "pron": "juhd"
+     "pron": "juhd",
+     "audio": "c1-01-x08.mp3"
     },
     {
      "ar": "مُوَاعِي",
      "en": "aware",
-     "pron": "muwāʿī"
+     "pron": "muwāʿī",
+     "audio": "c1-01-x09.mp3"
     },
     {
      "ar": "خَسَارَة",
      "en": "loss",
-     "pron": "khasāra"
+     "pron": "khasāra",
+     "audio": "c1-01-x10.mp3"
     }
    ]
   },
@@ -2678,51 +2710,63 @@
     "words": [
      {
       "ar": "تَرْوِيح",
-      "en": "recreation"
+      "en": "recreation",
+      "audio": "c1-02-wr01.mp3"
      },
      {
       "ar": "رَاحَة",
-      "en": "rest"
+      "en": "rest",
+      "audio": "c1-02-wr02.mp3"
      },
      {
       "ar": "فَرَاغ",
-      "en": "free time"
+      "en": "free time",
+      "audio": "c1-02-wr03.mp3"
      },
      {
       "ar": "هِوَايَة",
-      "en": "a hobby"
+      "en": "a hobby",
+      "audio": "c1-02-wr04.mp3"
      },
      {
       "ar": "نُزْهَة",
-      "en": "an outing"
+      "en": "an outing",
+      "audio": "c1-02-wr05.mp3"
      },
      {
       "ar": "رِحْلَة",
-      "en": "a trip"
+      "en": "a trip",
+      "audio": "c1-02-wr06.mp3"
      },
      {
       "ar": "مَوْعِد",
-      "en": "an appointment"
+      "en": "an appointment",
+      "audio": "c1-02-wr07.mp3"
      },
      {
       "ar": "بَرْنَامَج",
-      "en": "a programme"
+      "en": "a programme",
+      "audio": "c1-02-wr08.mp3"
      },
      {
       "ar": "نَشَاط",
-      "en": "activity"
+      "en": "activity",
+      "audio": "c1-02-wr09.mp3"
      },
      {
       "ar": "وَقْت",
-      "en": "time"
+      "en": "time",
+      "audio": "c1-02-wr10.mp3"
      },
      {
       "ar": "رِيَاضَة",
-      "en": "sport"
+      "en": "sport",
+      "audio": "c1-02-wr11.mp3"
      },
      {
       "ar": "قِرَاءَة",
-      "en": "reading"
+      "en": "reading",
+      "audio": "c1-02-wr12.mp3"
      }
     ]
    },
@@ -2826,42 +2870,50 @@
     {
      "ar": "جَدْوَل",
      "en": "a schedule",
-     "pron": "jadwal"
+     "pron": "jadwal",
+     "audio": "c1-02-x01.mp3"
     },
     {
      "ar": "مَقْعَد",
      "en": "a bench, a seat",
-     "pron": "maqʿad"
+     "pron": "maqʿad",
+     "audio": "c1-02-x02.mp3"
     },
     {
      "ar": "نَادٍ",
      "en": "a club",
-     "pron": "nādin"
+     "pron": "nādin",
+     "audio": "c1-02-x03.mp3"
     },
     {
      "ar": "سِبَاحَة",
      "en": "swimming",
-     "pron": "sibāḥa"
+     "pron": "sibāḥa",
+     "audio": "c1-02-x04.mp3"
     },
     {
      "ar": "مَلَل",
      "en": "boredom",
-     "pron": "malal"
+     "pron": "malal",
+     "audio": "c1-02-x05.mp3"
     },
     {
      "ar": "بِئْر",
      "en": "a well",
-     "pron": "biʾr"
+     "pron": "biʾr",
+     "audio": "c1-02-x06.mp3"
     },
     {
      "ar": "قَرْيَة",
      "en": "a village",
-     "pron": "qarya"
+     "pron": "qarya",
+     "audio": "c1-02-x07.mp3"
     },
     {
      "ar": "بَسِيط",
      "en": "simple",
-     "pron": "basīṭ"
+     "pron": "basīṭ",
+     "audio": "c1-02-x08.mp3"
     }
    ],
    "stories": [
@@ -3094,52 +3146,62 @@
      {
       "ar": "رَاحَة",
       "en": "rest",
-      "pron": "rāḥa"
+      "pron": "rāḥa",
+      "audio": "c1-02-m01.mp3"
      },
      {
       "ar": "تَرْوِيح",
       "en": "relaxation, recreation",
-      "pron": "tarwīḥ"
+      "pron": "tarwīḥ",
+      "audio": "c1-02-m02.mp3"
      },
      {
       "ar": "فَرَاغ",
       "en": "free time",
-      "pron": "farāgh"
+      "pron": "farāgh",
+      "audio": "c1-02-m03.mp3"
      },
      {
       "ar": "نُزْهَة",
       "en": "outing, picnic",
-      "pron": "nuzha"
+      "pron": "nuzha",
+      "audio": "c1-02-m04.mp3"
      },
      {
       "ar": "رِحْلَة",
       "en": "journey",
-      "pron": "riḥla"
+      "pron": "riḥla",
+      "audio": "c1-02-m05.mp3"
      },
      {
       "ar": "هِوَايَة",
       "en": "hobby",
-      "pron": "hiwāya"
+      "pron": "hiwāya",
+      "audio": "c1-02-m06.mp3"
      },
      {
       "ar": "تَعَب",
       "en": "fatigue",
-      "pron": "taʿab"
+      "pron": "taʿab",
+      "audio": "c1-02-m07.mp3"
      },
      {
       "ar": "مِيزَان",
       "en": "balance",
-      "pron": "mīzān"
+      "pron": "mīzān",
+      "audio": "c1-02-m08.mp3"
      },
      {
       "ar": "قَصْد",
       "en": "intention, aim",
-      "pron": "qaṣd"
+      "pron": "qaṣd",
+      "audio": "c1-02-m09.mp3"
      },
      {
       "ar": "اعْتِدَال",
       "en": "moderation",
-      "pron": "iʿtidāl"
+      "pron": "iʿtidāl",
+      "audio": "c1-02-m10.mp3"
      }
     ],
     "lesson": [
@@ -4342,51 +4404,63 @@
     "words": [
      {
       "ar": "زَوْجَة",
-      "en": "a wife"
+      "en": "a wife",
+      "audio": "c1-03-wr01.mp3"
      },
      {
       "ar": "خُلُق",
-      "en": "character"
+      "en": "character",
+      "audio": "c1-03-wr02.mp3"
      },
      {
       "ar": "تَقْوَى",
-      "en": "piety"
+      "en": "piety",
+      "audio": "c1-03-wr03.mp3"
      },
      {
       "ar": "اِسْتِشَارَة",
-      "en": "consultation"
+      "en": "consultation",
+      "audio": "c1-03-wr04.mp3"
      },
      {
       "ar": "قَرَار",
-      "en": "a decision"
+      "en": "a decision",
+      "audio": "c1-03-wr05.mp3"
      },
      {
       "ar": "مَوَدَّة",
-      "en": "affection"
+      "en": "affection",
+      "audio": "c1-03-wr06.mp3"
      },
      {
       "ar": "رَحْمَة",
-      "en": "mercy"
+      "en": "mercy",
+      "audio": "c1-03-wr07.mp3"
      },
      {
       "ar": "أَمَانَة",
-      "en": "trust"
+      "en": "trust",
+      "audio": "c1-03-wr08.mp3"
      },
      {
       "ar": "مُسْتَقْبَل",
-      "en": "the future"
+      "en": "the future",
+      "audio": "c1-03-wr09.mp3"
      },
      {
       "ar": "تَعَاوُن",
-      "en": "cooperation"
+      "en": "cooperation",
+      "audio": "c1-03-wr10.mp3"
      },
      {
       "ar": "حَيَاة",
-      "en": "life"
+      "en": "life",
+      "audio": "c1-03-wr11.mp3"
      },
      {
       "ar": "عَقْل",
-      "en": "mind"
+      "en": "mind",
+      "audio": "c1-03-wr12.mp3"
      }
     ]
    },
@@ -4490,42 +4564,50 @@
     {
      "ar": "خَاطِب",
      "en": "a suitor",
-     "pron": "khāṭib"
+     "pron": "khāṭib",
+     "audio": "c1-03-x01.mp3"
     },
     {
      "ar": "سَكَن",
      "en": "calm",
-     "pron": "sakan"
+     "pron": "sakan",
+     "audio": "c1-03-x02.mp3"
     },
     {
      "ar": "نَدَم",
      "en": "regret",
-     "pron": "nadam"
+     "pron": "nadam",
+     "audio": "c1-03-x03.mp3"
     },
     {
      "ar": "مُبَاهَاة",
      "en": "display",
-     "pron": "mubāhāh"
+     "pron": "mubāhāh",
+     "audio": "c1-03-x04.mp3"
     },
     {
      "ar": "إِسْرَاف",
      "en": "excess",
-     "pron": "isrāf"
+     "pron": "isrāf",
+     "audio": "c1-03-x05.mp3"
     },
     {
      "ar": "اِسْتِخْبَار",
      "en": "enquiry",
-     "pron": "istikhbār"
+     "pron": "istikhbār",
+     "audio": "c1-03-x06.mp3"
     },
     {
      "ar": "جَار",
      "en": "a neighbour",
-     "pron": "jār"
+     "pron": "jār",
+     "audio": "c1-03-x07.mp3"
     },
     {
      "ar": "أَقَارِب",
      "en": "relatives",
-     "pron": "aqārib"
+     "pron": "aqārib",
+     "audio": "c1-03-x08.mp3"
     }
    ],
    "stories": [
@@ -4758,52 +4840,62 @@
      {
       "ar": "زَوْجَة",
       "en": "wife",
-      "pron": "zawja"
+      "pron": "zawja",
+      "audio": "c1-03-m01.mp3"
      },
      {
       "ar": "زَوْج",
       "en": "husband",
-      "pron": "zawj"
+      "pron": "zawj",
+      "audio": "c1-03-m02.mp3"
      },
      {
       "ar": "خِطْبَة",
       "en": "engagement, proposal",
-      "pron": "khiṭba"
+      "pron": "khiṭba",
+      "audio": "c1-03-m03.mp3"
      },
      {
       "ar": "مَهْر",
       "en": "bridal gift",
-      "pron": "mahr"
+      "pron": "mahr",
+      "audio": "c1-03-m04.mp3"
      },
      {
       "ar": "دِين",
       "en": "religion",
-      "pron": "dīn"
+      "pron": "dīn",
+      "audio": "c1-03-m05.mp3"
      },
      {
       "ar": "خُلُق",
       "en": "character",
-      "pron": "khuluq"
+      "pron": "khuluq",
+      "audio": "c1-03-m06.mp3"
      },
      {
       "ar": "كَفَاءَة",
       "en": "compatibility",
-      "pron": "kafāʾa"
+      "pron": "kafāʾa",
+      "audio": "c1-03-m07.mp3"
      },
      {
       "ar": "مَشُورَة",
       "en": "consultation",
-      "pron": "mashūra"
+      "pron": "mashūra",
+      "audio": "c1-03-m08.mp3"
      },
      {
       "ar": "مَوَدَّة",
       "en": "affection",
-      "pron": "mawadda"
+      "pron": "mawadda",
+      "audio": "c1-03-m09.mp3"
      },
      {
       "ar": "رِضًا",
       "en": "consent",
-      "pron": "riḍā"
+      "pron": "riḍā",
+      "audio": "c1-03-m10.mp3"
      }
     ],
     "lesson": [
@@ -5998,51 +6090,63 @@
     "words": [
      {
       "ar": "مَدِينَة",
-      "en": "a city"
+      "en": "a city",
+      "audio": "c1-04-wr01.mp3"
      },
      {
       "ar": "مَسْجِد",
-      "en": "a mosque"
+      "en": "a mosque",
+      "audio": "c1-04-wr02.mp3"
      },
      {
       "ar": "زِيَارَة",
-      "en": "a visit"
+      "en": "a visit",
+      "audio": "c1-04-wr03.mp3"
      },
      {
       "ar": "تَارِيخ",
-      "en": "history"
+      "en": "history",
+      "audio": "c1-04-wr04.mp3"
      },
      {
       "ar": "حَضَارَة",
-      "en": "civilisation"
+      "en": "civilisation",
+      "audio": "c1-04-wr05.mp3"
      },
      {
       "ar": "آثَار",
-      "en": "monuments"
+      "en": "monuments",
+      "audio": "c1-04-wr06.mp3"
      },
      {
       "ar": "حَاجّ",
-      "en": "a pilgrim"
+      "en": "a pilgrim",
+      "audio": "c1-04-wr07.mp3"
      },
      {
       "ar": "صَلَاة",
-      "en": "prayer"
+      "en": "prayer",
+      "audio": "c1-04-wr08.mp3"
      },
      {
       "ar": "سُوق",
-      "en": "a market"
+      "en": "a market",
+      "audio": "c1-04-wr09.mp3"
      },
      {
       "ar": "بَاب",
-      "en": "a gate"
+      "en": "a gate",
+      "audio": "c1-04-wr10.mp3"
      },
      {
       "ar": "جَامِعَة",
-      "en": "a university"
+      "en": "a university",
+      "audio": "c1-04-wr11.mp3"
      },
      {
       "ar": "عُمْرَة",
-      "en": "umrah"
+      "en": "umrah",
+      "audio": "c1-04-wr12.mp3"
      }
     ]
    },
@@ -6147,44 +6251,49 @@
      "ar": "طَوَاف",
      "en": "circumambulation",
      "pron": "ṭawāf",
-     "audio": "c1-04-w13.mp3"
+     "audio": "c1-04-x01.mp3"
     },
     {
      "ar": "أَشْوَاط",
      "en": "rounds",
-     "pron": "ashwāṭ"
+     "pron": "ashwāṭ",
+     "audio": "c1-04-x02.mp3"
     },
     {
      "ar": "أُسْرِيَ",
      "en": "was taken by night",
-     "pron": "usriya"
+     "pron": "usriya",
+     "audio": "c1-04-x03.mp3"
     },
     {
      "ar": "عَرِيق",
      "en": "ancient",
-     "pron": "ʿarīq"
+     "pron": "ʿarīq",
+     "audio": "c1-04-x04.mp3"
     },
     {
      "ar": "أَدَب",
      "en": "courtesy",
      "pron": "adab",
-     "audio": "c1-08-w13.mp3"
+     "audio": "c1-04-x05.mp3"
     },
     {
      "ar": "زَائِر",
      "en": "a visitor",
      "pron": "zāʾir",
-     "audio": "c1-04-w23.mp3"
+     "audio": "c1-04-x06.mp3"
     },
     {
      "ar": "قَرْن",
      "en": "a century",
-     "pron": "qarn"
+     "pron": "qarn",
+     "audio": "c1-04-x07.mp3"
     },
     {
      "ar": "خَاصَمَ",
      "en": "he quarrelled",
-     "pron": "khāṣama"
+     "pron": "khāṣama",
+     "audio": "c1-04-x08.mp3"
     }
    ],
    "stories": [
@@ -6412,52 +6521,62 @@
      {
       "ar": "مَكَّة",
       "en": "Makkah",
-      "pron": "Makka"
+      "pron": "Makka",
+      "audio": "c1-04-m01.mp3"
      },
      {
       "ar": "المَدِينَة",
       "en": "Madinah",
-      "pron": "al-Madīna"
+      "pron": "al-Madīna",
+      "audio": "c1-04-m02.mp3"
      },
      {
       "ar": "القُدْس",
       "en": "Jerusalem",
-      "pron": "al-Quds"
+      "pron": "al-Quds",
+      "audio": "c1-04-m03.mp3"
      },
      {
       "ar": "مَسْجِد",
       "en": "mosque",
-      "pron": "masjid"
+      "pron": "masjid",
+      "audio": "c1-04-m04.mp3"
      },
      {
       "ar": "حَرَم",
       "en": "sacred precinct",
-      "pron": "ḥaram"
+      "pron": "ḥaram",
+      "audio": "c1-04-m05.mp3"
      },
      {
       "ar": "زِيَارَة",
       "en": "visit",
-      "pron": "ziyāra"
+      "pron": "ziyāra",
+      "audio": "c1-04-m06.mp3"
      },
      {
       "ar": "أَمْن",
       "en": "security",
-      "pron": "amn"
+      "pron": "amn",
+      "audio": "c1-04-m07.mp3"
      },
      {
       "ar": "قِبْلَة",
       "en": "direction of prayer",
-      "pron": "qibla"
+      "pron": "qibla",
+      "audio": "c1-04-m08.mp3"
      },
      {
       "ar": "طَوَاف",
       "en": "circumambulation",
-      "pron": "ṭawāf"
+      "pron": "ṭawāf",
+      "audio": "c1-04-m09.mp3"
      },
      {
       "ar": "أَدَب",
       "en": "proper conduct",
-      "pron": "adab"
+      "pron": "adab",
+      "audio": "c1-04-m10.mp3"
      }
     ],
     "lesson": [
@@ -7648,51 +7767,63 @@
     "words": [
      {
       "ar": "مَدْرَسَة",
-      "en": "a school"
+      "en": "a school",
+      "audio": "c1-05-wr01.mp3"
      },
      {
       "ar": "طَالِب",
-      "en": "a student"
+      "en": "a student",
+      "audio": "c1-05-wr02.mp3"
      },
      {
       "ar": "شَهَادَة",
-      "en": "a certificate"
+      "en": "a certificate",
+      "audio": "c1-05-wr03.mp3"
      },
      {
       "ar": "مَكْتَبَة",
-      "en": "a library"
+      "en": "a library",
+      "audio": "c1-05-wr04.mp3"
      },
      {
       "ar": "مَعْهَد",
-      "en": "an institute"
+      "en": "an institute",
+      "audio": "c1-05-wr05.mp3"
      },
      {
       "ar": "مُحَاضَرَة",
-      "en": "a lecture"
+      "en": "a lecture",
+      "audio": "c1-05-wr06.mp3"
      },
      {
       "ar": "اِخْتِبَار",
-      "en": "a test"
+      "en": "a test",
+      "audio": "c1-05-wr07.mp3"
      },
      {
       "ar": "مَشْرُوع",
-      "en": "a project"
+      "en": "a project",
+      "audio": "c1-05-wr08.mp3"
      },
      {
       "ar": "مِنْحَة",
-      "en": "a scholarship"
+      "en": "a scholarship",
+      "audio": "c1-05-wr09.mp3"
      },
      {
       "ar": "قُبُول",
-      "en": "admission"
+      "en": "admission",
+      "audio": "c1-05-wr10.mp3"
      },
      {
       "ar": "تَسْجِيل",
-      "en": "registration"
+      "en": "registration",
+      "audio": "c1-05-wr11.mp3"
      },
      {
       "ar": "مُدِير",
-      "en": "a director"
+      "en": "a director",
+      "audio": "c1-05-wr12.mp3"
      }
     ]
    },
@@ -7796,43 +7927,50 @@
     {
      "ar": "شُبَّاك",
      "en": "a desk, a window",
-     "pron": "shubbāk"
+     "pron": "shubbāk",
+     "audio": "c1-05-x01.mp3"
     },
     {
      "ar": "رَسْم",
      "en": "a fee",
-     "pron": "rasm"
+     "pron": "rasm",
+     "audio": "c1-05-x02.mp3"
     },
     {
      "ar": "إِعْلَان",
      "en": "a notice",
-     "pron": "iʿlān"
+     "pron": "iʿlān",
+     "audio": "c1-05-x03.mp3"
     },
     {
      "ar": "أَمِينُ المَكْتَبَةِ",
      "en": "the librarian",
-     "pron": "amīn al-maktaba"
+     "pron": "amīn al-maktaba",
+     "audio": "c1-05-x04.mp3"
     },
     {
      "ar": "مَرْجِع",
      "en": "a reference",
      "pron": "marjiʿ",
-     "audio": "c1-11-w20.mp3"
+     "audio": "c1-05-x05.mp3"
     },
     {
      "ar": "مُدَّة",
      "en": "a period",
-     "pron": "mudda"
+     "pron": "mudda",
+     "audio": "c1-05-x06.mp3"
     },
     {
      "ar": "دَفْتَر",
      "en": "a notebook",
-     "pron": "daftar"
+     "pron": "daftar",
+     "audio": "c1-05-x07.mp3"
     },
     {
      "ar": "ضَجِيج",
      "en": "noise",
-     "pron": "ḍajīj"
+     "pron": "ḍajīj",
+     "audio": "c1-05-x08.mp3"
     }
    ],
    "stories": [
@@ -8060,52 +8198,62 @@
      {
       "ar": "مَدْرَسَة",
       "en": "school",
-      "pron": "madrasa"
+      "pron": "madrasa",
+      "audio": "c1-05-m01.mp3"
      },
      {
       "ar": "مَعْهَد",
       "en": "institute",
-      "pron": "maʿhad"
+      "pron": "maʿhad",
+      "audio": "c1-05-m02.mp3"
      },
      {
       "ar": "عِلْم",
       "en": "knowledge",
-      "pron": "ʿilm"
+      "pron": "ʿilm",
+      "audio": "c1-05-m03.mp3"
      },
      {
       "ar": "طَالِب",
       "en": "student",
-      "pron": "ṭālib"
+      "pron": "ṭālib",
+      "audio": "c1-05-m04.mp3"
      },
      {
       "ar": "عَالِم",
       "en": "scholar",
-      "pron": "ʿālim"
+      "pron": "ʿālim",
+      "audio": "c1-05-m05.mp3"
      },
      {
       "ar": "مَجْلِس",
       "en": "sitting, gathering",
-      "pron": "majlis"
+      "pron": "majlis",
+      "audio": "c1-05-m06.mp3"
      },
      {
       "ar": "سَكِينَة",
       "en": "tranquillity",
-      "pron": "sakīna"
+      "pron": "sakīna",
+      "audio": "c1-05-m07.mp3"
      },
      {
       "ar": "اجْتِهَاد",
       "en": "diligence",
-      "pron": "ijtihād"
+      "pron": "ijtihād",
+      "audio": "c1-05-m08.mp3"
      },
      {
       "ar": "مُرَاجَعَة",
       "en": "review",
-      "pron": "murājaʿa"
+      "pron": "murājaʿa",
+      "audio": "c1-05-m09.mp3"
      },
      {
       "ar": "أَجْر",
       "en": "reward",
-      "pron": "ajr"
+      "pron": "ajr",
+      "audio": "c1-05-m10.mp3"
      }
     ],
     "lesson": [
@@ -9294,51 +9442,63 @@
     "words": [
      {
       "ar": "مِهْنَة",
-      "en": "a profession"
+      "en": "a profession",
+      "audio": "c1-06-wr01.mp3"
      },
      {
       "ar": "خِبْرَة",
-      "en": "experience"
+      "en": "experience",
+      "audio": "c1-06-wr02.mp3"
      },
      {
       "ar": "طُمُوح",
-      "en": "ambition"
+      "en": "ambition",
+      "audio": "c1-06-wr03.mp3"
      },
      {
       "ar": "مُسْتَقْبَل",
-      "en": "the future"
+      "en": "the future",
+      "audio": "c1-06-wr04.mp3"
      },
      {
       "ar": "مَوْهِبَة",
-      "en": "talent"
+      "en": "talent",
+      "audio": "c1-06-wr05.mp3"
      },
      {
       "ar": "تَدْرِيب",
-      "en": "training"
+      "en": "training",
+      "audio": "c1-06-wr06.mp3"
      },
      {
       "ar": "رَاتِب",
-      "en": "a salary"
+      "en": "a salary",
+      "audio": "c1-06-wr07.mp3"
      },
      {
       "ar": "مَسَار",
-      "en": "a path"
+      "en": "a path",
+      "audio": "c1-06-wr08.mp3"
      },
      {
       "ar": "اِسْتِشَارَة",
-      "en": "consultation"
+      "en": "consultation",
+      "audio": "c1-06-wr09.mp3"
      },
      {
       "ar": "قُدْرَة",
-      "en": "ability"
+      "en": "ability",
+      "audio": "c1-06-wr10.mp3"
      },
      {
       "ar": "مَيْل",
-      "en": "an inclination"
+      "en": "an inclination",
+      "audio": "c1-06-wr11.mp3"
      },
      {
       "ar": "مَهَنْدَس",
-      "en": "an engineer"
+      "en": "an engineer",
+      "audio": "c1-06-wr12.mp3"
      }
     ]
    },
@@ -9442,44 +9602,50 @@
     {
      "ar": "صِيَانَة",
      "en": "maintenance",
-     "pron": "ṣiyāna"
+     "pron": "ṣiyāna",
+     "audio": "c1-06-x01.mp3"
     },
     {
      "ar": "فَنِّيّ",
      "en": "technical",
-     "pron": "fanniyy"
+     "pron": "fanniyy",
+     "audio": "c1-06-x02.mp3"
     },
     {
      "ar": "أَيْدٍ مَاهِرَة",
      "en": "skilled hands",
-     "pron": "aydin māhira"
+     "pron": "aydin māhira",
+     "audio": "c1-06-x03.mp3"
     },
     {
      "ar": "نَدَم",
      "en": "regret",
-     "pron": "nadam"
+     "pron": "nadam",
+     "audio": "c1-06-x04.mp3"
     },
     {
      "ar": "اِسْتِخَارَة",
      "en": "seeking guidance",
-     "pron": "istikhāra"
+     "pron": "istikhāra",
+     "audio": "c1-06-x05.mp3"
     },
     {
      "ar": "بَدِيل",
      "en": "an alternative",
      "pron": "badīl",
-     "audio": "c1-16-w13.mp3"
+     "audio": "c1-06-x06.mp3"
     },
     {
      "ar": "فَاعِلِيَّة",
      "en": "effectiveness",
-     "pron": "fāʿiliyya"
+     "pron": "fāʿiliyya",
+     "audio": "c1-06-x07.mp3"
     },
     {
      "ar": "زَمِيل",
      "en": "a colleague",
      "pron": "zamīl",
-     "audio": "c1-12-w06.mp3"
+     "audio": "c1-06-x08.mp3"
     }
    ],
    "stories": [
@@ -9712,52 +9878,62 @@
      {
       "ar": "مِهْنَة",
       "en": "profession",
-      "pron": "mihna"
+      "pron": "mihna",
+      "audio": "c1-06-m01.mp3"
      },
      {
       "ar": "عَمَل",
       "en": "work",
-      "pron": "ʿamal"
+      "pron": "ʿamal",
+      "audio": "c1-06-m02.mp3"
      },
      {
       "ar": "كَسْب",
       "en": "earning",
-      "pron": "kasb"
+      "pron": "kasb",
+      "audio": "c1-06-m03.mp3"
      },
      {
       "ar": "حِرْفَة",
       "en": "craft, trade",
-      "pron": "ḥirfa"
+      "pron": "ḥirfa",
+      "audio": "c1-06-m04.mp3"
      },
      {
       "ar": "أَجِير",
       "en": "hired worker",
-      "pron": "ajīr"
+      "pron": "ajīr",
+      "audio": "c1-06-m05.mp3"
      },
      {
       "ar": "أَمَانَة",
       "en": "trust",
-      "pron": "amāna"
+      "pron": "amāna",
+      "audio": "c1-06-m06.mp3"
      },
      {
       "ar": "إِتْقَان",
       "en": "doing a thing well",
-      "pron": "itqān"
+      "pron": "itqān",
+      "audio": "c1-06-m07.mp3"
      },
      {
       "ar": "رِزْق",
       "en": "provision",
-      "pron": "rizq"
+      "pron": "rizq",
+      "audio": "c1-06-m08.mp3"
      },
      {
       "ar": "صَنْعَة",
       "en": "industry, making",
-      "pron": "ṣanʿa"
+      "pron": "ṣanʿa",
+      "audio": "c1-06-m09.mp3"
      },
      {
       "ar": "عَطَاء",
       "en": "giving",
-      "pron": "ʿaṭāʾ"
+      "pron": "ʿaṭāʾ",
+      "audio": "c1-06-m10.mp3"
      }
     ],
     "lesson": [
@@ -10886,51 +11062,63 @@
     "words": [
      {
       "ar": "قُرْآن",
-      "en": "the Quran"
+      "en": "the Quran",
+      "audio": "c1-07-wr01.mp3"
      },
      {
       "ar": "لُغَة",
-      "en": "a language"
+      "en": "a language",
+      "audio": "c1-07-wr02.mp3"
      },
      {
       "ar": "فَصَاحَة",
-      "en": "eloquence"
+      "en": "eloquence",
+      "audio": "c1-07-wr03.mp3"
      },
      {
       "ar": "بَلَاغَة",
-      "en": "rhetoric"
+      "en": "rhetoric",
+      "audio": "c1-07-wr04.mp3"
      },
      {
       "ar": "تَفْسِير",
-      "en": "exegesis"
+      "en": "exegesis",
+      "audio": "c1-07-wr05.mp3"
      },
      {
       "ar": "كِتَاب",
-      "en": "a book"
+      "en": "a book",
+      "audio": "c1-07-wr06.mp3"
      },
      {
       "ar": "بَحْر",
-      "en": "a sea"
+      "en": "a sea",
+      "audio": "c1-07-wr07.mp3"
      },
      {
       "ar": "نَهْر",
-      "en": "a river"
+      "en": "a river",
+      "audio": "c1-07-wr08.mp3"
      },
      {
       "ar": "شَجَرَة",
-      "en": "a tree"
+      "en": "a tree",
+      "audio": "c1-07-wr09.mp3"
      },
      {
       "ar": "وَلَد",
-      "en": "a boy"
+      "en": "a boy",
+      "audio": "c1-07-wr10.mp3"
      },
      {
       "ar": "قَلَم",
-      "en": "a pen"
+      "en": "a pen",
+      "audio": "c1-07-wr11.mp3"
      },
      {
       "ar": "إِعْجَاز",
-      "en": "inimitability"
+      "en": "inimitability",
+      "audio": "c1-07-wr12.mp3"
      }
     ]
    },
@@ -11034,43 +11222,50 @@
     {
      "ar": "مُعَارَضَة",
      "en": "matching, rivaling",
-     "pron": "muʿāraḍa"
+     "pron": "muʿāraḍa",
+     "audio": "c1-07-x01.mp3"
     },
     {
      "ar": "سَاحِل",
      "en": "a shore",
-     "pron": "sāḥil"
+     "pron": "sāḥil",
+     "audio": "c1-07-x02.mp3"
     },
     {
      "ar": "غَرِيب",
      "en": "unfamiliar",
-     "pron": "gharīb"
+     "pron": "gharīb",
+     "audio": "c1-07-x03.mp3"
     },
     {
      "ar": "مُتَقَدِّم",
      "en": "advanced",
-     "pron": "mutaqaddim"
+     "pron": "mutaqaddim",
+     "audio": "c1-07-x04.mp3"
     },
     {
      "ar": "مُبِين",
      "en": "clear",
-     "pron": "mubīn"
+     "pron": "mubīn",
+     "audio": "c1-07-x05.mp3"
     },
     {
      "ar": "فَصْل",
      "en": "a chapter",
-     "pron": "faṣl"
+     "pron": "faṣl",
+     "audio": "c1-07-x06.mp3"
     },
     {
      "ar": "مُلَاحَظَة",
      "en": "a note",
      "pron": "mulāḥaẓa",
-     "audio": "c1-11-w13.mp3"
+     "audio": "c1-07-x07.mp3"
     },
     {
      "ar": "تَحْبِيب",
      "en": "endearment",
-     "pron": "taḥbīb"
+     "pron": "taḥbīb",
+     "audio": "c1-07-x08.mp3"
     }
    ],
    "stories": [
@@ -11237,52 +11432,62 @@
      {
       "ar": "قُرْآن",
       "en": "the Quran",
-      "pron": "qurʾān"
+      "pron": "qurʾān",
+      "audio": "c1-07-m01.mp3"
      },
      {
       "ar": "لُغَة",
       "en": "language",
-      "pron": "lugha"
+      "pron": "lugha",
+      "audio": "c1-07-m02.mp3"
      },
      {
       "ar": "فَصَاحَة",
       "en": "eloquence",
-      "pron": "faṣāḥa"
+      "pron": "faṣāḥa",
+      "audio": "c1-07-m03.mp3"
      },
      {
       "ar": "بَلَاغَة",
       "en": "rhetoric",
-      "pron": "balāgha"
+      "pron": "balāgha",
+      "audio": "c1-07-m04.mp3"
      },
      {
       "ar": "تَفْسِير",
       "en": "explanation of the Quran",
-      "pron": "tafsīr"
+      "pron": "tafsīr",
+      "audio": "c1-07-m05.mp3"
      },
      {
       "ar": "تِلَاوَة",
       "en": "recitation",
-      "pron": "tilāwa"
+      "pron": "tilāwa",
+      "audio": "c1-07-m06.mp3"
      },
      {
       "ar": "حِفْظ",
       "en": "memorisation",
-      "pron": "ḥifẓ"
+      "pron": "ḥifẓ",
+      "audio": "c1-07-m07.mp3"
      },
      {
       "ar": "تَدَبُّر",
       "en": "reflection",
-      "pron": "tadabbur"
+      "pron": "tadabbur",
+      "audio": "c1-07-m08.mp3"
      },
      {
       "ar": "إِعْجَاز",
       "en": "inimitability",
-      "pron": "iʿjāz"
+      "pron": "iʿjāz",
+      "audio": "c1-07-m09.mp3"
      },
      {
       "ar": "تَعْلِيم",
       "en": "teaching",
-      "pron": "taʿlīm"
+      "pron": "taʿlīm",
+      "audio": "c1-07-m10.mp3"
      }
     ],
     "lesson": [
@@ -12411,51 +12616,63 @@
     "words": [
      {
       "ar": "جَائِزَة",
-      "en": "a prize"
+      "en": "a prize",
+      "audio": "c1-08-wr01.mp3"
      },
      {
       "ar": "عَالِم",
-      "en": "a scholar"
+      "en": "a scholar",
+      "audio": "c1-08-wr02.mp3"
      },
      {
       "ar": "بَحْث",
-      "en": "research"
+      "en": "research",
+      "audio": "c1-08-wr03.mp3"
      },
      {
       "ar": "مَجَال",
-      "en": "a field"
+      "en": "a field",
+      "audio": "c1-08-wr04.mp3"
      },
      {
       "ar": "إِنْجَاز",
-      "en": "an achievement"
+      "en": "an achievement",
+      "audio": "c1-08-wr05.mp3"
      },
      {
       "ar": "اِبْتِكَار",
-      "en": "innovation"
+      "en": "innovation",
+      "audio": "c1-08-wr06.mp3"
      },
      {
       "ar": "مُؤَسَّسَة",
-      "en": "an institution"
+      "en": "an institution",
+      "audio": "c1-08-wr07.mp3"
      },
      {
       "ar": "تَكْرِيم",
-      "en": "honouring"
+      "en": "honouring",
+      "audio": "c1-08-wr08.mp3"
      },
      {
       "ar": "مُخْتَرِع",
-      "en": "an inventor"
+      "en": "an inventor",
+      "audio": "c1-08-wr09.mp3"
      },
      {
       "ar": "لَجْنَة",
-      "en": "a committee"
+      "en": "a committee",
+      "audio": "c1-08-wr10.mp3"
      },
      {
       "ar": "سِيرَة",
-      "en": "a biography"
+      "en": "a biography",
+      "audio": "c1-08-wr11.mp3"
      },
      {
       "ar": "طِبّ",
-      "en": "medicine"
+      "en": "medicine",
+      "audio": "c1-08-wr12.mp3"
      }
     ]
    },
@@ -12560,45 +12777,49 @@
      "ar": "مُنَح",
      "en": "grants",
      "pron": "munaḥ",
-     "audio": "c1-08-w18.mp3"
+     "audio": "c1-08-x01.mp3"
     },
     {
      "ar": "نَشَرَ",
      "en": "he published",
      "pron": "nashara",
-     "audio": "c1-11-w22.mp3"
+     "audio": "c1-08-x02.mp3"
     },
     {
      "ar": "مَجَلَّة",
      "en": "a journal",
-     "pron": "majalla"
+     "pron": "majalla",
+     "audio": "c1-08-x03.mp3"
     },
     {
      "ar": "نَاقِص",
      "en": "incomplete",
-     "pron": "nāqiṣ"
+     "pron": "nāqiṣ",
+     "audio": "c1-08-x04.mp3"
     },
     {
      "ar": "يُطَوِّرُ",
      "en": "he develops",
-     "pron": "yuṭawwiru"
+     "pron": "yuṭawwiru",
+     "audio": "c1-08-x05.mp3"
     },
     {
      "ar": "تَجْرِبَة",
      "en": "experiment",
      "pron": "tajriba",
-     "audio": "c1-11-w09.mp3"
+     "audio": "c1-08-x06.mp3"
     },
     {
      "ar": "نَقْل",
      "en": "transmission",
-     "pron": "naql"
+     "pron": "naql",
+     "audio": "c1-08-x07.mp3"
     },
     {
      "ar": "إِنْجَاز",
      "en": "achievement",
      "pron": "injāz",
-     "audio": "c1-08-w06.mp3"
+     "audio": "c1-08-x08.mp3"
     }
    ],
    "stories": [
@@ -12755,52 +12976,62 @@
      {
       "ar": "عَالِم",
       "en": "scholar",
-      "pron": "ʿālim"
+      "pron": "ʿālim",
+      "audio": "c1-08-m01.mp3"
      },
      {
       "ar": "عِلْم",
       "en": "knowledge",
-      "pron": "ʿilm"
+      "pron": "ʿilm",
+      "audio": "c1-08-m02.mp3"
      },
      {
       "ar": "فِقْه",
       "en": "deep understanding",
-      "pron": "fiqh"
+      "pron": "fiqh",
+      "audio": "c1-08-m03.mp3"
      },
      {
       "ar": "بَحْث",
       "en": "research",
-      "pron": "baḥth"
+      "pron": "baḥth",
+      "audio": "c1-08-m04.mp3"
      },
      {
       "ar": "ابْتِكَار",
       "en": "innovation, invention",
-      "pron": "ibtikār"
+      "pron": "ibtikār",
+      "audio": "c1-08-m05.mp3"
      },
      {
       "ar": "تَكْرِيم",
       "en": "honouring",
-      "pron": "takrīm"
+      "pron": "takrīm",
+      "audio": "c1-08-m06.mp3"
      },
      {
       "ar": "أَثَر",
       "en": "effect, trace",
-      "pron": "athar"
+      "pron": "athar",
+      "audio": "c1-08-m07.mp3"
      },
      {
       "ar": "خَشْيَة",
       "en": "awe of Allah",
-      "pron": "khashya"
+      "pron": "khashya",
+      "audio": "c1-08-m08.mp3"
      },
      {
       "ar": "تَوَاضُع",
       "en": "humility",
-      "pron": "tawāḍuʿ"
+      "pron": "tawāḍuʿ",
+      "audio": "c1-08-m09.mp3"
      },
      {
       "ar": "نَفْع",
       "en": "benefit",
-      "pron": "nafʿ"
+      "pron": "nafʿ",
+      "audio": "c1-08-m10.mp3"
      }
     ],
     "lesson": [
@@ -13780,19 +14011,23 @@
     "words": [
      {
       "ar": "فَقِير",
-      "en": "poor"
+      "en": "poor",
+      "audio": "c1-09-wr01.mp3"
      },
      {
       "ar": "غَنِيّ",
-      "en": "rich"
+      "en": "rich",
+      "audio": "c1-09-wr02.mp3"
      },
      {
       "ar": "عَمَل",
-      "en": "work"
+      "en": "work",
+      "audio": "c1-09-wr03.mp3"
      },
      {
       "ar": "إِحْسَان",
-      "en": "kindness"
+      "en": "kindness",
+      "audio": "c1-09-wr04.mp3"
      }
     ]
    },
@@ -13801,52 +14036,62 @@
      {
       "ar": "عَوْلَة",
       "en": "poverty",
-      "pron": "ʿawla"
+      "pron": "ʿawla",
+      "audio": "c1-09-m01.mp3"
      },
      {
       "ar": "فَقْر",
       "en": "poverty",
-      "pron": "faqr"
+      "pron": "faqr",
+      "audio": "c1-09-m02.mp3"
      },
      {
       "ar": "فَقِير",
       "en": "poor person",
-      "pron": "faqīr"
+      "pron": "faqīr",
+      "audio": "c1-09-m03.mp3"
      },
      {
       "ar": "غِنًى",
       "en": "wealth, sufficiency",
-      "pron": "ghinan"
+      "pron": "ghinan",
+      "audio": "c1-09-m04.mp3"
      },
      {
       "ar": "كَفَاف",
       "en": "sufficiency",
-      "pron": "kafāf"
+      "pron": "kafāf",
+      "audio": "c1-09-m05.mp3"
      },
      {
       "ar": "صَدَقَة",
       "en": "charity",
-      "pron": "ṣadaqa"
+      "pron": "ṣadaqa",
+      "audio": "c1-09-m06.mp3"
      },
      {
       "ar": "زَكَاة",
       "en": "obligatory alms",
-      "pron": "zakāh"
+      "pron": "zakāh",
+      "audio": "c1-09-m07.mp3"
      },
      {
       "ar": "تَبَرُّع",
       "en": "voluntary giving",
-      "pron": "tabarruʿ"
+      "pron": "tabarruʿ",
+      "audio": "c1-09-m08.mp3"
      },
      {
       "ar": "قِنَاعَة",
       "en": "contentment",
-      "pron": "qināʿa"
+      "pron": "qināʿa",
+      "audio": "c1-09-m09.mp3"
      },
      {
       "ar": "إِنْفَاق",
       "en": "spending",
-      "pron": "infāq"
+      "pron": "infāq",
+      "audio": "c1-09-m10.mp3"
      }
     ],
     "lesson": [
@@ -14176,44 +14421,50 @@
     {
      "ar": "مِنَّة",
      "en": "a favour done to someone",
-     "pron": "minna"
+     "pron": "minna",
+     "audio": "c1-09-x01.mp3"
     },
     {
      "ar": "عِفَّة",
      "en": "keeping one's dignity",
-     "pron": "ʿiffa"
+     "pron": "ʿiffa",
+     "audio": "c1-09-x02.mp3"
     },
     {
      "ar": "سِتْر",
      "en": "covering, discretion",
-     "pron": "sitr"
+     "pron": "sitr",
+     "audio": "c1-09-x03.mp3"
     },
     {
      "ar": "جُوع",
      "en": "hunger",
      "pron": "jūʿ",
-     "audio": "c1-09-w10.mp3"
+     "audio": "c1-09-x04.mp3"
     },
     {
      "ar": "كَسْب",
      "en": "earning",
      "pron": "kasb",
-     "audio": "c1-09-w11.mp3"
+     "audio": "c1-09-x05.mp3"
     },
     {
      "ar": "شُحّ",
      "en": "stinginess",
-     "pron": "shuḥḥ"
+     "pron": "shuḥḥ",
+     "audio": "c1-09-x06.mp3"
     },
     {
      "ar": "بَذْل",
      "en": "giving freely",
-     "pron": "badhl"
+     "pron": "badhl",
+     "audio": "c1-09-x07.mp3"
     },
     {
      "ar": "حَاجَة",
      "en": "need",
-     "pron": "ḥāja"
+     "pron": "ḥāja",
+     "audio": "c1-09-x08.mp3"
     }
    ],
    "practice": [
@@ -15085,19 +15336,23 @@
     "words": [
      {
       "ar": "نَظَافَة",
-      "en": "cleanliness"
+      "en": "cleanliness",
+      "audio": "c1-10-wr01.mp3"
      },
      {
       "ar": "مَاء",
-      "en": "water"
+      "en": "water",
+      "audio": "c1-10-wr02.mp3"
      },
      {
       "ar": "مَرَض",
-      "en": "illness"
+      "en": "illness",
+      "audio": "c1-10-wr03.mp3"
      },
      {
       "ar": "صِحَّة",
-      "en": "health"
+      "en": "health",
+      "audio": "c1-10-wr04.mp3"
      }
     ]
    },
@@ -15106,52 +15361,62 @@
      {
       "ar": "نَظَافَة",
       "en": "cleanliness",
-      "pron": "naẓāfa"
+      "pron": "naẓāfa",
+      "audio": "c1-10-m01.mp3"
      },
      {
       "ar": "طَهَارَة",
       "en": "purity",
-      "pron": "ṭahāra"
+      "pron": "ṭahāra",
+      "audio": "c1-10-m02.mp3"
      },
      {
       "ar": "قَذَارَة",
       "en": "filth",
-      "pron": "qadhāra"
+      "pron": "qadhāra",
+      "audio": "c1-10-m03.mp3"
      },
      {
       "ar": "وَسَخ",
       "en": "dirt",
-      "pron": "wasakh"
+      "pron": "wasakh",
+      "audio": "c1-10-m04.mp3"
      },
      {
       "ar": "مِيكْرُوب",
       "en": "microbe",
-      "pron": "mīkrūb"
+      "pron": "mīkrūb",
+      "audio": "c1-10-m05.mp3"
      },
      {
       "ar": "فِطْرَة",
       "en": "natural disposition",
-      "pron": "fiṭra"
+      "pron": "fiṭra",
+      "audio": "c1-10-m06.mp3"
      },
      {
       "ar": "سِوَاك",
       "en": "tooth-stick",
-      "pron": "siwāk"
+      "pron": "siwāk",
+      "audio": "c1-10-m07.mp3"
      },
      {
       "ar": "تَطَهُّر",
       "en": "purifying oneself",
-      "pron": "taṭahhur"
+      "pron": "taṭahhur",
+      "audio": "c1-10-m08.mp3"
      },
      {
       "ar": "مَرَض",
       "en": "illness",
-      "pron": "maraḍ"
+      "pron": "maraḍ",
+      "audio": "c1-10-m09.mp3"
      },
      {
       "ar": "وِقَايَة",
       "en": "prevention",
-      "pron": "wiqāya"
+      "pron": "wiqāya",
+      "audio": "c1-10-m10.mp3"
      }
     ],
     "lesson": [
@@ -15481,43 +15746,50 @@
     {
      "ar": "أَظْفَار",
      "en": "nails",
-     "pron": "aẓfār"
+     "pron": "aẓfār",
+     "audio": "c1-10-x01.mp3"
     },
     {
      "ar": "شَارِب",
      "en": "moustache",
-     "pron": "shārib"
+     "pron": "shārib",
+     "audio": "c1-10-x02.mp3"
     },
     {
      "ar": "إِبْط",
      "en": "armpit",
-     "pron": "ibṭ"
+     "pron": "ibṭ",
+     "audio": "c1-10-x03.mp3"
     },
     {
      "ar": "ثَوْب",
      "en": "garment",
-     "pron": "thawb"
+     "pron": "thawb",
+     "audio": "c1-10-x04.mp3"
     },
     {
      "ar": "رَائِحَة",
      "en": "smell, odour",
-     "pron": "rāʾiḥa"
+     "pron": "rāʾiḥa",
+     "audio": "c1-10-x05.mp3"
     },
     {
      "ar": "مِرْفَق",
      "en": "elbow",
-     "pron": "mirfaq"
+     "pron": "mirfaq",
+     "audio": "c1-10-x06.mp3"
     },
     {
      "ar": "خَلَاء",
      "en": "toilet",
-     "pron": "khalāʾ"
+     "pron": "khalāʾ",
+     "audio": "c1-10-x07.mp3"
     },
     {
      "ar": "مَاء",
      "en": "water",
      "pron": "māʾ",
-     "audio": "c1-10-w18.mp3"
+     "audio": "c1-10-x08.mp3"
     }
    ],
    "practice": [
@@ -16388,19 +16660,23 @@
     "words": [
      {
       "ar": "بَحْث",
-      "en": "research"
+      "en": "research",
+      "audio": "c1-11-wr01.mp3"
      },
      {
       "ar": "حَقِيقَة",
-      "en": "truth"
+      "en": "truth",
+      "audio": "c1-11-wr02.mp3"
      },
      {
       "ar": "دَلِيل",
-      "en": "evidence"
+      "en": "evidence",
+      "audio": "c1-11-wr03.mp3"
      },
      {
       "ar": "عِلْم",
-      "en": "knowledge"
+      "en": "knowledge",
+      "audio": "c1-11-wr04.mp3"
      }
     ]
    },
@@ -16409,52 +16685,62 @@
      {
       "ar": "بَاحِث",
       "en": "researcher",
-      "pron": "bāḥith"
+      "pron": "bāḥith",
+      "audio": "c1-11-m01.mp3"
      },
      {
       "ar": "حَقِيقَة",
       "en": "truth, reality",
-      "pron": "ḥaqīqa"
+      "pron": "ḥaqīqa",
+      "audio": "c1-11-m02.mp3"
      },
      {
       "ar": "دَلِيل",
       "en": "evidence",
-      "pron": "dalīl"
+      "pron": "dalīl",
+      "audio": "c1-11-m03.mp3"
      },
      {
       "ar": "بُرْهَان",
       "en": "proof",
-      "pron": "burhān"
+      "pron": "burhān",
+      "audio": "c1-11-m04.mp3"
      },
      {
       "ar": "اِسْتِنْتَاج",
       "en": "conclusion",
-      "pron": "istintāj"
+      "pron": "istintāj",
+      "audio": "c1-11-m05.mp3"
      },
      {
       "ar": "مَصْدَر",
       "en": "source",
-      "pron": "maṣdar"
+      "pron": "maṣdar",
+      "audio": "c1-11-m06.mp3"
      },
      {
       "ar": "رِيبَة",
       "en": "doubt",
-      "pron": "rība"
+      "pron": "rība",
+      "audio": "c1-11-m07.mp3"
      },
      {
       "ar": "طُمَأْنِينَة",
       "en": "reassurance",
-      "pron": "ṭumaʾnīna"
+      "pron": "ṭumaʾnīna",
+      "audio": "c1-11-m08.mp3"
      },
      {
       "ar": "صِدْق",
       "en": "truthfulness",
-      "pron": "ṣidq"
+      "pron": "ṣidq",
+      "audio": "c1-11-m09.mp3"
      },
      {
       "ar": "تَحَقُّق",
       "en": "verification",
-      "pron": "taḥaqquq"
+      "pron": "taḥaqquq",
+      "audio": "c1-11-m10.mp3"
      }
     ],
     "lesson": [
@@ -16784,43 +17070,50 @@
     {
      "ar": "ظَنّ",
      "en": "suspicion",
-     "pron": "ẓann"
+     "pron": "ẓann",
+     "audio": "c1-11-x01.mp3"
     },
     {
      "ar": "يَقِين",
      "en": "certainty",
-     "pron": "yaqīn"
+     "pron": "yaqīn",
+     "audio": "c1-11-x02.mp3"
     },
     {
      "ar": "شَائِعَة",
      "en": "rumour",
-     "pron": "shāʾiʿa"
+     "pron": "shāʾiʿa",
+     "audio": "c1-11-x03.mp3"
     },
     {
      "ar": "مَصْدَر",
      "en": "source",
      "pron": "maṣdar",
-     "audio": "c1-11-w07.mp3"
+     "audio": "c1-11-x04.mp3"
     },
     {
      "ar": "تَثَبُّت",
      "en": "checking carefully",
-     "pron": "tathabbut"
+     "pron": "tathabbut",
+     "audio": "c1-11-x05.mp3"
     },
     {
      "ar": "اعْتِذَار",
      "en": "apology",
-     "pron": "iʿtidhār"
+     "pron": "iʿtidhār",
+     "audio": "c1-11-x06.mp3"
     },
     {
      "ar": "إِنْصَاف",
      "en": "fairness",
-     "pron": "inṣāf"
+     "pron": "inṣāf",
+     "audio": "c1-11-x07.mp3"
     },
     {
      "ar": "حُجَّة",
      "en": "argument",
-     "pron": "ḥujja"
+     "pron": "ḥujja",
+     "audio": "c1-11-x08.mp3"
     }
    ],
    "practice": [
@@ -17691,19 +17984,23 @@
     "words": [
      {
       "ar": "صَدِيق",
-      "en": "a friend"
+      "en": "a friend",
+      "audio": "c1-12-wr01.mp3"
      },
      {
       "ar": "ثِقَة",
-      "en": "trust"
+      "en": "trust",
+      "audio": "c1-12-wr02.mp3"
      },
      {
       "ar": "وَفَاء",
-      "en": "loyalty"
+      "en": "loyalty",
+      "audio": "c1-12-wr03.mp3"
      },
      {
       "ar": "أَثَر",
-      "en": "an effect"
+      "en": "an effect",
+      "audio": "c1-12-wr04.mp3"
      }
     ]
    },
@@ -17712,52 +18009,62 @@
      {
       "ar": "صَدِيق",
       "en": "friend",
-      "pron": "ṣadīq"
+      "pron": "ṣadīq",
+      "audio": "c1-12-m01.mp3"
      },
      {
       "ar": "صَدَاقَة",
       "en": "friendship",
-      "pron": "ṣadāqa"
+      "pron": "ṣadāqa",
+      "audio": "c1-12-m02.mp3"
      },
      {
       "ar": "رَفِيق",
       "en": "companion",
-      "pron": "rafīq"
+      "pron": "rafīq",
+      "audio": "c1-12-m03.mp3"
      },
      {
       "ar": "زَمِيل",
       "en": "colleague",
-      "pron": "zamīl"
+      "pron": "zamīl",
+      "audio": "c1-12-m04.mp3"
      },
      {
       "ar": "جَلِيس",
       "en": "the one you sit with",
-      "pron": "jalīs"
+      "pron": "jalīs",
+      "audio": "c1-12-m05.mp3"
      },
      {
       "ar": "وَفَاء",
       "en": "loyalty",
-      "pron": "wafāʾ"
+      "pron": "wafāʾ",
+      "audio": "c1-12-m06.mp3"
      },
      {
       "ar": "نَصِيحَة",
       "en": "sincere advice",
-      "pron": "naṣīḥa"
+      "pron": "naṣīḥa",
+      "audio": "c1-12-m07.mp3"
      },
      {
       "ar": "صُحْبَة",
       "en": "companionship",
-      "pron": "ṣuḥba"
+      "pron": "ṣuḥba",
+      "audio": "c1-12-m08.mp3"
      },
      {
       "ar": "أَخِلَّاء",
       "en": "close friends",
-      "pron": "akhillāʾ"
+      "pron": "akhillāʾ",
+      "audio": "c1-12-m09.mp3"
      },
      {
       "ar": "مُتَقُون",
       "en": "the God-fearing",
-      "pron": "muttaqūn"
+      "pron": "muttaqūn",
+      "audio": "c1-12-m10.mp3"
      }
     ],
     "lesson": [
@@ -18083,43 +18390,50 @@
     {
      "ar": "خَلِيل",
      "en": "close friend",
-     "pron": "khalīl"
+     "pron": "khalīl",
+     "audio": "c1-12-x01.mp3"
     },
     {
      "ar": "مُجَامَلَة",
      "en": "flattery",
-     "pron": "mujāmala"
+     "pron": "mujāmala",
+     "audio": "c1-12-x02.mp3"
     },
     {
      "ar": "هِجْرَان",
      "en": "keeping away",
-     "pron": "hijrān"
+     "pron": "hijrān",
+     "audio": "c1-12-x03.mp3"
     },
     {
      "ar": "عِتَاب",
      "en": "gentle reproach",
-     "pron": "ʿitāb"
+     "pron": "ʿitāb",
+     "audio": "c1-12-x04.mp3"
     },
     {
      "ar": "سِرّ",
      "en": "secret",
-     "pron": "sirr"
+     "pron": "sirr",
+     "audio": "c1-12-x05.mp3"
     },
     {
      "ar": "ثِقَة",
      "en": "trust",
      "pron": "thiqa",
-     "audio": "c1-12-w10.mp3"
+     "audio": "c1-12-x06.mp3"
     },
     {
      "ar": "غِيبَة",
      "en": "backbiting",
-     "pron": "ghība"
+     "pron": "ghība",
+     "audio": "c1-12-x07.mp3"
     },
     {
      "ar": "مُؤَاخَاة",
      "en": "brotherhood",
-     "pron": "muʾākhāh"
+     "pron": "muʾākhāh",
+     "audio": "c1-12-x08.mp3"
     }
    ],
    "practice": [
@@ -18995,19 +19309,23 @@
     "words": [
      {
       "ar": "ثَقَافَة",
-      "en": "culture"
+      "en": "culture",
+      "audio": "c1-13-wr01.mp3"
      },
      {
       "ar": "حَضَارَة",
-      "en": "civilisation"
+      "en": "civilisation",
+      "audio": "c1-13-wr02.mp3"
      },
      {
       "ar": "عِلْم",
-      "en": "knowledge"
+      "en": "knowledge",
+      "audio": "c1-13-wr03.mp3"
      },
      {
       "ar": "فَنّ",
-      "en": "art"
+      "en": "art",
+      "audio": "c1-13-wr04.mp3"
      }
     ]
    },
@@ -19016,52 +19334,62 @@
      {
       "ar": "ثَقَافَة",
       "en": "culture",
-      "pron": "thaqāfa"
+      "pron": "thaqāfa",
+      "audio": "c1-13-m01.mp3"
      },
      {
       "ar": "حَضَارَة",
       "en": "civilisation",
-      "pron": "ḥaḍāra"
+      "pron": "ḥaḍāra",
+      "audio": "c1-13-m02.mp3"
      },
      {
       "ar": "أَثَر",
       "en": "effect, trace",
-      "pron": "athar"
+      "pron": "athar",
+      "audio": "c1-13-m03.mp3"
      },
      {
       "ar": "عُلُوم",
       "en": "sciences",
-      "pron": "ʿulūm"
+      "pron": "ʿulūm",
+      "audio": "c1-13-m04.mp3"
      },
      {
       "ar": "فُنُون",
       "en": "arts",
-      "pron": "funūn"
+      "pron": "funūn",
+      "audio": "c1-13-m05.mp3"
      },
      {
       "ar": "عِمَارَة",
       "en": "architecture",
-      "pron": "ʿimāra"
+      "pron": "ʿimāra",
+      "audio": "c1-13-m06.mp3"
      },
      {
       "ar": "خَطّ",
       "en": "calligraphy",
-      "pron": "khaṭṭ"
+      "pron": "khaṭṭ",
+      "audio": "c1-13-m07.mp3"
      },
      {
       "ar": "دَعْوَة",
       "en": "calling to Islam",
-      "pron": "daʿwa"
+      "pron": "daʿwa",
+      "audio": "c1-13-m08.mp3"
      },
      {
       "ar": "حِكْمَة",
       "en": "wisdom",
-      "pron": "ḥikma"
+      "pron": "ḥikma",
+      "audio": "c1-13-m09.mp3"
      },
      {
       "ar": "مَوْعِظَة",
       "en": "good instruction",
-      "pron": "mawʿiẓa"
+      "pron": "mawʿiẓa",
+      "audio": "c1-13-m10.mp3"
      }
     ],
     "lesson": [
@@ -19391,46 +19719,50 @@
     {
      "ar": "تُرَاث",
      "en": "heritage",
-     "pron": "turāth"
+     "pron": "turāth",
+     "audio": "c1-13-x01.mp3"
     },
     {
      "ar": "مَخْطُوط",
      "en": "manuscript",
      "pron": "makhṭūṭ",
-     "audio": "c1-13-w14.mp3"
+     "audio": "c1-13-x02.mp3"
     },
     {
      "ar": "تَرْجَمَة",
      "en": "translation",
      "pron": "tarjama",
-     "audio": "c1-13-w13.mp3"
+     "audio": "c1-13-x03.mp3"
     },
     {
      "ar": "مُؤَلَّف",
      "en": "authored work",
      "pron": "muʾallaf",
-     "audio": "c1-11-w21.mp3"
+     "audio": "c1-13-x04.mp3"
     },
     {
      "ar": "نَقْش",
      "en": "inscription",
-     "pron": "naqsh"
+     "pron": "naqsh",
+     "audio": "c1-13-x05.mp3"
     },
     {
      "ar": "زُخْرُف",
      "en": "ornament",
-     "pron": "zukhruf"
+     "pron": "zukhruf",
+     "audio": "c1-13-x06.mp3"
     },
     {
      "ar": "مَهَارَة",
      "en": "skill",
-     "pron": "mahāra"
+     "pron": "mahāra",
+     "audio": "c1-13-x07.mp3"
     },
     {
      "ar": "دِقَّة",
      "en": "precision",
      "pron": "diqqa",
-     "audio": "c1-11-w19.mp3"
+     "audio": "c1-13-x08.mp3"
     }
    ],
    "practice": [
@@ -20299,19 +20631,23 @@
     "words": [
      {
       "ar": "أَمْن",
-      "en": "security"
+      "en": "security",
+      "audio": "c1-14-wr01.mp3"
      },
      {
       "ar": "نِظَام",
-      "en": "order"
+      "en": "order",
+      "audio": "c1-14-wr02.mp3"
      },
      {
       "ar": "عَدْل",
-      "en": "justice"
+      "en": "justice",
+      "audio": "c1-14-wr03.mp3"
      },
      {
       "ar": "مُوَاطِن",
-      "en": "a citizen"
+      "en": "a citizen",
+      "audio": "c1-14-wr04.mp3"
      }
     ]
    },
@@ -20320,52 +20656,62 @@
      {
       "ar": "أَمْن",
       "en": "security",
-      "pron": "amn"
+      "pron": "amn",
+      "audio": "c1-14-m01.mp3"
      },
      {
       "ar": "أَمَان",
       "en": "safety, trust",
-      "pron": "amān"
+      "pron": "amān",
+      "audio": "c1-14-m02.mp3"
      },
      {
       "ar": "خَوْف",
       "en": "fear",
-      "pron": "khawf"
+      "pron": "khawf",
+      "audio": "c1-14-m03.mp3"
      },
      {
       "ar": "اِسْتِقْرَار",
       "en": "stability",
-      "pron": "istiqrār"
+      "pron": "istiqrār",
+      "audio": "c1-14-m04.mp3"
      },
      {
       "ar": "فَوْضَى",
       "en": "chaos",
-      "pron": "fawḍā"
+      "pron": "fawḍā",
+      "audio": "c1-14-m05.mp3"
      },
      {
       "ar": "نِظَام",
       "en": "order, system",
-      "pron": "niẓām"
+      "pron": "niẓām",
+      "audio": "c1-14-m06.mp3"
      },
      {
       "ar": "قَانُون",
       "en": "law",
-      "pron": "qānūn"
+      "pron": "qānūn",
+      "audio": "c1-14-m07.mp3"
      },
      {
       "ar": "عَدْل",
       "en": "justice",
-      "pron": "ʿadl"
+      "pron": "ʿadl",
+      "audio": "c1-14-m08.mp3"
      },
      {
       "ar": "حُرْمَة",
       "en": "sanctity",
-      "pron": "ḥurma"
+      "pron": "ḥurma",
+      "audio": "c1-14-m09.mp3"
      },
      {
       "ar": "دِمَاء",
       "en": "bloods",
-      "pron": "dimāʾ"
+      "pron": "dimāʾ",
+      "audio": "c1-14-m10.mp3"
      }
     ],
     "lesson": [
@@ -20695,44 +21041,50 @@
     {
      "ar": "سِرْب",
      "en": "safety, peace",
-     "pron": "sirb"
+     "pron": "sirb",
+     "audio": "c1-14-x01.mp3"
     },
     {
      "ar": "رَوْع",
      "en": "fright",
-     "pron": "rawʿ"
+     "pron": "rawʿ",
+     "audio": "c1-14-x02.mp3"
     },
     {
      "ar": "جِوَار",
      "en": "protection of a neighbour",
-     "pron": "jiwār"
+     "pron": "jiwār",
+     "audio": "c1-14-x03.mp3"
     },
     {
      "ar": "حِمَى",
      "en": "protected precinct",
-     "pron": "ḥimā"
+     "pron": "ḥimā",
+     "audio": "c1-14-x04.mp3"
     },
     {
      "ar": "جَرِيمَة",
      "en": "crime",
      "pron": "jarīma",
-     "audio": "c1-14-w22.mp3"
+     "audio": "c1-14-x05.mp3"
     },
     {
      "ar": "عُقُوبَة",
      "en": "punishment",
-     "pron": "ʿuqūba"
+     "pron": "ʿuqūba",
+     "audio": "c1-14-x06.mp3"
     },
     {
      "ar": "صُلْح",
      "en": "reconciliation",
-     "pron": "ṣulḥ"
+     "pron": "ṣulḥ",
+     "audio": "c1-14-x07.mp3"
     },
     {
      "ar": "ثِقَة",
      "en": "trust",
      "pron": "thiqa",
-     "audio": "c1-14-w16.mp3"
+     "audio": "c1-14-x08.mp3"
     }
    ],
    "practice": [
@@ -21608,19 +21960,23 @@
     "words": [
      {
       "ar": "تَلَوُّث",
-      "en": "pollution"
+      "en": "pollution",
+      "audio": "c1-15-wr01.mp3"
      },
      {
       "ar": "بِيئَة",
-      "en": "environment"
+      "en": "environment",
+      "audio": "c1-15-wr02.mp3"
      },
      {
       "ar": "هَوَاء",
-      "en": "air"
+      "en": "air",
+      "audio": "c1-15-wr03.mp3"
      },
      {
       "ar": "وِقَايَة",
-      "en": "prevention"
+      "en": "prevention",
+      "audio": "c1-15-wr04.mp3"
      }
     ]
    },
@@ -21629,52 +21985,62 @@
      {
       "ar": "تَلَوُّث",
       "en": "pollution",
-      "pron": "talawwuth"
+      "pron": "talawwuth",
+      "audio": "c1-15-m01.mp3"
      },
      {
       "ar": "حِمَايَة",
       "en": "protection",
-      "pron": "ḥimāya"
+      "pron": "ḥimāya",
+      "audio": "c1-15-m02.mp3"
      },
      {
       "ar": "بِيئَة",
       "en": "environment",
-      "pron": "bīʾa"
+      "pron": "bīʾa",
+      "audio": "c1-15-m03.mp3"
      },
      {
       "ar": "هَوَاء",
       "en": "air",
-      "pron": "hawāʾ"
+      "pron": "hawāʾ",
+      "audio": "c1-15-m04.mp3"
      },
      {
       "ar": "نَفَايَات",
       "en": "waste, refuse",
-      "pron": "nafāyāt"
+      "pron": "nafāyāt",
+      "audio": "c1-15-m05.mp3"
      },
      {
       "ar": "غَرْس",
       "en": "planting",
-      "pron": "ghars"
+      "pron": "ghars",
+      "audio": "c1-15-m06.mp3"
      },
      {
       "ar": "شَجَرَة",
       "en": "tree",
-      "pron": "shajara"
+      "pron": "shajara",
+      "audio": "c1-15-m07.mp3"
      },
      {
       "ar": "مَاء",
       "en": "water",
-      "pron": "māʾ"
+      "pron": "māʾ",
+      "audio": "c1-15-m08.mp3"
      },
      {
       "ar": "إِسْرَاف",
       "en": "wastefulness",
-      "pron": "isrāf"
+      "pron": "isrāf",
+      "audio": "c1-15-m09.mp3"
      },
      {
       "ar": "نَظَافَة",
       "en": "cleanliness",
-      "pron": "naẓāfa"
+      "pron": "naẓāfa",
+      "audio": "c1-15-m10.mp3"
      }
     ],
     "lesson": [
@@ -22005,44 +22371,49 @@
      "ar": "دُخَان",
      "en": "smoke",
      "pron": "dukhān",
-     "audio": "c1-15-w08.mp3"
+     "audio": "c1-15-x01.mp3"
     },
     {
      "ar": "عَادِم",
      "en": "exhaust",
-     "pron": "ʿādim"
+     "pron": "ʿādim",
+     "audio": "c1-15-x02.mp3"
     },
     {
      "ar": "مَصْنَع",
      "en": "factory",
      "pron": "maṣnaʿ",
-     "audio": "c1-15-w14.mp3"
+     "audio": "c1-15-x03.mp3"
     },
     {
      "ar": "بِئْر",
      "en": "well",
-     "pron": "biʾr"
+     "pron": "biʾr",
+     "audio": "c1-15-x04.mp3"
     },
     {
      "ar": "صَرْف",
      "en": "drainage",
-     "pron": "ṣarf"
+     "pron": "ṣarf",
+     "audio": "c1-15-x05.mp3"
     },
     {
      "ar": "إِعَادَة",
      "en": "recycling, returning",
-     "pron": "iʿāda"
+     "pron": "iʿāda",
+     "audio": "c1-15-x06.mp3"
     },
     {
      "ar": "حِفْظ",
      "en": "guarding",
-     "pron": "ḥifẓ"
+     "pron": "ḥifẓ",
+     "audio": "c1-15-x07.mp3"
     },
     {
      "ar": "تَوْعِيَة",
      "en": "awareness",
      "pron": "tawʿiya",
-     "audio": "c1-01-w20.mp3"
+     "audio": "c1-15-x08.mp3"
     }
    ],
    "practice": [
@@ -22919,19 +23290,23 @@
     "words": [
      {
       "ar": "طَاقَة",
-      "en": "energy"
+      "en": "energy",
+      "audio": "c1-16-wr01.mp3"
      },
      {
       "ar": "إِنْتَاج",
-      "en": "production"
+      "en": "production",
+      "audio": "c1-16-wr02.mp3"
      },
      {
       "ar": "بَدِيل",
-      "en": "an alternative"
+      "en": "an alternative",
+      "audio": "c1-16-wr03.mp3"
      },
      {
       "ar": "بَيْئَة",
-      "en": "environment"
+      "en": "environment",
+      "audio": "c1-16-wr04.mp3"
      }
     ]
    },
@@ -22940,52 +23315,62 @@
      {
       "ar": "طَاقَة",
       "en": "energy",
-      "pron": "ṭāqa"
+      "pron": "ṭāqa",
+      "audio": "c1-16-m01.mp3"
      },
      {
       "ar": "نَفْط",
       "en": "oil",
-      "pron": "nafṭ"
+      "pron": "nafṭ",
+      "audio": "c1-16-m02.mp3"
      },
      {
       "ar": "غَاز",
       "en": "gas",
-      "pron": "ghāz"
+      "pron": "ghāz",
+      "audio": "c1-16-m03.mp3"
      },
      {
       "ar": "فَحْم",
       "en": "coal",
-      "pron": "faḥm"
+      "pron": "faḥm",
+      "audio": "c1-16-m04.mp3"
      },
      {
       "ar": "كَهْرَبَاء",
       "en": "electricity",
-      "pron": "kahrabāʾ"
+      "pron": "kahrabāʾ",
+      "audio": "c1-16-m05.mp3"
      },
      {
       "ar": "رِيَاح",
       "en": "winds",
-      "pron": "riyāḥ"
+      "pron": "riyāḥ",
+      "audio": "c1-16-m06.mp3"
      },
      {
       "ar": "إِسْرَاف",
       "en": "wastefulness",
-      "pron": "isrāf"
+      "pron": "isrāf",
+      "audio": "c1-16-m07.mp3"
      },
      {
       "ar": "اِقْتِصَاد",
       "en": "economy, thrift",
-      "pron": "iqtiṣād"
+      "pron": "iqtiṣād",
+      "audio": "c1-16-m08.mp3"
      },
      {
       "ar": "تَوْفِير",
       "en": "saving",
-      "pron": "tawfīr"
+      "pron": "tawfīr",
+      "audio": "c1-16-m09.mp3"
      },
      {
       "ar": "شُكْر",
       "en": "thankfulness",
-      "pron": "shukr"
+      "pron": "shukr",
+      "audio": "c1-16-m10.mp3"
      }
     ],
     "lesson": [
@@ -23315,47 +23700,50 @@
     {
      "ar": "مَصْبَاح",
      "en": "lamp",
-     "pron": "miṣbāḥ"
+     "pron": "miṣbāḥ",
+     "audio": "c1-16-x01.mp3"
     },
     {
      "ar": "وُقُود",
      "en": "fuel",
-     "pron": "wuqūd"
+     "pron": "wuqūd",
+     "audio": "c1-16-x02.mp3"
     },
     {
      "ar": "فَاتُورَة",
      "en": "bill",
-     "pron": "fātūra"
+     "pron": "fātūra",
+     "audio": "c1-16-x03.mp3"
     },
     {
      "ar": "شَبَكَة",
      "en": "grid, network",
      "pron": "shabaka",
-     "audio": "c1-16-w15.mp3"
+     "audio": "c1-16-x04.mp3"
     },
     {
      "ar": "مَوْلِد",
      "en": "generator",
      "pron": "mawlid",
-     "audio": "c1-16-w14.mp3"
+     "audio": "c1-16-x05.mp3"
     },
     {
      "ar": "تَنْمِيَة",
      "en": "development",
      "pron": "tanmiya",
-     "audio": "c1-16-w20.mp3"
+     "audio": "c1-16-x06.mp3"
     },
     {
      "ar": "اسْتِهْلَاك",
      "en": "consumption",
      "pron": "istihlāk",
-     "audio": "c1-16-w11.mp3"
+     "audio": "c1-16-x07.mp3"
     },
     {
      "ar": "بَدِيل",
      "en": "alternative",
      "pron": "badīl",
-     "audio": "c1-16-w13.mp3"
+     "audio": "c1-16-x08.mp3"
     }
    ],
    "practice": [

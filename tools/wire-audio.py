@@ -77,10 +77,22 @@ def main():
                     put(line, "%s-t%02d-%02d.mp3" % (lid, n + 1, m + 1))
             for m, c in enumerate(l.get("context") or []):
                 put(c, "%s-c%02d.mp3" % (lid, m + 1))
-            for m, x in enumerate(((l.get("rule") or {}).get("examples") or [])):
-                put(x, "%s-r%02d.mp3" % (lid, m + 1))
-            for m, w in enumerate(l.get("extra_vocab") or []):
-                put(w, "%s-e%02d.mp3" % (lid, m + 1))
+            if lv in ("c1", "c2"):
+                # in C1 and C2 the recorded word cards are x (more words),
+                # r (review words) and m (the religious words to memorise)
+                for m, w in enumerate(l.get("extra_vocab") or []):
+                    put(w, "%s-x%02d.mp3" % (lid, m + 1))
+                for m, w in enumerate(((l.get("review") or {}).get("words") or [])):
+                    put(w, "%s-wr%02d.mp3" % (lid, m + 1))
+                for m, w in enumerate(((l.get("religious") or {}).get("vocab") or [])):
+                    put(w, "%s-m%02d.mp3" % (lid, m + 1))
+                for m, x in enumerate(((l.get("rule") or {}).get("examples") or [])):
+                    put(x, "%s-r%02d.mp3" % (lid, m + 1))
+            else:
+                for m, x in enumerate(((l.get("rule") or {}).get("examples") or [])):
+                    put(x, "%s-r%02d.mp3" % (lid, m + 1))
+                for m, w in enumerate(l.get("extra_vocab") or []):
+                    put(w, "%s-e%02d.mp3" % (lid, m + 1))
             for n, st in enumerate(l.get("stories") or []):
                 for m, line in enumerate(st.get("lines") or []):
                     put(line, "%s-h%02d-%02d.mp3" % (lid, n + 1, m + 1))
