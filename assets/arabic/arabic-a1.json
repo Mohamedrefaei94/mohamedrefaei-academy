@@ -1441,6 +1441,154 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "أَفْشُوا السَّلَامَ",
+      "en": "Spread the greeting"
+     },
+     "lines": [
+      {
+       "ar": "قَالَ النَّبِيُّ ﷺ: أَفْشُوا السَّلَامَ بَيْنَكُمْ.",
+       "en": "The Prophet ﷺ said: spread the greeting among you.",
+       "audio": "a1-01-h01-01.mp3"
+      },
+      {
+       "ar": "فَالسَّلَامُ كَلِمَةٌ صَغِيرَةٌ، وَلَكِنَّهَا تُحَبِّبُ النَّاسَ بَعْضَهُمْ إِلَى بَعْضٍ.",
+       "en": "The greeting is a small word, but it endears people to one another.",
+       "audio": "a1-01-h01-02.mp3"
+      },
+      {
+       "ar": "وَنَقُولُ لِلْمُسْلِمِ: السَّلَامُ عَلَيْكُمْ.",
+       "en": "We say to the Muslim: peace be upon you.",
+       "audio": "a1-01-h01-03.mp3"
+      },
+      {
+       "ar": "وَيَقُولُ لَنَا: وَعَلَيْكُمُ السَّلَامُ.",
+       "en": "And he says to us: and upon you peace.",
+       "audio": "a1-01-h01-04.mp3"
+      }
+     ],
+     "takeaway": {
+      "ar": "السَّلَامُ سُنَّةٌ سَهْلَةٌ، وَمَنْ بَدَأَ بِهَا أَحَبَّهُ النَّاسُ.",
+      "en": "The greeting is an easy sunna, and whoever begins it is loved by people."
+     },
+     "glossary": [
+      {
+       "ar": "أَفْشُوا",
+       "en": "spread"
+      },
+      {
+       "ar": "بَيْنَكُمْ",
+       "en": "among you"
+      },
+      {
+       "ar": "بَدَأَ",
+       "en": "he began"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ؟",
+       "en": "What did the Prophet ﷺ say?",
+       "answer": {
+        "ar": "أَفْشُوا السَّلَامَ بَيْنَكُمْ.",
+        "en": "Spread the greeting among you."
+       }
+      },
+      {
+       "ar": "مَا فَائِدَةُ السَّلَامِ؟",
+       "en": "What is the benefit of the greeting?",
+       "answer": {
+        "ar": "تُحَبِّبُ النَّاسَ بَعْضَهُمْ إِلَى بَعْضٍ.",
+        "en": "It endears people to one another."
+       }
+      },
+      {
+       "ar": "مَاذَا نَقُولُ لِلْمُسْلِمِ؟",
+       "en": "What do we say to the Muslim?",
+       "answer": {
+        "ar": "السَّلَامُ عَلَيْكُمْ.",
+        "en": "Peace be upon you."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "السَّلَامُ عِنْدَ الدُّخُولِ",
+      "en": "The greeting on entering"
+     },
+     "lines": [
+      {
+       "ar": "عَلَّمَنَا النَّبِيُّ ﷺ أَنَّنَا إِذَا دَخَلْنَا البَيْتَ سَلَّمْنَا.",
+       "en": "The Prophet ﷺ taught us that when we enter the house we greet.",
+       "audio": "a1-01-h02-01.mp3"
+      },
+      {
+       "ar": "وَنَقُولُ: السَّلَامُ عَلَيْكُمْ.",
+       "en": "And we say: peace be upon you.",
+       "audio": "a1-01-h02-02.mp3"
+      },
+      {
+       "ar": "فَيَقُولُ أَهْلُ البَيْتِ: وَعَلَيْكُمُ السَّلَامُ.",
+       "en": "The people of the house say: and upon you peace.",
+       "audio": "a1-01-h02-03.mp3"
+      },
+      {
+       "ar": "وَهَذَا خُلُقٌ صَغِيرٌ، وَثَوَابُهُ عَظِيمٌ.",
+       "en": "This is a small virtue of character, and its reward is great.",
+       "audio": "a1-01-h02-04.mp3"
+      }
+     ],
+     "takeaway": {
+      "ar": "السَّلَامُ عِنْدَ الدُّخُولِ أَدَبٌ نَبَوِيٌّ، وَيَزِيدُ المَحَبَّةَ فِي البَيْتِ.",
+      "en": "The greeting on entering is a prophetic courtesy, and it increases love in the house."
+     },
+     "glossary": [
+      {
+       "ar": "عَلَّمَنَا",
+       "en": "he taught us"
+      },
+      {
+       "ar": "دَخَلْنَا",
+       "en": "we entered"
+      },
+      {
+       "ar": "أَدَب",
+       "en": "courtesy"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا نَقُولُ إِذَا دَخَلْنَا البَيْتَ؟",
+       "en": "What do we say when we enter the house?",
+       "answer": {
+        "ar": "السَّلَامُ عَلَيْكُمْ.",
+        "en": "Peace be upon you."
+       }
+      },
+      {
+       "ar": "مَاذَا يَقُولُ أَهْلُ البَيْتِ؟",
+       "en": "What do the people of the house say?",
+       "answer": {
+        "ar": "وَعَلَيْكُمُ السَّلَامُ.",
+        "en": "And upon you peace."
+       }
+      },
+      {
+       "ar": "مَا أَثَرُ السَّلَامِ فِي البَيْتِ؟",
+       "en": "What is the effect of greeting in the house?",
+       "answer": {
+        "ar": "يَزِيدُ المَحَبَّةَ.",
+        "en": "It increases love."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "1:1",
     "surah": "Al-Faatiha",
@@ -2229,163 +2377,52 @@
    },
    "extra_vocab": [
     {
-     "ar": "السَّلَامُ",
-     "en": "peace",
-     "pron": "as-salām",
+     "ar": "اِبْن",
+     "en": "a son",
+     "pron": "ibn",
      "audio": "a1-01-e01.mp3"
     },
     {
-     "ar": "عَلَيْكُمْ",
-     "en": "upon you",
-     "pron": "ʿalaykum",
+     "ar": "صَغِير",
+     "en": "small",
+     "pron": "ṣaghīr",
      "audio": "a1-01-e02.mp3"
     },
     {
-     "ar": "الرَّدُّ",
-     "en": "the answer",
-     "pron": "ar-radd",
+     "ar": "قَرِيب",
+     "en": "near",
+     "pron": "qarīb",
      "audio": "a1-01-e03.mp3"
     },
     {
-     "ar": "حَسَنَة",
-     "en": "a good deed",
-     "pron": "ḥasana",
+     "ar": "أُحِبُّ",
+     "en": "I love",
+     "pron": "uḥibbu",
      "audio": "a1-01-e04.mp3"
     },
     {
-     "ar": "أَفْشُوا",
-     "en": "spread",
-     "pron": "afshū",
+     "ar": "هَذَا",
+     "en": "this (m)",
+     "pron": "hādhā",
      "audio": "a1-01-e05.mp3"
     },
     {
-     "ar": "الصَّغِير",
-     "en": "the young one",
-     "pron": "aṣ-ṣaghīr",
+     "ar": "هَذِهِ",
+     "en": "this (f)",
+     "pron": "hādhihi",
      "audio": "a1-01-e06.mp3"
     },
     {
-     "ar": "الكَبِير",
-     "en": "the elder",
-     "pron": "al-kabīr",
+     "ar": "مَنْ",
+     "en": "who",
+     "pron": "man",
      "audio": "a1-01-e07.mp3"
     },
     {
-     "ar": "المَحَبَّة",
-     "en": "love",
-     "pron": "al-maḥabba",
+     "ar": "أَيْضًا",
+     "en": "also",
+     "pron": "ayḍan",
      "audio": "a1-01-e08.mp3"
-    },
-    {
-     "ar": "أَهْلًا",
-     "en": "welcome",
-     "pron": "ahlan"
-    },
-    {
-     "ar": "بِخَيْرٍ",
-     "en": "well, in good",
-     "pron": "bi-khayr",
-     "audio": "a1-01-w08.mp3"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "السَّلَامُ عَلَيْكُمْ كَلِمَةٌ نَقُولُهَا لِكُلِّ مُسْلِمٍ.",
-       "en": "Peace be upon you is a word we say to every Muslim.",
-       "audio": "a1-01-h01-01.mp3"
-      },
-      {
-       "ar": "نَقُولُهَا إِذَا دَخَلْنَا البَيْتَ، وَإِذَا لَقِينَا صَدِيقَنَا فِي الطَّرِيقِ.",
-       "en": "We say it when we enter the house, and when we meet our friend on the road.",
-       "audio": "a1-01-h01-02.mp3"
-      },
-      {
-       "ar": "وَالرَّدُّ: وَعَلَيْكُمُ السَّلَامُ.",
-       "en": "And the answer is: and upon you peace.",
-       "audio": "a1-01-h01-03.mp3"
-      },
-      {
-       "ar": "مَرَّ رَجُلٌ عَلَى النَّبِيِّ ﷺ فَقَالَ: السَّلَامُ عَلَيْكُمْ.",
-       "en": "A man passed by the Prophet ﷺ and said: peace be upon you.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/adab:986"
-       },
-       "audio": "a1-01-h01-04.mp3"
-      },
-      {
-       "ar": "فَقَالَ ﷺ: عَشْرُ حَسَنَاتٍ.",
-       "en": "He ﷺ said: ten good deeds.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/adab:986"
-       }
-      },
-      {
-       "ar": "ثُمَّ مَرَّ رَجُلٌ آخَرُ فَقَالَ: السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ.",
-       "en": "Then another man passed and said: peace be upon you and the mercy of Allah."
-      },
-      {
-       "ar": "فَقَالَ ﷺ: عِشْرُونَ حَسَنَةً.",
-       "en": "He ﷺ said: twenty good deeds.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/adab:986"
-       }
-      },
-      {
-       "ar": "ثُمَّ مَرَّ ثَالِثٌ فَقَالَ: السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ.",
-       "en": "Then a third passed and said: peace be upon you and the mercy of Allah and His blessings."
-      },
-      {
-       "ar": "فَقَالَ ﷺ: ثَلَاثُونَ حَسَنَةً.",
-       "en": "He ﷺ said: thirty good deeds.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/adab:986"
-       }
-      },
-      {
-       "ar": "وَقَالَ ﷺ: أَفْشُوا السَّلَامَ بَيْنَكُمْ.",
-       "en": "He ﷺ said: spread the greeting of peace among you.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/muslim:54a"
-       }
-      },
-      {
-       "ar": "وَيُسَلِّمُ الصَّغِيرُ عَلَى الكَبِيرِ، وَالمَارُّ عَلَى القَاعِدِ.",
-       "en": "The young one greets the elder, and the one passing greets the one sitting.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:6234"
-       }
-      },
-      {
-       "ar": "فَإِذَا دَخَلْتَ البَيْتَ فَقُلْ: السَّلَامُ عَلَيْكُمْ، وَإِذَا خَرَجْتَ فَقُلْ مِثْلَ ذَلِكَ.",
-       "en": "So when you enter the house say: peace be upon you, and when you leave say the same."
-      },
-      {
-       "ar": "وَبَعْدَ السَّلَامِ نَقُولُ: كَيْفَ حَالُكَ؟ فَيَقُولُ: بِخَيْرٍ، الحَمْدُ لِلَّهِ.",
-       "en": "After the greeting we say: how are you? and he says: well, praise be to Allah."
-      },
-      {
-       "ar": "فَالسَّلَامُ بَابُ المَحَبَّةِ بَيْنَ النَّاسِ.",
-       "en": "The greeting is the door of love among people."
-      }
-     ]
     }
    ]
   },
@@ -3628,6 +3665,158 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "الطُّهُورُ شَطْرُ الإِيمَانِ",
+      "en": "Purification is half of faith"
+     },
+     "lines": [
+      {
+       "ar": "قَالَ النَّبِيُّ ﷺ: الطُّهُورُ شَطْرُ الإِيمَانِ.",
+       "en": "The Prophet ﷺ said: purification is half of faith.",
+       "audio": "a1-02-h01-01.mp3"
+      },
+      {
+       "ar": "وَالطُّهُورُ يَكُونُ بِالمَاءِ.",
+       "en": "Purification is by water.",
+       "audio": "a1-02-h01-02.mp3"
+      },
+      {
+       "ar": "فَنَغْسِلُ اليَدَيْنِ وَالوَجْهَ.",
+       "en": "So we wash the hands and the face.",
+       "audio": "a1-02-h01-03.mp3"
+      },
+      {
+       "ar": "وَهَذَا يُسَمَّى الوُضُوءَ.",
+       "en": "This is called ablution.",
+       "audio": "a1-02-h01-04.mp3"
+      }
+     ],
+     "takeaway": {
+      "ar": "المَاءُ نِعْمَةٌ مِنَ اللهِ، وَنَتَطَهَّرُ بِهِ وَنَشْرَبُ مِنْهُ وَلَا نُسْرِفُ فِيهِ.",
+      "en": "Water is a blessing from Allah; we purify ourselves with it, drink from it, and do not waste it."
+     },
+     "glossary": [
+      {
+       "ar": "طُهُور",
+       "en": "purification"
+      },
+      {
+       "ar": "وُضُوء",
+       "en": "ablution"
+      },
+      {
+       "ar": "نَغْسِلُ",
+       "en": "we wash"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ عَنِ الطُّهُورِ؟",
+       "en": "What did the Prophet ﷺ say about purification?",
+       "answer": {
+        "ar": "إِنَّهُ شَطْرُ الإِيمَانِ.",
+        "en": "That it is half of faith."
+       }
+      },
+      {
+       "ar": "بِمَ يَكُونُ الطُّهُورُ؟",
+       "en": "By what is purification done?",
+       "answer": {
+        "ar": "بِالمَاءِ.",
+        "en": "By water."
+       }
+      },
+      {
+       "ar": "مَاذَا نَغْسِلُ فِي الوُضُوءِ؟",
+       "en": "What do we wash in ablution?",
+       "answer": {
+        "ar": "اليَدَيْنِ وَالوَجْهَ.",
+        "en": "The hands and the face."
+       }
+      }
+     ],
+     "covers": [
+      "ahkam:taharat"
+     ]
+    },
+    {
+     "title": {
+      "ar": "سَمِّ اللهَ وَكُلْ بِيَمِينِكَ",
+      "en": "Say the name of Allah and eat with your right"
+     },
+     "lines": [
+      {
+       "ar": "قَالَ النَّبِيُّ ﷺ لِغُلَامٍ صَغِيرٍ: يَا غُلَامُ، سَمِّ اللهَ.",
+       "en": "The Prophet ﷺ said to a small boy: O boy, say the name of Allah.",
+       "audio": "a1-02-h02-01.mp3"
+      },
+      {
+       "ar": "وَقَالَ: وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ.",
+       "en": "And he said: eat with your right hand, and eat from what is before you.",
+       "audio": "a1-02-h02-02.mp3"
+      },
+      {
+       "ar": "فَنَقُولُ قَبْلَ الطَّعَامِ: بِسْمِ اللهِ.",
+       "en": "So we say before food: in the name of Allah.",
+       "audio": "a1-02-h02-03.mp3"
+      },
+      {
+       "ar": "وَنَأْكُلُ بِيَدِنَا اليُمْنَى.",
+       "en": "And we eat with our right hand.",
+       "audio": "a1-02-h02-04.mp3"
+      }
+     ],
+     "takeaway": {
+      "ar": "أَدَبُ الطَّعَامِ سَهْلٌ: بِسْمِ اللهِ، وَاليَدُ اليُمْنَى، وَمِمَّا يَلِيكَ.",
+      "en": "The etiquette of eating is easy: in the name of Allah, the right hand, and from what is before you."
+     },
+     "glossary": [
+      {
+       "ar": "غُلَام",
+       "en": "a boy"
+      },
+      {
+       "ar": "يَمِين",
+       "en": "right hand"
+      },
+      {
+       "ar": "يَلِيكَ",
+       "en": "before you"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "لِمَنْ قَالَ النَّبِيُّ ﷺ هَذَا؟",
+       "en": "To whom did the Prophet ﷺ say this?",
+       "answer": {
+        "ar": "لِغُلَامٍ صَغِيرٍ.",
+        "en": "To a small boy."
+       }
+      },
+      {
+       "ar": "مَاذَا نَقُولُ قَبْلَ الطَّعَامِ؟",
+       "en": "What do we say before food?",
+       "answer": {
+        "ar": "بِسْمِ اللهِ.",
+        "en": "In the name of Allah."
+       }
+      },
+      {
+       "ar": "بِأَيِّ يَدٍ نَأْكُلُ؟",
+       "en": "With which hand do we eat?",
+       "answer": {
+        "ar": "بِاليَدِ اليُمْنَى.",
+        "en": "With the right hand."
+       }
+      }
+     ],
+     "covers": [
+      "hadith:tasmiya"
+     ]
+    }
+   ],
    "quran": {
     "ref": "1:2",
     "surah": "Al-Faatiha",
@@ -4119,148 +4308,52 @@
    },
    "extra_vocab": [
     {
-     "ar": "حَرَكَة",
-     "en": "a vowel mark",
-     "pron": "ḥaraka",
+     "ar": "عَطْشَان",
+     "en": "thirsty",
+     "pron": "ʿaṭshān",
      "audio": "a1-02-e01.mp3"
     },
     {
-     "ar": "فَتْحَة",
-     "en": "fatḥa (a)",
-     "pron": "fatḥa",
+     "ar": "مَطْبَخ",
+     "en": "kitchen",
+     "pron": "maṭbakh",
      "audio": "a1-02-e02.mp3"
     },
     {
-     "ar": "كَسْرَة",
-     "en": "kasra (i)",
-     "pron": "kasra",
+     "ar": "طَازَج",
+     "en": "fresh",
+     "pron": "ṭāzaj",
      "audio": "a1-02-e03.mp3"
     },
     {
-     "ar": "ضَمَّة",
-     "en": "ḍamma (u)",
-     "pron": "ḍamma",
+     "ar": "مَائِدَة",
+     "en": "table",
+     "pron": "māʾida",
      "audio": "a1-02-e04.mp3"
     },
     {
-     "ar": "طُهُور",
-     "en": "purity",
-     "pron": "ṭuhūr",
+     "ar": "جَمِيل",
+     "en": "beautiful",
+     "pron": "jamīl",
      "audio": "a1-02-e05.mp3"
     },
     {
-     "ar": "يَمِين",
-     "en": "right hand",
-     "pron": "yamīn",
+     "ar": "نَحْنُ",
+     "en": "we",
+     "pron": "naḥnu",
      "audio": "a1-02-e06.mp3"
     },
     {
-     "ar": "حَرْف",
-     "en": "a letter",
-     "pron": "ḥarf",
+     "ar": "ثُمَّ",
+     "en": "then",
+     "pron": "thumma",
      "audio": "a1-02-e07.mp3"
     },
     {
-     "ar": "كَلِمَة",
-     "en": "a word",
-     "pron": "kalima",
+     "ar": "أَذَان",
+     "en": "call to prayer",
+     "pron": "adhān",
      "audio": "a1-02-e08.mp3"
-    },
-    {
-     "ar": "قُرْآن",
-     "en": "the Quran",
-     "pron": "qurʾān",
-     "audio": "a1-16-w16.mp3"
-    },
-    {
-     "ar": "يَقْرَأُ",
-     "en": "he reads",
-     "pron": "yaqraʾu",
-     "audio": "a1-17-w08.mp3"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "الحَرَكَاتُ ثَلَاثٌ: فَتْحَةٌ وَكَسْرَةٌ وَضَمَّةٌ.",
-       "en": "The vowel marks are three: fatha, kasra and damma.",
-       "audio": "a1-02-h01-01.mp3"
-      },
-      {
-       "ar": "نَقُولُ: بَ، بِ، بُ.",
-       "en": "We say: ba, bi, bu.",
-       "audio": "a1-02-h01-02.mp3"
-      },
-      {
-       "ar": "الفَتْحَةُ فَوْقَ الحَرْفِ: بَ، كَتَبَ.",
-       "en": "The fatha is above the letter: ba, kataba.",
-       "audio": "a1-02-h01-03.mp3"
-      },
-      {
-       "ar": "وَالكَسْرَةُ تَحْتَهُ: بِ، بِسْمِ.",
-       "en": "The kasra is under it: bi, bismi.",
-       "audio": "a1-02-h01-04.mp3"
-      },
-      {
-       "ar": "وَالضَّمَّةُ فَوْقَهُ: بُ، كُتُبٌ.",
-       "en": "The damma is above it: bu, kutub."
-      },
-      {
-       "ar": "وَبِالحَرَكَةِ يَتَغَيَّرُ مَعْنَى الكَلِمَةِ: كَتَبَ، كُتُبٌ.",
-       "en": "With the vowel the meaning of the word changes: he wrote, books."
-      },
-      {
-       "ar": "فَافْتَحْ فَمَكَ بِالحَرَكَةِ فَتْحًا وَاضِحًا حِينَ تَقْرَأُ.",
-       "en": "Open your mouth clearly with the vowel when you read."
-      },
-      {
-       "ar": "قَالَ النَّبِيُّ ﷺ: الطُّهُورُ شَطْرُ الإِيمَانِ.",
-       "en": "The Prophet ﷺ said: purity is half of faith.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/muslim:223"
-       }
-      },
-      {
-       "ar": "فَنَتَوَضَّأُ قَبْلَ الصَّلَاةِ، وَنَغْسِلُ الوَجْهَ وَاليَدَيْنِ.",
-       "en": "We make ablution before the prayer, and wash the face and the hands."
-      },
-      {
-       "ar": "وَنَقُولُ قَبْلَ الطَّعَامِ: بِسْمِ اللهِ.",
-       "en": "Before food we say: in the name of Allah."
-      },
-      {
-       "ar": "وَقَالَ ﷺ لِلْغُلَامِ: سَمِّ اللهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ.",
-       "en": "He ﷺ said to the boy: say the name of Allah, eat with your right hand, and eat from what is near you.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:5376"
-       }
-      },
-      {
-       "ar": "فَنَأْكُلُ بِاليَمِينِ، وَلَا نَأْكُلُ بِالشِّمَالِ.",
-       "en": "We eat with the right hand, and we do not eat with the left."
-      },
-      {
-       "ar": "وَالحَرَكَةُ الصَّحِيحَةُ تَجْعَلُ الكَلِمَةَ صَحِيحَةً.",
-       "en": "The right vowel makes the word right."
-      },
-      {
-       "ar": "فَاقْرَأْ: كَتَبَ، كِتَابٌ، كُتُبٌ.",
-       "en": "So read: kataba, kitab, kutub."
-      },
-      {
-       "ar": "وَكَرِّرْ: بَ، بِ، بُ، حَتَّى يَسْتَقِيمَ لِسَانُكَ.",
-       "en": "Repeat: ba, bi, bu, until your tongue is straight."
-      }
-     ]
     }
    ]
   },
@@ -5533,6 +5626,150 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "زَيْدُ بْنُ ثَابِتٍ يَكْتُبُ القُرْآنَ",
+      "en": "Zayd ibn Thabit writes the Quran"
+     },
+     "lines": [
+      {
+       "ar": "جَمَعَ أَبُو بَكْرٍ القُرْآنَ فِي الصُّحُفِ بَعْدَ وَفَاةِ كَثِيرٍ مِنَ القُرَّاءِ.",
+       "en": "Abu Bakr gathered the Quran in sheets after many of the reciters had died."
+      },
+      {
+       "ar": "وَكَانَ زَيْدُ بْنُ ثَابِتٍ مِنْ أَكْثَرِ النَّاسِ حِفْظًا وَأَدَقِّهِمْ كِتَابَةً.",
+       "en": "Zayd ibn Thabit was among the strongest in memory and the most precise in writing."
+      },
+      {
+       "ar": "فَكَتَبَ الآيَاتِ حَرْفًا حَرْفًا، وَلَمْ يَكْتُبْ حَرْفًا بِغَيْرِ شَاهِدٍ.",
+       "en": "So he wrote the verses letter by letter, and he did not write a letter without a witness."
+      },
+      {
+       "ar": "ثُمَّ جَمَعَ عُثْمَانُ النَّاسَ عَلَى نُسْخَةٍ وَاحِدَةٍ.",
+       "en": "Then Uthman united the people on one copy."
+      },
+      {
+       "ar": "وَبَقِيَ القُرْآنُ مَحْفُوظًا بِحُرُوفِهِ وَحَرَكَاتِهِ إِلَى يَوْمِنَا.",
+       "en": "And the Quran has remained preserved in its letters and marks to our day."
+      }
+     ],
+     "takeaway": {
+      "ar": "الدِّقَّةُ فِي الحَرْفِ الوَاحِدِ أَمَانَةٌ، وَبِهَا حُفِظَ كِتَابُ اللهِ.",
+      "en": "Precision in a single letter is a trust, and by it the book of Allah was preserved."
+     },
+     "glossary": [
+      {
+       "ar": "الصُّحُف",
+       "en": "sheets"
+      },
+      {
+       "ar": "شَاهِد",
+       "en": "a witness"
+      },
+      {
+       "ar": "نُسْخَة",
+       "en": "a copy"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَنْ جَمَعَ القُرْآنَ فِي الصُّحُفِ؟",
+       "en": "Who gathered the Quran in sheets?",
+       "answer": {
+        "ar": "أَبُو بَكْرٍ.",
+        "en": "Abu Bakr."
+       }
+      },
+      {
+       "ar": "مَنْ كَتَبَ الآيَاتِ؟",
+       "en": "Who wrote the verses?",
+       "answer": {
+        "ar": "زَيْدُ بْنُ ثَابِتٍ.",
+        "en": "Zayd ibn Thabit."
+       }
+      },
+      {
+       "ar": "بِمَاذَا حُفِظَ القُرْآنُ؟",
+       "en": "By what was the Quran preserved?",
+       "answer": {
+        "ar": "بِالدِّقَّةِ فِي الحَرْفِ.",
+        "en": "By precision in the letter."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "عُمَرُ وَسُورَةُ البَقَرَةِ",
+      "en": "Umar and Surat al-Baqarah"
+     },
+     "lines": [
+      {
+       "ar": "تَعَلَّمَ عُمَرُ بْنُ الخَطَّابِ سُورَةَ البَقَرَةِ فِي سِنِينَ.",
+       "en": "Umar ibn al-Khattab learned Surat al-Baqarah over years."
+      },
+      {
+       "ar": "وَكَانَ لَا يَتَجَاوَزُ آيَةً حَتَّى يَعْمَلَ بِهَا.",
+       "en": "He would not pass a verse until he acted on it."
+      },
+      {
+       "ar": "فَكَانَ تَعَلُّمُهُ قَلِيلًا مُنْتَظِمًا لَا كَثِيرًا مُنْقَطِعًا.",
+       "en": "So his learning was little and steady, not much and broken."
+      },
+      {
+       "ar": "وَبِذَلِكَ ثَبَتَ العِلْمُ فِي قَلْبِهِ.",
+       "en": "And by that the knowledge settled in his heart."
+      }
+     ],
+     "takeaway": {
+      "ar": "القَلِيلُ المُنْتَظِمُ يَبْقَى، وَالكَثِيرُ المُنْقَطِعُ يَذْهَبُ.",
+      "en": "A little that continues remains, and much that stops goes."
+     },
+     "glossary": [
+      {
+       "ar": "يَتَجَاوَزُ",
+       "en": "he passes beyond"
+      },
+      {
+       "ar": "آيَة",
+       "en": "a verse"
+      },
+      {
+       "ar": "ثَبَتَ",
+       "en": "it settled"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "كَمْ سَنَةً تَعَلَّمَ عُمَرُ البَقَرَةَ؟",
+       "en": "Over how long did Umar learn al-Baqarah?",
+       "answer": {
+        "ar": "فِي سِنِينَ.",
+        "en": "Over years."
+       }
+      },
+      {
+       "ar": "هَلْ كَانَ يَتَجَاوَزُ آيَةً قَبْلَ العَمَلِ؟",
+       "en": "Did he pass a verse before acting on it?",
+       "answer": {
+        "ar": "لَا، كَانَ يَعْمَلُ بِهَا أَوَّلًا.",
+        "en": "No, he acted on it first."
+       }
+      },
+      {
+       "ar": "مَا فَائِدَةُ التَّعَلُّمِ القَلِيلِ المُنْتَظِمِ؟",
+       "en": "What is the benefit of little steady learning?",
+       "answer": {
+        "ar": "يَبْقَى وَيَثْبُتُ.",
+        "en": "It remains and settles."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "96:4",
     "surah": "Al-Alaq",
@@ -6003,131 +6240,7 @@
     "total": 80,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 80 كَلِمَةً.",
     "en": "You have learned 26 new words in this lesson, and your total is now 80."
-   },
-   "extra_vocab": [
-    {
-     "ar": "سُكُون",
-     "en": "a sukūn (no vowel)",
-     "pron": "sukūn"
-    },
-    {
-     "ar": "شَدَّة",
-     "en": "a shadda (doubling)",
-     "pron": "shadda"
-    },
-    {
-     "ar": "تَنْوِين",
-     "en": "tanwīn",
-     "pron": "tanwīn"
-    },
-    {
-     "ar": "جَمَعَ",
-     "en": "he gathered",
-     "pron": "jamaʿa"
-    },
-    {
-     "ar": "يَتَحَقَّقُ",
-     "en": "it is realised",
-     "pron": "yataḥaqqaqu"
-    },
-    {
-     "ar": "يَسْتَعْجِلُ",
-     "en": "he hurries",
-     "pron": "yastaʿjilu"
-    },
-    {
-     "ar": "وَقَفَ",
-     "en": "he stopped",
-     "pron": "waqafa"
-    },
-    {
-     "ar": "حَرْف",
-     "en": "a letter",
-     "pron": "ḥarf",
-     "audio": "a1-03-w23.mp3"
-    },
-    {
-     "ar": "تِلَاوَة",
-     "en": "recitation",
-     "pron": "tilāwa"
-    },
-    {
-     "ar": "تَمَهَّلَ",
-     "en": "he took his time",
-     "pron": "tamahhala"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "السُّكُونُ عَلَامَةٌ صَغِيرَةٌ فَوْقَ الحَرْفِ، نَقِفُ عِنْدَهَا: مِنْ، قُلْ، كُنْ.",
-       "en": "The sukun is a small mark above the letter, at which we stop: min, qul, kun."
-      },
-      {
-       "ar": "وَالشَّدَّةُ تَجْعَلُ الحَرْفَ مُضَاعَفًا: رَبَّ، جَدَّ، مُحَمَّدٌ.",
-       "en": "The shadda doubles the letter: rabb, jadd, Muhammad."
-      },
-      {
-       "ar": "وَالتَّنْوِينُ نُونٌ نَلْفِظُهَا وَلَا نَكْتُبُهَا: كِتَابًا، كِتَابٍ، كِتَابٌ.",
-       "en": "The tanween is a nun we pronounce and do not write: kitaban, kitabin, kitabun."
-      },
-      {
-       "ar": "وَبِهَذِهِ العَلَامَاتِ نَقْرَأُ القُرْآنَ قِرَاءَةً صَحِيحَةً.",
-       "en": "With these marks we read the Quran correctly."
-      },
-      {
-       "ar": "جَمَعَ زَيْدُ بْنُ ثَابِتٍ القُرْآنَ لِأَبِي بَكْرٍ.",
-       "en": "Zayd ibn Thabit collected the Quran for Abu Bakr.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:4986"
-       }
-      },
-      {
-       "ar": "فَكَانَ يَكْتُبُ الآيَاتِ بَعْدَ أَنْ يَتَحَقَّقَ مِنْهَا.",
-       "en": "He used to write the verses after verifying them."
-      },
-      {
-       "ar": "وَقَالَ زَيْدٌ: وَاللهِ لَوْ كَلَّفَنِي نَقْلَ جَبَلٍ مَا كَلَّفَنِي هَذَا أَشَدَّ عَلَيَّ.",
-       "en": "Zayd said: by Allah, had I been asked to move a mountain, that would not have been harder on me than this."
-      },
-      {
-       "ar": "ثُمَّ رَاجَعَ العُلَمَاءُ كُلَّ حَرْفٍ وَكُلَّ شَدَّةٍ.",
-       "en": "Then the scholars reviewed every letter and every shadda."
-      },
-      {
-       "ar": "وَقَرَأَ عُمَرُ بْنُ الخَطَّابِ سُورَةَ البَقَرَةِ فِي سَنَوَاتٍ، يَتَعَلَّمُهَا آيَةً آيَةً.",
-       "en": "Umar ibn al-Khattab read Surat al-Baqarah over years, learning it verse by verse."
-      },
-      {
-       "ar": "فَالتَّعَلُّمُ الطَّيِّبُ لَا يَسْتَعْجِلُ.",
-       "en": "Good learning does not hurry."
-      },
-      {
-       "ar": "وَالقُرْآنُ كَلَامُ اللهِ، نَقْرُؤُهُ بِحَرَكَاتِهِ وَشَدَّاتِهِ.",
-       "en": "The Quran is the speech of Allah; we read it with its vowels and its shaddas."
-      },
-      {
-       "ar": "فَاقْرَأْ: إِنَّ، ثُمَّ، مُحَمَّدٌ، كِتَابًا.",
-       "en": "So read: inna, thumma, Muhammad, kitaban."
-      },
-      {
-       "ar": "وَقِفْ عِنْدَ السُّكُونِ: قُلْ، هُوَ، فَمَنْ.",
-       "en": "Stop at the sukun: qul, huwa, faman."
-      },
-      {
-       "ar": "وَإِذَا رَأَيْتَ الشَّدَّةَ فَضَاعِفِ الحَرْفَ: رَبَّ، لَا رَبَ.",
-       "en": "When you see the shadda, double the letter: rabb, not rab."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-04",
@@ -7438,6 +7551,146 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "أَنَسٌ يَخْدُمُ النَّبِيَّ ﷺ",
+      "en": "Anas serves the Prophet ﷺ"
+     },
+     "lines": [
+      {
+       "ar": "خَدَمَ أَنَسُ بْنُ مَالِكٍ النَّبِيَّ ﷺ عَشْرَ سِنِينَ.",
+       "en": "Anas ibn Malik served the Prophet ﷺ for ten years."
+      },
+      {
+       "ar": "قَالَ: فَمَا قَالَ لِي قَطُّ: أُفٍّ، وَلَا لِمَ صَنَعْتَ؟",
+       "en": "He said: he never once said to me 'ugh', nor 'why did you do that?'"
+      },
+      {
+       "ar": "وَكَانَ ﷺ رَحِيمًا رَقِيقًا حَسَنَ الخُلُقِ.",
+       "en": "He ﷺ was merciful, gentle and of good character."
+      },
+      {
+       "ar": "فَتَعَلَّمَ أَنَسٌ مِنْهُ الصَّبْرَ وَالرِّفْقَ.",
+       "en": "So Anas learned patience and gentleness from him."
+      }
+     ],
+     "takeaway": {
+      "ar": "حُسْنُ الخُلُقِ أَجْمَلُ صِفَةٍ، وَالرِّفْقُ يُزَيِّنُ صَاحِبَهُ.",
+      "en": "Good character is the most beautiful quality, and gentleness adorns its owner."
+     },
+     "glossary": [
+      {
+       "ar": "خَدَمَ",
+       "en": "he served"
+      },
+      {
+       "ar": "قَطُّ",
+       "en": "ever"
+      },
+      {
+       "ar": "رَفِيقًا",
+       "en": "gentle"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "كَمْ سَنَةً خَدَمَ أَنَسٌ النَّبِيَّ ﷺ؟",
+       "en": "How many years did Anas serve the Prophet ﷺ?",
+       "answer": {
+        "ar": "عَشْرَ سِنِينَ.",
+        "en": "Ten years."
+       }
+      },
+      {
+       "ar": "هَلْ قَالَ لَهُ النَّبِيُّ ﷺ: أُفٍّ؟",
+       "en": "Did the Prophet ﷺ ever say to him 'ugh'?",
+       "answer": {
+        "ar": "لَا، وَلَا مَرَّةً.",
+        "en": "No, not once."
+       }
+      },
+      {
+       "ar": "مَاذَا تَعَلَّمَ أَنَسٌ مِنْهُ؟",
+       "en": "What did Anas learn from him?",
+       "answer": {
+        "ar": "الصَّبْرَ وَالرِّفْقَ.",
+        "en": "Patience and gentleness."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "النَّبِيُّ ﷺ وَالرَّجُلُ الشَّدِيدُ",
+      "en": "The Prophet ﷺ and the harsh man"
+     },
+     "lines": [
+      {
+       "ar": "جَاءَ رَجُلٌ يَطْلُبُ دَيْنًا لَهُ، فَتَكَلَّمَ بِشِدَّةٍ.",
+       "en": "A man came asking for a debt of his, and he spoke harshly."
+      },
+      {
+       "ar": "فَهَمَّ أَصْحَابُ النَّبِيِّ ﷺ أَنْ يَرُدُّوا عَلَيْهِ.",
+       "en": "The companions of the Prophet ﷺ were about to answer him."
+      },
+      {
+       "ar": "فَقَالَ النَّبِيُّ ﷺ: دَعُوهُ، فَإِنَّ لِصَاحِبِ الحَقِّ مَقَالًا.",
+       "en": "The Prophet ﷺ said: leave him, for the one with the right has a say."
+      },
+      {
+       "ar": "ثُمَّ أَمَرَ لَهُ بِأَحْسَنِ القَضَاءِ.",
+       "en": "Then he ordered the best of repayment for him."
+      }
+     ],
+     "takeaway": {
+      "ar": "الرِّفْقُ فِي القَضَاءِ أَحْسَنُ مِنَ الشِّدَّةِ، وَصَاحِبُ الحَقِّ لَهُ مَقَالُهُ.",
+      "en": "Gentleness in repaying is better than harshness, and the one with the right has his say."
+     },
+     "glossary": [
+      {
+       "ar": "دَيْنًا",
+       "en": "a debt"
+      },
+      {
+       "ar": "فَهَمَّ",
+       "en": "he was about to"
+      },
+      {
+       "ar": "القَضَاءِ",
+       "en": "repayment"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا طَلَبَ الرَّجُلُ؟",
+       "en": "What did the man ask for?",
+       "answer": {
+        "ar": "دَيْنًا لَهُ.",
+        "en": "A debt of his."
+       }
+      },
+      {
+       "ar": "كَيْفَ تَكَلَّمَ؟",
+       "en": "How did he speak?",
+       "answer": {
+        "ar": "بِشِدَّةٍ.",
+        "en": "Harshly."
+       }
+      },
+      {
+       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ لِأَصْحَابِهِ؟",
+       "en": "What did the Prophet ﷺ say to his companions?",
+       "answer": {
+        "ar": "دَعُوهُ، فَإِنَّ لِصَاحِبِ الحَقِّ مَقَالًا.",
+        "en": "Leave him, for the one with the right has a say."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "95:4",
     "surah": "At-Tin",
@@ -7947,146 +8200,7 @@
     "total": 106,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 106 كَلِمَةً.",
     "en": "You have learned 26 new words in this lesson, and your total is now 106."
-   },
-   "extra_vocab": [
-    {
-     "ar": "صِفَة",
-     "en": "an adjective",
-     "pron": "ṣifa"
-    },
-    {
-     "ar": "ضِدّ",
-     "en": "the opposite",
-     "pron": "ḍidd"
-    },
-    {
-     "ar": "مَوْصُوف",
-     "en": "the described noun",
-     "pron": "mawṣūf"
-    },
-    {
-     "ar": "خُلُق",
-     "en": "character",
-     "pron": "khuluq"
-    },
-    {
-     "ar": "رِفْق",
-     "en": "gentleness",
-     "pron": "rifq"
-    },
-    {
-     "ar": "أَسَاءَ",
-     "en": "he did wrong",
-     "pron": "asāʾa"
-    },
-    {
-     "ar": "كَبِير",
-     "en": "big",
-     "pron": "kabīr",
-     "audio": "a1-04-w01.mp3"
-    },
-    {
-     "ar": "صَغِير",
-     "en": "small",
-     "pron": "ṣaghīr",
-     "audio": "a1-04-w02.mp3"
-    },
-    {
-     "ar": "طَيِّب",
-     "en": "good",
-     "pron": "ṭayyib"
-    },
-    {
-     "ar": "رَدِيء",
-     "en": "bad",
-     "pron": "radīʾ"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "الصِّفَةُ تَقُولُ: كَيْفَ هُوَ؟ كَبِيرٌ، صَغِيرٌ، طَيِّبٌ، رَدِيءٌ.",
-       "en": "The adjective says how it is: big, small, good, bad."
-      },
-      {
-       "ar": "وَضِدُّهَا يَقُولُ العَكْسَ: حَارٌّ وَبَارِدٌ، طَوِيلٌ وَقَصِيرٌ، نَظِيفٌ وَوَسِخٌ.",
-       "en": "Its opposite says the reverse: hot and cold, long and short, clean and dirty."
-      },
-      {
-       "ar": "نَقُولُ: البَابُ الكَبِيرُ، وَالنَّافِذَةُ الكَبِيرَةُ.",
-       "en": "We say: the big door, and the big window."
-      },
-      {
-       "ar": "فَالصِّفَةُ تَتْبَعُ المَوْصُوفَ فِي التَّذْكِيرِ وَالتَّأْنِيثِ.",
-       "en": "The adjective follows the noun it describes in masculine and feminine."
-      },
-      {
-       "ar": "خَدَمَ أَنَسُ بْنُ مَالِكٍ النَّبِيَّ ﷺ عَشْرَ سِنِينَ.",
-       "en": "Anas ibn Malik served the Prophet ﷺ for ten years.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:6038"
-       }
-      },
-      {
-       "ar": "وَكَانَ النَّبِيُّ ﷺ أَحْسَنَ النَّاسِ خُلُقًا.",
-       "en": "The Prophet ﷺ was the best of people in character."
-      },
-      {
-       "ar": "قَالَ أَنَسٌ: فَمَا قَالَ لِي أُفٍّ قَطُّ، وَلَا: لِمَ فَعَلْتَ؟",
-       "en": "Anas said: he never said to me uff, nor: why did you do that?",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:6038"
-       }
-      },
-      {
-       "ar": "وَجَاءَ رَجُلٌ فَأَسَاءَ فِي الكَلَامِ، فَقَالَ النَّبِيُّ ﷺ: إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ.",
-       "en": "A man came and spoke harshly, and the Prophet ﷺ said: gentleness is not in a thing but it adorns it.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/muslim:2594a"
-       }
-      },
-      {
-       "ar": "فَالصِّفَةُ الطَّيِّبَةُ أَحْسَنُ مِنَ الصِّفَةِ الرَّدِيئَةِ.",
-       "en": "A good quality is better than a bad one."
-      },
-      {
-       "ar": "وَالكَلِمَةُ الطَّيِّبَةُ تَجْعَلُ القَلْبَ طَيِّبًا.",
-       "en": "A kind word makes the heart kind."
-      },
-      {
-       "ar": "نَقُولُ: الوَلَدُ مُؤَدَّبٌ، وَالبِنْتُ مُؤَدَّبَةٌ.",
-       "en": "We say: the boy is well mannered, and the girl is well mannered."
-      },
-      {
-       "ar": "وَالقَلَمُ طَوِيلٌ، وَالمِسْطَرَةُ طَوِيلَةٌ.",
-       "en": "The pen is long, and the ruler is long."
-      },
-      {
-       "ar": "وَالثَّوْبُ نَظِيفٌ، وَاليَدُ نَظِيفَةٌ.",
-       "en": "The garment is clean, and the hand is clean."
-      },
-      {
-       "ar": "وَنَقُولُ لِأُمِّنَا: نَعَمْ يَا أُمِّي، وَلَا نَرْفَعُ صَوْتَنَا عَلَيْهَا.",
-       "en": "And we say to our mother: yes, mother, and we do not raise our voice at her."
-      },
-      {
-       "ar": "فَتَعَلَّمْ ضِدَّ كُلِّ صِفَةٍ، تَفْهَمِ المَعْنَى تَمَامًا.",
-       "en": "Learn the opposite of every adjective, and you will understand the meaning fully."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-05",
@@ -9350,6 +9464,146 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "ثَلَاثُ مِئَةٍ وَثَلَاثَةَ عَشَرَ",
+      "en": "Three hundred and thirteen"
+     },
+     "lines": [
+      {
+       "ar": "فِي غَزْوَةِ بَدْرٍ كَانَ المُسْلِمُونَ ثَلَاثَ مِئَةٍ وَثَلَاثَةَ عَشَرَ رَجُلًا.",
+       "en": "At the battle of Badr the Muslims were three hundred and thirteen men."
+      },
+      {
+       "ar": "وَكَانَ عَدُوُّهُمْ أَكْثَرَ مِنْهُمْ عَدَدًا وَعُدَّةً.",
+       "en": "Their enemy was greater than them in number and in arms."
+      },
+      {
+       "ar": "فَنَصَرَهُمُ اللهُ عَلَيْهِمْ.",
+       "en": "So Allah gave them victory over them."
+      },
+      {
+       "ar": "وَعَلَّمَ اللهُ المُؤْمِنِينَ أَنَّ العَدَدَ لَيْسَ كُلَّ شَيْءٍ.",
+       "en": "And Allah taught the believers that numbers are not everything."
+      }
+     ],
+     "takeaway": {
+      "ar": "القِلَّةُ مَعَ الإِيمَانِ تَغْلِبُ الكَثْرَةَ مَعَ البَاطِلِ.",
+      "en": "A few with faith overcome many with falsehood."
+     },
+     "glossary": [
+      {
+       "ar": "غَزْوَةٍ",
+       "en": "a battle"
+      },
+      {
+       "ar": "عَدُوُّهُمْ",
+       "en": "their enemy"
+      },
+      {
+       "ar": "عُدَّةً",
+       "en": "arms"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "كَمْ كَانَ عَدَدُ المُسْلِمِينَ فِي بَدْرٍ؟",
+       "en": "How many Muslims were at Badr?",
+       "answer": {
+        "ar": "ثَلَاثَ مِئَةٍ وَثَلَاثَةَ عَشَرَ.",
+        "en": "Three hundred and thirteen."
+       }
+      },
+      {
+       "ar": "هَلْ كَانَ العَدُوُّ أَقَلَّ عَدَدًا؟",
+       "en": "Was the enemy fewer in number?",
+       "answer": {
+        "ar": "لَا، كَانَ أَكْثَرَ.",
+        "en": "No, they were more."
+       }
+      },
+      {
+       "ar": "مَاذَا تَعَلَّمَ المُؤْمِنُونَ؟",
+       "en": "What did the believers learn?",
+       "answer": {
+        "ar": "أَنَّ العَدَدَ لَيْسَ كُلَّ شَيْءٍ.",
+        "en": "That numbers are not everything."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "أَلْفُ سَنَةٍ إِلَّا خَمْسِينَ",
+      "en": "A thousand years less fifty"
+     },
+     "lines": [
+      {
+       "ar": "أَرْسَلَ اللهُ نُوحًا إِلَى قَوْمِهِ يَدْعُوهُمْ إِلَى التَّوْحِيدِ.",
+       "en": "Allah sent Nuh to his people calling them to the oneness of Allah."
+      },
+      {
+       "ar": "فَلَبِثَ فِيهِمْ أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًا.",
+       "en": "He remained among them a thousand years less fifty years."
+      },
+      {
+       "ar": "وَمَا آمَنَ مَعَهُ إِلَّا قَلِيلٌ.",
+       "en": "And none believed with him except a few."
+      },
+      {
+       "ar": "فَأَنْجَى اللهُ المُؤْمِنِينَ وَأَغْرَقَ المُكَذِّبِينَ.",
+       "en": "So Allah saved the believers and drowned those who denied."
+      }
+     ],
+     "takeaway": {
+      "ar": "طُولُ العُمْرِ لَا يَنْفَعُ بِغَيْرِ إِيمَانٍ، وَالقَلِيلُ المُؤْمِنُ نَاجٍ.",
+      "en": "A long life does not profit without faith, and the few who believe are saved."
+     },
+     "glossary": [
+      {
+       "ar": "يَدْعُوهُمْ",
+       "en": "he calls them"
+      },
+      {
+       "ar": "لَبِثَ",
+       "en": "he remained"
+      },
+      {
+       "ar": "أَنْجَى",
+       "en": "he saved"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "إِلَى مَنْ أُرْسِلَ نُوحٌ؟",
+       "en": "To whom was Nuh sent?",
+       "answer": {
+        "ar": "إِلَى قَوْمِهِ.",
+        "en": "To his people."
+       }
+      },
+      {
+       "ar": "كَمْ سَنَةً لَبِثَ فِيهِمْ؟",
+       "en": "How many years did he remain among them?",
+       "answer": {
+        "ar": "أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًا.",
+        "en": "A thousand years less fifty."
+       }
+      },
+      {
+       "ar": "كَمْ آمَنَ مَعَهُ؟",
+       "en": "How many believed with him?",
+       "answer": {
+        "ar": "قَلِيلٌ.",
+        "en": "A few."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "29:14",
     "surah": "Al-Ankaboot",
@@ -9820,136 +10074,7 @@
     "total": 132,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 132 كَلِمَةً.",
     "en": "You have learned 26 new words in this lesson, and your total is now 132."
-   },
-   "extra_vocab": [
-    {
-     "ar": "عَدَد",
-     "en": "a number",
-     "pron": "ʿadad",
-     "audio": "a1-05-w15.mp3"
-    },
-    {
-     "ar": "مَعْدُود",
-     "en": "the counted noun",
-     "pron": "maʿdūd"
-    },
-    {
-     "ar": "غَزْوَة",
-     "en": "a battle",
-     "pron": "ghazwa"
-    },
-    {
-     "ar": "نَصَرَ",
-     "en": "he helped to victory",
-     "pron": "naṣara"
-    },
-    {
-     "ar": "نِصْف",
-     "en": "a half",
-     "pron": "niṣf",
-     "audio": "a1-15-w05.mp3"
-    },
-    {
-     "ar": "رُبْع",
-     "en": "a quarter",
-     "pron": "rubʿ",
-     "audio": "a1-15-w06.mp3"
-    },
-    {
-     "ar": "وَاحِد",
-     "en": "one",
-     "pron": "wāḥid",
-     "audio": "a1-05-w02.mp3"
-    },
-    {
-     "ar": "عَشَرَة",
-     "en": "ten",
-     "pron": "ʿashara",
-     "audio": "a1-05-w11.mp3"
-    },
-    {
-     "ar": "جَيْش",
-     "en": "an army",
-     "pron": "jaysh"
-    },
-    {
-     "ar": "قَلِيل",
-     "en": "few",
-     "pron": "qalīl",
-     "audio": "a1-04-w18.mp3"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "الأَعْدَادُ مِنْ وَاحِدٍ إِلَى عَشَرَةَ: وَاحِدٌ، اثْنَانِ، ثَلَاثَةٌ، أَرْبَعَةٌ، خَمْسَةٌ، سِتَّةٌ، سَبْعَةٌ، ثَمَانِيَةٌ، تِسْعَةٌ، عَشَرَةٌ.",
-       "en": "The numbers from one to ten: one, two, three, four, five, six, seven, eight, nine, ten."
-      },
-      {
-       "ar": "وَبَعْدَ العَشَرَةِ: أَحَدَ عَشَرَ، اثْنَا عَشَرَ، ثَلَاثَةَ عَشَرَ.",
-       "en": "After ten: eleven, twelve, thirteen."
-      },
-      {
-       "ar": "نَقُولُ: عِنْدِي ثَلَاثَةُ كُتُبٍ، وَعِنْدَ أُمِّي بِنْتَانِ.",
-       "en": "We say: I have three books, and my mother has two daughters."
-      },
-      {
-       "ar": "وَفِي الصَّفِّ عِشْرُونَ طَالِبًا.",
-       "en": "In the class there are twenty students."
-      },
-      {
-       "ar": "وَنَعُدُّ أَيَّامَ الأُسْبُوعِ: سَبْعَةُ أَيَّامٍ.",
-       "en": "We count the days of the week: seven days."
-      },
-      {
-       "ar": "وَنَعُدُّ شُهُورَ السَّنَةِ: اثْنَا عَشَرَ شَهْرًا.",
-       "en": "We count the months of the year: twelve months."
-      },
-      {
-       "ar": "كَانَ أَصْحَابُ النَّبِيِّ ﷺ فِي غَزْوَةِ بَدْرٍ ثَلَاثَ مِئَةٍ وَثَلَاثَةَ عَشَرَ رَجُلًا.",
-       "en": "The companions of the Prophet ﷺ at the battle of Badr were three hundred and thirteen men.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/tirmidhi:1598"
-       }
-      },
-      {
-       "ar": "وَنَصَرَهُمُ اللهُ عَلَى أَلْفٍ مِنْ عَدُوِّهِمْ.",
-       "en": "Allah gave them victory over a thousand of their enemy."
-      },
-      {
-       "ar": "وَقَالَ اللهُ تَعَالَى: وَلَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِۦ فَلَبِثَ فِيهِمْ أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًۭا فَأَخَذَهُمُ ٱلطُّوفَانُ وَهُمْ ظَٰلِمُونَ",
-       "en": "And Allah said: And We certainly sent Noah to his people, and he remained among them a thousand years minus fifty years."
-      },
-      {
-       "ar": "فَالْأَلْفُ إِلَّا خَمْسِينَ تِسْعُ مِئَةٍ وَخَمْسُونَ سَنَةً.",
-       "en": "A thousand minus fifty is nine hundred and fifty years."
-      },
-      {
-       "ar": "وَنِصْفُ العَشَرَةِ خَمْسَةٌ، وَرُبْعُ العِشْرِينَ خَمْسَةٌ.",
-       "en": "Half of ten is five, and a quarter of twenty is five."
-      },
-      {
-       "ar": "وَنَقُولُ فِي السُّوقِ: بِكَمْ هَذَا؟ بِعِشْرِينَ جُنَيْهًا.",
-       "en": "In the market we say: how much is this? For twenty pounds."
-      },
-      {
-       "ar": "فَالعَدَدُ لُغَةٌ نَسْتَعْمِلُهَا كُلَّ يَوْمٍ.",
-       "en": "Number is a language we use every day."
-      },
-      {
-       "ar": "عُدَّ مِنْ وَاحِدٍ إِلَى عَشَرَةٍ كُلَّ صَبَاحٍ، يَثْبُتِ العَدَدُ فِي قَلْبِكَ.",
-       "en": "Count from one to ten every morning, and the numbers will settle in your heart."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-06",
@@ -10528,8 +10653,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-s01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، مَنْ أَنْتَ؟",
@@ -10540,7 +10664,7 @@
        "en": "I am a new student."
       },
       {
-       "ar": "وَمَا اسْمُكَ؟",
+       "ar": "وَمَا اِسْمُكَ؟",
        "en": "And what is your name?"
       },
       {
@@ -11259,6 +11383,142 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "أَنَا النَّبِيُّ لَا كَذِبَ",
+      "en": "I am the Prophet, no lie"
+     },
+     "lines": [
+      {
+       "ar": "فِي يَوْمِ الحُدَيْبِيَةِ اِشْتَدَّ الأَمْرُ عَلَى أَصْحَابِ النَّبِيِّ ﷺ.",
+       "en": "On the day of Hudaybiyyah the matter became hard for the companions of the Prophet ﷺ."
+      },
+      {
+       "ar": "فَنَزَلَ ﷺ عَنْ رَاحِلَتِهِ وَقَالَ: أَنَا النَّبِيُّ لَا كَذِبَ، أَنَا ابْنُ عَبْدِ المُطَّلِبِ.",
+       "en": "So he ﷺ came down from his mount and said: I am the Prophet, no lie, I am the son of Abd al-Muttalib."
+      },
+      {
+       "ar": "فَسَكَنَتْ قُلُوبُهُمْ وَاطْمَأَنُّوا.",
+       "en": "Their hearts calmed and they were reassured."
+      },
+      {
+       "ar": "فَالكَلِمَةُ الصَّادِقَةُ تُثَبِّتُ النَّاسَ فِي الشِّدَّةِ.",
+       "en": "A true word steadies people in hardship."
+      }
+     ],
+     "takeaway": {
+      "ar": "الصِّدْقُ يُثَبِّتُ القُلُوبَ، وَالكَذِبُ يُزَلْزِلُهَا.",
+      "en": "Truth steadies hearts, and lying shakes them."
+     },
+     "glossary": [
+      {
+       "ar": "اِشْتَدَّ",
+       "en": "it became hard"
+      },
+      {
+       "ar": "رَاحِلَتِهِ",
+       "en": "his mount"
+      },
+      {
+       "ar": "فَسَكَنَتْ",
+       "en": "so it calmed"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "أَيْنَ كَانَ المُسْلِمُونَ؟",
+       "en": "Where were the Muslims?",
+       "answer": {
+        "ar": "فِي الحُدَيْبِيَةِ.",
+        "en": "At Hudaybiyyah."
+       }
+      },
+      {
+       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ؟",
+       "en": "What did the Prophet ﷺ say?",
+       "answer": {
+        "ar": "أَنَا النَّبِيُّ لَا كَذِبَ.",
+        "en": "I am the Prophet, no lie."
+       }
+      },
+      {
+       "ar": "مَا أَثَرُ كَلَامِهِ فِي القُلُوبِ؟",
+       "en": "What was the effect of his words on the hearts?",
+       "answer": {
+        "ar": "سَكَنَتْ وَاطْمَأَنَّتْ.",
+        "en": "They calmed and were reassured."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "أَنْتَ مِنِّي وَأَنَا مِنْكَ",
+      "en": "You are from me and I am from you"
+     },
+     "lines": [
+      {
+       "ar": "قَالَ النَّبِيُّ ﷺ لِعَلِيٍّ رَضِيَ اللهُ عَنْهُ: أَنْتَ مِنِّي وَأَنَا مِنْكَ.",
+       "en": "The Prophet ﷺ said to Ali, may Allah be pleased with him: you are from me and I am from you."
+      },
+      {
+       "ar": "وَكَانَ عَلِيٌّ مِنْ أَقْرَبِ النَّاسِ إِلَيْهِ.",
+       "en": "And Ali was among the nearest of people to him."
+      },
+      {
+       "ar": "فَالمَحَبَّةُ بَيْنَ المُؤْمِنِينَ قَرَابَةٌ فِي اللهِ.",
+       "en": "Love between believers is a kinship in Allah."
+      }
+     ],
+     "takeaway": {
+      "ar": "المَحَبَّةُ فِي اللهِ قَرَابَةٌ لَا تَنْقَطِعُ.",
+      "en": "Love in Allah is a kinship that does not break."
+     },
+     "glossary": [
+      {
+       "ar": "لِعَلِيٍّ",
+       "en": "to Ali"
+      },
+      {
+       "ar": "أَقْرَبِ",
+       "en": "nearest"
+      },
+      {
+       "ar": "قَرَابَةٌ",
+       "en": "kinship"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "لِمَنْ قَالَ النَّبِيُّ ﷺ هَذَا؟",
+       "en": "To whom did the Prophet ﷺ say this?",
+       "answer": {
+        "ar": "لِعَلِيٍّ رَضِيَ اللهُ عَنْهُ.",
+        "en": "To Ali, may Allah be pleased with him."
+       }
+      },
+      {
+       "ar": "مَاذَا قَالَ لَهُ؟",
+       "en": "What did he say to him?",
+       "answer": {
+        "ar": "أَنْتَ مِنِّي وَأَنَا مِنْكَ.",
+        "en": "You are from me and I am from you."
+       }
+      },
+      {
+       "ar": "مَا مَعْنَى ذَلِكَ؟",
+       "en": "What does that mean?",
+       "answer": {
+        "ar": "المَحَبَّةُ وَالقُرْبُ فِي اللهِ.",
+        "en": "Love and nearness in Allah."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "20:14",
     "surah": "Taa-Haa",
@@ -11731,135 +11991,7 @@
     "total": 164,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 32 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 164 كَلِمَةً.",
     "en": "You have learned 32 new words in this lesson, and your total is now 164."
-   },
-   "extra_vocab": [
-    {
-     "ar": "ضَمِير",
-     "en": "a pronoun",
-     "pron": "ḍamīr"
-    },
-    {
-     "ar": "مُتَكَلِّم",
-     "en": "the speaker",
-     "pron": "mutakallim"
-    },
-    {
-     "ar": "مُخَاطَب",
-     "en": "the one addressed",
-     "pron": "mukhāṭab"
-    },
-    {
-     "ar": "غَائِب",
-     "en": "the absent one",
-     "pron": "ghāʾib"
-    },
-    {
-     "ar": "ثَبَتَ",
-     "en": "he stood firm",
-     "pron": "thabata"
-    },
-    {
-     "ar": "بَغْلَة",
-     "en": "a mule",
-     "pron": "baghla"
-    },
-    {
-     "ar": "أَنَا",
-     "en": "I",
-     "pron": "anā",
-     "audio": "a1-01-w10.mp3"
-    },
-    {
-     "ar": "أَنْتَ",
-     "en": "you (m.)",
-     "pron": "anta",
-     "audio": "a1-01-w11.mp3"
-    },
-    {
-     "ar": "هُوَ",
-     "en": "he",
-     "pron": "huwa",
-     "audio": "a1-01-w13.mp3"
-    },
-    {
-     "ar": "نَحْنُ",
-     "en": "we",
-     "pron": "naḥnu",
-     "audio": "a1-06-w06.mp3"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "الضَّمِيرُ كَلِمَةٌ تَقُومُ مَقَامَ الاِسْمِ: أَنَا، أَنْتَ، أَنْتِ، هُوَ، هِيَ، نَحْنُ، أَنْتُمْ، هُمْ.",
-       "en": "The pronoun is a word that stands for the noun: I, you, you, he, she, we, you all, they."
-      },
-      {
-       "ar": "نَقُولُ: أَنَا مُحَمَّدٌ، وَأَنْتَ أَحْمَدُ، وَهُوَ عَلِيٌّ.",
-       "en": "We say: I am Muhammad, you are Ahmad, and he is Ali."
-      },
-      {
-       "ar": "وَلِلْمُؤَنَّثِ: أَنَا مَرْيَمُ، وَأَنْتِ فَاطِمَةُ، وَهِيَ خَدِيجَةُ.",
-       "en": "For the feminine: I am Maryam, you are Fatimah, and she is Khadijah."
-      },
-      {
-       "ar": "وَلِلْجَمْعِ: نَحْنُ طُلَّابٌ، وَأَنْتُمْ طُلَّابٌ، وَهُمْ طُلَّابٌ.",
-       "en": "For the plural: we are students, you are students, and they are students."
-      },
-      {
-       "ar": "وَقَالَ النَّبِيُّ ﷺ يَوْمَ حُنَيْنٍ وَهُوَ عَلَى بَغْلَتِهِ: أَنَا النَّبِيُّ لَا كَذِبَ، أَنَا ابْنُ عَبْدِ المُطَّلِبِ.",
-       "en": "The Prophet ﷺ said on the day of Hunayn while on his mule: I am the Prophet, no lie; I am the son of Abd al-Muttalib.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:2874"
-       }
-      },
-      {
-       "ar": "فَثَبَتَ النَّاسُ بِكَلِمَتِهِ.",
-       "en": "The people stood firm at his word."
-      },
-      {
-       "ar": "وَقَالَ ﷺ لِرَجُلٍ مِنْ أَصْحَابِهِ: أَنْتَ مِنِّي وَأَنَا مِنْكَ.",
-       "en": "He ﷺ said to a man of his companions: you are from me and I am from you.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/tirmidhi:3716"
-       }
-      },
-      {
-       "ar": "فَفَرِحَ الرَّجُلُ بِهَذِهِ الكَلِمَةِ فَرَحًا شَدِيدًا.",
-       "en": "The man rejoiced greatly at this word."
-      },
-      {
-       "ar": "وَالضَّمِيرُ يَجْعَلُ الكَلَامَ قَصِيرًا وَوَاضِحًا.",
-       "en": "The pronoun makes speech short and clear."
-      },
-      {
-       "ar": "فَنَقُولُ: هُوَ طَالِبٌ، بَدَلَ أَنْ نُعِيدَ الاِسْمَ.",
-       "en": "We say: he is a student, instead of repeating the name."
-      },
-      {
-       "ar": "وَإِذَا سَأَلَكَ رَجُلٌ: أَيْنَ أَحْمَدُ؟ قُلْتَ: هُوَ فِي البَيْتِ.",
-       "en": "If a man asks you: where is Ahmad? You say: he is in the house."
-      },
-      {
-       "ar": "وَإِذَا سَأَلَتْكَ امْرَأَةٌ: أَيْنَ مَرْيَمُ؟ قُلْتَ: هِيَ فِي المَدْرَسَةِ.",
-       "en": "If a woman asks you: where is Maryam? You say: she is at school."
-      },
-      {
-       "ar": "فَتَعَلَّمِ الضَّمَائِرَ كُلَّهَا، فَإِنَّهَا مِفْتَاحُ الكَلَامِ.",
-       "en": "Learn all the pronouns, for they are the key of speech."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-07",
@@ -13119,6 +13251,142 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "بِنَاءُ المَسْجِدِ النَّبَوِيِّ",
+      "en": "Building the Prophet's mosque"
+     },
+     "lines": [
+      {
+       "ar": "لَمَّا وَصَلَ النَّبِيُّ ﷺ إِلَى المَدِينَةِ بَنَى المَسْجِدَ.",
+       "en": "When the Prophet ﷺ reached Madinah he built the mosque."
+      },
+      {
+       "ar": "وَكَانَ ﷺ يَحْمِلُ اللَّبِنَ بِنَفْسِهِ مَعَ أَصْحَابِهِ.",
+       "en": "He ﷺ carried the bricks himself with his companions."
+      },
+      {
+       "ar": "وَالْمَسْجِدُ صَغِيرٌ فِي أَوَّلِهِ، ثُمَّ كَبُرَ بِالمُسْلِمِينَ.",
+       "en": "The mosque was small at first, then it grew with the Muslims."
+      },
+      {
+       "ar": "وَكَانَ مَكَانًا لِلصَّلَاةِ وَالعِلْمِ وَالقَضَاءِ.",
+       "en": "It was a place for prayer, knowledge and judgement."
+      }
+     ],
+     "takeaway": {
+      "ar": "المَسْجِدُ بَيْتُ اللهِ، وَفِيهِ تَجْتَمِعُ القُلُوبُ.",
+      "en": "The mosque is the house of Allah, and in it hearts come together."
+     },
+     "glossary": [
+      {
+       "ar": "اللَّبِنَ",
+       "en": "bricks"
+      },
+      {
+       "ar": "بِنَفْسِهِ",
+       "en": "himself"
+      },
+      {
+       "ar": "القَضَاءِ",
+       "en": "judgement"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا بَنَى النَّبِيُّ ﷺ فِي المَدِينَةِ؟",
+       "en": "What did the Prophet ﷺ build in Madinah?",
+       "answer": {
+        "ar": "المَسْجِدَ.",
+        "en": "The mosque."
+       }
+      },
+      {
+       "ar": "مَنْ حَمَلَ اللَّبِنَ؟",
+       "en": "Who carried the bricks?",
+       "answer": {
+        "ar": "النَّبِيُّ ﷺ مَعَ أَصْحَابِهِ.",
+        "en": "The Prophet ﷺ with his companions."
+       }
+      },
+      {
+       "ar": "مَاذَا كَانَ المَسْجِدُ أَيْضًا؟",
+       "en": "What else was the mosque?",
+       "answer": {
+        "ar": "مَكَانًا لِلْعِلْمِ وَالقَضَاءِ.",
+        "en": "A place for knowledge and judgement."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "أُحُدٌ جَبَلٌ يُحِبُّنَا",
+      "en": "Uhud is a mountain that loves us"
+     },
+     "lines": [
+      {
+       "ar": "قَالَ النَّبِيُّ ﷺ عَنْ أُحُدٍ: أُحُدٌ جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ.",
+       "en": "The Prophet ﷺ said of Uhud: Uhud is a mountain that loves us and we love it."
+      },
+      {
+       "ar": "وَالمَحَبَّةُ بَيْنَ الإِنْسَانِ وَمَا خَلَقَ اللهُ مَعْنًى لَطِيفٌ.",
+       "en": "Love between a person and what Allah created is a gentle meaning."
+      },
+      {
+       "ar": "وَالمُؤْمِنُ يَرَى فِي خَلْقِ اللهِ آيَاتٍ.",
+       "en": "And the believer sees signs in the creation of Allah."
+      }
+     ],
+     "takeaway": {
+      "ar": "خَلْقُ اللهِ كُلُّهُ يُسَبِّحُ، وَالمُؤْمِنُ يَتَأَمَّلُ.",
+      "en": "All of Allah's creation glorifies Him, and the believer reflects."
+     },
+     "glossary": [
+      {
+       "ar": "أُحُدٍ",
+       "en": "Uhud"
+      },
+      {
+       "ar": "لَطِيفٌ",
+       "en": "gentle"
+      },
+      {
+       "ar": "يَتَأَمَّلُ",
+       "en": "he reflects"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "عَنْ أَيِّ جَبَلٍ تَكَلَّمَ النَّبِيُّ ﷺ؟",
+       "en": "About which mountain did the Prophet ﷺ speak?",
+       "answer": {
+        "ar": "أُحُدٍ.",
+        "en": "Uhud."
+       }
+      },
+      {
+       "ar": "مَاذَا قَالَ عَنْهُ؟",
+       "en": "What did he say about it?",
+       "answer": {
+        "ar": "أُحُدٌ جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ.",
+        "en": "Uhud is a mountain that loves us and we love it."
+       }
+      },
+      {
+       "ar": "مَاذَا يَرَى المُؤْمِنُ فِي الخَلْقِ؟",
+       "en": "What does the believer see in creation?",
+       "answer": {
+        "ar": "آيَاتٍ.",
+        "en": "Signs."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "2:255",
     "surah": "Al-Baqara",
@@ -13599,138 +13867,7 @@
     "total": 191,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 27 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 191 كَلِمَةً.",
     "en": "You have learned 27 new words in this lesson, and your total is now 191."
-   },
-   "extra_vocab": [
-    {
-     "ar": "الاِسْمُ الأَوَّل",
-     "en": "the first noun",
-     "pron": "al-ism al-awwal"
-    },
-    {
-     "ar": "مَا نَقُولُهُ عَنْهُ",
-     "en": "what we say about it",
-     "pron": "mā naqūluhu ʿanhu"
-    },
-    {
-     "ar": "لَبِن",
-     "en": "bricks",
-     "pron": "labin",
-     "audio": "a1-02-w20.mp3"
-    },
-    {
-     "ar": "حِمَال",
-     "en": "loads",
-     "pron": "ḥimāl"
-    },
-    {
-     "ar": "بِقَاع",
-     "en": "lands",
-     "pron": "biqāʿ"
-    },
-    {
-     "ar": "يَطْمَئِنُّ",
-     "en": "he is at rest",
-     "pron": "yaṭmaʾinnu"
-    },
-    {
-     "ar": "جُمْلَة",
-     "en": "a sentence",
-     "pron": "jumla",
-     "audio": "a1-07-w01.mp3"
-    },
-    {
-     "ar": "اِسْم",
-     "en": "a noun",
-     "pron": "ism",
-     "audio": "a1-07-w02.mp3"
-    },
-    {
-     "ar": "بِنَاء",
-     "en": "a building",
-     "pron": "bināʾ"
-    },
-    {
-     "ar": "يَبْنِي",
-     "en": "he builds",
-     "pron": "yabnī"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "الجُمْلَةُ الاِسْمِيَّةُ تَبْدَأُ بِاسْمٍ، وَلَهَا اسْمٌ أَوَّلُ وَمَا نَقُولُهُ عَنْهُ.",
-       "en": "The nominal sentence begins with a noun, and it has a subject and a predicate."
-      },
-      {
-       "ar": "نَقُولُ: البَيْتُ كَبِيرٌ. فَالبَيْتُ اسْمٌ أَوَّلُ، وَكَبِيرٌ مَا نَقُولُهُ عَنْهُ.",
-       "en": "We say: the house is big. البيت is the subject, and كبير is the predicate."
-      },
-      {
-       "ar": "وَمَا نَقُولُهُ عَنْهُ يُتِمُّ المَعْنَى: الطَّالِبُ مُجْتَهِدٌ، وَالمُعَلِّمُ حَاضِرٌ.",
-       "en": "The predicate completes the meaning: the student is diligent, and the teacher is present."
-      },
-      {
-       "ar": "وَإِذَا كَانَ الالاِسْمُ الأَوَّلُ جَمْعًا قُلْنَا: الطُّلَّابُ مُجْتَهِدُونَ.",
-       "en": "If the subject is plural we say: the students are diligent."
-      },
-      {
-       "ar": "بَنَى النَّبِيُّ ﷺ وَأَصْحَابُهُ المَسْجِدَ النَّبَوِيَّ.",
-       "en": "The Prophet ﷺ and his companions built the Prophet's mosque."
-      },
-      {
-       "ar": "وَكَانَ المُسْلِمُونَ يَحْمِلُونَ اللَّبِنَ بِأَيْدِيهِمْ لِبِنَاءِ المَسْجِدِ.",
-       "en": "The Muslims carried the bricks with their own hands to build the mosque."
-      },
-      {
-       "ar": "وَالمَسْجِدُ بَيْتُ اللهِ، وَهُوَ نُورٌ لِأَهْلِ المَدِينَةِ.",
-       "en": "The mosque is the house of Allah, and it is a light for the people of Madinah."
-      },
-      {
-       "ar": "وَقَالَ النَّبِيُّ ﷺ: أَحَبُّ البِقَاعِ إِلَى اللهِ المَسَاجِدُ.",
-       "en": "The Prophet ﷺ said: the most beloved places to Allah are the mosques.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/muslim:671"
-       }
-      },
-      {
-       "ar": "وَقَالَ ﷺ عَنْ أُحُدٍ: أُحُدٌ جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ.",
-       "en": "He ﷺ said of Uhud: Uhud is a mountain that loves us and we love it.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:4083"
-       }
-      },
-      {
-       "ar": "فَالجُمْلَةُ الاِسْمِيَّةُ تَقُولُ: هَذَا كَذَا.",
-       "en": "The nominal sentence says: this is such."
-      },
-      {
-       "ar": "نَقُولُ: المَاءُ بَارِدٌ، وَالشَّمْسُ حَارَّةٌ.",
-       "en": "We say: the water is cold, and the sun is hot."
-      },
-      {
-       "ar": "وَالمُسْلِمُ أَخُو المُسْلِمِ.",
-       "en": "The Muslim is the brother of the Muslim."
-      },
-      {
-       "ar": "وَالقَلْبُ يَطْمَئِنُّ بِذِكْرِ اللهِ.",
-       "en": "The heart finds rest in the remembrance of Allah."
-      },
-      {
-       "ar": "فَاجْعَلْ لِكُلِّ جُمْلَةٍ اسْمًا أَوَّلَ وَاضِحًا وَمَا نَقُولُهُ عَنْهُ صَحِيحًا.",
-       "en": "Give every sentence a clear subject and a correct predicate."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-08",
@@ -14250,8 +14387,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-d01-01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، أَيْنَ تُرِيدُ أَنْ تَذْهَبَ؟",
@@ -14903,7 +15039,7 @@
        "en": "Ask your friend's name."
       },
       "answer": {
-       "ar": "مَا اسْمُكَ؟",
+       "ar": "مَا اِسْمُكَ؟",
        "en": "What is your name?"
       }
      },
@@ -14993,6 +15129,146 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "مَتَى السَّاعَةُ؟",
+      "en": "When is the Hour?"
+     },
+     "lines": [
+      {
+       "ar": "جَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ فَقَالَ: مَتَى السَّاعَةُ؟",
+       "en": "A man came to the Prophet ﷺ and said: when is the Hour?"
+      },
+      {
+       "ar": "فَقَالَ ﷺ: مَا أَعْدَدْتَ لَهَا؟",
+       "en": "He ﷺ said: what have you prepared for it?"
+      },
+      {
+       "ar": "قَالَ: حُبَّ اللهِ وَرَسُولِهِ.",
+       "en": "He said: the love of Allah and His messenger."
+      },
+      {
+       "ar": "قَالَ ﷺ: أَنْتَ مَعَ مَنْ أَحْبَبْتَ.",
+       "en": "He ﷺ said: you are with whom you love."
+      }
+     ],
+     "takeaway": {
+      "ar": "السُّؤَالُ عَنِ الوَقْتِ لَا يَنْفَعُ إِنْ لَمْ يَكُنْ عَمَلٌ، وَالمَرْءُ مَعَ مَنْ أَحَبَّ.",
+      "en": "Asking about the time does not profit without action, and a person is with whom he loves."
+     },
+     "glossary": [
+      {
+       "ar": "السَّاعَةُ",
+       "en": "the Hour"
+      },
+      {
+       "ar": "أَعْدَدْتَ",
+       "en": "you prepared"
+      },
+      {
+       "ar": "أَحْبَبْتَ",
+       "en": "you loved"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا سَأَلَ الرَّجُلُ؟",
+       "en": "What did the man ask?",
+       "answer": {
+        "ar": "مَتَى السَّاعَةُ؟",
+        "en": "When is the Hour?"
+       }
+      },
+      {
+       "ar": "مَاذَا أَجَابَ النَّبِيُّ ﷺ؟",
+       "en": "What did the Prophet ﷺ answer?",
+       "answer": {
+        "ar": "مَا أَعْدَدْتَ لَهَا؟",
+        "en": "What have you prepared for it?"
+       }
+      },
+      {
+       "ar": "مَاذَا قَالَ الرَّجُلُ؟",
+       "en": "What did the man say?",
+       "answer": {
+        "ar": "حُبَّ اللهِ وَرَسُولِهِ.",
+        "en": "The love of Allah and His messenger."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "أَيُّ الأَعْمَالِ أَفْضَلُ؟",
+      "en": "Which deed is best?"
+     },
+     "lines": [
+      {
+       "ar": "سَأَلَ رَجُلٌ النَّبِيَّ ﷺ: أَيُّ الأَعْمَالِ أَفْضَلُ؟",
+       "en": "A man asked the Prophet ﷺ: which deed is best?"
+      },
+      {
+       "ar": "قَالَ: إِيمَانٌ بِاللهِ وَرَسُولِهِ.",
+       "en": "He said: faith in Allah and His messenger."
+      },
+      {
+       "ar": "قَالَ: ثُمَّ أَيُّ؟",
+       "en": "He said: then which?"
+      },
+      {
+       "ar": "قَالَ: الجِهَادُ فِي سَبِيلِ اللهِ.",
+       "en": "He said: striving in the way of Allah."
+      }
+     ],
+     "takeaway": {
+      "ar": "أَفْضَلُ العَمَلِ إِيمَانٌ صَادِقٌ، وَمَا بَعْدَهُ يَتْبَعُهُ.",
+      "en": "The best deed is true faith, and what follows it follows it."
+     },
+     "glossary": [
+      {
+       "ar": "أَفْضَلُ",
+       "en": "best"
+      },
+      {
+       "ar": "إِيمَانٌ",
+       "en": "faith"
+      },
+      {
+       "ar": "الجِهَادُ",
+       "en": "striving"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَنْ سَأَلَ النَّبِيَّ ﷺ؟",
+       "en": "Who asked the Prophet ﷺ?",
+       "answer": {
+        "ar": "رَجُلٌ.",
+        "en": "A man."
+       }
+      },
+      {
+       "ar": "مَا أَفْضَلُ الأَعْمَالِ؟",
+       "en": "What is the best of deeds?",
+       "answer": {
+        "ar": "إِيمَانٌ بِاللهِ وَرَسُولِهِ.",
+        "en": "Faith in Allah and His messenger."
+       }
+      },
+      {
+       "ar": "بِأَيِّ أَدَاةٍ سَأَلَ؟",
+       "en": "Which question word did he use?",
+       "answer": {
+        "ar": "أَيُّ.",
+        "en": "أَيُّ."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "2:189",
     "surah": "Al-Baqara",
@@ -15326,7 +15602,7 @@
       "en": "Ask your friend's name."
      },
      "answer": {
-      "ar": "مَا اسْمُكَ؟",
+      "ar": "مَا اِسْمُكَ؟",
       "en": "What is your name?"
      }
     },
@@ -15492,144 +15768,7 @@
     "total": 217,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 217 كَلِمَةً.",
     "en": "You have learned 26 new words in this lesson, and your total is now 217."
-   },
-   "extra_vocab": [
-    {
-     "ar": "اِسْتِفْهَام",
-     "en": "asking a question",
-     "pron": "istifhām"
-    },
-    {
-     "ar": "عَاقِل",
-     "en": "a rational being",
-     "pron": "ʿāqil"
-    },
-    {
-     "ar": "أَعْدَدْتَ",
-     "en": "you prepared",
-     "pron": "aʿdadt"
-    },
-    {
-     "ar": "أَفْضَل",
-     "en": "better",
-     "pron": "afḍal"
-    },
-    {
-     "ar": "تَعَنُّت",
-     "en": "obstinacy",
-     "pron": "taʿannut"
-    },
-    {
-     "ar": "مَنْ",
-     "en": "who",
-     "pron": "man",
-     "audio": "a1-01-w15.mp3"
-    },
-    {
-     "ar": "أَيْنَ",
-     "en": "where",
-     "pron": "ayna",
-     "audio": "a1-08-w06.mp3"
-    },
-    {
-     "ar": "مَتَى",
-     "en": "when",
-     "pron": "matā",
-     "audio": "a1-08-w07.mp3"
-    },
-    {
-     "ar": "كَيْفَ",
-     "en": "how",
-     "pron": "kayfa",
-     "audio": "a1-08-w08.mp3"
-    },
-    {
-     "ar": "لِمَاذَا",
-     "en": "why",
-     "pron": "limādhā",
-     "audio": "a1-08-w10.mp3"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "أَدَوَاتُ الاِسْتِفْهَامِ: مَنْ، مَا، أَيْنَ، مَتَى، كَيْفَ، لِمَاذَا، كَمْ، أَيُّ.",
-       "en": "The question words: who, what, where, when, how, why, how many, which."
-      },
-      {
-       "ar": "نَسْأَلُ بِـ«مَنْ» عَنِ العَاقِلِ: مَنْ أَنْتَ؟",
-       "en": "We ask with «مَنْ» about a person: who are you?"
-      },
-      {
-       "ar": "وَبِـ«مَا» عَنْ غَيْرِ العَاقِلِ: مَا هَذَا؟",
-       "en": "With «مَا» about what is not a person: what is this?"
-      },
-      {
-       "ar": "وَبِـ«أَيْنَ» عَنِ المَكَانِ: أَيْنَ البَيْتُ؟",
-       "en": "With «أَيْنَ» about place: where is the house?"
-      },
-      {
-       "ar": "وَبِـ«مَتَى» عَنِ الزَّمَانِ: مَتَى الصَّلَاةُ؟",
-       "en": "With «مَتَى» about time: when is the prayer?"
-      },
-      {
-       "ar": "جَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ فَقَالَ: مَتَى السَّاعَةُ؟",
-       "en": "A man came to the Prophet ﷺ and said: when is the Hour?"
-      },
-      {
-       "ar": "فَقَالَ ﷺ: مَا أَعْدَدْتَ لَهَا؟",
-       "en": "He ﷺ said: what have you prepared for it?",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:6167"
-       }
-      },
-      {
-       "ar": "قَالَ الرَّجُلُ: حُبُّ اللهِ وَرَسُولِهِ.",
-       "en": "The man said: the love of Allah and His messenger."
-      },
-      {
-       "ar": "فَقَالَ ﷺ: أَنْتَ مَعَ مَنْ أَحْبَبْتَ.",
-       "en": "He ﷺ said: you are with whom you love."
-      },
-      {
-       "ar": "وَسَأَلَ رَجُلٌ: أَيُّ الأَعْمَالِ أَفْضَلُ؟",
-       "en": "A man asked: which deeds are best?"
-      },
-      {
-       "ar": "فَقَالَ ﷺ: الصَّلَاةُ عَلَى وَقْتِهَا.",
-       "en": "He ﷺ said: the prayer at its time.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:527"
-       }
-      },
-      {
-       "ar": "فَأَدَوَاتُ الاِسْتِفْهَامِ تَفْتَحُ بَابَ العِلْمِ.",
-       "en": "The question words open the door of knowledge."
-      },
-      {
-       "ar": "وَنَقُولُ فِي بَيْتِنَا: مَتَى نَأْكُلُ؟ فَتَقُولُ أُمُّنَا: بَعْدَ صَلَاةِ العَصْرِ.",
-       "en": "We say in our house: when do we eat? Our mother says: after the afternoon prayer."
-      },
-      {
-       "ar": "وَاسْأَلْ عَنْ كُلِّ شَيْءٍ تَجْهَلُهُ، فَإِنَّ السُّؤَالَ نِصْفُ العِلْمِ.",
-       "en": "Ask about everything you do not know, for the question is half of knowledge."
-      },
-      {
-       "ar": "وَخَيْرُ السُّؤَالِ مَا كَانَ لِلتَّعَلُّمِ لَا لِلتَّعَنُّتِ.",
-       "en": "The best question is one asked to learn, not to trip someone up."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-09",
@@ -16168,8 +16307,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-s01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، مَاذَا تُرِيدُ؟",
@@ -16903,6 +17041,146 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "خَيْطٌ أَبْيَضُ وَخَيْطٌ أَسْوَدُ",
+      "en": "A white thread and a black thread"
+     },
+     "lines": [
+      {
+       "ar": "لَمَّا نَزَلَتْ آيَةُ الصِّيَامِ: «حَتَّى يَتَبَيَّنَ لَكُمُ الخَيْطُ الأَبْيَضُ مِنَ الخَيْطِ الأَسْوَدِ».",
+       "en": "When the verse of fasting came down: «until the white thread becomes distinct to you from the black thread»."
+      },
+      {
+       "ar": "أَخَذَ رَجُلٌ خَيْطَيْنِ: أَبْيَضَ وَأَسْوَدَ، وَجَعَلَهُمَا تَحْتَ وِسَادَتِهِ.",
+       "en": "A man took two threads, a white one and a black one, and put them under his pillow."
+      },
+      {
+       "ar": "فَكَانَ يَأْكُلُ حَتَّى يَرَاهُمَا، فَبَيَّنَ النَّبِيُّ ﷺ أَنَّ المُرَادَ بَيَاضُ النَّهَارِ وَسَوَادُ اللَّيْلِ.",
+       "en": "He would eat until he could tell them apart, so the Prophet ﷺ explained that what is meant is the white of day and the black of night."
+      },
+      {
+       "ar": "فَفَهِمَ الرَّجُلُ أَنَّ الآيَةَ لَيْسَتْ فِي الخُيُوطِ.",
+       "en": "So the man understood that the verse is not about threads."
+      }
+     ],
+     "takeaway": {
+      "ar": "الفَهْمُ الصَّحِيحُ يَحْتَاجُ سُؤَالًا، وَالسُّؤَالُ بَابُ العِلْمِ.",
+      "en": "Right understanding needs a question, and a question is the door of knowledge."
+     },
+     "glossary": [
+      {
+       "ar": "آيَةُ الصِّيَامِ",
+       "en": "the verse of fasting"
+      },
+      {
+       "ar": "وِسَادَتِهِ",
+       "en": "his pillow"
+      },
+      {
+       "ar": "الخُيُوطِ",
+       "en": "threads"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَا الآيَةُ الَّتِي نَزَلَتْ؟",
+       "en": "Which verse came down?",
+       "answer": {
+        "ar": "آيَةُ الصِّيَامِ.",
+        "en": "The verse of fasting."
+       }
+      },
+      {
+       "ar": "مَاذَا فَعَلَ الرَّجُلُ؟",
+       "en": "What did the man do?",
+       "answer": {
+        "ar": "أَخَذَ خَيْطَيْنِ وَجَعَلَهُمَا تَحْتَ وِسَادَتِهِ.",
+        "en": "He took two threads and put them under his pillow."
+       }
+      },
+      {
+       "ar": "مَا المُرَادُ بِالخَيْطِ الأَبْيَضِ؟",
+       "en": "What is meant by the white thread?",
+       "answer": {
+        "ar": "بَيَاضُ النَّهَارِ.",
+        "en": "The white of day."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "الثَّوْبُ الأَبْيَضُ",
+      "en": "The white garment"
+     },
+     "lines": [
+      {
+       "ar": "قَالَ النَّبِيُّ ﷺ: الْبَسُوا مِنْ ثِيَابِكُمُ البَيَاضَ.",
+       "en": "The Prophet ﷺ said: wear white among your garments."
+      },
+      {
+       "ar": "وَكَانَ ﷺ يَلْبَسُ الأَبْيَضَ فِي الجُمُعَةِ وَالعِيدِ.",
+       "en": "He ﷺ would wear white on Friday and on the feast."
+      },
+      {
+       "ar": "وَالثَّوْبُ الأَبْيَضُ يُظْهِرُ النَّظَافَةَ.",
+       "en": "A white garment shows cleanliness."
+      },
+      {
+       "ar": "فَاخْتَرْ ثَوْبَكَ نَظِيفًا وَلَوْ كَانَ قَلِيلَ الثَّمَنِ.",
+       "en": "So choose your garment clean even if its price is low."
+      }
+     ],
+     "takeaway": {
+      "ar": "النَّظَافَةُ أَجْمَلُ مِنْ ثَمَنِ الثَّوْبِ.",
+      "en": "Cleanliness is more beautiful than the price of the garment."
+     },
+     "glossary": [
+      {
+       "ar": "الْبَسُوا",
+       "en": "wear"
+      },
+      {
+       "ar": "العِيدِ",
+       "en": "the feast"
+      },
+      {
+       "ar": "يُظْهِرُ",
+       "en": "it shows"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "بِمَاذَا أَمَرَ النَّبِيُّ ﷺ فِي الثِّيَابِ؟",
+       "en": "What did the Prophet ﷺ order about clothes?",
+       "answer": {
+        "ar": "بِالبَيَاضِ.",
+        "en": "White."
+       }
+      },
+      {
+       "ar": "مَتَى كَانَ يَلْبَسُ الأَبْيَضَ؟",
+       "en": "When would he wear white?",
+       "answer": {
+        "ar": "فِي الجُمُعَةِ وَالعِيدِ.",
+        "en": "On Friday and the feast."
+       }
+      },
+      {
+       "ar": "مَاذَا يُظْهِرُ الثَّوْبُ الأَبْيَضُ؟",
+       "en": "What does a white garment show?",
+       "answer": {
+        "ar": "النَّظَافَةَ.",
+        "en": "Cleanliness."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "2:187",
     "surah": "Al-Baqara",
@@ -17383,141 +17661,7 @@
     "total": 245,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 28 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 245 كَلِمَةً.",
     "en": "You have learned 28 new words in this lesson, and your total is now 245."
-   },
-   "extra_vocab": [
-    {
-     "ar": "لَوْن",
-     "en": "a colour",
-     "pron": "lawn",
-     "audio": "a1-09-w01.mp3"
-    },
-    {
-     "ar": "خَيْط",
-     "en": "a thread",
-     "pron": "khayṭ"
-    },
-    {
-     "ar": "فَجْر",
-     "en": "dawn",
-     "pron": "fajr",
-     "audio": "a1-16-w02.mp3"
-    },
-    {
-     "ar": "رَبِيع",
-     "en": "spring",
-     "pron": "rabīʿ"
-    },
-    {
-     "ar": "خَرِيف",
-     "en": "autumn",
-     "pron": "kharīf"
-    },
-    {
-     "ar": "صُوَر",
-     "en": "forms",
-     "pron": "ṣuwar"
-    },
-    {
-     "ar": "أَبْيَض",
-     "en": "white",
-     "pron": "abyaḍ",
-     "audio": "a1-09-w10.mp3"
-    },
-    {
-     "ar": "أَسْوَد",
-     "en": "black",
-     "pron": "aswad",
-     "audio": "a1-09-w12.mp3"
-    },
-    {
-     "ar": "أَحْمَر",
-     "en": "red",
-     "pron": "aḥmar",
-     "audio": "a1-09-w02.mp3"
-    },
-    {
-     "ar": "أَخْضَر",
-     "en": "green",
-     "pron": "akhḍar",
-     "audio": "a1-09-w06.mp3"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "الأَلْوَانُ: أَبْيَضُ، أَسْوَدُ، أَحْمَرُ، أَخْضَرُ، أَزْرَقُ، أَصْفَرُ، رَمَادِيٌّ.",
-       "en": "The colours: white, black, red, green, blue, yellow, grey."
-      },
-      {
-       "ar": "نَقُولُ: الثَّوْبُ أَبْيَضُ، وَالقَلَمُ أَحْمَرُ.",
-       "en": "We say: the garment is white, and the pen is red."
-      },
-      {
-       "ar": "وَلِلْمُؤَنَّثِ: السَّيَّارَةُ بَيْضَاءُ، وَالزَّهْرَةُ حَمْرَاءُ.",
-       "en": "For the feminine: the car is white, and the flower is red."
-      },
-      {
-       "ar": "وَقَالَ اللهُ تَعَالَى: أُحِلَّ لَكُمْ لَيْلَةَ ٱلصِّيَامِ ٱلرَّفَثُ إِلَىٰ نِسَآئِكُمْ ۚ هُنَّ لِبَاسٌۭ لَّكُمْ وَأَنتُمْ لِبَاسٌۭ لَّهُنَّ ۗ عَلِمَ ٱللَّهُ أَنَّكُمْ كُنتُمْ تَخْتَانُونَ أَنفُسَكُمْ فَتَابَ عَلَيْكُمْ وَعَفَا عَنكُمْ ۖ فَٱلْـَٰٔنَ بَٰشِرُوهُنَّ وَٱبْتَغُوا۟ مَا كَتَبَ ٱللَّهُ لَكُمْ ۚ وَكُلُوا۟ وَٱشْرَبُوا۟ حَتَّىٰ يَتَبَيَّنَ لَكُمُ ٱلْخَيْطُ ٱلْأَبْيَضُ مِنَ ٱلْخَيْطِ ٱلْأَسْوَدِ مِنَ ٱلْفَجْرِ ۖ ثُمَّ أَتِمُّوا۟ ٱلصِّيَامَ إِلَى ٱلَّيْلِ ۚ وَلَا تُبَٰشِرُوهُنَّ وَأَنتُمْ عَٰكِفُونَ فِى ٱلْمَسَٰجِدِ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَقْرَبُوهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ ءَايَٰتِهِۦ لِلنَّاسِ لَعَلَّهُمْ يَتَّقُونَ",
-       "en": "And Allah said: And eat and drink until the white thread becomes clear to you from the black thread of dawn."
-      },
-      {
-       "ar": "فَالْخَيْطُ الأَبْيَضُ نُورُ الفَجْرِ، وَالْخَيْطُ الأَسْوَدُ لَوْنُ اللَّيْلِ.",
-       "en": "The white thread is the light of dawn, and the black thread is the colour of the night."
-      },
-      {
-       "ar": "وَقَالَ النَّبِيُّ ﷺ: الْبَسُوا مِنْ ثِيَابِكُمُ الْبَيَاضَ، فَإِنَّهَا مِنْ خَيْرِ ثِيَابِكُمْ.",
-       "en": "The Prophet ﷺ said: wear white from your clothes, for it is among the best of your clothes.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/abudawud:4061"
-       }
-      },
-      {
-       "ar": "فَالثَّوْبُ الأَبْيَضُ نَظِيفٌ جَمِيلٌ، وَنَلْبَسُهُ فِي الصَّلَاةِ وَفِي الجُمُعَةِ.",
-       "en": "The white garment is clean and beautiful, and we wear it in prayer and on Friday."
-      },
-      {
-       "ar": "وَالسَّمَاءُ زَرْقَاءُ فِي النَّهَارِ، وَالشَّجَرُ أَخْضَرُ فِي الرَّبِيعِ.",
-       "en": "The sky is blue in the day, and the trees are green in spring."
-      },
-      {
-       "ar": "وَالتَّمْرُ أَسْوَدُ، وَالمَوْزُ أَصْفَرُ.",
-       "en": "Dates are black, and bananas are yellow."
-      },
-      {
-       "ar": "وَالسَّجَّادَةُ فِي المَسْجِدِ خَضْرَاءُ.",
-       "en": "The carpet in the mosque is green."
-      },
-      {
-       "ar": "وَقَالَ ﷺ: إِنَّ اللهُ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ.",
-       "en": "He ﷺ said: Allah does not look at your forms and your wealth, but He looks at your hearts and your deeds.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/muslim:2564c"
-       }
-      },
-      {
-       "ar": "فَنَنْظُرُ إِلَى القَلْبِ لَا إِلَى اللَّوْنِ.",
-       "en": "We look at the heart, not at the colour."
-      },
-      {
-       "ar": "وَفِي الخَرِيفِ تَتَغَيَّرُ أَلْوَانُ الشَّجَرِ.",
-       "en": "In autumn the colours of the trees change."
-      },
-      {
-       "ar": "فَتَعَلَّمْ أَلْوَانَ مَا حَوْلَكَ، تَرَ العَالَمَ أَوْضَحَ.",
-       "en": "Learn the colours of what is around you, and you will see the world more clearly."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-10",
@@ -18037,8 +18181,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-d01-01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، مَا بِكَ؟",
@@ -18776,6 +18919,146 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "عَيْنَانِ لَا تَمَسُّهُمَا النَّارُ",
+      "en": "Two eyes the Fire will not touch"
+     },
+     "lines": [
+      {
+       "ar": "قَالَ النَّبِيُّ ﷺ: عَيْنَانِ لَا تَمَسُّهُمَا النَّارُ.",
+       "en": "The Prophet ﷺ said: two eyes the Fire will not touch."
+      },
+      {
+       "ar": "عَيْنٌ بَكَتْ مِنْ خَشْيَةِ اللهِ.",
+       "en": "An eye that wept from fear of Allah."
+      },
+      {
+       "ar": "وَعَيْنٌ بَاتَتْ تَحْرُسُ فِي سَبِيلِ اللهِ.",
+       "en": "And an eye that stayed awake guarding in the way of Allah."
+      },
+      {
+       "ar": "فَالعَيْنُ نِعْمَةٌ، وَقَدْ تَكُونُ سَبَبَ النَّجَاةِ.",
+       "en": "The eye is a blessing, and it may be a cause of deliverance."
+      }
+     ],
+     "takeaway": {
+      "ar": "دَمْعَةٌ فِي مَوْضِعِهَا أَثْمَنُ مِنْ كَثِيرِ الكَلَامِ.",
+      "en": "A tear in its place is worth more than much speech."
+     },
+     "glossary": [
+      {
+       "ar": "تَمَسُّهُمَا",
+       "en": "it touches them"
+      },
+      {
+       "ar": "خَشْيَةِ",
+       "en": "fear"
+      },
+      {
+       "ar": "تَحْرُسُ",
+       "en": "she guards"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَا العَيْنَانِ اللَّتَانِ لَا تَمَسُّهُمَا النَّارُ؟",
+       "en": "Which two eyes will the Fire not touch?",
+       "answer": {
+        "ar": "عَيْنٌ بَكَتْ مِنْ خَشْيَةِ اللهِ، وَعَيْنٌ تَحْرُسُ فِي سَبِيلِهِ.",
+        "en": "An eye that wept from fear of Allah, and an eye guarding in His way."
+       }
+      },
+      {
+       "ar": "مَاذَا يَكُونُ الدَّمْعُ؟",
+       "en": "What can a tear be?",
+       "answer": {
+        "ar": "سَبَبًا لِلنَّجَاةِ.",
+        "en": "A cause of deliverance."
+       }
+      },
+      {
+       "ar": "هَلِ العَيْنُ نِعْمَةٌ؟",
+       "en": "Is the eye a blessing?",
+       "answer": {
+        "ar": "نَعَمْ، نِعْمَةٌ كَبِيرَةٌ.",
+        "en": "Yes, a great blessing."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "اليَدُ العُلْيَا",
+      "en": "The upper hand"
+     },
+     "lines": [
+      {
+       "ar": "كَانَ النَّبِيُّ ﷺ يُعْطِي وَيُوصِي بِالعَطَاءِ.",
+       "en": "The Prophet ﷺ gave and urged giving."
+      },
+      {
+       "ar": "وَقَالَ: ابْدَأْ بِمَنْ تَعُولُ.",
+       "en": "And he said: begin with those you support."
+      },
+      {
+       "ar": "فَاليَدُ الَّتِي تُعْطِي تَكْبُرُ عِنْدَ اللهِ.",
+       "en": "So the hand that gives grows great before Allah."
+      },
+      {
+       "ar": "وَاليَدُ الَّتِي تَسْأَلُ تَصْغُرُ إِنْ لَمْ تَحْتَجْ.",
+       "en": "And the hand that asks grows small if it does not need to."
+      }
+     ],
+     "takeaway": {
+      "ar": "العَطَاءُ يَزِيدُ المَالَ بَرَكَةً، وَالسُّؤَالُ يُنْقِصُ القَدْرَ.",
+      "en": "Giving increases wealth in blessing, and asking lowers standing."
+     },
+     "glossary": [
+      {
+       "ar": "يُوصِي",
+       "en": "he urges"
+      },
+      {
+       "ar": "تَعُولُ",
+       "en": "you support"
+      },
+      {
+       "ar": "بَرَكَةً",
+       "en": "blessing"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "بِمَاذَا أَمَرَ النَّبِيُّ ﷺ فِي العَطَاءِ؟",
+       "en": "What did the Prophet ﷺ order about giving?",
+       "answer": {
+        "ar": "أَنْ نَبْدَأَ بِمَنْ نَعُولُ.",
+        "en": "That we begin with those we support."
+       }
+      },
+      {
+       "ar": "مَا فَضْلُ اليَدِ الَّتِي تُعْطِي؟",
+       "en": "What is the virtue of the giving hand?",
+       "answer": {
+        "ar": "تَكْبُرُ عِنْدَ اللهِ.",
+        "en": "It grows great before Allah."
+       }
+      },
+      {
+       "ar": "مَتَى تَصْغُرُ يَدُ السَّائِلِ؟",
+       "en": "When does the asking hand grow small?",
+       "answer": {
+        "ar": "إِنْ سَأَلَ بِغَيْرِ حَاجَةٍ.",
+        "en": "If he asks without need."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "90:8",
     "surah": "Al-Balad",
@@ -19256,139 +19539,7 @@
     "total": 271,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 271 كَلِمَةً.",
     "en": "You have learned 26 new words in this lesson, and your total is now 271."
-   },
-   "extra_vocab": [
-    {
-     "ar": "عُضْو",
-     "en": "a limb",
-     "pron": "ʿuḍw"
-    },
-    {
-     "ar": "مُثَنَّى",
-     "en": "the dual",
-     "pron": "muthannā"
-    },
-    {
-     "ar": "خَشْيَة",
-     "en": "fear",
-     "pron": "khashya"
-    },
-    {
-     "ar": "تَحْرُسُ",
-     "en": "it guards",
-     "pron": "taḥrusu"
-    },
-    {
-     "ar": "عُلْيَا",
-     "en": "upper",
-     "pron": "ʿulyā"
-    },
-    {
-     "ar": "غِيبَة",
-     "en": "backbiting",
-     "pron": "ghība"
-    },
-    {
-     "ar": "رَأْس",
-     "en": "the head",
-     "pron": "raʾs",
-     "audio": "a1-10-w03.mp3"
-    },
-    {
-     "ar": "عَيْن",
-     "en": "the eye",
-     "pron": "ʿayn",
-     "audio": "a1-10-w06.mp3"
-    },
-    {
-     "ar": "أُذُن",
-     "en": "the ear",
-     "pron": "udhun",
-     "audio": "a1-10-w07.mp3"
-    },
-    {
-     "ar": "يَد",
-     "en": "the hand",
-     "pron": "yad",
-     "audio": "a1-10-w18.mp3"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "أَعْضَاءُ الجِسْمِ: الرَّأْسُ، الوَجْهُ، العَيْنُ، الأُذُنُ، الأَنْفُ، الفَمُ، اليَدُ، الرِّجْلُ، القَلْبُ.",
-       "en": "The parts of the body: the head, the face, the eye, the ear, the nose, the mouth, the hand, the foot, the heart."
-      },
-      {
-       "ar": "نَقُولُ: عَيْنَانِ، أُذُنَانِ، يَدَانِ، رِجْلَانِ.",
-       "en": "We say: two eyes, two ears, two hands, two feet."
-      },
-      {
-       "ar": "وَنَغْسِلُ الوَجْهَ وَاليَدَيْنِ فِي الوُضُوءِ.",
-       "en": "We wash the face and the hands in ablution."
-      },
-      {
-       "ar": "وَقَالَ النَّبِيُّ ﷺ: عَيْنَانِ لَا تَمَسُّهُمَا النَّارُ: عَيْنٌ بَكَتْ مِنْ خَشْيَةِ اللهِ، وَعَيْنٌ بَاتَتْ تَحْرُسُ فِي سَبِيلِ اللهِ.",
-       "en": "The Prophet ﷺ said: two eyes the Fire does not touch: an eye that wept from the fear of Allah, and an eye that stayed awake guarding in the way of Allah.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/tirmidhi:1639"
-       }
-      },
-      {
-       "ar": "فَالعَيْنُ الَّتِي تَبْكِي مِنْ خَشْيَةِ اللهِ لَا تَمَسُّهَا النَّارُ.",
-       "en": "The eye that weeps from the fear of Allah, the Fire does not touch it."
-      },
-      {
-       "ar": "وَقَالَ ﷺ: اليَدُ العُلْيَا خَيْرٌ مِنَ اليَدِ السُّفْلَى.",
-       "en": "He ﷺ said: the upper hand is better than the lower hand.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:1429"
-       }
-      },
-      {
-       "ar": "فَاليَدُ العُلْيَا هِيَ الَّتِي تُعْطِي، وَالسُّفْلَى هِيَ الَّتِي تَأْخُذُ.",
-       "en": "The upper hand is the one that gives, and the lower is the one that takes."
-      },
-      {
-       "ar": "فَنُحِبُّ أَنْ نُعْطِيَ، وَلَا نُكْثِرُ السُّؤَالَ.",
-       "en": "We love to give, and we do not ask too much."
-      },
-      {
-       "ar": "وَاللِّسَانُ عُضْوٌ صَغِيرٌ، وَلَكِنَّ خَطَرَهُ كَبِيرٌ.",
-       "en": "The tongue is a small limb, but its danger is great."
-      },
-      {
-       "ar": "فَنَحْفَظُ أَلْسِنَتَنَا مِنَ الكَذِبِ وَالغِيبَةِ.",
-       "en": "We guard our tongues from lying and backbiting."
-      },
-      {
-       "ar": "وَالقَلْبُ إِذَا صَلَحَ صَلَحَ الجَسَدُ كُلُّهُ.",
-       "en": "If the heart is sound, the whole body is sound."
-      },
-      {
-       "ar": "وَالرِّجْلَانِ تَمْشِيَانِ إِلَى المَسْجِدِ، فَنَرْجُو لَهُمَا الأَجْرَ.",
-       "en": "The two feet walk to the mosque, so we hope for reward for them."
-      },
-      {
-       "ar": "فَاشْكُرِ اللهَ عَلَى كُلِّ عُضْوٍ فِي جَسَدِكَ.",
-       "en": "Thank Allah for every limb in your body."
-      },
-      {
-       "ar": "وَاحْفَظْهُ فِيمَا يُرْضِي اللهَ.",
-       "en": "Guard it in what pleases Allah."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-11",
@@ -20643,6 +20794,146 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "صِلَةُ الأَقَارِبِ",
+      "en": "Keeping kinship ties"
+     },
+     "lines": [
+      {
+       "ar": "قَالَ رَجُلٌ لِلنَّبِيِّ ﷺ: أَخْبِرْنِي بِعَمَلٍ يُبْسَطُ لِي فِي رِزْقِي.",
+       "en": "A man said to the Prophet ﷺ: tell me of a deed by which my provision is expanded."
+      },
+      {
+       "ar": "فَقَالَ ﷺ: صِلْ رَحِمَكَ.",
+       "en": "He ﷺ said: keep ties with your kin."
+      },
+      {
+       "ar": "وَكَانَ النَّبِيُّ ﷺ يَزُورُ أَقَارِبَهُ وَيُحْسِنُ إِلَيْهِمْ.",
+       "en": "The Prophet ﷺ would visit his relatives and treat them well."
+      },
+      {
+       "ar": "فَصِلَةُ الأَقَارِبِ تَزِيدُ الرِّزْقَ وَتُطِيلُ العُمْرَ.",
+       "en": "Keeping ties increases provision and lengthens life."
+      }
+     ],
+     "takeaway": {
+      "ar": "صِلْ رَحِمَكَ وَلَوْ قَطَعُوكَ، فَالبَرَكَةُ فِي الوَصْلِ.",
+      "en": "Keep ties with your kin even if they cut you off, for blessing is in keeping them."
+     },
+     "glossary": [
+      {
+       "ar": "يُبْسَطُ",
+       "en": "is expanded"
+      },
+      {
+       "ar": "رِزْقِي",
+       "en": "my provision"
+      },
+      {
+       "ar": "أَقَارِبَهُ",
+       "en": "his relatives"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا سَأَلَ الرَّجُلُ؟",
+       "en": "What did the man ask?",
+       "answer": {
+        "ar": "عَنْ عَمَلٍ يُبْسَطُ بِهِ رِزْقُهُ.",
+        "en": "About a deed that expands his provision."
+       }
+      },
+      {
+       "ar": "مَاذَا أَجَابَ النَّبِيُّ ﷺ؟",
+       "en": "What did the Prophet ﷺ answer?",
+       "answer": {
+        "ar": "صِلْ رَحِمَكَ.",
+        "en": "Keep ties with your kin."
+       }
+      },
+      {
+       "ar": "مَا فَائِدَةُ صِلَةِ الرَّحِمِ؟",
+       "en": "What is the benefit of keeping ties?",
+       "answer": {
+        "ar": "تَزِيدُ الرِّزْقَ وَتُطِيلُ العُمْرَ.",
+        "en": "It increases provision and lengthens life."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "مَنْ أَحَقُّ النَّاسِ؟",
+      "en": "Who has the most right?"
+     },
+     "lines": [
+      {
+       "ar": "جَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ فَقَالَ: يَا رَسُولَ اللهِ، مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟",
+       "en": "A man came to the Prophet ﷺ and said: O messenger of Allah, who has the most right to my good companionship?"
+      },
+      {
+       "ar": "قَالَ: أُمُّكَ.",
+       "en": "He said: your mother."
+      },
+      {
+       "ar": "قَالَ: ثُمَّ مَنْ؟ قَالَ: أُمُّكَ.",
+       "en": "He said: then who? He said: your mother."
+      },
+      {
+       "ar": "قَالَ: ثُمَّ مَنْ؟ قَالَ: أُمُّكَ، ثُمَّ أَبُوكَ.",
+       "en": "He said: then who? He said: your mother, then your father."
+      }
+     ],
+     "takeaway": {
+      "ar": "الأُمُّ أَحَقُّ النَّاسِ بِالبِرِّ، ثُمَّ الأَبُ.",
+      "en": "The mother has the most right to kindness, then the father."
+     },
+     "glossary": [
+      {
+       "ar": "أَحَقُّ",
+       "en": "most entitled"
+      },
+      {
+       "ar": "صَحَابَتِي",
+       "en": "my companionship"
+      },
+      {
+       "ar": "بِالبِرِّ",
+       "en": "to kindness"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "عَنْ مَاذَا سَأَلَ الرَّجُلُ؟",
+       "en": "What did the man ask about?",
+       "answer": {
+        "ar": "مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِهِ.",
+        "en": "Who has the most right to his good companionship."
+       }
+      },
+      {
+       "ar": "كَمْ مَرَّةً قَالَ: أُمُّكَ؟",
+       "en": "How many times did he say: your mother?",
+       "answer": {
+        "ar": "ثَلَاثَ مَرَّاتٍ.",
+        "en": "Three times."
+       }
+      },
+      {
+       "ar": "مَنْ بَعْدَ الأُمِّ؟",
+       "en": "Who comes after the mother?",
+       "answer": {
+        "ar": "أَبُوكَ.",
+        "en": "Your father."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "17:24",
     "surah": "Al-Israa",
@@ -21123,141 +21414,7 @@
     "total": 297,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 297 كَلِمَةً.",
     "en": "You have learned 26 new words in this lesson, and your total is now 297."
-   },
-   "extra_vocab": [
-    {
-     "ar": "أَفْرَاد",
-     "en": "members",
-     "pron": "afrād",
-     "audio": "a1-11-w21.mp3"
-    },
-    {
-     "ar": "رَحِم",
-     "en": "kinship",
-     "pron": "raḥim"
-    },
-    {
-     "ar": "رِزْق",
-     "en": "provision",
-     "pron": "rizq"
-    },
-    {
-     "ar": "بِرّ",
-     "en": "kindness to parents",
-     "pron": "birr"
-    },
-    {
-     "ar": "أَقَارِب",
-     "en": "relatives",
-     "pron": "aqārib",
-     "audio": "a1-11-w22.mp3"
-    },
-    {
-     "ar": "يُنْسَأُ لَهُ",
-     "en": "his life is extended",
-     "pron": "yunsaʾu lahu"
-    },
-    {
-     "ar": "أَب",
-     "en": "a father",
-     "pron": "ab",
-     "audio": "a1-01-w19.mp3"
-    },
-    {
-     "ar": "أُمّ",
-     "en": "a mother",
-     "pron": "umm",
-     "audio": "a1-01-w20.mp3"
-    },
-    {
-     "ar": "أَخ",
-     "en": "a brother",
-     "pron": "akh",
-     "audio": "a1-01-w21.mp3"
-    },
-    {
-     "ar": "أُخْت",
-     "en": "a sister",
-     "pron": "ukht",
-     "audio": "a1-01-w22.mp3"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "أُسْرَتِي خَمْسَةُ أَفْرَادٍ: أَبِي وَأُمِّي وَأَخِي وَأُخْتِي وَأَنَا.",
-       "en": "My family is five members: my father, my mother, my brother, my sister and me."
-      },
-      {
-       "ar": "نَسْكُنُ فِي بَيْتٍ وَاحِدٍ، وَنَأْكُلُ عَلَى مَائِدَةٍ وَاحِدَةٍ.",
-       "en": "We live in one house, and we eat at one table."
-      },
-      {
-       "ar": "وَالأَبُ يَعْمَلُ لِيُطْعِمَ أَهْلَهُ، وَالأُمُّ تَرْعَى البَيْتَ.",
-       "en": "The father works to feed his family, and the mother cares for the home."
-      },
-      {
-       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ أَحَبَّ أَنْ يُبْسَطَ لَهُ فِي رِزْقِهِ وَيُنْسَأَ لَهُ فِي أَثَرِهِ فَلْيَصِلْ رَحِمَهُ.",
-       "en": "The Prophet ﷺ said: whoever loves that his provision be widened for him and his life lengthened, let him keep ties with his kin.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:5986"
-       }
-      },
-      {
-       "ar": "فَصِلَةُ الأَقَارِبِ تُوَسِّعُ الرِّزْقَ وَتُطِيلُ العُمْرَ.",
-       "en": "Keeping ties with relatives widens provision and lengthens life."
-      },
-      {
-       "ar": "وَجَاءَ رَجُلٌ فَقَالَ: يَا رَسُولَ اللهِ، مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟",
-       "en": "A man came and said: messenger of Allah, who deserves most my good company?",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:5971"
-       }
-      },
-      {
-       "ar": "قَالَ: أُمُّكَ.",
-       "en": "He said: your mother."
-      },
-      {
-       "ar": "قَالَ: ثُمَّ مَنْ؟ قَالَ: أُمُّكَ.",
-       "en": "He said: then who? He said: your mother."
-      },
-      {
-       "ar": "قَالَ: ثُمَّ مَنْ؟ قَالَ: أُمُّكَ.",
-       "en": "He said: then who? He said: your mother."
-      },
-      {
-       "ar": "قَالَ: ثُمَّ مَنْ؟ قَالَ: أَبُوكَ.",
-       "en": "He said: then who? He said: your father."
-      },
-      {
-       "ar": "فَالأُمُّ أَوَّلُ النَّاسِ بِالبِرِّ، ثُمَّ الأَبُ، ثُمَّ الأَقَارِبُ.",
-       "en": "The mother is first among people in kindness, then the father, then the relatives."
-      },
-      {
-       "ar": "وَمَنْ قَطَعَ رَحِمَهُ لَمْ يَدْخُلِ الجَنَّةَ.",
-       "en": "Whoever cuts off his kin will not enter Paradise."
-      },
-      {
-       "ar": "فَزُرْ أَقَارِبَكَ، وَصِلْهُمْ بِالكَلِمَةِ الطَّيِّبَةِ وَالهَدِيَّةِ.",
-       "en": "Visit your relatives, and keep ties with them by a kind word and a gift."
-      },
-      {
-       "ar": "وَبِرُّ الوَالِدَيْنِ بَابٌ عَظِيمٌ مِنْ أَبْوَابِ الخَيْرِ.",
-       "en": "Kindness to parents is a great door among the doors of good."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-12",
@@ -21817,8 +21974,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-s01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، تَفَضَّلْ.",
@@ -22547,6 +22703,146 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "مَا عَابَ طَعَامًا",
+      "en": "He never faulted food"
+     },
+     "lines": [
+      {
+       "ar": "كَانَ النَّبِيُّ ﷺ لَا يَعِيبُ طَعَامًا قَطُّ.",
+       "en": "The Prophet ﷺ never faulted food at all."
+      },
+      {
+       "ar": "إِنِ اِشْتَهَاهُ أَكَلَهُ، وَإِنْ كَرِهَهُ تَرَكَهُ وَلَمْ يَقُلْ فِيهِ سُوءًا.",
+       "en": "If he desired it he ate it, and if he disliked it he left it and said nothing bad about it."
+      },
+      {
+       "ar": "وَكَانَ يَأْكُلُ مِمَّا يَلِيهِ وَيَذْكُرُ اسْمَ اللهِ.",
+       "en": "He would eat from what was nearest him and mention the name of Allah."
+      },
+      {
+       "ar": "فَالأَدَبُ فِي الطَّعَامِ عِبَادَةٌ.",
+       "en": "So good manners in food are worship."
+      }
+     ],
+     "takeaway": {
+      "ar": "لَا تَعِبْ طَعَامًا، وَاذْكُرِ اللهَ، وَكُلْ مِمَّا يَلِيكَ.",
+      "en": "Do not fault food, mention Allah, and eat from what is nearest you."
+     },
+     "glossary": [
+      {
+       "ar": "يَعِيبُ",
+       "en": "he faults"
+      },
+      {
+       "ar": "يَلِيهِ",
+       "en": "nearest him"
+      },
+      {
+       "ar": "أَدَبُ",
+       "en": "manners"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "كَيْفَ كَانَ النَّبِيُّ ﷺ فِي الطَّعَامِ؟",
+       "en": "How was the Prophet ﷺ with food?",
+       "answer": {
+        "ar": "لَا يَعِيبُ طَعَامًا قَطُّ.",
+        "en": "He never faulted food."
+       }
+      },
+      {
+       "ar": "مَاذَا يَفْعَلُ إِذَا اِشْتَهَى طَعَامًا؟",
+       "en": "What does he do if he desires a food?",
+       "answer": {
+        "ar": "يَأْكُلُهُ.",
+        "en": "He eats it."
+       }
+      },
+      {
+       "ar": "مِمَّنْ يَأْكُلُ؟",
+       "en": "From where does he eat?",
+       "answer": {
+        "ar": "مِمَّا يَلِيهِ.",
+        "en": "From what is nearest him."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "إِيثَارُ الأَنْصَارِ",
+      "en": "The selflessness of the Ansar"
+     },
+     "lines": [
+      {
+       "ar": "لَمَّا هَاجَرَ المُهَاجِرُونَ إِلَى المَدِينَةِ كَانُوا فُقَرَاءَ.",
+       "en": "When the emigrants came to Madinah they were poor."
+      },
+      {
+       "ar": "فَقَاسَمَهُمُ الأَنْصَارُ أَمْوَالَهُمْ وَطَعَامَهُمْ.",
+       "en": "The Ansar shared their wealth and their food with them."
+      },
+      {
+       "ar": "وَكَانَ الأَنْصَارِيُّ يُؤْثِرُ أَخَاهُ عَلَى نَفْسِهِ وَأَهْلِهِ.",
+       "en": "The Ansari would prefer his brother over himself and his family."
+      },
+      {
+       "ar": "فَأَثْنَى اللهُ عَلَيْهِمْ فِي كِتَابِهِ.",
+       "en": "So Allah praised them in His book."
+      }
+     ],
+     "takeaway": {
+      "ar": "الإِيثَارُ أَنْ تُقَدِّمَ غَيْرَكَ عَلَى نَفْسِكَ، وَهُوَ مِنْ أَعْلَى الأَخْلَاقِ.",
+      "en": "Selflessness is to put others before yourself, and it is among the highest manners."
+     },
+     "glossary": [
+      {
+       "ar": "قَاسَمَهُمُ",
+       "en": "he shared with them"
+      },
+      {
+       "ar": "يُؤْثِرُ",
+       "en": "he prefers"
+      },
+      {
+       "ar": "أَثْنَى",
+       "en": "he praised"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا فَعَلَ الأَنْصَارُ لِلْمُهَاجِرِينَ؟",
+       "en": "What did the Ansar do for the emigrants?",
+       "answer": {
+        "ar": "قَاسَمُوهُمْ أَمْوَالَهُمْ وَطَعَامَهُمْ.",
+        "en": "They shared their wealth and food with them."
+       }
+      },
+      {
+       "ar": "مَنْ كَانَ يُؤْثِرُ أَخَاهُ عَلَى نَفْسِهِ؟",
+       "en": "Who preferred his brother over himself?",
+       "answer": {
+        "ar": "الأَنْصَارِيُّ.",
+        "en": "The Ansari."
+       }
+      },
+      {
+       "ar": "مَاذَا فَعَلَ اللهُ لَهُمْ؟",
+       "en": "What did Allah do for them?",
+       "answer": {
+        "ar": "أَثْنَى عَلَيْهِمْ فِي كِتَابِهِ.",
+        "en": "He praised them in His book."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "7:31",
     "surah": "Al-A'raaf",
@@ -23017,131 +23313,7 @@
     "total": 327,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 30 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 327 كَلِمَةً.",
     "en": "You have learned 30 new words in this lesson, and your total is now 327."
-   },
-   "extra_vocab": [
-    {
-     "ar": "عَابَ",
-     "en": "he found fault",
-     "pron": "ʿāba"
-    },
-    {
-     "ar": "اشْتَهَاهُ",
-     "en": "he craved it",
-     "pron": "ishtahāhu"
-    },
-    {
-     "ar": "أَنْصَار",
-     "en": "the helpers",
-     "pron": "anṣār"
-    },
-    {
-     "ar": "أَثَر",
-     "en": "a trace",
-     "pron": "athar"
-    },
-    {
-     "ar": "خَصَاصَة",
-     "en": "need",
-     "pron": "khaṣāṣa"
-    },
-    {
-     "ar": "إِيثَار",
-     "en": "preferring others",
-     "pron": "īthār"
-    },
-    {
-     "ar": "طَعَام",
-     "en": "food",
-     "pron": "ṭaʿām",
-     "audio": "a1-02-w23.mp3"
-    },
-    {
-     "ar": "يَمِين",
-     "en": "right hand",
-     "pron": "yamīn"
-    },
-    {
-     "ar": "بِسْمِ اللهِ",
-     "en": "in the name of Allah",
-     "pron": "bismi llāh"
-    },
-    {
-     "ar": "شُكْر",
-     "en": "thanks",
-     "pron": "shukr"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "الطَّعَامُ نِعْمَةٌ مِنَ اللهِ، نَأْكُلُ بِاليَمِينِ وَنَقُولُ: بِسْمِ اللهِ.",
-       "en": "Food is a blessing from Allah; we eat with the right hand and say: in the name of Allah."
-      },
-      {
-       "ar": "وَبَعْدَ الطَّعَامِ نَقُولُ: الحَمْدُ لِلَّهِ.",
-       "en": "After food we say: praise be to Allah."
-      },
-      {
-       "ar": "وَمَا عَابَ النَّبِيُّ ﷺ طَعَامًا قَطُّ.",
-       "en": "The Prophet ﷺ never criticised food at all.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:5409"
-       }
-      },
-      {
-       "ar": "إِنِ اشْتَهَاهُ أَكَلَهُ، وَإِنْ كَرِهَهُ تَرَكَهُ وَلَمْ يَعِبْهُ.",
-       "en": "If he desired it he ate it, and if he disliked it he left it and did not criticise it."
-      },
-      {
-       "ar": "فَنَحْنُ لَا نَقُولُ: هَذَا طَعَامٌ رَدِيءٌ، بَلْ نَتْرُكُهُ بِأَدَبٍ.",
-       "en": "We do not say: this food is bad; rather we leave it politely."
-      },
-      {
-       "ar": "وَجَاءَ ضَيْفٌ إِلَى أَهْلِ بَيْتٍ مِنَ الأَنْصَارِ، فَقَدَّمُوا لَهُ طَعَامَهُمْ.",
-       "en": "A guest came to a household of the Ansar, and they offered him their food."
-      },
-      {
-       "ar": "وَكَانَ فِي البَيْتِ طَعَامٌ قَلِيلٌ، فَأَطْفَأُوا السِّرَاجَ.",
-       "en": "There was little food in the house, so they put out the lamp."
-      },
-      {
-       "ar": "حَتَّى لَا يَرَى الضَّيْفُ أَنَّهُمْ لَا يَأْكُلُونَ مَعَهُ.",
-       "en": "So that the guest would not see that they were not eating with him."
-      },
-      {
-       "ar": "فَأَثْنَى اللهُ عَلَيْهِمْ، لِأَنَّهُمْ يُؤْثِرُونَ غَيْرَهُمْ عَلَى أَنْفُسِهِمْ وَفِيهِمْ حَاجَةٌ.",
-       "en": "Allah praised them, because they prefer others over themselves while they themselves are in need."
-      },
-      {
-       "ar": "فَالإِيثَارُ أَنْ تُعْطِيَ أَخَاكَ وَأَنْتَ مُحْتَاجٌ.",
-       "en": "Selflessness is that you give your brother while you are in need."
-      },
-      {
-       "ar": "وَقَالَ اللهُ تَعَالَى: ۞ يَٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍۢ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ",
-       "en": "And Allah said: and eat and drink, but be not excessive. Indeed, He likes not those who commit excess."
-      },
-      {
-       "ar": "فَنَأْكُلُ مَا يَكْفِينَا وَلَا نَرْمِي الطَّعَامَ.",
-       "en": "We eat what is enough for us and we do not throw food away."
-      },
-      {
-       "ar": "وَنُطْعِمُ الفَقِيرَ وَنُهْدِي الجَارَ.",
-       "en": "We feed the poor and give a gift to the neighbour."
-      },
-      {
-       "ar": "فَالكَرَمُ مِنْ أَخْلَاقِ الأَنْصَارِ، وَالشُّكْرُ مِنْ أَخْلَاقِ المُؤْمِنِ.",
-       "en": "Generosity is among the manners of the Ansar, and thankfulness among the manners of the believer."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-13",
@@ -23682,8 +23854,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-d01-01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، أَهْلًا بِكَ فِي بَيْتِنَا الجَدِيدِ.",
@@ -24417,6 +24588,146 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "البَيْتُ الَّذِي يُذْكَرُ اللهُ فِيهِ",
+      "en": "The house where Allah is remembered"
+     },
+     "lines": [
+      {
+       "ar": "قَالَ النَّبِيُّ ﷺ: مَثَلُ البَيْتِ الَّذِي يُذْكَرُ اللهُ فِيهِ وَالبَيْتِ الَّذِي لَا يُذْكَرُ اللهُ فِيهِ كَمَثَلِ الحَيِّ وَالمَيِّتِ.",
+       "en": "The Prophet ﷺ said: the house in which Allah is remembered and the house in which Allah is not remembered are like the living and the dead."
+      },
+      {
+       "ar": "فَالبَيْتُ الَّذِي فِيهِ قُرْآنٌ وَصَلَاةٌ بَيْتٌ حَيٌّ.",
+       "en": "The house in which there is Quran and prayer is a living house."
+      },
+      {
+       "ar": "وَالبَيْتُ الَّذِي لَا ذِكْرَ فِيهِ بَيْتٌ مَيِّتٌ وَإِنْ كَانَ جَمِيلًا.",
+       "en": "The house with no remembrance in it is a dead house, even if it is beautiful."
+      },
+      {
+       "ar": "فَاجْعَلْ فِي بَيْتِكَ ذِكْرًا وَقِرَاءَةً.",
+       "en": "So put remembrance and recitation in your house."
+      }
+     ],
+     "takeaway": {
+      "ar": "ذِكْرُ اللهِ حَيَاةُ البَيْتِ، وَالجَمَالُ وَحْدَهُ لَا يُحْيِيهِ.",
+      "en": "The remembrance of Allah is the life of the house, and beauty alone does not give it life."
+     },
+     "glossary": [
+      {
+       "ar": "مَثَلُ",
+       "en": "the likeness of"
+      },
+      {
+       "ar": "الحَيِّ",
+       "en": "the living"
+      },
+      {
+       "ar": "المَيِّتِ",
+       "en": "the dead"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "بِمَاذَا شَبَّهَ النَّبِيُّ ﷺ البَيْتَ الَّذِي يُذْكَرُ اللهُ فِيهِ؟",
+       "en": "To what did the Prophet ﷺ compare the house where Allah is remembered?",
+       "answer": {
+        "ar": "بِالحَيِّ.",
+        "en": "To the living."
+       }
+      },
+      {
+       "ar": "وَالَّذِي لَا يُذْكَرُ فِيهِ؟",
+       "en": "And the one where He is not remembered?",
+       "answer": {
+        "ar": "بِالمَيِّتِ.",
+        "en": "To the dead."
+       }
+      },
+      {
+       "ar": "مَاذَا نَجْعَلُ فِي بُيُوتِنَا؟",
+       "en": "What do we put in our houses?",
+       "answer": {
+        "ar": "ذِكْرًا وَقِرَاءَةً.",
+        "en": "Remembrance and recitation."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "مَا زَالَ جِبْرِيلُ يُوصِينِي بِالجَارِ",
+      "en": "Gabriel kept advising me about the neighbour"
+     },
+     "lines": [
+      {
+       "ar": "قَالَ النَّبِيُّ ﷺ: مَا زَالَ جِبْرِيلُ يُوصِينِي بِالجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ.",
+       "en": "The Prophet ﷺ said: Gabriel kept advising me about the neighbour until I thought he would make him an heir."
+      },
+      {
+       "ar": "فَلِلْجَارِ حَقٌّ عَلَى جَارِهِ.",
+       "en": "So the neighbour has a right over his neighbour."
+      },
+      {
+       "ar": "لَا تُؤْذِهِ بِيَدٍ وَلَا بِلِسَانٍ.",
+       "en": "Do not harm him with hand or tongue."
+      },
+      {
+       "ar": "وَأَحْسِنْ إِلَيْهِ تَكْسَبْ أَجْرًا وَمَحَبَّةً.",
+       "en": "And treat him well and you will gain reward and love."
+      }
+     ],
+     "takeaway": {
+      "ar": "الجَارُ أَقْرَبُ شَاهِدٍ عَلَيْكَ، فَأَحْسِنْ إِلَيْهِ.",
+      "en": "The neighbour is the nearest witness over you, so treat him well."
+     },
+     "glossary": [
+      {
+       "ar": "يُوصِينِي",
+       "en": "he advises me"
+      },
+      {
+       "ar": "سَيُوَرِّثُهُ",
+       "en": "he will make him an heir"
+      },
+      {
+       "ar": "تُؤْذِهِ",
+       "en": "you harm him"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "بِمَاذَا أَوْصَى جِبْرِيلُ النَّبِيَّ ﷺ؟",
+       "en": "About what did Gabriel advise the Prophet ﷺ?",
+       "answer": {
+        "ar": "بِالجَارِ.",
+        "en": "The neighbour."
+       }
+      },
+      {
+       "ar": "مَاذَا ظَنَّ النَّبِيُّ ﷺ؟",
+       "en": "What did the Prophet ﷺ think?",
+       "answer": {
+        "ar": "أَنَّهُ سَيُوَرِّثُهُ.",
+        "en": "That he would make him an heir."
+       }
+      },
+      {
+       "ar": "مَاذَا لَا نَفْعَلُ بِالجَارِ؟",
+       "en": "What do we not do to the neighbour?",
+       "answer": {
+        "ar": "لَا نُؤْذِيهِ بِيَدٍ وَلَا بِلِسَانٍ.",
+        "en": "We do not harm him with hand or tongue."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "16:80",
     "surah": "An-Nahl",
@@ -24897,140 +25208,7 @@
     "total": 355,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 28 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 355 كَلِمَةً.",
     "en": "You have learned 28 new words in this lesson, and your total is now 355."
-   },
-   "extra_vocab": [
-    {
-     "ar": "سَكَن",
-     "en": "a dwelling",
-     "pron": "sakan"
-    },
-    {
-     "ar": "صَالَة",
-     "en": "a living room",
-     "pron": "ṣāla",
-     "audio": "a1-13-w27.mp3"
-    },
-    {
-     "ar": "مَطْبَخ",
-     "en": "a kitchen",
-     "pron": "maṭbakh",
-     "audio": "a1-13-w03.mp3"
-    },
-    {
-     "ar": "جَار",
-     "en": "a neighbour",
-     "pron": "jār"
-    },
-    {
-     "ar": "يُوَرِّثُهُ",
-     "en": "he inherits it",
-     "pron": "yuwarrithuhu"
-    },
-    {
-     "ar": "نُرَتِّبُ",
-     "en": "we tidy",
-     "pron": "nurattibu"
-    },
-    {
-     "ar": "بَيْت",
-     "en": "a house",
-     "pron": "bayt",
-     "audio": "a1-01-w23.mp3"
-    },
-    {
-     "ar": "غُرْفَة",
-     "en": "a room",
-     "pron": "ghurfa",
-     "audio": "a1-07-w07.mp3"
-    },
-    {
-     "ar": "نَظَافَة",
-     "en": "cleanliness",
-     "pron": "naẓāfa",
-     "audio": "a1-16-w26.mp3"
-    },
-    {
-     "ar": "أَمَانَة",
-     "en": "a trust",
-     "pron": "amāna"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "البَيْتُ سَكَنٌ وَرَاحَةٌ، فِيهِ الصَّالَةُ وَالمَطْبَخُ وَغُرْفَةُ النَّوْمِ.",
-       "en": "The house is a place of rest and comfort; in it are the hall, the kitchen and the bedroom."
-      },
-      {
-       "ar": "نَدْخُلُ البَيْتَ فَنَقُولُ: السَّلَامُ عَلَيْكُمْ.",
-       "en": "We enter the house and say: peace be upon you."
-      },
-      {
-       "ar": "وَنَخْلَعُ الحِذَاءَ عِنْدَ البَابِ، وَنَغْسِلُ أَيْدِيَنَا.",
-       "en": "We take off our shoes at the door, and wash our hands."
-      },
-      {
-       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَثَلُ البَيْتِ الَّذِي يُذْكَرُ اللهُ فِيهِ وَالبَيْتِ الَّذِي لَا يُذْكَرُ اللهُ فِيهِ كَمَثَلِ الحَيِّ وَالمَيِّتِ.",
-       "en": "The Prophet ﷺ said: the house in which Allah is remembered and the house in which Allah is not remembered are like the living and the dead.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/muslim:779"
-       }
-      },
-      {
-       "ar": "فَنُصَلِّي فِي البَيْتِ، وَنَقْرَأُ القُرْآنَ، وَنُسَبِّحُ.",
-       "en": "We pray in the house, read the Quran, and glorify Allah."
-      },
-      {
-       "ar": "وَقَالَ ﷺ: مَا زَالَ جِبْرِيلُ يُوصِينِي بِالجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ.",
-       "en": "He ﷺ said: Jibril kept advising me about the neighbour until I thought he would make him an heir.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:6014"
-       }
-      },
-      {
-       "ar": "فَنُحْسِنُ إِلَى جَارِنَا، وَنُهْدِي لَهُ، وَنَسْأَلُ عَنْهُ إِذَا مَرِضَ.",
-       "en": "We treat our neighbour well, give him gifts, and ask after him when he is ill."
-      },
-      {
-       "ar": "وَنُحَافِظُ عَلَى نَظَافَةِ البَيْتِ، فَالطُّهُورُ شَطْرُ الإِيمَانِ.",
-       "en": "We keep the house clean, for purity is half of faith."
-      },
-      {
-       "ar": "وَلَا نَرْفَعُ الصَّوْتَ فِي البَيْتِ، وَنَحْتَرِمُ كِبَارَنَا.",
-       "en": "We do not raise our voices in the house, and we respect our elders."
-      },
-      {
-       "ar": "وَنُسَاعِدُ فِي المَطْبَخِ وَنُرَتِّبُ الصَّالَةَ.",
-       "en": "We help in the kitchen and tidy the hall."
-      },
-      {
-       "ar": "وَأَمْنُ البَيْتِ نِعْمَةٌ كَبِيرَةٌ نَشْكُرُ اللهَ عَلَيْهَا.",
-       "en": "The safety of the house is a great blessing for which we thank Allah."
-      },
-      {
-       "ar": "وَالرَّاحَةُ فِيهِ نِعْمَةٌ، فَلَا نُضِيعُهَا فِي غَيْرِ طَاعَةٍ.",
-       "en": "Rest in it is a blessing, so we do not waste it in what is not obedience."
-      },
-      {
-       "ar": "فَاجْعَلْ بَيْتَكَ مَسْجِدًا صَغِيرًا يُسْمَعُ فِيهِ القُرْآنُ.",
-       "en": "Make your house a small mosque in which the Quran is heard."
-      },
-      {
-       "ar": "وَأَكْرِمْ جَارَكَ، فَإِنَّ الجَارَ أَقْرَبُ النَّاسِ إِلَيْكَ دَارًا.",
-       "en": "Honour your neighbour, for the neighbour is the closest of people to you in dwelling."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-14",
@@ -26352,6 +26530,146 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "الرَّجُلُ الَّذِي رَأَى الهِلَالَ",
+      "en": "The man who saw the crescent"
+     },
+     "lines": [
+      {
+       "ar": "جَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ فَقَالَ: رَأَيْتُ الهِلَالَ.",
+       "en": "A man came to the Prophet ﷺ and said: I have seen the crescent."
+      },
+      {
+       "ar": "فَأَشْهَدَهُ النَّبِيُّ ﷺ أَنْ لَا إِلَهَ إِلَّا اللهُ، ثُمَّ أَمَرَ النَّاسَ بِالصِّيَامِ.",
+       "en": "The Prophet ﷺ had him testify that there is no god but Allah, then he ordered the people to fast."
+      },
+      {
+       "ar": "فَبِشَهَادَةِ رَجُلٍ وَاحِدٍ يَبْدَأُ الشَّهْرُ.",
+       "en": "So by the testimony of one man the month begins."
+      },
+      {
+       "ar": "وَالمُسْلِمُونَ يَصُومُونَ وَيُفْطِرُونَ عَلَى رُؤْيَةِ الهِلَالِ.",
+       "en": "The Muslims fast and break the fast by the sighting of the crescent."
+      }
+     ],
+     "takeaway": {
+      "ar": "الشَّهْرُ بِالهِلَالِ، وَالعَمَلُ بِاليَقِينِ.",
+      "en": "The month is by the crescent, and action is by certainty."
+     },
+     "glossary": [
+      {
+       "ar": "الهِلَالَ",
+       "en": "the crescent"
+      },
+      {
+       "ar": "أَشْهَدَهُ",
+       "en": "he had him testify"
+      },
+      {
+       "ar": "يُفْطِرُونَ",
+       "en": "they break the fast"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا قَالَ الرَّجُلُ؟",
+       "en": "What did the man say?",
+       "answer": {
+        "ar": "رَأَيْتُ الهِلَالَ.",
+        "en": "I have seen the crescent."
+       }
+      },
+      {
+       "ar": "مَاذَا أَمَرَ النَّبِيُّ ﷺ بَعْدَ الشَّهَادَةِ؟",
+       "en": "What did the Prophet ﷺ order after the testimony?",
+       "answer": {
+        "ar": "أَمَرَ بِالصِّيَامِ.",
+        "en": "He ordered fasting."
+       }
+      },
+      {
+       "ar": "بِمَاذَا يَبْدَأُ الشَّهْرُ؟",
+       "en": "By what does the month begin?",
+       "answer": {
+        "ar": "بِرُؤْيَةِ الهِلَالِ.",
+        "en": "By sighting the crescent."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "أَوَّلُ يَوْمٍ فِي الجُمُعَةِ",
+      "en": "The first day in Friday"
+     },
+     "lines": [
+      {
+       "ar": "فِي الجُمُعَةِ خُلِقَ آدَمُ عَلَيْهِ السَّلَامُ.",
+       "en": "On Friday Adam, peace be upon him, was created."
+      },
+      {
+       "ar": "وَفِي الجُمُعَةِ أُدْخِلَ الجَنَّةَ، وَفِي الجُمُعَةِ أُخْرِجَ مِنْهَا.",
+       "en": "On Friday he was admitted to the garden, and on Friday he was taken out of it."
+      },
+      {
+       "ar": "وَفِيهِ تَقُومُ السَّاعَةُ.",
+       "en": "And on it the Hour will come."
+      },
+      {
+       "ar": "فَالجُمُعَةُ أَعْظَمُ أَيَّامِ الأُسْبُوعِ.",
+       "en": "So Friday is the greatest day of the week."
+      }
+     ],
+     "takeaway": {
+      "ar": "اجْعَلْ يَوْمَ الجُمُعَةِ لِلصَّلَاةِ وَالقُرْآنِ وَالزِّيَارَةِ.",
+      "en": "Make Friday a day for prayer, the Quran and visiting."
+     },
+     "glossary": [
+      {
+       "ar": "أُخْرِجَ",
+       "en": "he was taken out"
+      },
+      {
+       "ar": "تَقُومُ السَّاعَةُ",
+       "en": "the Hour will come"
+      },
+      {
+       "ar": "أَعْظَمُ",
+       "en": "greatest"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَتَى خُلِقَ آدَمُ؟",
+       "en": "When was Adam created?",
+       "answer": {
+        "ar": "فِي يَوْمِ الجُمُعَةِ.",
+        "en": "On Friday."
+       }
+      },
+      {
+       "ar": "مَتَى تَقُومُ السَّاعَةُ؟",
+       "en": "When will the Hour come?",
+       "answer": {
+        "ar": "فِي يَوْمِ الجُمُعَةِ.",
+        "en": "On Friday."
+       }
+      },
+      {
+       "ar": "مَاذَا نَجْعَلُ يَوْمَ الجُمُعَةِ؟",
+       "en": "What do we make Friday for?",
+       "answer": {
+        "ar": "لِلصَّلَاةِ وَالقُرْآنِ وَالزِّيَارَةِ.",
+        "en": "For prayer, the Quran and visiting."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "2:189",
     "surah": "Al-Baqara",
@@ -26861,149 +27179,7 @@
     "total": 388,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 33 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 388 كَلِمَةً.",
     "en": "You have learned 33 new words in this lesson, and your total is now 388."
-   },
-   "extra_vocab": [
-    {
-     "ar": "هِلَال",
-     "en": "a crescent",
-     "pron": "hilāl"
-    },
-    {
-     "ar": "تَقْوِيم",
-     "en": "a calendar",
-     "pron": "taqwīm"
-    },
-    {
-     "ar": "يَمْضِي",
-     "en": "it passes",
-     "pron": "yamḍī"
-    },
-    {
-     "ar": "نَغْتَسِلُ",
-     "en": "we bathe",
-     "pron": "naghtasilu"
-    },
-    {
-     "ar": "شَوَّال",
-     "en": "Shawwal",
-     "pron": "shawwāl",
-     "audio": "a1-14-w14.mp3"
-    },
-    {
-     "ar": "اغْتَنِمْ",
-     "en": "take the opportunity",
-     "pron": "ightanim"
-    },
-    {
-     "ar": "أُسْبُوع",
-     "en": "a week",
-     "pron": "usbūʿ",
-     "audio": "a1-14-w02.mp3"
-    },
-    {
-     "ar": "يَوْم",
-     "en": "a day",
-     "pron": "yawm",
-     "audio": "a1-05-w19.mp3"
-    },
-    {
-     "ar": "جُمُعَة",
-     "en": "Friday",
-     "pron": "jumuʿa",
-     "audio": "a1-16-w22.mp3"
-    },
-    {
-     "ar": "صَوْم",
-     "en": "fasting",
-     "pron": "ṣawm",
-     "audio": "a1-16-w18.mp3"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "أَيَّامُ الأُسْبُوعِ: السَّبْتُ، الأَحَدُ، الاِثْنَيْنِ، الثُّلَاثَاءُ، الأَرْبِعَاءُ، الخَمِيسُ، الجُمُعَةُ.",
-       "en": "The days of the week: Saturday, Sunday, Monday, Tuesday, Wednesday, Thursday, Friday."
-      },
-      {
-       "ar": "وَالسَّنَةُ اثْنَا عَشَرَ شَهْرًا، وَالشَّهْرُ يَبْدَأُ بِرُؤْيَةِ الهِلَالِ.",
-       "en": "The year is twelve months, and the month begins with the sighting of the crescent."
-      },
-      {
-       "ar": "وَجَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ فَقَالَ: إِنِّي رَأَيْتُ الهِلَالَ.",
-       "en": "A man came to the Prophet ﷺ and said: I have seen the crescent.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/abudawud:2340"
-       }
-      },
-      {
-       "ar": "فَشَهِدَ أَنَّهُ رَأَى الهِلَالَ، فَأَمَرَ النَّبِيُّ ﷺ النَّاسَ بِالصِّيَامِ.",
-       "en": "He testified that he had seen the crescent, and the Prophet ﷺ ordered the people to fast.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/abudawud:2340"
-       }
-      },
-      {
-       "ar": "وَقَالَ ﷺ: خَيْرُ يَوْمٍ طَلَعَتْ عَلَيْهِ الشَّمْسُ يَوْمُ الجُمُعَةِ.",
-       "en": "He ﷺ said: the best day on which the sun has risen is Friday.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/muslim:854a"
-       }
-      },
-      {
-       "ar": "فِي الجُمُعَةِ نَغْتَسِلُ، وَنَلْبَسُ أَحْسَنَ ثِيَابِنَا، وَنَذْهَبُ إِلَى الصَّلَاةِ.",
-       "en": "On Friday we wash, wear our best clothes, and go to the prayer."
-      },
-      {
-       "ar": "وَنَقُولُ: اليَوْمَ الأَحَدُ، وَغَدًا الاِثْنَيْنِ.",
-       "en": "We say: today is Sunday, and tomorrow is Monday."
-      },
-      {
-       "ar": "وَنَنْظُرُ فِي التَّقْوِيمِ لِنَعْرِفَ التَّارِيخَ.",
-       "en": "We look at the calendar to know the date."
-      },
-      {
-       "ar": "وَفِي رَمَضَانَ نَصُومُ، وَفِي شَوَّالٍ نَصُومُ سِتَّةَ أَيَّامٍ.",
-       "en": "In Ramadan we fast, and in Shawwal we fast six days."
-      },
-      {
-       "ar": "وَالشَّهْرُ يَبْدَأُ وَيَنْتَهِي، وَالعَامُ يَمْضِي سَرِيعًا.",
-       "en": "The month begins and ends, and the year passes quickly."
-      },
-      {
-       "ar": "فَنَعُدُّ أَيَّامَنَا وَلَا نُضِيعُهَا.",
-       "en": "We count our days and do not waste them."
-      },
-      {
-       "ar": "وَالأَيَّامُ لَا تَرْجِعُ، فَالعَمَلُ الصَّالِحُ هُوَ الَّذِي يَبْقَى.",
-       "en": "Days do not come back; the good deed is what remains."
-      },
-      {
-       "ar": "فَاغْتَنِمْ يَوْمَكَ قَبْلَ أَنْ يَمْضِيَ.",
-       "en": "Take hold of your day before it passes."
-      },
-      {
-       "ar": "وَنَقُولُ: أَذْهَبُ إِلَى المَسْجِدِ يَوْمَ الجُمُعَةِ، وَأَزُورُ أُسْرَتِي يَوْمَ السَّبْتِ.",
-       "en": "We say: I go to the mosque on Friday, and I visit my family on Saturday."
-      },
-      {
-       "ar": "وَاجْعَلْ فِي كُلِّ يَوْمٍ قُرْآنًا وَصَدَقَةً وَصِلَةَ رَحِمٍ.",
-       "en": "Put in every day Quran, charity, and keeping ties with kin."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-15",
@@ -27524,8 +27700,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-s01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، مَتَى الاِجْتِمَاعُ؟",
@@ -28259,6 +28434,146 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "اغْتَنِمْ خَمْسًا",
+      "en": "Take hold of five"
+     },
+     "lines": [
+      {
+       "ar": "قَالَ النَّبِيُّ ﷺ لِرَجُلٍ: اغْتَنِمْ خَمْسًا قَبْلَ خَمْسٍ.",
+       "en": "The Prophet ﷺ said to a man: take hold of five before five."
+      },
+      {
+       "ar": "شَبَابَكَ قَبْلَ هَرَمِكَ، وَصِحَّتَكَ قَبْلَ سُقْمِكَ.",
+       "en": "Your youth before your old age, your health before your illness."
+      },
+      {
+       "ar": "وَغِنَاكَ قَبْلَ فَقْرِكَ، وَفَرَاغَكَ قَبْلَ شُغْلِكَ.",
+       "en": "Your wealth before your poverty, your free time before your occupation."
+      },
+      {
+       "ar": "وَحَيَاتَكَ قَبْلَ مَوْتِكَ.",
+       "en": "And your life before your death."
+      }
+     ],
+     "takeaway": {
+      "ar": "الوَقْتُ وَالصِّحَّةُ نِعْمَتَانِ، وَالمَغْبُونُ مَنْ أَضَاعَهُمَا.",
+      "en": "Time and health are two blessings, and the loser is the one who wastes them."
+     },
+     "glossary": [
+      {
+       "ar": "اغْتَنِمْ",
+       "en": "take hold of"
+      },
+      {
+       "ar": "هَرَمِكَ",
+       "en": "your old age"
+      },
+      {
+       "ar": "سُقْمِكَ",
+       "en": "your illness"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "كَمْ نِعْمَةً ذَكَرَ النَّبِيُّ ﷺ؟",
+       "en": "How many blessings did the Prophet ﷺ mention?",
+       "answer": {
+        "ar": "خَمْسًا.",
+        "en": "Five."
+       }
+      },
+      {
+       "ar": "مَا بَعْدَ الشَّبَابِ؟",
+       "en": "What comes after youth?",
+       "answer": {
+        "ar": "الهَرَمُ.",
+        "en": "Old age."
+       }
+      },
+      {
+       "ar": "مَا بَعْدَ الفَرَاغِ؟",
+       "en": "What comes after free time?",
+       "answer": {
+        "ar": "الشُّغْلُ.",
+        "en": "Occupation."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "بُورِكَ لِأُمَّتِي فِي بُكُورِهَا",
+      "en": "Blessed is my nation in its early rising"
+     },
+     "lines": [
+      {
+       "ar": "دَعَا النَّبِيُّ ﷺ لِأُمَّتِهِ بِالبَرَكَةِ فِي أَوَّلِ النَّهَارِ.",
+       "en": "The Prophet ﷺ prayed for his nation for blessing at the start of the day."
+      },
+      {
+       "ar": "وَكَانَ تَاجِرٌ مِنْ أَصْحَابِهِ يَبْدَأُ عَمَلَهُ بَعْدَ الفَجْرِ.",
+       "en": "A merchant among his companions would begin his work after dawn."
+      },
+      {
+       "ar": "فَكَثُرَ مَالُهُ وَبُورِكَ لَهُ.",
+       "en": "So his wealth increased and he was blessed in it."
+      },
+      {
+       "ar": "فَالبُكُورُ بَرَكَةٌ فِي الوَقْتِ وَالعَمَلِ.",
+       "en": "So early rising is a blessing in time and in work."
+      }
+     ],
+     "takeaway": {
+      "ar": "ابْدَأْ يَوْمَكَ بَعْدَ الفَجْرِ، فَالبَرَكَةُ فِي البُكُورِ.",
+      "en": "Begin your day after dawn, for blessing is in early rising."
+     },
+     "glossary": [
+      {
+       "ar": "بُكُورِهَا",
+       "en": "its early rising"
+      },
+      {
+       "ar": "دَعَا",
+       "en": "he prayed"
+      },
+      {
+       "ar": "بُورِكَ",
+       "en": "it was blessed"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "بِمَاذَا دَعَا النَّبِيُّ ﷺ لِأُمَّتِهِ؟",
+       "en": "What did the Prophet ﷺ pray for his nation?",
+       "answer": {
+        "ar": "بِالبَرَكَةِ فِي أَوَّلِ النَّهَارِ.",
+        "en": "Blessing at the start of the day."
+       }
+      },
+      {
+       "ar": "مَتَى بَدَأَ التَّاجِرُ عَمَلَهُ؟",
+       "en": "When did the merchant begin his work?",
+       "answer": {
+        "ar": "بَعْدَ الفَجْرِ.",
+        "en": "After dawn."
+       }
+      },
+      {
+       "ar": "مَاذَا كَانَتِ النَّتِيجَةُ؟",
+       "en": "What was the result?",
+       "answer": {
+        "ar": "كَثُرَ مَالُهُ وَبُورِكَ لَهُ.",
+        "en": "His wealth increased and he was blessed."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "103:1",
     "surah": "Al-Asr",
@@ -28739,137 +29054,7 @@
     "total": 414,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 414 كَلِمَةً.",
     "en": "You have learned 26 new words in this lesson, and your total is now 414."
-   },
-   "extra_vocab": [
-    {
-     "ar": "وَقْت",
-     "en": "time",
-     "pron": "waqt",
-     "audio": "a1-15-w01.mp3"
-    },
-    {
-     "ar": "بُكُور",
-     "en": "early rising",
-     "pron": "bukūr"
-    },
-    {
-     "ar": "هَرَم",
-     "en": "old age",
-     "pron": "haram"
-    },
-    {
-     "ar": "سَقَم",
-     "en": "illness",
-     "pron": "saqam"
-    },
-    {
-     "ar": "فَرَاغ",
-     "en": "free time",
-     "pron": "farāgh"
-    },
-    {
-     "ar": "نَشِيط",
-     "en": "active",
-     "pron": "nashīṭ"
-    },
-    {
-     "ar": "يَرْجِعُ",
-     "en": "it returns",
-     "pron": "yarjiʿu"
-    },
-    {
-     "ar": "مَال",
-     "en": "wealth",
-     "pron": "māl"
-    },
-    {
-     "ar": "عَمَل",
-     "en": "work",
-     "pron": "ʿamal",
-     "audio": "a1-14-w18.mp3"
-    },
-    {
-     "ar": "غَفْلَة",
-     "en": "heedlessness",
-     "pron": "ghafla"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "الوَقْتُ أَغْلَى مِنَ المَالِ، لِأَنَّهُ لَا يَرْجِعُ.",
-       "en": "Time is more precious than money, because it does not come back."
-      },
-      {
-       "ar": "نَقُولُ: كَمِ السَّاعَةُ؟ فَيُقَالُ: الثَّالِثَةُ عَصْرًا.",
-       "en": "We say: what is the time? It is said: three in the afternoon."
-      },
-      {
-       "ar": "نَسْتَيْقِظُ مُبَكِّرًا، وَنُصَلِّي الفَجْرَ، وَنَذْهَبُ إِلَى العَمَلِ.",
-       "en": "We wake early, pray the dawn prayer, and go to work."
-      },
-      {
-       "ar": "وَقَالَ النَّبِيُّ ﷺ: بُورِكَ لِأُمَّتِي فِي بُكُورِهَا.",
-       "en": "The Prophet ﷺ said: blessing has been placed for my nation in its early rising.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/tirmidhi:1212"
-       }
-      },
-      {
-       "ar": "فَالبُكُورُ بَرَكَةٌ فِي الرِّزْقِ وَالعَمَلِ.",
-       "en": "Early rising is a blessing in provision and work."
-      },
-      {
-       "ar": "وَقَالَ ﷺ: نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالفَرَاغُ.",
-       "en": "He ﷺ said: two blessings many people are cheated of: health and free time.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:6412"
-       }
-      },
-      {
-       "ar": "فَالصِّحَّةُ قَبْلَ السَّقَمِ، وَالفَرَاغُ قَبْلَ الشُّغْلِ، وَالشَّبَابُ قَبْلَ الهَرَمِ.",
-       "en": "So health before illness, free time before busyness, and youth before old age."
-      },
-      {
-       "ar": "فَنَعْمَلُ فِي الفَرَاغِ وَلَا نُضِيعُهُ فِي اللَّهْوِ.",
-       "en": "We work in our free time and do not waste it in idle play."
-      },
-      {
-       "ar": "وَاليَوْمُ سَاعَاتٌ: سَاعَةٌ لِلصَّلَاةِ، وَسَاعَةٌ لِلْعَمَلِ، وَسَاعَةٌ لِلْأَهْلِ.",
-       "en": "The day is hours: an hour for prayer, an hour for work, and an hour for family."
-      },
-      {
-       "ar": "وَنَنَامُ مُبَكِّرًا لِنَسْتَيْقِظَ نَشِيطِينَ.",
-       "en": "We sleep early so that we wake up active."
-      },
-      {
-       "ar": "وَالسَّاعَةُ فِي يَدِنَا، نَنْظُرُ إِلَيْهَا كَثِيرًا.",
-       "en": "The clock is in our hand; we look at it often."
-      },
-      {
-       "ar": "وَمَنْ نَظَّمَ وَقْتَهُ نَجَحَ فِي عَمَلِهِ.",
-       "en": "Whoever organises his time succeeds in his work."
-      },
-      {
-       "ar": "فَلَا تُؤَخِّرْ عَمَلَ اليَوْمِ إِلَى الغَدِ.",
-       "en": "Do not delay today's work to tomorrow."
-      },
-      {
-       "ar": "وَاذْكُرِ اللهَ فِي كُلِّ سَاعَةٍ، فَالأَنْفَاسُ عَدَدٌ لَا يَزِيدُ.",
-       "en": "Remember Allah in every hour, for breaths are a count that does not increase."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-16",
@@ -29386,8 +29571,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-d01-01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، أَيُّ صَلَاةٍ هَذِهِ؟",
@@ -30136,6 +30320,146 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "النَّهْرُ عَلَى البَابِ",
+      "en": "The river at the door"
+     },
+     "lines": [
+      {
+       "ar": "ضَرَبَ النَّبِيُّ ﷺ لِأَصْحَابِهِ مَثَلًا فِي الصَّلَوَاتِ الخَمْسِ.",
+       "en": "The Prophet ﷺ gave his companions a likeness about the five prayers."
+      },
+      {
+       "ar": "نَهْرٌ عَلَى بَابِ أَحَدِكُمْ يَغْتَسِلُ مِنْهُ خَمْسَ مَرَّاتٍ.",
+       "en": "A river at the door of one of you, bathing in it five times."
+      },
+      {
+       "ar": "فَلَا يَبْقَى مِنْ دَرَنِهِ شَيْءٌ.",
+       "en": "So nothing of his dirt remains."
+      },
+      {
+       "ar": "وَكَذَلِكَ الصَّلَوَاتُ تَمْحُو الخَطَايَا.",
+       "en": "Likewise the prayers erase sins."
+      }
+     ],
+     "takeaway": {
+      "ar": "الصَّلَاةُ غُسْلٌ لِلْقَلْبِ كُلَّ يَوْمٍ خَمْسَ مَرَّاتٍ.",
+      "en": "Prayer is a washing of the heart five times every day."
+     },
+     "glossary": [
+      {
+       "ar": "ضَرَبَ مَثَلًا",
+       "en": "he gave a likeness"
+      },
+      {
+       "ar": "دَرَنِهِ",
+       "en": "his dirt"
+      },
+      {
+       "ar": "تَمْحُو",
+       "en": "it erases"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَا المَثَلُ الَّذِي ضَرَبَهُ النَّبِيُّ ﷺ؟",
+       "en": "What likeness did the Prophet ﷺ give?",
+       "answer": {
+        "ar": "نَهْرٌ عَلَى البَابِ.",
+        "en": "A river at the door."
+       }
+      },
+      {
+       "ar": "كَمْ مَرَّةً يَغْتَسِلُ مِنْهُ؟",
+       "en": "How many times does he bathe in it?",
+       "answer": {
+        "ar": "خَمْسَ مَرَّاتٍ.",
+        "en": "Five times."
+       }
+      },
+      {
+       "ar": "مَاذَا تَفْعَلُ الصَّلَوَاتُ؟",
+       "en": "What do the prayers do?",
+       "answer": {
+        "ar": "تَمْحُو الخَطَايَا.",
+        "en": "They erase sins."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "الرَّجُلُ الَّذِي صَلَّى سَرِيعًا",
+      "en": "The man who prayed quickly"
+     },
+     "lines": [
+      {
+       "ar": "دَخَلَ رَجُلٌ المَسْجِدَ فَصَلَّى سَرِيعًا ثُمَّ سَلَّمَ.",
+       "en": "A man entered the mosque and prayed quickly, then gave the greeting."
+      },
+      {
+       "ar": "فَقَالَ لَهُ النَّبِيُّ ﷺ: اِرْجِعْ فَصَلِّ، فَإِنَّكَ لَمْ تُصَلِّ.",
+       "en": "The Prophet ﷺ said to him: go back and pray, for you have not prayed."
+      },
+      {
+       "ar": "فَعَلَ ذَلِكَ ثَلَاثَ مَرَّاتٍ.",
+       "en": "He did that three times."
+      },
+      {
+       "ar": "ثُمَّ عَلَّمَهُ النَّبِيُّ ﷺ الوُضُوءَ وَالطُّمَأْنِينَةَ فِي الصَّلَاةِ.",
+       "en": "Then the Prophet ﷺ taught him ablution and calmness in prayer."
+      }
+     ],
+     "takeaway": {
+      "ar": "الصَّلَاةُ لَا تَكُونُ صَلَاةً بِغَيْرِ طُمَأْنِينَةٍ.",
+      "en": "Prayer is not prayer without calm."
+     },
+     "glossary": [
+      {
+       "ar": "سَلَّمَ",
+       "en": "he gave the closing greeting"
+      },
+      {
+       "ar": "اِرْجِعْ",
+       "en": "go back"
+      },
+      {
+       "ar": "الطُّمَأْنِينَةَ",
+       "en": "calm"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "كَيْفَ صَلَّى الرَّجُلُ؟",
+       "en": "How did the man pray?",
+       "answer": {
+        "ar": "سَرِيعًا.",
+        "en": "Quickly."
+       }
+      },
+      {
+       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ؟",
+       "en": "What did the Prophet ﷺ say?",
+       "answer": {
+        "ar": "اِرْجِعْ فَصَلِّ، فَإِنَّكَ لَمْ تُصَلِّ.",
+        "en": "Go back and pray, for you have not prayed."
+       }
+      },
+      {
+       "ar": "كَمْ مَرَّةً أَعَادَ؟",
+       "en": "How many times did he repeat?",
+       "answer": {
+        "ar": "ثَلَاثَ مَرَّاتٍ.",
+        "en": "Three times."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "2:43",
     "surah": "Al-Baqara",
@@ -30646,154 +30970,7 @@
     "total": 440,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 440 كَلِمَةً.",
     "en": "You have learned 26 new words in this lesson, and your total is now 440."
-   },
-   "extra_vocab": [
-    {
-     "ar": "فَرِيضَة",
-     "en": "an obligation",
-     "pron": "farīḍa"
-    },
-    {
-     "ar": "نَهْر",
-     "en": "a river",
-     "pron": "nahr"
-    },
-    {
-     "ar": "دَرَن",
-     "en": "dirt",
-     "pron": "daran"
-    },
-    {
-     "ar": "يَمْحُو",
-     "en": "it erases",
-     "pron": "yamḥū"
-    },
-    {
-     "ar": "طُمَأْنِينَة",
-     "en": "tranquillity",
-     "pron": "ṭumaʾnīna"
-    },
-    {
-     "ar": "يُحَاسَبُ",
-     "en": "he is reckoned with",
-     "pron": "yuḥāsabu"
-    },
-    {
-     "ar": "صَلَاة",
-     "en": "prayer",
-     "pron": "ṣalāh",
-     "audio": "a1-15-w19.mp3"
-    },
-    {
-     "ar": "فَجْر",
-     "en": "dawn prayer",
-     "pron": "fajr",
-     "audio": "a1-16-w02.mp3"
-    },
-    {
-     "ar": "مَغْرِب",
-     "en": "sunset prayer",
-     "pron": "maghrib",
-     "audio": "a1-15-w10.mp3"
-    },
-    {
-     "ar": "وُضُوء",
-     "en": "ablution",
-     "pron": "wuḍūʾ",
-     "audio": "a1-16-w10.mp3"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "الصَّلَوَاتُ الخَمْسُ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ: الفَجْرُ، الظُّهْرُ، العَصْرُ، المَغْرِبُ، العِشَاءُ.",
-       "en": "The five prayers are an obligation on every Muslim: dawn, noon, afternoon, sunset and night."
-      },
-      {
-       "ar": "نَتَوَضَّأُ قَبْلَ الصَّلَاةِ، ثُمَّ نُكَبِّرُ وَنُصَلِّي.",
-       "en": "We make ablution before the prayer, then say the takbir and pray."
-      },
-      {
-       "ar": "وَفِي الصَّلَاةِ نَقْرَأُ الفَاتِحَةَ، وَنَرْكَعُ، وَنَسْجُدُ.",
-       "en": "In the prayer we recite al-Fatihah, bow, and prostrate."
-      },
-      {
-       "ar": "وَقَالَ النَّبِيُّ ﷺ: أَرَأَيْتُمْ لَوْ أَنَّ نَهْرًا بِبَابِ أَحَدِكُمْ يَغْتَسِلُ مِنْهُ كُلَّ يَوْمٍ خَمْسَ مَرَّاتٍ، هَلْ يَبْقَى مِنْ دَرَنِهِ شَيْءٌ؟",
-       "en": "The Prophet ﷺ said: what do you think, if there were a river at the door of one of you in which he washed five times a day, would any dirt remain on him?",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:528"
-       }
-      },
-      {
-       "ar": "قَالُوا: لَا يَبْقَى مِنْ دَرَنِهِ شَيْءٌ.",
-       "en": "They said: no dirt would remain on him."
-      },
-      {
-       "ar": "قَالَ: فَذَلِكَ مَثَلُ الصَّلَوَاتِ الخَمْسِ، يَمْحُو اللهُ بِهِنَّ الخَطَايَا.",
-       "en": "He said: that is the likeness of the five prayers, by which Allah erases sins.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:528"
-       }
-      },
-      {
-       "ar": "فَالصَّلَاةُ تَغْسِلُ الذُّنُوبَ كَمَا يَغْسِلُ النَّهْرُ الدَّرَنَ.",
-       "en": "The prayer washes away sins as the river washes away dirt."
-      },
-      {
-       "ar": "وَجَاءَ رَجُلٌ فَصَلَّى سَرِيعًا، فَقَالَ لَهُ النَّبِيُّ ﷺ: ارْجِعْ فَصَلِّ، فَإِنَّكَ لَمْ تُصَلِّ.",
-       "en": "A man came and prayed quickly, and the Prophet ﷺ said to him: go back and pray, for you have not prayed.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:757"
-       }
-      },
-      {
-       "ar": "فَعَلَ ذَلِكَ ثَلَاثَ مَرَّاتٍ، ثُمَّ قَالَ: وَالَّذِي بَعَثَكَ بِالحَقِّ مَا أُحْسِنُ غَيْرَ هَذَا.",
-       "en": "He did that three times, then said: by the One who sent you with the truth, I do not know better than this.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:757"
-       }
-      },
-      {
-       "ar": "فَعَلَّمَهُ النَّبِيُّ ﷺ: إِذَا قُمْتَ إِلَى الصَّلَاةِ فَكَبِّرْ، ثُمَّ اقْرَأْ، ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ، ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ.",
-       "en": "The Prophet ﷺ taught him: when you stand for the prayer, say the takbir, then recite, then bow until you are still, then prostrate until you are still."
-      },
-      {
-       "ar": "فَالطُّمَأْنِينَةُ فِي الصَّلَاةِ وَاجِبَةٌ، وَلَا نَسْتَعْجِلُ.",
-       "en": "Being still in the prayer is required, and we do not hurry."
-      },
-      {
-       "ar": "وَنُصَلِّي فِي المَسْجِدِ مَعَ الجَمَاعَةِ.",
-       "en": "We pray in the mosque with the congregation."
-      },
-      {
-       "ar": "وَالصَّلَاةُ رَاحَةٌ لِلْقَلْبِ، وَقَالَ ﷺ: أَرِحْنَا بِالصَّلَاةِ.",
-       "en": "The prayer is rest for the heart, and he ﷺ said: give us rest with the prayer.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/abudawud:4985"
-       }
-      },
-      {
-       "ar": "فَحَافِظْ عَلَى صَلَاتِكَ، فَهِيَ أَوَّلُ مَا يُحَاسَبُ عَلَيْهِ العَبْدُ.",
-       "en": "Guard your prayer, for it is the first thing the servant is reckoned for."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-17",
@@ -32093,6 +32270,146 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "أَهْلُ الصُّفَّةِ",
+      "en": "The people of the Bench"
+     },
+     "lines": [
+      {
+       "ar": "كَانَ فِي مَسْجِدِ النَّبِيِّ ﷺ فُقَرَاءُ يَجْلِسُونَ لِلْعِلْمِ.",
+       "en": "In the mosque of the Prophet ﷺ there were poor men who sat for knowledge."
+      },
+      {
+       "ar": "يَقْرَأُونَ القُرْآنَ وَيَتَعَلَّمُونَ السُّنَّةَ.",
+       "en": "They read the Quran and learned the sunna."
+      },
+      {
+       "ar": "وَكَانَ النَّبِيُّ ﷺ يَعْتَنِي بِهِمْ وَيُعَلِّمُهُمْ.",
+       "en": "The Prophet ﷺ cared for them and taught them."
+      },
+      {
+       "ar": "فَالجُلُوسُ لِلْعِلْمِ عِبَادَةٌ.",
+       "en": "So sitting for knowledge is worship."
+      }
+     ],
+     "takeaway": {
+      "ar": "مَنْ جَلَسَ يَتَعَلَّمُ فَهُوَ فِي طَرِيقِ الخَيْرِ.",
+      "en": "Whoever sits to learn is on the path of good."
+     },
+     "glossary": [
+      {
+       "ar": "الصُّفَّةِ",
+       "en": "the Bench"
+      },
+      {
+       "ar": "يَعْتَنِي",
+       "en": "he cares"
+      },
+      {
+       "ar": "الجُلُوسُ",
+       "en": "sitting"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "أَيْنَ كَانَ أَهْلُ الصُّفَّةِ؟",
+       "en": "Where were the people of the Bench?",
+       "answer": {
+        "ar": "فِي مَسْجِدِ النَّبِيِّ ﷺ.",
+        "en": "In the mosque of the Prophet ﷺ."
+       }
+      },
+      {
+       "ar": "مَاذَا يَفْعَلُونَ؟",
+       "en": "What do they do?",
+       "answer": {
+        "ar": "يَقْرَأُونَ القُرْآنَ وَيَتَعَلَّمُونَ.",
+        "en": "They read the Quran and learn."
+       }
+      },
+      {
+       "ar": "مَاذَا كَانَ النَّبِيُّ ﷺ يَفْعَلُ مَعَهُمْ؟",
+       "en": "What did the Prophet ﷺ do with them?",
+       "answer": {
+        "ar": "يَعْتَنِي بِهِمْ وَيُعَلِّمُهُمْ.",
+        "en": "He cared for them and taught them."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "عَمَلُهُ دِيمَةٌ",
+      "en": "His deed was constant"
+     },
+     "lines": [
+      {
+       "ar": "سُئِلَتْ عَائِشَةُ: كَيْفَ كَانَ عَمَلُ النَّبِيِّ ﷺ؟",
+       "en": "Aisha was asked: how was the deed of the Prophet ﷺ?"
+      },
+      {
+       "ar": "فَقَالَتْ: كَانَ عَمَلُهُ دِيمَةً.",
+       "en": "She said: his deed was constant."
+      },
+      {
+       "ar": "وَكَانَ يَصُومُ وَيُفْطِرُ، وَيَقُومُ وَيَنَامُ، وَلَكِنَّهُ لَا يَتْرُكُ القَلِيلَ الدَّائِمَ.",
+       "en": "He would fast and break fast, stand and sleep, but he would not leave the little that continues."
+      },
+      {
+       "ar": "فَالقَلِيلُ الدَّائِمُ يَبْنِي، وَالكَثِيرُ المُنْقَطِعُ لَا يَبْنِي.",
+       "en": "The little that continues builds, and the much that stops does not build."
+      }
+     ],
+     "takeaway": {
+      "ar": "قَلِيلٌ تَفْعَلُهُ كُلَّ يَوْمٍ خَيْرٌ مِنْ كَثِيرٍ تَتْرُكُهُ.",
+      "en": "A little you do every day is better than much you leave."
+     },
+     "glossary": [
+      {
+       "ar": "دِيمَةً",
+       "en": "constant"
+      },
+      {
+       "ar": "يَقُومُ",
+       "en": "he stands in prayer"
+      },
+      {
+       "ar": "يَبْنِي",
+       "en": "it builds"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَنْ سُئِلَتْ عَنْ عَمَلِ النَّبِيِّ ﷺ؟",
+       "en": "Who was asked about the Prophet's deed?",
+       "answer": {
+        "ar": "عَائِشَةُ رَضِيَ اللهُ عَنْهَا.",
+        "en": "Aisha, may Allah be pleased with her."
+       }
+      },
+      {
+       "ar": "كَيْفَ وَصَفَتْ عَمَلَهُ؟",
+       "en": "How did she describe his deed?",
+       "answer": {
+        "ar": "دِيمَةً.",
+        "en": "Constant."
+       }
+      },
+      {
+       "ar": "أَيُّهُمَا يَبْنِي: القَلِيلُ الدَّائِمُ أَمِ الكَثِيرُ المُنْقَطِعُ؟",
+       "en": "Which builds: the little that continues or the much that stops?",
+       "answer": {
+        "ar": "القَلِيلُ الدَّائِمُ.",
+        "en": "The little that continues."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "2:110",
     "surah": "Al-Baqara",
@@ -32563,134 +32880,7 @@
     "total": 471,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 31 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 471 كَلِمَةً.",
     "en": "You have learned 31 new words in this lesson, and your total is now 471."
-   },
-   "extra_vocab": [
-    {
-     "ar": "مُضَارِع",
-     "en": "the present verb",
-     "pron": "muḍāriʿ"
-    },
-    {
-     "ar": "الصُّفَّة",
-     "en": "the bench",
-     "pron": "aṣ-ṣuffa"
-    },
-    {
-     "ar": "أَدْوَم",
-     "en": "most constant",
-     "pron": "adwam"
-    },
-    {
-     "ar": "مُنْقَطِع",
-     "en": "stopping",
-     "pron": "munqaṭiʿ"
-    },
-    {
-     "ar": "يُعَلِّمُ",
-     "en": "he teaches",
-     "pron": "yuʿallimu"
-    },
-    {
-     "ar": "نَفْي",
-     "en": "negation",
-     "pron": "nafy"
-    },
-    {
-     "ar": "يَكْتُبُ",
-     "en": "he writes",
-     "pron": "yaktubu",
-     "audio": "a1-17-w06.mp3"
-    },
-    {
-     "ar": "يَقْرَأُ",
-     "en": "he reads",
-     "pron": "yaqraʾu",
-     "audio": "a1-17-w08.mp3"
-    },
-    {
-     "ar": "الآنَ",
-     "en": "now",
-     "pron": "al-āna",
-     "audio": "a1-08-w23.mp3"
-    },
-    {
-     "ar": "غَدًا",
-     "en": "tomorrow",
-     "pron": "ghadan",
-     "audio": "a1-08-w21.mp3"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "الفِعْلُ المُضَارِعُ يَدُلُّ عَلَى الحَالِ أَوِ المُسْتَقْبَلِ: يَكْتُبُ، يَذْهَبُ، يَقْرَأُ.",
-       "en": "The present verb points to now or the future: he writes, he goes, he reads."
-      },
-      {
-       "ar": "نَقُولُ: أَكْتُبُ دَرْسِي، وَأَذْهَبُ إِلَى المَسْجِدِ.",
-       "en": "We say: I write my lesson, and I go to the mosque."
-      },
-      {
-       "ar": "وَأَنْتَ تَقْرَأُ القُرْآنَ، وَهُوَ يَعْمَلُ فِي السُّوقِ.",
-       "en": "You read the Quran, and he works in the market."
-      },
-      {
-       "ar": "وَنَحْنُ نَتَعَلَّمُ العَرَبِيَّةَ كُلَّ يَوْمٍ.",
-       "en": "We learn Arabic every day."
-      },
-      {
-       "ar": "وَكَانَ أَهْلُ الصُّفَّةِ فُقَرَاءَ يَسْكُنُونَ فِي المَسْجِدِ.",
-       "en": "The people of the bench were poor men living in the mosque."
-      },
-      {
-       "ar": "فَكَانُوا يَتَعَلَّمُونَ القُرْآنَ نَهَارًا، وَيَقُومُونَ اللَّيْلَ.",
-       "en": "They used to learn the Quran by day, and stand in prayer at night."
-      },
-      {
-       "ar": "وَكَانَ النَّبِيُّ ﷺ يَجْلِسُ مَعَهُمْ وَيُعَلِّمُهُمْ.",
-       "en": "The Prophet ﷺ used to sit with them and teach them."
-      },
-      {
-       "ar": "وَقَالَ ﷺ: أَحَبُّ الأَعْمَالِ إِلَى اللهِ أَدْوَمُهَا وَإِنْ قَلَّ.",
-       "en": "He ﷺ said: the most beloved deeds to Allah are the most constant, even if few.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:6464"
-       }
-      },
-      {
-       "ar": "فَالقَلِيلُ الدَّائِمُ أَحَبُّ مِنَ الكَثِيرِ المُنْقَطِعِ.",
-       "en": "A little that continues is dearer than much that stops."
-      },
-      {
-       "ar": "فَنَقُولُ: أَقْرَأُ كُلَّ يَوْمٍ صَفْحَةً، وَلَا أَتْرُكُ يَوْمًا.",
-       "en": "We say: I read a page every day, and I do not skip a day."
-      },
-      {
-       "ar": "وَالفِعْلُ المُضَارِعُ يَتَغَيَّرُ مَعَ الضَّمَائِرِ: أَكْتُبُ، تَكْتُبُ، يَكْتُبُ، نَكْتُبُ.",
-       "en": "The present verb changes with the pronouns: I write, you write, he writes, we write."
-      },
-      {
-       "ar": "وَإِذَا أَرَدْتَ النَّفْيَ قُلْتَ: لَا أَكْتُبُ.",
-       "en": "If you want to negate, you say: I do not write."
-      },
-      {
-       "ar": "فَاجْعَلْ لَكَ عَمَلًا صَالِحًا كُلَّ يَوْمٍ، وَاسْتَمِرَّ عَلَيْهِ.",
-       "en": "Make for yourself a good deed every day, and keep to it."
-      },
-      {
-       "ar": "فَإِنَّ اللهَ يُحِبُّ العَبْدَ المُسْتَقِيمَ فِي عَمَلِهِ.",
-       "en": "For Allah loves the servant who is steady in his deed."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-18",
@@ -33980,6 +34170,150 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "اِقْرَأْ",
+      "en": "Read"
+     },
+     "lines": [
+      {
+       "ar": "نَزَلَ جِبْرِيلُ عَلَى النَّبِيِّ ﷺ فِي غَارِ حِرَاءٍ.",
+       "en": "Gabriel came down to the Prophet ﷺ in the cave of Hira."
+      },
+      {
+       "ar": "فَقَالَ: اِقْرَأْ. قَالَ: مَا أَنَا بِقَارِئٍ.",
+       "en": "He said: read. He said: I am not a reader."
+      },
+      {
+       "ar": "فَغَطَّهُ ثَلَاثَ مَرَّاتٍ ثُمَّ قَرَأَ عَلَيْهِ: اِقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ.",
+       "en": "He pressed him three times, then recited to him: read in the name of your Lord who created."
+      },
+      {
+       "ar": "فَرَجَعَ يَرْجُفُ قَلْبُهُ، فَطَمْأَنَتْهُ خَدِيجَةُ.",
+       "en": "He returned with his heart trembling, and Khadijah calmed him."
+      }
+     ],
+     "takeaway": {
+      "ar": "أَوَّلُ مَا أُمِرَ بِهِ النَّاسُ: القِرَاءَةُ بِاسْمِ اللهِ.",
+      "en": "The first thing people were commanded with: reading in the name of Allah."
+     },
+     "glossary": [
+      {
+       "ar": "نَزَلَ",
+       "en": "he came down"
+      },
+      {
+       "ar": "غَطَّهُ",
+       "en": "he pressed him"
+      },
+      {
+       "ar": "طَمْأَنَتْهُ",
+       "en": "she calmed him"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَنْ نَزَلَ عَلَى النَّبِيِّ ﷺ؟",
+       "en": "Who came down to the Prophet ﷺ?",
+       "answer": {
+        "ar": "جِبْرِيلُ عَلَيْهِ السَّلَامُ.",
+        "en": "Gabriel, peace be upon him."
+       }
+      },
+      {
+       "ar": "كَمْ مَرَّةً غَطَّهُ؟",
+       "en": "How many times did he press him?",
+       "answer": {
+        "ar": "ثَلَاثَ مَرَّاتٍ.",
+        "en": "Three times."
+       }
+      },
+      {
+       "ar": "مَنْ طَمْأَنَهُ بَعْدَ ذَلِكَ؟",
+       "en": "Who calmed him after that?",
+       "answer": {
+        "ar": "خَدِيجَةُ رَضِيَ اللهُ عَنْهَا.",
+        "en": "Khadijah, may Allah be pleased with her."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "خَرَجَ مِنْ مَكَّةَ",
+      "en": "He went out from Makkah"
+     },
+     "lines": [
+      {
+       "ar": "خَرَجَ النَّبِيُّ ﷺ مِنْ مَكَّةَ مُهَاجِرًا مَعَ أَبِي بَكْرٍ.",
+       "en": "The Prophet ﷺ went out from Makkah as an emigrant with Abu Bakr."
+      },
+      {
+       "ar": "وَدَخَلَا غَارَ ثَوْرٍ فَمَكَثَا فِيهِ ثَلَاثَ لَيَالٍ.",
+       "en": "They entered the cave of Thawr and stayed in it three nights."
+      },
+      {
+       "ar": "وَجَاءَ المُشْرِكُونَ فَوَقَفُوا عَلَى بَابِ الغَارِ.",
+       "en": "The idolaters came and stood at the door of the cave."
+      },
+      {
+       "ar": "فَقَالَ أَبُو بَكْرٍ: لَوْ نَظَرَ أَحَدُهُمْ تَحْتَ قَدَمِهِ لَرَآنَا.",
+       "en": "Abu Bakr said: if one of them looked under his foot he would see us."
+      },
+      {
+       "ar": "فَقَالَ النَّبِيُّ ﷺ: لَا تَحْزَنْ إِنَّ اللهَ مَعَنَا.",
+       "en": "The Prophet ﷺ said: do not grieve, indeed Allah is with us."
+      }
+     ],
+     "takeaway": {
+      "ar": "مَنْ كَانَ اللهُ مَعَهُ فَلَا يَخَافُ.",
+      "en": "Whoever has Allah with him does not fear."
+     },
+     "glossary": [
+      {
+       "ar": "مُهَاجِرًا",
+       "en": "as an emigrant"
+      },
+      {
+       "ar": "فَمَكَثَا",
+       "en": "so they stayed"
+      },
+      {
+       "ar": "لَا تَحْزَنْ",
+       "en": "do not grieve"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَعَ مَنْ خَرَجَ النَّبِيُّ ﷺ؟",
+       "en": "With whom did the Prophet ﷺ go out?",
+       "answer": {
+        "ar": "مَعَ أَبِي بَكْرٍ.",
+        "en": "With Abu Bakr."
+       }
+      },
+      {
+       "ar": "كَمْ لَيْلَةً مَكَثَا فِي الغَارِ؟",
+       "en": "How many nights did they stay in the cave?",
+       "answer": {
+        "ar": "ثَلَاثَ لَيَالٍ.",
+        "en": "Three nights."
+       }
+      },
+      {
+       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ لِأَبِي بَكْرٍ؟",
+       "en": "What did the Prophet ﷺ say to Abu Bakr?",
+       "answer": {
+        "ar": "لَا تَحْزَنْ إِنَّ اللهَ مَعَنَا.",
+        "en": "Do not grieve, indeed Allah is with us."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "96:2",
     "surah": "Al-Alaq",
@@ -34470,144 +34804,7 @@
     "total": 500,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 29 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 500 كَلِمَةً.",
     "en": "You have learned 29 new words in this lesson, and your total is now 500."
-   },
-   "extra_vocab": [
-    {
-     "ar": "مَاضِي",
-     "en": "the past verb",
-     "pron": "māḍī",
-     "audio": "a1-18-w26.mp3"
-    },
-    {
-     "ar": "غَار",
-     "en": "a cave",
-     "pron": "ghār"
-    },
-    {
-     "ar": "يَرْجُفُ",
-     "en": "it trembles",
-     "pron": "yarjufu"
-    },
-    {
-     "ar": "زَمِّلُونِي",
-     "en": "wrap me",
-     "pron": "zammilūnī"
-    },
-    {
-     "ar": "مُهَاجِرًا",
-     "en": "an emigrant",
-     "pron": "muhājiran"
-    },
-    {
-     "ar": "آخَى",
-     "en": "he made brothers",
-     "pron": "ākhā"
-    },
-    {
-     "ar": "كَتَبَ",
-     "en": "he wrote",
-     "pron": "kataba",
-     "audio": "a1-02-w01.mp3"
-    },
-    {
-     "ar": "ذَهَبَ",
-     "en": "he went",
-     "pron": "dhahaba",
-     "audio": "a1-02-w04.mp3"
-    },
-    {
-     "ar": "أَمْسِ",
-     "en": "yesterday",
-     "pron": "amsi",
-     "audio": "a1-08-w22.mp3"
-    },
-    {
-     "ar": "هَاجَرَ",
-     "en": "he emigrated",
-     "pron": "hājara"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "الفِعْلُ المَاضِي يَدُلُّ عَلَى زَمَنٍ مَضَى: كَتَبَ، ذَهَبَ، قَرَأَ.",
-       "en": "The past verb points to a time that has gone: he wrote, he went, he read."
-      },
-      {
-       "ar": "نَقُولُ: ذَهَبْتُ إِلَى المَسْجِدِ، وَقَرَأْتُ القُرْآنَ.",
-       "en": "We say: I went to the mosque, and I read the Quran."
-      },
-      {
-       "ar": "وَأَوَّلُ مَا نَزَلَ مِنَ القُرْآنِ: ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
-       "en": "The first of the Quran to come down was: Read in the name of your Lord who created."
-      },
-      {
-       "ar": "نَزَلَ عَلَى النَّبِيِّ ﷺ فِي غَارِ حِرَاءٍ.",
-       "en": "It came down on the Prophet ﷺ in the cave of Hira.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:3"
-       }
-      },
-      {
-       "ar": "فَرَجَعَ إِلَى خَدِيجَةَ يَرْجُفُ فُؤَادُهُ، فَقَالَ: زَمِّلُونِي، زَمِّلُونِي.",
-       "en": "He returned to Khadijah with his heart trembling, and said: wrap me up, wrap me up.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:3"
-       }
-      },
-      {
-       "ar": "ثُمَّ خَرَجَ النَّبِيُّ ﷺ مِنْ مَكَّةَ مُهَاجِرًا إِلَى المَدِينَةِ.",
-       "en": "Then the Prophet ﷺ went out from Makkah as an emigrant to Madinah."
-      },
-      {
-       "ar": "وَكَانَ مَعَهُ أَبُو بَكْرٍ، وَاخْتَبَآ فِي غَارِ ثَوْرٍ.",
-       "en": "Abu Bakr was with him, and they hid in the cave of Thawr."
-      },
-      {
-       "ar": "فَقَالَ أَبُو بَكْرٍ: إِنَّ رَسُولَ اللهِ ﷺ مَعِي.",
-       "en": "Abu Bakr said: the messenger of Allah ﷺ is with me."
-      },
-      {
-       "ar": "فَقَالَ النَّبِيُّ ﷺ مُطْمَئِنًّا: إِنَّ اللهَ مَعَنَا.",
-       "en": "The Prophet ﷺ said, at peace: Allah is with us.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:3653"
-       }
-      },
-      {
-       "ar": "وَدَخَلَ المَدِينَةَ، فَاسْتَقْبَلَهُ الأَنْصَارُ فَرِحِينَ.",
-       "en": "He entered Madinah, and the Ansar met him rejoicing."
-      },
-      {
-       "ar": "فَبَنَى المَسْجِدَ، وَآخَى بَيْنَ المُهَاجِرِينَ وَالأَنْصَارِ.",
-       "en": "He built the mosque, and joined the emigrants and the helpers in brotherhood."
-      },
-      {
-       "ar": "وَكُلُّ هَذِهِ الأَفْعَالِ مَاضِيَةٌ: نَزَلَ، خَرَجَ، دَخَلَ، بَنَى.",
-       "en": "All these verbs are past: it came down, he went out, he entered, he built."
-      },
-      {
-       "ar": "فَتَعَلَّمِ المَاضِيَ لِتُحَدِّثَ عَمَّا كَانَ.",
-       "en": "Learn the past tense so that you can speak of what has been."
-      },
-      {
-       "ar": "وَاحْكِ لِأَوْلَادِكَ مَا فَعَلْتَ، فَالعِبْرَةُ فِي التَّارِيخِ.",
-       "en": "Tell your children what you did, for the lesson is in history."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-19",
@@ -35922,6 +36119,146 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "أَوْصِنِي",
+      "en": "Advise me"
+     },
+     "lines": [
+      {
+       "ar": "جَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ فَقَالَ: يَا رَسُولَ اللهِ، أَوْصِنِي.",
+       "en": "A man came to the Prophet ﷺ and said: O messenger of Allah, advise me."
+      },
+      {
+       "ar": "فَقَالَ ﷺ: لَا تَغْضَبْ.",
+       "en": "He ﷺ said: do not become angry."
+      },
+      {
+       "ar": "فَرَدَّدَ الرَّجُلُ: أَوْصِنِي، فَيَقُولُ: لَا تَغْضَبْ.",
+       "en": "The man repeated: advise me, and he said: do not become angry."
+      },
+      {
+       "ar": "فَفَهِمَ الرَّجُلُ أَنَّ الغَضَبَ أَصْلُ كَثِيرٍ مِنَ الشَّرِّ.",
+       "en": "So the man understood that anger is the root of much evil."
+      }
+     ],
+     "takeaway": {
+      "ar": "أَمْرٌ وَاحِدٌ يَكْفِي: لَا تَغْضَبْ.",
+      "en": "One command is enough: do not become angry."
+     },
+     "glossary": [
+      {
+       "ar": "أَوْصِنِي",
+       "en": "advise me"
+      },
+      {
+       "ar": "فَرَدَّدَ",
+       "en": "he repeated"
+      },
+      {
+       "ar": "أَصْلُ",
+       "en": "the root"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا قَالَ الرَّجُلُ لِلنَّبِيِّ ﷺ؟",
+       "en": "What did the man say to the Prophet ﷺ?",
+       "answer": {
+        "ar": "أَوْصِنِي.",
+        "en": "Advise me."
+       }
+      },
+      {
+       "ar": "مَاذَا كَانَ الجَوَابُ؟",
+       "en": "What was the answer?",
+       "answer": {
+        "ar": "لَا تَغْضَبْ.",
+        "en": "Do not become angry."
+       }
+      },
+      {
+       "ar": "مَاذَا فَهِمَ الرَّجُلُ؟",
+       "en": "What did the man understand?",
+       "answer": {
+        "ar": "أَنَّ الغَضَبَ أَصْلُ كَثِيرٍ مِنَ الشَّرِّ.",
+        "en": "That anger is the root of much evil."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "اِفْعَلْ مَا تَسْتَطِيعُ",
+      "en": "Do what you are able"
+     },
+     "lines": [
+      {
+       "ar": "قَالَ النَّبِيُّ ﷺ: إِذَا أَمَرْتُكُمْ بِأَمْرٍ فَأْتُوا مِنْهُ مَا اسْتَطَعْتُمْ.",
+       "en": "The Prophet ﷺ said: when I command you with something, do of it what you are able."
+      },
+      {
+       "ar": "وَكَانَ أَصْحَابُهُ يَسْأَلُونَهُ كَثِيرًا.",
+       "en": "His companions would ask him much."
+      },
+      {
+       "ar": "فَنَهَاهُمْ عَنْ كَثْرَةِ السُّؤَالِ الَّذِي لَا يَنْفَعُ.",
+       "en": "So he forbade them much questioning that does not profit."
+      },
+      {
+       "ar": "وَأَمَرَهُمْ بِالعَمَلِ بِمَا يَعْلَمُونَ.",
+       "en": "And he commanded them to act on what they know."
+      }
+     ],
+     "takeaway": {
+      "ar": "العَمَلُ بِمَا تَعْلَمُ أَنْفَعُ مِنْ سُؤَالٍ لَا يَنْفَعُ.",
+      "en": "Acting on what you know is more useful than a question that does not profit."
+     },
+     "glossary": [
+      {
+       "ar": "أَمَرْتُكُمْ",
+       "en": "I commanded you"
+      },
+      {
+       "ar": "اِسْتَطَعْتُمْ",
+       "en": "you were able"
+      },
+      {
+       "ar": "نَهَاهُمْ",
+       "en": "he forbade them"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا نَفْعَلُ عِنْدَ الأَمْرِ؟",
+       "en": "What do we do with a command?",
+       "answer": {
+        "ar": "نَأْتِي مِنْهُ مَا نَسْتَطِيعُ.",
+        "en": "We do of it what we are able."
+       }
+      },
+      {
+       "ar": "عَنْ مَاذَا نَهَاهُمْ؟",
+       "en": "From what did he forbid them?",
+       "answer": {
+        "ar": "عَنْ كَثْرَةِ السُّؤَالِ الَّذِي لَا يَنْفَعُ.",
+        "en": "From much questioning that does not profit."
+       }
+      },
+      {
+       "ar": "بِمَاذَا أَمَرَهُمْ؟",
+       "en": "With what did he command them?",
+       "answer": {
+        "ar": "بِالعَمَلِ بِمَا يَعْلَمُونَ.",
+        "en": "Acting on what they know."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "31:17",
     "surah": "Luqman",
@@ -36441,154 +36778,7 @@
     "total": 530,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 30 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 530 كَلِمَةً.",
     "en": "You have learned 30 new words in this lesson, and your total is now 530."
-   },
-   "extra_vocab": [
-    {
-     "ar": "أَمْر",
-     "en": "a command",
-     "pron": "amr",
-     "audio": "a1-19-w19.mp3"
-    },
-    {
-     "ar": "نَهْي",
-     "en": "a prohibition",
-     "pron": "nahy",
-     "audio": "a1-19-w20.mp3"
-    },
-    {
-     "ar": "أَوْصِنِي",
-     "en": "advise me",
-     "pron": "awṣinī"
-    },
-    {
-     "ar": "اسْتَقِمْ",
-     "en": "be upright",
-     "pron": "istaqim"
-    },
-    {
-     "ar": "مِرَارًا",
-     "en": "repeatedly",
-     "pron": "mirāran"
-    },
-    {
-     "ar": "قُدْوَة",
-     "en": "an example",
-     "pron": "qudwa"
-    },
-    {
-     "ar": "اِقْرَأْ",
-     "en": "read!",
-     "pron": "iqraʾ",
-     "audio": "a1-19-w06.mp3"
-    },
-    {
-     "ar": "اِكْتُبْ",
-     "en": "write!",
-     "pron": "iktub",
-     "audio": "a1-19-w05.mp3"
-    },
-    {
-     "ar": "اِذْهَبْ",
-     "en": "go!",
-     "pron": "idhhab",
-     "audio": "a1-19-w01.mp3"
-    },
-    {
-     "ar": "لَا تَغْضَبْ",
-     "en": "do not become angry",
-     "pron": "lā taghḍab"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "الأَمْرُ طَلَبُ فِعْلٍ: اِقْرَأْ، اِكْتُبْ، اِذْهَبْ.",
-       "en": "The command is a request to do: read, write, go."
-      },
-      {
-       "ar": "وَالنَّهْيُ طَلَبُ تَرْكٍ: لَا تَكْذِبْ، لَا تَغْتَبْ، لَا تَأْخُذْ مَالَ غَيْرِكَ.",
-       "en": "The prohibition is a request to leave: do not lie, do not backbite, do not take another's wealth."
-      },
-      {
-       "ar": "وَجَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ فَقَالَ: يَا رَسُولَ اللهِ، أَوْصِنِي.",
-       "en": "A man came to the Prophet ﷺ and said: messenger of Allah, advise me."
-      },
-      {
-       "ar": "فَقَالَ ﷺ: قُلْ آمَنْتُ بِاللهِ، ثُمَّ اسْتَقِمْ.",
-       "en": "He ﷺ said: say I believe in Allah, then be upright.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/muslim:38"
-       }
-      },
-      {
-       "ar": "فَالأَمْرُ بِالِاسْتِقَامَةِ جَامِعٌ لِكُلِّ خَيْرٍ.",
-       "en": "The command to be upright gathers every good."
-      },
-      {
-       "ar": "وَقَالَ ﷺ: إِذَا أَمَرْتُكُمْ بِأَمْرٍ فَأْتُوا مِنْهُ مَا تَسْتَطِيعُونَ، وَإِذَا نَهَيْتُكُمْ عَنْ شَيْءٍ فَدَعُوهُ.",
-       "en": "He ﷺ said: when I command you with a matter, do of it what you are able; and when I forbid you a thing, leave it.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:7288"
-       }
-      },
-      {
-       "ar": "فَالأَمْرُ فِيهِ سَعَةٌ بِحَسَبِ القُدْرَةِ، وَالنَّهْيُ يُتْرَكُ كُلُّهُ.",
-       "en": "The command has room according to ability, and the prohibition is left entirely."
-      },
-      {
-       "ar": "وَقَالَ ﷺ لِرَجُلٍ: لَا تَغْضَبْ.",
-       "en": "He ﷺ said to a man: do not become angry.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:6116"
-       }
-      },
-      {
-       "ar": "فَرَدَّدَ الرَّجُلُ مِرَارًا، وَالنَّبِيُّ ﷺ يَقُولُ: لَا تَغْضَبْ.",
-       "en": "The man repeated it several times, and the Prophet ﷺ kept saying: do not become angry.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:6116"
-       }
-      },
-      {
-       "ar": "فَالغَضَبُ بَابٌ لِلشَّرِّ، وَمَنْ مَلَكَ نَفْسَهُ عِنْدَ الغَضَبِ فَهُوَ القَوِيُّ.",
-       "en": "Anger is a door to evil, and whoever masters himself when angry is the strong one."
-      },
-      {
-       "ar": "وَنَقُولُ لِصَغِيرِنَا: اِغْسِلْ يَدَيْكَ، وَلَا تَرْفَعْ صَوْتَكَ.",
-       "en": "We say to our little one: wash your hands, and do not raise your voice."
-      },
-      {
-       "ar": "وَنَقُولُ لِأَنْفُسِنَا: اِصْبِرْ، وَلَا تَعْجَلْ.",
-       "en": "We say to ourselves: be patient, and do not hurry."
-      },
-      {
-       "ar": "وَأَحْسَنُ الأَمْرِ مَا كَانَ بِرِفْقٍ وَهُدُوءٍ.",
-       "en": "The best command is one given with gentleness and calm."
-      },
-      {
-       "ar": "وَنَقُولُ لِأَخِينَا الصَّغِيرِ: اِغْسِلْ يَدَيْكَ قَبْلَ الطَّعَامِ.",
-       "en": "We say to our little brother: wash your hands before the food."
-      },
-      {
-       "ar": "فَأْمُرْ بِالخَيْرِ، وَانْهَ عَنِ الشَّرِّ، وَكُنْ قُدْوَةً فِي ذَلِكَ.",
-       "en": "Command the good, forbid the evil, and be an example in that."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-20",
@@ -37129,8 +37319,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-s01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، مَاذَا تُرِيدُ؟",
@@ -37872,6 +38061,146 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "مَا أَطْيَبَكِ مِنْ بَلَدٍ",
+      "en": "How good a land you are"
+     },
+     "lines": [
+      {
+       "ar": "لَمَّا خَرَجَ النَّبِيُّ ﷺ مِنْ مَكَّةَ مُهَاجِرًا وَقَفَ يَنْظُرُ إِلَيْهَا.",
+       "en": "When the Prophet ﷺ went out from Makkah as an emigrant he stood looking at it."
+      },
+      {
+       "ar": "فَقَالَ: مَا أَطْيَبَكِ مِنْ بَلَدٍ، وَأَحَبَّكِ إِلَيَّ.",
+       "en": "He said: how good a land you are, and the dearest to me."
+      },
+      {
+       "ar": "وَلَوْلَا أَنَّ أَهْلَكِ أَخْرَجُونِي مَا خَرَجْتُ.",
+       "en": "Had your people not driven me out, I would not have left."
+      },
+      {
+       "ar": "فَهَذَا حُبُّ الوَطَنِ فِي قَلْبِ النَّبِيِّ ﷺ.",
+       "en": "This is love of one's land in the heart of the Prophet ﷺ."
+      }
+     ],
+     "takeaway": {
+      "ar": "حُبُّ الوَطَنِ مِنَ الإِيمَانِ، وَالدُّعَاءُ لَهُ مِنَ الخَيْرِ.",
+      "en": "Love of one's land is part of faith, and praying for it is part of good."
+     },
+     "glossary": [
+      {
+       "ar": "أَخْرَجُونِي",
+       "en": "they drove me out"
+      },
+      {
+       "ar": "الوَطَنِ",
+       "en": "the homeland"
+      },
+      {
+       "ar": "أَطْيَبَكِ",
+       "en": "how good you are"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "أَيْنَ كَانَ النَّبِيُّ ﷺ حِينَ قَالَ هَذَا؟",
+       "en": "Where was the Prophet ﷺ when he said this?",
+       "answer": {
+        "ar": "خَارِجَ مَكَّةَ يَنْظُرُ إِلَيْهَا.",
+        "en": "Outside Makkah looking at it."
+       }
+      },
+      {
+       "ar": "مَاذَا قَالَ عَنْ مَكَّةَ؟",
+       "en": "What did he say about Makkah?",
+       "answer": {
+        "ar": "مَا أَطْيَبَكِ مِنْ بَلَدٍ.",
+        "en": "How good a land you are."
+       }
+      },
+      {
+       "ar": "هَلْ خَرَجَ بِرَغْبَتِهِ؟",
+       "en": "Did he leave willingly?",
+       "answer": {
+        "ar": "لَا، أَخْرَجَهُ أَهْلُهَا.",
+        "en": "No, its people drove him out."
+       }
+      }
+     ],
+     "covers": []
+    },
+    {
+     "title": {
+      "ar": "هَؤُلَاءِ أَهْلُ بَيْتِي",
+      "en": "These are my family"
+     },
+     "lines": [
+      {
+       "ar": "جَمَعَ النَّبِيُّ ﷺ عَلِيًّا وَفَاطِمَةَ وَالحَسَنَ وَالحُسَيْنَ.",
+       "en": "The Prophet ﷺ gathered Ali, Fatimah, al-Hasan and al-Husayn."
+      },
+      {
+       "ar": "ثُمَّ غَطَّاهُمْ بِثَوْبٍ وَقَالَ: هَؤُلَاءِ أَهْلُ بَيْتِي.",
+       "en": "Then he covered them with a garment and said: these are my family."
+      },
+      {
+       "ar": "فَدَعَا لَهُمْ بِالطَّهَارَةِ وَالبَرَكَةِ.",
+       "en": "He prayed for their purification and blessing."
+      },
+      {
+       "ar": "فَأَهْلُ البَيْتِ مَكَانَتُهُمْ عَظِيمَةٌ فِي قَلْبِ كُلِّ مُسْلِمٍ.",
+       "en": "The family of the house has a great place in every Muslim's heart."
+      }
+     ],
+     "takeaway": {
+      "ar": "أَهْلُ البَيْتِ لَهُمْ فِي القَلْبِ مَكَانٌ لَا يُنْسَى.",
+      "en": "The family of the house has a place in the heart that is not forgotten."
+     },
+     "glossary": [
+      {
+       "ar": "غَطَّاهُمْ",
+       "en": "he covered them"
+      },
+      {
+       "ar": "بِالطَّهَارَةِ",
+       "en": "purification"
+      },
+      {
+       "ar": "مَكَانَتُهُمْ",
+       "en": "their standing"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَنِ الَّذِينَ جُمِعُوا؟",
+       "en": "Who were gathered?",
+       "answer": {
+        "ar": "عَلِيٌّ وَفَاطِمَةُ وَالحَسَنُ وَالحُسَيْنُ.",
+        "en": "Ali, Fatimah, al-Hasan and al-Husayn."
+       }
+      },
+      {
+       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ؟",
+       "en": "What did the Prophet ﷺ say?",
+       "answer": {
+        "ar": "هَؤُلَاءِ أَهْلُ بَيْتِي.",
+        "en": "These are my family."
+       }
+      },
+      {
+       "ar": "مَاذَا دَعَا لَهُمْ؟",
+       "en": "What did he pray for them?",
+       "answer": {
+        "ar": "بِالطَّهَارَةِ وَالبَرَكَةِ.",
+        "en": "Purification and blessing."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "quran": {
     "ref": "2:2",
     "surah": "Al-Baqara",
@@ -38371,145 +38700,7 @@
     "total": 558,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 28 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 558 كَلِمَةً.",
     "en": "You have learned 28 new words in this lesson, and your total is now 558."
-   },
-   "extra_vocab": [
-    {
-     "ar": "أُشِيرُ",
-     "en": "I point",
-     "pron": "ushīru"
-    },
-    {
-     "ar": "بَلَد",
-     "en": "a country",
-     "pron": "balad"
-    },
-    {
-     "ar": "وَطَن",
-     "en": "a homeland",
-     "pron": "waṭan"
-    },
-    {
-     "ar": "أُولَئِكَ",
-     "en": "those",
-     "pron": "ulāʾika",
-     "audio": "a1-20-w06.mp3"
-    },
-    {
-     "ar": "حَدِيقَة",
-     "en": "a garden",
-     "pron": "ḥadīqa",
-     "audio": "a1-07-w09.mp3"
-    },
-    {
-     "ar": "نُوَالِيهِمْ",
-     "en": "we befriend them",
-     "pron": "nuwālīhim"
-    },
-    {
-     "ar": "هَذَا",
-     "en": "this",
-     "pron": "hādhā",
-     "audio": "a1-20-w01.mp3"
-    },
-    {
-     "ar": "ذَلِكَ",
-     "en": "that",
-     "pron": "dhālika",
-     "audio": "a1-20-w03.mp3"
-    },
-    {
-     "ar": "قَرِيب",
-     "en": "near",
-     "pron": "qarīb",
-     "audio": "a1-04-w07.mp3"
-    },
-    {
-     "ar": "بَعِيد",
-     "en": "far",
-     "pron": "baʿīd",
-     "audio": "a1-04-w08.mp3"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "نُشِيرُ بِـ«هَذَا» إِلَى القَرِيبِ، وَبِـ«ذَلِكَ» إِلَى البَعِيدِ.",
-       "en": "We point with «هَذَا» to what is near, and with «ذَلِكَ» to what is far."
-      },
-      {
-       "ar": "وَنَقُولُ: هَذَا كِتَابٌ، وَذَلِكَ بَيْتٌ.",
-       "en": "We say: this is a book, and that is a house."
-      },
-      {
-       "ar": "وَوَقَفَ النَّبِيُّ ﷺ خَارِجَ مَكَّةَ يَنْظُرُ إِلَيْهَا.",
-       "en": "The Prophet ﷺ stood outside Makkah looking at it."
-      },
-      {
-       "ar": "فَقَالَ: مَا أَطْيَبَكِ مِنْ بَلَدٍ، وَأَحَبَّكِ إِلَيَّ.",
-       "en": "He said: how good a land you are, and the dearest to me.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/tirmidhi:3926"
-       }
-      },
-      {
-       "ar": "وَلَوْلَا أَنَّ أَهْلَكِ أَخْرَجُونِي مَا خَرَجْتُ.",
-       "en": "Had your people not driven me out, I would not have left."
-      },
-      {
-       "ar": "فَهَذَا حُبُّ الوَطَنِ فِي قَلْبِ النَّبِيِّ ﷺ.",
-       "en": "This is love of one's land in the heart of the Prophet ﷺ."
-      },
-      {
-       "ar": "وَجَمَعَ النَّبِيُّ ﷺ عَلِيًّا وَفَاطِمَةَ وَالحَسَنَ وَالحُسَيْنَ.",
-       "en": "The Prophet ﷺ gathered Ali, Fatimah, al-Hasan and al-Husayn."
-      },
-      {
-       "ar": "وَقَالَ: هَؤُلَاءِ أَهْلُ بَيْتِي.",
-       "en": "He said: these are the people of my house.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/muslim:2424"
-       }
-      },
-      {
-       "ar": "فَنُحِبُّ أَهْلَ بَيْتِهِ وَنُوَالِيهِمْ.",
-       "en": "We love the people of his house and keep loyalty to them."
-      },
-      {
-       "ar": "وَنَقُولُ: هَذِهِ سَيَّارَةٌ، وَتِلْكَ حَدِيقَةٌ.",
-       "en": "We say: this is a car, and that is a garden."
-      },
-      {
-       "ar": "وَلِلْجَمْعِ: هَؤُلَاءِ طُلَّابٌ، وَأُولَئِكَ طُلَّابٌ أَيْضًا.",
-       "en": "For the plural: these are students, and those are students too."
-      },
-      {
-       "ar": "وَ«هُنَا» لِلْمَكَانِ القَرِيبِ، وَ«هُنَاكَ» لِلْمَكَانِ البَعِيدِ.",
-       "en": "«هُنَا» is for a near place, and «هُنَاكَ» for a far place."
-      },
-      {
-       "ar": "فَأَشِرْ إِلَى مَا حَوْلَكَ وَسَمِّهِ.",
-       "en": "Point to what is around you and name it."
-      },
-      {
-       "ar": "وَنَقُولُ فِي السُّوقِ: هَذَا الثَّوْبُ جَمِيلٌ، وَذَلِكَ الثَّوْبُ رَخِيصٌ.",
-       "en": "We say in the market: this garment is beautiful, and that garment is cheap."
-      },
-      {
-       "ar": "وَاحْفَظِ الفَرْقَ بَيْنَ القَرِيبِ وَالبَعِيدِ فِي كَلَامِكَ.",
-       "en": "Keep the difference between near and far in your speech."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-21",
@@ -39049,8 +39240,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-d01-01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ.",
@@ -40308,168 +40498,7 @@
     "total": 588,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 30 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 588 كَلِمَةً.",
     "en": "You have learned 30 new words in this lesson, and your total is now 588."
-   },
-   "extra_vocab": [
-    {
-     "ar": "مِلْك",
-     "en": "ownership",
-     "pron": "milk",
-     "audio": "a1-21-w26.mp3"
-    },
-    {
-     "ar": "أَمَانَة",
-     "en": "a trust",
-     "pron": "amāna"
-    },
-    {
-     "ar": "رَاعٍ",
-     "en": "a shepherd, a guardian",
-     "pron": "rāʿin"
-    },
-    {
-     "ar": "رَعِيَّة",
-     "en": "those in his care",
-     "pron": "raʿiyya"
-    },
-    {
-     "ar": "وَارِث",
-     "en": "an heir",
-     "pron": "wārith"
-    },
-    {
-     "ar": "يَشْكُو",
-     "en": "he complains",
-     "pron": "yashkū"
-    },
-    {
-     "ar": "مَال",
-     "en": "wealth",
-     "pron": "māl"
-    },
-    {
-     "ar": "حِسَاب",
-     "en": "reckoning",
-     "pron": "ḥisāb",
-     "audio": "a1-22-w14.mp3"
-    },
-    {
-     "ar": "عَدْل",
-     "en": "justice",
-     "pron": "ʿadl"
-    },
-    {
-     "ar": "يَسْأَلُ",
-     "en": "he asks",
-     "pron": "yasʾalu"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "لِكُلِّ إِنْسَانٍ أَشْيَاءُ يَمْلِكُهَا.",
-       "en": "Every person has things he owns."
-      },
-      {
-       "ar": "عِنْدِي كِتَابٌ وَقَلَمٌ وَحَقِيبَةٌ، وَعِنْدَ أَخِي دَرَّاجَةٌ حَمْرَاءُ.",
-       "en": "I have a book, a pen and a bag, and my brother has a red bicycle."
-      },
-      {
-       "ar": "هَذِهِ أَشْيَاؤُنَا، وَهِيَ مِلْكٌ لَنَا.",
-       "en": "These are our things, and they are our property."
-      },
-      {
-       "ar": "وَمِلْكُ النَّاسِ أَمَانَةٌ فِي أَيْدِينَا، نَحْفَظُهُ وَلَا نُضِيعُهُ.",
-       "en": "People's property is a trust in our hands: we look after it and do not lose it."
-      },
-      {
-       "ar": "وَمَنْ أَخَذَ شَيْئًا مِنْ صَاحِبِهِ فَعَلَيْهِ أَنْ يَرُدَّهُ إِلَيْهِ.",
-       "en": "Whoever takes a thing from its owner must give it back to him."
-      },
-      {
-       "ar": "كَانَ لِرَجُلٍ جَمَلٌ يَعْمَلُ عَلَيْهِ عَمَلًا شَدِيدًا.",
-       "en": "A man had a camel on which he did hard work."
-      },
-      {
-       "ar": "فَجَاءَ الجَمَلُ إِلَى النَّبِيِّ ﷺ فَشَكَا إِلَيْهِ.",
-       "en": "The camel came to the Prophet ﷺ and complained to him.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/abudawud:2549"
-       }
-      },
-      {
-       "ar": "فَدَعَا النَّبِيُّ ﷺ صَاحِبَهُ وَقَالَ: أَفَلَا تَتَّقِي اللهَ فِي هَذِهِ البَهِيمَةِ الَّتِي مَلَّكَكَ اللهُ إِيَّاهَا؟ فَإِنَّهُ شَكَا إِلَيَّ أَنَّكَ تُجِيعُهُ وَتُدْئِبُهُ.",
-       "en": "The Prophet ﷺ called its owner and said: will you not fear Allah in this animal that Allah has given you to own? It has complained to me that you starve it and tire it out.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/abudawud:2549"
-       }
-      },
-      {
-       "ar": "فَهَذَا الجَمَلُ مِلْكُ الرَّجُلِ، وَلَكِنَّهُ أَمَانَةٌ فِي يَدِهِ.",
-       "en": "This camel is the man's property, but it is a trust in his hand."
-      },
-      {
-       "ar": "وَقَالَ النَّبِيُّ ﷺ: كُلُّكُمْ رَاعٍ، وَكُلُّكُمْ مَسْؤُولٌ عَنْ رَعِيَّتِهِ.",
-       "en": "The Prophet ﷺ said: every one of you is a shepherd, and every one of you is responsible for his flock.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:5188"
-       }
-      },
-      {
-       "ar": "فَالأَبُ رَاعٍ فِي بَيْتِهِ، وَالمُعَلِّمُ رَاعٍ فِي مَدْرَسَتِهِ، وَكُلُّ وَاحِدٍ مَسْؤُولٌ عَمَّا عِنْدَهُ.",
-       "en": "The father is a shepherd in his house, the teacher is a shepherd in his school, and each one is responsible for what is with him."
-      },
-      {
-       "ar": "وَقَالَ ﷺ لِأَصْحَابِهِ: أَيُّكُمْ مَالُ وَارِثِهِ أَحَبُّ إِلَيْهِ مِنْ مَالِهِ؟",
-       "en": "He ﷺ said to his companions: which of you loves the wealth of his heir more than his own wealth?",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:6442"
-       }
-      },
-      {
-       "ar": "قَالُوا: مَا مِنَّا أَحَدٌ إِلَّا مَالُهُ أَحَبُّ إِلَيْهِ.",
-       "en": "They said: there is none of us but his own wealth is dearer to him."
-      },
-      {
-       "ar": "قَالَ: فَإِنَّ مَالَهُ مَا قَدَّمَ، وَمَالُ وَارِثِهِ مَا أَخَّرَ.",
-       "en": "He said: his wealth is what he sent ahead, and the wealth of his heir is what he left behind.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:6442"
-       }
-      },
-      {
-       "ar": "فَالمَالُ الَّذِي نُعْطِيهِ لِلْفَقِيرِ، وَنُعْطِي مِنْهُ لِأَهْلِنَا، هُوَ الَّذِي يَبْقَى لَنَا.",
-       "en": "The wealth we give to the poor, and give from to our family, is the wealth that stays with us."
-      },
-      {
-       "ar": "وَلَا نَأْخُذُ شَيْئًا لَيْسَ لَنَا، وَلَا نَمَسُّ كِتَابَ غَيْرِنَا بِلَا إِذْنٍ.",
-       "en": "We do not take anything that is not ours, and we do not touch another's book without permission."
-      },
-      {
-       "ar": "وَالأَبُ رَاعٍ فِي بَيْتِهِ: يَسْأَلُ عَنْ دَرْسِ أَوْلَادِهِ، وَيَطْمَئِنُّ عَلَيْهِمْ.",
-       "en": "The father is a guardian in his house: he asks about his children’s lessons and looks after them."
-      },
-      {
-       "ar": "فَمَنْ حَفِظَ أَمَانَتَهُ أَحَبَّهُ النَّاسُ، وَمَنْ ضَيَّعَهَا لَمْ يَثِقْ بِهِ أَحَدٌ.",
-       "en": "Whoever guards his trust, people love him; and whoever loses it, no one trusts him."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-22",
@@ -42160,152 +42189,7 @@
     "total": 614,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 26 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 614 كَلِمَةً.",
     "en": "You have learned 26 new words in this lesson, and your total is now 614."
-   },
-   "extra_vocab": [
-    {
-     "ar": "صُبْرَة",
-     "en": "a heap",
-     "pron": "ṣubra"
-    },
-    {
-     "ar": "بَلَل",
-     "en": "wetness",
-     "pron": "balal"
-    },
-    {
-     "ar": "يُخْدَعُ",
-     "en": "he is deceived",
-     "pron": "yukhdaʿu"
-    },
-    {
-     "ar": "خِلَابَة",
-     "en": "deceit",
-     "pron": "khilāba"
-    },
-    {
-     "ar": "سِلْعَة",
-     "en": "merchandise",
-     "pron": "silʿa"
-    },
-    {
-     "ar": "بَرَكَة",
-     "en": "blessing",
-     "pron": "baraka"
-    },
-    {
-     "ar": "سُوق",
-     "en": "a market",
-     "pron": "sūq",
-     "audio": "a1-02-w22.mp3"
-    },
-    {
-     "ar": "بَائِع",
-     "en": "a seller",
-     "pron": "bāʾiʿ",
-     "audio": "a1-22-w06.mp3"
-    },
-    {
-     "ar": "مُشْتَرِي",
-     "en": "a buyer",
-     "pron": "mushtarī",
-     "audio": "a1-22-w07.mp3"
-    },
-    {
-     "ar": "صِدْق",
-     "en": "truthfulness",
-     "pron": "ṣidq"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "السُّوقُ مَكَانٌ يَلْتَقِي فِيهِ البَائِعُ وَالمُشْتَرِي.",
-       "en": "The market is a place where the seller and the buyer meet."
-      },
-      {
-       "ar": "نَذْهَبُ إِلَى السُّوقِ لِنَشْتَرِيَ الفَاكِهَةَ وَالخُضَارَ وَالتَّمْرَ.",
-       "en": "We go to the market to buy fruit, vegetables and dates."
-      },
-      {
-       "ar": "نَسْأَلُ البَائِعَ: بِكَمْ هَذَا الكِيلُو؟ فَيَقُولُ: بِعِشْرِينَ جُنَيْهًا.",
-       "en": "We ask the seller: how much is this kilo? He says: for twenty pounds."
-      },
-      {
-       "ar": "ثُمَّ نُقَارِنُ بَيْنَ الأَسْعَارِ، فَنَشْتَرِي الرَّخِيصَ الطَّيِّبَ، وَلَا نَشْتَرِي الغَالِيَ بِلَا حَاجَةٍ.",
-       "en": "Then we compare the prices, and buy what is cheap and good, and do not buy what is expensive without need."
-      },
-      {
-       "ar": "وَعَلَى البَائِعِ أَنْ يَزِنَ بِالمِيزَانِ العَدْلِ، وَلَا يُنْقِصُ الكِيلَ.",
-       "en": "The seller must weigh with a just scale, and not give short measure."
-      },
-      {
-       "ar": "مَرَّ النَّبِيُّ ﷺ عَلَى صُبْرَةِ طَعَامٍ، فَأَدْخَلَ يَدَهُ فِيهَا فَنَالَتْ أَصَابِعُهُ بَلَلًا.",
-       "en": "The Prophet ﷺ passed by a heap of food, and put his hand into it, and his fingers felt wetness.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/riyadussalihin:1579"
-       }
-      },
-      {
-       "ar": "فَقَالَ: مَا هَذَا يَا صَاحِبَ الطَّعَامِ؟",
-       "en": "He said: what is this, owner of the food?",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/riyadussalihin:1579"
-       }
-      },
-      {
-       "ar": "قَالَ: أَصَابَتْهُ السَّمَاءُ يَا رَسُولَ اللهِ.",
-       "en": "He said: the rain hit it, messenger of Allah."
-      },
-      {
-       "ar": "فَقَالَ ﷺ: أَفَلَا جَعَلْتَهُ فَوْقَ الطَّعَامِ لِيَرَاهُ النَّاسُ؟ مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
-       "en": "He ﷺ said: why did you not put it on top of the food so that people could see it? Whoever deceives us is not one of us.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/riyadussalihin:1579"
-       }
-      },
-      {
-       "ar": "وَكَانَ رَجُلٌ يُخْدَعُ فِي البَيْعِ، فَشَكَا ذَلِكَ إِلَى النَّبِيِّ ﷺ.",
-       "en": "A man used to be deceived in buying, so he complained of that to the Prophet ﷺ."
-      },
-      {
-       "ar": "فَقَالَ لَهُ: إِذَا بَايَعْتَ فَقُلْ: لَا خِلَابَةَ، أَيْ لَا خِدَاعَ فِي بَيْعِي.",
-       "en": "He said to him: when you trade, say: no deceit, that is, no cheating in my sale.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:2407"
-       }
-      },
-      {
-       "ar": "فَالبَيْعُ يَكُونُ بِرِضَا الطَّرَفَيْنِ: يَرْضَى البَائِعُ بِالسِّعْرِ، وَيَرْضَى المُشْتَرِي بِالسِّلْعَةِ.",
-       "en": "Trade is by the consent of both sides: the seller is content with the price, and the buyer with the goods."
-      },
-      {
-       "ar": "وَنَحْنُ نَدْفَعُ نَقْدًا أَوْ بِالبِطَاقَةِ، وَنَأْخُذُ الفَاتُورَةَ وَنَحْفَظُهَا.",
-       "en": "We pay cash or by card, and take the receipt and keep it."
-      },
-      {
-       "ar": "وَإِذَا أَخَذْنَا البَاقِيَ عَدَدْنَاهُ أَمَامَ البَائِعِ.",
-       "en": "When we take the change, we count it in front of the seller."
-      },
-      {
-       "ar": "فَالصِّدْقُ رَأْسُ التِّجَارَةِ، وَالغِشُّ يَذْهَبُ بِالبَرَكَةِ.",
-       "en": "Truthfulness is the head of trade, and deceit takes away the blessing."
-      }
-     ]
-    }
-   ]
+   }
   },
   {
    "id": "a1-23",
@@ -42586,11 +42470,11 @@
       "en": "How do we ask about a name?"
      },
      "options": [
-      "مَا اسْمُكَ؟",
+      "مَا اِسْمُكَ؟",
       "كَمِ السَّاعَةُ؟",
       "أَيْنَ البَيْتُ؟"
      ],
-     "answer": "مَا اسْمُكَ؟",
+     "answer": "مَا اِسْمُكَ؟",
      "stage": "new"
     },
     {
@@ -42798,7 +42682,7 @@
        "en": "And upon you peace, sit down."
       },
       {
-       "ar": "مَا اسْمُكَ يَا وَلَدُ؟",
+       "ar": "مَا اِسْمُكَ يَا وَلَدُ؟",
        "en": "What is your name, boy?"
       },
       {
@@ -44002,132 +43886,7 @@
     "total": 638,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 24 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 638 كَلِمَةً.",
     "en": "You have learned 24 new words in this lesson, and your total is now 638."
-   },
-   "extra_vocab": [
-    {
-     "ar": "نِيَّة",
-     "en": "intention",
-     "pron": "niyya"
-    },
-    {
-     "ar": "عَمَل",
-     "en": "a deed",
-     "pron": "ʿamal",
-     "audio": "a1-14-w18.mp3"
-    },
-    {
-     "ar": "صِدْق",
-     "en": "truthfulness",
-     "pron": "ṣidq"
-    },
-    {
-     "ar": "بِرّ",
-     "en": "kindness to parents",
-     "pron": "birr"
-    },
-    {
-     "ar": "شُكْر",
-     "en": "thankfulness",
-     "pron": "shukr"
-    },
-    {
-     "ar": "عِلْم",
-     "en": "knowledge",
-     "pron": "ʿilm",
-     "audio": "a1-02-w06.mp3"
-    },
-    {
-     "ar": "مُرَاجَعَة",
-     "en": "review",
-     "pron": "murājaʿa"
-    },
-    {
-     "ar": "خُلُق",
-     "en": "character",
-     "pron": "khuluq"
-    },
-    {
-     "ar": "وَصِيَّة",
-     "en": "counsel",
-     "pron": "waṣiyya"
-    },
-    {
-     "ar": "نُور",
-     "en": "light",
-     "pron": "nūr"
-    }
-   ],
-   "stories": [
-    {
-     "title": {
-      "ar": "الدَّرْسُ الدِّينِيّ",
-      "en": "The religious lesson"
-     },
-     "lines": [
-      {
-       "ar": "نُرَاجِعُ فِي هَذَا الدَّرْسِ مَا تَعَلَّمْنَاهُ: النِّيَّةَ، وَالصَّلَاةَ، وَبِرَّ الوَالِدَيْنِ، وَالصِّدْقَ، وَالنَّظَافَةَ، وَالشُّكْرَ.",
-       "en": "In this lesson we review what we learned: intention, prayer, kindness to parents, truthfulness, cleanliness and thankfulness."
-      },
-      {
-       "ar": "قَالَ النَّبِيُّ ﷺ: إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى.",
-       "en": "The Prophet ﷺ said: deeds are only by intentions, and every person will have only what he intended.",
-       "source": {
-        "ar": "المَصْدَر",
-        "en": "Source",
-        "url": "https://sunnah.com/bukhari:1"
-       }
-      },
-      {
-       "ar": "فَنَنْوِي بِتَعَلُّمِ العَرَبِيَّةِ أَنْ نَقْرَأَ القُرْآنَ وَنَفْهَمَهُ.",
-       "en": "So we intend by learning Arabic to read the Quran and understand it."
-      },
-      {
-       "ar": "وَنُصَلِّي الصَّلَوَاتِ الخَمْسَ فِي وَقْتِهَا، وَلَا نُؤَخِّرُهَا.",
-       "en": "We pray the five prayers at their times, and we do not delay them."
-      },
-      {
-       "ar": "وَنُحْسِنُ إِلَى أُمِّنَا وَأَبِينَا، وَنَقُولُ لَهُمَا كَلِمَةً طَيِّبَةً.",
-       "en": "We are kind to our mother and father, and we say a kind word to them."
-      },
-      {
-       "ar": "وَنَصْدُقُ فِي كَلَامِنَا، وَلَا نَكْذِبُ وَلَوْ كَانَ الكَذِبُ سَهْلًا.",
-       "en": "We are truthful in our speech, and we do not lie even if lying is easy."
-      },
-      {
-       "ar": "وَنَغْسِلُ أَيْدِيَنَا قَبْلَ الطَّعَامِ، وَنُنَظِّفُ بُيُوتَنَا.",
-       "en": "We wash our hands before food, and we clean our houses."
-      },
-      {
-       "ar": "وَنَشْكُرُ اللهَ عَلَى نِعَمِهِ: الصِّحَّةِ، وَالسَّمْعِ، وَالبَصَرِ، وَاللِّسَانِ.",
-       "en": "We thank Allah for His blessings: health, hearing, sight and tongue."
-      },
-      {
-       "ar": "وَنَتَعَلَّمُ خَمْسَ كَلِمَاتٍ كُلَّ يَوْمٍ، وَنُرَاجِعُهَا قَبْلَ النَّوْمِ.",
-       "en": "We learn five words every day, and we review them before sleep."
-      },
-      {
-       "ar": "وَمَنْ نَسِيَ رَجَعَ إِلَى دَرْسِهِ، وَلَمْ يَسْتَحِ مِنَ السُّؤَالِ.",
-       "en": "Whoever forgets returns to his lesson, and is not ashamed to ask."
-      },
-      {
-       "ar": "وَنُحِبُّ لِأَخِينَا مَا نُحِبُّ لِأَنْفُسِنَا، وَنُعِينُ مَنْ يَحْتَاجُ إِلَى العَوْنِ.",
-       "en": "We love for our brother what we love for ourselves, and we help whoever needs help."
-      },
-      {
-       "ar": "فَهَذِهِ وَصِيَّةٌ قَصِيرَةٌ: نِيَّةٌ صَادِقَةٌ، وَعَمَلٌ قَلِيلٌ دَائِمٌ، وَخُلُقٌ حَسَنٌ.",
-       "en": "So this is a short counsel: a sincere intention, a little work done constantly, and good character."
-      },
-      {
-       "ar": "وَالعِلْمُ نُورٌ، وَمَنْ سَارَ عَلَى الطَّرِيقِ وَصَلَ.",
-       "en": "Knowledge is light, and whoever walks on the road arrives."
-      },
-      {
-       "ar": "فَاحْمَدِ اللهَ أَنَّهُ جَعَلَكَ مِنَ المُتَعَلِّمِينَ.",
-       "en": "So praise Allah that He made you among those who learn."
-      }
-     ]
-    }
-   ]
+   }
   }
  ]
 }

@@ -1,12 +1,5 @@
 # Clips that are on the server but have no element to play them, with the reason.
 # The audit treats these as expected; anything else that goes idle is a fault.
-# 2026-12-25: the A1 build merged a1-01's and a1-02's second story into one longer
-# story, and the new text does not carry the old second story's lines.
-a1-01-h02-01.mp3
-a1-01-h02-02.mp3
-a1-01-h02-03.mp3
-a1-01-h02-04.mp3
-a1-02-h02-01.mp3
-a1-02-h02-02.mp3
-a1-02-h02-03.mp3
-a1-02-h02-04.mp3
+# Empty as of 2026-12-25 04:00: the eight clips that were listed here belonged to
+# a1-01's and a1-02's second story, which the merge had dropped; the stories are
+# back and the clips are asked for again.

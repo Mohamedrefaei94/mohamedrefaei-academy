@@ -37,11 +37,21 @@ EXTRA_MAP = {
 
 
 def normalise(lesson):
-    """Fold the build's `extra` block onto the top level so one shape is merged."""
+    """Fold the build's `extra` block onto the top level so one shape is merged.
+
+    In A1 and A2 the `extra` block is the OLD shape of the religious lesson: its
+    text and words are the same material as `religious`, and its title is the
+    section heading. Folding those into a story produced a duplicate of the
+    religious lesson titled "The religious lesson" on every page (2026-12-25).
+    So when a lesson carries `religious`, only practice and mistakes are folded.
+    """
     ex = lesson.get("extra") or {}
     if not isinstance(ex, dict):
         return lesson
+    has_religious = bool(lesson.get("religious"))
     for src, dst in EXTRA_MAP.items():
+        if has_religious and src in ("text", "memorize"):
+            continue
         block = ex.get(src)
         if not block:
             continue
