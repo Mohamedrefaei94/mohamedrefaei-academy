@@ -5274,10 +5274,10 @@ window.AG_ISLAMIC_INDEX = {
    "title": "Fiqh",
    "titleAr": "الفقه",
    "available": true,
-   "items": 319,
-   "games": 39,
+   "items": 286,
+   "games": 35,
    "counts": {
-    "beginner": 319,
+    "beginner": 286,
     "intermediate": 0,
     "advanced": 0
    },
@@ -5320,25 +5320,13 @@ window.AG_ISLAMIC_INDEX = {
     },
     {
      "id": "mixed-4",
-     "title": "Fiqh: Marriage, Inheritance",
-     "items": 64,
+     "title": "Fiqh: Marriage, Crimes and penalties, Oaths and expiations",
+     "items": 96,
      "levels": {
       "beginner": {
-       "questions": 64,
-       "games": 8,
-       "files": 1
-      }
-     }
-    },
-    {
-     "id": "mixed-5",
-     "title": "Fiqh: Crimes and penalties, Oaths and expiations",
-     "items": 65,
-     "levels": {
-      "beginner": {
-       "questions": 65,
-       "games": 8,
-       "files": 1
+       "questions": 96,
+       "games": 12,
+       "files": 2
       }
      }
     }
@@ -5360,15 +5348,28 @@ window.AG_ISLAMIC_INDEX = {
   "faraid": {
    "title": "Inheritance",
    "titleAr": "الفرائض والمواريث",
-   "available": false,
-   "items": 0,
-   "games": 0,
+   "available": true,
+   "items": 43,
+   "games": 5,
    "counts": {
-    "beginner": 0,
+    "beginner": 43,
     "intermediate": 0,
     "advanced": 0
    },
-   "sections": []
+   "sections": [
+    {
+     "id": "shares",
+     "title": "Shares, wills and rules of the estate",
+     "items": 43,
+     "levels": {
+      "beginner": {
+       "questions": 43,
+       "games": 5,
+       "files": 1
+      }
+     }
+    }
+   ]
   },
   "aqeedah": {
    "title": "Aqeedah",
@@ -5464,15 +5465,28 @@ window.AG_ISLAMIC_INDEX = {
   "adab": {
    "title": "Adab and manners",
    "titleAr": "الآداب والأخلاق",
-   "available": false,
-   "items": 0,
-   "games": 0,
+   "available": true,
+   "items": 40,
+   "games": 5,
    "counts": {
-    "beginner": 0,
+    "beginner": 40,
     "intermediate": 0,
     "advanced": 0
    },
-   "sections": []
+   "sections": [
+    {
+     "id": "mixed-1",
+     "title": "Adab and manners: Parents and family, Speech and gatherings, Neighbours, guests and daily conduct",
+     "items": 40,
+     "levels": {
+      "beginner": {
+       "questions": 40,
+       "games": 5,
+       "files": 1
+      }
+     }
+    }
+   ]
   },
   "tazkiya": {
    "title": "Tazkiya",
