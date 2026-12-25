@@ -106,10 +106,21 @@ def unit_image(unit):
 def image_for(n, published, old_to_new, done_new, unit=None):
     """The card's own picture.
 
-    images/card-NN.jpg is the card picture (a real photograph or a classic print on
-    the lesson's subject). Only when it is missing does a card fall back to the
-    lesson's own cover, and then to the unit picture.
+    A published card shows the cover of the page it actually opens, so picture and
+    page agree. A closed card shows images/card-NN.jpg when it exists, and the unit
+    picture until then.
     """
+    # a published card opens its real page: show that page's own cover, which is on
+    # the page's subject, until the new lesson replaces it
+    if published and not (n in done_new and os.path.exists(
+            os.path.join(SIRA, "lesson-%02d" % n, "index.html"))):
+        if True:
+            for old_n, new_n in old_to_new.items():
+                if new_n == n and os.path.exists(
+                        os.path.join(SIRA, "lesson-%02d" % old_n, "index.html")):
+                    cover = "images/lesson-%02d.jpg" % old_n
+                    if os.path.exists(os.path.join(SIRA, cover)):
+                        return cover
     own = "images/card-%02d.jpg" % n
     full = os.path.join(SIRA, own)
     if os.path.exists(full):
