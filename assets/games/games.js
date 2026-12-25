@@ -1519,6 +1519,9 @@
       var lines = [[0, 1, 2], [3, 4, 5], [6, 7, 8], [0, 3, 6], [1, 4, 7], [2, 5, 8], [0, 4, 8], [2, 4, 6]];
       var names = loadNames();
       var board, turn, over, mode, starter = "X";
+      /* ---- online play: two devices, one room code, nothing stored anywhere ---- */
+      var net = null;           /* { peer, conn, role: "host"|"guest", code } */
+      var netNames = null;      /* names agreed when the room was made */
       var grid, turnEl, fb;
 
       function loadNames() {
@@ -1529,6 +1532,117 @@
         return ["Player 1", "Player 2"];
       }
       function saveNames(n) { try { localStorage.setItem("ag-hajji-names", JSON.stringify(n)); } catch (e) {} }
+
+      /* ---- online: PeerJS rooms, host is X, guest is O ---- */
+      function onlineLoad(cb) {
+        if (window.Peer) { cb(); return; }
+        var sc = document.createElement("script");
+        sc.src = "/assets/games/peerjs.min.js";
+        sc.onload = function () { cb(); };
+        sc.onerror = function () { setFb(fb || stage, false, "Could not load the online part. Check the connection and try again."); };
+        document.head.appendChild(sc);
+      }
+      function roomCode() {
+        var A = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", out = "";
+        for (var i = 0; i < 4; i++) out += A.charAt(Math.floor(Math.random() * A.length));
+        return out;
+      }
+      function netClose() {
+        try { if (net && net.conn) net.conn.close(); } catch (e) {}
+        try { if (net && net.peer) net.peer.destroy(); } catch (e) {}
+        net = null;
+      }
+      function netSend(msg) {
+        try { if (net && net.conn && net.conn.open) net.conn.send(msg); } catch (e) {}
+      }
+      function netState() { netSend({ t: "state", board: board, turn: turn, over: over }); }
+      function netApply(m) {
+        if (!m || m.t !== "state") return;
+        board = m.board.slice(0, 9); turn = m.turn; over = !!m.over;
+        paint();
+        if (winner(board) || board.indexOf("") < 0) finish();
+      }
+      function onlinePanel() {
+        clear(stage); api.meta("");
+        stage.appendChild(h("div", "ag-prompt ag-center", "Play online"));
+        stage.appendChild(h("div", "ag-hint ag-center", "One player makes a room and reads out the four letters. The other one types them."));
+        stage.appendChild(h("div", "ag-hint ag-center", "لاعب يعمل غرفة ويقول الكود، والتاني يكتبه في جهازه."));
+
+        var box = h("div", "ag-ayah-wrap");
+        var nameIn = h("input", "");
+        nameIn.type = "text"; nameIn.maxLength = 18;
+        nameIn.value = names[0] || "Player 1";
+        nameIn.setAttribute("aria-label", "Your name");
+        nameIn.style.cssText = "width:100%;padding:12px 14px;border:2px solid #e6dfc9;border-radius:10px;font-size:18px;margin:6px 0 12px;background:#fff;color:#092b24;font-family:Arial";
+        box.appendChild(h("div", "ag-en", "Your name · اسمك")); box.appendChild(nameIn);
+        var codeIn = h("input", "");
+        codeIn.type = "text"; codeIn.maxLength = 4;
+        codeIn.placeholder = "ABCD";
+        codeIn.setAttribute("aria-label", "Room code");
+        codeIn.style.cssText = "width:100%;padding:14px;border:2px solid #e6dfc9;border-radius:10px;font:800 24px Arial;letter-spacing:.35em;text-align:center;text-transform:uppercase;margin:6px 0 12px;background:#fff;color:#092b24";
+        box.appendChild(h("div", "ag-en", "Room code · كود الغرفة")); box.appendChild(codeIn);
+        stage.appendChild(box);
+
+        var status = h("div", "ag-hint ag-center", "");
+        var acts = h("div", "ag-actions");
+        var make = h("button", "ag-btn", "Make a room · اعمل غرفة");
+        var join = h("button", "ag-btn ghost", "Join · ادخل بالكود");
+        var back = h("button", "ag-btn ghost", "Back · رجوع");
+        back.onclick = function () { netClose(); setup(); };
+        make.onclick = function () {
+          var me = (nameIn.value || "").trim() || "Player 1";
+          onlineLoad(function () {
+            netClose();
+            var code = roomCode();
+            var peer = new Peer("mrf-hajji-" + code, { debug: 0 });
+            net = { peer: peer, conn: null, role: "host", code: code };
+            status.innerHTML = "Room code · كود الغرفة: <b style=\"font-size:26px;letter-spacing:.3em\">" + code + "</b><br>Waiting for the other player… · مستني اللاعب التاني…";
+            peer.on("error", function (e) {
+              status.textContent = /unavailable/.test((e && e.type) || "") ? "That code is busy. Try again. · الكود مشغول، جرّب تاني." : "Connection problem. Try again.";
+            });
+            peer.on("connection", function (conn) {
+              net.conn = conn;
+              conn.on("open", function () {
+                status.innerHTML = "Connected! You are X. · اتوصلتوا. انت X.";
+                conn.on("data", function (m) {
+                  if (m && m.t === "hello") { netNames = [me, (m.name || "Player 2").slice(0, 18)]; mode = "online"; starter = "X"; newRound(); netSend({ t: "start", names: netNames, starter: "X" }); }
+                  else netApply(m);
+                });
+                conn.on("close", function () { if (mode === "online") { setFb(fb, false, "The other player left. · اللاعب التاني خرج."); } });
+              });
+            });
+          });
+        };
+        join.onclick = function () {
+          var me = (nameIn.value || "").trim() || "Player 2";
+          var code = (codeIn.value || "").trim().toUpperCase();
+          if (code.length !== 4) { status.textContent = "Type the four letters of the code. · اكتب الأربع حروف."; return; }
+          onlineLoad(function () {
+            netClose();
+            var peer = new Peer({ debug: 0 });
+            net = { peer: peer, conn: null, role: "guest", code: code };
+            status.textContent = "Connecting… · بتوصل…";
+            peer.on("open", function () {
+              var conn = peer.connect("mrf-hajji-" + code, { reliable: true });
+              net.conn = conn;
+              conn.on("open", function () {
+                status.textContent = "Connected! You are O. · اتوصلت. انت O.";
+                conn.send({ t: "hello", name: me });
+              });
+              conn.on("data", function (m) {
+                if (m && m.t === "start") { netNames = m.names || ["Player 1", me]; names = netNames; mode = "online"; starter = m.starter || "X"; newRound(); }
+                else netApply(m);
+              });
+              conn.on("close", function () { if (mode === "online") setFb(fb, false, "The other player left. · اللاعب التاني خرج."); });
+            });
+            peer.on("error", function () { status.textContent = "Could not reach that room. Check the code. · مقدرتش أوصل للغرفة، راجع الكود."; });
+          });
+        };
+        acts.appendChild(make); acts.appendChild(join); acts.appendChild(back);
+        stage.appendChild(status); stage.appendChild(acts);
+        stage.appendChild(h("div", "ag-hint ag-center", "Nothing is saved: the room lives only while you both have the page open. · مفيش أي حاجة بتتخزن: الغرفة بتعيش طول ما الصفحة مفتوحة."));
+      }
+      window.addEventListener("pagehide", netClose);
 
       /* ---- start screen: who is playing ---- */
       function setup() {
@@ -1562,12 +1676,17 @@
         };
         var cpu = h("button", "ag-btn ghost", "Play against the computer");
         cpu.onclick = function () { mode = "cpu"; names = [(inX.value || "").trim() || "You", "Computer"]; newRound(); };
-        acts.appendChild(go); acts.appendChild(cpu);
+        var online = h("button", "ag-btn ghost", "Play online · العب أونلاين");
+        online.onclick = onlinePanel;
+        acts.appendChild(go); acts.appendChild(cpu); acts.appendChild(online);
         stage.appendChild(acts);
         try { inX.focus(); } catch (e) {}
       }
 
-      function who(side) { return side === "X" ? names[0] : names[1]; }
+      function who(side) {
+        var n = (mode === "online" && netNames) ? netNames : names;
+        return side === "X" ? n[0] : n[1];
+      }
 
       function newRound() {
         board = ["", "", "", "", "", "", "", "", ""];
@@ -1666,10 +1785,17 @@
       function tap(i) {
         if (over || board[i]) return;
         if (mode === "cpu" && turn === "O") return;
+        if (mode === "online") {
+          if (!net || !net.conn || !net.conn.open) return;
+          if (net.role === "host" && turn !== "X") return;
+          if (net.role === "guest" && turn !== "O") return;
+        }
         board[i] = turn;
         turn = turn === "X" ? "O" : "X";
         paint();
-        if (finish()) return;
+        var ended = finish();
+        if (mode === "online") netState();
+        if (ended) return;
         if (mode === "cpu" && turn === "O") setTimeout(cpu, 320);
       }
 
