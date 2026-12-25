@@ -585,6 +585,7 @@ window.addEventListener("load",function(){
     <button type="button" data-tool="hl" data-en="Highlighter" data-ar="تظليل">تظليل</button>
     <button type="button" data-tool="arrow" data-en="Arrow" data-ar="سهم">سهم</button>
     <button type="button" data-tool="eraser" data-en="Eraser" data-ar="ممحاة">ممحاة</button>
+    <button type="button" id="expClearAll" data-en="Clear all" data-ar="مسح الكل">مسح الكل</button>
     <span class="sep" aria-hidden="true"></span>
     <button type="button" class="sw on" data-color="#c62828" style="background:#c62828" aria-label="red"></button>
     <button type="button" class="sw" data-color="#d6ad58" style="background:#d6ad58" aria-label="gold"></button>
@@ -593,7 +594,7 @@ window.addEventListener("load",function(){
     <button type="button" class="sw" data-color="#111111" style="background:#111111" aria-label="black"></button>
     <span class="sep" aria-hidden="true"></span>
     <button type="button" id="expUndo" data-en="Undo" data-ar="تراجع">تراجع</button>
-    <button type="button" id="expClear" data-en="Clear" data-ar="مسح">مسح</button>
+
     <button type="button" id="expClose" data-en="Done" data-ar="إغلاق">إغلاق</button>
   </div>
 </div>
@@ -607,7 +608,7 @@ window.addEventListener("load",function(){
       bar=document.getElementById("expBar");
   if(!openBtn||!layer||!canvas||!bar) return;
   var ctx=canvas.getContext("2d"),
-      strokes=[], cur=null, tool="pen", color="#c62828", drawing=false,
+      strokes=[], history=[], cur=null, tool="pen", color="#c62828", drawing=false,
       dpr=Math.max(1,window.devicePixelRatio||1), isOpen=false, lastLang="";
 
   function label(){
@@ -673,10 +674,11 @@ window.addEventListener("load",function(){
     for(var i=0;i<evs.length;i++) cur.pts.push(pt(evs[i]));
     redraw();
   }
+  function snapshot(){ history.push(strokes.slice()); if(history.length>60) history.shift(); }
   function up(e){
     if(!drawing||!cur) return;
     drawing=false;
-    if(cur.pts.length) strokes.push(cur);
+    if(cur.pts.length){ snapshot(); strokes.push(cur); }
     cur=null; redraw();
     try{ canvas.releasePointerCapture(e.pointerId); }catch(err){}
   }
@@ -700,8 +702,8 @@ window.addEventListener("load",function(){
       if(tool==="eraser"){ tool="pen"; [].forEach.call(bar.querySelectorAll("[data-tool]"),function(x){x.classList.toggle("on",x.dataset.tool==="pen");}); }
       return;
     }
-    if(b.id==="expUndo"){ strokes.pop(); redraw(); return; }
-    if(b.id==="expClear"){ strokes=[]; cur=null; redraw(); return; }
+    if(b.id==="expUndo"){ if(history.length){ strokes=history.pop(); cur=null; redraw(); } return; }
+    if(b.id==="expClearAll"){ if(strokes.length){ snapshot(); strokes=[]; cur=null; redraw(); } return; }
     if(b.id==="expClose"){ close(); return; }
   });
 
@@ -717,7 +719,7 @@ window.addEventListener("load",function(){
     layer.classList.remove("on"); layer.setAttribute("aria-hidden","true");
     openBtn.style.display="";
     document.documentElement.style.overflow="";
-    strokes=[]; cur=null; redraw();
+    strokes=[]; history=[]; cur=null; redraw();
   }
   openBtn.addEventListener("click",open);
   window.addEventListener("resize",function(){ if(isOpen) size(); });
