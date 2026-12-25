@@ -220,6 +220,242 @@
   "ثمرات العقيدة": {
    "t": "What creed gives",
    "d": "The effect of true belief on safety, contentment and good character."
+  },
+  "حروف الهجاء ١": {
+   "t": "The alphabet 1",
+   "d": "I learn the letters alif, ba, ta, tha and their sounds."
+  },
+  "حروف الهجاء ٢": {
+   "t": "The alphabet 2",
+   "d": "I learn the letters jim, ha, kha, dal, dhal, ra, zay."
+  },
+  "حروف الهجاء ٣": {
+   "t": "The alphabet 3",
+   "d": "I learn the letters sin, shin, sad, dad, ta, za, ayn, ghayn."
+  },
+  "حروف الهجاء ٤": {
+   "t": "The alphabet 4",
+   "d": "I learn the letters fa, qaf, kaf, lam, mim, nun, ha, waw, ya."
+  },
+  "الفتحة": {
+   "t": "The fatha",
+   "d": "I read a letter with fatha: ba, ta, na."
+  },
+  "الكسرة": {
+   "t": "The kasra",
+   "d": "I read a letter with kasra: bi, ti, ni."
+  },
+  "الضمة": {
+   "t": "The damma",
+   "d": "I read a letter with damma: bu, tu, nu."
+  },
+  "الحروف المركبة": {
+   "t": "Joined letters",
+   "d": "I read letters joined together: be, be, b."
+  },
+  "السكون": {
+   "t": "The sukoon",
+   "d": "I read a still letter: ab, at."
+  },
+  "المد بالألف": {
+   "t": "Elongation with alif",
+   "d": "I stretch the sound with alif: ba, ta, na."
+  },
+  "المد بالياء": {
+   "t": "Elongation with ya",
+   "d": "I stretch the sound with ya: bi, ti, ni."
+  },
+  "المد بالواو": {
+   "t": "Elongation with waw",
+   "d": "I stretch the sound with waw: bu, tu, nu."
+  },
+  "التنوين بالفتح": {
+   "t": "Tanween with fatha",
+   "d": "I read the doubled fatha ending: ban, tan."
+  },
+  "التنوين بالكسر": {
+   "t": "Tanween with kasra",
+   "d": "I read the doubled kasra ending: bin, tin."
+  },
+  "التنوين بالضم": {
+   "t": "Tanween with damma",
+   "d": "I read the doubled damma ending: bun, tun."
+  },
+  "الشدة مع الفتح": {
+   "t": "Shaddah with fatha",
+   "d": "I read a doubled letter with fatha: bba, tta."
+  },
+  "الشدة مع الكسر والضم": {
+   "t": "Shaddah with kasra and damma",
+   "d": "I read a doubled letter with kasra and with damma."
+  },
+  "الشدة مع التنوين": {
+   "t": "Shaddah with tanween",
+   "d": "I read a doubled letter with tanween."
+  },
+  "سورة الفاتحة": {
+   "t": "Surah al-Fatihah",
+   "d": "I memorise al-Fatihah, understand its meanings, and know I read it in every prayer."
+  },
+  "سورة الناس": {
+   "t": "Surah an-Nas",
+   "d": "I memorise an-Nas and learn what the whisperer is."
+  },
+  "سورة الفلق": {
+   "t": "Surah al-Falaq",
+   "d": "I memorise al-Falaq and seek Allah's refuge from every harm."
+  },
+  "سورة الإخلاص": {
+   "t": "Surah al-Ikhlas",
+   "d": "I memorise al-Ikhlas, which is equal to a third of the Quran."
+  },
+  "سورة النصر": {
+   "t": "Surah an-Nasr",
+   "d": "I memorise an-Nasr and learn that victory comes from Allah alone."
+  },
+  "سورة الكوثر": {
+   "t": "Surah al-Kawthar",
+   "d": "I memorise al-Kawthar and learn that Allah gave His Prophet much good."
+  },
+  "سورة المسد": {
+   "t": "Surah al-Masad",
+   "d": "I memorise al-Masad and learn the end of those who harmed the Prophet, peace be upon him."
+  },
+  "سورة الفيل": {
+   "t": "Surah al-Fil",
+   "d": "I memorise al-Fil and learn how Allah protected His House."
+  },
+  "سورة قريش": {
+   "t": "Surah Quraysh",
+   "d": "I memorise Quraysh and thank Allah for safety and provision."
+  },
+  "سورة الماعون": {
+   "t": "Surah al-Ma'un",
+   "d": "I memorise al-Ma'un and learn the right of the orphan and the poor."
+  },
+  "سورة الكافرون": {
+   "t": "Surah al-Kafirun",
+   "d": "I memorise al-Kafirun and learn what it means to be free of shirk."
+  },
+  "سورة التكاثر": {
+   "t": "Surah at-Takathur",
+   "d": "I memorise at-Takathur and learn the danger of being busy with this world."
+  },
+  "سورة العصر": {
+   "t": "Surah al-Asr",
+   "d": "I memorise al-Asr and learn the four conditions of being saved."
+  },
+  "سورة الهمزة": {
+   "t": "Surah al-Humazah",
+   "d": "I memorise al-Humazah and learn the danger of backbiting and mockery."
+  },
+  "سورة القارعة": {
+   "t": "Surah al-Qari'ah",
+   "d": "I memorise al-Qari'ah and learn about the scales of deeds."
+  },
+  "سورة العاديات": {
+   "t": "Surah al-Adiyat",
+   "d": "I memorise al-Adiyat and learn what it means to be ungrateful for a blessing."
+  },
+  "سورة الزلزلة": {
+   "t": "Surah az-Zalzalah",
+   "d": "I memorise az-Zalzalah and learn that even small deeds are counted."
+  },
+  "سورة البينة": {
+   "t": "Surah al-Bayyinah",
+   "d": "I memorise al-Bayyinah and learn the standing of the Quran and of sincere religion."
+  },
+  "سورة القدر": {
+   "t": "Surah al-Qadr",
+   "d": "I memorise al-Qadr and learn the worth of the Night of Decree."
+  },
+  "سورة الطارق": {
+   "t": "Surah at-Tariq",
+   "d": "I memorise at-Tariq and learn how the stars point to Allah's power."
+  },
+  "سورة الأعلى": {
+   "t": "Surah al-A'la",
+   "d": "I memorise al-A'la and say glory to my Lord most high in my prayer."
+  },
+  "سورة الغاشية": {
+   "t": "Surah al-Ghashiyah",
+   "d": "I memorise al-Ghashiyah and learn the states of people on the Day of Judgement."
+  },
+  "سورة الفجر": {
+   "t": "Surah al-Fajr",
+   "d": "I memorise al-Fajr and learn the end of tyranny."
+  },
+  "سورة البلد": {
+   "t": "Surah al-Balad",
+   "d": "I memorise al-Balad and learn what it means to climb the steep path."
+  },
+  "سورة الشمس": {
+   "t": "Surah ash-Shams",
+   "d": "I memorise ash-Shams and learn that a soul succeeds by its own mindfulness of Allah."
+  },
+  "سورة الليل": {
+   "t": "Surah al-Layl",
+   "d": "I memorise al-Layl and learn the difference between the giver and the miser."
+  },
+  "سورة الضحى": {
+   "t": "Surah ad-Duha",
+   "d": "I memorise ad-Duha and learn how Allah cared for His Prophet."
+  },
+  "سورة الشرح": {
+   "t": "Surah ash-Sharh",
+   "d": "I memorise ash-Sharh and learn that with hardship comes ease."
+  },
+  "سورة التين": {
+   "t": "Surah at-Tin",
+   "d": "I memorise at-Tin and learn the honour of the human being and the duty to act."
+  },
+  "سورة العلق": {
+   "t": "Surah al-Alaq",
+   "d": "I memorise al-Alaq and learn the first words of the Quran revealed."
+  },
+  "سورة النبأ": {
+   "t": "Surah an-Naba",
+   "d": "I memorise an-Naba and learn the signs of the rising in creation."
+  },
+  "سورة النازعات": {
+   "t": "Surah an-Nazi'at",
+   "d": "I memorise an-Nazi'at and learn the story of Musa and Pharaoh."
+  },
+  "سورة عبس": {
+   "t": "Surah Abasa",
+   "d": "I memorise Abasa and learn the Quran's manners with the weak."
+  },
+  "سورة التكوير": {
+   "t": "Surah at-Takwir",
+   "d": "I memorise at-Takwir and learn the scenes of the Day of Judgement."
+  },
+  "سورة الانفطار": {
+   "t": "Surah al-Infitar",
+   "d": "I memorise al-Infitar and learn that deeds are written."
+  },
+  "سورة المطففين": {
+   "t": "Surah al-Mutaffifin",
+   "d": "I memorise al-Mutaffifin and learn the danger of giving short measure."
+  },
+  "سورة الانشقاق": {
+   "t": "Surah al-Inshiqaq",
+   "d": "I memorise al-Inshiqaq and learn that every person meets his Lord."
+  },
+  "سورة البروج": {
+   "t": "Surah al-Buruj",
+   "d": "I memorise al-Buruj and learn the steadfastness of the people of faith."
+  },
+  "آداب التلاوة": {
+   "t": "Manners of reciting",
+   "d": "I learn the seeking of refuge, the basmalah, purity and the manners of the gathering."
+  },
+  "أحكام التلاوة المبسطة": {
+   "t": "Simple recitation rules",
+   "d": "I learn the still nun, tanween and the elongations I read every day."
+  },
+  "خطأ شائع في القراءة": {
+   "t": "Common mistakes in reciting",
+   "d": "I learn the recitation mistakes that change the meaning, and avoid them."
   }
  }
 }
