@@ -66,6 +66,19 @@ def publish(zip_path, n):
             elif low.endswith(".pdf"):
                 shutil.copyfile(src, os.path.join(dest, f))
 
+    # the build leaves these two markers around the lead paragraph; they are not page text
+    s = s.replace("LEADMARK", "").replace("LEADEND", "")
+    # the build ships the audio styling but no player: add it under the hero when the
+    # recording for this lesson is on disk, so the page and its audio always agree
+    if "<audio" not in s and os.path.exists(os.path.join(SIRA, "audio", "sira-%02d-en.mp3" % n)):
+        sec = ('<section class="audiosec"><h2>Listen to the lesson</h2>'
+               '<p class="audnote">English audio reading</p>'
+               '<div class="aud"><audio controls preload="metadata" '
+               'src="../audio/sira-%02d-en.mp3"></audio></div></section>' % n)
+        m = re.search(r'<img class="hero"[^>]*>\s*', s)
+        if m:
+            s = s[:m.end()] + sec + "\n" + s[m.end():]
+            print("audio block added for lesson", n)
     # external sources open in a new tab; the card button shares the PNG
     s = re.sub(r'<a [^>]*href="https?://[^"]*"[^>]*>',
                lambda m: m.group(0) if 'target=' in m.group(0) else m.group(0)[:-1] + ' target="_blank" rel="noopener">', s)
@@ -81,7 +94,7 @@ def publish(zip_path, n):
     run([sys.executable, "tools/add-site-header.py", os.path.join(dest, "index.html")])
     # «أسئلة عقلية» — rendered from the lesson's own data, absent when the build has none
     run([sys.executable, "tools/mind-questions.py", "--write", "lesson-%02d" % n])
-    if n <= 3:
+    if n <= 4:
         run([sys.executable, "tools/seo-lessons.py"])
     # the section page and the old-link forwards read this list
     pub = os.path.join(SIRA, "published.json")

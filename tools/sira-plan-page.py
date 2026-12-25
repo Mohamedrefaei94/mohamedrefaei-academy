@@ -163,11 +163,30 @@ def protect(escaped):
     return escaped
 
 
+def page_title(n):
+    """The title of a lesson page that is live under its new number: Arabic first,
+    then the English line, exactly as the page shows them."""
+    page = os.path.join(SIRA, "lesson-%02d" % n, "index.html")
+    if not os.path.exists(page):
+        return None
+    h = io.open(page, encoding="utf-8").read()
+    m1 = re.search(r"<h1[^>]*>(.*?)</h1>", h, re.S)
+    m2 = re.search(r'<p class="en-title"[^>]*>(.*?)</p>', h, re.S)
+    ar = re.sub(r"^[\u0660-\u0669\d]+\s*[.\-]\s*", "",
+                html.unescape(re.sub(r"<[^>]+>", "", m1.group(1)))).strip() if m1 else ""
+    en = html.unescape(re.sub(r"<[^>]+>", "", m2.group(1))).strip() if m2 else ""
+    return (ar, en) if ar else None
+
+
 def card(it, old_to_new, done_new, unit=None, titles=None, cardt=None):
     n = int(it["n"])
     c = (cardt or {}).get(str(n)) or {}
     en = latin((c.get("en") or it.get("title_en") or "").strip()) or "Lesson %d" % n
     ar = ar_title(it, titles, cardt)
+    if n in done_new:
+        live_title = page_title(n)
+        if live_title:
+            ar, en = latin(live_title[0]), latin(live_title[1] or en)
     head = '<div class="chead"><span class="num">%d</span><h3>%s</h3></div>' % (n, html.escape(en))
     arline = '<p class="line-ar" lang="ar" dir="rtl">%s</p>' % protect(html.escape(ar)) if ar else ""
     img = '<img src="%s" alt="" loading="lazy">' % image_for(n, bool(it.get("published")), old_to_new, done_new, unit)
@@ -218,7 +237,7 @@ def main(write):
                         % (unit, "" if not more else "-" + str(n), unit, html.escape(unit_en), more,
                            ("<small lang=\"ar\" dir=\"rtl\">%s</small>" % protect(html.escape(unit_ar))) if unit_ar else ""))
         c = card(it, old_to_new, done_new, unit, titles, cardt)
-        if it.get("published") and 'class="more"' in c:
+        if 'class="more"' in c:
             live += 1
         else:
             closed += 1
@@ -228,6 +247,8 @@ def main(write):
     # the lessons published earlier keep their own list under the grid: same page,
     # same link, their own title and cover
     old_cards = []
+    entries = []
+    # an old lesson that the new build has not reached yet still sits at its own address
     for d in sorted(glob.glob(os.path.join(SIRA, "lesson-*", "index.html"))):
         m = re.search(r"lesson-(\d+)$", os.path.dirname(d))
         if not m:
@@ -235,6 +256,16 @@ def main(write):
         k = int(m.group(1))
         if k in done_new:
             continue
+        entries.append((k, d, "lesson-%02d/" % k, "images/lesson-%02d.jpg" % k))
+    # an old lesson whose number the new build has taken lives on as old.html in that folder
+    for d in sorted(glob.glob(os.path.join(SIRA, "lesson-*", "old.html"))):
+        m = re.search(r"lesson-(\d+)$", os.path.dirname(d))
+        if not m:
+            continue
+        k = int(m.group(1))
+        entries.append((k, d, "lesson-%02d/old.html" % k, "images/old-lesson-%02d.jpg" % k))
+    entries.sort(key=lambda e: e[0])
+    for k, d, href, img in entries:
         s2 = io.open(d, encoding="utf-8").read()
         m1 = re.search(r"<h1[^>]*>(.*?)</h1>", s2, re.S)
         ar = re.sub(r"^[\u0660-\u0669\d]+\s*[.\-]\s*", "", html.unescape(re.sub(r"<[^>]+>", "", m1.group(1)))).strip() if m1 else ""
@@ -242,15 +273,14 @@ def main(write):
         en = html.unescape(re.sub(r"<[^>]+>", "", m2.group(1))).strip() if m2 else ""
         if not ar:
             continue
-        img = "images/lesson-%02d.jpg" % k
         if not os.path.exists(os.path.join(SIRA, img)):
             img = "images/soon.jpg"
         old_cards.append(
             '<article class="card"><img src="%s" alt="" loading="lazy">\n <div class="cbody">\n  '
             '<div class="chead"><span class="num">%d</span><h3>%s</h3></div>'
             '<p class="line-ar" lang="ar" dir="rtl">%s</p>\n  '
-            '<a class="more" href="lesson-%02d/">Full lesson →</a>\n </div>\n</article>'
-            % (img, k, html.escape(latin(en)), protect(html.escape(latin(ar))), k))
+            '<a class="more" href="%s">Full lesson →</a>\n </div>\n</article>'
+            % (img, k, html.escape(latin(en)), protect(html.escape(latin(ar))), href))
     old_block = ""
     if old_cards:
         old_block = ('\n<h2 class="unit-head old-head" id="old">'
