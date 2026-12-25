@@ -115,6 +115,7 @@ table.words td.pr{color:#6b7a72;font-size:14px;white-space:nowrap}
 .order .w.used{opacity:.35}
 </style>
 <script defer src="/assets/pages.js"></script>
+<script defer src="/assets/pwa.js"></script>
 </head>
 <body>
 <header>
@@ -683,6 +684,7 @@ html.exp-mode body{padding-top:0 !important}
       +'<button type="button" data-tsize="26" class="on" title="Medium" style="font-size:18px">A</button>'
       +'<button type="button" data-tsize="38" title="Big" style="font-size:25px">A</button>';
   }
+  function closeRows(){ row2.classList.remove("on"); row3.classList.remove("on"); row4.classList.remove("on"); }
   function syncButtons(){
     bar.querySelector('[data-act="undo"]').disabled=!past.length;
     bar.querySelector('[data-act="redo"]').disabled=!future.length;
@@ -801,6 +803,7 @@ html.exp-mode body{padding-top:0 !important}
     if(e.pointerType==="mouse"&&e.button!==0) return;
     e.preventDefault();
     var p=pt(e);
+    closeRows();
     if(tool==="text"){ startText(p); return; }
     if(tool==="lasso"){
       var s=hit(p);
@@ -915,7 +918,8 @@ html.exp-mode body{padding-top:0 !important}
     if(b.dataset.tool){
       tool=b.dataset.tool; sel=null;
       row4.classList.toggle("on",tool==="text");
-      if(tool==="text"){ row3.classList.remove("on"); row2.classList.remove("on"); }
+      row2.classList.remove("on");
+      if(tool==="text"){ row3.classList.remove("on"); } else { closeRows(); }
       [].forEach.call(bar.querySelectorAll("[data-tool]"),function(x){x.classList.toggle("on",x===b);});
       bar.querySelector('[data-act="colors"]').classList.remove("on");
       redraw(); syncButtons(); return;
@@ -923,11 +927,13 @@ html.exp-mode body{padding-top:0 !important}
     if(b.dataset.tsize){
       tsize=parseInt(b.dataset.tsize,10)||24;
       [].forEach.call(row4.querySelectorAll("[data-tsize]"),function(x){x.classList.toggle("on",x===b);});
+      row4.classList.remove("on");   /* the size is picked: give the screen back */
       return;
     }
     var a=b.dataset.act;
     if(a==="zin"){ applyZoom(zoom+ZSTEP,true); return; }
     if(a==="zout"){ applyZoom(zoom-ZSTEP,true); return; }
+    if(a!=="more"&&a!=="colors") closeRows();
     if(a==="undo"){ undo(); return; }
     if(a==="redo"){ redo(); return; }
     if(a==="clear"){ if(state.strokes.length||state.images.length||state.texts.length){ pushHistory(); state.strokes=[]; state.images=[]; state.texts=[]; sel=null; redraw(); syncButtons(); } return; }

@@ -7,13 +7,13 @@
   "scope": "/",
   "display": "standalone",
   "display_override": [
-    "standalone",
-    "minimal-ui"
+    "fullscreen",
+    "standalone"
   ],
   "background_color": "#faf8f1",
-  "theme_color": "#0b3d2e",
-  "lang": "en",
-  "dir": "ltr",
+  "theme_color": "#092b24",
+  "lang": "ar",
+  "dir": "rtl",
   "icons": [
     {
       "src": "/assets/icon-192-v2.png",
