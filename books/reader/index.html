@@ -44,11 +44,11 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
 #hint{position:fixed;left:50%;transform:translateX(-50%);bottom:80px;background:rgba(0,0,0,.75);color:#fff;font:600 13px Arial,sans-serif;padding:10px 16px;border-radius:999px;z-index:40;display:none}
 #hint.on{display:block}
 @media (max-width:560px){
-  /* twelve controls do not fit a phone: the bar scrolls sideways instead of clipping */
-  #bar{gap:2px;justify-content:flex-start;overflow-x:auto;overflow-y:hidden;padding:0 6px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-  #bar::-webkit-scrollbar{display:none}
-  #bar button{min-width:40px}
-  #pg{width:60px;flex:0 0 auto}
+  /* a phone cannot hold every control: the three with an equivalent elsewhere step aside */
+  #bar{gap:2px;padding:0 4px}
+  #bar button{min-width:38px}
+  #bar button.opt{display:none}   /* first/last: swipe or the page box; fullscreen: «ملء» in the top bar */
+  #pg{width:58px}
 }
 </style>
 </head>
@@ -58,16 +58,16 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
 <div id="thumbs"></div>
 <canvas id="penLayer"></canvas>
 <div id="bar">
-  <button data-act="first" title="First" aria-label="First"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L8 12l10 6"/><path d="M6 5v14"/></svg></button>
+  <button class="opt" data-act="first" title="First" aria-label="First"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L8 12l10 6"/><path d="M6 5v14"/></svg></button>
   <button data-act="prev" title="Previous" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
   <input id="pg" inputmode="numeric" aria-label="Page number" value="1">
   <button data-act="next" title="Next" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
-  <button data-act="last" title="Last" aria-label="Last"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l10 6L6 18"/><path d="M18 5v14"/></svg></button>
+  <button class="opt" data-act="last" title="Last" aria-label="Last"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l10 6L6 18"/><path d="M18 5v14"/></svg></button>
   <button data-act="view" title="صفحة واحدة أو صفحتين" aria-label="صفحة واحدة أو صفحتين"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="8" height="16" rx="1"/><rect x="13" y="4" width="8" height="16" rx="1"/></svg></button>
   <button data-act="thumbs" title="Pages" aria-label="Pages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="7"/><rect x="14" y="4" width="7" height="7"/><rect x="3" y="13" width="7" height="7"/><rect x="14" y="13" width="7" height="7"/></svg></button>
   <button data-act="zout" title="Smaller" aria-label="Smaller">A−</button>
   <button data-act="zin" title="Bigger" aria-label="Bigger">A+</button>
-  <button data-act="full" title="Fullscreen" aria-label="Fullscreen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5"/></svg></button>
+  <button class="opt" data-act="full" title="Fullscreen" aria-label="Fullscreen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5"/></svg></button>
   <button data-act="pen" title="Pen" aria-label="Pen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l3.5-.8L20 6.7a2.1 2.1 0 0 0-3-3L4.5 16.2 4 20z"/><path d="M14.5 5.5l3 3"/></svg></button>
   <button data-act="undo" title="Undo" aria-label="Undo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h9a7 7 0 0 1 0 14H8"/></svg></button>
 </div>
