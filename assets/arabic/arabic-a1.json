@@ -12912,7 +12912,7 @@
       "en": "The predicate completes the meaning: the student is diligent, and the teacher is present."
      },
      {
-      "ar": "وَإِذَا كَانَ الالاِسْمُ الأَوَّلُ جَمْعًا قُلْنَا: الطُّلَّابُ مُجْتَهِدُونَ.",
+      "ar": "وَإِذَا كَانَ الاِسْمُ الأَوَّلُ جَمْعًا قُلْنَا: الطُّلَّابُ مُجْتَهِدُونَ.",
       "en": "If the subject is plural we say: the students are diligent."
      },
      {
@@ -13049,12 +13049,12 @@
       "ar": "مَا مَعْنَى «مَا نَقُولُهُ عَنْهُ»؟",
       "en": "What does «مَا نَقُولُهُ عَنْهُ» mean?",
       "answer": {
-       "ar": "مَا يُتِمُّ مَعْنَى الالاِسْمُ الأَوَّلِ.",
+       "ar": "مَا يُتِمُّ مَعْنَى الاِسْمُ الأَوَّلِ.",
        "en": "What completes the meaning of the subject."
       }
      },
      {
-      "ar": "أَيْنَ الالاِسْمُ الأَوَّلُ فِي «البَيْتُ كَبِيرٌ»؟",
+      "ar": "أَيْنَ الاِسْمُ الأَوَّلُ فِي «البَيْتُ كَبِيرٌ»؟",
       "en": "Where is the subject in «البَيْتُ كَبِيرٌ»?",
       "answer": {
        "ar": "البَيْتُ.",
@@ -13147,11 +13147,11 @@
      },
      {
       "prompt": {
-       "ar": "بَيِّنِ الالاِسْمُ الأَوَّلَ وَمَا نَقُولُهُ عَنْهَُ فِي جُمْلَتِكَ.",
+       "ar": "بَيِّنِ الاِسْمُ الأَوَّلَ وَمَا نَقُولُهُ عَنْهَُ فِي جُمْلَتِكَ.",
        "en": "Point out the subject and the predicate in your sentence."
       },
       "answer": {
-       "ar": "الالاِسْمُ الأَوَّلُ: بَيْتِي، وَمَا نَقُولُهُ عَنْهُ: كَبِيرٌ.",
+       "ar": "الاِسْمُ الأَوَّلُ: بَيْتِي، وَمَا نَقُولُهُ عَنْهُ: كَبِيرٌ.",
        "en": "The subject is بَيْتِي, and the predicate is كَبِيرٌ."
       }
      }
@@ -13438,7 +13438,7 @@
       "en": "The predicate completes the meaning: the student is diligent, and the teacher is present."
      },
      {
-      "ar": "وَإِذَا كَانَ الالاِسْمُ الأَوَّلُ جَمْعًا قُلْنَا: الطُّلَّابُ مُجْتَهِدُونَ.",
+      "ar": "وَإِذَا كَانَ الاِسْمُ الأَوَّلُ جَمْعًا قُلْنَا: الطُّلَّابُ مُجْتَهِدُونَ.",
       "en": "If the subject is plural we say: the students are diligent."
      },
      {
@@ -13577,13 +13577,13 @@
       },
       "options": [],
       "answer": {
-       "ar": "مَا يُتِمُّ مَعْنَى الالاِسْمُ الأَوَّلِ.",
+       "ar": "مَا يُتِمُّ مَعْنَى الاِسْمُ الأَوَّلِ.",
        "en": "What completes the meaning of the subject."
       }
      },
      {
       "prompt": {
-       "ar": "أَيْنَ الالاِسْمُ الأَوَّلُ فِي «البَيْتُ كَبِيرٌ»؟",
+       "ar": "أَيْنَ الاِسْمُ الأَوَّلُ فِي «البَيْتُ كَبِيرٌ»؟",
        "en": "Where is the subject in «البَيْتُ كَبِيرٌ»?"
       },
       "options": [],
@@ -13691,11 +13691,11 @@
     },
     {
      "prompt": {
-      "ar": "بَيِّنِ الالاِسْمُ الأَوَّلَ وَمَا نَقُولُهُ عَنْهَُ فِي جُمْلَتِكَ.",
+      "ar": "بَيِّنِ الاِسْمُ الأَوَّلَ وَمَا نَقُولُهُ عَنْهَُ فِي جُمْلَتِكَ.",
       "en": "Point out the subject and the predicate in your sentence."
      },
      "answer": {
-      "ar": "الالاِسْمُ الأَوَّلُ: بَيْتِي، وَمَا نَقُولُهُ عَنْهُ: كَبِيرٌ.",
+      "ar": "الاِسْمُ الأَوَّلُ: بَيْتِي، وَمَا نَقُولُهُ عَنْهُ: كَبِيرٌ.",
       "en": "The subject is بَيْتِي, and the predicate is كَبِيرٌ."
      }
     }
@@ -13748,7 +13748,7 @@
      "en": "The predicate completes the meaning: the student is diligent, and the teacher is present."
     },
     {
-     "ar": "وَإِذَا كَانَ الالاِسْمُ الأَوَّلُ جَمْعًا قُلْنَا: الطُّلَّابُ مُجْتَهِدُونَ.",
+     "ar": "وَإِذَا كَانَ الاِسْمُ الأَوَّلُ جَمْعًا قُلْنَا: الطُّلَّابُ مُجْتَهِدُونَ.",
      "en": "If the subject is plural we say: the students are diligent."
     },
     {
@@ -16731,12 +16731,12 @@
       "en": "The carpet in the mosque is green."
      },
      {
-      "ar": "وَقَالَ ﷺ: إِنَّ اللهُ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ.",
-      "en": "He ﷺ said: Allah does not look at your forms and your wealth, but He looks at your hearts and your deeds.",
+      "ar": "وَقَالَ ﷺ: إِنَّ اللهَ لَا يَنْظُرُ إِلَى أَجْسَادِكُمْ وَلَا إِلَى صُوَرِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ.",
+      "en": "He ﷺ said: Allah does not look at your bodies nor at your forms, but He looks at your hearts.",
       "source": {
        "ar": "صحيح مسلم ٢٥٦٤",
-       "en": "Sahih Muslim 2564c",
-       "url": "https://sunnah.com/muslim:2564c"
+       "en": "Sahih Muslim 2564b",
+       "url": "https://sunnah.com/muslim:2564b"
       }
      },
      {
@@ -17127,7 +17127,7 @@
     "surahAr": "سُورَةُ البَقَرَةِ",
     "ayah": 187,
     "ar": "أُحِلَّ لَكُمْ لَيْلَةَ ٱلصِّيَامِ ٱلرَّفَثُ إِلَىٰ نِسَآئِكُمْ ۚ هُنَّ لِبَاسٌۭ لَّكُمْ وَأَنتُمْ لِبَاسٌۭ لَّهُنَّ ۗ عَلِمَ ٱللَّهُ أَنَّكُمْ كُنتُمْ تَخْتَانُونَ أَنفُسَكُمْ فَتَابَ عَلَيْكُمْ وَعَفَا عَنكُمْ ۖ فَٱلْـَٰٔنَ بَٰشِرُوهُنَّ وَٱبْتَغُوا۟ مَا كَتَبَ ٱللَّهُ لَكُمْ ۚ وَكُلُوا۟ وَٱشْرَبُوا۟ حَتَّىٰ يَتَبَيَّنَ لَكُمُ ٱلْخَيْطُ ٱلْأَبْيَضُ مِنَ ٱلْخَيْطِ ٱلْأَسْوَدِ مِنَ ٱلْفَجْرِ ۖ ثُمَّ أَتِمُّوا۟ ٱلصِّيَامَ إِلَى ٱلَّيْلِ ۚ وَلَا تُبَٰشِرُوهُنَّ وَأَنتُمْ عَٰكِفُونَ فِى ٱلْمَسَٰجِدِ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَقْرَبُوهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ ءَايَٰتِهِۦ لِلنَّاسِ لَعَلَّهُمْ يَتَّقُونَ",
-    "en": "And eat and drink until the white thread of dawn becomes distinct to you from the black thread of night."
+    "en": "It is made lawful for you on the night of the fast to go in to your wives: they are a garment for you, and you are a garment for them. Allah knew that you were deceiving yourselves, so He turned to you and forgave you. So now go in to them, and seek what Allah has written for you, and eat and drink until the white thread of dawn becomes distinct to you from the black thread, then complete the fast until the night, and do not go in to them while you are staying in the mosques. These are the limits of Allah, so do not come near them. Thus Allah makes clear His signs to people, that they may be mindful."
    },
    "review": {
     "words": [
@@ -17265,12 +17265,12 @@
       "en": "The carpet in the mosque is green."
      },
      {
-      "ar": "وَقَالَ ﷺ: إِنَّ اللهُ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ.",
-      "en": "He ﷺ said: Allah does not look at your forms and your wealth, but He looks at your hearts and your deeds.",
+      "ar": "وَقَالَ ﷺ: إِنَّ اللهَ لَا يَنْظُرُ إِلَى أَجْسَادِكُمْ وَلَا إِلَى صُوَرِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ.",
+      "en": "He ﷺ said: Allah does not look at your bodies nor at your forms, but He looks at your hearts.",
       "source": {
        "ar": "صحيح مسلم ٢٥٦٤",
-       "en": "Sahih Muslim 2564c",
-       "url": "https://sunnah.com/muslim:2564c"
+       "en": "Sahih Muslim 2564b",
+       "url": "https://sunnah.com/muslim:2564b"
       }
      },
      {
@@ -17575,12 +17575,12 @@
      "en": "The carpet in the mosque is green."
     },
     {
-     "ar": "وَقَالَ ﷺ: إِنَّ اللهُ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ.",
-     "en": "He ﷺ said: Allah does not look at your forms and your wealth, but He looks at your hearts and your deeds.",
+     "ar": "وَقَالَ ﷺ: إِنَّ اللهَ لَا يَنْظُرُ إِلَى أَجْسَادِكُمْ وَلَا إِلَى صُوَرِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ.",
+     "en": "He ﷺ said: Allah does not look at your bodies nor at your forms, but He looks at your hearts.",
      "source": {
       "ar": "صحيح مسلم ٢٥٦٤",
-      "en": "Sahih Muslim 2564c",
-      "url": "https://sunnah.com/muslim:2564c"
+      "en": "Sahih Muslim 2564b",
+      "url": "https://sunnah.com/muslim:2564b"
      }
     },
     {
