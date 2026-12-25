@@ -1,10 +1,17 @@
 {
  "books": [
   {
+   "id": "g1",
+   "titleAr": "كتاب التلميذ — الصف الأول",
+   "title": "G1 Student Book",
+   "pages": 102,
+   "cover": "pages/001.webp"
+  },
+  {
    "id": "g1demo",
-   "titleAr": "كتاب تجريبي — كلمات بصوت",
-   "title": "G1 demo",
-   "pages": 2,
+   "titleAr": "من كتاب الصف الأول — تجربة",
+   "title": "G1 sample",
+   "pages": 4,
    "cover": "pages/001.webp"
   },
   {

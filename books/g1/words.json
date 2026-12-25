@@ -1,0 +1,2202 @@
+{
+ "book": "g1",
+ "pages": {
+  "7": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "تُفَّاح",
+    "tr": "tuffāḥ",
+    "en": "apples",
+    "key": "a1-12-w11"
+   },
+   {
+    "w": "ثَوْب",
+    "tr": "thawb",
+    "en": "a garment",
+    "key": "a1-09-w21"
+   },
+   {
+    "w": "يَد",
+    "tr": "yad",
+    "en": "a hand",
+    "key": "a1-10-w18"
+   },
+   {
+    "w": "بَاب",
+    "tr": "bāb",
+    "en": "a door",
+    "key": "a1-02-w17"
+   }
+  ],
+  "21": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "كِتَاب",
+    "tr": "kitāb",
+    "en": "a book",
+    "key": "a1-02-w02"
+   },
+   {
+    "w": "وَرْدَة",
+    "tr": "warda",
+    "en": "a rose",
+    "key": "g1-w14",
+    "status": "pending-record"
+   },
+   {
+    "w": "شَجَرَة",
+    "tr": "shajara",
+    "en": "a tree",
+    "key": "a1-03-w08"
+   }
+  ],
+  "23": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "كِتَاب",
+    "tr": "kitāb",
+    "en": "a book",
+    "key": "a1-02-w02"
+   },
+   {
+    "w": "نَحْلَة",
+    "tr": "naḥla",
+    "en": "a bee",
+    "key": "g1-w13",
+    "status": "pending-record"
+   },
+   {
+    "w": "وَرْدَة",
+    "tr": "warda",
+    "en": "a rose",
+    "key": "g1-w14",
+    "status": "pending-record"
+   },
+   {
+    "w": "بَاب",
+    "tr": "bāb",
+    "en": "a door",
+    "key": "a1-02-w17"
+   }
+  ],
+  "24": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "زَرَافَة",
+    "tr": "zarāfa",
+    "en": "a giraffe",
+    "key": "g1-w05",
+    "status": "pending-record"
+   },
+   {
+    "w": "سَمَكَة",
+    "tr": "samaka",
+    "en": "a fish",
+    "key": "g1-w06",
+    "status": "pending-record"
+   },
+   {
+    "w": "قَمَر",
+    "tr": "qamar",
+    "en": "the moon",
+    "key": "a1-03-w19"
+   },
+   {
+    "w": "سَمَك",
+    "tr": "samak",
+    "en": "fish",
+    "key": "a1-12-w06"
+   }
+  ],
+  "25": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "زَرَافَة",
+    "tr": "zarāfa",
+    "en": "a giraffe",
+    "key": "g1-w05",
+    "status": "pending-record"
+   }
+  ],
+  "26": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "جَمَل",
+    "tr": "jamal",
+    "en": "a camel",
+    "key": "b2-19-w08"
+   },
+   {
+    "w": "حِصَان",
+    "tr": "ḥiṣān",
+    "en": "a horse",
+    "key": "b2-19-w09"
+   },
+   {
+    "w": "دِيك",
+    "tr": "dīk",
+    "en": "a rooster",
+    "key": "g1-w02",
+    "status": "pending-record"
+   }
+  ],
+  "29": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "جَمَل",
+    "tr": "jamal",
+    "en": "a camel",
+    "key": "b2-19-w08"
+   }
+  ],
+  "31": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "جَمَل",
+    "tr": "jamal",
+    "en": "a camel",
+    "key": "b2-19-w08"
+   },
+   {
+    "w": "حِصَان",
+    "tr": "ḥiṣān",
+    "en": "a horse",
+    "key": "b2-19-w09"
+   },
+   {
+    "w": "زَرَافَة",
+    "tr": "zarāfa",
+    "en": "a giraffe",
+    "key": "g1-w05",
+    "status": "pending-record"
+   },
+   {
+    "w": "فِيل",
+    "tr": "fīl",
+    "en": "an elephant",
+    "key": "g1-w11",
+    "status": "pending-record"
+   },
+   {
+    "w": "نَحْلَة",
+    "tr": "naḥla",
+    "en": "a bee",
+    "key": "g1-w13",
+    "status": "pending-record"
+   }
+  ],
+  "33": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "جَمَل",
+    "tr": "jamal",
+    "en": "a camel",
+    "key": "b2-19-w08"
+   },
+   {
+    "w": "ذِئْب",
+    "tr": "dhiʾb",
+    "en": "a wolf",
+    "key": "g1-w03",
+    "status": "pending-record"
+   },
+   {
+    "w": "زَرَافَة",
+    "tr": "zarāfa",
+    "en": "a giraffe",
+    "key": "g1-w05",
+    "status": "pending-record"
+   },
+   {
+    "w": "سَمَكَة",
+    "tr": "samaka",
+    "en": "a fish",
+    "key": "g1-w06",
+    "status": "pending-record"
+   },
+   {
+    "w": "صَقْر",
+    "tr": "ṣaqr",
+    "en": "a falcon",
+    "key": "g1-w07",
+    "status": "pending-record"
+   },
+   {
+    "w": "فِيل",
+    "tr": "fīl",
+    "en": "an elephant",
+    "key": "g1-w11",
+    "status": "pending-record"
+   },
+   {
+    "w": "نَحْلَة",
+    "tr": "naḥla",
+    "en": "a bee",
+    "key": "g1-w13",
+    "status": "pending-record"
+   },
+   {
+    "w": "سَمَك",
+    "tr": "samak",
+    "en": "fish",
+    "key": "a1-12-w06"
+   }
+  ],
+  "34": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "حِصَان",
+    "tr": "ḥiṣān",
+    "en": "a horse",
+    "key": "b2-19-w09"
+   }
+  ],
+  "86": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "زَرَافَة",
+    "tr": "zarāfa",
+    "en": "a giraffe",
+    "key": "g1-w05",
+    "status": "pending-record"
+   },
+   {
+    "w": "كِتَاب",
+    "tr": "kitāb",
+    "en": "a book",
+    "key": "a1-02-w02"
+   },
+   {
+    "w": "وَرْدَة",
+    "tr": "warda",
+    "en": "a rose",
+    "key": "g1-w14",
+    "status": "pending-record"
+   },
+   {
+    "w": "بَاب",
+    "tr": "bāb",
+    "en": "a door",
+    "key": "a1-02-w17"
+   },
+   {
+    "w": "شَجَرَة",
+    "tr": "shajara",
+    "en": "a tree",
+    "key": "a1-03-w08"
+   }
+  ],
+  "88": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "زَرَافَة",
+    "tr": "zarāfa",
+    "en": "a giraffe",
+    "key": "g1-w05",
+    "status": "pending-record"
+   }
+  ],
+  "96": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "تُفَّاح",
+    "tr": "tuffāḥ",
+    "en": "apples",
+    "key": "a1-12-w11"
+   },
+   {
+    "w": "جَمَل",
+    "tr": "jamal",
+    "en": "a camel",
+    "key": "b2-19-w08"
+   },
+   {
+    "w": "شَمْس",
+    "tr": "shams",
+    "en": "the sun",
+    "key": "a1-03-w18"
+   },
+   {
+    "w": "قَمَر",
+    "tr": "qamar",
+    "en": "the moon",
+    "key": "a1-03-w19"
+   },
+   {
+    "w": "مِفْتَاح",
+    "tr": "miftāḥ",
+    "en": "a key",
+    "key": "a1-07-w25"
+   },
+   {
+    "w": "يَد",
+    "tr": "yad",
+    "en": "a hand",
+    "key": "a1-10-w18"
+   },
+   {
+    "w": "بَاب",
+    "tr": "bāb",
+    "en": "a door",
+    "key": "a1-02-w17"
+   },
+   {
+    "w": "حَلِيب",
+    "tr": "ḥalīb",
+    "en": "",
+    "key": "a2-16-w19"
+   },
+   {
+    "w": "دَفْتَر",
+    "tr": "daftar",
+    "en": "a notebook",
+    "key": ""
+   },
+   {
+    "w": "حَقِيبَة",
+    "tr": "ḥaqība",
+    "en": "a bag",
+    "key": "a1-13-w16"
+   }
+  ],
+  "97": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "زَرَافَة",
+    "tr": "zarāfa",
+    "en": "a giraffe",
+    "key": "g1-w05",
+    "status": "pending-record"
+   },
+   {
+    "w": "قَمَر",
+    "tr": "qamar",
+    "en": "the moon",
+    "key": "a1-03-w19"
+   },
+   {
+    "w": "حَلِيب",
+    "tr": "ḥalīb",
+    "en": "",
+    "key": "a2-16-w19"
+   }
+  ],
+  "98": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "تُفَّاح",
+    "tr": "tuffāḥ",
+    "en": "apples",
+    "key": "a1-12-w11"
+   },
+   {
+    "w": "شَمْس",
+    "tr": "shams",
+    "en": "the sun",
+    "key": "a1-03-w18"
+   }
+  ],
+  "99": [
+   {
+    "w": "أَسَد",
+    "tr": "asad",
+    "en": "a lion",
+    "key": "g1-w01",
+    "status": "pending-record"
+   },
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "تُفَّاح",
+    "tr": "tuffāḥ",
+    "en": "apples",
+    "key": "a1-12-w11"
+   },
+   {
+    "w": "شَمْس",
+    "tr": "shams",
+    "en": "the sun",
+    "key": "a1-03-w18"
+   },
+   {
+    "w": "مِفْتَاح",
+    "tr": "miftāḥ",
+    "en": "a key",
+    "key": "a1-07-w25"
+   },
+   {
+    "w": "دَفْتَر",
+    "tr": "daftar",
+    "en": "a notebook",
+    "key": ""
+   }
+  ],
+  "2": [
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   }
+  ],
+  "51": [
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "مِفْتَاح",
+    "tr": "miftāḥ",
+    "en": "a key",
+    "key": "a1-07-w25"
+   },
+   {
+    "w": "يَد",
+    "tr": "yad",
+    "en": "a hand",
+    "key": "a1-10-w18"
+   },
+   {
+    "w": "بَاب",
+    "tr": "bāb",
+    "en": "a door",
+    "key": "a1-02-w17"
+   },
+   {
+    "w": "سَجَّادَة",
+    "tr": "sajjāda",
+    "en": "a carpet",
+    "key": "a1-13-w12"
+   }
+  ],
+  "52": [
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "مِفْتَاح",
+    "tr": "miftāḥ",
+    "en": "a key",
+    "key": "a1-07-w25"
+   },
+   {
+    "w": "بَاب",
+    "tr": "bāb",
+    "en": "a door",
+    "key": "a1-02-w17"
+   },
+   {
+    "w": "كُوب",
+    "tr": "kūb",
+    "en": "a cup",
+    "key": "a1-12-w24"
+   }
+  ],
+  "53": [
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "كُرْسِيّ",
+    "tr": "kursiyy",
+    "en": "a chair",
+    "key": "a1-07-w23"
+   },
+   {
+    "w": "سَجَّادَة",
+    "tr": "sajjāda",
+    "en": "a carpet",
+    "key": "a1-13-w12"
+   }
+  ],
+  "54": [
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "بَاب",
+    "tr": "bāb",
+    "en": "a door",
+    "key": "a1-02-w17"
+   }
+  ],
+  "55": [
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "مِفْتَاح",
+    "tr": "miftāḥ",
+    "en": "a key",
+    "key": "a1-07-w25"
+   },
+   {
+    "w": "يَد",
+    "tr": "yad",
+    "en": "a hand",
+    "key": "a1-10-w18"
+   }
+  ],
+  "56": [
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "مِفْتَاح",
+    "tr": "miftāḥ",
+    "en": "a key",
+    "key": "a1-07-w25"
+   },
+   {
+    "w": "يَد",
+    "tr": "yad",
+    "en": "a hand",
+    "key": "a1-10-w18"
+   },
+   {
+    "w": "بَاب",
+    "tr": "bāb",
+    "en": "a door",
+    "key": "a1-02-w17"
+   },
+   {
+    "w": "كُوب",
+    "tr": "kūb",
+    "en": "a cup",
+    "key": "a1-12-w24"
+   }
+  ],
+  "57": [
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "مِفْتَاح",
+    "tr": "miftāḥ",
+    "en": "a key",
+    "key": "a1-07-w25"
+   },
+   {
+    "w": "بَاب",
+    "tr": "bāb",
+    "en": "a door",
+    "key": "a1-02-w17"
+   },
+   {
+    "w": "كُرْسِيّ",
+    "tr": "kursiyy",
+    "en": "a chair",
+    "key": "a1-07-w23"
+   }
+  ],
+  "58": [
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "مِفْتَاح",
+    "tr": "miftāḥ",
+    "en": "a key",
+    "key": "a1-07-w25"
+   },
+   {
+    "w": "بَاب",
+    "tr": "bāb",
+    "en": "a door",
+    "key": "a1-02-w17"
+   },
+   {
+    "w": "كُرْسِيّ",
+    "tr": "kursiyy",
+    "en": "a chair",
+    "key": "a1-07-w23"
+   },
+   {
+    "w": "سَجَّادَة",
+    "tr": "sajjāda",
+    "en": "a carpet",
+    "key": "a1-13-w12"
+   },
+   {
+    "w": "كُوب",
+    "tr": "kūb",
+    "en": "a cup",
+    "key": "a1-12-w24"
+   }
+  ],
+  "59": [
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "مِفْتَاح",
+    "tr": "miftāḥ",
+    "en": "a key",
+    "key": "a1-07-w25"
+   },
+   {
+    "w": "يَد",
+    "tr": "yad",
+    "en": "a hand",
+    "key": "a1-10-w18"
+   },
+   {
+    "w": "بَاب",
+    "tr": "bāb",
+    "en": "a door",
+    "key": "a1-02-w17"
+   }
+  ],
+  "78": [
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "السَّلَامُ عَلَيْكُمْ",
+    "tr": "as-salāmu ʿalaykum",
+    "en": "peace be upon you",
+    "key": "a1-01-w01"
+   }
+  ],
+  "89": [
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "شَجَرَة",
+    "tr": "shajara",
+    "en": "a tree",
+    "key": "a1-03-w08"
+   }
+  ],
+  "90": [
+   {
+    "w": "بَيْت",
+    "tr": "bayt",
+    "en": "a house",
+    "key": "a1-01-w23"
+   },
+   {
+    "w": "وَرْدَة",
+    "tr": "warda",
+    "en": "a rose",
+    "key": "g1-w14",
+    "status": "pending-record"
+   },
+   {
+    "w": "شَجَرَة",
+    "tr": "shajara",
+    "en": "a tree",
+    "key": "a1-03-w08"
+   },
+   {
+    "w": "دَفْتَر",
+    "tr": "daftar",
+    "en": "a notebook",
+    "key": ""
+   }
+  ],
+  "36": [
+   {
+    "w": "تُفَّاح",
+    "tr": "tuffāḥ",
+    "en": "apples",
+    "key": "a1-12-w11"
+   },
+   {
+    "w": "خُبْز",
+    "tr": "khubz",
+    "en": "bread",
+    "key": "a1-02-w19"
+   },
+   {
+    "w": "عِنَب",
+    "tr": "ʿinab",
+    "en": "grapes",
+    "key": "g1-w09",
+    "status": "pending-record"
+   },
+   {
+    "w": "لَيْمُون",
+    "tr": "laymūn",
+    "en": "a lemon",
+    "key": "g1-w12",
+    "status": "pending-record"
+   }
+  ],
+  "41": [
+   {
+    "w": "تُفَّاح",
+    "tr": "tuffāḥ",
+    "en": "apples",
+    "key": "a1-12-w11"
+   },
+   {
+    "w": "رُمَّان",
+    "tr": "rummān",
+    "en": "a pomegranate",
+    "key": "g1-w04",
+    "status": "pending-record"
+   },
+   {
+    "w": "حَلِيب",
+    "tr": "ḥalīb",
+    "en": "",
+    "key": "a2-16-w19"
+   },
+   {
+    "w": "عَسَل",
+    "tr": "ʿasal",
+    "en": "honey",
+    "key": "a1-12-w14"
+   }
+  ],
+  "42": [
+   {
+    "w": "تُفَّاح",
+    "tr": "tuffāḥ",
+    "en": "apples",
+    "key": "a1-12-w11"
+   },
+   {
+    "w": "خُبْز",
+    "tr": "khubz",
+    "en": "bread",
+    "key": "a1-02-w19"
+   },
+   {
+    "w": "رُمَّان",
+    "tr": "rummān",
+    "en": "a pomegranate",
+    "key": "g1-w04",
+    "status": "pending-record"
+   },
+   {
+    "w": "عِنَب",
+    "tr": "ʿinab",
+    "en": "grapes",
+    "key": "g1-w09",
+    "status": "pending-record"
+   },
+   {
+    "w": "لَيْمُون",
+    "tr": "laymūn",
+    "en": "a lemon",
+    "key": "g1-w12",
+    "status": "pending-record"
+   },
+   {
+    "w": "مَوْز",
+    "tr": "mawz",
+    "en": "bananas",
+    "key": "a1-12-w12"
+   },
+   {
+    "w": "بُرْتُقَال",
+    "tr": "burtuqāl",
+    "en": "an orange",
+    "key": "g1-w16",
+    "status": "pending-record"
+   },
+   {
+    "w": "حَلِيب",
+    "tr": "ḥalīb",
+    "en": "",
+    "key": "a2-16-w19"
+   }
+  ],
+  "71": [
+   {
+    "w": "تُفَّاح",
+    "tr": "tuffāḥ",
+    "en": "apples",
+    "key": "a1-12-w11"
+   },
+   {
+    "w": "وَرْدَة",
+    "tr": "warda",
+    "en": "a rose",
+    "key": "g1-w14",
+    "status": "pending-record"
+   },
+   {
+    "w": "حَلِيب",
+    "tr": "ḥalīb",
+    "en": "",
+    "key": "a2-16-w19"
+   },
+   {
+    "w": "شَجَرَة",
+    "tr": "shajara",
+    "en": "a tree",
+    "key": "a1-03-w08"
+   }
+  ],
+  "8": [
+   {
+    "w": "جَمَل",
+    "tr": "jamal",
+    "en": "a camel",
+    "key": "b2-19-w08"
+   },
+   {
+    "w": "حِصَان",
+    "tr": "ḥiṣān",
+    "en": "a horse",
+    "key": "b2-19-w09"
+   },
+   {
+    "w": "خُبْز",
+    "tr": "khubz",
+    "en": "bread",
+    "key": "a1-02-w19"
+   },
+   {
+    "w": "دِيك",
+    "tr": "dīk",
+    "en": "a rooster",
+    "key": "g1-w02",
+    "status": "pending-record"
+   },
+   {
+    "w": "يَد",
+    "tr": "yad",
+    "en": "a hand",
+    "key": "a1-10-w18"
+   }
+  ],
+  "22": [
+   {
+    "w": "جَمَل",
+    "tr": "jamal",
+    "en": "a camel",
+    "key": "b2-19-w08"
+   },
+   {
+    "w": "شَمْس",
+    "tr": "shams",
+    "en": "the sun",
+    "key": "a1-03-w18"
+   },
+   {
+    "w": "كِتَاب",
+    "tr": "kitāb",
+    "en": "a book",
+    "key": "a1-02-w02"
+   },
+   {
+    "w": "مِفْتَاح",
+    "tr": "miftāḥ",
+    "en": "a key",
+    "key": "a1-07-w25"
+   },
+   {
+    "w": "وَرْدَة",
+    "tr": "warda",
+    "en": "a rose",
+    "key": "g1-w14",
+    "status": "pending-record"
+   },
+   {
+    "w": "بَاب",
+    "tr": "bāb",
+    "en": "a door",
+    "key": "a1-02-w17"
+   },
+   {
+    "w": "سَمَك",
+    "tr": "samak",
+    "en": "fish",
+    "key": "a1-12-w06"
+   }
+  ],
+  "39": [
+   {
+    "w": "خُبْز",
+    "tr": "khubz",
+    "en": "bread",
+    "key": "a1-02-w19"
+   },
+   {
+    "w": "عَسَل",
+    "tr": "ʿasal",
+    "en": "honey",
+    "key": "a1-12-w14"
+   }
+  ],
+  "40": [
+   {
+    "w": "خُبْز",
+    "tr": "khubz",
+    "en": "bread",
+    "key": "a1-02-w19"
+   },
+   {
+    "w": "عِنَب",
+    "tr": "ʿinab",
+    "en": "grapes",
+    "key": "g1-w09",
+    "status": "pending-record"
+   },
+   {
+    "w": "حَلِيب",
+    "tr": "ḥalīb",
+    "en": "",
+    "key": "a2-16-w19"
+   },
+   {
+    "w": "عَسَل",
+    "tr": "ʿasal",
+    "en": "honey",
+    "key": "a1-12-w14"
+   }
+  ],
+  "43": [
+   {
+    "w": "خُبْز",
+    "tr": "khubz",
+    "en": "bread",
+    "key": "a1-02-w19"
+   },
+   {
+    "w": "عِنَب",
+    "tr": "ʿinab",
+    "en": "grapes",
+    "key": "g1-w09",
+    "status": "pending-record"
+   },
+   {
+    "w": "حَلِيب",
+    "tr": "ḥalīb",
+    "en": "",
+    "key": "a2-16-w19"
+   },
+   {
+    "w": "عَسَل",
+    "tr": "ʿasal",
+    "en": "honey",
+    "key": "a1-12-w14"
+   }
+  ],
+  "9": [
+   {
+    "w": "ذِئْب",
+    "tr": "dhiʾb",
+    "en": "a wolf",
+    "key": "g1-w03",
+    "status": "pending-record"
+   },
+   {
+    "w": "رُمَّان",
+    "tr": "rummān",
+    "en": "a pomegranate",
+    "key": "g1-w04",
+    "status": "pending-record"
+   },
+   {
+    "w": "زَرَافَة",
+    "tr": "zarāfa",
+    "en": "a giraffe",
+    "key": "g1-w05",
+    "status": "pending-record"
+   },
+   {
+    "w": "يَد",
+    "tr": "yad",
+    "en": "a hand",
+    "key": "a1-10-w18"
+   },
+   {
+    "w": "سَمَك",
+    "tr": "samak",
+    "en": "fish",
+    "key": "a1-12-w06"
+   }
+  ],
+  "27": [
+   {
+    "w": "ذِئْب",
+    "tr": "dhiʾb",
+    "en": "a wolf",
+    "key": "g1-w03",
+    "status": "pending-record"
+   },
+   {
+    "w": "زَرَافَة",
+    "tr": "zarāfa",
+    "en": "a giraffe",
+    "key": "g1-w05",
+    "status": "pending-record"
+   },
+   {
+    "w": "سَمَكَة",
+    "tr": "samaka",
+    "en": "a fish",
+    "key": "g1-w06",
+    "status": "pending-record"
+   },
+   {
+    "w": "ضِفْدَع",
+    "tr": "ḍifdaʿ",
+    "en": "a frog",
+    "key": "g1-w08",
+    "status": "pending-record"
+   },
+   {
+    "w": "سَمَك",
+    "tr": "samak",
+    "en": "fish",
+    "key": "a1-12-w06"
+   }
+  ],
+  "32": [
+   {
+    "w": "ذِئْب",
+    "tr": "dhiʾb",
+    "en": "a wolf",
+    "key": "g1-w03",
+    "status": "pending-record"
+   },
+   {
+    "w": "غَزَال",
+    "tr": "ghazāl",
+    "en": "a gazelle",
+    "key": "g1-w10",
+    "status": "pending-record"
+   },
+   {
+    "w": "فِيل",
+    "tr": "fīl",
+    "en": "an elephant",
+    "key": "g1-w11",
+    "status": "pending-record"
+   },
+   {
+    "w": "نَحْلَة",
+    "tr": "naḥla",
+    "en": "a bee",
+    "key": "g1-w13",
+    "status": "pending-record"
+   }
+  ],
+  "37": [
+   {
+    "w": "رُمَّان",
+    "tr": "rummān",
+    "en": "a pomegranate",
+    "key": "g1-w04",
+    "status": "pending-record"
+   },
+   {
+    "w": "مَوْز",
+    "tr": "mawz",
+    "en": "bananas",
+    "key": "a1-12-w12"
+   },
+   {
+    "w": "بُرْتُقَال",
+    "tr": "burtuqāl",
+    "en": "an orange",
+    "key": "g1-w16",
+    "status": "pending-record"
+   },
+   {
+    "w": "حَلِيب",
+    "tr": "ḥalīb",
+    "en": "",
+    "key": "a2-16-w19"
+   }
+  ],
+  "30": [
+   {
+    "w": "زَرَافَة",
+    "tr": "zarāfa",
+    "en": "a giraffe",
+    "key": "g1-w05",
+    "status": "pending-record"
+   },
+   {
+    "w": "سَمَكَة",
+    "tr": "samaka",
+    "en": "a fish",
+    "key": "g1-w06",
+    "status": "pending-record"
+   },
+   {
+    "w": "سَمَك",
+    "tr": "samak",
+    "en": "fish",
+    "key": "a1-12-w06"
+   }
+  ],
+  "10": [
+   {
+    "w": "شَمْس",
+    "tr": "shams",
+    "en": "the sun",
+    "key": "a1-03-w18"
+   },
+   {
+    "w": "صَقْر",
+    "tr": "ṣaqr",
+    "en": "a falcon",
+    "key": "g1-w07",
+    "status": "pending-record"
+   },
+   {
+    "w": "ضِفْدَع",
+    "tr": "ḍifdaʿ",
+    "en": "a frog",
+    "key": "g1-w08",
+    "status": "pending-record"
+   },
+   {
+    "w": "طَاوِلَة",
+    "tr": "ṭāwila",
+    "en": "a table",
+    "key": "a1-07-w24"
+   },
+   {
+    "w": "يَد",
+    "tr": "yad",
+    "en": "a hand",
+    "key": "a1-10-w18"
+   }
+  ],
+  "45": [
+   {
+    "w": "شَمْس",
+    "tr": "shams",
+    "en": "the sun",
+    "key": "a1-03-w18"
+   },
+   {
+    "w": "قَمَر",
+    "tr": "qamar",
+    "en": "the moon",
+    "key": "a1-03-w19"
+   },
+   {
+    "w": "هِلَال",
+    "tr": "hilāl",
+    "en": "a crescent",
+    "key": "g1-w22",
+    "status": "pending-record"
+   },
+   {
+    "w": "وَرْدَة",
+    "tr": "warda",
+    "en": "a rose",
+    "key": "g1-w14",
+    "status": "pending-record"
+   }
+  ],
+  "50": [
+   {
+    "w": "شَمْس",
+    "tr": "shams",
+    "en": "the sun",
+    "key": "a1-03-w18"
+   },
+   {
+    "w": "قَمَر",
+    "tr": "qamar",
+    "en": "the moon",
+    "key": "a1-03-w19"
+   },
+   {
+    "w": "شَجَرَة",
+    "tr": "shajara",
+    "en": "a tree",
+    "key": "a1-03-w08"
+   },
+   {
+    "w": "جَبَل",
+    "tr": "jabal",
+    "en": "a mountain",
+    "key": "g1-w17",
+    "status": "pending-record"
+   }
+  ],
+  "28": [
+   {
+    "w": "صَقْر",
+    "tr": "ṣaqr",
+    "en": "a falcon",
+    "key": "g1-w07",
+    "status": "pending-record"
+   },
+   {
+    "w": "غَزَال",
+    "tr": "ghazāl",
+    "en": "a gazelle",
+    "key": "g1-w10",
+    "status": "pending-record"
+   },
+   {
+    "w": "فِيل",
+    "tr": "fīl",
+    "en": "an elephant",
+    "key": "g1-w11",
+    "status": "pending-record"
+   },
+   {
+    "w": "نَحْلَة",
+    "tr": "naḥla",
+    "en": "a bee",
+    "key": "g1-w13",
+    "status": "pending-record"
+   }
+  ],
+  "11": [
+   {
+    "w": "ظِلّ",
+    "tr": "ẓill",
+    "en": "a shadow",
+    "key": "a2-11-w10"
+   },
+   {
+    "w": "عِنَب",
+    "tr": "ʿinab",
+    "en": "grapes",
+    "key": "g1-w09",
+    "status": "pending-record"
+   },
+   {
+    "w": "غَزَال",
+    "tr": "ghazāl",
+    "en": "a gazelle",
+    "key": "g1-w10",
+    "status": "pending-record"
+   },
+   {
+    "w": "فِيل",
+    "tr": "fīl",
+    "en": "an elephant",
+    "key": "g1-w11",
+    "status": "pending-record"
+   },
+   {
+    "w": "يَد",
+    "tr": "yad",
+    "en": "a hand",
+    "key": "a1-10-w18"
+   }
+  ],
+  "19": [
+   {
+    "w": "فِيل",
+    "tr": "fīl",
+    "en": "an elephant",
+    "key": "g1-w11",
+    "status": "pending-record"
+   },
+   {
+    "w": "قَمَر",
+    "tr": "qamar",
+    "en": "the moon",
+    "key": "a1-03-w19"
+   },
+   {
+    "w": "كِتَاب",
+    "tr": "kitāb",
+    "en": "a book",
+    "key": "a1-02-w02"
+   },
+   {
+    "w": "بَاب",
+    "tr": "bāb",
+    "en": "a door",
+    "key": "a1-02-w17"
+   }
+  ],
+  "12": [
+   {
+    "w": "قَمَر",
+    "tr": "qamar",
+    "en": "the moon",
+    "key": "a1-03-w19"
+   },
+   {
+    "w": "كِتَاب",
+    "tr": "kitāb",
+    "en": "a book",
+    "key": "a1-02-w02"
+   },
+   {
+    "w": "لَيْمُون",
+    "tr": "laymūn",
+    "en": "a lemon",
+    "key": "g1-w12",
+    "status": "pending-record"
+   },
+   {
+    "w": "مِفْتَاح",
+    "tr": "miftāḥ",
+    "en": "a key",
+    "key": "a1-07-w25"
+   },
+   {
+    "w": "يَد",
+    "tr": "yad",
+    "en": "a hand",
+    "key": "a1-10-w18"
+   }
+  ],
+  "47": [
+   {
+    "w": "قَمَر",
+    "tr": "qamar",
+    "en": "the moon",
+    "key": "a1-03-w19"
+   }
+  ],
+  "49": [
+   {
+    "w": "قَمَر",
+    "tr": "qamar",
+    "en": "the moon",
+    "key": "a1-03-w19"
+   },
+   {
+    "w": "وَرْدَة",
+    "tr": "warda",
+    "en": "a rose",
+    "key": "g1-w14",
+    "status": "pending-record"
+   },
+   {
+    "w": "مَطَر",
+    "tr": "maṭar",
+    "en": "rain",
+    "key": "b2-27-w10"
+   },
+   {
+    "w": "جَبَل",
+    "tr": "jabal",
+    "en": "a mountain",
+    "key": "g1-w17",
+    "status": "pending-record"
+   }
+  ],
+  "64": [
+   {
+    "w": "كِتَاب",
+    "tr": "kitāb",
+    "en": "a book",
+    "key": "a1-02-w02"
+   },
+   {
+    "w": "دَفْتَر",
+    "tr": "daftar",
+    "en": "a notebook",
+    "key": ""
+   },
+   {
+    "w": "حَقِيبَة",
+    "tr": "ḥaqība",
+    "en": "a bag",
+    "key": "a1-13-w16"
+   }
+  ],
+  "66": [
+   {
+    "w": "كِتَاب",
+    "tr": "kitāb",
+    "en": "a book",
+    "key": "a1-02-w02"
+   },
+   {
+    "w": "دَفْتَر",
+    "tr": "daftar",
+    "en": "a notebook",
+    "key": ""
+   },
+   {
+    "w": "حَقِيبَة",
+    "tr": "ḥaqība",
+    "en": "a bag",
+    "key": "a1-13-w16"
+   }
+  ],
+  "72": [
+   {
+    "w": "كِتَاب",
+    "tr": "kitāb",
+    "en": "a book",
+    "key": "a1-02-w02"
+   },
+   {
+    "w": "وَاحِدٌ",
+    "tr": "wāḥid",
+    "en": "one",
+    "key": "a1-05-w02"
+   }
+  ],
+  "75": [
+   {
+    "w": "كِتَاب",
+    "tr": "kitāb",
+    "en": "a book",
+    "key": "a1-02-w02"
+   },
+   {
+    "w": "يَد",
+    "tr": "yad",
+    "en": "a hand",
+    "key": "a1-10-w18"
+   },
+   {
+    "w": "حَقِيبَة",
+    "tr": "ḥaqība",
+    "en": "a bag",
+    "key": "a1-13-w16"
+   },
+   {
+    "w": "وَاحِدٌ",
+    "tr": "wāḥid",
+    "en": "one",
+    "key": "a1-05-w02"
+   },
+   {
+    "w": "اثْنَانِ",
+    "tr": "ithnān",
+    "en": "two",
+    "key": "a1-05-w03"
+   },
+   {
+    "w": "ثَلَاثَةٌ",
+    "tr": "thalātha",
+    "en": "three",
+    "key": "a1-05-w04"
+   },
+   {
+    "w": "أَرْبَعَةٌ",
+    "tr": "arbaʿa",
+    "en": "four",
+    "key": "a1-05-w05"
+   },
+   {
+    "w": "خَمْسَةٌ",
+    "tr": "khamsa",
+    "en": "five",
+    "key": "a1-05-w06"
+   }
+  ],
+  "92": [
+   {
+    "w": "كِتَاب",
+    "tr": "kitāb",
+    "en": "a book",
+    "key": "a1-02-w02"
+   }
+  ],
+  "95": [
+   {
+    "w": "كِتَاب",
+    "tr": "kitāb",
+    "en": "a book",
+    "key": "a1-02-w02"
+   }
+  ],
+  "13": [
+   {
+    "w": "نَحْلَة",
+    "tr": "naḥla",
+    "en": "a bee",
+    "key": "g1-w13",
+    "status": "pending-record"
+   },
+   {
+    "w": "هِلَال",
+    "tr": "hilāl",
+    "en": "a crescent",
+    "key": "g1-w22",
+    "status": "pending-record"
+   },
+   {
+    "w": "وَرْدَة",
+    "tr": "warda",
+    "en": "a rose",
+    "key": "g1-w14",
+    "status": "pending-record"
+   },
+   {
+    "w": "يَد",
+    "tr": "yad",
+    "en": "a hand",
+    "key": "a1-10-w18"
+   }
+  ],
+  "70": [
+   {
+    "w": "وَرْدَة",
+    "tr": "warda",
+    "en": "a rose",
+    "key": "g1-w14",
+    "status": "pending-record"
+   },
+   {
+    "w": "مَوْز",
+    "tr": "mawz",
+    "en": "bananas",
+    "key": "a1-12-w12"
+   },
+   {
+    "w": "حَلِيب",
+    "tr": "ḥalīb",
+    "en": "",
+    "key": "a2-16-w19"
+   },
+   {
+    "w": "أَحْمَر",
+    "tr": "aḥmar",
+    "en": "red, masculine",
+    "key": "a1-09-w02"
+   },
+   {
+    "w": "أَصْفَر",
+    "tr": "aṣfar",
+    "en": "yellow, masculine",
+    "key": "a1-09-w08"
+   },
+   {
+    "w": "أَبْيَض",
+    "tr": "abyaḍ",
+    "en": "white, masculine",
+    "key": "a1-09-w10"
+   }
+  ],
+  "46": [
+   {
+    "w": "يَد",
+    "tr": "yad",
+    "en": "a hand",
+    "key": "a1-10-w18"
+   },
+   {
+    "w": "شَجَرَة",
+    "tr": "shajara",
+    "en": "a tree",
+    "key": "a1-03-w08"
+   },
+   {
+    "w": "مَطَر",
+    "tr": "maṭar",
+    "en": "rain",
+    "key": "b2-27-w10"
+   },
+   {
+    "w": "جَبَل",
+    "tr": "jabal",
+    "en": "a mountain",
+    "key": "g1-w17",
+    "status": "pending-record"
+   }
+  ],
+  "69": [
+   {
+    "w": "مَوْز",
+    "tr": "mawz",
+    "en": "bananas",
+    "key": "a1-12-w12"
+   },
+   {
+    "w": "حَلِيب",
+    "tr": "ḥalīb",
+    "en": "",
+    "key": "a2-16-w19"
+   },
+   {
+    "w": "أَحْمَر",
+    "tr": "aḥmar",
+    "en": "red, masculine",
+    "key": "a1-09-w02"
+   },
+   {
+    "w": "أَصْفَر",
+    "tr": "aṣfar",
+    "en": "yellow, masculine",
+    "key": "a1-09-w08"
+   },
+   {
+    "w": "أَبْيَض",
+    "tr": "abyaḍ",
+    "en": "white, masculine",
+    "key": "a1-09-w10"
+   },
+   {
+    "w": "أَسْوَد",
+    "tr": "aswad",
+    "en": "black, masculine",
+    "key": "a1-09-w12"
+   }
+  ],
+  "35": [
+   {
+    "w": "حَلِيب",
+    "tr": "ḥalīb",
+    "en": "",
+    "key": "a2-16-w19"
+   }
+  ],
+  "38": [
+   {
+    "w": "حَلِيب",
+    "tr": "ḥalīb",
+    "en": "",
+    "key": "a2-16-w19"
+   },
+   {
+    "w": "أَحْمَر",
+    "tr": "aḥmar",
+    "en": "red, masculine",
+    "key": "a1-09-w02"
+   },
+   {
+    "w": "أَبْيَض",
+    "tr": "abyaḍ",
+    "en": "white, masculine",
+    "key": "a1-09-w10"
+   }
+  ],
+  "48": [
+   {
+    "w": "جَبَل",
+    "tr": "jabal",
+    "en": "a mountain",
+    "key": "g1-w17",
+    "status": "pending-record"
+   }
+  ],
+  "5": [
+   {
+    "w": "دَفْتَر",
+    "tr": "daftar",
+    "en": "a notebook",
+    "key": ""
+   },
+   {
+    "w": "ثَمَانِيَةٌ",
+    "tr": "thamāniya",
+    "en": "eight",
+    "key": "a1-05-w09"
+   }
+  ],
+  "61": [
+   {
+    "w": "دَفْتَر",
+    "tr": "daftar",
+    "en": "a notebook",
+    "key": ""
+   },
+   {
+    "w": "حَقِيبَة",
+    "tr": "ḥaqība",
+    "en": "a bag",
+    "key": "a1-13-w16"
+   },
+   {
+    "w": "مِقَصّ",
+    "tr": "miqaṣṣ",
+    "en": "scissors",
+    "key": "g1-w18",
+    "status": "pending-record"
+   },
+   {
+    "w": "قَلَم رَصَاص",
+    "tr": "qalam raṣāṣ",
+    "en": "a pencil",
+    "key": "b1-10-w23",
+    "status": "pending-record"
+   }
+  ],
+  "62": [
+   {
+    "w": "دَفْتَر",
+    "tr": "daftar",
+    "en": "a notebook",
+    "key": ""
+   },
+   {
+    "w": "حَقِيبَة",
+    "tr": "ḥaqība",
+    "en": "a bag",
+    "key": "a1-13-w16"
+   }
+  ],
+  "65": [
+   {
+    "w": "دَفْتَر",
+    "tr": "daftar",
+    "en": "a notebook",
+    "key": ""
+   },
+   {
+    "w": "حَقِيبَة",
+    "tr": "ḥaqība",
+    "en": "a bag",
+    "key": "a1-13-w16"
+   },
+   {
+    "w": "مِقَصّ",
+    "tr": "miqaṣṣ",
+    "en": "scissors",
+    "key": "g1-w18",
+    "status": "pending-record"
+   },
+   {
+    "w": "قَلَم رَصَاص",
+    "tr": "qalam raṣāṣ",
+    "en": "a pencil",
+    "key": "b1-10-w23",
+    "status": "pending-record"
+   }
+  ],
+  "93": [
+   {
+    "w": "كُوب",
+    "tr": "kūb",
+    "en": "a cup",
+    "key": "a1-12-w24"
+   }
+  ],
+  "73": [
+   {
+    "w": "وَاحِدٌ",
+    "tr": "wāḥid",
+    "en": "one",
+    "key": "a1-05-w02"
+   },
+   {
+    "w": "اثْنَانِ",
+    "tr": "ithnān",
+    "en": "two",
+    "key": "a1-05-w03"
+   },
+   {
+    "w": "ثَلَاثَةٌ",
+    "tr": "thalātha",
+    "en": "three",
+    "key": "a1-05-w04"
+   },
+   {
+    "w": "أَرْبَعَةٌ",
+    "tr": "arbaʿa",
+    "en": "four",
+    "key": "a1-05-w05"
+   },
+   {
+    "w": "خَمْسَةٌ",
+    "tr": "khamsa",
+    "en": "five",
+    "key": "a1-05-w06"
+   }
+  ],
+  "76": [
+   {
+    "w": "وَاحِدٌ",
+    "tr": "wāḥid",
+    "en": "one",
+    "key": "a1-05-w02"
+   },
+   {
+    "w": "اثْنَانِ",
+    "tr": "ithnān",
+    "en": "two",
+    "key": "a1-05-w03"
+   },
+   {
+    "w": "ثَلَاثَةٌ",
+    "tr": "thalātha",
+    "en": "three",
+    "key": "a1-05-w04"
+   },
+   {
+    "w": "أَرْبَعَةٌ",
+    "tr": "arbaʿa",
+    "en": "four",
+    "key": "a1-05-w05"
+   },
+   {
+    "w": "خَمْسَةٌ",
+    "tr": "khamsa",
+    "en": "five",
+    "key": "a1-05-w06"
+   },
+   {
+    "w": "سِتَّةٌ",
+    "tr": "sitta",
+    "en": "six",
+    "key": "a1-05-w07"
+   },
+   {
+    "w": "سَبْعَةٌ",
+    "tr": "sabʿa",
+    "en": "seven",
+    "key": "a1-05-w08"
+   },
+   {
+    "w": "ثَمَانِيَةٌ",
+    "tr": "thamāniya",
+    "en": "eight",
+    "key": "a1-05-w09"
+   },
+   {
+    "w": "تِسْعَةٌ",
+    "tr": "tisʿa",
+    "en": "nine",
+    "key": "a1-05-w10"
+   },
+   {
+    "w": "عَشَرَةٌ",
+    "tr": "ʿashara",
+    "en": "ten",
+    "key": "a1-05-w11"
+   }
+  ],
+  "74": [
+   {
+    "w": "سِتَّةٌ",
+    "tr": "sitta",
+    "en": "six",
+    "key": "a1-05-w07"
+   },
+   {
+    "w": "سَبْعَةٌ",
+    "tr": "sabʿa",
+    "en": "seven",
+    "key": "a1-05-w08"
+   },
+   {
+    "w": "ثَمَانِيَةٌ",
+    "tr": "thamāniya",
+    "en": "eight",
+    "key": "a1-05-w09"
+   },
+   {
+    "w": "تِسْعَةٌ",
+    "tr": "tisʿa",
+    "en": "nine",
+    "key": "a1-05-w10"
+   },
+   {
+    "w": "عَشَرَةٌ",
+    "tr": "ʿashara",
+    "en": "ten",
+    "key": "a1-05-w11"
+   }
+  ],
+  "67": [
+   {
+    "w": "أَحْمَر",
+    "tr": "aḥmar",
+    "en": "red, masculine",
+    "key": "a1-09-w02"
+   }
+  ],
+  "68": [
+   {
+    "w": "أَحْمَر",
+    "tr": "aḥmar",
+    "en": "red, masculine",
+    "key": "a1-09-w02"
+   },
+   {
+    "w": "أَزْرَق",
+    "tr": "azraq",
+    "en": "blue, masculine",
+    "key": "a1-09-w04"
+   },
+   {
+    "w": "أَخْضَر",
+    "tr": "akhḍar",
+    "en": "green, masculine",
+    "key": "a1-09-w06"
+   },
+   {
+    "w": "أَصْفَر",
+    "tr": "aṣfar",
+    "en": "yellow, masculine",
+    "key": "a1-09-w08"
+   },
+   {
+    "w": "أَبْيَض",
+    "tr": "abyaḍ",
+    "en": "white, masculine",
+    "key": "a1-09-w10"
+   },
+   {
+    "w": "أَسْوَد",
+    "tr": "aswad",
+    "en": "black, masculine",
+    "key": "a1-09-w12"
+   }
+  ],
+  "82": [
+   {
+    "w": "السَّلَامُ عَلَيْكُمْ",
+    "tr": "as-salāmu ʿalaykum",
+    "en": "peace be upon you",
+    "key": "a1-01-w01"
+   },
+   {
+    "w": "كَيْفَ حَالُكَ",
+    "tr": "kayfa ḥāluka",
+    "en": "how are you",
+    "key": "a1-01-w07"
+   },
+   {
+    "w": "مَا اسْمُكَ",
+    "tr": "mā ismuka",
+    "en": "what is your name?",
+    "key": "g1-w21",
+    "status": "pending-record"
+   },
+   {
+    "w": "مَعَ السَّلَامَةِ",
+    "tr": "maʿa s-salāma",
+    "en": "goodbye",
+    "key": "a1-01-w26"
+   }
+  ],
+  "84": [
+   {
+    "w": "السَّلَامُ عَلَيْكُمْ",
+    "tr": "as-salāmu ʿalaykum",
+    "en": "peace be upon you",
+    "key": "a1-01-w01"
+   },
+   {
+    "w": "وَعَلَيْكُمُ السَّلَامُ",
+    "tr": "wa ʿalaykumu s-salām",
+    "en": "and upon you peace",
+    "key": "a1-01-w02"
+   },
+   {
+    "w": "كَيْفَ حَالُكَ",
+    "tr": "kayfa ḥāluka",
+    "en": "how are you",
+    "key": "a1-01-w07"
+   },
+   {
+    "w": "مَا اسْمُكَ",
+    "tr": "mā ismuka",
+    "en": "what is your name?",
+    "key": "g1-w21",
+    "status": "pending-record"
+   },
+   {
+    "w": "مَعَ السَّلَامَةِ",
+    "tr": "maʿa s-salāma",
+    "en": "goodbye",
+    "key": "a1-01-w26"
+   }
+  ],
+  "79": [
+   {
+    "w": "وَعَلَيْكُمُ السَّلَامُ",
+    "tr": "wa ʿalaykumu s-salām",
+    "en": "and upon you peace",
+    "key": "a1-01-w02"
+   }
+  ],
+  "77": [
+   {
+    "w": "كَيْفَ حَالُكَ",
+    "tr": "kayfa ḥāluka",
+    "en": "how are you",
+    "key": "a1-01-w07"
+   }
+  ],
+  "80": [
+   {
+    "w": "كَيْفَ حَالُكَ",
+    "tr": "kayfa ḥāluka",
+    "en": "how are you",
+    "key": "a1-01-w07"
+   }
+  ],
+  "81": [
+   {
+    "w": "مَا اسْمُكَ",
+    "tr": "mā ismuka",
+    "en": "what is your name?",
+    "key": "g1-w21",
+    "status": "pending-record"
+   }
+  ],
+  "1": [
+   {
+    "w": "أَهْلًا وَسَهْلًا",
+    "tr": "ahlan wa sahlan",
+    "en": "welcome",
+    "key": "a1-01-w03"
+   }
+  ],
+  "83": [
+   {
+    "w": "أَهْلًا وَسَهْلًا",
+    "tr": "ahlan wa sahlan",
+    "en": "welcome",
+    "key": "a1-01-w03"
+   }
+  ]
+ }
+}

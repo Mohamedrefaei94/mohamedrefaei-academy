@@ -35,6 +35,18 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
 #bar button.on{background:#d6ad58;color:#092b24}
 #bar button svg{width:22px;height:22px;display:block}
 #pg{width:74px;min-height:40px;border-radius:10px;border:1px solid rgba(214,173,88,.4);background:rgba(255,255,255,.06);color:#faf8f1;text-align:center;font:600 13px Arial,sans-serif}
+#words{position:fixed;left:0;right:0;bottom:64px;z-index:24;display:none;gap:8px;padding:8px 10px;overflow-x:auto;overflow-y:hidden;background:rgba(6,20,16,.97);border-top:1px solid rgba(214,173,88,.22);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#words.on{display:flex}
+#words::-webkit-scrollbar{display:none}
+#words .wd{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-width:78px;padding:5px 10px;border-radius:10px;background:rgba(255,255,255,.07);border:1px solid rgba(214,173,88,.28);cursor:pointer}
+#words .wd .ar{font-size:20px;color:#faf8f1;line-height:1.15}
+#words .wd .tr{font-size:11px;color:#d6ad58;font-weight:700}
+#words .wd .en{font-size:10px;color:#9fd6c4}
+#words .wd.on{background:#d6ad58;border-color:#d6ad58}
+#words .wd.on .ar,#words .wd.on .tr,#words .wd.on .en{color:#092b24}
+#words .wd.noclip{opacity:.5}
+body.haswords #stage{bottom:118px}
+body.haswords #penLayer{bottom:118px}
 #thumbs{position:fixed;left:0;right:0;bottom:64px;height:132px;display:none;gap:8px;padding:10px;overflow-x:auto;background:rgba(6,20,16,.98);z-index:29;border-top:1px solid rgba(214,173,88,.2)}
 #thumbs.on{display:flex}
 #thumbs img{height:108px;width:auto;border:2px solid transparent;border-radius:3px;cursor:pointer;opacity:.75}
@@ -68,6 +80,7 @@ html.nolbl .w .lbl{display:none}
 <div id="top"><a href="/books/">‹ المكتبة</a><div class="ttl" id="ttl">…</div><a href="#" id="lbl2" title="النطق والترجمة">نطق</a><a href="#" id="fs2">ملء</a></div>
 <button id="navPrev" aria-label="الصفحة السابقة">‹</button><button id="navNext" aria-label="الصفحة التالية">›</button>
 <div id="stage"><div id="zoomWrap"><div id="book"><div class="leaf" id="leafA"></div><div id="spine"></div><div class="leaf" id="leafB"></div></div></div></div>
+<div id="words"></div>
 <div id="thumbs"></div>
 <canvas id="penLayer"></canvas>
 <div id="bar">
@@ -161,6 +174,7 @@ html.nolbl .w .lbl{display:none}
     pgBox.dataset.page=page;
     preload();
     markThumbs();
+    buildWords(wide);
     redraw();
   }
   function preload(){
@@ -180,6 +194,37 @@ html.nolbl .w .lbl{display:none}
     var inc=twoUp()?2:1;
     go(page+d*inc,d);
   }
+  /* ---------- the words of the open page, for books that have no word boxes yet ---------- */
+  function buildWords(wide){
+    var box=document.getElementById("words");
+    if(!box) return;
+    var list=[];
+    if(words&&words.pages){
+      var nums=wide?[page,page+1]:[page];
+      nums.forEach(function(n){ (words.pages[String(n)]||[]).forEach(function(wd){ list.push(wd); }); });
+    }
+    box.innerHTML="";
+    list.forEach(function(wd){
+      var d=document.createElement("div");
+      d.className="wd";
+      d.dataset.key=wd.key||"";
+      if(!wd.key||wd.status==="pending-record") d.classList.add("noclip");
+      var ar=document.createElement("span"); ar.className="ar"; ar.textContent=wd.w||wd.ar||"";
+      var tr=document.createElement("span"); tr.className="tr"; tr.textContent=wd.tr||wd.pron||"";
+      var en=document.createElement("span"); en.className="en"; en.textContent=wd.en||"";
+      d.appendChild(ar); d.appendChild(tr); d.appendChild(en);
+      d.addEventListener("pointerdown",wordDown,{passive:true});
+      d.addEventListener("pointerup",wordUp,{passive:true});
+      if(!window.PointerEvent){ d.addEventListener("touchstart",wordDown,{passive:true}); d.addEventListener("touchend",wordUp,{passive:true}); }
+      box.appendChild(d);
+    });
+    var any=list.length>0;
+    box.classList.toggle("on",any);
+    var changed=document.body.classList.contains("haswords")!==any;
+    document.body.classList.toggle("haswords",any);
+    if(changed) layout();
+  }
+
   /* ---------- words on the page: tap one to hear it ---------- */
   function placeWords(el,n){
     var lay=el.querySelector(".wlayer"); if(!lay) return;
@@ -226,7 +271,7 @@ html.nolbl .w .lbl{display:none}
     /* a finger is never still: allow 12px of drift, and never treat a swipe as a tap */
     if(Math.abs(t.clientX-wSX)>12||Math.abs(t.clientY-wSY)>12) return;
     var el=(e.currentTarget||e.target);
-    if(el&&el.classList&&el.classList.contains("w")) playWord(el);
+    if(el&&el.classList&&(el.classList.contains("w")||el.classList.contains("wd"))) playWord(el);
   }
   function playWord(el){
     var key=el.dataset.key;
