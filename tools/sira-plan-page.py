@@ -101,8 +101,16 @@ def unit_image(unit):
     return f if os.path.exists(os.path.join(SIRA, f)) else "images/soon.jpg"
 
 
-def image_for(n, published, old_to_new, done_new):
-    """The lesson's own picture when it is published, the shared placeholder otherwise."""
+def image_for(n, published, old_to_new, done_new, unit=None):
+    """The card's own picture.
+
+    images/card-NN.jpg is the card picture (a real photograph or a classic print on
+    the lesson's subject). Only when it is missing does a card fall back to the
+    lesson's own cover, and then to the unit picture.
+    """
+    own = "images/card-%02d.jpg" % n
+    if os.path.exists(os.path.join(SIRA, own)):
+        return own
     def there(k):
         return os.path.exists(os.path.join(SIRA, "images", "lesson-%02d.jpg" % k))
     if not published:
@@ -140,7 +148,7 @@ def card(it, old_to_new, done_new, unit=None, titles=None):
     ar = ar_title(it, titles)
     head = '<div class="chead"><span class="num">%d</span><h3>%s</h3></div>' % (n, html.escape(en))
     arline = '<p class="line-ar" lang="ar" dir="rtl">%s</p>' % protect(html.escape(ar)) if ar else ""
-    img = '<img src="%s" alt="" loading="lazy">' % image_for(n, bool(it.get("published")), old_to_new, done_new) if it.get("published") else '<img src="%s" alt="" loading="lazy">' % unit_image(unit)
+    img = '<img src="%s" alt="" loading="lazy">' % image_for(n, bool(it.get("published")), old_to_new, done_new, unit)
     if it.get("published"):
         url = lesson_url(n, old_to_new, done_new)
         if url:
