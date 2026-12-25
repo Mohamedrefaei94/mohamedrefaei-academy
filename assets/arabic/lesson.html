@@ -572,6 +572,8 @@ window.addEventListener("load",function(){
 #expLayer.on{display:block}
 #expCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
 #expLayer.pass #expCanvas{pointer-events:none;touch-action:auto;cursor:default}
+html.exp-mode header,html.exp-mode .install-bar,html.exp-mode #installBar{display:none !important}
+html.exp-mode body{padding-top:0 !important}
 #expBar{position:fixed;inset-inline:0;bottom:0;z-index:9600;display:flex;gap:3px;align-items:center;justify-content:center;padding:6px 4px calc(6px + env(safe-area-inset-bottom));background:rgba(9,43,36,.95);backdrop-filter:blur(4px)}
 #expRow2,#expRow3{position:fixed;inset-inline:0;z-index:9600;display:none;gap:4px;align-items:center;justify-content:center;padding:6px 4px;background:rgba(9,43,36,.97)}
 #expRow2.on,#expRow3.on{display:flex}
@@ -829,18 +831,28 @@ window.addEventListener("load",function(){
     document.documentElement.style.overflow="";
     fab.classList.remove("on");
   }
-  function openLayer(){ if(!layerOn){ layerOn=true; layer.classList.add("on"); layer.setAttribute("aria-hidden","false"); } showBar(); }
+  function openLayer(){
+    if(!layerOn){
+      layerOn=true;
+      layer.classList.add("on"); layer.setAttribute("aria-hidden","false");
+      document.documentElement.classList.add("exp-mode");
+    }
+    showBar(); redraw();
+  }
   function closeAll(){
+    /* leaving explain mode: the header comes back and the ink is hidden.
+       The strokes stay in memory, so opening it again in this session brings them back. */
     layerOn=false; barOn=false;
     layer.classList.remove("on"); layer.setAttribute("aria-hidden","true");
+    layer.classList.remove("pass");
     bar.classList.add("hide");
     row2.classList.remove("on"); row3.classList.remove("on");
+    document.documentElement.classList.remove("exp-mode");
     document.documentElement.style.overflow="";
     fab.classList.remove("on");
   }
   fab.addEventListener("click",function(){
-    if(!layerOn){ openLayer(); return; }
-    if(barOn) hideBar(); else showBar();
+    if(!layerOn) openLayer(); else closeAll();
   });
 
   /* the little pen button can be dragged out of the way */
