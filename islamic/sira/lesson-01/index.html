@@ -146,7 +146,15 @@ ol.benefits li::before{counter-increment:bf;content:counter(bf) ". ";position:ab
 .rl{color:var(--teal);text-decoration:underline;text-underline-offset:2px}
 .rl:hover{color:var(--gold)}
 @media print{.rl{color:#0f6b5c;text-decoration:underline}}
-</style><link rel="icon" href="/favicon.ico" sizes="any">
+
+.rl,.rl:visited,.rl:hover,.rl:focus{color:inherit;text-decoration:none;font-weight:inherit;border-bottom:0}
+@media print{.rl{color:inherit;text-decoration:none;font-weight:inherit}}
+</style>
+<style id="src-link-color">
+a[href*="quran.com"],a[href*="sunnah.com"]{color:#0a6b57;text-decoration:none}
+a[href*="quran.com"]:hover,a[href*="sunnah.com"]:hover{text-decoration:underline}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-180-v2.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -174,6 +182,7 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
   header.site nav{gap:10px}
 }
 </style>
+
 <!-- seo:start -->
 <title>Lesson 1: The World and Arabia Before Islam — Seerah for Children | Mohamed Refaei Academy</title>
 <meta name="description" content="Seerah for children, lesson 1: the state of the world and Arabia before Islam, with a full English audio reading and a parent card for discussion at home.">
