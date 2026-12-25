@@ -1643,7 +1643,7 @@
 
       function onlinePanel(room) {
         clear(stage); api.meta("");
-        var pre = String(room || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 4);
+        var pre = (typeof room === "string") ? room.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 4) : "";
         stage.appendChild(h("div", "ag-prompt ag-center", "Play online"));
         stage.appendChild(h("div", "ag-hint ag-center", "Make a room, send the link, and the other player taps it. · اعمل غرفة وابعت اللينك، والتاني يكبس ويدخل."));
 
@@ -1787,7 +1787,7 @@
         var cpu = h("button", "ag-btn ghost", "Play against the computer");
         cpu.onclick = function () { mode = "cpu"; names = [(inX.value || "").trim() || "You", "Computer"]; newRound(); };
         var online = h("button", "ag-btn ghost", "Play online · العب أونلاين");
-        online.onclick = onlinePanel;
+        online.onclick = function () { onlinePanel(); };
         acts.appendChild(go); acts.appendChild(cpu); acts.appendChild(online);
         stage.appendChild(acts);
         try { inX.focus(); } catch (e) {}
