@@ -5486,15 +5486,28 @@ window.AG_ISLAMIC_INDEX = {
   "tazkiya": {
    "title": "Tazkiya",
    "titleAr": "التزكية والرقائق",
-   "available": false,
-   "items": 0,
-   "games": 0,
+   "available": true,
+   "items": 41,
+   "games": 5,
    "counts": {
-    "beginner": 0,
+    "beginner": 41,
     "intermediate": 0,
     "advanced": 0
    },
-   "sections": []
+   "sections": [
+    {
+     "id": "tazkiya",
+     "title": "Purifying the soul, repentance, patience and the world",
+     "items": 41,
+     "levels": {
+      "beginner": {
+       "questions": 41,
+       "games": 5,
+       "files": 1
+      }
+     }
+    }
+   ]
   },
   "arabic": {
    "title": "Arabic language",
