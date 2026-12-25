@@ -14,6 +14,7 @@
     { label: "Festivals and Seasons", href: "/islamic#s10" }
   ];
   var CSS = ""
+    + "header.site nav{direction:ltr}"
     + ".ndrop{position:relative;display:inline-flex;align-items:center;gap:2px}"
     + ".ndrop>a{display:inline-block}"
     + ".ncaret{background:none;border:0;color:inherit;font:inherit;font-size:12px;line-height:1;padding:6px 4px;cursor:pointer;opacity:.85}"
