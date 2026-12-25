@@ -2,7 +2,7 @@
   "schema": "arabic-audio-list/2",
   "generated": "2026-12-24",
   "level": "B2",
-  "count": 4232,
+  "count": 4231,
   "files": [
     {
       "file": "b2-01-w01.mp3",
@@ -14617,7 +14617,7 @@
       "level": "B2",
       "lesson": "b2-14",
       "kind": "memorize",
-      "ar": "كَانَ رَسُولُ اللَّهِ ﷺ لَيْسَ بِالفَاحِشِ وَلَا المُتَفَحِّشِ.",
+      "ar": "لَمْ يَكُنْ رَسُولُ اللَّهِ ﷺ بِالفَاحِشِ وَلَا المُتَفَحِّشِ.",
       "en": "The Messenger of Allah ﷺ was not obscene nor coarse."
     },
     {
@@ -14681,7 +14681,7 @@
       "level": "B2",
       "lesson": "b2-14",
       "kind": "extra-text",
-      "ar": "وَرَوَى عَبْدُ اللَّهِ بْنُ عَمْرٍو أَنَّ رَسُولَ اللَّهِ ﷺ كَانَ لَيْسَ بِالفَاحِشِ وَلَا المُتَفَحِّشِ، وَكَانَ يَقُولُ: إِنَّ خِيَارَكُمْ أَحَاسِنُكُمْ أَخْلَاقًا.",
+      "ar": "وَرَوَى عَبْدُ اللَّهِ بْنُ عَمْرٍو أَنَّ رَسُولَ اللَّهِ ﷺ لَمْ يَكُنْ بِالفَاحِشِ وَلَا المُتَفَحِّشِ، وَكَانَ يَقُولُ: إِنَّ خِيَارَكُمْ أَحَاسِنُكُمْ أَخْلَاقًا.",
       "en": "Abdullah ibn Amr reported that the Messenger of Allah ﷺ was not obscene nor coarse, and that he used to say: the best of you are those best in character."
     },
     {
@@ -19065,8 +19065,8 @@
       "level": "B2",
       "lesson": "b2-18",
       "kind": "extra-question",
-      "ar": "وَكَيْفَ يَصْطَفُّونَ؟",
-      "en": "And how do they line up?"
+      "ar": "وَلِمَاذَا يَصْطَفُّونَ فِي الصَّلَاةِ؟",
+      "en": "And why do they line up in the prayer?"
     },
     {
       "file": "b2-18-x08.mp3",
@@ -20001,19 +20001,11 @@
       "level": "B2",
       "lesson": "b2-19",
       "kind": "extra-text",
-      "ar": "فَامْتَلَأَ الْمَسْجِدُ مُصَلِّينَ، وَامْتَلَأَتِ الدُّنْيَا رَحْمَةً.",
-      "en": "The mosque filled with worshippers, and the world filled with mercy."
-    },
-    {
-      "file": "b2-19-h07.mp3",
-      "level": "B2",
-      "lesson": "b2-19",
-      "kind": "extra-text",
       "ar": "وَالْقَلْبُ الْكَرِيمُ يَفِيضُ مَحَبَّةً لِلنَّاسِ جَمِيعًا.",
       "en": "The generous heart overflows with love for all people."
     },
     {
-      "file": "b2-19-h08.mp3",
+      "file": "b2-19-h07.mp3",
       "level": "B2",
       "lesson": "b2-19",
       "kind": "extra-text",
@@ -20021,7 +20013,7 @@
       "en": "The Muslim becomes good in soul when he shows mercy to the weak."
     },
     {
-      "file": "b2-19-h09.mp3",
+      "file": "b2-19-h08.mp3",
       "level": "B2",
       "lesson": "b2-19",
       "kind": "extra-text",
@@ -20029,7 +20021,7 @@
       "en": "So show mercy to the cat, the dog and the bird."
     },
     {
-      "file": "b2-19-h10.mp3",
+      "file": "b2-19-h09.mp3",
       "level": "B2",
       "lesson": "b2-19",
       "kind": "extra-text",
@@ -20037,7 +20029,7 @@
       "en": "And do not load the animal beyond its capacity."
     },
     {
-      "file": "b2-19-h11.mp3",
+      "file": "b2-19-h10.mp3",
       "level": "B2",
       "lesson": "b2-19",
       "kind": "extra-text",
@@ -20045,7 +20037,7 @@
       "en": "Mercy is a root in the religion, and harshness is a mistake."
     },
     {
-      "file": "b2-19-h12.mp3",
+      "file": "b2-19-h11.mp3",
       "level": "B2",
       "lesson": "b2-19",
       "kind": "extra-text",
@@ -20354,7 +20346,7 @@
       "lesson": "b2-20",
       "kind": "word",
       "ar": "حَظِيرَة",
-      "en": "an animal pen"
+      "en": "an animal enclosure"
     },
     {
       "file": "b2-20-r01.mp3",
@@ -20458,7 +20450,7 @@
       "lesson": "b2-20",
       "kind": "context",
       "ar": "لَا فَرَسَ فِي الْحَظِيرَةِ.",
-      "en": "There is no horse in the pen."
+      "en": "There is no horse in the enclosure."
     },
     {
       "file": "b2-20-c02.mp3",
@@ -20586,7 +20578,7 @@
       "lesson": "b2-20",
       "kind": "dialogue",
       "ar": "هَلْ فِي الْحَظِيرَةِ فَرَسٌ؟",
-      "en": "Is there a horse in the pen?"
+      "en": "Is there a horse in the enclosure?"
     },
     {
       "file": "b2-20-d01-02.mp3",
@@ -20657,8 +20649,8 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "فَقَدْ بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ، أَوَّلُهَا لَا إِلَهَ إِلَّا اللَّهُ.",
-      "en": "For Islam is built on five, the first of them: there is no god but Allah."
+      "ar": "فَقَدْ قَالَ النَّبِيُّ ﷺ: إِنَّ اللَّهَ كَتَبَ الْإِحْسَانَ عَلَى كُلِّ شَيْءٍ.",
+      "en": "For the Prophet ﷺ said: Allah has prescribed excellence in everything."
     },
     {
       "file": "b2-20-d01-11.mp3",
@@ -20818,7 +20810,7 @@
       "lesson": "b2-20",
       "kind": "reading",
       "ar": "فِي الْمَزْرَعَةِ حَظِيرَةٌ، وَلَا فَرَسَ فِيهَا الْيَوْمَ.",
-      "en": "On the farm there is a pen, and there is no horse in it today."
+      "en": "On the farm there is an enclosure, and there is no horse in it today."
     },
     {
       "file": "b2-20-t01-02.mp3",
@@ -20865,16 +20857,16 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "reading",
-      "ar": "وَقَالَ النَّبِيُّ ﷺ: بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ.",
-      "en": "The Prophet ﷺ said: Islam is built on five."
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: إِنَّ اللَّهَ كَتَبَ الْإِحْسَانَ عَلَى كُلِّ شَيْءٍ.",
+      "en": "The Prophet ﷺ said: Allah has prescribed excellence in everything."
     },
     {
       "file": "b2-20-t01-08.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "reading",
-      "ar": "فَلَا إِلَهَ إِلَّا اللَّهُ أَوَّلُهَا، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ كَلِمَةُ الْعَبْدِ.",
-      "en": "There is no god but Allah is the first of them, and there is no might and no power except with Allah is the servant's word."
+      "ar": "فَلَا إِحْسَانَ بِلَا رِعَايَةٍ، وَلَا رِعَايَةَ بِلَا صَبْرٍ.",
+      "en": "For there is no excellence without care, and no care without patience."
     },
     {
       "file": "b2-20-t01-09.mp3",
@@ -20898,7 +20890,7 @@
       "lesson": "b2-20",
       "kind": "reading",
       "ar": "فَتَقُولُ: لَا فَرَسَ فِي الْحَظِيرَةِ، أَيْ لَيْسَ فِيهَا فَرَسٌ وَاحِدٌ.",
-      "en": "You say: there is no horse in the pen, meaning there is not one horse in it."
+      "en": "You say: there is no horse in the enclosure, meaning there is not one horse in it."
     },
     {
       "file": "b2-20-t01-12.mp3",
@@ -20962,7 +20954,7 @@
       "lesson": "b2-20",
       "kind": "review",
       "ar": "حَظِيرَة",
-      "en": "pen"
+      "en": "enclosure"
     },
     {
       "file": "b2-20-wr08.mp3",
@@ -21018,7 +21010,7 @@
       "lesson": "b2-20",
       "kind": "memorize",
       "ar": "لَا فَرَسَ فِي الْحَظِيرَةِ.",
-      "en": "There is no horse in the pen."
+      "en": "There is no horse in the enclosure."
     },
     {
       "file": "b2-20-m07.mp3",
@@ -21049,16 +21041,16 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-text",
-      "ar": "وَقَالَ النَّبِيُّ ﷺ: بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ.",
-      "en": "The Prophet ﷺ said: Islam is built on five: the testimony that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the alms, the pilgrimage, and fasting Ramadan."
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: إِنَّ اللَّهَ كَتَبَ الْإِحْسَانَ عَلَى كُلِّ شَيْءٍ.",
+      "en": "The Prophet ﷺ said: Allah has prescribed excellence in everything."
     },
     {
       "file": "b2-20-h03.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-text",
-      "ar": "فَهَذِهِ الْكَلِمَةُ نَفَتِ الْأُلُوهِيَّةَ عَنْ كُلِّ مَا سِوَى اللهِ.",
-      "en": "This word negated divinity from everything other than Allah."
+      "ar": "فَالْإِحْسَانُ فِي الرِّعَايَةِ وَالْعَمَلِ وَالْكَلَامِ.",
+      "en": "Excellence is in care, in work, and in speech."
     },
     {
       "file": "b2-20-h04.mp3",
@@ -21082,7 +21074,7 @@
       "lesson": "b2-20",
       "kind": "extra-text",
       "ar": "وَفِي الْمَزْرَعَةِ نَقُولُ: لَا فَرَسَ فِي الْحَظِيرَةِ، وَلَا عُشْبَ فِي الْمَرْعَى.",
-      "en": "On the farm we say: there is no horse in the pen, and no grass in the pasture."
+      "en": "On the farm we say: there is no horse in the enclosure, and no grass in the pasture."
     },
     {
       "file": "b2-20-h07.mp3",
@@ -21153,16 +21145,16 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-question",
-      "ar": "مَا أَوَّلُ الْأَرْكَانِ؟",
-      "en": "What is the first of the pillars?"
+      "ar": "أَيْنَ الْإِحْسَانُ؟",
+      "en": "Where is excellence?"
     },
     {
       "file": "b2-20-x03.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-question",
-      "ar": "مَاذَا نَفَتْ كَلِمَةُ التَّوْحِيدِ؟",
-      "en": "What did the word of tawhid negate?"
+      "ar": "مَاذَا كَتَبَ اللهُ عَلَى كُلِّ شَيْءٍ؟",
+      "en": "What has Allah prescribed for everything?"
     },
     {
       "file": "b2-20-x04.mp3",
@@ -21186,7 +21178,7 @@
       "lesson": "b2-20",
       "kind": "extra-question",
       "ar": "مَاذَا نَقُولُ عَنِ الْفَرَسِ فِي الْحَظِيرَةِ؟",
-      "en": "What do we say about the horse in the pen?"
+      "en": "What do we say about the horse in the enclosure?"
     },
     {
       "file": "b2-20-x07.mp3",
