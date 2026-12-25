@@ -22116,8 +22116,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-s01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، تَفَضَّلْ.",
@@ -24015,8 +24014,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-d01-01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، أَهْلًا بِكَ فِي بَيْتِنَا الجَدِيدِ.",
@@ -27883,8 +27881,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-s01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، مَتَى الاِجْتِمَاعُ؟",
@@ -29773,8 +29770,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-d01-01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، أَيُّ صَلَاةٍ هَذِهِ؟",
@@ -37534,8 +37530,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-s01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، مَاذَا تُرِيدُ؟",
@@ -39474,8 +39469,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-d01-01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ.",
@@ -39846,45 +39840,20 @@
     "kind": "article",
     "text": [
      {
-      "ar": "لِكُلِّ إِنْسَانٍ أَشْيَاءُ يَمْلِكُهَا.",
-      "en": "Every person has things he owns."
+      "ar": "المِلْكُ نِعْمَةٌ مِنَ اللهِ، وَالنَّاسُ يَحْفَظُونَ مَا أَعْطَاهُمُ اللهُ.",
+      "en": "Ownership is a blessing from Allah, and people guard what Allah has given them."
      },
      {
       "ar": "عِنْدِي كِتَابٌ وَقَلَمٌ وَحَقِيبَةٌ، وَعِنْدَ أَخِي دَرَّاجَةٌ حَمْرَاءُ.",
       "en": "I have a book, a pen and a bag, and my brother has a red bicycle."
      },
      {
-      "ar": "هَذِهِ أَشْيَاؤُنَا، وَهِيَ مِلْكٌ لَنَا.",
-      "en": "These are our things, and they are our property."
-     },
-     {
-      "ar": "وَمِلْكُ النَّاسِ أَمَانَةٌ فِي أَيْدِينَا، نَحْفَظُهُ وَلَا نُضِيعُهُ.",
-      "en": "People's property is a trust in our hands: we look after it and do not lose it."
+      "ar": "هَذِهِ أَشْيَاؤُنَا، وَهِيَ مِلْكٌ لَنَا، وَلَكِنَّهَا أَمَانَةٌ فِي أَيْدِينَا.",
+      "en": "These are our things, and they are our property, but they are a trust in our hands."
      },
      {
       "ar": "وَمَنْ أَخَذَ شَيْئًا مِنْ صَاحِبِهِ فَعَلَيْهِ أَنْ يَرُدَّهُ إِلَيْهِ.",
       "en": "Whoever takes a thing from its owner must give it back to him."
-     },
-     {
-      "ar": "كَانَ لِرَجُلٍ جَمَلٌ يَعْمَلُ عَلَيْهِ عَمَلًا شَدِيدًا.",
-      "en": "A man had a camel on which he did hard work."
-     },
-     {
-      "ar": "فَجَاءَ الجَمَلُ إِلَى النَّبِيِّ ﷺ فَشَكَا إِلَيْهِ.",
-      "en": "The camel came to the Prophet ﷺ and complained to him.",
-      "source": {
-       "ar": "سنن أبي داود ٢٥٤٩",
-       "en": "Sunan Abi Dawud 2549",
-       "url": "https://sunnah.com/abudawud:2549"
-      }
-     },
-     {
-      "ar": "فَدَعَا النَّبِيُّ ﷺ صَاحِبَهُ وَقَالَ: أَفَلَا تَتَّقِي اللهَ فِي هَذِهِ البَهِيمَةِ الَّتِي مَلَّكَكَ اللهُ إِيَّاهَا؟ فَإِنَّهُ شَكَا إِلَيَّ أَنَّكَ تُجِيعُهُ وَتُدْئِبُهُ.",
-      "en": "The Prophet ﷺ called its owner and said: will you not fear Allah in this animal that Allah has given you to own? It has complained to me that you starve it and tire it out."
-     },
-     {
-      "ar": "فَهَذَا الجَمَلُ مِلْكُ الرَّجُلِ، وَلَكِنَّهُ أَمَانَةٌ فِي يَدِهِ.",
-      "en": "This camel is the man's property, but it is a trust in his hand."
      },
      {
       "ar": "وَقَالَ النَّبِيُّ ﷺ: كُلُّكُمْ رَاعٍ، وَكُلُّكُمْ مَسْؤُولٌ عَنْ رَعِيَّتِهِ.",
@@ -39898,6 +39867,19 @@
      {
       "ar": "فَالأَبُ رَاعٍ فِي بَيْتِهِ، وَالمُعَلِّمُ رَاعٍ فِي مَدْرَسَتِهِ، وَكُلُّ وَاحِدٍ مَسْؤُولٌ عَمَّا عِنْدَهُ.",
       "en": "The father is a shepherd in his house, the teacher is a shepherd in his school, and each one is responsible for what is with him."
+     },
+     {
+      "ar": "وَالبَهِيمَةُ مِلْكٌ لِصَاحِبِهَا، لَا يُجِيعُهَا وَلَا يُتْعِبُهَا، فَهِيَ تَشْكُو إِلَى اللهِ مَنْ ظَلَمَهَا.",
+      "en": "The animal is its owner's property: he does not starve it or tire it out, for it complains to Allah of whoever wrongs it."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ لِمَنْ أَسَاءَ إِلَى بَهِيمَتِهِ: أَفَلَا تَتَّقِي اللهَ فِي هَذِهِ البَهِيمَةِ الَّتِي مَلَّكَكَ اللهُ إِيَّاهَا؟",
+      "en": "The Prophet ﷺ said to one who treated his animal badly: will you not fear Allah in this animal that Allah has given you to own?",
+      "source": {
+       "ar": "سنن أبي داود ٢٥٤٩",
+       "en": "Sunan Abi Dawud 2549",
+       "url": "https://sunnah.com/abudawud:2549"
+      }
      },
      {
       "ar": "وَقَالَ ﷺ لِأَصْحَابِهِ: أَيُّكُمْ مَالُ وَارِثِهِ أَحَبُّ إِلَيْهِ مِنْ مَالِهِ؟",
@@ -39925,8 +39907,8 @@
       "en": "We do not take anything that is not ours, and we do not touch another's book without permission."
      },
      {
-      "ar": "وَالأَبُ رَاعٍ فِي بَيْتِهِ: يَسْأَلُ عَنْ دَرْسِ أَوْلَادِهِ، وَيَطْمَئِنُّ عَلَيْهِمْ.",
-      "en": "The father is a shepherd over his house: he asks about his children’s lessons and looks after them."
+      "ar": "وَالحِسَابُ عَدْلٌ، وَاللهُ يَسْأَلُ كُلَّ وَاحِدٍ عَمَّا مَلَّكَهُ.",
+      "en": "The reckoning is just, and Allah asks each one about what He gave him to own."
      },
      {
       "ar": "فَمَنْ حَفِظَ أَمَانَتَهُ أَحَبَّهُ النَّاسُ، وَمَنْ ضَيَّعَهَا لَمْ يَثِقْ بِهِ أَحَدٌ.",
@@ -39969,19 +39951,19 @@
       }
      },
      {
-      "ar": "لِمَاذَا جَاءَ الجَمَلُ إِلَى النَّبِيِّ ﷺ؟",
-      "en": "Why did the camel come to the Prophet ﷺ?",
-      "answer": {
-       "ar": "لِيَشْكُوَ صَاحِبَهُ.",
-       "en": "To complain about its owner."
-      }
-     },
-     {
-      "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ لِصَاحِبِ الجَمَلِ؟",
-      "en": "What did the Prophet ﷺ say to the camel's owner?",
+      "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ لِمَنْ أَسَاءَ إِلَى بَهِيمَتِهِ؟",
+      "en": "What did the Prophet ﷺ say to one who treated his animal badly?",
       "answer": {
        "ar": "أَفَلَا تَتَّقِي اللهَ فِي هَذِهِ البَهِيمَةِ؟",
        "en": "Will you not fear Allah in this animal?"
+      }
+     },
+     {
+      "ar": "إِلَى مَنْ تَشْكُو البَهِيمَةُ؟",
+      "en": "To whom does the animal complain?",
+      "answer": {
+       "ar": "إِلَى اللهِ.",
+       "en": "To Allah."
       }
      },
      {
@@ -40057,11 +40039,11 @@
       }
      },
      {
-      "ar": "كَيْفَ تَقُولُ «his house»؟",
-      "en": "How do you say 'his house'?",
+      "ar": "مَاذَا نَقُولُ لِمَنْ حَفِظَ أَمَانَتَهُ؟",
+      "en": "What do we say to one who guards his trust?",
       "answer": {
-       "ar": "بَيْتُهُ.",
-       "en": "بَيْتُهُ."
+       "ar": "أَحْسَنْتَ، بَارَكَ اللهُ فِيكَ.",
+       "en": "Well done, may Allah bless you."
       }
      },
      {
@@ -40362,45 +40344,20 @@
     ],
     "lesson": [
      {
-      "ar": "لِكُلِّ إِنْسَانٍ أَشْيَاءُ يَمْلِكُهَا.",
-      "en": "Every person has things he owns."
+      "ar": "المِلْكُ نِعْمَةٌ مِنَ اللهِ، وَالنَّاسُ يَحْفَظُونَ مَا أَعْطَاهُمُ اللهُ.",
+      "en": "Ownership is a blessing from Allah, and people guard what Allah has given them."
      },
      {
       "ar": "عِنْدِي كِتَابٌ وَقَلَمٌ وَحَقِيبَةٌ، وَعِنْدَ أَخِي دَرَّاجَةٌ حَمْرَاءُ.",
       "en": "I have a book, a pen and a bag, and my brother has a red bicycle."
      },
      {
-      "ar": "هَذِهِ أَشْيَاؤُنَا، وَهِيَ مِلْكٌ لَنَا.",
-      "en": "These are our things, and they are our property."
-     },
-     {
-      "ar": "وَمِلْكُ النَّاسِ أَمَانَةٌ فِي أَيْدِينَا، نَحْفَظُهُ وَلَا نُضِيعُهُ.",
-      "en": "People's property is a trust in our hands: we look after it and do not lose it."
+      "ar": "هَذِهِ أَشْيَاؤُنَا، وَهِيَ مِلْكٌ لَنَا، وَلَكِنَّهَا أَمَانَةٌ فِي أَيْدِينَا.",
+      "en": "These are our things, and they are our property, but they are a trust in our hands."
      },
      {
       "ar": "وَمَنْ أَخَذَ شَيْئًا مِنْ صَاحِبِهِ فَعَلَيْهِ أَنْ يَرُدَّهُ إِلَيْهِ.",
       "en": "Whoever takes a thing from its owner must give it back to him."
-     },
-     {
-      "ar": "كَانَ لِرَجُلٍ جَمَلٌ يَعْمَلُ عَلَيْهِ عَمَلًا شَدِيدًا.",
-      "en": "A man had a camel on which he did hard work."
-     },
-     {
-      "ar": "فَجَاءَ الجَمَلُ إِلَى النَّبِيِّ ﷺ فَشَكَا إِلَيْهِ.",
-      "en": "The camel came to the Prophet ﷺ and complained to him.",
-      "source": {
-       "ar": "سنن أبي داود ٢٥٤٩",
-       "en": "Sunan Abi Dawud 2549",
-       "url": "https://sunnah.com/abudawud:2549"
-      }
-     },
-     {
-      "ar": "فَدَعَا النَّبِيُّ ﷺ صَاحِبَهُ وَقَالَ: أَفَلَا تَتَّقِي اللهَ فِي هَذِهِ البَهِيمَةِ الَّتِي مَلَّكَكَ اللهُ إِيَّاهَا؟ فَإِنَّهُ شَكَا إِلَيَّ أَنَّكَ تُجِيعُهُ وَتُدْئِبُهُ.",
-      "en": "The Prophet ﷺ called its owner and said: will you not fear Allah in this animal that Allah has given you to own? It has complained to me that you starve it and tire it out."
-     },
-     {
-      "ar": "فَهَذَا الجَمَلُ مِلْكُ الرَّجُلِ، وَلَكِنَّهُ أَمَانَةٌ فِي يَدِهِ.",
-      "en": "This camel is the man's property, but it is a trust in his hand."
      },
      {
       "ar": "وَقَالَ النَّبِيُّ ﷺ: كُلُّكُمْ رَاعٍ، وَكُلُّكُمْ مَسْؤُولٌ عَنْ رَعِيَّتِهِ.",
@@ -40414,6 +40371,19 @@
      {
       "ar": "فَالأَبُ رَاعٍ فِي بَيْتِهِ، وَالمُعَلِّمُ رَاعٍ فِي مَدْرَسَتِهِ، وَكُلُّ وَاحِدٍ مَسْؤُولٌ عَمَّا عِنْدَهُ.",
       "en": "The father is a shepherd in his house, the teacher is a shepherd in his school, and each one is responsible for what is with him."
+     },
+     {
+      "ar": "وَالبَهِيمَةُ مِلْكٌ لِصَاحِبِهَا، لَا يُجِيعُهَا وَلَا يُتْعِبُهَا، فَهِيَ تَشْكُو إِلَى اللهِ مَنْ ظَلَمَهَا.",
+      "en": "The animal is its owner's property: he does not starve it or tire it out, for it complains to Allah of whoever wrongs it."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ لِمَنْ أَسَاءَ إِلَى بَهِيمَتِهِ: أَفَلَا تَتَّقِي اللهَ فِي هَذِهِ البَهِيمَةِ الَّتِي مَلَّكَكَ اللهُ إِيَّاهَا؟",
+      "en": "The Prophet ﷺ said to one who treated his animal badly: will you not fear Allah in this animal that Allah has given you to own?",
+      "source": {
+       "ar": "سنن أبي داود ٢٥٤٩",
+       "en": "Sunan Abi Dawud 2549",
+       "url": "https://sunnah.com/abudawud:2549"
+      }
      },
      {
       "ar": "وَقَالَ ﷺ لِأَصْحَابِهِ: أَيُّكُمْ مَالُ وَارِثِهِ أَحَبُّ إِلَيْهِ مِنْ مَالِهِ؟",
@@ -40441,8 +40411,8 @@
       "en": "We do not take anything that is not ours, and we do not touch another's book without permission."
      },
      {
-      "ar": "وَالأَبُ رَاعٍ فِي بَيْتِهِ: يَسْأَلُ عَنْ دَرْسِ أَوْلَادِهِ، وَيَطْمَئِنُّ عَلَيْهِمْ.",
-      "en": "The father is a shepherd over his house: he asks about his children’s lessons and looks after them."
+      "ar": "وَالحِسَابُ عَدْلٌ، وَاللهُ يَسْأَلُ كُلَّ وَاحِدٍ عَمَّا مَلَّكَهُ.",
+      "en": "The reckoning is just, and Allah asks each one about what He gave him to own."
      },
      {
       "ar": "فَمَنْ حَفِظَ أَمَانَتَهُ أَحَبَّهُ النَّاسُ، وَمَنْ ضَيَّعَهَا لَمْ يَثِقْ بِهِ أَحَدٌ.",
@@ -40463,24 +40433,24 @@
      },
      {
       "prompt": {
-       "ar": "لِمَاذَا جَاءَ الجَمَلُ إِلَى النَّبِيِّ ﷺ؟",
-       "en": "Why did the camel come to the Prophet ﷺ?"
-      },
-      "options": [],
-      "answer": {
-       "ar": "لِيَشْكُوَ صَاحِبَهُ.",
-       "en": "To complain about its owner."
-      }
-     },
-     {
-      "prompt": {
-       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ لِصَاحِبِ الجَمَلِ؟",
-       "en": "What did the Prophet ﷺ say to the camel's owner?"
+       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ لِمَنْ أَسَاءَ إِلَى بَهِيمَتِهِ؟",
+       "en": "What did the Prophet ﷺ say to one who treated his animal badly?"
       },
       "options": [],
       "answer": {
        "ar": "أَفَلَا تَتَّقِي اللهَ فِي هَذِهِ البَهِيمَةِ؟",
        "en": "Will you not fear Allah in this animal?"
+      }
+     },
+     {
+      "prompt": {
+       "ar": "إِلَى مَنْ تَشْكُو البَهِيمَةُ؟",
+       "en": "To whom does the animal complain?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "إِلَى اللهِ.",
+       "en": "To Allah."
       }
      },
      {
@@ -40584,13 +40554,13 @@
      },
      {
       "prompt": {
-       "ar": "كَيْفَ تَقُولُ «his house»؟",
-       "en": "How do you say 'his house'?"
+       "ar": "مَاذَا نَقُولُ لِمَنْ حَفِظَ أَمَانَتَهُ؟",
+       "en": "What do we say to one who guards his trust?"
       },
       "options": [],
       "answer": {
-       "ar": "بَيْتُهُ.",
-       "en": "بَيْتُهُ."
+       "ar": "أَحْسَنْتَ، بَارَكَ اللهُ فِيكَ.",
+       "en": "Well done, may Allah bless you."
       }
      },
      {
@@ -40704,45 +40674,20 @@
    ],
    "extra_text": [
     {
-     "ar": "لِكُلِّ إِنْسَانٍ أَشْيَاءُ يَمْلِكُهَا.",
-     "en": "Every person has things he owns."
+     "ar": "المِلْكُ نِعْمَةٌ مِنَ اللهِ، وَالنَّاسُ يَحْفَظُونَ مَا أَعْطَاهُمُ اللهُ.",
+     "en": "Ownership is a blessing from Allah, and people guard what Allah has given them."
     },
     {
      "ar": "عِنْدِي كِتَابٌ وَقَلَمٌ وَحَقِيبَةٌ، وَعِنْدَ أَخِي دَرَّاجَةٌ حَمْرَاءُ.",
      "en": "I have a book, a pen and a bag, and my brother has a red bicycle."
     },
     {
-     "ar": "هَذِهِ أَشْيَاؤُنَا، وَهِيَ مِلْكٌ لَنَا.",
-     "en": "These are our things, and they are our property."
-    },
-    {
-     "ar": "وَمِلْكُ النَّاسِ أَمَانَةٌ فِي أَيْدِينَا، نَحْفَظُهُ وَلَا نُضِيعُهُ.",
-     "en": "People's property is a trust in our hands: we look after it and do not lose it."
+     "ar": "هَذِهِ أَشْيَاؤُنَا، وَهِيَ مِلْكٌ لَنَا، وَلَكِنَّهَا أَمَانَةٌ فِي أَيْدِينَا.",
+     "en": "These are our things, and they are our property, but they are a trust in our hands."
     },
     {
      "ar": "وَمَنْ أَخَذَ شَيْئًا مِنْ صَاحِبِهِ فَعَلَيْهِ أَنْ يَرُدَّهُ إِلَيْهِ.",
      "en": "Whoever takes a thing from its owner must give it back to him."
-    },
-    {
-     "ar": "كَانَ لِرَجُلٍ جَمَلٌ يَعْمَلُ عَلَيْهِ عَمَلًا شَدِيدًا.",
-     "en": "A man had a camel on which he did hard work."
-    },
-    {
-     "ar": "فَجَاءَ الجَمَلُ إِلَى النَّبِيِّ ﷺ فَشَكَا إِلَيْهِ.",
-     "en": "The camel came to the Prophet ﷺ and complained to him.",
-     "source": {
-      "ar": "سنن أبي داود ٢٥٤٩",
-      "en": "Sunan Abi Dawud 2549",
-      "url": "https://sunnah.com/abudawud:2549"
-     }
-    },
-    {
-     "ar": "فَدَعَا النَّبِيُّ ﷺ صَاحِبَهُ وَقَالَ: أَفَلَا تَتَّقِي اللهَ فِي هَذِهِ البَهِيمَةِ الَّتِي مَلَّكَكَ اللهُ إِيَّاهَا؟ فَإِنَّهُ شَكَا إِلَيَّ أَنَّكَ تُجِيعُهُ وَتُدْئِبُهُ.",
-     "en": "The Prophet ﷺ called its owner and said: will you not fear Allah in this animal that Allah has given you to own? It has complained to me that you starve it and tire it out."
-    },
-    {
-     "ar": "فَهَذَا الجَمَلُ مِلْكُ الرَّجُلِ، وَلَكِنَّهُ أَمَانَةٌ فِي يَدِهِ.",
-     "en": "This camel is the man's property, but it is a trust in his hand."
     },
     {
      "ar": "وَقَالَ النَّبِيُّ ﷺ: كُلُّكُمْ رَاعٍ، وَكُلُّكُمْ مَسْؤُولٌ عَنْ رَعِيَّتِهِ.",
@@ -40756,6 +40701,19 @@
     {
      "ar": "فَالأَبُ رَاعٍ فِي بَيْتِهِ، وَالمُعَلِّمُ رَاعٍ فِي مَدْرَسَتِهِ، وَكُلُّ وَاحِدٍ مَسْؤُولٌ عَمَّا عِنْدَهُ.",
      "en": "The father is a shepherd in his house, the teacher is a shepherd in his school, and each one is responsible for what is with him."
+    },
+    {
+     "ar": "وَالبَهِيمَةُ مِلْكٌ لِصَاحِبِهَا، لَا يُجِيعُهَا وَلَا يُتْعِبُهَا، فَهِيَ تَشْكُو إِلَى اللهِ مَنْ ظَلَمَهَا.",
+     "en": "The animal is its owner's property: he does not starve it or tire it out, for it complains to Allah of whoever wrongs it."
+    },
+    {
+     "ar": "وَقَالَ النَّبِيُّ ﷺ لِمَنْ أَسَاءَ إِلَى بَهِيمَتِهِ: أَفَلَا تَتَّقِي اللهَ فِي هَذِهِ البَهِيمَةِ الَّتِي مَلَّكَكَ اللهُ إِيَّاهَا؟",
+     "en": "The Prophet ﷺ said to one who treated his animal badly: will you not fear Allah in this animal that Allah has given you to own?",
+     "source": {
+      "ar": "سنن أبي داود ٢٥٤٩",
+      "en": "Sunan Abi Dawud 2549",
+      "url": "https://sunnah.com/abudawud:2549"
+     }
     },
     {
      "ar": "وَقَالَ ﷺ لِأَصْحَابِهِ: أَيُّكُمْ مَالُ وَارِثِهِ أَحَبُّ إِلَيْهِ مِنْ مَالِهِ؟",
@@ -40783,8 +40741,8 @@
      "en": "We do not take anything that is not ours, and we do not touch another's book without permission."
     },
     {
-     "ar": "وَالأَبُ رَاعٍ فِي بَيْتِهِ: يَسْأَلُ عَنْ دَرْسِ أَوْلَادِهِ، وَيَطْمَئِنُّ عَلَيْهِمْ.",
-     "en": "The father is a shepherd over his house: he asks about his children’s lessons and looks after them."
+     "ar": "وَالحِسَابُ عَدْلٌ، وَاللهُ يَسْأَلُ كُلَّ وَاحِدٍ عَمَّا مَلَّكَهُ.",
+     "en": "The reckoning is just, and Allah asks each one about what He gave him to own."
     },
     {
      "ar": "فَمَنْ حَفِظَ أَمَانَتَهُ أَحَبَّهُ النَّاسُ، وَمَنْ ضَيَّعَهَا لَمْ يَثِقْ بِهِ أَحَدٌ.",
@@ -41294,8 +41252,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-s01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، أَهْلًا وَسَهْلًا.",
@@ -41671,8 +41628,8 @@
     "kind": "article",
     "text": [
      {
-      "ar": "السُّوقُ مَكَانٌ يَلْتَقِي فِيهِ البَائِعُ وَالمُشْتَرِي.",
-      "en": "The market is a place where the seller and the buyer meet."
+      "ar": "التِّجَارَةُ مُعَامَلَةٌ بَيْنَ النَّاسِ، وَأَسَاسُهَا الصِّدْقُ.",
+      "en": "Trade is a transaction among people, and its foundation is truthfulness."
      },
      {
       "ar": "نَذْهَبُ إِلَى السُّوقِ لِنَشْتَرِيَ الفَاكِهَةَ وَالخُضَارَ وَالتَّمْرَ.",
@@ -41691,8 +41648,12 @@
       "en": "The seller must weigh with a just scale, and not give short measure."
      },
      {
-      "ar": "مَرَّ النَّبِيُّ ﷺ عَلَى صُبْرَةِ طَعَامٍ، فَأَدْخَلَ يَدَهُ فِيهَا فَنَالَتْ أَصَابِعُهُ بَلَلًا.",
-      "en": "The Prophet ﷺ passed by a heap of food, and put his hand into it, and his fingers felt wetness.",
+      "ar": "وَيَضَعُ الطَّعَامَ فِي صُبْرَةٍ ظَاهِرَةٍ، فَإِنْ كَانَ فِيهِ بَلَلٌ أَظْهَرَهُ وَلَمْ يُخْفِهِ.",
+      "en": "He puts the food in an open heap, and if there is wetness in it he shows it and does not hide it."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
+      "en": "The Prophet ﷺ said: whoever deceives us is not one of us.",
       "source": {
        "ar": "رياض الصالحين ١٥٧٩",
        "en": "Riyad as-Salihin 1579",
@@ -41700,24 +41661,8 @@
       }
      },
      {
-      "ar": "فَقَالَ: مَا هَذَا يَا صَاحِبَ الطَّعَامِ؟",
-      "en": "He said: what is this, owner of the food?"
-     },
-     {
-      "ar": "قَالَ: أَصَابَتْهُ السَّمَاءُ يَا رَسُولَ اللهِ.",
-      "en": "He said: the rain hit it, messenger of Allah."
-     },
-     {
-      "ar": "فَقَالَ ﷺ: أَفَلَا جَعَلْتَهُ فَوْقَ الطَّعَامِ لِيَرَاهُ النَّاسُ؟ مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
-      "en": "He ﷺ said: why did you not put it on top of the food so that people could see it? Whoever deceives us is not one of us."
-     },
-     {
-      "ar": "وَكَانَ رَجُلٌ يُخْدَعُ فِي البَيْعِ، فَشَكَا ذَلِكَ إِلَى النَّبِيِّ ﷺ.",
-      "en": "A man used to be deceived in buying, so he complained of that to the Prophet ﷺ."
-     },
-     {
-      "ar": "فَقَالَ لَهُ: إِذَا بَايَعْتَ فَقُلْ: لَا خِلَابَةَ، أَيْ لَا خِدَاعَ فِي بَيْعِي.",
-      "en": "He said to him: when you trade, say: no deceit, that is, no cheating in my sale.",
+      "ar": "وَمَنْ خُدِعَ فِي البَيْعِ فَلَهُ أَنْ يَقُولَ: لَا خِلَابَةَ، أَيْ لَا خِدَاعَ فِي بَيْعِي.",
+      "en": "Whoever is deceived in a sale may say: no deceit, that is, no cheating in my sale.",
       "source": {
        "ar": "صحيح البخاري ٢٤٠٧",
        "en": "Sahih al-Bukhari 2407",
@@ -41735,6 +41680,10 @@
      {
       "ar": "وَإِذَا أَخَذْنَا البَاقِيَ عَدَدْنَاهُ أَمَامَ البَائِعِ.",
       "en": "When we take the change, we count it in front of the seller."
+     },
+     {
+      "ar": "وَفِي السُّوقِ نُحْسِنُ الكَلَامَ مَعَ النَّاسِ، وَلَا نُزَاحِمُ وَلَا نُخَاصِمُ.",
+      "en": "In the market we speak well with people, and we do not push and do not quarrel."
      },
      {
       "ar": "فَالصِّدْقُ رَأْسُ التِّجَارَةِ، وَالغِشُّ يَذْهَبُ بِالبَرَكَةِ.",
@@ -41769,35 +41718,35 @@
     ],
     "questions": [
      {
-      "ar": "مَاذَا وَجَدَ النَّبِيُّ ﷺ فِي الطَّعَامِ؟",
-      "en": "What did the Prophet ﷺ find in the food?",
+      "ar": "مَاذَا يَضَعُ البَائِعُ الطَّعَامَ فِيهِ؟",
+      "en": "In what does the seller put the food?",
       "answer": {
-       "ar": "وَجَدَ بَلَلًا تَحْتَ الطَّعَامِ.",
-       "en": "He found wetness under the food."
+       "ar": "فِي صُبْرَةٍ ظَاهِرَةٍ.",
+       "en": "In an open heap."
       }
      },
      {
-      "ar": "لِمَاذَا وَضَعَ البَائِعُ الطَّعَامَ المَبْلُولَ تَحْتَ الطَّعَامِ؟",
-      "en": "Why did the seller put the wet food under the food?",
+      "ar": "لِمَاذَا لَا يُخْفِي البَائِعُ البَلَلَ؟",
+      "en": "Why does the seller not hide the wetness?",
       "answer": {
-       "ar": "لِيَخْفِيَهُ عَنِ النَّاسِ.",
-       "en": "To hide it from people."
+       "ar": "لِأَنَّ إِخْفَاءَهُ غِشٌّ.",
+       "en": "Because hiding it is deceit."
       }
      },
      {
-      "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ لِمَنْ غَشَّ؟",
-      "en": "What did the Prophet ﷺ say about one who deceives?",
+      "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ عَنِ الغِشِّ؟",
+      "en": "What did the Prophet ﷺ say about deceit?",
       "answer": {
        "ar": "مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
        "en": "Whoever deceives us is not one of us."
       }
      },
      {
-      "ar": "مَاذَا قَالَ الرَّجُلُ الَّذِي كَانَ يُخْدَعُ فِي البَيْعِ؟",
-      "en": "What did the man who was deceived in buying say?",
+      "ar": "مَاذَا يَقُولُ مَنْ خُدِعَ فِي البَيْعِ؟",
+      "en": "What does one who is deceived in a sale say?",
       "answer": {
-       "ar": "إِذَا بَايَعْتُ قُلْتُ: لَا خِلَابَةَ.",
-       "en": "When I trade I say: no deceit."
+       "ar": "لَا خِلَابَةَ.",
+       "en": "No deceit."
       }
      },
      {
@@ -41870,6 +41819,14 @@
       "answer": {
        "ar": "مَا يُوزَنُ بِهِ الطَّعَامُ.",
        "en": "That with which food is weighed."
+      }
+     },
+     {
+      "ar": "كَيْفَ نَتَكَلَّمُ فِي السُّوقِ؟",
+      "en": "How do we speak in the market?",
+      "answer": {
+       "ar": "بِكَلَامٍ حَسَنٍ، بِلَا مُزَاحَمَةٍ وَلَا خِصَامٍ.",
+       "en": "With good words, without pushing or quarrelling."
       }
      }
     ],
@@ -42170,8 +42127,8 @@
     ],
     "lesson": [
      {
-      "ar": "السُّوقُ مَكَانٌ يَلْتَقِي فِيهِ البَائِعُ وَالمُشْتَرِي.",
-      "en": "The market is a place where the seller and the buyer meet."
+      "ar": "التِّجَارَةُ مُعَامَلَةٌ بَيْنَ النَّاسِ، وَأَسَاسُهَا الصِّدْقُ.",
+      "en": "Trade is a transaction among people, and its foundation is truthfulness."
      },
      {
       "ar": "نَذْهَبُ إِلَى السُّوقِ لِنَشْتَرِيَ الفَاكِهَةَ وَالخُضَارَ وَالتَّمْرَ.",
@@ -42190,8 +42147,12 @@
       "en": "The seller must weigh with a just scale, and not give short measure."
      },
      {
-      "ar": "مَرَّ النَّبِيُّ ﷺ عَلَى صُبْرَةِ طَعَامٍ، فَأَدْخَلَ يَدَهُ فِيهَا فَنَالَتْ أَصَابِعُهُ بَلَلًا.",
-      "en": "The Prophet ﷺ passed by a heap of food, and put his hand into it, and his fingers felt wetness.",
+      "ar": "وَيَضَعُ الطَّعَامَ فِي صُبْرَةٍ ظَاهِرَةٍ، فَإِنْ كَانَ فِيهِ بَلَلٌ أَظْهَرَهُ وَلَمْ يُخْفِهِ.",
+      "en": "He puts the food in an open heap, and if there is wetness in it he shows it and does not hide it."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
+      "en": "The Prophet ﷺ said: whoever deceives us is not one of us.",
       "source": {
        "ar": "رياض الصالحين ١٥٧٩",
        "en": "Riyad as-Salihin 1579",
@@ -42199,24 +42160,8 @@
       }
      },
      {
-      "ar": "فَقَالَ: مَا هَذَا يَا صَاحِبَ الطَّعَامِ؟",
-      "en": "He said: what is this, owner of the food?"
-     },
-     {
-      "ar": "قَالَ: أَصَابَتْهُ السَّمَاءُ يَا رَسُولَ اللهِ.",
-      "en": "He said: the rain hit it, messenger of Allah."
-     },
-     {
-      "ar": "فَقَالَ ﷺ: أَفَلَا جَعَلْتَهُ فَوْقَ الطَّعَامِ لِيَرَاهُ النَّاسُ؟ مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
-      "en": "He ﷺ said: why did you not put it on top of the food so that people could see it? Whoever deceives us is not one of us."
-     },
-     {
-      "ar": "وَكَانَ رَجُلٌ يُخْدَعُ فِي البَيْعِ، فَشَكَا ذَلِكَ إِلَى النَّبِيِّ ﷺ.",
-      "en": "A man used to be deceived in buying, so he complained of that to the Prophet ﷺ."
-     },
-     {
-      "ar": "فَقَالَ لَهُ: إِذَا بَايَعْتَ فَقُلْ: لَا خِلَابَةَ، أَيْ لَا خِدَاعَ فِي بَيْعِي.",
-      "en": "He said to him: when you trade, say: no deceit, that is, no cheating in my sale.",
+      "ar": "وَمَنْ خُدِعَ فِي البَيْعِ فَلَهُ أَنْ يَقُولَ: لَا خِلَابَةَ، أَيْ لَا خِدَاعَ فِي بَيْعِي.",
+      "en": "Whoever is deceived in a sale may say: no deceit, that is, no cheating in my sale.",
       "source": {
        "ar": "صحيح البخاري ٢٤٠٧",
        "en": "Sahih al-Bukhari 2407",
@@ -42236,6 +42181,10 @@
       "en": "When we take the change, we count it in front of the seller."
      },
      {
+      "ar": "وَفِي السُّوقِ نُحْسِنُ الكَلَامَ مَعَ النَّاسِ، وَلَا نُزَاحِمُ وَلَا نُخَاصِمُ.",
+      "en": "In the market we speak well with people, and we do not push and do not quarrel."
+     },
+     {
       "ar": "فَالصِّدْقُ رَأْسُ التِّجَارَةِ، وَالغِشُّ يَذْهَبُ بِالبَرَكَةِ.",
       "en": "Truthfulness is the head of trade, and deceit takes away the blessing."
      }
@@ -42243,30 +42192,30 @@
     "questions": [
      {
       "prompt": {
-       "ar": "مَاذَا وَجَدَ النَّبِيُّ ﷺ فِي الطَّعَامِ؟",
-       "en": "What did the Prophet ﷺ find in the food?"
+       "ar": "مَاذَا يَضَعُ البَائِعُ الطَّعَامَ فِيهِ؟",
+       "en": "In what does the seller put the food?"
       },
       "options": [],
       "answer": {
-       "ar": "وَجَدَ بَلَلًا تَحْتَ الطَّعَامِ.",
-       "en": "He found wetness under the food."
+       "ar": "فِي صُبْرَةٍ ظَاهِرَةٍ.",
+       "en": "In an open heap."
       }
      },
      {
       "prompt": {
-       "ar": "لِمَاذَا وَضَعَ البَائِعُ الطَّعَامَ المَبْلُولَ تَحْتَ الطَّعَامِ؟",
-       "en": "Why did the seller put the wet food under the food?"
+       "ar": "لِمَاذَا لَا يُخْفِي البَائِعُ البَلَلَ؟",
+       "en": "Why does the seller not hide the wetness?"
       },
       "options": [],
       "answer": {
-       "ar": "لِيَخْفِيَهُ عَنِ النَّاسِ.",
-       "en": "To hide it from people."
+       "ar": "لِأَنَّ إِخْفَاءَهُ غِشٌّ.",
+       "en": "Because hiding it is deceit."
       }
      },
      {
       "prompt": {
-       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ لِمَنْ غَشَّ؟",
-       "en": "What did the Prophet ﷺ say about one who deceives?"
+       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ عَنِ الغِشِّ؟",
+       "en": "What did the Prophet ﷺ say about deceit?"
       },
       "options": [],
       "answer": {
@@ -42276,13 +42225,13 @@
      },
      {
       "prompt": {
-       "ar": "مَاذَا قَالَ الرَّجُلُ الَّذِي كَانَ يُخْدَعُ فِي البَيْعِ؟",
-       "en": "What did the man who was deceived in buying say?"
+       "ar": "مَاذَا يَقُولُ مَنْ خُدِعَ فِي البَيْعِ؟",
+       "en": "What does one who is deceived in a sale say?"
       },
       "options": [],
       "answer": {
-       "ar": "إِذَا بَايَعْتُ قُلْتُ: لَا خِلَابَةَ.",
-       "en": "When I trade I say: no deceit."
+       "ar": "لَا خِلَابَةَ.",
+       "en": "No deceit."
       }
      },
      {
@@ -42382,6 +42331,17 @@
       "answer": {
        "ar": "مَا يُوزَنُ بِهِ الطَّعَامُ.",
        "en": "That with which food is weighed."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ نَتَكَلَّمُ فِي السُّوقِ؟",
+       "en": "How do we speak in the market?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِكَلَامٍ حَسَنٍ، بِلَا مُزَاحَمَةٍ وَلَا خِصَامٍ.",
+       "en": "With good words, without pushing or quarrelling."
       }
      }
     ]
@@ -42484,8 +42444,8 @@
    ],
    "extra_text": [
     {
-     "ar": "السُّوقُ مَكَانٌ يَلْتَقِي فِيهِ البَائِعُ وَالمُشْتَرِي.",
-     "en": "The market is a place where the seller and the buyer meet."
+     "ar": "التِّجَارَةُ مُعَامَلَةٌ بَيْنَ النَّاسِ، وَأَسَاسُهَا الصِّدْقُ.",
+     "en": "Trade is a transaction among people, and its foundation is truthfulness."
     },
     {
      "ar": "نَذْهَبُ إِلَى السُّوقِ لِنَشْتَرِيَ الفَاكِهَةَ وَالخُضَارَ وَالتَّمْرَ.",
@@ -42504,8 +42464,12 @@
      "en": "The seller must weigh with a just scale, and not give short measure."
     },
     {
-     "ar": "مَرَّ النَّبِيُّ ﷺ عَلَى صُبْرَةِ طَعَامٍ، فَأَدْخَلَ يَدَهُ فِيهَا فَنَالَتْ أَصَابِعُهُ بَلَلًا.",
-     "en": "The Prophet ﷺ passed by a heap of food, and put his hand into it, and his fingers felt wetness.",
+     "ar": "وَيَضَعُ الطَّعَامَ فِي صُبْرَةٍ ظَاهِرَةٍ، فَإِنْ كَانَ فِيهِ بَلَلٌ أَظْهَرَهُ وَلَمْ يُخْفِهِ.",
+     "en": "He puts the food in an open heap, and if there is wetness in it he shows it and does not hide it."
+    },
+    {
+     "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
+     "en": "The Prophet ﷺ said: whoever deceives us is not one of us.",
      "source": {
       "ar": "رياض الصالحين ١٥٧٩",
       "en": "Riyad as-Salihin 1579",
@@ -42513,24 +42477,8 @@
      }
     },
     {
-     "ar": "فَقَالَ: مَا هَذَا يَا صَاحِبَ الطَّعَامِ؟",
-     "en": "He said: what is this, owner of the food?"
-    },
-    {
-     "ar": "قَالَ: أَصَابَتْهُ السَّمَاءُ يَا رَسُولَ اللهِ.",
-     "en": "He said: the rain hit it, messenger of Allah."
-    },
-    {
-     "ar": "فَقَالَ ﷺ: أَفَلَا جَعَلْتَهُ فَوْقَ الطَّعَامِ لِيَرَاهُ النَّاسُ؟ مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
-     "en": "He ﷺ said: why did you not put it on top of the food so that people could see it? Whoever deceives us is not one of us."
-    },
-    {
-     "ar": "وَكَانَ رَجُلٌ يُخْدَعُ فِي البَيْعِ، فَشَكَا ذَلِكَ إِلَى النَّبِيِّ ﷺ.",
-     "en": "A man used to be deceived in buying, so he complained of that to the Prophet ﷺ."
-    },
-    {
-     "ar": "فَقَالَ لَهُ: إِذَا بَايَعْتَ فَقُلْ: لَا خِلَابَةَ، أَيْ لَا خِدَاعَ فِي بَيْعِي.",
-     "en": "He said to him: when you trade, say: no deceit, that is, no cheating in my sale.",
+     "ar": "وَمَنْ خُدِعَ فِي البَيْعِ فَلَهُ أَنْ يَقُولَ: لَا خِلَابَةَ، أَيْ لَا خِدَاعَ فِي بَيْعِي.",
+     "en": "Whoever is deceived in a sale may say: no deceit, that is, no cheating in my sale.",
      "source": {
       "ar": "صحيح البخاري ٢٤٠٧",
       "en": "Sahih al-Bukhari 2407",
@@ -42548,6 +42496,10 @@
     {
      "ar": "وَإِذَا أَخَذْنَا البَاقِيَ عَدَدْنَاهُ أَمَامَ البَائِعِ.",
      "en": "When we take the change, we count it in front of the seller."
+    },
+    {
+     "ar": "وَفِي السُّوقِ نُحْسِنُ الكَلَامَ مَعَ النَّاسِ، وَلَا نُزَاحِمُ وَلَا نُخَاصِمُ.",
+     "en": "In the market we speak well with people, and we do not push and do not quarrel."
     },
     {
      "ar": "فَالصِّدْقُ رَأْسُ التِّجَارَةِ، وَالغِشُّ يَذْهَبُ بِالبَرَكَةِ.",
@@ -43045,8 +42997,7 @@
      "lines": [
       {
        "ar": "السَّلَامُ عَلَيْكُمْ.",
-       "en": "Peace be upon you.",
-       "audio": "a1-01-d01-01.mp3"
+       "en": "Peace be upon you."
       },
       {
        "ar": "وَعَلَيْكُمُ السَّلَامُ، اِجْلِسُوا.",

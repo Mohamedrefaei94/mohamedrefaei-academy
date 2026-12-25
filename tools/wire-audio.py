@@ -71,6 +71,8 @@ def main():
             q = l.get("quran")
             if isinstance(q, dict):
                 put(q, "%s-q.mp3" % lid)
+            for m, w in enumerate(l.get("vocab") or []):
+                put(w, "%s-w%02d.mp3" % (lid, m + 1))
             for n, dg in enumerate(l.get("dialogue") or []):
                 for m, line in enumerate(dg.get("lines") or []):
                     put(line, "%s-d%02d-%02d.mp3" % (lid, n + 1, m + 1))
