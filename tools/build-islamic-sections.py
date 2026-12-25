@@ -62,10 +62,10 @@ body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helve
 h1{font-size:clamp(26px,6vw,38px);line-height:1.25;margin:6px 0 4px;color:var(--teal)}
 .ar-name{font-size:20px;color:var(--ink2);margin:0 0 22px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px;margin:22px 0 10px}
-.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px 10px;background:#fff;border:1px solid var(--line);border-radius:16px;text-decoration:none;color:var(--teal);text-align:center;transition:border-color .15s,transform .15s}
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px 12px;background:#fff;border:1px solid var(--line);border-radius:16px;text-decoration:none;color:var(--teal);text-align:center;transition:border-color .15s,transform .15s}
 .tile:hover{border-color:var(--gold);transform:translateY(-2px)}
-.tile svg{width:38px;height:38px;stroke:var(--teal);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.tile b{font-size:15px;font-weight:700;line-height:1.3}
+.tile svg{width:46px;height:46px;stroke:var(--teal);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tile b{font-size:16px;font-weight:700;line-height:1.3}
 .tile .badge{font-size:12px;color:var(--ink2);background:var(--soft);border-radius:999px;padding:2px 9px}
 .tile .badge.live{background:var(--teal);color:#fff}
 .rows{list-style:none;padding:0;margin:18px 0}
@@ -80,7 +80,7 @@ h1{font-size:clamp(26px,6vw,38px);line-height:1.25;margin:6px 0 4px;color:var(--
 .note{color:var(--ink2);font-size:16px;margin:10px 0 0}
 .note a{color:var(--teal)}
 .back{display:inline-block;margin:0 0 6px;color:var(--teal);text-decoration:none;font-weight:700}
-@media(max-width:640px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.tile{padding:16px 8px}.tile svg{width:32px;height:32px}.rows li{grid-template-columns:38px 1fr}.rows .n{width:30px;height:30px;line-height:30px;font-size:14px}}
+@media(max-width:640px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.tile{padding:20px 10px}.tile svg{width:40px;height:40px}.rows li{grid-template-columns:38px 1fr}.rows .n{width:30px;height:30px;line-height:30px;font-size:14px}}
 """
 
 def page(title, body):
