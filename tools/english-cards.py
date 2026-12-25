@@ -27,6 +27,9 @@ CSS = """<style id="card-en-css">
 </style>"""
 
 
+AR2LAT = str.maketrans("\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669", "0123456789")
+
+
 def esc(t):
     return (t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
 
@@ -61,7 +64,15 @@ def main():
         body = re.sub(r'<p class="ref">.*?</p>',
                       '<p class="ref ref-en">%s</p>' % esc(d["ref"]), body, count=1, flags=re.S)
 
-        # 3. the verse stays Arabic, its English translation goes under it
+        # 3. the card plays the English recording of that sentence
+        n2 = n.zfill(2)
+        body = re.sub(r'src="audio/sira-%s\.mp3"' % n2, 'src="audio/sira-%s-en-card.mp3"' % n2, body, count=1)
+
+        # 4. every number on the card is a Latin number, not an Arabic-Indic one
+        body = re.sub(r'<span class="num">([\u0660-\u0669]+)</span>',
+                      lambda mm: '<span class="num">%s</span>' % mm.group(1).translate(AR2LAT), body, count=1)
+
+        # 5. the verse stays Arabic, its English translation goes under it
         body = re.sub(r'\s*<p class="ayah-en">.*?</p>', '', body, flags=re.S)
         if '<p class="ayah-en">' not in body:
             body = re.sub(r'(<p class="ayah( hadith)?">.*?</p>)',
