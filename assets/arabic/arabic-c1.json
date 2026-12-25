@@ -790,7 +790,7 @@
        "en": "And does awareness have an effect in society?"
       },
       {
-       "ar": "نَعَمْ، فَالمُجْتَمَعُ المُوَاعِي أَقَلُّ مَرَضًا وَأَقَلُّ خَسَارَةً.",
+       "ar": "نَعَمْ، فَالمُجْتَمَعُ الوَاعِي أَقَلُّ مَرَضًا وَأَقَلُّ خَسَارَةً.",
        "en": "Yes: an aware society falls ill less often, and loses less to illness."
       }
      ],
@@ -804,7 +804,7 @@
        "en": "awareness"
       },
       {
-       "ar": "مُوَاعِي",
+       "ar": "وَاعٍ",
        "en": "aware"
       }
      ],
@@ -821,7 +821,7 @@
        "ar": "هَلْ لَهَا أَثَرٌ فِي المُجْتَمَعِ؟",
        "en": "Does it have an effect in society?",
        "answer": {
-        "ar": "نَعَمْ، فَالمُجْتَمَعُ المُوَاعِي أَقَلُّ مَرَضًا.",
+        "ar": "نَعَمْ، فَالمُجْتَمَعُ الوَاعِي أَقَلُّ مَرَضًا.",
         "en": "Yes, an aware society is less ill."
        }
       },
@@ -1008,7 +1008,7 @@
     "surahAr": "سُورَةُ الذَّارِيَاتِ",
     "ayah": 58,
     "ar": "إِنَّ ٱللَّهَ هُوَ ٱلرَّزَّاقُ ذُو ٱلْقُوَّةِ ٱلْمَتِينُ",
-    "en": "Indeed, it is Allah who is the Provider, the Lord of Might, the Firm.",
+    "en": "Indeed, it is Allah who is the [continual] Provider, the firm possessor of strength.",
     "source": {
      "ar": "الترجمة: صحيح إنترناشونال",
      "en": "Translation: Sahih International",
@@ -1259,12 +1259,17 @@
      },
      "lines": [
       {
-       "ar": "كَانَ النَّبِيُّ ﷺ إِذَا شَمَّ الرَّائِحَةَ الكَرِيهَةَ فِي المَسْجِدِ أَنْكَرَهَا.",
-       "en": "When the Prophet ﷺ smelled a bad smell in the mosque, he disapproved of it."
+       "ar": "قَالَ النَّبِيُّ ﷺ: مَنْ أَكَلَ الثُّومَ أَوِ البَصَلَ فَلْيَعْتَزِلْ مَسْجِدَنَا.",
+       "en": "The Prophet ﷺ said: whoever eats garlic or onion should keep away from our mosque.",
+       "source": {
+        "ar": "صحيح البخاري ٨٥٥",
+        "en": "Sahih al-Bukhari 855",
+        "url": "https://sunnah.com/bukhari:855"
+       }
       },
       {
-       "ar": "وَقَالَ لِمَنْ أَكَلَ مِمَّا لَهُ رَائِحَةٌ: لَا تَقْرَبَنَّ المَسْجِدَ.",
-       "en": "He said to one who ate something with a smell: do not come near the mosque (this was about garlic and onion)."
+       "ar": "فَالرَّائِحَةُ الكَرِيهَةُ تُؤْذِي المُصَلِّينَ، وَالمُسْلِمُ لَا يُؤْذِي أَخَاهُ.",
+       "en": "A bad smell harms those who pray, and a Muslim does not harm his brother."
       },
       {
        "ar": "فَالنَّظَافَةُ وَالرَّائِحَةُ الطَّيِّبَةُ مِنْ أَخْلَاقِ المُسْلِمِ.",
@@ -1295,19 +1300,23 @@
      ],
      "questions": [
       {
-       "ar": "مَاذَا كَانَ النَّبِيُّ ﷺ يَفْعَلُ إِذَا شَمَّ رَائِحَةً كَرِيهَةً فِي المَسْجِدِ؟",
-       "en": "What did the Prophet ﷺ do when he smelt an unpleasant smell in the mosque?",
+       "prompt": {
+        "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ لِمَنْ أَكَلَ الثُّومَ أَوِ البَصَلَ؟",
+        "en": "What did the Prophet ﷺ say to one who ate garlic or onion?"
+       },
        "answer": {
-        "ar": "أَنْكَرَهَا.",
-        "en": "He disapproved of it."
+        "ar": "أَنْ يَعْتَزِلَ مَسْجِدَنَا.",
+        "en": "That he keep away from our mosque."
        }
       },
       {
-       "ar": "مَاذَا قَالَ لِمَنْ أَكَلَ مِمَّا لَهُ رَائِحَةٌ؟",
-       "en": "What did he say to one who ate something with a smell?",
+       "prompt": {
+        "ar": "لِمَاذَا نَهَى عَنْ ذَلِكَ؟",
+        "en": "Why did he forbid that?"
+       },
        "answer": {
-        "ar": "لَا تَقْرَبَنَّ المَسْجِدَ (وَهَذَا فِي الثُّومِ وَالبَصَلِ).",
-        "en": "Do not come near the mosque."
+        "ar": "لِأَنَّ الرَّائِحَةَ الكَرِيهَةَ تُؤْذِي المُصَلِّينَ.",
+        "en": "Because a bad smell harms those who pray."
        }
       },
       {
@@ -1713,9 +1722,9 @@
      "audio": "c1-01-x08.mp3"
     },
     {
-     "ar": "مُوَاعِي",
+     "ar": "وَاعٍ",
      "en": "aware",
-     "pron": "muwāʿī",
+     "pron": "wāʿin",
      "audio": "c1-01-x09.mp3"
     },
     {
@@ -2703,7 +2712,7 @@
     "surahAr": "سُورَةُ آلِ عِمۡرَانَ",
     "ayah": 96,
     "ar": "إِنَّ أَوَّلَ بَيْتٍۢ وُضِعَ لِلنَّاسِ لَلَّذِى بِبَكَّةَ مُبَارَكًۭا وَهُدًۭى لِّلْعَٰلَمِينَ",
-    "en": "Indeed, the first House established for mankind was that at Makkah, blessed and a guidance for the worlds.",
+    "en": "Indeed, the first House [of worship] established for mankind was that at Makkah - blessed and a guidance for the worlds.",
     "source": {
      "ar": "الترجمة: صحيح إنترناشونال",
      "en": "Translation: Sahih International",
@@ -3202,7 +3211,7 @@
       "audio": "c1-02-m09.mp3"
      },
      {
-      "ar": "اعْتِدَال",
+      "ar": "اِعْتِدَال",
       "en": "moderation",
       "pron": "iʿtidāl",
       "audio": "c1-02-m10.mp3"
@@ -4401,7 +4410,7 @@
     "surahAr": "سُورَةُ النُّورِ",
     "ayah": 35,
     "ar": "۞ ٱللَّهُ نُورُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ مَثَلُ نُورِهِۦ كَمِشْكَوٰةٍۢ فِيهَا مِصْبَاحٌ ۖ ٱلْمِصْبَاحُ فِى زُجَاجَةٍ ۖ ٱلزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌۭ دُرِّىٌّۭ يُوقَدُ مِن شَجَرَةٍۢ مُّبَٰرَكَةٍۢ زَيْتُونَةٍۢ لَّا شَرْقِيَّةٍۢ وَلَا غَرْبِيَّةٍۢ يَكَادُ زَيْتُهَا يُضِىٓءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌۭ ۚ نُّورٌ عَلَىٰ نُورٍۢ ۗ يَهْدِى ٱللَّهُ لِنُورِهِۦ مَن يَشَآءُ ۚ وَيَضْرِبُ ٱللَّهُ ٱلْأَمْثَٰلَ لِلنَّاسِ ۗ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌۭ",
-    "en": "Allah is the Light of the heavens and the earth. The example of His light is like a niche within which is a lamp.",
+    "en": "Allah is the Light of the heavens and the earth. The example of His light is like a niche within which is a lamp, the lamp is within glass, the glass as if it were a pearly [white] star lit from [the oil of] a blessed olive tree, neither of the east nor of the west, whose oil would almost glow even if untouched by fire. Light upon light. Allah guides to His light whom He wills. And Allah presents examples for the people, and Allah is Knowing of all things.",
     "source": {
      "ar": "الترجمة: صحيح إنترناشونال",
      "en": "Translation: Sahih International",
@@ -6091,7 +6100,7 @@
     "surahAr": "سُورَةُ يسٓ",
     "ayah": 39,
     "ar": "وَٱلْقَمَرَ قَدَّرْنَٰهُ مَنَازِلَ حَتَّىٰ عَادَ كَٱلْعُرْجُونِ ٱلْقَدِيمِ",
-    "en": "And the moon, We have determined for it phases, until it returns like the old dried date stalk.",
+    "en": "And the moon - We have determined for it phases, until it returns [appearing] like the old date stalk.",
     "source": {
      "ar": "الترجمة: صحيح إنترناشونال",
      "en": "Translation: Sahih International",
@@ -7772,7 +7781,7 @@
     "surahAr": "سُورَةُ البَقَرَةِ",
     "ayah": 186,
     "ar": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
-    "en": "And when My servants ask you concerning Me, indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.",
+    "en": "And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me. So let them respond to Me [by obedience] and believe in Me that they may be [rightly] guided.",
     "source": {
      "ar": "الترجمة: صحيح إنترناشونال",
      "en": "Translation: Sahih International",
@@ -8254,7 +8263,7 @@
       "audio": "c1-05-m07.mp3"
      },
      {
-      "ar": "اجْتِهَاد",
+      "ar": "اِجْتِهَاد",
       "en": "diligence",
       "pron": "ijtihād",
       "audio": "c1-05-m08.mp3"
@@ -10000,8 +10009,13 @@
       "en": "Doing work well is a practice of the Prophet: a Muslim perfects what he is entrusted with, so his work comes out useful, not defective."
      },
      {
-      "ar": "وَالأَجِيرُ يُعْطَى أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ.",
-      "en": "The hired worker is given his wage before his sweat dries."
+      "ar": "أَعْطُوا الأَجِيرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ.",
+      "en": "Give the hired worker his wage before his sweat dries.",
+      "source": {
+       "ar": "سنن ابن ماجه ٢٤٤٣",
+       "en": "Sunan Ibn Majah 2443",
+       "url": "https://sunnah.com/ibnmajah:2443"
+      }
      },
      {
       "ar": "وَلَا تُخْدَعُ النَّاسُ فِي الصَّنْعَةِ وَلَا فِي الثَّمَنِ، فَالغِشُّ لَيْسَ رِبْحًا.",
@@ -11075,7 +11089,7 @@
     "surahAr": "سُورَةُ يُوسُفَ",
     "ayah": 31,
     "ar": "فَلَمَّا سَمِعَتْ بِمَكْرِهِنَّ أَرْسَلَتْ إِلَيْهِنَّ وَأَعْتَدَتْ لَهُنَّ مُتَّكَـًۭٔا وَءَاتَتْ كُلَّ وَٰحِدَةٍۢ مِّنْهُنَّ سِكِّينًۭا وَقَالَتِ ٱخْرُجْ عَلَيْهِنَّ ۖ فَلَمَّا رَأَيْنَهُۥٓ أَكْبَرْنَهُۥ وَقَطَّعْنَ أَيْدِيَهُنَّ وَقُلْنَ حَٰشَ لِلَّهِ مَا هَٰذَا بَشَرًا إِنْ هَٰذَآ إِلَّا مَلَكٌۭ كَرِيمٌۭ",
-    "en": "So when she heard of their scheming, she sent for them and prepared for them a banquet.",
+    "en": "So when she heard of their scheming, she sent for them and prepared for them a banquet and gave each one of them a knife and said [to Joseph], \"Come out before them.\" And when they saw him, they greatly admired him and cut their hands and said, \"Perfect is Allah! This is not a man; this is none but a noble angel.\"",
     "source": {
      "ar": "الترجمة: صحيح إنترناشونال",
      "en": "Translation: Sahih International",
@@ -12633,7 +12647,7 @@
     "surahAr": "سُورَةُ الأَنۡعَامِ",
     "ayah": 59,
     "ar": "۞ وَعِندَهُۥ مَفَاتِحُ ٱلْغَيْبِ لَا يَعْلَمُهَآ إِلَّا هُوَ ۚ وَيَعْلَمُ مَا فِى ٱلْبَرِّ وَٱلْبَحْرِ ۚ وَمَا تَسْقُطُ مِن وَرَقَةٍ إِلَّا يَعْلَمُهَا وَلَا حَبَّةٍۢ فِى ظُلُمَٰتِ ٱلْأَرْضِ وَلَا رَطْبٍۢ وَلَا يَابِسٍ إِلَّا فِى كِتَٰبٍۢ مُّبِينٍۢ",
-    "en": "And with Him are the keys of the unseen; none knows them except Him. And He knows what is on the land and in the sea.",
+    "en": "And with Him are the keys of the unseen; none knows them except Him. And He knows what is on the land and in the sea. Not a leaf falls but that He knows it. And no grain is there within the darknesses of the earth and no moist or dry [thing] but that it is [written] in a clear record.",
     "source": {
      "ar": "الترجمة: صحيح إنترناشونال",
      "en": "Translation: Sahih International",
@@ -13274,12 +13288,12 @@
    "level": "C1",
    "status": "ready",
    "title": {
-    "ar": "الوَحْدَة 9: العَوْلَةُ — أَسْمَاءُ الأَفْعَالِ",
+    "ar": "الوَحْدَة 9: العَيْلَةُ — أَسْمَاءُ الأَفْعَالِ",
     "en": "Unit 9: Poverty - The Verbal Nouns (Names of Verbs)"
    },
    "vocab": [
     {
-     "ar": "عَوْلَة",
+     "ar": "عَيْلَة",
      "en": "poverty, neediness",
      "pron": "ʿawla",
      "audio": "c1-09-w01.mp3"
@@ -13578,7 +13592,7 @@
      "stage": "new",
      "pairs": [
       {
-       "ar": "عَوْلَة",
+       "ar": "عَيْلَة",
        "en": "poverty"
       },
       {
@@ -14037,7 +14051,7 @@
     "surahAr": "سُورَةُ الأَنۡعَامِ",
     "ayah": 162,
     "ar": "قُلْ إِنَّ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-    "en": "Say: Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds.",
+    "en": "Say, \"Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds.",
     "source": {
      "ar": "الترجمة: صحيح إنترناشونال",
      "en": "Translation: Sahih International",
@@ -14071,9 +14085,9 @@
    "religious": {
     "vocab": [
      {
-      "ar": "عَوْلَة",
+      "ar": "عَيْلَة",
       "en": "poverty",
-      "pron": "ʿawla",
+      "pron": "ʿayla",
       "audio": "c1-09-m01.mp3"
      },
      {
@@ -15366,7 +15380,7 @@
     "surahAr": "سُورَةُ آلِ عِمۡرَانَ",
     "ayah": 185,
     "ar": "كُلُّ نَفْسٍۢ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ ٱلْقِيَٰمَةِ ۖ فَمَن زُحْزِحَ عَنِ ٱلنَّارِ وَأُدْخِلَ ٱلْجَنَّةَ فَقَدْ فَازَ ۗ وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا مَتَٰعُ ٱلْغُرُورِ",
-    "en": "Every soul will taste death, and you will only be given your full reward on the Day of Resurrection.",
+    "en": "Every soul will taste death, and you will only be given your [full] compensation on the Day of Resurrection. So he who is drawn away from the Fire and admitted to Paradise has attained [his desire]. And what is the life of this world except the enjoyment of delusion.",
     "source": {
      "ar": "الترجمة: صحيح إنترناشونال",
      "en": "Translation: Sahih International",
@@ -16825,7 +16839,7 @@
      },
      {
       "ar": "وَلَا يُحْكَمُ عَلَى النَّاسِ بِالظَّنِّ، فَالظَّنُّ لَيْسَ عِلْمًا وَلَا حُجَّةً.",
-      "en": "People are not judged on suspicion, for suspicion avails nothing against the truth."
+      "en": "People are not judged on suspicion, for suspicion is neither knowledge nor a proof."
      },
      {
       "ar": "وَالمُبَالَغَةُ فِي الوَصْفِ تُفْسِدُ الحَقِيقَةَ، فَخَيْرُ الكَلَامِ مَا قَارَبَ الوَاقِعَ.",
@@ -16923,7 +16937,7 @@
       "options": [],
       "answer": {
        "ar": "لَا، الظَّنُّ لَا يُغْنِي مِنَ الحَقِّ شَيْئًا.",
-       "en": "No, suspicion avails nothing against the truth."
+       "en": "No, suspicion is neither knowledge nor a proof."
       }
      },
      {
@@ -18022,7 +18036,7 @@
     "surahAr": "سُورَةُ البَقَرَةِ",
     "ayah": 249,
     "ar": "فَلَمَّا فَصَلَ طَالُوتُ بِٱلْجُنُودِ قَالَ إِنَّ ٱللَّهَ مُبْتَلِيكُم بِنَهَرٍۢ فَمَن شَرِبَ مِنْهُ فَلَيْسَ مِنِّى وَمَن لَّمْ يَطْعَمْهُ فَإِنَّهُۥ مِنِّىٓ إِلَّا مَنِ ٱغْتَرَفَ غُرْفَةًۢ بِيَدِهِۦ ۚ فَشَرِبُوا۟ مِنْهُ إِلَّا قَلِيلًۭا مِّنْهُمْ ۚ فَلَمَّا جَاوَزَهُۥ هُوَ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ قَالُوا۟ لَا طَاقَةَ لَنَا ٱلْيَوْمَ بِجَالُوتَ وَجُنُودِهِۦ ۚ قَالَ ٱلَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَٰقُوا۟ ٱللَّهِ كَم مِّن فِئَةٍۢ قَلِيلَةٍ غَلَبَتْ فِئَةًۭ كَثِيرَةًۢ بِإِذْنِ ٱللَّهِ ۗ وَٱللَّهُ مَعَ ٱلصَّٰبِرِينَ",
-    "en": "And when Talut set out with the soldiers, he said: Indeed, Allah will be testing you with a river. So whoever drinks from it is not of me.",
+    "en": "And when Saul went forth with the soldiers, he said, \"Indeed, Allah will be testing you with a river. So whoever drinks from it is not of me, and whoever does not taste it is indeed of me, excepting one who takes [from it] in the hollow of his hand.\" But they drank from it, except a [very] few of them. Then when he had crossed it along with those who believed with him, they said, \"There is no power for us today against Goliath and his soldiers.\" But those who were certain that they would meet Allah said, \"How many a small company has overcome a large company by permission of Allah. And Allah is with the patient.\"",
     "source": {
      "ar": "الترجمة: صحيح إنترناشونال",
      "en": "Translation: Sahih International",
@@ -19351,7 +19365,7 @@
     "surahAr": "سُورَةُ آلِ عِمۡرَانَ",
     "ayah": 109,
     "ar": "وَلِلَّهِ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۚ وَإِلَى ٱللَّهِ تُرْجَعُ ٱلْأُمُورُ",
-    "en": "And to Allah belongs whatever is in the heavens and whatever is in the earth, and to Allah will be returned all matters.",
+    "en": "To Allah belongs whatever is in the heavens and whatever is on the earth. And to Allah will [all] matters be returned.",
     "source": {
      "ar": "الترجمة: صحيح إنترناشونال",
      "en": "Translation: Sahih International",
@@ -20677,7 +20691,7 @@
     "surahAr": "سُورَةُ لُقۡمَانَ",
     "ayah": 17,
     "ar": "يَٰبُنَىَّ أَقِمِ ٱلصَّلَوٰةَ وَأْمُرْ بِٱلْمَعْرُوفِ وَٱنْهَ عَنِ ٱلْمُنكَرِ وَٱصْبِرْ عَلَىٰ مَآ أَصَابَكَ ۖ إِنَّ ذَٰلِكَ مِنْ عَزْمِ ٱلْأُمُورِ",
-    "en": "O my son, establish prayer, enjoin what is right, forbid what is wrong, and be patient over what befalls you.",
+    "en": "O my son, establish prayer, enjoin what is right, forbid what is wrong, and be patient over what befalls you. Indeed, [all] that is of the matters [requiring] determination.",
     "source": {
      "ar": "الترجمة: صحيح إنترناشونال",
      "en": "Translation: Sahih International",
@@ -22010,7 +22024,7 @@
     "surahAr": "سُورَةُ البَقَرَةِ",
     "ayah": 43,
     "ar": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَٱرْكَعُوا۟ مَعَ ٱلرَّٰكِعِينَ",
-    "en": "And establish prayer and give zakah and bow with those who bow.",
+    "en": "And establish prayer and give zakah and bow with those who bow [in worship and obedience].",
     "source": {
      "ar": "الترجمة: صحيح إنترناشونال",
      "en": "Translation: Sahih International",
@@ -23344,7 +23358,7 @@
     "surahAr": "سُورَةُ البَقَرَةِ",
     "ayah": 110,
     "ar": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ۚ وَمَا تُقَدِّمُوا۟ لِأَنفُسِكُم مِّنْ خَيْرٍۢ تَجِدُوهُ عِندَ ٱللَّهِ ۗ إِنَّ ٱللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌۭ",
-    "en": "And establish prayer and give zakah, and whatever good you put forward for yourselves, you will find it with Allah.",
+    "en": "And establish prayer and give zakah, and whatever good you put forward for yourselves - you will find it with Allah. Indeed, Allah of what you do, is Seeing.",
     "source": {
      "ar": "الترجمة: صحيح إنترناشونال",
      "en": "Translation: Sahih International",
