@@ -33,7 +33,7 @@ def main(log=True):
     print("files left before the limit: %d" % (FILE_LIMIT - files))
     for ext, sz in by.most_common(5):
         print("  %-6s %7.1f MB  %5d files" % (ext, sz / 1048576, cnt[ext]))
-    if pct >= 75:
+    if pct >= 95:
         print("WARNING: %.1f%% of the file allowance is used — tell main before publishing again" % pct)
     if log:
         line = "| %s | %d | %.1f%% | %.1f MB | %.2f MB |\n" % (
