@@ -1,0 +1,767 @@
+[
+ {
+  "key": "sira-01",
+  "n": 1,
+  "title": "العالم قبل النبي صلى الله عليه وسلم",
+  "text": "كان الناس في ظلام وضلال، فجاء الإسلام فأنار لهم الطريق.",
+  "en": "People were lost in darkness, then Islam lit their way.",
+  "audio": "audio/sira-01.mp3",
+  "image": "images/lesson-01.jpg"
+ },
+ {
+  "key": "sira-02",
+  "n": 2,
+  "title": "بيت الله وذرية إسماعيل",
+  "text": "رفع إبراهيم وإسماعيل قواعد الكعبة، وسكنت ذريته مكة.",
+  "en": "Abraham and Ishmael raised the Kaaba, and their family settled in Mecca.",
+  "audio": "audio/sira-02.mp3",
+  "image": "images/lesson-02.jpg"
+ },
+ {
+  "key": "sira-03",
+  "n": 3,
+  "title": "مولد النبي صلى الله عليه وسلم",
+  "text": "وُلد النبي صلى الله عليه وسلم يتيمًا في مكة، فآواه الله ورعاه.",
+  "en": "The Prophet was born an orphan in Mecca, and Allah sheltered him.",
+  "audio": "audio/sira-03.mp3",
+  "image": "images/lesson-03.jpg"
+ },
+ {
+  "key": "sira-04",
+  "n": 4,
+  "title": "طفولة النبي صلى الله عليه وسلم وشبابه",
+  "text": "حفظ الله نبيه صغيرًا، وهداه إلى كل خير.",
+  "en": "Allah protected His Prophet when he was young and guided him to all that is good.",
+  "audio": "audio/sira-04.mp3",
+  "image": "images/lesson-04.jpg"
+ },
+ {
+  "key": "sira-05",
+  "n": 5,
+  "title": "تجارة النبي صلى الله عليه وسلم وزواجه بخديجة",
+  "text": "عمل النبي صلى الله عليه وسلم بالتجارة، وتزوج خديجة، فكان بيته بيت رحمة.",
+  "en": "The Prophet traded, then married Khadija, and their home was a home of mercy.",
+  "audio": "audio/sira-05.mp3",
+  "image": "images/lesson-05.jpg"
+ },
+ {
+  "key": "sira-06",
+  "n": 6,
+  "title": "بناء الكعبة ونزول الوحي",
+  "text": "نزل الوحي على النبي صلى الله عليه وسلم في غار حراء، وأول ما نزل: اقرأ.",
+  "en": "The revelation came in the cave of Hira, and its first word was: read.",
+  "audio": "audio/sira-06.mp3",
+  "image": "images/lesson-06.jpg"
+ },
+ {
+  "key": "sira-07",
+  "n": 7,
+  "title": "بداية الدعوة",
+  "text": "بدأ النبي صلى الله عليه وسلم يدعو أهله وأصحابه إلى عبادة الله وحده.",
+  "en": "The Prophet began calling his family and friends to worship Allah alone.",
+  "audio": "audio/sira-07.mp3",
+  "image": "images/lesson-07.jpg"
+ },
+ {
+  "key": "sira-08",
+  "n": 8,
+  "title": "الجهر بالدعوة",
+  "text": "أعلن النبي صلى الله عليه وسلم الدعوة أمام قريش، فغضبوا ووقفوا له.",
+  "en": "The Prophet announced the call to Quraysh, and they grew angry.",
+  "audio": "audio/sira-08.mp3",
+  "image": "images/lesson-08.jpg"
+ },
+ {
+  "key": "sira-09",
+  "n": 9,
+  "title": "صبر المسلمين على الأذى",
+  "text": "صبر المسلمون على الأذى في مكة، وكان الله معهم.",
+  "en": "The Muslims were patient under harm in Mecca, and Allah was with them.",
+  "audio": "audio/sira-09.mp3",
+  "image": "images/lesson-09.jpg"
+ },
+ {
+  "key": "sira-10",
+  "n": 10,
+  "title": "الهجرة إلى الحبشة",
+  "text": "هاجر المسلمون إلى الحبشة، فأكرمهم النجاشي وأمّنهم.",
+  "en": "The Muslims migrated to Abyssinia, where the king welcomed and protected them.",
+  "audio": "audio/sira-10.mp3",
+  "image": "images/lesson-10.jpg"
+ },
+ {
+  "key": "sira-11",
+  "n": 11,
+  "title": "المقاطعة وعام الحزن",
+  "text": "حاصرت قريش المسلمين في الشعب، وكان مع العسر يسر.",
+  "en": "Quraysh besieged the Muslims in the valley, and with hardship came ease.",
+  "audio": "audio/sira-11.mp3",
+  "image": "images/lesson-11.jpg"
+ },
+ {
+  "key": "sira-12",
+  "n": 12,
+  "title": "الذهاب إلى الطائف",
+  "text": "خرج النبي صلى الله عليه وسلم إلى الطائف يدعو أهلها، فصبر على أذاهم.",
+  "en": "The Prophet went to Ta'if to call its people, and he bore their harm with patience.",
+  "audio": "audio/sira-12.mp3",
+  "image": "images/lesson-12.jpg"
+ },
+ {
+  "key": "sira-13",
+  "n": 13,
+  "title": "الإسراء والمعراج",
+  "text": "أسرى الله بنبيه من المسجد الحرام إلى المسجد الأقصى، ثم عرج به إلى السماء.",
+  "en": "Allah took His Prophet by night to the Aqsa Mosque, then raised him to the heavens.",
+  "audio": "audio/sira-13.mp3",
+  "image": "images/lesson-13.jpg"
+ },
+ {
+  "key": "sira-14",
+  "n": 14,
+  "title": "بيعتا العقبة",
+  "text": "بايع الأنصار النبي صلى الله عليه وسلم على النصرة، فكانوا أنصار الله.",
+  "en": "The Ansar pledged to support the Prophet, and they were the helpers of Allah.",
+  "audio": "audio/sira-14.mp3",
+  "image": "images/lesson-14.jpg"
+ },
+ {
+  "key": "sira-15",
+  "n": 15,
+  "title": "الهجرة وغار ثور",
+  "text": "خرج النبي صلى الله عليه وسلم مهاجرًا مع أبي بكر، وكان الله معهما في الغار.",
+  "en": "The Prophet left with Abu Bakr, and Allah was with them in the cave.",
+  "audio": "audio/sira-15.mp3",
+  "image": "images/lesson-15.jpg"
+ },
+ {
+  "key": "sira-16",
+  "n": 16,
+  "title": "بناء المسجد والمؤاخاة",
+  "text": "بنى النبي صلى الله عليه وسلم المسجد في المدينة، وآخى بين المهاجرين والأنصار.",
+  "en": "The Prophet built the mosque in Medina and joined the Muhajirun and Ansar as brothers.",
+  "audio": "audio/sira-16.mp3",
+  "image": "images/lesson-16.jpg"
+ },
+ {
+  "key": "sira-17",
+  "n": 17,
+  "title": "الأذان وتحويل القبلة",
+  "text": "أمر الله نبيه أن يستقبل المسجد الحرام في الصلاة.",
+  "en": "Allah commanded His Prophet to face the Sacred Mosque in prayer.",
+  "audio": "audio/sira-17.mp3",
+  "image": "images/lesson-17.jpg"
+ },
+ {
+  "key": "sira-18",
+  "n": 18,
+  "title": "أهل الصفة والمنافقون",
+  "text": "كان النبي صلى الله عليه وسلم يعلّم أصحابه في المسجد، وحذّرهم من النفاق.",
+  "en": "The Prophet taught his companions in the mosque and warned them against hypocrisy.",
+  "audio": "audio/sira-18.mp3",
+  "image": "images/lesson-18.jpg"
+ },
+ {
+  "key": "sira-19",
+  "n": 19,
+  "title": "الطريق إلى بدر",
+  "text": "خرج النبي صلى الله عليه وسلم وأصحابه إلى بدر، فكان النصر من عند الله.",
+  "en": "The Prophet and his companions set out for Badr, and victory came from Allah.",
+  "audio": "audio/sira-19.mp3",
+  "image": "images/lesson-19.jpg"
+ },
+ {
+  "key": "sira-20",
+  "n": 20,
+  "title": "بدر الكبرى",
+  "text": "نصر الله المسلمين في بدر وهم قلة، فكان يوم فرقان.",
+  "en": "Allah gave the few Muslims victory at Badr, a day of decision.",
+  "audio": "audio/sira-20.mp3",
+  "image": "images/lesson-20.jpg"
+ },
+ {
+  "key": "sira-21",
+  "n": 21,
+  "title": "الأسرى والغنائم",
+  "text": "أحل الله الغنائم لهذه الأمة، وأمر بالعدل فيها.",
+  "en": "Allah made the spoils lawful for this nation and commanded justice in them.",
+  "audio": "audio/sira-21.mp3",
+  "image": "images/lesson-21.jpg"
+ },
+ {
+  "key": "sira-22",
+  "n": 22,
+  "title": "غزوة السويق",
+  "text": "حفظ الله المدينة من عدوها، ورد كيد المشركين.",
+  "en": "Allah protected Medina from its enemy and turned back the plot.",
+  "audio": "audio/sira-22.mp3",
+  "image": "images/lesson-22.jpg"
+ },
+ {
+  "key": "sira-23",
+  "n": 23,
+  "title": "غزوة أحد",
+  "text": "ابتُلي المسلمون في أحد، وصدق الله وعده لمن صدق.",
+  "en": "The Muslims were tested at Uhud, and Allah kept His promise to those who were true.",
+  "audio": "audio/sira-23.mp3",
+  "image": "images/lesson-23.jpg"
+ },
+ {
+  "key": "sira-24",
+  "n": 24,
+  "title": "ثبات النبي صلى الله عليه وسلم في أحد",
+  "text": "جُرح النبي صلى الله عليه وسلم في أحد، وثبت معه أصحابه حتى النهاية.",
+  "en": "The Prophet was wounded at Uhud, and his companions stood firm with him.",
+  "audio": "audio/sira-24.mp3",
+  "image": "images/lesson-24.jpg"
+ },
+ {
+  "key": "sira-25",
+  "n": 25,
+  "title": "شهداء أحد",
+  "text": "الشهداء أحياء عند ربهم يرزقون.",
+  "en": "The martyrs are alive with their Lord, provided for.",
+  "audio": "audio/sira-25.mp3",
+  "image": "images/lesson-25.jpg"
+ },
+ {
+  "key": "sira-26",
+  "n": 26,
+  "title": "الرجيع وبئر معونة",
+  "text": "صدق أصحاب النبي صلى الله عليه وسلم عهدهم مع الله، فوفّاهم الله.",
+  "en": "The companions kept their covenant with Allah, and Allah was faithful to them.",
+  "audio": "audio/sira-26.mp3",
+  "image": "images/lesson-26.jpg"
+ },
+ {
+  "key": "sira-27",
+  "n": 27,
+  "title": "إجلاء بني النضير",
+  "text": "أخرج الله أهل الغدر من ديارهم، فاعتبروا.",
+  "en": "Allah removed the treacherous from their homes, so take heed.",
+  "audio": "audio/sira-27.mp3",
+  "image": "images/lesson-27.jpg"
+ },
+ {
+  "key": "sira-28",
+  "n": 28,
+  "title": "بدر الموعد وذات الرقاع",
+  "text": "علّم الله المسلمين صلاة الخوف، ورخص لهم في السفر.",
+  "en": "Allah taught the Muslims the prayer of fear and gave them ease in travel.",
+  "audio": "audio/sira-28.mp3",
+  "image": "images/lesson-28.jpg"
+ },
+ {
+  "key": "sira-29",
+  "n": 29,
+  "title": "غزوة بني المصطلق",
+  "text": "كشف الله كذب المنافقين، وحفظ الله المؤمنين.",
+  "en": "Allah exposed the lies of the hypocrites and protected the believers.",
+  "audio": "audio/sira-29.mp3",
+  "image": "images/lesson-29.jpg"
+ },
+ {
+  "key": "sira-30",
+  "n": 30,
+  "title": "وفاة النجاشي",
+  "text": "مات النجاشي ملك الحبشة، فصلى عليه النبي صلى الله عليه وسلم وأصحابه.",
+  "en": "The king of Abyssinia died, and the Prophet prayed for him with his companions.",
+  "audio": "audio/sira-30.mp3",
+  "image": "images/lesson-30.jpg"
+ },
+ {
+  "key": "sira-31",
+  "n": 31,
+  "title": "غزوة الخندق",
+  "text": "جاء الأحزاب من فوق المسلمين ومن أسفل، فثبت المؤمنون.",
+  "en": "The armies came at the Muslims from above and below, and the believers stood firm.",
+  "audio": "audio/sira-31.mp3",
+  "image": "images/lesson-31.jpg"
+ },
+ {
+  "key": "sira-32",
+  "n": 32,
+  "title": "حصار المدينة",
+  "text": "أرسل الله على الأحزاب ريحًا وجنودًا لم يروها، فردهم خائبين.",
+  "en": "Allah sent against them a wind and unseen hosts, and turned them back.",
+  "audio": "audio/sira-32.mp3",
+  "image": "images/lesson-32.jpg"
+ },
+ {
+  "key": "sira-33",
+  "n": 33,
+  "title": "انصراف الأحزاب",
+  "text": "رد الله الذين كفروا بغيظهم، لم ينالوا خيرًا.",
+  "en": "Allah turned the disbelievers back in their rage, gaining nothing.",
+  "audio": "audio/sira-33.mp3",
+  "image": "images/lesson-33.jpg"
+ },
+ {
+  "key": "sira-34",
+  "n": 34,
+  "title": "بشارة النبي صلى الله عليه وسلم",
+  "text": "قال المؤمنون: هذا ما وعدنا الله ورسوله، وصدق الله ورسوله.",
+  "en": "The believers said: this is what Allah and His Messenger promised us.",
+  "audio": "audio/sira-34.mp3",
+  "image": "images/lesson-34.jpg"
+ },
+ {
+  "key": "sira-35",
+  "n": 35,
+  "title": "بني قريظة",
+  "text": "أنزل الله الذين ظاهروا الأحزاب من حصونهم، فعادت المدينة آمنة.",
+  "en": "Allah brought down those who helped the armies from their forts, and Medina was safe.",
+  "audio": "audio/sira-35.mp3",
+  "image": "images/lesson-35.jpg"
+ },
+ {
+  "key": "sira-36",
+  "n": 36,
+  "title": "حديث الإفك",
+  "text": "برّأ الله أم المؤمنين من كلام المنافقين، فظهر الحق.",
+  "en": "Allah cleared the Mother of the Believers of the hypocrites' claim, and the truth appeared.",
+  "audio": "audio/sira-36.mp3",
+  "image": "images/lesson-36.jpg"
+ },
+ {
+  "key": "sira-37",
+  "n": 37,
+  "title": "اللعان والحكم",
+  "text": "شرع الله الملاعنة عند الخلاف، والله يعلم الصادقين.",
+  "en": "Allah set the oath for disputes, and Allah knows who is truthful.",
+  "audio": "audio/sira-37.mp3",
+  "image": "images/lesson-37.jpg"
+ },
+ {
+  "key": "sira-38",
+  "n": 38,
+  "title": "العفو بعد البراءة",
+  "text": "أمر الله بالعفو والصفح عن المسيء، وأجر العافين عظيم.",
+  "en": "Allah commanded forgiveness toward the one who wronged, and great is their reward.",
+  "audio": "audio/sira-38.mp3",
+  "image": "images/lesson-38.jpg"
+ },
+ {
+  "key": "sira-39",
+  "n": 39,
+  "title": "مؤتة والحديبية",
+  "text": "صدق الله رسوله الرؤيا بالحق، فكان الفتح قريبًا.",
+  "en": "Allah fulfilled His Messenger's vision in truth, and the victory was near.",
+  "audio": "audio/sira-39.mp3",
+  "image": "images/lesson-39.jpg"
+ },
+ {
+  "key": "sira-40",
+  "n": 40,
+  "title": "بيعة الرضوان",
+  "text": "بايع الصحابة النبي صلى الله عليه وسلم تحت الشجرة، فبايعوا الله على الصدق.",
+  "en": "The companions pledged under the tree, pledging to Allah to be true.",
+  "audio": "audio/sira-40.mp3",
+  "image": "images/lesson-40.jpg"
+ },
+ {
+  "key": "sira-41",
+  "n": 41,
+  "title": "صلح الحديبية",
+  "text": "كف الله أيدي المشركين عن المسلمين، فكان الصلح فتحًا.",
+  "en": "Allah held back the hands of the idolaters, and the treaty was a victory.",
+  "audio": "audio/sira-41.mp3",
+  "image": "images/lesson-41.jpg"
+ },
+ {
+  "key": "sira-42",
+  "n": 42,
+  "title": "إنفاق عثمان في جيش العسرة",
+  "text": "مثل الذين ينفقون في سبيل الله كمثل حبة أنبتت سبع سنابل.",
+  "en": "Those who give in Allah's way are like a seed that grows seven ears.",
+  "audio": "audio/sira-42.mp3",
+  "image": "images/lesson-42.jpg"
+ },
+ {
+  "key": "sira-43",
+  "n": 43,
+  "title": "رسالة النبي صلى الله عليه وسلم إلى كسرى",
+  "text": "الله يؤتي الملك من يشاء وينزعه ممن يشاء، فكتب النبي صلى الله عليه وسلم إلى الملوك.",
+  "en": "Allah gives rule to whom He wills and takes it away, so the Prophet wrote to kings.",
+  "audio": "audio/sira-43.mp3",
+  "image": "images/lesson-43.jpg"
+ },
+ {
+  "key": "sira-44",
+  "n": 44,
+  "title": "غزوة خيبر",
+  "text": "وعد الله المؤمنين مغانم كثيرة يأخذونها، فعجّل لهم هذه.",
+  "en": "Allah promised the believers many spoils, and gave them these first.",
+  "audio": "audio/sira-44.mp3",
+  "image": "images/lesson-44.jpg"
+ },
+ {
+  "key": "sira-45",
+  "n": 45,
+  "title": "فتح خيبر",
+  "text": "نصر من الله وفتح قريب، فتحقق وعد الله.",
+  "en": "Help from Allah and a near victory, so Allah's promise came true.",
+  "audio": "audio/sira-45.mp3",
+  "image": "images/lesson-45.jpg"
+ },
+ {
+  "key": "sira-46",
+  "n": 46,
+  "title": "السم والسرايا",
+  "text": "كف الله أيدي الأعداء عن المسلمين، فحفظهم برحمته.",
+  "en": "Allah held back the hands of enemies and kept the Muslims safe.",
+  "audio": "audio/sira-46.mp3",
+  "image": "images/lesson-46.jpg"
+ },
+ {
+  "key": "sira-47",
+  "n": 47,
+  "title": "غزوة مؤتة",
+  "text": "لا تقولوا لمن يقتل في سبيل الله أمواتًا، بل أحياء.",
+  "en": "Do not call those killed in Allah's way dead; they are alive.",
+  "audio": "audio/sira-47.mp3",
+  "image": "images/lesson-47.jpg"
+ },
+ {
+  "key": "sira-48",
+  "n": 48,
+  "title": "بعد مؤتة",
+  "text": "قاتل الله الذين نقضوا العهد، ونصر عباده الصادقين.",
+  "en": "Allah dealt with those who broke the treaty, and helped His truthful servants.",
+  "audio": "audio/sira-48.mp3",
+  "image": "images/lesson-48.jpg"
+ },
+ {
+  "key": "sira-49",
+  "n": 49,
+  "title": "نقض الحديبية",
+  "text": "إن نكثوا أيمانهم من بعد عهدهم فقاتلوا أئمة الكفر.",
+  "en": "If they break their oaths after their pledge, then fight the leaders of disbelief.",
+  "audio": "audio/sira-49.mp3",
+  "image": "images/lesson-49.jpg"
+ },
+ {
+  "key": "sira-50",
+  "n": 50,
+  "title": "الخروج إلى مكة",
+  "text": "لا تتخذوا عدوي وعدوكم أولياء، والحق يظهر ولو خفي.",
+  "en": "Do not take My enemy as a friend, for truth appears even if hidden.",
+  "audio": "audio/sira-50.mp3",
+  "image": "images/lesson-50.jpg"
+ },
+ {
+  "key": "sira-51",
+  "n": 51,
+  "title": "فتح مكة",
+  "text": "جاء نصر الله والفتح، ودخل النبي صلى الله عليه وسلم مكة بعفو ورحمة.",
+  "en": "Allah's help came and Mecca was opened, and the Prophet entered with pardon.",
+  "audio": "audio/sira-51.mp3",
+  "image": "images/lesson-51.jpg"
+ },
+ {
+  "key": "sira-52",
+  "n": 52,
+  "title": "بعد الفتح",
+  "text": "حبّب الله الإيمان إلى قلوب المؤمنين، فدخل الناس في دين الله.",
+  "en": "Allah made faith beloved to the believers, and people entered Allah's religion.",
+  "audio": "audio/sira-52.mp3",
+  "image": "images/lesson-52.jpg"
+ },
+ {
+  "key": "sira-53",
+  "n": 53,
+  "title": "بلال على الكعبة",
+  "text": "إن أول بيت وضع للناس للذي ببكة مباركًا وهدى للعالمين.",
+  "en": "The first house set for people is the one at Mecca, blessed and a guide for all.",
+  "audio": "audio/sira-53.mp3",
+  "image": "images/lesson-53.jpg"
+ },
+ {
+  "key": "sira-54",
+  "n": 54,
+  "title": "هدم الأصنام",
+  "text": "قل جاء الحق وزهق الباطل، إن الباطل كان زهوقًا.",
+  "en": "Say: truth has come and falsehood has vanished.",
+  "audio": "audio/sira-54.mp3",
+  "image": "images/lesson-54.jpg"
+ },
+ {
+  "key": "sira-55",
+  "n": 55,
+  "title": "غزوة حنين",
+  "text": "نصر الله المسلمين في مواطن كثيرة ويوم حنين، فردهم بعد الفرار.",
+  "en": "Allah helped the Muslims in many places and on the day of Hunayn.",
+  "audio": "audio/sira-55.mp3",
+  "image": "images/lesson-55.jpg"
+ },
+ {
+  "key": "sira-56",
+  "n": 56,
+  "title": "حصار الطائف",
+  "text": "أنزل الله سكينته على رسوله والمؤمنين، ثم انصرفوا راضين.",
+  "en": "Allah sent His calm on His Messenger and the believers, then they withdrew content.",
+  "audio": "audio/sira-56.mp3",
+  "image": "images/lesson-56.jpg"
+ },
+ {
+  "key": "sira-57",
+  "n": 57,
+  "title": "قول النبي صلى الله عليه وسلم في ثقيف",
+  "text": "من صبر وغفر فإن ذلك من عزم الأمور.",
+  "en": "Whoever is patient and forgives, that is true resolve.",
+  "audio": "audio/sira-57.mp3",
+  "image": "images/lesson-57.jpg"
+ },
+ {
+  "key": "sira-58",
+  "n": 58,
+  "title": "غزوة تبوك",
+  "text": "انفروا في سبيل الله، ولا تثاقلوا إلى الأرض.",
+  "en": "Go out in the way of Allah, and do not cling to the ground.",
+  "audio": "audio/sira-58.mp3",
+  "image": "images/lesson-58.jpg"
+ },
+ {
+  "key": "sira-59",
+  "n": 59,
+  "title": "صلح أهل أيلة",
+  "text": "وإن جنحوا للسلم فاجنح لها وتوكل على الله.",
+  "en": "If they lean toward peace, lean toward it and trust Allah.",
+  "audio": "audio/sira-59.mp3",
+  "image": "images/lesson-59.jpg"
+ },
+ {
+  "key": "sira-60",
+  "n": 60,
+  "title": "أحكام بعد تبوك",
+  "text": "ليتفقهوا في الدين ولينذروا قومهم إذا رجعوا إليهم.",
+  "en": "So they may understand the religion and warn their people when they return.",
+  "audio": "audio/sira-60.mp3",
+  "image": "images/lesson-60.jpg"
+ },
+ {
+  "key": "sira-61",
+  "n": 61,
+  "title": "وفود نجران",
+  "text": "دعا النبي صلى الله عليه وسلم أهل الكتاب إلى كلمة سواء: أن نعبد الله وحده.",
+  "en": "The Prophet called the People of the Book to a common word: worship Allah alone.",
+  "audio": "audio/sira-61.mp3",
+  "image": "images/lesson-61.jpg"
+ },
+ {
+  "key": "sira-62",
+  "n": 62,
+  "title": "مسيلمة الكذاب",
+  "text": "محمد رسول الله وخاتم النبيين، فلا نبي بعده.",
+  "en": "Muhammad is Allah's Messenger and the last of the prophets.",
+  "audio": "audio/sira-62.mp3",
+  "image": "images/lesson-62.jpg"
+ },
+ {
+  "key": "sira-63",
+  "n": 63,
+  "title": "بيت النبي صلى الله عليه وسلم",
+  "text": "كان النبي صلى الله عليه وسلم خير الناس لأهله، يعينهم ويرحمهم.",
+  "en": "The Prophet was the best of people to his family, helping and caring for them.",
+  "audio": "audio/sira-63.mp3",
+  "image": "images/lesson-63.jpg"
+ },
+ {
+  "key": "sira-64",
+  "n": 64,
+  "title": "قصة جابر وأبيه",
+  "text": "اشترى الله من المؤمنين أنفسهم وأموالهم بالجنة.",
+  "en": "Allah has bought from the believers their lives and wealth for Paradise.",
+  "audio": "audio/sira-64.mp3",
+  "image": "images/lesson-64.jpg"
+ },
+ {
+  "key": "sira-65",
+  "n": 65,
+  "title": "ضمام بن ثعلبة",
+  "text": "ومن أحسن قولًا ممن دعا إلى الله وعمل صالحًا.",
+  "en": "Who is better in speech than one who calls to Allah and does good?",
+  "audio": "audio/sira-65.mp3",
+  "image": "images/lesson-65.jpg"
+ },
+ {
+  "key": "sira-66",
+  "n": 66,
+  "title": "رسائل النبي صلى الله عليه وسلم إلى الملوك",
+  "text": "ادع إلى سبيل ربك بالحكمة والموعظة الحسنة.",
+  "en": "Call to your Lord's way with wisdom and good words.",
+  "audio": "audio/sira-66.mp3",
+  "image": "images/lesson-66.jpg"
+ },
+ {
+  "key": "sira-67",
+  "n": 67,
+  "title": "حجة الوداع والخطبة",
+  "text": "اليوم أكملت لكم دينكم وأتممت عليكم نعمتي.",
+  "en": "Today I have completed your religion and completed My favour upon you.",
+  "audio": "audio/sira-67.mp3",
+  "image": "images/lesson-67.jpg"
+ },
+ {
+  "key": "sira-68",
+  "n": 68,
+  "title": "مناسك الحج",
+  "text": "وأذن في الناس بالحج يأتوك رجالًا وعلى كل ضامر.",
+  "en": "Proclaim the pilgrimage to people, they will come on foot and on lean camels.",
+  "audio": "audio/sira-68.mp3",
+  "image": "images/lesson-68.jpg"
+ },
+ {
+  "key": "sira-69",
+  "n": 69,
+  "title": "بعوث اليمن",
+  "text": "وأتموا الحج والعمرة لله.",
+  "en": "Complete the pilgrimage and the visit for Allah.",
+  "audio": "audio/sira-69.mp3",
+  "image": "images/lesson-69.jpg"
+ },
+ {
+  "key": "sira-70",
+  "n": 70,
+  "title": "مقتل الأسود ومسيلمة",
+  "text": "يريدون أن يطفئوا نور الله بأفواههم ويأبى الله إلا أن يتم نوره.",
+  "en": "They want to blow out Allah's light, but Allah will complete His light.",
+  "audio": "audio/sira-70.mp3",
+  "image": "images/lesson-70.jpg"
+ },
+ {
+  "key": "sira-71",
+  "n": 71,
+  "title": "وصية النبي صلى الله عليه وسلم بالأنصار",
+  "text": "والسابقون الأولون من المهاجرين والأنصار رضي الله عنهم.",
+  "en": "The first forerunners among the Migrants and the Helpers: Allah is pleased with them.",
+  "audio": "audio/sira-71.mp3",
+  "image": "images/lesson-71.jpg"
+ },
+ {
+  "key": "sira-72",
+  "n": 72,
+  "title": "حديث القرطاس والدواة",
+  "text": "وما ينطق عن الهوى، إن هو إلا وحي يوحى.",
+  "en": "He does not speak from desire; it is only revelation revealed.",
+  "audio": "audio/sira-72.mp3",
+  "image": "images/lesson-72.jpg"
+ },
+ {
+  "key": "sira-73",
+  "n": 73,
+  "title": "تخيير النبي صلى الله عليه وسلم",
+  "text": "وللآخرة خير لك من الأولى، ولسوف يعطيك ربك فترضى.",
+  "en": "The last is better for you than the first, and your Lord will give you until you are pleased.",
+  "audio": "audio/sira-73.mp3",
+  "image": "images/lesson-73.jpg"
+ },
+ {
+  "key": "sira-74",
+  "n": 74,
+  "title": "الصلاة عليه وتجهيزه",
+  "text": "إن الله وملائكته يصلون على النبي، يا أيها الذين آمنوا صلوا عليه وسلموا تسليمًا.",
+  "en": "Allah and His angels send blessings on the Prophet, so send blessings on him.",
+  "audio": "audio/sira-74.mp3",
+  "image": "images/lesson-74.jpg"
+ },
+ {
+  "key": "sira-75",
+  "n": 75,
+  "title": "بيعة أبي بكر الصديق",
+  "text": "وعد الله الذين آمنوا وعملوا الصالحات ليستخلفنهم في الأرض.",
+  "en": "Allah promised the believers He will make them successors on earth.",
+  "audio": "audio/sira-75.mp3",
+  "image": "images/lesson-75.jpg"
+ },
+ {
+  "key": "sira-76",
+  "n": 76,
+  "title": "خديجة بنت خويلد",
+  "text": "كانت خديجة أول من آمن بالنبي صلى الله عليه وسلم، ووقفت معه في أشد الأيام.",
+  "en": "Khadija was the first to believe in the Prophet and stood with him in the hardest days.",
+  "audio": "audio/sira-76.mp3",
+  "image": "images/lesson-76.jpg"
+ },
+ {
+  "key": "sira-77",
+  "n": 77,
+  "title": "سلام بن أبي الحقيق",
+  "text": "ما قطعتم من لينة أو تركتموها فبإذن الله.",
+  "en": "Whatever palm you cut or left standing was by Allah's leave.",
+  "audio": "audio/sira-77.mp3",
+  "image": "images/lesson-77.jpg"
+ },
+ {
+  "key": "sira-78",
+  "n": 78,
+  "title": "أولاد النبي صلى الله عليه وسلم",
+  "text": "إنا أعطيناك الكوثر، فصل لربك وانحر.",
+  "en": "We have given you abundance, so pray to your Lord and sacrifice.",
+  "audio": "audio/sira-78.mp3",
+  "image": "images/lesson-78.jpg"
+ },
+ {
+  "key": "sira-79",
+  "n": 79,
+  "title": "وفاة ابن النبي صلى الله عليه وسلم",
+  "text": "إن شانئك هو الأبتر، والله يحفظ ذكره.",
+  "en": "Your hater is the one cut off, and Allah preserves his remembrance.",
+  "audio": "audio/sira-79.mp3",
+  "image": "images/lesson-79.jpg"
+ },
+ {
+  "key": "sira-80",
+  "n": 80,
+  "title": "بيت النبي صلى الله عليه وسلم ومرضه",
+  "text": "النبي أولى بالمؤمنين من أنفسهم وأزواجه أمهاتهم.",
+  "en": "The Prophet is closer to the believers than themselves, and his wives are their mothers.",
+  "audio": "audio/sira-80.mp3",
+  "image": "images/lesson-80.jpg"
+ },
+ {
+  "key": "sira-81",
+  "n": 81,
+  "title": "أقارب النبي صلى الله عليه وسلم وكتّاب الوحي",
+  "text": "لقد منّ الله على المؤمنين إذ بعث فيهم رسولًا منهم.",
+  "en": "Allah favoured the believers by sending them a messenger from among them.",
+  "audio": "audio/sira-81.mp3",
+  "image": "images/lesson-81.jpg"
+ },
+ {
+  "key": "sira-82",
+  "n": 82,
+  "title": "أصحاب النبي صلى الله عليه وسلم",
+  "text": "محمد رسول الله والذين معه أشداء على الكفار رحماء بينهم.",
+  "en": "Muhammad is Allah's Messenger, and those with him are firm with the disbelievers, kind among themselves.",
+  "audio": "audio/sira-82.mp3",
+  "image": "images/lesson-82.jpg"
+ },
+ {
+  "key": "sira-83",
+  "n": 83,
+  "title": "عثمان في جيش العسرة",
+  "text": "لا يستوي منكم من أنفق من قبل الفتح وقاتل.",
+  "en": "Those who gave and fought before the victory are not equal to others.",
+  "audio": "audio/sira-83.mp3",
+  "image": "images/lesson-83.jpg"
+ },
+ {
+  "key": "sira-84",
+  "n": 84,
+  "title": "سلمان الفارسي",
+  "text": "والذين جاهدوا فينا لنهدينهم سبلنا.",
+  "en": "Those who strive for Us, We will surely guide them to Our ways.",
+  "audio": "audio/sira-84.mp3",
+  "image": "images/lesson-84.jpg"
+ },
+ {
+  "key": "sira-85",
+  "n": 85,
+  "title": "أعلام الصحابة",
+  "text": "ومن يطع الله والرسول فأولئك مع الذين أنعم الله عليهم.",
+  "en": "Whoever obeys Allah and the Messenger will be with those Allah has favoured.",
+  "audio": "audio/sira-85.mp3",
+  "image": "images/lesson-85.jpg"
+ }
+]
