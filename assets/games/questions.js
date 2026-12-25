@@ -6,6 +6,7 @@
 /* ELREFAEI ACADEMY: the sciences and sections index (built by build.py) */
 /* ELREFAEI ACADEMY: the sciences and sections index (built by build.py) */
 /* ELREFAEI ACADEMY: the sciences and sections index (built by build.py) */
+/* ELREFAEI ACADEMY: the sciences and sections index (built by build.py) */
 window.AG_ISLAMIC_INDEX = {
  "schema": "academy-islamic-index/1",
  "order": [
@@ -5276,10 +5277,10 @@ window.AG_ISLAMIC_INDEX = {
    "title": "Fiqh",
    "titleAr": "الفقه",
    "available": true,
-   "items": 184,
-   "games": 21,
+   "items": 220,
+   "games": 27,
    "counts": {
-    "beginner": 184,
+    "beginner": 220,
     "intermediate": 0,
     "advanced": 0
    },
@@ -5298,23 +5299,23 @@ window.AG_ISLAMIC_INDEX = {
     },
     {
      "id": "mixed-2",
-     "title": "Fiqh: Zakat, Fasting, Hajj",
-     "items": 57,
+     "title": "Fiqh: Zakat, Fasting",
+     "items": 43,
      "levels": {
       "beginner": {
-       "questions": 57,
-       "games": 6,
+       "questions": 43,
+       "games": 5,
        "files": 1
       }
      }
     },
     {
      "id": "mixed-3",
-     "title": "Fiqh: Trade and money, Marriage",
-     "items": 42,
+     "title": "Fiqh: Hajj, Trade and money",
+     "items": 43,
      "levels": {
       "beginner": {
-       "questions": 42,
+       "questions": 43,
        "games": 5,
        "files": 1
       }
@@ -5322,12 +5323,24 @@ window.AG_ISLAMIC_INDEX = {
     },
     {
      "id": "mixed-4",
-     "title": "Fiqh: Inheritance, Crimes and penalties, Oaths and expiations",
-     "items": 44,
+     "title": "Fiqh: Marriage, Inheritance",
+     "items": 46,
      "levels": {
       "beginner": {
-       "questions": 44,
-       "games": 5,
+       "questions": 46,
+       "games": 6,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "mixed-5",
+     "title": "Fiqh: Crimes and penalties, Oaths and expiations",
+     "items": 47,
+     "levels": {
+      "beginner": {
+       "questions": 47,
+       "games": 6,
        "files": 1
       }
      }
