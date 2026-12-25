@@ -1,5 +1,5 @@
 /* ELREFAEI ACADEMY service worker — offline shell for the site */
-const CACHE = "ea-v119";
+const CACHE = "ea-v120";
 const PAGES = ["/", "/index.html", "/read/", "/games/", "/questions/", "/board/", "/arabic/", "/arabic/lesson/", "/arabic-lesson/", "/library/", "/faq.html", "/series/"];
 const SHELL = ["/", "/index.html", "/assets/pages.css", "/assets/pages.js", "/manifest.json", "/icons/ios-180.png", "/assets/icon-192.png", "/assets/icon-512-v2.png", "/assets/icon-512-maskable-v2.png", "/assets/apple-touch-180-v2.png"];
 
