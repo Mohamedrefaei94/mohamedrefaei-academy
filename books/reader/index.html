@@ -43,10 +43,12 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
 #penLayer.on{display:block}
 #hint{position:fixed;left:50%;transform:translateX(-50%);bottom:80px;background:rgba(0,0,0,.75);color:#fff;font:600 13px Arial,sans-serif;padding:10px 16px;border-radius:999px;z-index:40;display:none}
 #hint.on{display:block}
-@media (max-width:520px){
-  #bar{gap:2px}
-  #bar button{min-width:38px}
-  #pg{width:64px}
+@media (max-width:560px){
+  /* twelve controls do not fit a phone: the bar scrolls sideways instead of clipping */
+  #bar{gap:2px;justify-content:flex-start;overflow-x:auto;overflow-y:hidden;padding:0 6px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  #bar::-webkit-scrollbar{display:none}
+  #bar button{min-width:40px}
+  #pg{width:60px;flex:0 0 auto}
 }
 </style>
 </head>
