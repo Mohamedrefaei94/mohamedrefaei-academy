@@ -41,7 +41,7 @@ SECTIONS = [
 ]
 
 CSS = """
-@font-face{font-family:"Scheherazade New";src:url("/islamic/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
 :root{--teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddcd;--soft:#eef3ee}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helvetica,sans-serif}
