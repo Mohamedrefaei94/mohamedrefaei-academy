@@ -2200,57 +2200,83 @@
       {
        "ar": "قَلِيلًا، فَالإِكْثَارُ مِنَ السُّكَّرِ ضَارٌّ.",
        "en": "A little, for too much sugar is harmful."
+      },
+      {
+       "ar": "وَهَلْ نَأْكُلُ الشُّورْبَةَ كُلَّ يَوْمٍ؟",
+       "en": "And shall we eat soup every day?"
+      },
+      {
+       "ar": "لَا، نُغَيِّرُ الطَّعَامَ، فَالتَّنْوِيعُ أَفْضَلُ.",
+       "en": "No, we change the food, for variety is better."
       }
      ],
      "glossary": [
       {
-       "ar": "فَرَاغ",
-       "en": "free time"
+       "ar": "شُورْبَة",
+       "en": "soup"
       },
       {
-       "ar": "أَقْتَرِحُ",
-       "en": "I suggest"
+       "ar": "أَرُزّ",
+       "en": "rice"
       },
       {
-       "ar": "مَوْقِف",
-       "en": "a place"
+       "ar": "حَلْوَى",
+       "en": "a sweet"
       },
       {
-       "ar": "جَدْوَل",
-       "en": "a schedule"
+       "ar": "الإِكْثَار",
+       "en": "doing too much, excess"
       }
      ],
      "questions": [
       {
-       "ar": "مَا الَّذِي يَقْتَرِحُهُ المُتَكَلِّمُ لِلْفَرَاغِ؟",
-       "en": "What does the speaker suggest for free time?",
+       "prompt": {
+        "ar": "مَاذَا تَطْبُخُ الأُمُّ وَابْنَتُهَا اليَوْمَ؟",
+        "en": "What do the mother and her daughter cook today?"
+       },
        "answer": {
-        "ar": "نُزْهَةً فِي الحَدِيقَةِ.",
-        "en": "An outing in the garden."
+        "ar": "شُورْبَةً وَأَرُزًّا.",
+        "en": "Soup and rice."
        }
       },
       {
-       "ar": "لِمَاذَا يَحْمِلُونَ طَعَامًا؟",
-       "en": "Why do they carry food?",
+       "prompt": {
+        "ar": "لِمَاذَا اِخْتَارَتِ الأُمُّ الطَّعَامَ الخَفِيفَ؟",
+        "en": "Why did the mother choose light food?"
+       },
        "answer": {
-        "ar": "لِأَنَّ المَطْعَمَ بَعِيدٌ وَأَسْعَارَهُ مُرْتَفِعَةٌ.",
-        "en": "Because the restaurant is far and its prices are high."
+        "ar": "لِأَنَّهُ أَنْفَعُ لِلْجِسْمِ.",
+        "en": "Because it is better for the body."
        }
       },
       {
-       "ar": "مَتَى الرِّحْلَةُ إِلَى الشَّاطِئِ؟",
-       "en": "When is the trip to the shore?",
+       "prompt": {
+        "ar": "مَاذَا طَلَبَتِ البِنْتُ بَعْدَ الطَّعَامِ؟",
+        "en": "What did the daughter ask for after the food?"
+       },
        "answer": {
-        "ar": "فِي الشَّهْرِ القَادِمِ إِنْ شَاءَ اللهُ.",
-        "en": "Next month, God willing."
+        "ar": "طَلَبَتْ حَلْوَى.",
+        "en": "She asked for a sweet."
        }
       },
       {
-       "ar": "مَنْ يَكْتُبُ البَرْنَامَجَ؟",
-       "en": "Who writes the programme?",
+       "prompt": {
+        "ar": "لِمَاذَا قَالَتِ الأُمُّ: قَلِيلًا؟",
+        "en": "Why did the mother say \"a little\"?"
+       },
        "answer": {
-        "ar": "المُتَكَلِّمُ، وَالآخَرُ يَجْمَعُ الأَسْمَاءَ.",
-        "en": "The speaker, and the other gathers the names."
+        "ar": "لِأَنَّ الإِكْثَارَ مِنَ السُّكَّرِ ضَارٌّ.",
+        "en": "Because too much sugar is harmful."
+       }
+      },
+      {
+       "prompt": {
+        "ar": "مَاذَا تَفْعَلَانِ بَدَلَ تَكْرَارِ الطَّعَامِ نَفْسِهِ؟",
+        "en": "What do they do instead of repeating the same food?"
+       },
+       "answer": {
+        "ar": "تُغَيِّرَانِ الطَّعَامَ، فَالتَّنْوِيعُ أَفْضَلُ.",
+        "en": "They change the food, for variety is better."
        }
       }
      ]
