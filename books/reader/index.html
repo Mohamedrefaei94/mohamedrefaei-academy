@@ -155,6 +155,7 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
     var inc=twoUp()?2:1;
     go(page+d*inc,d);
   }
+  function closeThumbs(){ thumbs.classList.remove("on"); [].forEach.call(document.querySelectorAll('#bar [data-act="thumbs"]'),function(x){ x.classList.remove("on"); }); }
   function markThumbs(){
     [].forEach.call(thumbs.querySelectorAll("img"),function(t){ t.classList.toggle("on",+t.dataset.p===page); });
   }
@@ -163,7 +164,7 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
     for(var i=1;i<=pages.length;i++){
       var im=document.createElement("img");
       im.src=pageUrl(i); im.dataset.p=i; im.alt="صفحة "+i; im.loading="lazy";
-      im.addEventListener("click",function(){ go(+this.dataset.p); });
+      im.addEventListener("click",function(){ go(+this.dataset.p); closeThumbs(); });
       thumbs.appendChild(im);
     }
     markThumbs();
@@ -229,6 +230,7 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
     if(penOn) return;
     var dx=e.changedTouches[0].clientX-sx, dy=e.changedTouches[0].clientY-sy;
     if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.4){ step(dx<0?-1:1); }   /* RTL: swipe left goes forward */
+    else if(thumbs.classList.contains("on")){ closeThumbs(); }   /* a tap anywhere on the page closes the thumbnails */
   },{passive:true});
 
   fetch(base+"book.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(b){
