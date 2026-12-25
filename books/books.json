@@ -1,31 +1,38 @@
 {
-  "books": [
-    {
-      "id": "demo",
-      "title": "Demo Book",
-      "titleAr": "كتاب تجريبي",
-      "pages": 6,
-      "accent": "#d6ad58",
-      "cover": "demo/pages/001.webp",
-      "grade": "A1"
-    },
-    {
-      "id": "demo2",
-      "title": "Second Demo",
-      "titleAr": "كتاب تجريبي ٢",
-      "pages": 6,
-      "accent": "#1565c0",
-      "cover": "demo/pages/002.webp",
-      "grade": "A2"
-    },
-    {
-      "id": "demo3",
-      "title": "Third Demo",
-      "titleAr": "كتاب تجريبي ٣",
-      "pages": 6,
-      "accent": "#b33c3c",
-      "cover": "demo/pages/003.webp",
-      "grade": "B1"
-    }
-  ]
+ "books": [
+  {
+   "id": "g1demo",
+   "titleAr": "كتاب تجريبي — كلمات بصوت",
+   "title": "G1 demo",
+   "pages": 2,
+   "cover": "pages/001.webp"
+  },
+  {
+   "id": "demo",
+   "title": "Demo Book",
+   "titleAr": "كتاب تجريبي",
+   "pages": 6,
+   "accent": "#d6ad58",
+   "cover": "demo/pages/001.webp",
+   "grade": "A1"
+  },
+  {
+   "id": "demo2",
+   "title": "Second Demo",
+   "titleAr": "كتاب تجريبي ٢",
+   "pages": 6,
+   "accent": "#1565c0",
+   "cover": "demo/pages/002.webp",
+   "grade": "A2"
+  },
+  {
+   "id": "demo3",
+   "title": "Third Demo",
+   "titleAr": "كتاب تجريبي ٣",
+   "pages": 6,
+   "accent": "#b33c3c",
+   "cover": "demo/pages/003.webp",
+   "grade": "B1"
+  }
+ ]
 }

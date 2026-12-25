@@ -39,6 +39,13 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
 #thumbs.on{display:flex}
 #thumbs img{height:108px;width:auto;border:2px solid transparent;border-radius:3px;cursor:pointer;opacity:.75}
 #thumbs img.on{border-color:#d6ad58;opacity:1}
+.wlayer{position:absolute;inset:0;pointer-events:none;z-index:2}
+.w{position:absolute;pointer-events:auto;border-radius:8px;transition:background .15s ease,box-shadow .15s ease;cursor:pointer}
+.w.on{background:rgba(214,173,88,.45);box-shadow:inset 0 0 0 2px #d6ad58}
+.w .lbl{position:absolute;top:100%;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;white-space:nowrap;background:rgba(250,248,241,.92);border-radius:6px;padding:1px 6px;line-height:1.2;pointer-events:none;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.w .lbl i{font-style:normal;color:#7a5a2e;font-weight:700}
+.w .lbl b{color:#0d5c4a;font-weight:700}
+html.nolbl .w .lbl{display:none}
 #penLayer{position:fixed;top:46px;bottom:64px;left:0;right:0;z-index:20;display:none;touch-action:none;-webkit-user-select:none;user-select:none}
 #penLayer.on{display:block}
 #hint{position:fixed;left:50%;transform:translateX(-50%);bottom:80px;background:rgba(0,0,0,.75);color:#fff;font:600 13px Arial,sans-serif;padding:10px 16px;border-radius:999px;z-index:40;display:none}
@@ -53,7 +60,7 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
 </style>
 </head>
 <body>
-<div id="top"><a href="/books/">‹ المكتبة</a><div class="ttl" id="ttl">…</div><a href="#" id="fs2">ملء</a></div>
+<div id="top"><a href="/books/">‹ المكتبة</a><div class="ttl" id="ttl">…</div><a href="#" id="lbl2" title="النطق والترجمة">نطق</a><a href="#" id="fs2">ملء</a></div>
 <div id="stage"><div id="zoomWrap"><div id="book"><div class="leaf" id="leafA"></div><div id="spine"></div><div class="leaf" id="leafB"></div></div></div></div>
 <div id="thumbs"></div>
 <canvas id="penLayer"></canvas>
@@ -86,6 +93,9 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
       stage=document.getElementById("stage"),hint=document.getElementById("hint"),
       canvas=document.getElementById("penLayer"),ctx=canvas.getContext("2d");
   var strokes={},past=[],cur=null,drawing=false;
+  /* every Arabic word on the page: its clip, its latin spelling and its english word */
+  var words=null,audioEl=new Audio(),curWord=null;
+  var AUDIO="/assets/arabic/audio/";
 
   function twoUp(){ return view==="two" && window.innerWidth>=520; }
   function pageUrl(n){ return base+"pages/"+String(n).padStart(3,"0")+".webp"; }
@@ -124,6 +134,9 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
     if(!img){ img=document.createElement("img"); img.alt="صفحة "+n; img.loading="lazy"; el.appendChild(img); }
     var src=pageUrl(n);
     if(img.getAttribute("src")!==src) img.setAttribute("src",src);
+    if(!el.querySelector(".wlayer")){ var lay=document.createElement("div"); lay.className="wlayer"; el.appendChild(lay); }
+    img.onload=function(){ placeWords(el,n); };
+    placeWords(el,n);
   }
   function render(){
     var wide=twoUp();
@@ -160,6 +173,70 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
   function step(d){
     var inc=twoUp()?2:1;
     go(page+d*inc,d);
+  }
+  /* ---------- words on the page: tap one to hear it ---------- */
+  function placeWords(el,n){
+    var lay=el.querySelector(".wlayer"); if(!lay) return;
+    lay.innerHTML=""; curWord=null;
+    if(!words||!words.pages) return;
+    var list=words.pages[String(n)]||[]; if(!list.length) return;
+    var img=el.querySelector("img"); if(!img) return;
+    var iw=img.naturalWidth, ih=img.naturalHeight; if(!iw||!ih) return;
+    var lw=el.clientWidth, lh=el.clientHeight;
+    /* the page is drawn with object-fit:contain, so find where the picture really sits */
+    var sc=Math.min(lw/iw,lh/ih), ox=(lw-iw*sc)/2, oy=(lh-ih*sc)/2;
+    list.forEach(function(wd){
+      var b=wd.box||[0,0,0,0];
+      if(!b[2]||!b[3]) return;
+      var d=document.createElement("div");
+      d.className="w";
+      d.style.left=(ox+b[0]*sc)+"px"; d.style.top=(oy+b[1]*sc)+"px";
+      d.style.width=(b[2]*sc)+"px"; d.style.height=(b[3]*sc)+"px";
+      d.dataset.key=wd.key||"";
+      if(wd.tr||wd.en){
+        var fs=Math.max(8,Math.min(15,Math.round(b[3]*sc*0.36)));
+        var lbl=document.createElement("span"); lbl.className="lbl";
+        if(wd.tr){ var i=document.createElement("i"); i.textContent=wd.tr; i.style.fontSize=fs+"px"; lbl.appendChild(i); }
+        if(wd.en){ var e2=document.createElement("b"); e2.textContent=wd.en; e2.style.fontSize=Math.round(fs*0.94)+"px"; lbl.appendChild(e2); }
+        d.appendChild(lbl);
+      }
+      d.addEventListener("pointerdown",wordDown,{passive:true});
+      d.addEventListener("pointerup",wordUp,{passive:true});
+      if(!window.PointerEvent){
+        d.addEventListener("touchstart",wordDown,{passive:true});
+        d.addEventListener("touchend",wordUp,{passive:true});
+      }
+      lay.appendChild(d);
+    });
+  }
+  var wSX=0,wSY=0,wST=0;
+  function wordDown(e){
+    var t=e.changedTouches?e.changedTouches[0]:e;
+    wSX=t.clientX; wSY=t.clientY; wST=Date.now();
+  }
+  function wordUp(e){
+    if(penOn) return;
+    var t=e.changedTouches?e.changedTouches[0]:e;
+    /* a finger is never still: allow 12px of drift, and never treat a swipe as a tap */
+    if(Math.abs(t.clientX-wSX)>12||Math.abs(t.clientY-wSY)>12) return;
+    var el=(e.currentTarget||e.target);
+    if(el&&el.classList&&el.classList.contains("w")) playWord(el);
+  }
+  function playWord(el){
+    var key=el.dataset.key;
+    if(!key){ showHint("مفيش صوت للكلمة دي"); return; }
+    try{ audioEl.pause(); audioEl.src=AUDIO+key+".mp3"; audioEl.currentTime=0; }catch(err){}
+    if(curWord&&curWord!==el) curWord.classList.remove("on");
+    curWord=el; el.classList.add("on");
+    var p=audioEl.play();
+    if(p&&p.catch) p.catch(function(){ showHint("مفيش صوت للكلمة دي"); el.classList.remove("on"); });
+  }
+  audioEl.addEventListener("ended",function(){ if(curWord){ curWord.classList.remove("on"); curWord=null; } });
+  audioEl.addEventListener("error",function(){ if(curWord){ showHint("مفيش صوت للكلمة دي"); curWord.classList.remove("on"); curWord=null; } });
+
+  function markLabels(){
+    var on=document.documentElement.classList.contains("nolbl")?false:true;
+    var a=document.getElementById("lbl2"); if(a){ a.style.opacity=on?"1":".45"; }
   }
   function markView(){
     var b=document.querySelector('#bar [data-act="view"]'); if(!b) return;
@@ -251,10 +328,19 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
   stage.addEventListener("touchend",function(e){
     if(penOn) return;
     var dx=e.changedTouches[0].clientX-sx, dy=e.changedTouches[0].clientY-sy;
-    if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.4){ step(dx<0?-1:1); }   /* RTL: swipe left goes forward */
+    if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.4){ step(dx<0?1:-1); }   /* RTL: swipe left goes forward, matching the arrow keys */
     else if(thumbs.classList.contains("on")){ closeThumbs(); }   /* a tap anywhere on the page closes the thumbnails */
   },{passive:true});
 
+  fetch(base+"words.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).then(function(w){ words=w; if(pages.length) render(); }).catch(function(){ words=null; });
+  document.getElementById("lbl2").addEventListener("click",function(e){
+    e.preventDefault();
+    document.documentElement.classList.toggle("nolbl");
+    try{ localStorage.setItem("book-nolbl",document.documentElement.classList.contains("nolbl")?"1":"0"); }catch(err){}
+    markLabels();
+  });
+  try{ if(localStorage.getItem("book-nolbl")==="1") document.documentElement.classList.add("nolbl"); }catch(err){}
+  markLabels();
   fetch(base+"book.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(b){
     book=b; pages=new Array(b.pages).fill(0);
     document.getElementById("ttl").textContent=b.titleAr||b.title||"كتاب";
