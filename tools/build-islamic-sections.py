@@ -120,6 +120,14 @@ def sira_rows():
         rows.append({"n": n, "ar": ar_t, "en": en_t, "href": f"/islamic/sira/{d}/"})
     return rows
 
+# A section whose written plan is being replaced: keep the outline that is here,
+# but say plainly that the final plan is still coming.
+PENDING_PLAN = {
+    "prophets": "The full plan for this section is being prepared, in units. "
+                "The outline below is the earlier draft, kept here until the new plan arrives.",
+}
+
+
 def plan_units(slug):
     """The full written plan for a section, unit by unit, when it has one."""
     path = os.path.join(ISL, "plan-%s.json" % slug)
@@ -182,7 +190,9 @@ def build(write):
             body = [f'<a class="back" href="/islamic">← All sections</a>',
                     f"<h1>{html.escape(name_en)}</h1>",
                     f'<p class="ar-name" lang="ar" dir="rtl">{html.escape(name_ar)}</p>',
-                    (f'<p class="note">{len(planned)} lessons in the plan. {built_count(slug, planned)} published so far; the rest are marked Soon.</p>'
+                    ('<p class="note">Coming soon. ' + html.escape(PENDING_PLAN[slug]) + '</p>'
+                     if slug in PENDING_PLAN else
+                     f'<p class="note">{len(planned)} lessons in the plan. {built_count(slug, planned)} published so far; the rest are marked Soon.</p>'
                      if planned else
                      '<p class="note">This section is coming soon. Its lessons will be listed here. <span class="soon">Soon</span></p>'),
                     '<ol class="rows">']
