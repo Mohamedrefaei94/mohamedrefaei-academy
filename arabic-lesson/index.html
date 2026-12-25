@@ -545,11 +545,11 @@ function exercise(x,i){
 
 function start(){
   if(!id){fail(t("No lesson was chosen.","مفيش درس متحدد."));return;}
-  fetch("/assets/arabic/index.json",{credentials:"same-origin"}).then(function(r){return r.json();}).then(function(ix){
+  fetch("/assets/arabic/index.json?v=20261225a",{credentials:"same-origin"}).then(function(r){return r.json();}).then(function(ix){
     var lv=(id.split("-")[0]||"").toLowerCase();
     var entry=(ix.levels||[]).filter(function(l){return String(l.level).toLowerCase()===lv;})[0];
     if(!entry)throw new Error("level");
-    return fetch("/assets/arabic/"+entry.file,{credentials:"same-origin"}).then(function(r){return r.json();});
+    return fetch("/assets/arabic/"+entry.file+"?v=20261225a",{credentials:"same-origin"}).then(function(r){return r.json();});
   }).then(function(d){
     var lesson=(d.lessons||[]).filter(function(x){return String(x.id).toLowerCase()===id;})[0];
     if(!lesson){fail(t("This lesson is not here yet.","الدرس ده لسه مش موجود."));return;}
