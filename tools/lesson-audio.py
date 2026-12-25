@@ -13,7 +13,9 @@ SIRA = os.path.join(ROOT, "islamic", "sira")
 
 
 def put(n):
-    found = sorted(glob.glob("/downloads/sira-%02d-en*.mp3" % n))
+    found = (sorted(glob.glob("/downloads/sira-%02d-en*.mp3" % n))
+             or sorted(glob.glob("/downloads/sira-lesson-%02d-audio*.mp3" % n))
+             or sorted(glob.glob("/downloads/*lesson-%02d*audio*.mp3" % n)))
     if not found:
         return "lesson %d: no recording in /downloads" % n
     shutil.copyfile(found[0], os.path.join(SIRA, "audio", "sira-%02d-en.mp3" % n))
