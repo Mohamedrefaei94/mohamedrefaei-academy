@@ -2,7 +2,7 @@
   "schema": "arabic-audio-list/2",
   "generated": "2026-12-24",
   "level": "B2",
-  "count": 4228,
+  "count": 4232,
   "files": [
     {
       "file": "b2-01-w01.mp3",
@@ -20353,8 +20353,8 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "word",
-      "ar": "بُدّ",
-      "en": "escape, alternative"
+      "ar": "حَظِيرَة",
+      "en": "an animal pen"
     },
     {
       "file": "b2-20-r01.mp3",
@@ -20441,27 +20441,59 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "example",
-      "ar": "لَا صَبْرَ بِلَا أَجْرٍ.",
-      "en": "There is no patience without reward."
+      "ar": "لَا طَرِيقَ إِلَّا طَرِيقُ الْعِلْمِ.",
+      "en": "There is no road except the road of knowledge."
     },
     {
       "file": "b2-20-r12.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "example",
-      "ar": "لَا طَرِيقَ إِلَّا طَرِيقُ الْعِلْمِ.",
-      "en": "There is no road except the road of knowledge."
+      "ar": "لَا طَالِبَاتِ فِي الْفَصْلِ.",
+      "en": "There are no female students in the class."
     },
     {
       "file": "b2-20-c01.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "context",
-      "ar": "لَا رَجُلَ فِي الدَّارِ.",
-      "en": "There is no man in the house."
+      "ar": "لَا فَرَسَ فِي الْحَظِيرَةِ.",
+      "en": "There is no horse in the pen."
     },
     {
       "file": "b2-20-c02.mp3",
+      "level": "B2",
+      "lesson": "b2-20",
+      "kind": "context",
+      "ar": "لَا عُشْبَ فِي الْمَرْعَى الْيَوْمَ.",
+      "en": "There is no grass in the pasture today."
+    },
+    {
+      "file": "b2-20-c03.mp3",
+      "level": "B2",
+      "lesson": "b2-20",
+      "kind": "context",
+      "ar": "لَا ظِلَّ فِي الْحَقْلِ.",
+      "en": "There is no shade in the field."
+    },
+    {
+      "file": "b2-20-c04.mp3",
+      "level": "B2",
+      "lesson": "b2-20",
+      "kind": "context",
+      "ar": "لَا سَائِقَ فِي الْعَرَبَةِ.",
+      "en": "There is no driver in the cart."
+    },
+    {
+      "file": "b2-20-c05.mp3",
+      "level": "B2",
+      "lesson": "b2-20",
+      "kind": "context",
+      "ar": "لَا مَاءَ فِي الْقِرْبَةِ.",
+      "en": "There is no water in the waterskin."
+    },
+    {
+      "file": "b2-20-c06.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "context",
@@ -20469,15 +20501,15 @@
       "en": "There is no doubt about that."
     },
     {
-      "file": "b2-20-c03.mp3",
+      "file": "b2-20-c07.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "context",
-      "ar": "لَا بُدَّ مِنَ الْعَمَلِ.",
-      "en": "There is no escape from work."
+      "ar": "لَا بُدَّ مِنَ الرَّاحَةِ بَعْدَ التَّعَبِ.",
+      "en": "There is no escape from rest after tiredness."
     },
     {
-      "file": "b2-20-c04.mp3",
+      "file": "b2-20-c08.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "context",
@@ -20485,7 +20517,7 @@
       "en": "There is no god but Allah."
     },
     {
-      "file": "b2-20-c05.mp3",
+      "file": "b2-20-c09.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "context",
@@ -20493,7 +20525,7 @@
       "en": "There is no might and no power except with Allah."
     },
     {
-      "file": "b2-20-c06.mp3",
+      "file": "b2-20-c10.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "context",
@@ -20501,44 +20533,12 @@
       "en": "There is none to prevent what He gave."
     },
     {
-      "file": "b2-20-c07.mp3",
-      "level": "B2",
-      "lesson": "b2-20",
-      "kind": "context",
-      "ar": "لَا طَالِبَاتِ فِي الْفَصْلِ.",
-      "en": "There are no female students in the class."
-    },
-    {
-      "file": "b2-20-c08.mp3",
-      "level": "B2",
-      "lesson": "b2-20",
-      "kind": "context",
-      "ar": "لَا سَبِيلَ إِلَى ذَلِكَ.",
-      "en": "There is no way to that."
-    },
-    {
-      "file": "b2-20-c09.mp3",
-      "level": "B2",
-      "lesson": "b2-20",
-      "kind": "context",
-      "ar": "لَا حَيَوَانَ فِي الْحَدِيقَةِ الْيَوْمَ.",
-      "en": "There is no animal in the garden today."
-    },
-    {
-      "file": "b2-20-c10.mp3",
-      "level": "B2",
-      "lesson": "b2-20",
-      "kind": "context",
-      "ar": "لَا رَحْمَةَ بِلَا رِفْقٍ.",
-      "en": "There is no mercy without gentleness."
-    },
-    {
       "file": "b2-20-c11.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "context",
-      "ar": "لَا تَفَرُّقَ بَيْنَ الْمُسْلِمِينَ.",
-      "en": "There is no division among the Muslims."
+      "ar": "لَا سَبِيلَ إِلَى الْمَرْعَى مِنْ هَذَا الطَّرِيقِ.",
+      "en": "There is no way to the pasture from this road."
     },
     {
       "file": "b2-20-s01.mp3",
@@ -20585,95 +20585,95 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "هَلْ فِي الْحَدِيقَةِ حَيَوَانٌ؟",
-      "en": "Is there an animal in the garden?"
+      "ar": "هَلْ فِي الْحَظِيرَةِ فَرَسٌ؟",
+      "en": "Is there a horse in the pen?"
     },
     {
       "file": "b2-20-d01-02.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "لَا حَيَوَانَ فِيهَا الْيَوْمَ.",
-      "en": "There is no animal in it today."
+      "ar": "لَا فَرَسَ فِيهَا الْيَوْمَ.",
+      "en": "There is no horse in it today."
     },
     {
       "file": "b2-20-d01-03.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "وَهَلْ فِيهَا أَطْفَالٌ؟",
-      "en": "And are there children in it?"
+      "ar": "وَهَلْ فِي الْمَرْعَى عُشْبٌ؟",
+      "en": "And is there grass in the pasture?"
     },
     {
       "file": "b2-20-d01-04.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "لَا طِفْلَ فِيهَا، فَهِيَ هَادِئَةٌ.",
-      "en": "There is no child in it, for it is quiet."
+      "ar": "لَا عُشْبَ فِيهِ، فَهُوَ جَافٌّ.",
+      "en": "There is no grass in it, for it is dry."
     },
     {
       "file": "b2-20-d01-05.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "لَا شَكَّ أَنَّ الْهُدُوءَ نِعْمَةٌ.",
-      "en": "There is no doubt that quiet is a blessing."
+      "ar": "فَلَا بُدَّ مِنْ شِرَاءِ عُشْبٍ.",
+      "en": "So there is no escape from buying grass."
     },
     {
       "file": "b2-20-d01-06.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "نَعَمْ، وَلَا بُدَّ مِنْ رَاحَةٍ لِلْحَيَوَانِ أَيْضًا.",
-      "en": "Yes, and there is no escape from rest for animals too."
+      "ar": "وَلَا سَبِيلَ إِلَى السُّوقِ الْيَوْمَ.",
+      "en": "And there is no way to the market today."
     },
     {
       "file": "b2-20-d01-07.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "فَلَا رَحْمَةَ بِلَا رِفْقٍ.",
-      "en": "For there is no mercy without gentleness."
+      "ar": "فَلَا شَكَّ أَنَّ الْأَمْرَ صَعْبٌ.",
+      "en": "So there is no doubt that the matter is hard."
     },
     {
       "file": "b2-20-d01-08.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "وَلَا رِفْقَ بِلَا صَبْرٍ.",
-      "en": "And there is no gentleness without patience."
+      "ar": "وَلَا مَانِعَ مِنَ الِانْتِظَارِ يَوْمًا.",
+      "en": "And there is nothing to prevent waiting a day."
     },
     {
       "file": "b2-20-d01-09.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "أَحْسَنْتَ، وَقَالَ النَّبِيُّ ﷺ: بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ.",
-      "en": "Well done, and the Prophet ﷺ said: Islam is built on five."
+      "ar": "وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
+      "en": "And there is no might and no power except with Allah."
     },
     {
       "file": "b2-20-d01-10.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "فَلَا إِلَهَ إِلَّا اللَّهُ أَوَّلُهَا.",
-      "en": "So there is no god but Allah is the first of them."
+      "ar": "فَقَدْ بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ، أَوَّلُهَا لَا إِلَهَ إِلَّا اللَّهُ.",
+      "en": "For Islam is built on five, the first of them: there is no god but Allah."
     },
     {
       "file": "b2-20-d01-11.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "سَأَحْفَظُهَا مَعَ أَرْكَانِهَا.",
-      "en": "I will memorise it with its pillars."
+      "ar": "سَأَنْتَظِرُ إِلَى الْغَدِ.",
+      "en": "I will wait until tomorrow."
     },
     {
       "file": "b2-20-d02-01.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "هَلْ فِي الصَّفِّ طَالِبَاتٌ؟",
+      "ar": "هَلْ فِي الْفَصْلِ طَالِبَاتٌ؟",
       "en": "Are there female students in the class?"
     },
     {
@@ -20681,7 +20681,7 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "لَا طَالِبَاتِ فِي الصَّفِّ الْيَوْمَ.",
+      "ar": "لَا طَالِبَاتِ فِي الْفَصْلِ الْيَوْمَ.",
       "en": "There are no female students in the class today."
     },
     {
@@ -20705,16 +20705,16 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "لَا بُدَّ أَنْ نَسْأَلَ الْأُسْتَاذَ.",
-      "en": "There is no escape from asking the teacher."
+      "ar": "فَلَا بُدَّ أَنْ نَسْأَلَ الْأُسْتَاذَ.",
+      "en": "So there is no escape from asking the teacher."
     },
     {
       "file": "b2-20-d02-06.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "لَا شَكَّ أَنَّهُ يَعْلَمُ.",
-      "en": "There is no doubt that he knows."
+      "ar": "وَلَا شَكَّ أَنَّهُ يَعْلَمُ.",
+      "en": "And there is no doubt that he knows."
     },
     {
       "file": "b2-20-d02-07.mp3",
@@ -20729,8 +20729,16 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "فَسَأَسْأَلُهُ بَعْدَ الدَّرْسِ.",
-      "en": "So I will ask him after the lesson."
+      "ar": "فَلَا طَرِيقَ إِلَى الْعِلْمِ إِلَّا السُّؤَالُ.",
+      "en": "There is no road to knowledge except asking."
+    },
+    {
+      "file": "b2-20-d02-09.mp3",
+      "level": "B2",
+      "lesson": "b2-20",
+      "kind": "dialogue",
+      "ar": "سَأَسْأَلُهُ بَعْدَ الدَّرْسِ.",
+      "en": "I will ask him after the lesson."
     },
     {
       "file": "b2-20-d03-01.mp3",
@@ -20761,27 +20769,35 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "وَلَا رَحْمَةَ بِلَا رِفْقٍ بِالْحَيَوَانِ.",
-      "en": "And there is no mercy without gentleness to animals."
+      "ar": "وَلَا فَرَسَ يَعْمَلُ بِلَا رَاحَةٍ.",
+      "en": "And no horse works without rest."
     },
     {
       "file": "b2-20-d03-05.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "نَعَمْ، فَالْأَجْرُ فِي كُلِّ كَبِدٍ رَطْبَةٍ.",
-      "en": "Yes, for the reward is in every moist liver."
+      "ar": "فَلَا بُدَّ مِنَ الرَّاحَةِ بَعْدَ التَّعَبِ.",
+      "en": "So there is no escape from rest after tiredness."
     },
     {
       "file": "b2-20-d03-06.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
-      "ar": "وَلَا شَكَّ أَنَّ هَذَا دِينُنَا.",
-      "en": "And there is no doubt that this is our religion."
+      "ar": "وَلَا عُشْبَ لِلْفَرَسِ فِي هَذَا الْمَرْعَى.",
+      "en": "And there is no grass for the horse in this pasture."
     },
     {
       "file": "b2-20-d03-07.mp3",
+      "level": "B2",
+      "lesson": "b2-20",
+      "kind": "dialogue",
+      "ar": "فَلَا شَكَّ أَنَّنَا نَشْتَرِي لَهُ عُشْبًا.",
+      "en": "So there is no doubt that we buy grass for it."
+    },
+    {
+      "file": "b2-20-d03-08.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
@@ -20789,7 +20805,7 @@
       "en": "May Allah bless you, grandfather."
     },
     {
-      "file": "b2-20-d03-08.mp3",
+      "file": "b2-20-d03-09.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "dialogue",
@@ -20801,43 +20817,51 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "reading",
-      "ar": "الرِّفْقُ خُلُقٌ يَحْمِلُهُ الْمُسْلِمُ مَعَ النَّاسِ وَالْحَيَوَانِ.",
-      "en": "Gentleness is a character the Muslim carries with people and animals."
+      "ar": "فِي الْمَزْرَعَةِ حَظِيرَةٌ، وَلَا فَرَسَ فِيهَا الْيَوْمَ.",
+      "en": "On the farm there is a pen, and there is no horse in it today."
     },
     {
       "file": "b2-20-t01-02.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "reading",
-      "ar": "فَلَا رَحْمَةَ بِلَا رِفْقٍ، وَلَا رِفْقَ بِلَا صَبْرٍ.",
-      "en": "There is no mercy without gentleness, and no gentleness without patience."
+      "ar": "وَلَا عُشْبَ فِي الْمَرْعَى، فَهُوَ جَافٌّ بَعْدَ شَهْرٍ بِلَا مَطَرٍ.",
+      "en": "There is no grass in the pasture, for it is dry after a month without rain."
     },
     {
       "file": "b2-20-t01-03.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "reading",
-      "ar": "وَلَا حَيَوَانَ يَشْعُرُ بِالْأَمْنِ إِلَّا مَعَ الرَّفِيقِ.",
-      "en": "And no animal feels safe except with the gentle one."
+      "ar": "وَلَا مَاءَ فِي الْقِرْبَةِ، فَلَا بُدَّ مِنْ مَلْئِهَا.",
+      "en": "There is no water in the waterskin, so there is no escape from filling it."
     },
     {
       "file": "b2-20-t01-04.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "reading",
-      "ar": "لَا شَكَّ أَنَّ الْقَسْوَةَ تُؤْذِي، وَلَا بُدَّ مِنَ اللِّينِ.",
-      "en": "There is no doubt that harshness harms, and there is no escape from softness."
+      "ar": "وَلَا ظِلَّ فِي الْحَقْلِ، فَنَحْنُ نَبْنِي سَقِيفَةً لِلْحَيَوَانِ.",
+      "en": "There is no shade in the field, so we build a shelter for the animals."
     },
     {
       "file": "b2-20-t01-05.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "reading",
-      "ar": "وَلَا سَبِيلَ إِلَى قَلْبِ النَّاسِ إِلَّا بِالْكَلِمَةِ الطَّيِّبَةِ.",
-      "en": "And there is no way to people's hearts except with a kind word."
+      "ar": "وَلَا سَائِقَ فِي الْعَرَبَةِ، فَلَا سَبِيلَ إِلَى السُّوقِ الْآنَ.",
+      "en": "There is no driver in the cart, so there is no way to the market now."
     },
     {
       "file": "b2-20-t01-06.mp3",
+      "level": "B2",
+      "lesson": "b2-20",
+      "kind": "reading",
+      "ar": "وَلَا شَكَّ أَنَّ الرِّعَايَةَ عَمَلٌ، وَالْعَمَلُ يَحْتَاجُ صَبْرًا.",
+      "en": "There is no doubt that care is work, and work needs patience."
+    },
+    {
+      "file": "b2-20-t01-07.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "reading",
@@ -20845,31 +20869,39 @@
       "en": "The Prophet ﷺ said: Islam is built on five."
     },
     {
-      "file": "b2-20-t01-07.mp3",
-      "level": "B2",
-      "lesson": "b2-20",
-      "kind": "reading",
-      "ar": "فَلَا إِلَهَ إِلَّا اللَّهُ أَوَّلُهَا، وَالزَّكَاةُ فِيهَا حَقٌّ لِلْفَقِيرِ.",
-      "en": "There is no god but Allah is the first of them, and in it alms are a right of the poor."
-    },
-    {
       "file": "b2-20-t01-08.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "reading",
-      "ar": "وَلَا مَانِعَ لِمَا أَعْطَى اللهُ، وَلَا مُعْطِيَ لِمَا مَنَعَ.",
-      "en": "There is none to prevent what Allah gave, and none to give what He withheld."
+      "ar": "فَلَا إِلَهَ إِلَّا اللَّهُ أَوَّلُهَا، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ كَلِمَةُ الْعَبْدِ.",
+      "en": "There is no god but Allah is the first of them, and there is no might and no power except with Allah is the servant's word."
     },
     {
       "file": "b2-20-t01-09.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "reading",
-      "ar": "فَاعْلَمْ أَنَّ الرِّفْقَ لَا يَدْخُلُ فِي شَيْءٍ إِلَّا زَانَهُ.",
-      "en": "Know that gentleness enters nothing but it adorns it."
+      "ar": "وَلَا مَانِعَ لِمَا أَعْطَى اللهُ.",
+      "en": "There is none to prevent what Allah gave."
     },
     {
       "file": "b2-20-t01-10.mp3",
+      "level": "B2",
+      "lesson": "b2-20",
+      "kind": "reading",
+      "ar": "فَاعْلَمْ أَنَّ «لَا» النَّافِيَةَ لِلْجِنْسِ تَنْفِي الْحُكْمَ عَنِ الْجِنْسِ كُلِّهِ.",
+      "en": "Know that the genus-negating «lā» negates the judgement from the whole genus."
+    },
+    {
+      "file": "b2-20-t01-11.mp3",
+      "level": "B2",
+      "lesson": "b2-20",
+      "kind": "reading",
+      "ar": "فَتَقُولُ: لَا فَرَسَ فِي الْحَظِيرَةِ، أَيْ لَيْسَ فِيهَا فَرَسٌ وَاحِدٌ.",
+      "en": "You say: there is no horse in the pen, meaning there is not one horse in it."
+    },
+    {
+      "file": "b2-20-t01-12.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "reading",
@@ -20929,16 +20961,16 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "review",
-      "ar": "قُوَّة",
-      "en": "power"
+      "ar": "حَظِيرَة",
+      "en": "pen"
     },
     {
       "file": "b2-20-wr08.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "review",
-      "ar": "رِفْق",
-      "en": "gentleness"
+      "ar": "عُشْب",
+      "en": "grass"
     },
     {
       "file": "b2-20-m01.mp3",
@@ -20953,35 +20985,11 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "memorize",
-      "ar": "لَا شَكَّ فِي ذَلِكَ.",
-      "en": "There is no doubt about that."
-    },
-    {
-      "file": "b2-20-m03.mp3",
-      "level": "B2",
-      "lesson": "b2-20",
-      "kind": "memorize",
-      "ar": "لَا بُدَّ مِنَ الْعَمَلِ.",
-      "en": "There is no escape from work."
-    },
-    {
-      "file": "b2-20-m04.mp3",
-      "level": "B2",
-      "lesson": "b2-20",
-      "kind": "memorize",
       "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
       "en": "There is no might and no power except with Allah."
     },
     {
-      "file": "b2-20-m05.mp3",
-      "level": "B2",
-      "lesson": "b2-20",
-      "kind": "memorize",
-      "ar": "لَا رَحْمَةَ بِلَا رِفْقٍ.",
-      "en": "There is no mercy without gentleness."
-    },
-    {
-      "file": "b2-20-m06.mp3",
+      "file": "b2-20-m03.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "memorize",
@@ -20989,7 +20997,39 @@
       "en": "There is none to prevent what He gave."
     },
     {
+      "file": "b2-20-m04.mp3",
+      "level": "B2",
+      "lesson": "b2-20",
+      "kind": "memorize",
+      "ar": "لَا شَكَّ فِي ذَلِكَ.",
+      "en": "There is no doubt about that."
+    },
+    {
+      "file": "b2-20-m05.mp3",
+      "level": "B2",
+      "lesson": "b2-20",
+      "kind": "memorize",
+      "ar": "لَا بُدَّ مِنَ الرَّاحَةِ بَعْدَ التَّعَبِ.",
+      "en": "There is no escape from rest after tiredness."
+    },
+    {
+      "file": "b2-20-m06.mp3",
+      "level": "B2",
+      "lesson": "b2-20",
+      "kind": "memorize",
+      "ar": "لَا فَرَسَ فِي الْحَظِيرَةِ.",
+      "en": "There is no horse in the pen."
+    },
+    {
       "file": "b2-20-m07.mp3",
+      "level": "B2",
+      "lesson": "b2-20",
+      "kind": "memorize",
+      "ar": "لَا عُشْبَ فِي الْمَرْعَى.",
+      "en": "There is no grass in the pasture."
+    },
+    {
+      "file": "b2-20-m08.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "memorize",
@@ -20997,31 +21037,15 @@
       "en": "There is no excuse for the negligent one."
     },
     {
-      "file": "b2-20-m08.mp3",
-      "level": "B2",
-      "lesson": "b2-20",
-      "kind": "memorize",
-      "ar": "لَا سَبِيلَ إِلَى ذَلِكَ.",
-      "en": "There is no way to that."
-    },
-    {
       "file": "b2-20-h01.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-text",
-      "ar": "«لَا» النَّافِيَةُ لِلْجِنْسِ تَنْفِي الْحُكْمَ عَنِ الْجِنْسِ كُلِّهِ.",
-      "en": "The la that negates the genus negates the judgement from the whole genus."
+      "ar": "فِي الْمَزْرَعَةِ عَمَلٌ كَثِيرٌ، وَلَا رَاحَةَ بِلَا عَمَلٍ.",
+      "en": "On the farm there is much work, and there is no rest without work."
     },
     {
       "file": "b2-20-h02.mp3",
-      "level": "B2",
-      "lesson": "b2-20",
-      "kind": "extra-text",
-      "ar": "فَتَقُولُ: لَا رَجُلَ فِي الدَّارِ، أَيْ لَيْسَ فِيهَا رَجُلٌ وَاحِدٌ.",
-      "en": "You say: there is no man in the house, meaning there is not one man in it."
-    },
-    {
-      "file": "b2-20-h03.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-text",
@@ -21029,7 +21053,7 @@
       "en": "The Prophet ﷺ said: Islam is built on five: the testimony that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the alms, the pilgrimage, and fasting Ramadan."
     },
     {
-      "file": "b2-20-h04.mp3",
+      "file": "b2-20-h03.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-text",
@@ -21037,7 +21061,7 @@
       "en": "This word negated divinity from everything other than Allah."
     },
     {
-      "file": "b2-20-h05.mp3",
+      "file": "b2-20-h04.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-text",
@@ -21045,7 +21069,7 @@
       "en": "The Muslim says: there is no might and no power except with Allah."
     },
     {
-      "file": "b2-20-h06.mp3",
+      "file": "b2-20-h05.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-text",
@@ -21053,36 +21077,44 @@
       "en": "There is none to prevent what He gave, and none to give what He withheld."
     },
     {
+      "file": "b2-20-h06.mp3",
+      "level": "B2",
+      "lesson": "b2-20",
+      "kind": "extra-text",
+      "ar": "وَفِي الْمَزْرَعَةِ نَقُولُ: لَا فَرَسَ فِي الْحَظِيرَةِ، وَلَا عُشْبَ فِي الْمَرْعَى.",
+      "en": "On the farm we say: there is no horse in the pen, and no grass in the pasture."
+    },
+    {
       "file": "b2-20-h07.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-text",
-      "ar": "وَلَا رَحْمَةَ بِلَا رِفْقٍ بِالْحَيَوَانِ.",
-      "en": "There is no mercy without gentleness to animals."
+      "ar": "وَنَقُولُ: لَا مَاءَ فِي الْقِرْبَةِ، وَلَا ظِلَّ فِي الْحَقْلِ.",
+      "en": "We say: there is no water in the waterskin, and no shade in the field."
     },
     {
       "file": "b2-20-h08.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-text",
-      "ar": "فَلَا حَيَوَانَ يَصْبِرُ عَلَى الْعَطَشِ طَوِيلًا.",
-      "en": "No animal bears thirst for long."
+      "ar": "وَنَقُولُ: لَا سَائِقَ فِي الْعَرَبَةِ، وَلَا سَبِيلَ إِلَى السُّوقِ.",
+      "en": "We say: there is no driver in the cart, and no way to the market."
     },
     {
       "file": "b2-20-h09.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-text",
-      "ar": "وَلَا بُدَّ مِنْ مَاءٍ فِي كُلِّ يَوْمٍ.",
-      "en": "There is no escape from water every day."
+      "ar": "وَلَا بُدَّ مِنَ الصَّبْرِ، فَالصَّبْرُ مِفْتَاحُ الْفَرَجِ.",
+      "en": "There is no escape from patience, for patience is the key of relief."
     },
     {
       "file": "b2-20-h10.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-text",
-      "ar": "وَلَا سَبِيلَ إِلَى الْخَيْرِ إِلَّا بِالْعَمَلِ.",
-      "en": "There is no way to good except through action."
+      "ar": "وَلَا شَكَّ أَنَّ الرِّعَايَةَ أَمَانَةٌ.",
+      "en": "There is no doubt that care is a trust."
     },
     {
       "file": "b2-20-h11.mp3",
@@ -21097,8 +21129,8 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-text",
-      "ar": "فَقُلْ: لَا شَكَّ فِي هَذَا الدِّينِ.",
-      "en": "So say: there is no doubt in this religion."
+      "ar": "فَقُلْ: لَا إِلَهَ إِلَّا اللَّهُ، وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
+      "en": "So say: there is no god but Allah, and there is no power except with Allah."
     },
     {
       "file": "b2-20-h13.mp3",
@@ -21113,27 +21145,19 @@
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-question",
-      "ar": "مَا تَنْفِي «لَا» النَّافِيَةُ لِلْجِنْسِ؟",
-      "en": "What does the la that negates the genus negate?"
+      "ar": "مَا الْحَدِيثُ فِي الدَّرْسِ؟",
+      "en": "What is the hadith in the lesson?"
     },
     {
       "file": "b2-20-x02.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-question",
-      "ar": "مَا مَعْنَى: لَا رَجُلَ فِي الدَّارِ؟",
-      "en": "What does: there is no man in the house, mean?"
+      "ar": "مَا أَوَّلُ الْأَرْكَانِ؟",
+      "en": "What is the first of the pillars?"
     },
     {
       "file": "b2-20-x03.mp3",
-      "level": "B2",
-      "lesson": "b2-20",
-      "kind": "extra-question",
-      "ar": "مَا الْحَدِيثُ فِي الدَّرْسِ؟",
-      "en": "What is the hadith in the lesson?"
-    },
-    {
-      "file": "b2-20-x04.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-question",
@@ -21141,7 +21165,7 @@
       "en": "What did the word of tawhid negate?"
     },
     {
-      "file": "b2-20-x05.mp3",
+      "file": "b2-20-x04.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-question",
@@ -21149,7 +21173,7 @@
       "en": "What does the Muslim say often?"
     },
     {
-      "file": "b2-20-x06.mp3",
+      "file": "b2-20-x05.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-question",
@@ -21157,52 +21181,60 @@
       "en": "What does: there is none to prevent what He gave, mean?"
     },
     {
+      "file": "b2-20-x06.mp3",
+      "level": "B2",
+      "lesson": "b2-20",
+      "kind": "extra-question",
+      "ar": "مَاذَا نَقُولُ عَنِ الْفَرَسِ فِي الْحَظِيرَةِ؟",
+      "en": "What do we say about the horse in the pen?"
+    },
+    {
       "file": "b2-20-x07.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-question",
-      "ar": "هَلْ رَحْمَةٌ بِلَا رِفْقٍ؟",
-      "en": "Is there mercy without gentleness?"
+      "ar": "وَمَاذَا نَقُولُ عَنِ الْعُشْبِ؟",
+      "en": "And what do we say about the grass?"
     },
     {
       "file": "b2-20-x08.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-question",
-      "ar": "هَلْ يَصْبِرُ الْحَيَوَانُ عَلَى الْعَطَشِ طَوِيلًا؟",
-      "en": "Does the animal bear thirst for long?"
+      "ar": "مَاذَا فِي الْقِرْبَةِ؟",
+      "en": "What is in the waterskin?"
     },
     {
       "file": "b2-20-x09.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-question",
-      "ar": "مَاذَا لَا بُدَّ مِنْهُ كُلَّ يَوْمٍ؟",
-      "en": "What is there no escape from every day?"
+      "ar": "مَاذَا نَقُولُ عَنِ السَّائِقِ؟",
+      "en": "What do we say about the driver?"
     },
     {
       "file": "b2-20-x10.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-question",
-      "ar": "كَيْفَ نَصِلُ إِلَى الْخَيْرِ؟",
-      "en": "How do we reach good?"
+      "ar": "هَلْ سَبِيلٌ إِلَى السُّوقِ؟",
+      "en": "Is there a way to the market?"
     },
     {
       "file": "b2-20-x11.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-question",
-      "ar": "مَنْ لَا عُذْرَ لَهُ؟",
-      "en": "Who has no excuse?"
+      "ar": "مَا لَا بُدَّ مِنْهُ بَعْدَ التَّعَبِ؟",
+      "en": "What is there no escape from after tiredness?"
     },
     {
       "file": "b2-20-x12.mp3",
       "level": "B2",
       "lesson": "b2-20",
       "kind": "extra-question",
-      "ar": "هَلْ شَكٌّ فِي هَذَا الدِّينِ؟",
-      "en": "Is there doubt in this religion?"
+      "ar": "مَا الَّذِي يُعِينُ عَلَى الصَّبْرِ؟",
+      "en": "What helps with patience?"
     },
     {
       "file": "b2-20-x13.mp3",

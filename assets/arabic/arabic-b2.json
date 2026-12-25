@@ -31784,23 +31784,39 @@
      "pron": "jins"
     },
     {
-     "ar": "بُدّ",
-     "en": "escape, alternative",
-     "pron": "budda"
+     "ar": "حَظِيرَة",
+     "en": "an animal pen",
+     "pron": "ḥaẓīra"
     }
    ],
    "context": [
     {
-     "ar": "لَا رَجُلَ فِي الدَّارِ.",
-     "en": "There is no man in the house."
+     "ar": "لَا فَرَسَ فِي الْحَظِيرَةِ.",
+     "en": "There is no horse in the pen."
+    },
+    {
+     "ar": "لَا عُشْبَ فِي الْمَرْعَى الْيَوْمَ.",
+     "en": "There is no grass in the pasture today."
+    },
+    {
+     "ar": "لَا ظِلَّ فِي الْحَقْلِ.",
+     "en": "There is no shade in the field."
+    },
+    {
+     "ar": "لَا سَائِقَ فِي الْعَرَبَةِ.",
+     "en": "There is no driver in the cart."
+    },
+    {
+     "ar": "لَا مَاءَ فِي الْقِرْبَةِ.",
+     "en": "There is no water in the waterskin."
     },
     {
      "ar": "لَا شَكَّ فِي ذَلِكَ.",
      "en": "There is no doubt about that."
     },
     {
-     "ar": "لَا بُدَّ مِنَ الْعَمَلِ.",
-     "en": "There is no escape from work."
+     "ar": "لَا بُدَّ مِنَ الرَّاحَةِ بَعْدَ التَّعَبِ.",
+     "en": "There is no escape from rest after tiredness."
     },
     {
      "ar": "لَا إِلَهَ إِلَّا اللَّهُ.",
@@ -31815,24 +31831,8 @@
      "en": "There is none to prevent what He gave."
     },
     {
-     "ar": "لَا طَالِبَاتِ فِي الْفَصْلِ.",
-     "en": "There are no female students in the class."
-    },
-    {
-     "ar": "لَا سَبِيلَ إِلَى ذَلِكَ.",
-     "en": "There is no way to that."
-    },
-    {
-     "ar": "لَا حَيَوَانَ فِي الْحَدِيقَةِ الْيَوْمَ.",
-     "en": "There is no animal in the garden today."
-    },
-    {
-     "ar": "لَا رَحْمَةَ بِلَا رِفْقٍ.",
-     "en": "There is no mercy without gentleness."
-    },
-    {
-     "ar": "لَا تَفَرُّقَ بَيْنَ الْمُسْلِمِينَ.",
-     "en": "There is no division among the Muslims."
+     "ar": "لَا سَبِيلَ إِلَى الْمَرْعَى مِنْ هَذَا الطَّرِيقِ.",
+     "en": "There is no way to the pasture from this road."
     }
    ],
    "rule": {
@@ -31886,12 +31886,12 @@
       "en": "There is no excuse for the negligent one."
      },
      {
-      "ar": "لَا صَبْرَ بِلَا أَجْرٍ.",
-      "en": "There is no patience without reward."
-     },
-     {
       "ar": "لَا طَرِيقَ إِلَّا طَرِيقُ الْعِلْمِ.",
       "en": "There is no road except the road of knowledge."
+     },
+     {
+      "ar": "لَا طَالِبَاتِ فِي الْفَصْلِ.",
+      "en": "There are no female students in the class."
      }
     ]
    },
@@ -32126,89 +32126,89 @@
    "dialogue": [
     {
      "title": {
-      "ar": "فِي الْحَدِيقَةِ",
-      "en": "In the garden"
+      "ar": "فِي الْمَزْرَعَةِ",
+      "en": "On the farm"
      },
      "lines": [
       {
-       "ar": "هَلْ فِي الْحَدِيقَةِ حَيَوَانٌ؟",
-       "en": "Is there an animal in the garden?"
+       "ar": "هَلْ فِي الْحَظِيرَةِ فَرَسٌ؟",
+       "en": "Is there a horse in the pen?"
       },
       {
-       "ar": "لَا حَيَوَانَ فِيهَا الْيَوْمَ.",
-       "en": "There is no animal in it today."
+       "ar": "لَا فَرَسَ فِيهَا الْيَوْمَ.",
+       "en": "There is no horse in it today."
       },
       {
-       "ar": "وَهَلْ فِيهَا أَطْفَالٌ؟",
-       "en": "And are there children in it?"
+       "ar": "وَهَلْ فِي الْمَرْعَى عُشْبٌ؟",
+       "en": "And is there grass in the pasture?"
       },
       {
-       "ar": "لَا طِفْلَ فِيهَا، فَهِيَ هَادِئَةٌ.",
-       "en": "There is no child in it, for it is quiet."
+       "ar": "لَا عُشْبَ فِيهِ، فَهُوَ جَافٌّ.",
+       "en": "There is no grass in it, for it is dry."
       },
       {
-       "ar": "لَا شَكَّ أَنَّ الْهُدُوءَ نِعْمَةٌ.",
-       "en": "There is no doubt that quiet is a blessing."
+       "ar": "فَلَا بُدَّ مِنْ شِرَاءِ عُشْبٍ.",
+       "en": "So there is no escape from buying grass."
       },
       {
-       "ar": "نَعَمْ، وَلَا بُدَّ مِنْ رَاحَةٍ لِلْحَيَوَانِ أَيْضًا.",
-       "en": "Yes, and there is no escape from rest for animals too."
+       "ar": "وَلَا سَبِيلَ إِلَى السُّوقِ الْيَوْمَ.",
+       "en": "And there is no way to the market today."
       },
       {
-       "ar": "فَلَا رَحْمَةَ بِلَا رِفْقٍ.",
-       "en": "For there is no mercy without gentleness."
+       "ar": "فَلَا شَكَّ أَنَّ الْأَمْرَ صَعْبٌ.",
+       "en": "So there is no doubt that the matter is hard."
       },
       {
-       "ar": "وَلَا رِفْقَ بِلَا صَبْرٍ.",
-       "en": "And there is no gentleness without patience."
+       "ar": "وَلَا مَانِعَ مِنَ الِانْتِظَارِ يَوْمًا.",
+       "en": "And there is nothing to prevent waiting a day."
       },
       {
-       "ar": "أَحْسَنْتَ، وَقَالَ النَّبِيُّ ﷺ: بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ.",
-       "en": "Well done, and the Prophet ﷺ said: Islam is built on five."
+       "ar": "وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
+       "en": "And there is no might and no power except with Allah."
       },
       {
-       "ar": "فَلَا إِلَهَ إِلَّا اللَّهُ أَوَّلُهَا.",
-       "en": "So there is no god but Allah is the first of them."
+       "ar": "فَقَدْ بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ، أَوَّلُهَا لَا إِلَهَ إِلَّا اللَّهُ.",
+       "en": "For Islam is built on five, the first of them: there is no god but Allah."
       },
       {
-       "ar": "سَأَحْفَظُهَا مَعَ أَرْكَانِهَا.",
-       "en": "I will memorise it with its pillars."
+       "ar": "سَأَنْتَظِرُ إِلَى الْغَدِ.",
+       "en": "I will wait until tomorrow."
       }
      ],
      "glossary": [
       {
-       "ar": "هَادِئَة",
-       "en": "quiet"
+       "ar": "جَافّ",
+       "en": "dry"
       },
       {
-       "ar": "نِعْمَة",
-       "en": "a blessing"
+       "ar": "شِرَاء",
+       "en": "buying"
       },
       {
-       "ar": "أَوَّلُهَا",
-       "en": "the first of them"
+       "ar": "أَنْتَظِرُ",
+       "en": "I wait"
       }
      ],
      "questions": [
       {
-       "ar": "هَلْ فِي الْحَدِيقَةِ حَيَوَانٌ؟",
-       "en": "Is there an animal in the garden?",
+       "ar": "هَلْ فِي الْحَظِيرَةِ فَرَسٌ؟",
+       "en": "Is there a horse in the pen?",
        "answer": {
-        "ar": "لَا حَيَوَانَ فِيهَا.",
-        "en": "There is no animal in it."
+        "ar": "لَا فَرَسَ فِيهَا.",
+        "en": "There is no horse in it."
        }
       },
       {
-       "ar": "هَلْ فِيهَا أَطْفَالٌ؟",
-       "en": "Are there children in it?",
+       "ar": "لِمَاذَا لَا عُشْبَ فِي الْمَرْعَى؟",
+       "en": "Why is there no grass in the pasture?",
        "answer": {
-        "ar": "لَا طِفْلَ فِيهَا.",
-        "en": "There is no child in it."
+        "ar": "لِأَنَّهُ جَافٌّ.",
+        "en": "Because it is dry."
        }
       },
       {
-       "ar": "مَا أَوَّلُ الْأَرْكَانِ؟",
-       "en": "What is the first of the pillars?",
+       "ar": "مَا أَوَّلُ أَرْكَانِ الْإِسْلَامِ؟",
+       "en": "What is the first pillar of Islam?",
        "answer": {
         "ar": "لَا إِلَهَ إِلَّا اللَّهُ.",
         "en": "There is no god but Allah."
@@ -32218,16 +32218,16 @@
     },
     {
      "title": {
-      "ar": "فِي الصَّفِّ",
+      "ar": "فِي الْفَصْلِ",
       "en": "In the class"
      },
      "lines": [
       {
-       "ar": "هَلْ فِي الصَّفِّ طَالِبَاتٌ؟",
+       "ar": "هَلْ فِي الْفَصْلِ طَالِبَاتٌ؟",
        "en": "Are there female students in the class?"
       },
       {
-       "ar": "لَا طَالِبَاتِ فِي الصَّفِّ الْيَوْمَ.",
+       "ar": "لَا طَالِبَاتِ فِي الْفَصْلِ الْيَوْمَ.",
        "en": "There are no female students in the class today."
       },
       {
@@ -32239,20 +32239,24 @@
        "en": "There is no way to know, perhaps they are on the trip."
       },
       {
-       "ar": "لَا بُدَّ أَنْ نَسْأَلَ الْأُسْتَاذَ.",
-       "en": "There is no escape from asking the teacher."
+       "ar": "فَلَا بُدَّ أَنْ نَسْأَلَ الْأُسْتَاذَ.",
+       "en": "So there is no escape from asking the teacher."
       },
       {
-       "ar": "لَا شَكَّ أَنَّهُ يَعْلَمُ.",
-       "en": "There is no doubt that he knows."
+       "ar": "وَلَا شَكَّ أَنَّهُ يَعْلَمُ.",
+       "en": "And there is no doubt that he knows."
       },
       {
        "ar": "وَلَا عُذْرَ لِمَنْ لَا يَسْأَلُ.",
        "en": "And there is no excuse for one who does not ask."
       },
       {
-       "ar": "فَسَأَسْأَلُهُ بَعْدَ الدَّرْسِ.",
-       "en": "So I will ask him after the lesson."
+       "ar": "فَلَا طَرِيقَ إِلَى الْعِلْمِ إِلَّا السُّؤَالُ.",
+       "en": "There is no road to knowledge except asking."
+      },
+      {
+       "ar": "سَأَسْأَلُهُ بَعْدَ الدَّرْسِ.",
+       "en": "I will ask him after the lesson."
       }
      ],
      "glossary": [
@@ -32271,7 +32275,7 @@
      ],
      "questions": [
       {
-       "ar": "هَلْ فِي الصَّفِّ طَالِبَاتٌ؟",
+       "ar": "هَلْ فِي الْفَصْلِ طَالِبَاتٌ؟",
        "en": "Are there female students in the class?",
        "answer": {
         "ar": "لَا طَالِبَاتِ فِيهِ.",
@@ -32287,11 +32291,11 @@
        }
       },
       {
-       "ar": "مَتَى يَسْأَلُهُ؟",
-       "en": "When will he ask him?",
+       "ar": "مَا الطَّرِيقُ إِلَى الْعِلْمِ؟",
+       "en": "What is the road to knowledge?",
        "answer": {
-        "ar": "بَعْدَ الدَّرْسِ.",
-        "en": "After the lesson."
+        "ar": "السُّؤَالُ.",
+        "en": "Asking."
        }
       }
      ]
@@ -32315,16 +32319,20 @@
        "en": "So there is no power for us except with Him."
       },
       {
-       "ar": "وَلَا رَحْمَةَ بِلَا رِفْقٍ بِالْحَيَوَانِ.",
-       "en": "And there is no mercy without gentleness to animals."
+       "ar": "وَلَا فَرَسَ يَعْمَلُ بِلَا رَاحَةٍ.",
+       "en": "And no horse works without rest."
       },
       {
-       "ar": "نَعَمْ، فَالْأَجْرُ فِي كُلِّ كَبِدٍ رَطْبَةٍ.",
-       "en": "Yes, for the reward is in every moist liver."
+       "ar": "فَلَا بُدَّ مِنَ الرَّاحَةِ بَعْدَ التَّعَبِ.",
+       "en": "So there is no escape from rest after tiredness."
       },
       {
-       "ar": "وَلَا شَكَّ أَنَّ هَذَا دِينُنَا.",
-       "en": "And there is no doubt that this is our religion."
+       "ar": "وَلَا عُشْبَ لِلْفَرَسِ فِي هَذَا الْمَرْعَى.",
+       "en": "And there is no grass for the horse in this pasture."
+      },
+      {
+       "ar": "فَلَا شَكَّ أَنَّنَا نَشْتَرِي لَهُ عُشْبًا.",
+       "en": "So there is no doubt that we buy grass for it."
       },
       {
        "ar": "بَارَكَ اللهُ فِيكَ يَا جَدِّي.",
@@ -32345,8 +32353,8 @@
        "en": "gave"
       },
       {
-       "ar": "دِينُنَا",
-       "en": "our religion"
+       "ar": "نَشْتَرِي",
+       "en": "we buy"
       }
      ],
      "questions": [
@@ -32359,19 +32367,19 @@
        }
       },
       {
-       "ar": "أَيْنَ الْأَجْرُ؟",
-       "en": "Where is the reward?",
+       "ar": "هَلْ يَعْمَلُ الْفَرَسُ بِلَا رَاحَةٍ؟",
+       "en": "Does the horse work without rest?",
        "answer": {
-        "ar": "فِي كُلِّ كَبِدٍ رَطْبَةٍ.",
-        "en": "In every moist liver."
+        "ar": "لَا، فَلَا بُدَّ مِنَ الرَّاحَةِ.",
+        "en": "No, for there is no escape from rest."
        }
       },
       {
-       "ar": "مَا دِينُنَا؟",
-       "en": "What is our religion?",
+       "ar": "مَاذَا نَشْتَرِي لِلْفَرَسِ؟",
+       "en": "What do we buy for the horse?",
        "answer": {
-        "ar": "دِينُ الرَّحْمَةِ وَالرِّفْقِ.",
-        "en": "The religion of mercy and gentleness."
+        "ar": "عُشْبًا.",
+        "en": "Grass."
        }
       }
      ]
@@ -32380,45 +32388,53 @@
    "reading": [
     {
      "title": {
-      "ar": "لَا رَحْمَةَ بِلَا رِفْقٍ",
-      "en": "There is no mercy without gentleness"
+      "ar": "لَا حَظِيرَةَ بِلَا رِعَايَةٍ",
+      "en": "There is no pen without care"
      },
      "text": [
       {
-       "ar": "الرِّفْقُ خُلُقٌ يَحْمِلُهُ الْمُسْلِمُ مَعَ النَّاسِ وَالْحَيَوَانِ.",
-       "en": "Gentleness is a character the Muslim carries with people and animals."
+       "ar": "فِي الْمَزْرَعَةِ حَظِيرَةٌ، وَلَا فَرَسَ فِيهَا الْيَوْمَ.",
+       "en": "On the farm there is a pen, and there is no horse in it today."
       },
       {
-       "ar": "فَلَا رَحْمَةَ بِلَا رِفْقٍ، وَلَا رِفْقَ بِلَا صَبْرٍ.",
-       "en": "There is no mercy without gentleness, and no gentleness without patience."
+       "ar": "وَلَا عُشْبَ فِي الْمَرْعَى، فَهُوَ جَافٌّ بَعْدَ شَهْرٍ بِلَا مَطَرٍ.",
+       "en": "There is no grass in the pasture, for it is dry after a month without rain."
       },
       {
-       "ar": "وَلَا حَيَوَانَ يَشْعُرُ بِالْأَمْنِ إِلَّا مَعَ الرَّفِيقِ.",
-       "en": "And no animal feels safe except with the gentle one."
+       "ar": "وَلَا مَاءَ فِي الْقِرْبَةِ، فَلَا بُدَّ مِنْ مَلْئِهَا.",
+       "en": "There is no water in the waterskin, so there is no escape from filling it."
       },
       {
-       "ar": "لَا شَكَّ أَنَّ الْقَسْوَةَ تُؤْذِي، وَلَا بُدَّ مِنَ اللِّينِ.",
-       "en": "There is no doubt that harshness harms, and there is no escape from softness."
+       "ar": "وَلَا ظِلَّ فِي الْحَقْلِ، فَنَحْنُ نَبْنِي سَقِيفَةً لِلْحَيَوَانِ.",
+       "en": "There is no shade in the field, so we build a shelter for the animals."
       },
       {
-       "ar": "وَلَا سَبِيلَ إِلَى قَلْبِ النَّاسِ إِلَّا بِالْكَلِمَةِ الطَّيِّبَةِ.",
-       "en": "And there is no way to people's hearts except with a kind word."
+       "ar": "وَلَا سَائِقَ فِي الْعَرَبَةِ، فَلَا سَبِيلَ إِلَى السُّوقِ الْآنَ.",
+       "en": "There is no driver in the cart, so there is no way to the market now."
+      },
+      {
+       "ar": "وَلَا شَكَّ أَنَّ الرِّعَايَةَ عَمَلٌ، وَالْعَمَلُ يَحْتَاجُ صَبْرًا.",
+       "en": "There is no doubt that care is work, and work needs patience."
       },
       {
        "ar": "وَقَالَ النَّبِيُّ ﷺ: بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ.",
        "en": "The Prophet ﷺ said: Islam is built on five."
       },
       {
-       "ar": "فَلَا إِلَهَ إِلَّا اللَّهُ أَوَّلُهَا، وَالزَّكَاةُ فِيهَا حَقٌّ لِلْفَقِيرِ.",
-       "en": "There is no god but Allah is the first of them, and in it alms are a right of the poor."
+       "ar": "فَلَا إِلَهَ إِلَّا اللَّهُ أَوَّلُهَا، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ كَلِمَةُ الْعَبْدِ.",
+       "en": "There is no god but Allah is the first of them, and there is no might and no power except with Allah is the servant's word."
       },
       {
-       "ar": "وَلَا مَانِعَ لِمَا أَعْطَى اللهُ، وَلَا مُعْطِيَ لِمَا مَنَعَ.",
-       "en": "There is none to prevent what Allah gave, and none to give what He withheld."
+       "ar": "وَلَا مَانِعَ لِمَا أَعْطَى اللهُ.",
+       "en": "There is none to prevent what Allah gave."
       },
       {
-       "ar": "فَاعْلَمْ أَنَّ الرِّفْقَ لَا يَدْخُلُ فِي شَيْءٍ إِلَّا زَانَهُ.",
-       "en": "Know that gentleness enters nothing but it adorns it."
+       "ar": "فَاعْلَمْ أَنَّ «لَا» النَّافِيَةَ لِلْجِنْسِ تَنْفِي الْحُكْمَ عَنِ الْجِنْسِ كُلِّهِ.",
+       "en": "Know that the genus-negating «lā» negates the judgement from the whole genus."
+      },
+      {
+       "ar": "فَتَقُولُ: لَا فَرَسَ فِي الْحَظِيرَةِ، أَيْ لَيْسَ فِيهَا فَرَسٌ وَاحِدٌ.",
+       "en": "You say: there is no horse in the pen, meaning there is not one horse in it."
       },
       {
        "ar": "وَلَا عُذْرَ لِمَنْ عَلِمَ وَلَمْ يَعْمَلْ.",
@@ -32427,49 +32443,49 @@
      ],
      "glossary": [
       {
-       "ar": "اللِّين",
-       "en": "softness"
+       "ar": "سَقِيفَة",
+       "en": "a shelter"
       },
       {
-       "ar": "زَانَهُ",
-       "en": "adorned it"
+       "ar": "مَلْء",
+       "en": "filling"
       },
       {
-       "ar": "الرَّفِيق",
-       "en": "the gentle one"
+       "ar": "جَافّ",
+       "en": "dry"
       }
      ],
      "questions": [
       {
-       "ar": "بِمَ يَشْعُرُ الْحَيَوَانُ مَعَ الرَّفِيقِ؟",
-       "en": "With what does the animal feel safe with the gentle one?",
+       "ar": "مَاذَا فِي الْحَظِيرَةِ الْيَوْمَ؟",
+       "en": "What is in the pen today?",
        "answer": {
-        "ar": "بِالْأَمْنِ.",
-        "en": "With safety."
+        "ar": "لَا فَرَسَ فِيهَا.",
+        "en": "There is no horse in it."
        }
       },
       {
-       "ar": "مَاذَا تُؤْذِي الْقَسْوَةُ؟",
-       "en": "What does harshness harm?",
+       "ar": "لِمَاذَا الْمَرْعَى جَافٌّ؟",
+       "en": "Why is the pasture dry?",
        "answer": {
-        "ar": "الْقُلُوبَ وَالْحَيَوَانَ.",
-        "en": "Hearts and animals."
+        "ar": "لِأَنَّهُ بِلَا مَطَرٍ شَهْرًا.",
+        "en": "Because it had no rain for a month."
        }
       },
       {
-       "ar": "كَيْفَ نَصِلُ إِلَى قُلُوبِ النَّاسِ؟",
-       "en": "How do we reach people's hearts?",
+       "ar": "مَا الْحَدِيثُ فِي الدَّرْسِ؟",
+       "en": "What is the hadith in the lesson?",
        "answer": {
-        "ar": "بِالْكَلِمَةِ الطَّيِّبَةِ.",
-        "en": "With a kind word."
+        "ar": "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ.",
+        "en": "Islam is built on five."
        }
       },
       {
-       "ar": "مَاذَا يَزِينُ الرِّفْقُ؟",
-       "en": "What does gentleness adorn?",
+       "ar": "مَاذَا تَنْفِي «لَا» النَّافِيَةُ لِلْجِنْسِ؟",
+       "en": "What does the genus-negating «lā» negate?",
        "answer": {
-        "ar": "كُلَّ شَيْءٍ يَدْخُلُ فِيهِ.",
-        "en": "Everything it enters."
+        "ar": "الْحُكْمَ عَنِ الْجِنْسِ كُلِّهِ.",
+        "en": "The judgement from the whole genus."
        }
       }
      ]
@@ -32477,8 +32493,8 @@
    ],
    "extra": {
     "title": {
-     "ar": "لَا رَحْمَةَ بِلَا رِفْقٍ",
-     "en": "There is no mercy without gentleness"
+     "ar": "لَا حَظِيرَةَ بِلَا رِعَايَةٍ",
+     "en": "There is no pen without care"
     },
     "label": {
      "ar": "دَرْسٌ دِينِيٌّ إِضَافِيٌّ",
@@ -32491,24 +32507,9 @@
       "pron": "lā ilāha illā allāh"
      },
      {
-      "ar": "لَا شَكَّ فِي ذَلِكَ.",
-      "en": "There is no doubt about that.",
-      "pron": "lā shakka fī dhālik"
-     },
-     {
-      "ar": "لَا بُدَّ مِنَ الْعَمَلِ.",
-      "en": "There is no escape from work.",
-      "pron": "lā budda mina al-ʿamal"
-     },
-     {
       "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
       "en": "There is no might and no power except with Allah.",
       "pron": "lā ḥawla wa lā quwwata illā billāh"
-     },
-     {
-      "ar": "لَا رَحْمَةَ بِلَا رِفْقٍ.",
-      "en": "There is no mercy without gentleness.",
-      "pron": "lā raḥmata bilā rifq"
      },
      {
       "ar": "لَا مَانِعَ لِمَا أَعْطَى.",
@@ -32516,25 +32517,36 @@
       "pron": "lā māniʿa limā aʿṭā"
      },
      {
+      "ar": "لَا شَكَّ فِي ذَلِكَ.",
+      "en": "There is no doubt about that.",
+      "pron": "lā shakka fī dhālik"
+     },
+     {
+      "ar": "لَا بُدَّ مِنَ الرَّاحَةِ بَعْدَ التَّعَبِ.",
+      "en": "There is no escape from rest after tiredness.",
+      "pron": "lā budda mina al-rāḥati baʿda al-taʿab"
+     },
+     {
+      "ar": "لَا فَرَسَ فِي الْحَظِيرَةِ.",
+      "en": "There is no horse in the pen.",
+      "pron": "lā farasa fī al-ḥaẓīra"
+     },
+     {
+      "ar": "لَا عُشْبَ فِي الْمَرْعَى.",
+      "en": "There is no grass in the pasture.",
+      "pron": "lā ʿushba fī al-marʿā"
+     },
+     {
       "ar": "لَا عُذْرَ لِلْمُقَصِّرِ.",
       "en": "There is no excuse for the negligent one.",
       "pron": "lā ʿudhra lil-muqaṣṣir"
-     },
-     {
-      "ar": "لَا سَبِيلَ إِلَى ذَلِكَ.",
-      "en": "There is no way to that.",
-      "pron": "lā sabīla ilā dhālik"
      }
     ],
     "kind": "article",
     "text": [
      {
-      "ar": "«لَا» النَّافِيَةُ لِلْجِنْسِ تَنْفِي الْحُكْمَ عَنِ الْجِنْسِ كُلِّهِ.",
-      "en": "The la that negates the genus negates the judgement from the whole genus."
-     },
-     {
-      "ar": "فَتَقُولُ: لَا رَجُلَ فِي الدَّارِ، أَيْ لَيْسَ فِيهَا رَجُلٌ وَاحِدٌ.",
-      "en": "You say: there is no man in the house, meaning there is not one man in it."
+      "ar": "فِي الْمَزْرَعَةِ عَمَلٌ كَثِيرٌ، وَلَا رَاحَةَ بِلَا عَمَلٍ.",
+      "en": "On the farm there is much work, and there is no rest without work."
      },
      {
       "ar": "وَقَالَ النَّبِيُّ ﷺ: بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ.",
@@ -32558,28 +32570,32 @@
       "en": "There is none to prevent what He gave, and none to give what He withheld."
      },
      {
-      "ar": "وَلَا رَحْمَةَ بِلَا رِفْقٍ بِالْحَيَوَانِ.",
-      "en": "There is no mercy without gentleness to animals."
+      "ar": "وَفِي الْمَزْرَعَةِ نَقُولُ: لَا فَرَسَ فِي الْحَظِيرَةِ، وَلَا عُشْبَ فِي الْمَرْعَى.",
+      "en": "On the farm we say: there is no horse in the pen, and no grass in the pasture."
      },
      {
-      "ar": "فَلَا حَيَوَانَ يَصْبِرُ عَلَى الْعَطَشِ طَوِيلًا.",
-      "en": "No animal bears thirst for long."
+      "ar": "وَنَقُولُ: لَا مَاءَ فِي الْقِرْبَةِ، وَلَا ظِلَّ فِي الْحَقْلِ.",
+      "en": "We say: there is no water in the waterskin, and no shade in the field."
      },
      {
-      "ar": "وَلَا بُدَّ مِنْ مَاءٍ فِي كُلِّ يَوْمٍ.",
-      "en": "There is no escape from water every day."
+      "ar": "وَنَقُولُ: لَا سَائِقَ فِي الْعَرَبَةِ، وَلَا سَبِيلَ إِلَى السُّوقِ.",
+      "en": "We say: there is no driver in the cart, and no way to the market."
      },
      {
-      "ar": "وَلَا سَبِيلَ إِلَى الْخَيْرِ إِلَّا بِالْعَمَلِ.",
-      "en": "There is no way to good except through action."
+      "ar": "وَلَا بُدَّ مِنَ الصَّبْرِ، فَالصَّبْرُ مِفْتَاحُ الْفَرَجِ.",
+      "en": "There is no escape from patience, for patience is the key of relief."
+     },
+     {
+      "ar": "وَلَا شَكَّ أَنَّ الرِّعَايَةَ أَمَانَةٌ.",
+      "en": "There is no doubt that care is a trust."
      },
      {
       "ar": "وَلَا عُذْرَ لِمَنْ عَلِمَ وَلَمْ يَعْمَلْ.",
       "en": "And there is no excuse for one who knew and did not act."
      },
      {
-      "ar": "فَقُلْ: لَا شَكَّ فِي هَذَا الدِّينِ.",
-      "en": "So say: there is no doubt in this religion."
+      "ar": "فَقُلْ: لَا إِلَهَ إِلَّا اللَّهُ، وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
+      "en": "So say: there is no god but Allah, and there is no power except with Allah."
      },
      {
       "ar": "وَلَا طَرِيقَ إِلَى الْجَنَّةِ إِلَّا بِطَاعَةِ اللهِ.",
@@ -32588,7 +32604,7 @@
     ],
     "glossary": [
      {
-      "ar": "الْأُلُوهِيَّة",
+      "ar": "أُلُوهِيَّة",
       "en": "divinity"
      },
      {
@@ -32596,33 +32612,25 @@
       "en": "other than"
      },
      {
-      "ar": "يَصْبِرُ",
-      "en": "bears patiently"
+      "ar": "رِعَايَة",
+      "en": "care"
      }
     ],
     "questions": [
-     {
-      "ar": "مَا تَنْفِي «لَا» النَّافِيَةُ لِلْجِنْسِ؟",
-      "en": "What does the la that negates the genus negate?",
-      "answer": {
-       "ar": "الْحُكْمَ عَنِ الْجِنْسِ كُلِّهِ.",
-       "en": "The judgement from the whole genus."
-      }
-     },
-     {
-      "ar": "مَا مَعْنَى: لَا رَجُلَ فِي الدَّارِ؟",
-      "en": "What does: there is no man in the house, mean?",
-      "answer": {
-       "ar": "لَيْسَ فِيهَا رَجُلٌ وَاحِدٌ.",
-       "en": "There is not one man in it."
-      }
-     },
      {
       "ar": "مَا الْحَدِيثُ فِي الدَّرْسِ؟",
       "en": "What is the hadith in the lesson?",
       "answer": {
        "ar": "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ.",
        "en": "Islam is built on five."
+      }
+     },
+     {
+      "ar": "مَا أَوَّلُ الْأَرْكَانِ؟",
+      "en": "What is the first of the pillars?",
+      "answer": {
+       "ar": "شَهَادَةُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ.",
+       "en": "The testimony that there is no god but Allah."
       }
      },
      {
@@ -32650,51 +32658,59 @@
       }
      },
      {
-      "ar": "هَلْ رَحْمَةٌ بِلَا رِفْقٍ؟",
-      "en": "Is there mercy without gentleness?",
+      "ar": "مَاذَا نَقُولُ عَنِ الْفَرَسِ فِي الْحَظِيرَةِ؟",
+      "en": "What do we say about the horse in the pen?",
       "answer": {
-       "ar": "لَا، فَلَا رَحْمَةَ بِلَا رِفْقٍ.",
-       "en": "No, for there is no mercy without gentleness."
+       "ar": "لَا فَرَسَ فِي الْحَظِيرَةِ.",
+       "en": "There is no horse in the pen."
       }
      },
      {
-      "ar": "هَلْ يَصْبِرُ الْحَيَوَانُ عَلَى الْعَطَشِ طَوِيلًا؟",
-      "en": "Does the animal bear thirst for long?",
+      "ar": "وَمَاذَا نَقُولُ عَنِ الْعُشْبِ؟",
+      "en": "And what do we say about the grass?",
       "answer": {
-       "ar": "لَا، فَلَا حَيَوَانَ يَصْبِرُ طَوِيلًا.",
-       "en": "No, for no animal bears it long."
+       "ar": "لَا عُشْبَ فِي الْمَرْعَى.",
+       "en": "There is no grass in the pasture."
       }
      },
      {
-      "ar": "مَاذَا لَا بُدَّ مِنْهُ كُلَّ يَوْمٍ؟",
-      "en": "What is there no escape from every day?",
+      "ar": "مَاذَا فِي الْقِرْبَةِ؟",
+      "en": "What is in the waterskin?",
       "answer": {
-       "ar": "الْمَاءُ.",
-       "en": "Water."
+       "ar": "لَا مَاءَ فِيهَا.",
+       "en": "There is no water in it."
       }
      },
      {
-      "ar": "كَيْفَ نَصِلُ إِلَى الْخَيْرِ؟",
-      "en": "How do we reach good?",
+      "ar": "مَاذَا نَقُولُ عَنِ السَّائِقِ؟",
+      "en": "What do we say about the driver?",
       "answer": {
-       "ar": "بِالْعَمَلِ.",
-       "en": "Through action."
+       "ar": "لَا سَائِقَ فِي الْعَرَبَةِ.",
+       "en": "There is no driver in the cart."
       }
      },
      {
-      "ar": "مَنْ لَا عُذْرَ لَهُ؟",
-      "en": "Who has no excuse?",
+      "ar": "هَلْ سَبِيلٌ إِلَى السُّوقِ؟",
+      "en": "Is there a way to the market?",
       "answer": {
-       "ar": "مَنْ عَلِمَ وَلَمْ يَعْمَلْ.",
-       "en": "One who knew and did not act."
+       "ar": "لَا سَبِيلَ إِلَيْهِ الْيَوْمَ.",
+       "en": "There is no way to it today."
       }
      },
      {
-      "ar": "هَلْ شَكٌّ فِي هَذَا الدِّينِ؟",
-      "en": "Is there doubt in this religion?",
+      "ar": "مَا لَا بُدَّ مِنْهُ بَعْدَ التَّعَبِ؟",
+      "en": "What is there no escape from after tiredness?",
       "answer": {
-       "ar": "لَا شَكَّ فِيهِ.",
-       "en": "There is no doubt in it."
+       "ar": "الرَّاحَةُ.",
+       "en": "Rest."
+      }
+     },
+     {
+      "ar": "مَا الَّذِي يُعِينُ عَلَى الصَّبْرِ؟",
+      "en": "What helps with patience?",
+      "answer": {
+       "ar": "ذِكْرُ اللهِ.",
+       "en": "Remembrance of Allah."
       }
      },
      {
@@ -32709,22 +32725,32 @@
     "practice": [
      {
       "prompt": {
-       "ar": "اِجْعَلْ جُمْلَةً بِـ «لَا» النَّافِيَةِ لِلْجِنْسِ عَنِ الْكِتَابِ.",
-       "en": "Make a sentence with the genus-negating la about a book."
+       "ar": "اِنْفِ وُجُودَ فَرَسٍ فِي الْحَظِيرَةِ.",
+       "en": "Negate the existence of a horse in the pen."
       },
       "answer": {
-       "ar": "لَا كِتَابَ فِي الْمَكْتَبَةِ.",
-       "en": "There is no book in the library."
+       "ar": "لَا فَرَسَ فِي الْحَظِيرَةِ.",
+       "en": "There is no horse in the pen."
       }
      },
      {
       "prompt": {
-       "ar": "اِنْفِ وُجُودَ حَيَوَانٍ فِي الْبَيْتِ.",
-       "en": "Negate the existence of an animal in the house."
+       "ar": "اِنْفِ وُجُودَ عُشْبٍ فِي الْمَرْعَى.",
+       "en": "Negate the existence of grass in the pasture."
       },
       "answer": {
-       "ar": "لَا حَيَوَانَ فِي الْبَيْتِ.",
-       "en": "There is no animal in the house."
+       "ar": "لَا عُشْبَ فِي الْمَرْعَى.",
+       "en": "There is no grass in the pasture."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "اِنْفِ وُجُودَ مَاءٍ فِي الْقِرْبَةِ.",
+       "en": "Negate the existence of water in the waterskin."
+      },
+      "answer": {
+       "ar": "لَا مَاءَ فِي الْقِرْبَةِ.",
+       "en": "There is no water in the waterskin."
       }
      },
      {
@@ -32759,26 +32785,6 @@
      },
      {
       "prompt": {
-       "ar": "اِنْفِ الرَّحْمَةَ بِلَا رِفْقٍ.",
-       "en": "Negate mercy without gentleness."
-      },
-      "answer": {
-       "ar": "لَا رَحْمَةَ بِلَا رِفْقٍ.",
-       "en": "There is no mercy without gentleness."
-      }
-     },
-     {
-      "prompt": {
-       "ar": "مَا تَقُولُ لِمَنْ يَقُولُ: لَا أَحَدَ فِي الدَّارِ؟",
-       "en": "What do you say to one who says: there is no one in the house?"
-      },
-      "answer": {
-       "ar": "أَحْسَنْتَ، فَهَذَا مِنْ بَابِ «لَا» النَّافِيَةِ لِلْجِنْسِ.",
-       "en": "Well done, for this is of the genus-negating la."
-      }
-     },
-     {
-      "prompt": {
        "ar": "اِنْفِ الْقُوَّةَ بِلَا اللهِ.",
        "en": "Negate power without Allah."
       },
@@ -32786,31 +32792,41 @@
        "ar": "لَا قُوَّةَ إِلَّا بِاللَّهِ.",
        "en": "There is no power except with Allah."
       }
+     },
+     {
+      "prompt": {
+       "ar": "مَا تَقُولُ لِمَنْ يَقُولُ: لَا أَحَدَ فِي الْحَظِيرَةِ؟",
+       "en": "What do you say to one who says: there is no one in the pen?"
+      },
+      "answer": {
+       "ar": "أَحْسَنْتَ، فَهَذَا مِنْ بَابِ «لَا» النَّافِيَةِ لِلْجِنْسِ.",
+       "en": "Well done, for this is of the genus-negating «lā»."
+      }
      }
     ],
     "mistakes": [
      {
-      "wrong": "لَا رَجُلٌ فِي الدَّارِ.",
-      "right": "لَا رَجُلَ فِي الدَّارِ.",
+      "wrong": "لَا فَرَسٌ فِي الْحَظِيرَةِ.",
+      "right": "لَا فَرَسَ فِي الْحَظِيرَةِ.",
       "note": {
-       "ar": "لَا رَجُلَ فِي الدَّارِ.",
-       "en": "There is no man in the house."
+       "ar": "لَا فَرَسَ فِي الْحَظِيرَةِ.",
+       "en": "There is no horse in the pen."
       }
      },
      {
-      "wrong": "لَا حَيَوَانٌ فِي الْحَدِيقَةِ.",
-      "right": "لَا حَيَوَانَ فِي الْحَدِيقَةِ.",
+      "wrong": "لَا عُشْبٌ فِي الْمَرْعَى.",
+      "right": "لَا عُشْبَ فِي الْمَرْعَى.",
       "note": {
-       "ar": "لَا حَيَوَانَ فِي الْحَدِيقَةِ.",
-       "en": "There is no animal in the garden."
+       "ar": "لَا عُشْبَ فِي الْمَرْعَى.",
+       "en": "There is no grass in the pasture."
       }
      },
      {
-      "wrong": "لَا رَحْمَةٌ بِلَا رِفْقٍ.",
-      "right": "لَا رَحْمَةَ بِلَا رِفْقٍ.",
+      "wrong": "لَا مَاءٌ فِي الْقِرْبَةِ.",
+      "right": "لَا مَاءَ فِي الْقِرْبَةِ.",
       "note": {
-       "ar": "لَا رَحْمَةَ بِلَا رِفْقٍ.",
-       "en": "There is no mercy without gentleness."
+       "ar": "لَا مَاءَ فِي الْقِرْبَةِ.",
+       "en": "There is no water in the waterskin."
       }
      },
      {
@@ -32858,12 +32874,12 @@
       "en": "excuse"
      },
      {
-      "ar": "قُوَّة",
-      "en": "power"
+      "ar": "حَظِيرَة",
+      "en": "pen"
      },
      {
-      "ar": "رِفْق",
-      "en": "gentleness"
+      "ar": "عُشْب",
+      "en": "grass"
      }
     ]
    },
@@ -32875,24 +32891,9 @@
       "pron": "lā ilāha illā allāh"
      },
      {
-      "ar": "لَا شَكَّ فِي ذَلِكَ.",
-      "en": "There is no doubt about that.",
-      "pron": "lā shakka fī dhālik"
-     },
-     {
-      "ar": "لَا بُدَّ مِنَ الْعَمَلِ.",
-      "en": "There is no escape from work.",
-      "pron": "lā budda mina al-ʿamal"
-     },
-     {
       "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
       "en": "There is no might and no power except with Allah.",
       "pron": "lā ḥawla wa lā quwwata illā billāh"
-     },
-     {
-      "ar": "لَا رَحْمَةَ بِلَا رِفْقٍ.",
-      "en": "There is no mercy without gentleness.",
-      "pron": "lā raḥmata bilā rifq"
      },
      {
       "ar": "لَا مَانِعَ لِمَا أَعْطَى.",
@@ -32900,24 +32901,35 @@
       "pron": "lā māniʿa limā aʿṭā"
      },
      {
+      "ar": "لَا شَكَّ فِي ذَلِكَ.",
+      "en": "There is no doubt about that.",
+      "pron": "lā shakka fī dhālik"
+     },
+     {
+      "ar": "لَا بُدَّ مِنَ الرَّاحَةِ بَعْدَ التَّعَبِ.",
+      "en": "There is no escape from rest after tiredness.",
+      "pron": "lā budda mina al-rāḥati baʿda al-taʿab"
+     },
+     {
+      "ar": "لَا فَرَسَ فِي الْحَظِيرَةِ.",
+      "en": "There is no horse in the pen.",
+      "pron": "lā farasa fī al-ḥaẓīra"
+     },
+     {
+      "ar": "لَا عُشْبَ فِي الْمَرْعَى.",
+      "en": "There is no grass in the pasture.",
+      "pron": "lā ʿushba fī al-marʿā"
+     },
+     {
       "ar": "لَا عُذْرَ لِلْمُقَصِّرِ.",
       "en": "There is no excuse for the negligent one.",
       "pron": "lā ʿudhra lil-muqaṣṣir"
-     },
-     {
-      "ar": "لَا سَبِيلَ إِلَى ذَلِكَ.",
-      "en": "There is no way to that.",
-      "pron": "lā sabīla ilā dhālik"
      }
     ],
     "lesson": [
      {
-      "ar": "«لَا» النَّافِيَةُ لِلْجِنْسِ تَنْفِي الْحُكْمَ عَنِ الْجِنْسِ كُلِّهِ.",
-      "en": "The la that negates the genus negates the judgement from the whole genus."
-     },
-     {
-      "ar": "فَتَقُولُ: لَا رَجُلَ فِي الدَّارِ، أَيْ لَيْسَ فِيهَا رَجُلٌ وَاحِدٌ.",
-      "en": "You say: there is no man in the house, meaning there is not one man in it."
+      "ar": "فِي الْمَزْرَعَةِ عَمَلٌ كَثِيرٌ، وَلَا رَاحَةَ بِلَا عَمَلٍ.",
+      "en": "On the farm there is much work, and there is no rest without work."
      },
      {
       "ar": "وَقَالَ النَّبِيُّ ﷺ: بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ.",
@@ -32941,28 +32953,32 @@
       "en": "There is none to prevent what He gave, and none to give what He withheld."
      },
      {
-      "ar": "وَلَا رَحْمَةَ بِلَا رِفْقٍ بِالْحَيَوَانِ.",
-      "en": "There is no mercy without gentleness to animals."
+      "ar": "وَفِي الْمَزْرَعَةِ نَقُولُ: لَا فَرَسَ فِي الْحَظِيرَةِ، وَلَا عُشْبَ فِي الْمَرْعَى.",
+      "en": "On the farm we say: there is no horse in the pen, and no grass in the pasture."
      },
      {
-      "ar": "فَلَا حَيَوَانَ يَصْبِرُ عَلَى الْعَطَشِ طَوِيلًا.",
-      "en": "No animal bears thirst for long."
+      "ar": "وَنَقُولُ: لَا مَاءَ فِي الْقِرْبَةِ، وَلَا ظِلَّ فِي الْحَقْلِ.",
+      "en": "We say: there is no water in the waterskin, and no shade in the field."
      },
      {
-      "ar": "وَلَا بُدَّ مِنْ مَاءٍ فِي كُلِّ يَوْمٍ.",
-      "en": "There is no escape from water every day."
+      "ar": "وَنَقُولُ: لَا سَائِقَ فِي الْعَرَبَةِ، وَلَا سَبِيلَ إِلَى السُّوقِ.",
+      "en": "We say: there is no driver in the cart, and no way to the market."
      },
      {
-      "ar": "وَلَا سَبِيلَ إِلَى الْخَيْرِ إِلَّا بِالْعَمَلِ.",
-      "en": "There is no way to good except through action."
+      "ar": "وَلَا بُدَّ مِنَ الصَّبْرِ، فَالصَّبْرُ مِفْتَاحُ الْفَرَجِ.",
+      "en": "There is no escape from patience, for patience is the key of relief."
+     },
+     {
+      "ar": "وَلَا شَكَّ أَنَّ الرِّعَايَةَ أَمَانَةٌ.",
+      "en": "There is no doubt that care is a trust."
      },
      {
       "ar": "وَلَا عُذْرَ لِمَنْ عَلِمَ وَلَمْ يَعْمَلْ.",
       "en": "And there is no excuse for one who knew and did not act."
      },
      {
-      "ar": "فَقُلْ: لَا شَكَّ فِي هَذَا الدِّينِ.",
-      "en": "So say: there is no doubt in this religion."
+      "ar": "فَقُلْ: لَا إِلَهَ إِلَّا اللَّهُ، وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
+      "en": "So say: there is no god but Allah, and there is no power except with Allah."
      },
      {
       "ar": "وَلَا طَرِيقَ إِلَى الْجَنَّةِ إِلَّا بِطَاعَةِ اللهِ.",
@@ -32972,28 +32988,6 @@
     "questions": [
      {
       "prompt": {
-       "ar": "مَا تَنْفِي «لَا» النَّافِيَةُ لِلْجِنْسِ؟",
-       "en": "What does the la that negates the genus negate?"
-      },
-      "options": [],
-      "answer": {
-       "ar": "الْحُكْمَ عَنِ الْجِنْسِ كُلِّهِ.",
-       "en": "The judgement from the whole genus."
-      }
-     },
-     {
-      "prompt": {
-       "ar": "مَا مَعْنَى: لَا رَجُلَ فِي الدَّارِ؟",
-       "en": "What does: there is no man in the house, mean?"
-      },
-      "options": [],
-      "answer": {
-       "ar": "لَيْسَ فِيهَا رَجُلٌ وَاحِدٌ.",
-       "en": "There is not one man in it."
-      }
-     },
-     {
-      "prompt": {
        "ar": "مَا الْحَدِيثُ فِي الدَّرْسِ؟",
        "en": "What is the hadith in the lesson?"
       },
@@ -33001,6 +32995,17 @@
       "answer": {
        "ar": "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ.",
        "en": "Islam is built on five."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَوَّلُ الْأَرْكَانِ؟",
+       "en": "What is the first of the pillars?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "شَهَادَةُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ.",
+       "en": "The testimony that there is no god but Allah."
       }
      },
      {
@@ -33038,68 +33043,79 @@
      },
      {
       "prompt": {
-       "ar": "هَلْ رَحْمَةٌ بِلَا رِفْقٍ؟",
-       "en": "Is there mercy without gentleness?"
+       "ar": "مَاذَا نَقُولُ عَنِ الْفَرَسِ فِي الْحَظِيرَةِ؟",
+       "en": "What do we say about the horse in the pen?"
       },
       "options": [],
       "answer": {
-       "ar": "لَا، فَلَا رَحْمَةَ بِلَا رِفْقٍ.",
-       "en": "No, for there is no mercy without gentleness."
+       "ar": "لَا فَرَسَ فِي الْحَظِيرَةِ.",
+       "en": "There is no horse in the pen."
       }
      },
      {
       "prompt": {
-       "ar": "هَلْ يَصْبِرُ الْحَيَوَانُ عَلَى الْعَطَشِ طَوِيلًا؟",
-       "en": "Does the animal bear thirst for long?"
+       "ar": "وَمَاذَا نَقُولُ عَنِ الْعُشْبِ؟",
+       "en": "And what do we say about the grass?"
       },
       "options": [],
       "answer": {
-       "ar": "لَا، فَلَا حَيَوَانَ يَصْبِرُ طَوِيلًا.",
-       "en": "No, for no animal bears it long."
+       "ar": "لَا عُشْبَ فِي الْمَرْعَى.",
+       "en": "There is no grass in the pasture."
       }
      },
      {
       "prompt": {
-       "ar": "مَاذَا لَا بُدَّ مِنْهُ كُلَّ يَوْمٍ؟",
-       "en": "What is there no escape from every day?"
+       "ar": "مَاذَا فِي الْقِرْبَةِ؟",
+       "en": "What is in the waterskin?"
       },
       "options": [],
       "answer": {
-       "ar": "الْمَاءُ.",
-       "en": "Water."
+       "ar": "لَا مَاءَ فِيهَا.",
+       "en": "There is no water in it."
       }
      },
      {
       "prompt": {
-       "ar": "كَيْفَ نَصِلُ إِلَى الْخَيْرِ؟",
-       "en": "How do we reach good?"
+       "ar": "مَاذَا نَقُولُ عَنِ السَّائِقِ؟",
+       "en": "What do we say about the driver?"
       },
       "options": [],
       "answer": {
-       "ar": "بِالْعَمَلِ.",
-       "en": "Through action."
+       "ar": "لَا سَائِقَ فِي الْعَرَبَةِ.",
+       "en": "There is no driver in the cart."
       }
      },
      {
       "prompt": {
-       "ar": "مَنْ لَا عُذْرَ لَهُ؟",
-       "en": "Who has no excuse?"
+       "ar": "هَلْ سَبِيلٌ إِلَى السُّوقِ؟",
+       "en": "Is there a way to the market?"
       },
       "options": [],
       "answer": {
-       "ar": "مَنْ عَلِمَ وَلَمْ يَعْمَلْ.",
-       "en": "One who knew and did not act."
+       "ar": "لَا سَبِيلَ إِلَيْهِ الْيَوْمَ.",
+       "en": "There is no way to it today."
       }
      },
      {
       "prompt": {
-       "ar": "هَلْ شَكٌّ فِي هَذَا الدِّينِ؟",
-       "en": "Is there doubt in this religion?"
+       "ar": "مَا لَا بُدَّ مِنْهُ بَعْدَ التَّعَبِ؟",
+       "en": "What is there no escape from after tiredness?"
       },
       "options": [],
       "answer": {
-       "ar": "لَا شَكَّ فِيهِ.",
-       "en": "There is no doubt in it."
+       "ar": "الرَّاحَةُ.",
+       "en": "Rest."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الَّذِي يُعِينُ عَلَى الصَّبْرِ؟",
+       "en": "What helps with patience?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "ذِكْرُ اللهِ.",
+       "en": "Remembrance of Allah."
       }
      },
      {
@@ -33115,29 +33131,39 @@
      }
     ],
     "title": {
-     "ar": "لَا رَحْمَةَ بِلَا رِفْقٍ",
-     "en": "There is no mercy without gentleness"
+     "ar": "لَا حَظِيرَةَ بِلَا رِعَايَةٍ",
+     "en": "There is no pen without care"
     }
    },
    "practice": [
     {
      "prompt": {
-      "ar": "اِجْعَلْ جُمْلَةً بِـ «لَا» النَّافِيَةِ لِلْجِنْسِ عَنِ الْكِتَابِ.",
-      "en": "Make a sentence with the genus-negating la about a book."
+      "ar": "اِنْفِ وُجُودَ فَرَسٍ فِي الْحَظِيرَةِ.",
+      "en": "Negate the existence of a horse in the pen."
      },
      "answer": {
-      "ar": "لَا كِتَابَ فِي الْمَكْتَبَةِ.",
-      "en": "There is no book in the library."
+      "ar": "لَا فَرَسَ فِي الْحَظِيرَةِ.",
+      "en": "There is no horse in the pen."
      }
     },
     {
      "prompt": {
-      "ar": "اِنْفِ وُجُودَ حَيَوَانٍ فِي الْبَيْتِ.",
-      "en": "Negate the existence of an animal in the house."
+      "ar": "اِنْفِ وُجُودَ عُشْبٍ فِي الْمَرْعَى.",
+      "en": "Negate the existence of grass in the pasture."
      },
      "answer": {
-      "ar": "لَا حَيَوَانَ فِي الْبَيْتِ.",
-      "en": "There is no animal in the house."
+      "ar": "لَا عُشْبَ فِي الْمَرْعَى.",
+      "en": "There is no grass in the pasture."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اِنْفِ وُجُودَ مَاءٍ فِي الْقِرْبَةِ.",
+      "en": "Negate the existence of water in the waterskin."
+     },
+     "answer": {
+      "ar": "لَا مَاءَ فِي الْقِرْبَةِ.",
+      "en": "There is no water in the waterskin."
      }
     },
     {
@@ -33172,26 +33198,6 @@
     },
     {
      "prompt": {
-      "ar": "اِنْفِ الرَّحْمَةَ بِلَا رِفْقٍ.",
-      "en": "Negate mercy without gentleness."
-     },
-     "answer": {
-      "ar": "لَا رَحْمَةَ بِلَا رِفْقٍ.",
-      "en": "There is no mercy without gentleness."
-     }
-    },
-    {
-     "prompt": {
-      "ar": "مَا تَقُولُ لِمَنْ يَقُولُ: لَا أَحَدَ فِي الدَّارِ؟",
-      "en": "What do you say to one who says: there is no one in the house?"
-     },
-     "answer": {
-      "ar": "أَحْسَنْتَ، فَهَذَا مِنْ بَابِ «لَا» النَّافِيَةِ لِلْجِنْسِ.",
-      "en": "Well done, for this is of the genus-negating la."
-     }
-    },
-    {
-     "prompt": {
       "ar": "اِنْفِ الْقُوَّةَ بِلَا اللهِ.",
       "en": "Negate power without Allah."
      },
@@ -33199,31 +33205,41 @@
       "ar": "لَا قُوَّةَ إِلَّا بِاللَّهِ.",
       "en": "There is no power except with Allah."
      }
+    },
+    {
+     "prompt": {
+      "ar": "مَا تَقُولُ لِمَنْ يَقُولُ: لَا أَحَدَ فِي الْحَظِيرَةِ؟",
+      "en": "What do you say to one who says: there is no one in the pen?"
+     },
+     "answer": {
+      "ar": "أَحْسَنْتَ، فَهَذَا مِنْ بَابِ «لَا» النَّافِيَةِ لِلْجِنْسِ.",
+      "en": "Well done, for this is of the genus-negating «lā»."
+     }
     }
    ],
    "mistakes": [
     {
-     "wrong": "لَا رَجُلٌ فِي الدَّارِ.",
-     "right": "لَا رَجُلَ فِي الدَّارِ.",
+     "wrong": "لَا فَرَسٌ فِي الْحَظِيرَةِ.",
+     "right": "لَا فَرَسَ فِي الْحَظِيرَةِ.",
      "note": {
-      "ar": "لَا رَجُلَ فِي الدَّارِ.",
-      "en": "There is no man in the house."
+      "ar": "لَا فَرَسَ فِي الْحَظِيرَةِ.",
+      "en": "There is no horse in the pen."
      }
     },
     {
-     "wrong": "لَا حَيَوَانٌ فِي الْحَدِيقَةِ.",
-     "right": "لَا حَيَوَانَ فِي الْحَدِيقَةِ.",
+     "wrong": "لَا عُشْبٌ فِي الْمَرْعَى.",
+     "right": "لَا عُشْبَ فِي الْمَرْعَى.",
      "note": {
-      "ar": "لَا حَيَوَانَ فِي الْحَدِيقَةِ.",
-      "en": "There is no animal in the garden."
+      "ar": "لَا عُشْبَ فِي الْمَرْعَى.",
+      "en": "There is no grass in the pasture."
      }
     },
     {
-     "wrong": "لَا رَحْمَةٌ بِلَا رِفْقٍ.",
-     "right": "لَا رَحْمَةَ بِلَا رِفْقٍ.",
+     "wrong": "لَا مَاءٌ فِي الْقِرْبَةِ.",
+     "right": "لَا مَاءَ فِي الْقِرْبَةِ.",
      "note": {
-      "ar": "لَا رَحْمَةَ بِلَا رِفْقٍ.",
-      "en": "There is no mercy without gentleness."
+      "ar": "لَا مَاءَ فِي الْقِرْبَةِ.",
+      "en": "There is no water in the waterskin."
      }
     },
     {
@@ -33237,12 +33253,8 @@
    ],
    "extra_text": [
     {
-     "ar": "«لَا» النَّافِيَةُ لِلْجِنْسِ تَنْفِي الْحُكْمَ عَنِ الْجِنْسِ كُلِّهِ.",
-     "en": "The la that negates the genus negates the judgement from the whole genus."
-    },
-    {
-     "ar": "فَتَقُولُ: لَا رَجُلَ فِي الدَّارِ، أَيْ لَيْسَ فِيهَا رَجُلٌ وَاحِدٌ.",
-     "en": "You say: there is no man in the house, meaning there is not one man in it."
+     "ar": "فِي الْمَزْرَعَةِ عَمَلٌ كَثِيرٌ، وَلَا رَاحَةَ بِلَا عَمَلٍ.",
+     "en": "On the farm there is much work, and there is no rest without work."
     },
     {
      "ar": "وَقَالَ النَّبِيُّ ﷺ: بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ.",
@@ -33266,28 +33278,32 @@
      "en": "There is none to prevent what He gave, and none to give what He withheld."
     },
     {
-     "ar": "وَلَا رَحْمَةَ بِلَا رِفْقٍ بِالْحَيَوَانِ.",
-     "en": "There is no mercy without gentleness to animals."
+     "ar": "وَفِي الْمَزْرَعَةِ نَقُولُ: لَا فَرَسَ فِي الْحَظِيرَةِ، وَلَا عُشْبَ فِي الْمَرْعَى.",
+     "en": "On the farm we say: there is no horse in the pen, and no grass in the pasture."
     },
     {
-     "ar": "فَلَا حَيَوَانَ يَصْبِرُ عَلَى الْعَطَشِ طَوِيلًا.",
-     "en": "No animal bears thirst for long."
+     "ar": "وَنَقُولُ: لَا مَاءَ فِي الْقِرْبَةِ، وَلَا ظِلَّ فِي الْحَقْلِ.",
+     "en": "We say: there is no water in the waterskin, and no shade in the field."
     },
     {
-     "ar": "وَلَا بُدَّ مِنْ مَاءٍ فِي كُلِّ يَوْمٍ.",
-     "en": "There is no escape from water every day."
+     "ar": "وَنَقُولُ: لَا سَائِقَ فِي الْعَرَبَةِ، وَلَا سَبِيلَ إِلَى السُّوقِ.",
+     "en": "We say: there is no driver in the cart, and no way to the market."
     },
     {
-     "ar": "وَلَا سَبِيلَ إِلَى الْخَيْرِ إِلَّا بِالْعَمَلِ.",
-     "en": "There is no way to good except through action."
+     "ar": "وَلَا بُدَّ مِنَ الصَّبْرِ، فَالصَّبْرُ مِفْتَاحُ الْفَرَجِ.",
+     "en": "There is no escape from patience, for patience is the key of relief."
+    },
+    {
+     "ar": "وَلَا شَكَّ أَنَّ الرِّعَايَةَ أَمَانَةٌ.",
+     "en": "There is no doubt that care is a trust."
     },
     {
      "ar": "وَلَا عُذْرَ لِمَنْ عَلِمَ وَلَمْ يَعْمَلْ.",
      "en": "And there is no excuse for one who knew and did not act."
     },
     {
-     "ar": "فَقُلْ: لَا شَكَّ فِي هَذَا الدِّينِ.",
-     "en": "So say: there is no doubt in this religion."
+     "ar": "فَقُلْ: لَا إِلَهَ إِلَّا اللَّهُ، وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
+     "en": "So say: there is no god but Allah, and there is no power except with Allah."
     },
     {
      "ar": "وَلَا طَرِيقَ إِلَى الْجَنَّةِ إِلَّا بِطَاعَةِ اللهِ.",
