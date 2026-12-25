@@ -1,7 +1,7 @@
 {
  "schema": "arabic-course/2",
  "version": "2.0",
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "level": "C1",
  "levelTitle": {
   "ar": "المُسْتَوَى الخَامِس: المُتَقَدِّم",
@@ -1008,7 +1008,12 @@
     "surahAr": "سُورَةُ الذَّارِيَاتِ",
     "ayah": 58,
     "ar": "إِنَّ ٱللَّهَ هُوَ ٱلرَّزَّاقُ ذُو ٱلْقُوَّةِ ٱلْمَتِينُ",
-    "en": "Indeed, it is Allah who is the Provider, the Lord of Might, the Firm."
+    "en": "Indeed, it is Allah who is the Provider, the Lord of Might, the Firm.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/51/58"
+    }
    },
    "review": {
     "words": [
@@ -1374,9 +1379,252 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "ضَرَر",
+      "en": "harm",
+      "pron": "ḍarar"
+     },
+     {
+      "ar": "ضِرَار",
+      "en": "returning harm for harm",
+      "pron": "ḍirār"
+     },
+     {
+      "ar": "تَدْخِين",
+      "en": "smoking",
+      "pron": "tadkhīn"
+     },
+     {
+      "ar": "سُمّ",
+      "en": "poison",
+      "pron": "summ"
+     },
+     {
+      "ar": "رِئَة",
+      "en": "lung",
+      "pron": "riʾa"
+     },
+     {
+      "ar": "نَفَس",
+      "en": "breath",
+      "pron": "nafas"
+     },
+     {
+      "ar": "أَذِيَّة",
+      "en": "injury, annoyance",
+      "pron": "adhiyya"
+     },
+     {
+      "ar": "حُرْمَة",
+      "en": "sanctity",
+      "pron": "ḥurma"
+     },
+     {
+      "ar": "إِثْم",
+      "en": "sin",
+      "pron": "ithm"
+     },
+     {
+      "ar": "تَوْبَة",
+      "en": "repentance",
+      "pron": "tawba"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "التَّدْخِينُ ضَرَرٌ يَرْجِعُ إِلَى صَاحِبِهِ أَوَّلًا، ثُمَّ يَمْتَدُّ إِلَى مَنْ حَوْلَهُ.",
+      "en": "Smoking is a harm that comes back first to the one who does it, then reaches those around him."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «وَلَا تُلْقُوا بِأَيْدِيكُمْ إِلَى التَّهْلُكَةِ».",
+      "en": "Allah said: \"And do not throw yourselves with your own hands into destruction.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/2/195"
+      }
+     },
+     {
+      "ar": "نَهَى اللهُ الإِنْسَانَ أَنْ يَكُونَ سَبَبَ هَلَاكِ نَفْسِهِ، وَالتَّدْخِينُ مِنْ ذَلِكَ.",
+      "en": "Allah forbade a man to be the cause of his own ruin, and smoking is of that."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «تَرَى الْمُؤْمِنِينَ فِي تَرَاحُمِهِمْ وَتَوَادِّهِمْ وَتَعَاطُفِهِمْ كَمَثَلِ الْجَسَدِ، إِذَا اشْتَكَى عُضْوًا تَدَاعَى لَهُ سَائِرُ جَسَدِهِ بِالسَّهَرِ وَالْحُمَّى».",
+      "en": "The Prophet ﷺ said: \"You see the believers in their mercy, love and kindness like one body: when one limb complains, the rest of the body answers with sleeplessness and fever.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:6011"
+      }
+     },
+     {
+      "ar": "فَجَعَلَ النَّبِيُّ ﷺ المُؤْمِنِينَ جَسَدًا وَاحِدًا، وَدُخَانُ السِّيجَارَةِ يُؤْذِي الجَارَ وَالزَّوْجَةَ وَالوَلَدَ.",
+      "en": "The Prophet ﷺ made the believers one body, and cigarette smoke harms the neighbour, the wife and the child."
+     },
+     {
+      "ar": "وَالجَسَدُ أَمَانَةٌ عِنْدَ الإِنْسَانِ، وَالصِّحَّةُ نِعْمَةٌ، وَحِفْظُهُمَا مِنَ الشُّكْرِ.",
+      "en": "The body is a trust with a man, health is a blessing, and guarding them is part of thankfulness."
+     },
+     {
+      "ar": "فَمَنْ كَانَ يُدَخِّنُ فَلْيَعْزِمْ عَلَى التَّرْكِ، وَلْيَسْتَعِنْ بِاللهِ، وَلْيَصْبِرْ عَلَى شِدَّةِ الأَيَّامِ الأُولَى.",
+      "en": "Whoever smokes should resolve to stop, ask Allah for help, and be patient through the first hard days."
+     },
+     {
+      "ar": "وَمَنْ تَرَكَهُ لِلَّهِ عَوَّضَهُ اللهُ خَيْرًا فِي بَدَنِهِ وَمَالِهِ وَقَلْبِهِ.",
+      "en": "Whoever leaves it for Allah, Allah repays him with good in his body, his wealth and his heart."
+     },
+     {
+      "ar": "وَلَا يَجْلِسُ المُدَخِّنُ بَيْنَ النَّاسِ يُؤْذِيهِمْ بِدُخَانِهِ، فَالأَذَى لَيْسَ حَقًّا لَهُ.",
+      "en": "A smoker should not sit among people harming them with his smoke, for harm is not his right."
+     },
+     {
+      "ar": "وَنَصِيحَةُ المُدَخِّنِ تَكُونُ بِرِفْقٍ لَا بِتَعْيِيرٍ، وَبِدُعَاءٍ لَا بِاسْتِعْلَاءٍ.",
+      "en": "Advice to a smoker is given with gentleness, not with shaming, and with prayer, not with superiority."
+     },
+     {
+      "ar": "وَالمُجْتَمِعُ يَحْمِي ضَعِيفَهُ وَصَغِيرَهُ مِنْ كُلِّ مَا يُؤْذِيهِ.",
+      "en": "A community protects its weak and its young from everything that harms them."
+     },
+     {
+      "ar": "فَاحْفَظْ نَفَسَكَ وَمَنْ حَوْلَكَ، فَإِنَّ الأَذَى لَا يَكُونُ طَاعَةً وَلَا مُرُوءَةً.",
+      "en": "So guard your breath and those around you, for harm is neither obedience nor manliness."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "إِلَى مَنْ يَرْجِعُ ضَرَرُ التَّدْخِينِ أَوَّلًا؟",
+       "en": "To whom does the harm of smoking return first?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "إِلَى صَاحِبِهِ، ثُمَّ يَمْتَدُّ إِلَى مَنْ حَوْلَهُ.",
+       "en": "To the one who does it, then it reaches those around him."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا نَهَى اللهُ عَنْهُ فِي الآيَةِ؟",
+       "en": "What did Allah forbid in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَهَى أَنْ نُلْقِيَ بِأَيْدِينَا إِلَى التَّهْلُكَةِ.",
+       "en": "He forbade us to throw ourselves with our own hands into destruction."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ شَبَّهَ النَّبِيُّ ﷺ المُؤْمِنِينَ؟",
+       "en": "To what did the Prophet ﷺ compare the believers?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "شَبَّهَهُمْ بِالجَسَدِ الوَاحِدِ.",
+       "en": "He compared them to one body."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يَحْدُثُ لِلْجَسَدِ إِذَا اشْتَكَى عُضْوٌ مِنْهُ؟",
+       "en": "What happens to the body when one of its limbs complains?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تَدَاعَى لَهُ سَائِرُ الجَسَدِ بِالسَّهَرِ وَالحُمَّى.",
+       "en": "The rest of the body answers with sleeplessness and fever."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَنْ يُؤْذِيهِمُ المُدَخِّنُ بِدُخَانِهِ؟",
+       "en": "Whom does a smoker harm with his smoke?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الجَارَ وَالزَّوْجَةَ وَالوَلَدَ.",
+       "en": "The neighbour, the wife and the child."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ وَصَفَ الدَّرْسُ الجَسَدَ وَالصِّحَّةَ؟",
+       "en": "How did the lesson describe the body and health?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الجَسَدُ أَمَانَةٌ وَالصِّحَّةُ نِعْمَةٌ.",
+       "en": "The body is a trust and health is a blessing."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يَفْعَلُ مَنْ أَرَادَ تَرْكَ التَّدْخِينِ؟",
+       "en": "What should one who wants to stop smoking do?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَعْزِمُ عَلَى التَّرْكِ، وَيَسْتَعِينُ بِاللهِ، وَيَصْبِرُ.",
+       "en": "He resolves to stop, asks Allah for help, and is patient."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يُعْطِي اللهُ مَنْ تَرَكَ التَّدْخِينَ لَهُ؟",
+       "en": "What does Allah give one who leaves smoking for Him?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُعَوِّضُهُ خَيْرًا فِي بَدَنِهِ وَمَالِهِ وَقَلْبِهِ.",
+       "en": "He repays him with good in his body, wealth and heart."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيَجْلِسُ المُدَخِّنُ بَيْنَ النَّاسِ يُؤْذِيهِمْ؟",
+       "en": "Should a smoker sit among people harming them?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، لِأَنَّ الأَذَى لَيْسَ حَقًّا لَهُ.",
+       "en": "No, because harm is not his right."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تَكُونُ نَصِيحَةُ المُدَخِّنِ؟",
+       "en": "How should advice be given to a smoker?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِرِفْقٍ لَا بِتَعْيِيرٍ، وَبِدُعَاءٍ لَا بِاسْتِعْلَاءٍ.",
+       "en": "With gentleness not shaming, and with prayer not superiority."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا وَاجِبُ المُجْتَمِعِ نَحْوَ ضَعِيفِهِ وَصَغِيرِهِ؟",
+       "en": "What is the duty of a community towards its weak and young?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ يَحْمِيَهُمْ مِنْ كُلِّ مَا يُؤْذِيهِمْ.",
+       "en": "To protect them from everything that harms them."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ يَكُونُ الأَذَى طَاعَةً أَوْ مُرُوءَةً؟",
+       "en": "Is harm ever obedience or manliness?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، الأَذَى لَا يَكُونُ طَاعَةً وَلَا مُرُوءَةً.",
+       "en": "No, harm is neither obedience nor manliness."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 30,
@@ -2388,7 +2636,12 @@
     "surahAr": "سُورَةُ آلِ عِمۡرَانَ",
     "ayah": 96,
     "ar": "إِنَّ أَوَّلَ بَيْتٍۢ وُضِعَ لِلنَّاسِ لَلَّذِى بِبَكَّةَ مُبَارَكًۭا وَهُدًۭى لِّلْعَٰلَمِينَ",
-    "en": "Indeed, the first House established for mankind was that at Makkah, blessed and a guidance for the worlds."
+    "en": "Indeed, the first House established for mankind was that at Makkah, blessed and a guidance for the worlds.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/3/96"
+    }
    },
    "review": {
     "words": [
@@ -2796,9 +3049,252 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "رَاحَة",
+      "en": "rest",
+      "pron": "rāḥa"
+     },
+     {
+      "ar": "تَرْوِيح",
+      "en": "relaxation, recreation",
+      "pron": "tarwīḥ"
+     },
+     {
+      "ar": "فَرَاغ",
+      "en": "free time",
+      "pron": "farāgh"
+     },
+     {
+      "ar": "نُزْهَة",
+      "en": "outing, picnic",
+      "pron": "nuzha"
+     },
+     {
+      "ar": "رِحْلَة",
+      "en": "journey",
+      "pron": "riḥla"
+     },
+     {
+      "ar": "هِوَايَة",
+      "en": "hobby",
+      "pron": "hiwāya"
+     },
+     {
+      "ar": "تَعَب",
+      "en": "fatigue",
+      "pron": "taʿab"
+     },
+     {
+      "ar": "مِيزَان",
+      "en": "balance",
+      "pron": "mīzān"
+     },
+     {
+      "ar": "قَصْد",
+      "en": "intention, aim",
+      "pron": "qaṣd"
+     },
+     {
+      "ar": "اعْتِدَال",
+      "en": "moderation",
+      "pron": "iʿtidāl"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الرَّاحَةُ لَيْسَتْ تَضْيِيعًا لِلْوَقْتِ، بَلْ قُوَّةٌ لِلْعَمَلِ الَّذِي بَعْدَهَا.",
+      "en": "Rest is not a waste of time; it is strength for the work that comes after it."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «فَإِذَا قُضِيَتِ الصَّلَاةُ فَانْتَشِرُوا فِي الْأَرْضِ وَابْتَغُوا مِنْ فَضْلِ اللهِ وَاذْكُرُوا اللهَ كَثِيرًا لَعَلَّكُمْ تُفْلِحُونَ».",
+      "en": "Allah said: \"And when the prayer has been concluded, disperse within the land and seek from the bounty of Allah, and remember Allah often that you may succeed.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/62/10"
+      }
+     },
+     {
+      "ar": "فَالدُّنْيَا مَيْدَانُ عَمَلٍ وَسَعْيٍ، وَالذِّكْرُ يَحْفَظُ القَلْبَ وَسَطَ السَّعْيِ.",
+      "en": "The world is a field of work and effort, and remembrance keeps the heart safe in the middle of that effort."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ لِعَبْدِ اللهِ بْنِ عَمْرٍو: «فَإِنَّ لِجَسَدِكَ عَلَيْكَ حَقًّا، وَإِنَّ لِعَيْنِكَ عَلَيْكَ حَقًّا، وَإِنَّ لِزَوْجِكَ عَلَيْكَ حَقًّا».",
+      "en": "The Prophet ﷺ said to Abdullah ibn Amr: \"Your body has a right over you, your eye has a right over you, and your wife has a right over you.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:1975"
+      }
+     },
+     {
+      "ar": "فَعَلَّمَهُ النَّبِيُّ ﷺ أَنْ يُوَازِنَ بَيْنَ الصِّيَامِ وَالقِيَامِ وَالنَّوْمِ وَحَقِّ الأَهْلِ.",
+      "en": "The Prophet ﷺ taught him to balance fasting, night prayer, sleep and the rights of his family."
+     },
+     {
+      "ar": "وَالتَّرْوِيحُ عَنِ النَّفْسِ يَكُونُ بِمُبَاحٍ: رِيَاضَةٍ، أَوْ زِيَارَةٍ، أَوْ حَدِيثٍ طَيِّبٍ مَعَ الأَصْحَابِ.",
+      "en": "Recreation is with what is permitted: exercise, a visit, or good talk with friends."
+     },
+     {
+      "ar": "وَلَا تَكُونُ الرَّاحَةُ فِي حَرَامٍ، وَلَا فِيمَا يُضَيِّعُ الصَّلَاةَ أَوْ الوَاجِبَ.",
+      "en": "Rest is never in what is forbidden, nor in what wastes the prayer or a duty."
+     },
+     {
+      "ar": "وَالنُّزْهَةُ فِي الطَّبِيعَةِ تَدْعُو إِلَى التَّفَكُّرِ فِي خَلْقِ اللهِ وَفِي نِعَمِهِ.",
+      "en": "An outing in nature invites reflection on Allah's creation and His blessings."
+     },
+     {
+      "ar": "وَالمِزَاحُ يَكُونُ مُعْتَدِلًا، فَالإِسْرَافُ فِيهِ يُذْهِبُ الوَقَارَ وَيُقْسِي القَلْبَ.",
+      "en": "Joking stays moderate; excess in it takes away dignity and hardens the heart."
+     },
+     {
+      "ar": "وَيُعِينُ عَلَى ذَلِكَ أَنْ يَكُونَ لِلْإِنْسَانِ هِوَايَةٌ نَافِعَةٌ يَشْغَلُ بِهَا فَرَاغَهُ.",
+      "en": "It helps a man to have a useful hobby with which he fills his free time."
+     },
+     {
+      "ar": "فَخَيْرُ الرَّاحَةِ مَا أَعَانَ عَلَى الطَّاعَةِ، وَشَرُّ الرَّاحَةِ مَا أَضَاعَ الوَاجِبَ.",
+      "en": "The best rest is what helps towards obedience, and the worst rest is what wastes a duty."
+     },
+     {
+      "ar": "فَأَعْطِ نَفْسَكَ حَقَّهَا بِلَا إِسْرَافٍ وَلَا تَقْصِيرٍ، وَاجْعَلْ قَصْدَكَ فِي الرَّاحَةِ القُوَّةَ عَلَى الخَيْرِ.",
+      "en": "So give yourself its right without excess or neglect, and make your aim in rest strength for good."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا الرَّاحَةُ فِي نَظَرِ الدَّرْسِ: تَضْيِيعٌ أَمْ قُوَّةٌ؟",
+       "en": "In this lesson, is rest a waste or strength?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "هِيَ قُوَّةٌ لِلْعَمَلِ الَّذِي بَعْدَهَا.",
+       "en": "It is strength for the work that comes after it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا أَمَرَ اللهُ بِهِ بَعْدَ الصَّلَاةِ فِي الآيَةِ؟",
+       "en": "What did Allah command after the prayer in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَمَرَ بِالاِنْتِشَارِ فِي الأَرْضِ وَطَلَبِ الفَضْلِ وَذِكْرِ اللهِ كَثِيرًا.",
+       "en": "He commanded spreading in the land, seeking His bounty, and remembering Him often."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا يُذْكَرُ اللهُ وَسَطَ السَّعْيِ؟",
+       "en": "Why is Allah remembered in the middle of effort?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِأَنَّ الذِّكْرَ يَحْفَظُ القَلْبَ.",
+       "en": "Because remembrance keeps the heart safe."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ لِعَبْدِ اللهِ بْنِ عَمْرٍو عَنْ جَسَدِهِ وَعَيْنِهِ؟",
+       "en": "What did the Prophet ﷺ tell Abdullah ibn Amr about his body and his eye?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "إِنَّ لِجَسَدِهِ عَلَيْهِ حَقًّا، وَإِنَّ لِعَيْنِهِ عَلَيْهِ حَقًّا.",
+       "en": "That his body has a right over him, and his eye has a right over him."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا عَلَّمَهُ النَّبِيُّ ﷺ أَنْ يُوَازِنَ بَيْنَهُ؟",
+       "en": "What did the Prophet ﷺ teach him to balance?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بَيْنَ الصِّيَامِ وَالقِيَامِ وَالنَّوْمِ وَحَقِّ الأَهْلِ.",
+       "en": "Between fasting, night prayer, sleep and the rights of his family."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ يَكُونُ التَّرْوِيحُ عَنِ النَّفْسِ؟",
+       "en": "With what is recreation done?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِمُبَاحٍ: رِيَاضَةٍ أَوْ زِيَارَةٍ أَوْ حَدِيثٍ طَيِّبٍ.",
+       "en": "With what is permitted: exercise, a visit, or good talk."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَتَكُونُ الرَّاحَةُ فِي حَرَامٍ أَوْ فِيمَا يُضَيِّعُ الوَاجِبَ؟",
+       "en": "Is rest ever in what is forbidden or wastes a duty?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، الرَّاحَةُ لَا تَكُونُ فِي حَرَامٍ وَلَا فِيمَا يُضَيِّعُ الوَاجِبَ.",
+       "en": "No, rest is never in the forbidden or in what wastes a duty."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "إِلَامَ تَدْعُو النُّزْهَةُ فِي الطَّبِيعَةِ؟",
+       "en": "What does an outing in nature invite?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تَدْعُو إِلَى التَّفَكُّرِ فِي خَلْقِ اللهِ وَنِعَمِهِ.",
+       "en": "It invites reflection on Allah's creation and blessings."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يَكُونُ المِزَاحُ؟",
+       "en": "How should joking be?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مُعْتَدِلًا، فَالإِسْرَافُ فِيهِ يُذْهِبُ الوَقَارَ وَيُقْسِي القَلْبَ.",
+       "en": "Moderate; excess in it takes away dignity and hardens the heart."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الَّذِي يُعِينُ الإِنْسَانَ عَلَى حُسْنِ اسْتِعْمَالِ فَرَاغِهِ؟",
+       "en": "What helps a man use his free time well?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ يَكُونَ لَهُ هِوَايَةٌ نَافِعَةٌ.",
+       "en": "That he has a useful hobby."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خَيْرُ الرَّاحَةِ وَمَا شَرُّهَا؟",
+       "en": "What is the best rest and the worst rest?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "خَيْرُهَا مَا أَعَانَ عَلَى الطَّاعَةِ، وَشَرُّهَا مَا أَضَاعَ الوَاجِبَ.",
+       "en": "The best helps towards obedience, the worst wastes a duty."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا قَصْدُ المُؤْمِنِ مِنَ الرَّاحَةِ؟",
+       "en": "What is the believer's aim in rest?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ يَأْخُذَ القُوَّةَ عَلَى الخَيْرِ.",
+       "en": "To take strength for good."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 26,
@@ -3794,7 +4290,12 @@
     "surahAr": "سُورَةُ النُّورِ",
     "ayah": 35,
     "ar": "۞ ٱللَّهُ نُورُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ مَثَلُ نُورِهِۦ كَمِشْكَوٰةٍۢ فِيهَا مِصْبَاحٌ ۖ ٱلْمِصْبَاحُ فِى زُجَاجَةٍ ۖ ٱلزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌۭ دُرِّىٌّۭ يُوقَدُ مِن شَجَرَةٍۢ مُّبَٰرَكَةٍۢ زَيْتُونَةٍۢ لَّا شَرْقِيَّةٍۢ وَلَا غَرْبِيَّةٍۢ يَكَادُ زَيْتُهَا يُضِىٓءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌۭ ۚ نُّورٌ عَلَىٰ نُورٍۢ ۗ يَهْدِى ٱللَّهُ لِنُورِهِۦ مَن يَشَآءُ ۚ وَيَضْرِبُ ٱللَّهُ ٱلْأَمْثَٰلَ لِلنَّاسِ ۗ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌۭ",
-    "en": "Allah is the Light of the heavens and the earth. The example of His light is like a niche within which is a lamp."
+    "en": "Allah is the Light of the heavens and the earth. The example of His light is like a niche within which is a lamp.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/24/35"
+    }
    },
    "review": {
     "words": [
@@ -4202,9 +4703,252 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "زَوْجَة",
+      "en": "wife",
+      "pron": "zawja"
+     },
+     {
+      "ar": "زَوْج",
+      "en": "husband",
+      "pron": "zawj"
+     },
+     {
+      "ar": "خِطْبَة",
+      "en": "engagement, proposal",
+      "pron": "khiṭba"
+     },
+     {
+      "ar": "مَهْر",
+      "en": "bridal gift",
+      "pron": "mahr"
+     },
+     {
+      "ar": "دِين",
+      "en": "religion",
+      "pron": "dīn"
+     },
+     {
+      "ar": "خُلُق",
+      "en": "character",
+      "pron": "khuluq"
+     },
+     {
+      "ar": "كَفَاءَة",
+      "en": "compatibility",
+      "pron": "kafāʾa"
+     },
+     {
+      "ar": "مَشُورَة",
+      "en": "consultation",
+      "pron": "mashūra"
+     },
+     {
+      "ar": "مَوَدَّة",
+      "en": "affection",
+      "pron": "mawadda"
+     },
+     {
+      "ar": "رِضًا",
+      "en": "consent",
+      "pron": "riḍā"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الاِخْتِيَارُ فِي الزَّوَاجِ أَمَانَةٌ، وَأَوَّلُ مَا يُنْظَرُ فِيهِ الدِّينُ وَالخُلُقُ.",
+      "en": "Choosing in marriage is a trust, and the first thing to look at is religion and character."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً».",
+      "en": "Allah said: \"And of His signs is that He created for you from yourselves mates that you may find tranquillity in them, and He placed between you affection and mercy.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/30/21"
+      }
+     },
+     {
+      "ar": "فَالسَّكَانَةُ وَالمَوَدَّةُ وَالرَّحْمَةُ هِيَ بِنَاءُ البَيْتِ الَّذِي أَرَادَهُ اللهُ.",
+      "en": "Tranquillity, affection and mercy are the building of the home Allah intended."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «تُنْكَحُ الْمَرْأَةُ لِأَرْبَعٍ: لِمَالِهَا وَلِحَسَبِهَا وَجَمَالِهَا وَلِدِينِهَا، فَاظْفَرْ بِذَاتِ الدِّينِ تَرِبَتْ يَدَاكَ».",
+      "en": "The Prophet ﷺ said: \"A woman is married for four things: her wealth, her family status, her beauty and her religion. So marry the religious woman.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:5090"
+      }
+     },
+     {
+      "ar": "بَيَّنَ النَّبِيُّ ﷺ أَنَّ النَّاسَ يَنْظُرُونَ إِلَى المَالِ وَالحَسَبِ وَالجَمَالِ، وَأَمَرَ بِالدِّينِ.",
+      "en": "The Prophet ﷺ showed that people look at wealth, status and beauty, and he commanded religion."
+     },
+     {
+      "ar": "فَالدِّينُ أَسَاسُ البَيْتِ، وَالخُلُقُ حِفْظٌ لَهُ بَعْدَ بِنَائِهِ.",
+      "en": "Religion is the foundation of the home, and character guards it after it is built."
+     },
+     {
+      "ar": "وَلَا يُرَدُّ صَاحِبُ خُلُقٍ وَدِينٍ لِقِلَّةِ مَالٍ، فَالمَالُ يَذْهَبُ وَيَبْقَى الخُلُقُ.",
+      "en": "A person of character and religion is not refused for little wealth, for wealth goes and character stays."
+     },
+     {
+      "ar": "وَتُشَاوَرُ الفَتَاةُ فِي نَفْسِهَا، فَلَا تُزَوَّجُ بِغَيْرِ رِضَاهَا.",
+      "en": "The young woman is consulted about herself, and is not married without her consent."
+     },
+     {
+      "ar": "وَالمَهْرُ حَقٌّ لَهَا، لَيْسَ مَيْزَةً وَلَا مُبَاهَاةً بَيْنَ النَّاسِ.",
+      "en": "The bridal gift is her right, not a mark of superiority nor a show among people."
+     },
+     {
+      "ar": "وَيُسْأَلُ عَنْ أَصْلِ البَيْتِ وَسِيرَتِهِ، فَالأَصْلُ الطَّيِّبُ يُعِينُ عَلَى الطَّيِّبِ.",
+      "en": "The family's origin and conduct are asked about, for a good origin helps towards good."
+     },
+     {
+      "ar": "وَالدُّعَاءُ فِي الاِخْتِيَارِ سُنَّةٌ، نَسْأَلُ اللهَ أَنْ يَرْزُقَنَا الزَّوْجَ الصَّالِحَ.",
+      "en": "Prayer in choosing is a practice of the Prophet: we ask Allah for a righteous spouse."
+     },
+     {
+      "ar": "فَاخْتَرْ لِدِينِكَ وَلِدِينِ أَوْلَادِكَ، فَإِنَّ البَيْتَ يُبْنَى بِالخُلُقِ قَبْلَ المَالِ.",
+      "en": "So choose for your religion and the religion of your children, for a home is built on character before wealth."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا أَوَّلُ مَا يُنْظَرُ فِيهِ فِي الاِخْتِيَارِ؟",
+       "en": "What is looked at first in choosing?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الدِّينُ وَالخُلُقُ.",
+       "en": "Religion and character."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الثَّلَاثَةُ الَّتِي جَعَلَهَا اللهُ بَيْنَ الزَّوْجَيْنِ فِي الآيَةِ؟",
+       "en": "What three things did Allah place between the spouses in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "السَّكَانَةُ وَالمَوَدَّةُ وَالرَّحْمَةُ.",
+       "en": "Tranquillity, affection and mercy."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا بِنَاءُ البَيْتِ الَّذِي أَرَادَهُ اللهُ؟",
+       "en": "What is the home Allah intended?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بَيْتٌ فِيهِ سَكَنٌ وَمَوَدَّةٌ وَرَحْمَةٌ.",
+       "en": "A home with tranquillity, affection and mercy."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِأَيِّ أَرْبَعٍ تُنْكَحُ المَرْأَةُ فِي الحَدِيثِ؟",
+       "en": "For which four things is a woman married in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِمَالِهَا وَلِحَسَبِهَا وَجَمَالِهَا وَلِدِينِهَا.",
+       "en": "Her wealth, her status, her beauty and her religion."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ أَمَرَ النَّبِيُّ ﷺ فِي الحَدِيثِ؟",
+       "en": "What did the Prophet ﷺ command in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَمَرَ بِذَاتِ الدِّينِ.",
+       "en": "He commanded marrying the woman of religion."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَسَاسُ البَيْتِ وَمَا الَّذِي يَحْفَظُهُ بَعْدَ بِنَائِهِ؟",
+       "en": "What is the foundation of the home and what guards it after building?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الأَسَاسُ الدِّينُ، وَالخُلُقُ يَحْفَظُهُ.",
+       "en": "The foundation is religion, and character guards it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيُرَدُّ صَاحِبُ الخُلُقِ لِقِلَّةِ المَالِ؟",
+       "en": "Is a person of character refused for little wealth?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، المَالُ يَذْهَبُ وَيَبْقَى الخُلُقُ.",
+       "en": "No, wealth goes and character stays."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُعَامَلُ الفَتَاةُ فِي الخِطْبَةِ؟",
+       "en": "How is the young woman treated in engagement?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تُشَاوَرُ فِي نَفْسِهَا وَلَا تُزَوَّجُ بِغَيْرِ رِضَاهَا.",
+       "en": "She is consulted about herself and not married without her consent."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا المَهْرُ فِي الدَّرْسِ؟",
+       "en": "What is the bridal gift in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "حَقٌّ لَهَا، لَيْسَ مَيْزَةً وَلَا مُبَاهَاةً.",
+       "en": "Her right, not a mark of superiority nor a show."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الَّذِي يُسْأَلُ عَنْهُ فِي أَصْلِ البَيْتِ؟",
+       "en": "What is asked about the family origin?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُسْأَلُ عَنْ أَصْلِ البَيْتِ وَسِيرَتِهِ.",
+       "en": "The family's origin and conduct are asked about."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حُكْمُ الدُّعَاءِ فِي الاِخْتِيَارِ؟",
+       "en": "What is the ruling on prayer when choosing?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "هُوَ سُنَّةٌ، نَسْأَلُ اللهَ الزَّوْجَ الصَّالِحَ.",
+       "en": "It is a practice of the Prophet; we ask Allah for a righteous spouse."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا نَخْتَارُ لِلدِّينِ قَبْلَ المَالِ؟",
+       "en": "Why do we choose for religion before wealth?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِأَنَّ البَيْتَ يُبْنَى بِالخُلُقِ قَبْلَ المَالِ.",
+       "en": "Because a home is built on character before wealth."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 26,
@@ -5192,7 +5936,12 @@
     "surahAr": "سُورَةُ يسٓ",
     "ayah": 39,
     "ar": "وَٱلْقَمَرَ قَدَّرْنَٰهُ مَنَازِلَ حَتَّىٰ عَادَ كَٱلْعُرْجُونِ ٱلْقَدِيمِ",
-    "en": "And the sun runs to its resting place. That is the decree of the Almighty, the Knowing."
+    "en": "And the moon, We have determined for it phases, until it returns like the old dried date stalk.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/36/39"
+    }
    },
    "review": {
     "words": [
@@ -5600,9 +6349,252 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "مَكَّة",
+      "en": "Makkah",
+      "pron": "Makka"
+     },
+     {
+      "ar": "المَدِينَة",
+      "en": "Madinah",
+      "pron": "al-Madīna"
+     },
+     {
+      "ar": "القُدْس",
+      "en": "Jerusalem",
+      "pron": "al-Quds"
+     },
+     {
+      "ar": "مَسْجِد",
+      "en": "mosque",
+      "pron": "masjid"
+     },
+     {
+      "ar": "حَرَم",
+      "en": "sacred precinct",
+      "pron": "ḥaram"
+     },
+     {
+      "ar": "زِيَارَة",
+      "en": "visit",
+      "pron": "ziyāra"
+     },
+     {
+      "ar": "أَمْن",
+      "en": "security",
+      "pron": "amn"
+     },
+     {
+      "ar": "قِبْلَة",
+      "en": "direction of prayer",
+      "pron": "qibla"
+     },
+     {
+      "ar": "طَوَاف",
+      "en": "circumambulation",
+      "pron": "ṭawāf"
+     },
+     {
+      "ar": "أَدَب",
+      "en": "proper conduct",
+      "pron": "adab"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "لِلْمُسْلِمِينَ ثَلَاثَةُ مَسَاجِدَ عَظِيمَةٌ، لَهَا فِي القَلْبِ مَكَانَةٌ لَا تُشَارِكُهَا فِيهَا بُقْعَةٌ.",
+      "en": "Muslims have three great mosques, whose place in the heart no other spot shares."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «وَإِذْ جَعَلْنَا الْبَيْتَ مَثَابَةً لِلنَّاسِ وَأَمْنًا».",
+      "en": "Allah said: \"And when We made the House a place of return for the people and a place of security.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/2/125"
+      }
+     },
+     {
+      "ar": "جَعَلَ اللهُ البَيْتَ مَرْجِعًا لِلنَّاسِ يَأْتُونَهُ وَلَا يَخَافُونَ فِيهِ.",
+      "en": "Allah made the House a place people return to, coming to it without fear in it."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «لَا تُشَدُّ الرِّحَالُ إِلَّا إِلَى ثَلَاثَةِ مَسَاجِدَ: الْمَسْجِدِ الْحَرَامِ، وَمَسْجِدِ الرَّسُولِ، وَمَسْجِدِ الْأَقْصَى».",
+      "en": "The Prophet ﷺ said: \"Journeys are not undertaken except to three mosques: the Sacred Mosque, the Mosque of the Messenger, and the Farthest Mosque.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:1189"
+      }
+     },
+     {
+      "ar": "فَلَيْسَ فِي الإِسْلَامِ زِيَارَةُ بُقْعَةٍ لِذَاتِهَا، بَلْ لِمَا شَرَعَ اللهُ فِيهَا.",
+      "en": "In Islam a place is not visited for itself, but for what Allah has ordained in it."
+     },
+     {
+      "ar": "وَأَدَبُ الزِّيَارَةِ: طَهَارَةٌ، وَسَكِينَةٌ، وَتَرْكُ الزِّحَامِ وَالأَذَى.",
+      "en": "The conduct of visiting is cleanliness, calm, and leaving aside crowding and harm."
+     },
+     {
+      "ar": "وَالقُدْسُ أَرْضُ الأَنْبِيَاءِ، وَالأَقْصَى أَوَّلُ القِبْلَتَيْنِ وَثَالِثُ المَسَاجِدِ.",
+      "en": "Jerusalem is the land of the prophets, and the Farthest Mosque is the first of the two directions of prayer and the third of the mosques."
+     },
+     {
+      "ar": "وَنُحِبُّ هَذِهِ المُدُنَ بِمَحَبَّةٍ شَرْعِيَّةٍ، لَا بِغُلُوٍّ وَلَا بِتَهْوِيلٍ.",
+      "en": "We love these cities with a love the law defines, not with excess and not with exaggeration."
+     },
+     {
+      "ar": "وَنَحْفَظُ حُرْمَةَ الأَمَاكِنِ، فَمَنْ أَذَى فِي المَسْجِدِ فَقَدْ خَالَفَ الأَدَبَ.",
+      "en": "We guard the sanctity of places, for whoever harms inside a mosque has broken proper conduct."
+     },
+     {
+      "ar": "وَنَحْتَرِمُ أَهْلَ المَدِينَةِ وَزُوَّارَهَا، فَالمَكَانُ يُوقَّرُ بِأَهْلِهِ.",
+      "en": "We respect the people of the city and its visitors, for a place is honoured through its people."
+     },
+     {
+      "ar": "وَالمَسْجِدُ بَيْتُ اللهِ، يُرْفَعُ فِيهِ الصَّوْتُ بِالقُرْآنِ لَا بِاللَّغْوِ.",
+      "en": "The mosque is the house of Allah: the voice raised in it is with the Quran, not with idle talk."
+     },
+     {
+      "ar": "فَزُرْ بِأَدَبٍ، وَصَلِّ بِخُشُوعٍ، وَاحْفَظْ حُرْمَةَ المَكَانِ.",
+      "en": "So visit with good conduct, pray with humility, and guard the sanctity of the place."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "كَمْ مَسْجِدًا عَظِيمًا لِلْمُسْلِمِينَ فِي الدَّرْسِ؟",
+       "en": "How many great mosques do Muslims have in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "ثَلَاثَةُ مَسَاجِدَ.",
+       "en": "Three mosques."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا جَعَلَ اللهُ البَيْتَ لِلنَّاسِ فِي الآيَةِ؟",
+       "en": "What did Allah make the House for the people in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَثَابَةً وَأَمْنًا.",
+       "en": "A place of return and a place of security."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يَأْتِي النَّاسُ إِلَى البَيْتِ؟",
+       "en": "How do people come to the House?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَأْتُونَهُ وَلَا يَخَافُونَ فِيهِ.",
+       "en": "They come to it without fear in it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "إِلَى أَيِّ مَسَاجِدَ تُشَدُّ الرِّحَالُ؟",
+       "en": "To which mosques are journeys undertaken?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الْمَسْجِدِ الحَرَامِ، وَمَسْجِدِ الرَّسُولِ، وَمَسْجِدِ الأَقْصَى.",
+       "en": "The Sacred Mosque, the Mosque of the Messenger, and the Farthest Mosque."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا تُزَارُ البُقْعَةُ فِي الإِسْلَامِ؟",
+       "en": "Why is a place visited in Islam?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِمَا شَرَعَ اللهُ فِيهَا، لَا لِذَاتِهَا.",
+       "en": "For what Allah has ordained in it, not for itself."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَدَبُ الزِّيَارَةِ؟",
+       "en": "What is the conduct of visiting?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "طَهَارَةٌ وَسَكِينَةٌ وَتَرْكُ الزِّحَامِ وَالأَذَى.",
+       "en": "Cleanliness, calm, and leaving crowding and harm."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا مَكَانَةُ الأَقْصَى فِي الإِسْلَامِ؟",
+       "en": "What is the place of the Farthest Mosque in Islam?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "هُوَ أَوَّلُ القِبْلَتَيْنِ وَثَالِثُ المَسَاجِدِ.",
+       "en": "It is the first of the two directions of prayer and the third of the mosques."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ نُحِبُّ هَذِهِ المُدُنَ؟",
+       "en": "How do we love these cities?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِمَحَبَّةٍ شَرْعِيَّةٍ بِلَا غُلُوٍّ وَلَا تَهْوِيلٍ.",
+       "en": "With a love the law defines, without excess or exaggeration."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حُكْمُ مَنْ أَذَى فِي المَسْجِدِ؟",
+       "en": "What of one who harms inside the mosque?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "قَدْ خَالَفَ الأَدَبَ وَنَقَصَ حُرْمَةَ المَكَانِ.",
+       "en": "He has broken proper conduct and diminished the sanctity of the place."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُوقَّرُ المَكَانُ؟",
+       "en": "How is a place honoured?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُوقَّرُ بِأَهْلِهِ وَزُوَّارِهِ.",
+       "en": "Through its people and its visitors."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ يُرْفَعُ الصَّوْتُ فِي المَسْجِدِ؟",
+       "en": "With what is the voice raised in the mosque?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِالقُرْآنِ لَا بِاللَّغْوِ.",
+       "en": "With the Quran, not with idle talk."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تَزُورُ وَتُصَلِّي؟",
+       "en": "How should you visit and pray?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَزُورُ بِأَدَبٍ وَأُصَلِّي بِخُشُوعٍ وَأَحْفَظُ حُرْمَةَ المَكَانِ.",
+       "en": "I visit with good conduct, pray with humility, and guard the sanctity of the place."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 26,
@@ -6586,7 +7578,12 @@
     "surahAr": "سُورَةُ البَقَرَةِ",
     "ayah": 186,
     "ar": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ",
-    "en": "And when My servants ask you concerning Me, indeed I am near. I respond to the invocation of the supplicant when he calls upon Me."
+    "en": "And when My servants ask you concerning Me, indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/2/186"
+    }
    },
    "review": {
     "words": [
@@ -6994,9 +7991,252 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "مَدْرَسَة",
+      "en": "school",
+      "pron": "madrasa"
+     },
+     {
+      "ar": "مَعْهَد",
+      "en": "institute",
+      "pron": "maʿhad"
+     },
+     {
+      "ar": "عِلْم",
+      "en": "knowledge",
+      "pron": "ʿilm"
+     },
+     {
+      "ar": "طَالِب",
+      "en": "student",
+      "pron": "ṭālib"
+     },
+     {
+      "ar": "عَالِم",
+      "en": "scholar",
+      "pron": "ʿālim"
+     },
+     {
+      "ar": "مَجْلِس",
+      "en": "sitting, gathering",
+      "pron": "majlis"
+     },
+     {
+      "ar": "سَكِينَة",
+      "en": "tranquillity",
+      "pron": "sakīna"
+     },
+     {
+      "ar": "اجْتِهَاد",
+      "en": "diligence",
+      "pron": "ijtihād"
+     },
+     {
+      "ar": "مُرَاجَعَة",
+      "en": "review",
+      "pron": "murājaʿa"
+     },
+     {
+      "ar": "أَجْر",
+      "en": "reward",
+      "pron": "ajr"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "طَلَبُ العِلْمِ عِبَادَةٌ، وَالمَدْرَسَةُ وَالمَعْهَدُ بَابٌ إِلَيْهَا.",
+      "en": "Seeking knowledge is worship, and the school and the institute are a door to it."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «يَرْفَعِ اللهُ الَّذِينَ آمَنُوا مِنْكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ».",
+      "en": "Allah said: \"Allah will raise those who have believed among you and those who were given knowledge, by degrees.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/58/11"
+      }
+     },
+     {
+      "ar": "قَرَنَ اللهُ العِلْمَ بِالإِيمَانِ فِي الآيَةِ، وَرَفَعَ أَهْلَهُ دَرَجَاتٍ.",
+      "en": "Allah joined knowledge with faith in the verse, and raised its people by degrees."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «وَمَا اجْتَمَعَ قَوْمٌ فِي بَيْتٍ مِنْ بُيُوتِ اللهِ يَتْلُونَ كِتَابَ اللهِ وَيَتَدَارَسُونَهُ بَيْنَهُمْ إِلَّا نَزَلَتْ عَلَيْهِمُ السَّكِينَةُ، وَغَشِيَتْهُمُ الرَّحْمَةُ، وَحَفَّتْهُمُ الْمَلَائِكَةُ».",
+      "en": "The Prophet ﷺ said: \"No people gather in a house of the houses of Allah reciting the Book of Allah and studying it together but tranquillity descends on them, mercy covers them, and the angels surround them.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/muslim:2699"
+      }
+     },
+     {
+      "ar": "فَالمَجْلِسُ الَّذِي يُذْكَرُ فِيهِ العِلْمُ مَجْلِسُ رَحْمَةٍ، لَا مَجْلِسُ لَغْوٍ.",
+      "en": "A gathering in which knowledge is mentioned is a gathering of mercy, not of idle talk."
+     },
+     {
+      "ar": "وَأَدَبُ الطَّالِبِ: حُضُورٌ فِي الوَقْتِ، وَسُؤَالٌ مُهَذَّبٌ، وَتَرْكُ الجَدَلِ.",
+      "en": "The student's conduct: arriving on time, asking politely, and leaving off argument."
+     },
+     {
+      "ar": "وَأَدَبُ المُعَلِّمِ: رِفْقٌ، وَصَبْرٌ، وَتَقْدِيمُ النَّافِعِ لِطُلَّابِهِ.",
+      "en": "The teacher's conduct: gentleness, patience, and giving his students what benefits them."
+     },
+     {
+      "ar": "وَالعِلْمُ لَا يُنَالُ بِالرَّاحَةِ، بَلْ بِاجْتِهَادٍ وَمُرَاجَعَةٍ.",
+      "en": "Knowledge is not gained by rest, but by diligence and review."
+     },
+     {
+      "ar": "وَمَنْ تَعَلَّمَ وَعَلَّمَ نَفَعَ نَفْسَهُ وَغَيْرَهُ، وَبَقِيَ عِلْمُهُ بَعْدَهُ.",
+      "en": "Whoever learns and teaches benefits himself and others, and his knowledge remains after him."
+     },
+     {
+      "ar": "وَلَا يُحْتَقَرُ طَالِبٌ بَطِيءٌ، فَالنَّاسُ يَتَفَاوَتُونَ فِي السُّرْعَةِ لَا فِي القِيمَةِ.",
+      "en": "A slow student is not looked down on, for people differ in speed, not in worth."
+     },
+     {
+      "ar": "وَمَنْ أَخْلَصَ فِي طَلَبِهِ رُزِقَ الفَهْمَ، وَمَنْ تَعَجَّلَ فَاتَهُ خَيْرٌ كَثِيرٌ.",
+      "en": "Whoever is sincere in seeking is given understanding, and whoever rushes misses much good."
+     },
+     {
+      "ar": "فَاجْتَهِدْ فِي مَدْرَسَتِكَ وَمَعْهَدِكَ، فَإِنَّ العِلْمَ نُورٌ يُضِيءُ لِصَاحِبِهِ.",
+      "en": "So be diligent in your school and your institute, for knowledge is a light that shines for its owner."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "كَيْفَ وَصَفَ الدَّرْسُ طَلَبَ العِلْمِ؟",
+       "en": "How did the lesson describe seeking knowledge?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "وَصَفَهُ بِأَنَّهُ عِبَادَةٌ.",
+       "en": "It described it as worship."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يَرْفَعُ اللهُ أَهْلَ العِلْمِ بِهِ فِي الآيَةِ؟",
+       "en": "With what does Allah raise the people of knowledge in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَرْفَعُهُمْ دَرَجَاتٍ.",
+       "en": "He raises them by degrees."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ قَرَنَ اللهُ العِلْمَ فِي الآيَةِ؟",
+       "en": "With what did Allah join knowledge in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "قَرَنَهُ بِالإِيمَانِ.",
+       "en": "He joined it with faith."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الَّذِي يَنْزِلُ عَلَى مَنْ يَتَدَارَسُونَ كِتَابَ اللهِ فِي الحَدِيثِ؟",
+       "en": "What descends on those who study the Book of Allah in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تَنْزِلُ عَلَيْهِمُ السَّكِينَةُ، وَتَغْشَاهُمُ الرَّحْمَةُ، وَتَحُفُّهُمُ المَلَائِكَةُ.",
+       "en": "Tranquillity descends on them, mercy covers them, and the angels surround them."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيُّ مَجْلِسٍ هُوَ مَجْلِسُ العِلْمِ؟",
+       "en": "What kind of gathering is the gathering of knowledge?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَجْلِسُ رَحْمَةٍ لَا مَجْلِسُ لَغْوٍ.",
+       "en": "A gathering of mercy, not of idle talk."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَدَبُ الطَّالِبِ؟",
+       "en": "What is the student's conduct?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "حُضُورٌ فِي الوَقْتِ، وَسُؤَالٌ مُهَذَّبٌ، وَتَرْكُ الجَدَلِ.",
+       "en": "Arriving on time, asking politely, and leaving off argument."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَدَبُ المُعَلِّمِ؟",
+       "en": "What is the teacher's conduct?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "رِفْقٌ وَصَبْرٌ وَتَقْدِيمُ النَّافِعِ.",
+       "en": "Gentleness, patience, and giving what benefits."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ يُنَالُ العِلْمُ؟",
+       "en": "How is knowledge gained?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِاجْتِهَادٍ وَمُرَاجَعَةٍ لَا بِالرَّاحَةِ.",
+       "en": "By diligence and review, not by rest."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا نَفْعُ مَنْ تَعَلَّمَ وَعَلَّمَ؟",
+       "en": "What is the benefit of one who learns and teaches?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَفَعَ نَفْسَهُ وَغَيْرَهُ، وَبَقِيَ عِلْمُهُ بَعْدَهُ.",
+       "en": "He benefits himself and others, and his knowledge remains after him."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُنْظَرُ إِلَى الطَّالِبِ البَطِيءِ؟",
+       "en": "How is a slow student regarded?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا يُحْتَقَرُ، فَالنَّاسُ يَتَفَاوَتُونَ فِي السُّرْعَةِ لَا فِي القِيمَةِ.",
+       "en": "He is not looked down on, for people differ in speed, not in worth."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا ثَمَرَةُ الإِخْلَاصِ فِي طَلَبِ العِلْمِ؟",
+       "en": "What is the fruit of sincerity in seeking knowledge?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُرْزَقُ الفَهْمَ، وَمَنْ تَعَجَّلَ فَاتَهُ خَيْرٌ كَثِيرٌ.",
+       "en": "He is given understanding, while one who rushes misses much good."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ شُبِّهَ العِلْمُ فِي آخِرِ الدَّرْسِ؟",
+       "en": "To what was knowledge compared at the end of the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "شُبِّهَ بِنُورٍ يُضِيءُ لِصَاحِبِهِ.",
+       "en": "To a light that shines for its owner."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 26,
@@ -7978,7 +9218,12 @@
     "surahAr": "سُورَةُ القَمَرِ",
     "ayah": 49,
     "ar": "إِنَّا كُلَّ شَىْءٍ خَلَقْنَٰهُ بِقَدَرٍۢ",
-    "en": "Indeed, all things We created with predestination."
+    "en": "Indeed, all things We created with predestination.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/54/49"
+    }
    },
    "review": {
     "words": [
@@ -8386,9 +9631,252 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "مِهْنَة",
+      "en": "profession",
+      "pron": "mihna"
+     },
+     {
+      "ar": "عَمَل",
+      "en": "work",
+      "pron": "ʿamal"
+     },
+     {
+      "ar": "كَسْب",
+      "en": "earning",
+      "pron": "kasb"
+     },
+     {
+      "ar": "حِرْفَة",
+      "en": "craft, trade",
+      "pron": "ḥirfa"
+     },
+     {
+      "ar": "أَجِير",
+      "en": "hired worker",
+      "pron": "ajīr"
+     },
+     {
+      "ar": "أَمَانَة",
+      "en": "trust",
+      "pron": "amāna"
+     },
+     {
+      "ar": "إِتْقَان",
+      "en": "doing a thing well",
+      "pron": "itqān"
+     },
+     {
+      "ar": "رِزْق",
+      "en": "provision",
+      "pron": "rizq"
+     },
+     {
+      "ar": "صَنْعَة",
+      "en": "industry, making",
+      "pron": "ṣanʿa"
+     },
+     {
+      "ar": "عَطَاء",
+      "en": "giving",
+      "pron": "ʿaṭāʾ"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "المِهْنَةُ الحَلَالُ شَرَفٌ، وَالِاخْتِيَارُ فِيهَا يَحْتَاجُ مَشُورَةً وَتَفْكِيرًا.",
+      "en": "An honest profession is an honour, and choosing one needs consultation and thought."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «وَقُلِ اعْمَلُوا فَسَيَرَى اللهُ عَمَلَكُمْ وَرَسُولُهُ وَالْمُؤْمِنُونَ».",
+      "en": "Allah said: \"And say: work, for Allah will see your deeds, and so will His Messenger and the believers.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/9/105"
+      }
+     },
+     {
+      "ar": "فَالعَمَلُ مَنْظُورٌ فِيهِ، يُرَى فِي الدُّنْيَا وَيُحَاسَبُ عَلَيْهِ فِي الآخِرَةِ.",
+      "en": "Work is seen: it is observed in this world and accounted for in the next."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «مَا أَكَلَ أَحَدٌ طَعَامًا قَطُّ خَيْرًا مِنْ أَنْ يَأْكُلَ مِنْ عَمَلِ يَدِهِ، وَإِنَّ نَبِيَّ اللهِ دَاوُدَ كَانَ يَأْكُلُ مِنْ عَمَلِ يَدِهِ».",
+      "en": "The Prophet ﷺ said: \"No one has ever eaten food better than what he eats from the work of his own hand, and the prophet of Allah, Dawud, used to eat from the work of his own hand.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:2072"
+      }
+     },
+     {
+      "ar": "فَأَكْرَمُ الكَسْبِ مَا كَانَ مِنْ عَمَلِ اليَدِ، لَا مِنْ سُؤَالِ النَّاسِ.",
+      "en": "The most honourable earning is from the work of the hand, not from asking people."
+     },
+     {
+      "ar": "وَالمِهْنَةُ تُخْتَارُ بِمَا يُحْسِنُهُ الإِنْسَانُ، وَبِمَا يَنْفَعُ النَّاسَ، لَا بِمَا هُوَ أَكْثَرُ رِبْحًا فَقَطْ.",
+      "en": "A profession is chosen by what a man does well and by what benefits people, not only by what pays most."
+     },
+     {
+      "ar": "وَالأَمَانَةُ فِي العَمَلِ أَنْ تُؤَدِّيَهُ كَامِلًا، وَأَنْ تَرْعَى مَالَ صَاحِبِهِ.",
+      "en": "Trust in work means doing it fully and guarding the property of its owner."
+     },
+     {
+      "ar": "وَالإِتْقَانُ سُنَّةٌ: يُتْقِنُ المُسْلِمُ مَا وَلِيَهُ، فَيَخْرُجُ عَمَلُهُ نَافِعًا لَا نَاقِصًا.",
+      "en": "Doing work well is a practice of the Prophet: a Muslim perfects what he is entrusted with, so his work comes out useful, not defective."
+     },
+     {
+      "ar": "وَالأَجِيرُ يُعْطَى أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ.",
+      "en": "The hired worker is given his wage before his sweat dries."
+     },
+     {
+      "ar": "وَلَا تُخْدَعُ النَّاسُ فِي الصَّنْعَةِ وَلَا فِي الثَّمَنِ، فَالغِشُّ لَيْسَ رِبْحًا.",
+      "en": "People are not deceived in the craft nor in the price, for cheating is not profit."
+     },
+     {
+      "ar": "وَالمَرْأَةُ كَذَلِكَ تَعْمَلُ وَتُرْزَقُ، وَعَمَلُهَا فِي بَيْتِهَا عَمَلٌ كَبِيرٌ.",
+      "en": "A woman too works and is provided for, and her work in her home is great work."
+     },
+     {
+      "ar": "فَاخْتَرْ عَمَلًا تُحِبُّهُ وَتُتْقِنُهُ، وَاجْعَلْهُ نَافِعًا، فَإِنَّ الرِّزْقَ بِيَدِ اللهِ.",
+      "en": "So choose work you love and do well, and make it useful, for provision is in the hand of Allah."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "كَيْفَ وَصَفَ الدَّرْسُ المِهْنَةَ الحَلَالَ؟",
+       "en": "How did the lesson describe an honest profession?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "وَصَفَهَا بِأَنَّهَا شَرَفٌ.",
+       "en": "It described it as an honour."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يَرَى اللهُ فِي العَمَلِ حَسَبَ الآيَةِ؟",
+       "en": "What does Allah see in work according to the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَرَى عَمَلَنَا، وَيَرَاهُ رَسُولُهُ وَالمُؤْمِنُونَ.",
+       "en": "He sees our deeds, and His Messenger and the believers see them."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيْنَ يُحَاسَبُ الإِنْسَانُ عَلَى عَمَلِهِ؟",
+       "en": "Where is a man accounted for his work?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُحَاسَبُ عَلَيْهِ فِي الآخِرَةِ.",
+       "en": "He is accounted for it in the next life."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَكْرَمُ الطَّعَامِ فِي الحَدِيثِ؟",
+       "en": "What is the most honourable food in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَا يَأْكُلُهُ الإِنْسَانُ مِنْ عَمَلِ يَدِهِ.",
+       "en": "What a man eats from the work of his own hand."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَنْ كَانَ يَأْكُلُ مِنْ عَمَلِ يَدِهِ مِنَ الأَنْبِيَاءِ؟",
+       "en": "Which prophet ate from the work of his own hand?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "دَاوُدُ، لِأَنَّهُ كَانَ يَأْكُلُ مِنْ عَمَلِ يَدِهِ.",
+       "en": "Dawud, for he used to eat from the work of his own hand."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ تُخْتَارُ المِهْنَةُ؟",
+       "en": "By what is a profession chosen?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِمَا يُحْسِنُهُ الإِنْسَانُ وَبِمَا يَنْفَعُ النَّاسَ، لَا بِالرِّبْحِ فَقَطْ.",
+       "en": "By what a man does well and what benefits people, not by profit alone."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الأَمَانَةُ فِي العَمَلِ؟",
+       "en": "What is trust in work?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ تُؤَدِّيَ العَمَلَ كَامِلًا وَأَنْ تَرْعَى مَالَ صَاحِبِهِ.",
+       "en": "Doing the work fully and guarding the owner's property."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا مَعْنَى الإِتْقَانِ فِي الدَّرْسِ؟",
+       "en": "What does doing work well mean in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ يُتْقِنَ المُسْلِمُ مَا وَلِيَهُ فَيَخْرُجُ عَمَلُهُ نَافِعًا.",
+       "en": "That a Muslim perfects what he is entrusted with, so his work is useful."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَتَى يُعْطَى الأَجِيرُ أَجْرَهُ؟",
+       "en": "When is the hired worker given his wage?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "قَبْلَ أَنْ يَجِفَّ عَرَقُهُ.",
+       "en": "Before his sweat dries."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حُكْمُ الغِشِّ فِي الصَّنْعَةِ وَالثَّمَنِ؟",
+       "en": "What of cheating in the craft and the price?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الغِشُّ لَيْسَ رِبْحًا، وَالنَّاسُ لَا تُخْدَعُ.",
+       "en": "Cheating is not profit, and people are not to be deceived."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُنْظَرُ إِلَى عَمَلِ المَرْأَةِ فِي بَيْتِهَا؟",
+       "en": "How is a woman's work in her home regarded?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "عَمَلٌ كَبِيرٌ، وَهِيَ تَعْمَلُ وَتُرْزَقُ.",
+       "en": "It is great work; she works and is provided for."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا نَصِيحَةُ الدَّرْسِ فِي اخْتِيَارِ العَمَلِ؟",
+       "en": "What is the lesson's advice on choosing work?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ تَخْتَارَ عَمَلًا تُحِبُّهُ وَتُتْقِنُهُ وَنَافِعًا، فَالرِّزْقُ بِيَدِ اللهِ.",
+       "en": "Choose work you love, do well and that is useful, for provision is in Allah's hand."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 26,
@@ -9310,7 +10798,12 @@
     "surahAr": "سُورَةُ يُوسُفَ",
     "ayah": 31,
     "ar": "فَلَمَّا سَمِعَتْ بِمَكْرِهِنَّ أَرْسَلَتْ إِلَيْهِنَّ وَأَعْتَدَتْ لَهُنَّ مُتَّكَـًۭٔا وَءَاتَتْ كُلَّ وَٰحِدَةٍۢ مِّنْهُنَّ سِكِّينًۭا وَقَالَتِ ٱخْرُجْ عَلَيْهِنَّ ۖ فَلَمَّا رَأَيْنَهُۥٓ أَكْبَرْنَهُۥ وَقَطَّعْنَ أَيْدِيَهُنَّ وَقُلْنَ حَٰشَ لِلَّهِ مَا هَٰذَا بَشَرًا إِنْ هَٰذَآ إِلَّا مَلَكٌۭ كَرِيمٌۭ",
-    "en": "So when she heard of their scheming, she sent for them and prepared for them a banquet."
+    "en": "So when she heard of their scheming, she sent for them and prepared for them a banquet.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/12/31"
+    }
    },
    "review": {
     "words": [
@@ -9647,9 +11140,252 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "قُرْآن",
+      "en": "the Quran",
+      "pron": "qurʾān"
+     },
+     {
+      "ar": "لُغَة",
+      "en": "language",
+      "pron": "lugha"
+     },
+     {
+      "ar": "فَصَاحَة",
+      "en": "eloquence",
+      "pron": "faṣāḥa"
+     },
+     {
+      "ar": "بَلَاغَة",
+      "en": "rhetoric",
+      "pron": "balāgha"
+     },
+     {
+      "ar": "تَفْسِير",
+      "en": "explanation of the Quran",
+      "pron": "tafsīr"
+     },
+     {
+      "ar": "تِلَاوَة",
+      "en": "recitation",
+      "pron": "tilāwa"
+     },
+     {
+      "ar": "حِفْظ",
+      "en": "memorisation",
+      "pron": "ḥifẓ"
+     },
+     {
+      "ar": "تَدَبُّر",
+      "en": "reflection",
+      "pron": "tadabbur"
+     },
+     {
+      "ar": "إِعْجَاز",
+      "en": "inimitability",
+      "pron": "iʿjāz"
+     },
+     {
+      "ar": "تَعْلِيم",
+      "en": "teaching",
+      "pron": "taʿlīm"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "العَرَبِيَّةُ لُغَةُ القُرْآنِ، وَمَنْ أَرَادَ أَنْ يَفْهَمَ القُرْآنَ فَلْيَتَعَلَّمْهَا.",
+      "en": "Arabic is the language of the Quran, and whoever wants to understand the Quran should learn it."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «إِنَّا أَنْزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَعَلَّكُمْ تَعْقِلُونَ».",
+      "en": "Allah said: \"Indeed, We have sent it down as an Arabic Quran that you might understand.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/12/2"
+      }
+     },
+     {
+      "ar": "فَبَيَّنَ اللهُ أَنَّ العَرَبِيَّةَ سَبَبٌ لِلْعَقْلِ وَالفَهْمِ، لَا زِينَةً فِي اللِّسَانِ فَقَطْ.",
+      "en": "Allah showed that Arabic is a means to understanding, not merely an ornament of the tongue."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ».",
+      "en": "The Prophet ﷺ said: \"The best of you is the one who learns the Quran and teaches it.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:5027"
+      }
+     },
+     {
+      "ar": "فَجَمَعَ الحَدِيثُ بَيْنَ التَّعَلُّمِ وَالتَّعْلِيمِ، فَلَا يَكْفِي أَنْ تَتَعَلَّمَ وَحْدَكَ.",
+      "en": "The hadith joined learning and teaching, so it is not enough to learn by yourself."
+     },
+     {
+      "ar": "وَتَعَلُّمُ القُرْآنِ يَكُونُ بِالتِّلَاوَةِ وَالحِفْظِ وَالتَّدَبُّرِ وَالعَمَلِ.",
+      "en": "Learning the Quran is by recitation, memorisation, reflection and action."
+     },
+     {
+      "ar": "وَالتَّدَبُّرُ يَحْتَاجُ إِلَى لُغَةٍ، فَالكَلِمَةُ فِي مَوْضِعِهَا تُفْهِمُ المَعْنَى.",
+      "en": "Reflection needs the language, for a word in its place gives the meaning."
+     },
+     {
+      "ar": "وَلَا يُفَسَّرُ القُرْآنُ بِالرَّأْيِ المَجَرَّدِ، بَلْ يُرْجَعُ إِلَى العِلْمِ وَأَقْوَالِ أَهْلِهِ.",
+      "en": "The Quran is not explained by mere opinion; one returns to knowledge and to the words of its people."
+     },
+     {
+      "ar": "وَالإِعْجَازُ فِي نَظْمِهِ وَمَعْنَاهُ، وَالعَرَبِيَّةُ مِفْتَاحُ هَذَا الفَهْمِ.",
+      "en": "Its inimitability is in its arrangement and its meaning, and Arabic is the key to that understanding."
+     },
+     {
+      "ar": "وَمَنْ تَعَلَّمَ العَرَبِيَّةَ لِيَخْدُمَ القُرْآنَ نَفَعَ نَفْسَهُ وَأُمَّتَهُ.",
+      "en": "Whoever learns Arabic to serve the Quran benefits himself and his community."
+     },
+     {
+      "ar": "وَلَا يُقْطَعُ التَّعَلُّمُ بَعْدَ شَهَادَةٍ، فَالعِلْمُ بَحْرٌ لَا سَاحِلَ لَهُ.",
+      "en": "Learning does not end with a certificate, for knowledge is a sea without a shore."
+     },
+     {
+      "ar": "فَتَعَلَّمْ لُغَةَ القُرْآنِ، وَاقْرَأْ بِتَدَبُّرٍ، وَعَلِّمْ غَيْرَكَ مَا تَعَلَّمْتَ.",
+      "en": "So learn the language of the Quran, read with reflection, and teach others what you have learned."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا عِلَاقَةُ العَرَبِيَّةِ بِالقُرْآنِ فِي الدَّرْسِ؟",
+       "en": "What is the relation of Arabic to the Quran in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "العَرَبِيَّةُ لُغَةُ القُرْآنِ، وَمَنْ أَرَادَ فَهْمَهُ تَعَلَّمَهَا.",
+       "en": "Arabic is the language of the Quran, and whoever wants to understand it learns it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا أَنْزَلَ اللهُ القُرْآنَ عَرَبِيًّا فِي الآيَةِ؟",
+       "en": "Why did Allah send the Quran down in Arabic in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِنَعْقِلَهُ وَنَفْهَمَهُ.",
+       "en": "So that we may understand it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلِ العَرَبِيَّةُ زِينَةٌ فِي اللِّسَانِ فَقَطْ؟",
+       "en": "Is Arabic only an ornament of the tongue?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، هِيَ سَبَبٌ لِلْعَقْلِ وَالفَهْمِ.",
+       "en": "No, it is a means to understanding."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَنْ خَيْرُ النَّاسِ فِي الحَدِيثِ؟",
+       "en": "Who are the best of people in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَنْ تَعَلَّمَ القُرْآنَ وَعَلَّمَهُ.",
+       "en": "Those who learn the Quran and teach it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ يَكْفِي أَنْ يَتَعَلَّمَ الإِنْسَانُ وَحْدَهُ؟",
+       "en": "Is it enough for a man to learn alone?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، الحَدِيثُ جَمَعَ التَّعَلُّمَ وَالتَّعْلِيمَ.",
+       "en": "No, the hadith joined learning and teaching."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ يَكُونُ تَعَلُّمُ القُرْآنِ؟",
+       "en": "By what is the Quran learned?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِالتِّلَاوَةِ وَالحِفْظِ وَالتَّدَبُّرِ وَالعَمَلِ.",
+       "en": "By recitation, memorisation, reflection and action."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا يَحْتَاجُ التَّدَبُّرُ إِلَى اللُّغَةِ؟",
+       "en": "Why does reflection need the language?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِأَنَّ الكَلِمَةَ فِي مَوْضِعِهَا تُفْهِمُ المَعْنَى.",
+       "en": "Because a word in its place gives the meaning."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيُفَسَّرُ القُرْآنُ بِالرَّأْيِ المَجَرَّدِ؟",
+       "en": "Is the Quran explained by mere opinion?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، يُرْجَعُ إِلَى العِلْمِ وَأَقْوَالِ أَهْلِهِ.",
+       "en": "No, one returns to knowledge and the words of its people."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيْنَ الإِعْجَازُ فِي القُرْآنِ؟",
+       "en": "Where is the inimitability of the Quran?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "فِي نَظْمِهِ وَمَعْنَاهُ.",
+       "en": "In its arrangement and its meaning."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا نَفْعُ مَنْ تَعَلَّمَ العَرَبِيَّةَ لِخِدْمَةِ القُرْآنِ؟",
+       "en": "What is the benefit of one who learns Arabic to serve the Quran?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَفَعَ نَفْسَهُ وَأُمَّتَهُ.",
+       "en": "He benefits himself and his community."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ يَنْتَهِي التَّعَلُّمُ بِالشَّهَادَةِ؟",
+       "en": "Does learning end with a certificate?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، فَالعِلْمُ بَحْرٌ لَا سَاحِلَ لَهُ.",
+       "en": "No, for knowledge is a sea without a shore."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الثَّلَاثَةُ الَّتِي أَمَرَ بِهَا الدَّرْسُ فِي آخِرِهِ؟",
+       "en": "What three things did the lesson command at its end?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تَعَلُّمُ لُغَةِ القُرْآنِ، وَالقِرَاءَةُ بِتَدَبُّرٍ، وَتَعْلِيمُ الغَيْرِ.",
+       "en": "Learning the language of the Quran, reading with reflection, and teaching others."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 26,
@@ -10571,7 +12307,12 @@
     "surahAr": "سُورَةُ الأَنۡعَامِ",
     "ayah": 59,
     "ar": "۞ وَعِندَهُۥ مَفَاتِحُ ٱلْغَيْبِ لَا يَعْلَمُهَآ إِلَّا هُوَ ۚ وَيَعْلَمُ مَا فِى ٱلْبَرِّ وَٱلْبَحْرِ ۚ وَمَا تَسْقُطُ مِن وَرَقَةٍ إِلَّا يَعْلَمُهَا وَلَا حَبَّةٍۢ فِى ظُلُمَٰتِ ٱلْأَرْضِ وَلَا رَطْبٍۢ وَلَا يَابِسٍ إِلَّا فِى كِتَٰبٍۢ مُّبِينٍۢ",
-    "en": "And with Him are the keys of the unseen; none knows them except Him. And He knows what is on the land and in the sea."
+    "en": "And with Him are the keys of the unseen; none knows them except Him. And He knows what is on the land and in the sea.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/6/59"
+    }
    },
    "review": {
     "words": [
@@ -10908,9 +12649,252 @@
     }
    ],
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "عَالِم",
+      "en": "scholar",
+      "pron": "ʿālim"
+     },
+     {
+      "ar": "عِلْم",
+      "en": "knowledge",
+      "pron": "ʿilm"
+     },
+     {
+      "ar": "فِقْه",
+      "en": "deep understanding",
+      "pron": "fiqh"
+     },
+     {
+      "ar": "بَحْث",
+      "en": "research",
+      "pron": "baḥth"
+     },
+     {
+      "ar": "ابْتِكَار",
+      "en": "innovation, invention",
+      "pron": "ibtikār"
+     },
+     {
+      "ar": "تَكْرِيم",
+      "en": "honouring",
+      "pron": "takrīm"
+     },
+     {
+      "ar": "أَثَر",
+      "en": "effect, trace",
+      "pron": "athar"
+     },
+     {
+      "ar": "خَشْيَة",
+      "en": "awe of Allah",
+      "pron": "khashya"
+     },
+     {
+      "ar": "تَوَاضُع",
+      "en": "humility",
+      "pron": "tawāḍuʿ"
+     },
+     {
+      "ar": "نَفْع",
+      "en": "benefit",
+      "pron": "nafʿ"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "العِلْمُ رِفْعَةٌ، وَتَكْرِيمُ أَهْلِهِ تَكْرِيمٌ لِلْعِلْمِ نَفْسِهِ.",
+      "en": "Knowledge is elevation, and honouring its people honours knowledge itself."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «إِنَّمَا يَخْشَى اللهَ مِنْ عِبَادِهِ الْعُلَمَاءُ».",
+      "en": "Allah said: \"Only those fear Allah, from among His servants, who have knowledge.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/35/28"
+      }
+     },
+     {
+      "ar": "فَرَبَطَ اللهُ العِلْمَ بِالخَشْيَةِ، فَلَيْسَ العَالِمُ مَنْ حَفِظَ فَقَطْ، بَلْ مَنْ خَشِيَ وَعَمِلَ.",
+      "en": "Allah tied knowledge to awe, so the scholar is not merely one who memorises, but one who fears and acts."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «مَنْ يُرِدِ اللهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ».",
+      "en": "The Prophet ﷺ said: \"Whomever Allah wishes good for, He gives him deep understanding of the religion.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:71"
+      }
+     },
+     {
+      "ar": "فَالفِقْهُ فِي الدِّينِ عَلَامَةُ خَيْرٍ أَرَادَهُ اللهُ لِلْعَبْدِ.",
+      "en": "Deep understanding of the religion is a sign of good that Allah intends for a servant."
+     },
+     {
+      "ar": "وَالبَحْثُ الجَادُّ خِدْمَةٌ، يُنْفِقُ صَاحِبُهُ عُمْرَهُ فِي مَسْأَلَةٍ لَعَلَّهَا تُيَسِّرُ عَلَى النَّاسِ.",
+      "en": "Serious research is service: its owner spends his life on a question that may make things easier for people."
+     },
+     {
+      "ar": "وَالجَائِزَةُ تَكْرِيمٌ لِلْعَمَلِ لَا لِلشَّخْصِ فَقَطْ، وَتَشْجِيعٌ لِمَنْ بَعْدَهُ.",
+      "en": "A prize honours the work, not only the person, and encourages those who come after."
+     },
+     {
+      "ar": "وَلَا يَدْخُلُ العَالِمَ العُجْبُ، فَمَنْ قَالَ: أَنَا أَعْلَمُ، فَقَدْ خَسِرَ.",
+      "en": "Pride does not enter the scholar, for whoever says \"I know best\" has lost."
+     },
+     {
+      "ar": "وَالتَّوَاضُعُ زِينَةُ العِلْمِ، وَبِهِ يَنْفَعُ العَالِمُ النَّاسَ.",
+      "en": "Humility is the ornament of knowledge, and through it the scholar benefits people."
+     },
+     {
+      "ar": "وَيُعْرَفُ أَثَرُ العِلْمِ فِي الأَخْلَاقِ قَبْلَ الكُتُبِ.",
+      "en": "The effect of knowledge is seen in character before it is seen in books."
+     },
+     {
+      "ar": "وَمَنْ نَفَعَ النَّاسَ بِعِلْمِهِ دَعَوْا لَهُ، وَالدُّعَاءُ بَقَاءٌ بَعْدَ المَوْتِ.",
+      "en": "Whoever benefits people with his knowledge, they pray for him, and prayer remains after death."
+     },
+     {
+      "ar": "فَاطْلُبِ العِلْمَ لِلْعَمَلِ، وَكَرِّمْ أَهْلَهُ، وَكُنْ فِي نَفْسِكَ مُتَوَاضِعًا.",
+      "en": "So seek knowledge for action, honour its people, and be humble in yourself."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "بِمَ وَصَفَ الدَّرْسُ العِلْمَ؟",
+       "en": "How did the lesson describe knowledge?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "وَصَفَهُ بِأَنَّهُ رِفْعَةٌ.",
+       "en": "It described it as elevation."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ رَبَطَ اللهُ العِلْمَ فِي الآيَةِ؟",
+       "en": "With what did Allah tie knowledge in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "رَبَطَهُ بِالخَشْيَةِ.",
+       "en": "He tied it to awe of Him."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَنْ هُوَ العَالِمُ فِي الدَّرْسِ؟",
+       "en": "Who is the scholar in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَنْ خَشِيَ اللهَ وَعَمِلَ، لَا مَنْ حَفِظَ فَقَطْ.",
+       "en": "One who fears Allah and acts, not merely one who memorises."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا جَزَاءُ مَنْ أَرَادَ اللهُ بِهِ خَيْرًا فِي الحَدِيثِ؟",
+       "en": "What is given to one for whom Allah wishes good in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُفَقِّهُهُ فِي الدِّينِ.",
+       "en": "He gives him deep understanding of the religion."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "عَلَامَ يَدُلُّ الفِقْهُ فِي الدِّينِ؟",
+       "en": "What does deep understanding of the religion indicate?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَدُلُّ عَلَى خَيْرٍ أَرَادَهُ اللهُ لِلْعَبْدِ.",
+       "en": "It indicates good that Allah intends for the servant."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يَكُونُ البَحْثُ خِدْمَةً؟",
+       "en": "How is research a service?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُنْفِقُ صَاحِبُهُ عُمْرَهُ فِي مَسْأَلَةٍ تُيَسِّرُ عَلَى النَّاسِ.",
+       "en": "Its owner spends his life on a question that makes things easier for people."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا تُكَرِّمُ الجَائِزَةُ؟",
+       "en": "What does a prize honour?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تُكَرِّمُ العَمَلَ وَتُشَجِّعُ مَنْ بَعْدَهُ.",
+       "en": "It honours the work and encourages those who come after."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خَطَرُ العُجْبِ عَلَى العَالِمِ؟",
+       "en": "What is the danger of pride for a scholar?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَنْ قَالَ: أَنَا أَعْلَمُ، فَقَدْ خَسِرَ.",
+       "en": "Whoever says \"I know best\" has lost."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا زِينَةُ العِلْمِ؟",
+       "en": "What is the ornament of knowledge?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "التَّوَاضُعُ، وَبِهِ يَنْفَعُ العَالِمُ النَّاسَ.",
+       "en": "Humility, and through it the scholar benefits people."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيْنَ يُعْرَفُ أَثَرُ العِلْمِ؟",
+       "en": "Where is the effect of knowledge known?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "فِي الأَخْلَاقِ قَبْلَ الكُتُبِ.",
+       "en": "In character before books."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا بَقَاءُ الإِنْسَانِ بَعْدَ مَوْتِهِ فِي الدَّرْسِ؟",
+       "en": "What remains of a man after his death in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "دُعَاءُ النَّاسِ لَهُ إِذَا نَفَعَهُمْ بِعِلْمِهِ.",
+       "en": "People's prayer for him when he benefited them with his knowledge."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا يُطْلَبُ العِلْمُ؟",
+       "en": "Why is knowledge sought?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُطْلَبُ لِلْعَمَلِ، مَعَ تَكْرِيمِ أَهْلِهِ وَالتَّوَاضُعِ.",
+       "en": "It is sought for action, along with honouring its people and humility."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 26,
@@ -11353,7 +13337,12 @@
     "surahAr": "سُورَةُ الأَنۡعَامِ",
     "ayah": 162,
     "ar": "قُلْ إِنَّ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-    "en": "Say: Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds."
+    "en": "Say: Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/6/162"
+    }
    },
    "review": {
     "words": [
@@ -11376,9 +13365,252 @@
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "عَوْلَة",
+      "en": "poverty",
+      "pron": "ʿawla"
+     },
+     {
+      "ar": "فَقْر",
+      "en": "poverty",
+      "pron": "faqr"
+     },
+     {
+      "ar": "فَقِير",
+      "en": "poor person",
+      "pron": "faqīr"
+     },
+     {
+      "ar": "غِنًى",
+      "en": "wealth, sufficiency",
+      "pron": "ghinan"
+     },
+     {
+      "ar": "كَفَاف",
+      "en": "sufficiency",
+      "pron": "kafāf"
+     },
+     {
+      "ar": "صَدَقَة",
+      "en": "charity",
+      "pron": "ṣadaqa"
+     },
+     {
+      "ar": "زَكَاة",
+      "en": "obligatory alms",
+      "pron": "zakāh"
+     },
+     {
+      "ar": "تَبَرُّع",
+      "en": "voluntary giving",
+      "pron": "tabarruʿ"
+     },
+     {
+      "ar": "قِنَاعَة",
+      "en": "contentment",
+      "pron": "qināʿa"
+     },
+     {
+      "ar": "إِنْفَاق",
+      "en": "spending",
+      "pron": "infāq"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الفَقْرُ لَيْسَ عَيْبًا، وَالغِنَى لَيْسَ شَرَفًا، وَالمِيزَانُ عِنْدَ اللهِ التَّقْوَى.",
+      "en": "Poverty is not a defect and wealth is not an honour; the measure with Allah is piety."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «مَثَلُ الَّذِينَ يُنْفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللهِ كَمَثَلِ حَبَّةٍ أَنْبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ».",
+      "en": "Allah said: \"The example of those who spend their wealth in the way of Allah is like a seed that grows seven spikes; in each spike is a hundred grains.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/2/261"
+      }
+     },
+     {
+      "ar": "فَالمُنْفِقُ لَا يَخْسَرُ، بَلْ يُضَاعِفُ اللهُ لَهُ أَضْعَافًا كَثِيرَةً.",
+      "en": "The one who spends does not lose; Allah multiplies it for him many times over."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ».",
+      "en": "The Prophet ﷺ said: \"Wealth is not abundance of goods, but wealth is the wealth of the soul.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:6446"
+      }
+     },
+     {
+      "ar": "فَغِنَى النَّفْسِ قِنَاعَةٌ وَعِفَّةٌ، وَغِنَى المَالِ قَدْ يَكُونُ مَعَ الفَقْرِ إِلَى النَّاسِ.",
+      "en": "Wealth of the soul is contentment and dignity, while wealth of money may come with need of people."
+     },
+     {
+      "ar": "وَالمُؤْمِنُ يَسْأَلُ اللهَ الكَفَافَ، فَإِنَّ كَثِيرًا مِنَ المَالِ مَشْغَلَةٌ.",
+      "en": "The believer asks Allah for sufficiency, for much wealth can be a distraction."
+     },
+     {
+      "ar": "وَالزَّكَاةُ حَقٌّ لِلْفَقِيرِ فِي مَالِ الغَنِيِّ، لَا مِنَّةً وَلَا صَدَقَةً عَلَيْهِ.",
+      "en": "Zakah is the poor person's right in the rich person's wealth, not a favour nor a charity done to him."
+     },
+     {
+      "ar": "وَالصَّدَقَةُ تُعْطَى بِسِتْرٍ، فَمَنْ أَذَاعَ صَدَقَتَهُ فَقَدْ نَقَصَ أَجْرَهُ.",
+      "en": "Charity is given discreetly; whoever makes his charity known has diminished his reward."
+     },
+     {
+      "ar": "وَيُحْفَظُ وَجْهُ الفَقِيرِ، فَلَا يُقَابَلُ بِجَفَاءٍ وَلَا بِتَعَالٍ.",
+      "en": "The poor person's dignity is guarded: he is not met with harshness nor with superiority."
+     },
+     {
+      "ar": "وَمَنْ لَمْ يَجِدْ مَا يُنْفِقُهُ فَلَا يَسْتَكْثِرُ مِنَ القَوْلِ، فَالكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ.",
+      "en": "Whoever finds nothing to spend should not multiply words; a good word is charity."
+     },
+     {
+      "ar": "وَالفَقِيرُ الصَّابِرُ المُتَعَفِّفُ خَيْرٌ مِنْ غَنِيٍّ شَاكٍّ.",
+      "en": "The poor one who is patient and keeps his dignity is better than a rich one who complains."
+     },
+     {
+      "ar": "فَاحْفَظْ دِينَارَكَ أَنْ يَكُونَ فِي حَرَامٍ، وَاحْفَظْ قَلْبَكَ أَنْ يَتَعَلَّقَ بِغَيْرِ اللهِ.",
+      "en": "So guard your money from what is forbidden, and guard your heart from clinging to other than Allah."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَا المِيزَانُ عِنْدَ اللهِ فِي الدَّرْسِ؟",
+       "en": "What is the measure with Allah in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "التَّقْوَى، لَا الفَقْرُ وَلَا الغِنَى.",
+       "en": "Piety, not poverty nor wealth."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ شَبَّهَ اللهُ المُنْفِقِينَ فِي الآيَةِ؟",
+       "en": "To what did Allah compare those who spend in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِحَبَّةٍ أَنْبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ.",
+       "en": "To a seed that grows seven spikes, in each spike a hundred grains."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ يَخْسَرُ المُنْفِقُ؟",
+       "en": "Does the one who spends lose?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، يُضَاعِفُ اللهُ لَهُ أَضْعَافًا كَثِيرَةً.",
+       "en": "No, Allah multiplies it for him many times over."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الغِنَى الحَقِيقِيُّ فِي الحَدِيثِ؟",
+       "en": "What is true wealth in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "غِنَى النَّفْسِ، لَا كَثْرَةُ العَرَضِ.",
+       "en": "Wealth of the soul, not abundance of goods."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مِمَّ يَتَكَوَّنُ غِنَى النَّفْسِ؟",
+       "en": "Of what is wealth of the soul made?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مِنَ القِنَاعَةِ وَالعِفَّةِ.",
+       "en": "Of contentment and dignity."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يَسْأَلُ المُؤْمِنُ اللهَ فِي الرِّزْقِ؟",
+       "en": "What does the believer ask Allah in provision?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَسْأَلُ الكَفَافَ، فَكَثِيرُ المَالِ مَشْغَلَةٌ.",
+       "en": "He asks for sufficiency, for much wealth is a distraction."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حُكْمُ الزَّكَاةِ فِي الدَّرْسِ؟",
+       "en": "What is the ruling of zakah in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "حَقٌّ لِلْفَقِيرِ فِي مَالِ الغَنِيِّ، لَا مِنَّةً وَلَا صَدَقَةً عَلَيْهِ.",
+       "en": "The poor person's right in the rich person's wealth, not a favour nor a charity."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُعْطَى الصَّدَقَةُ؟",
+       "en": "How is charity given?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِسِتْرٍ، وَمَنْ أَذَاعَهَا نَقَصَ أَجْرُهُ.",
+       "en": "Discreetly; whoever makes it known diminishes his reward."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُحْفَظُ وَجْهُ الفَقِيرِ؟",
+       "en": "How is the poor person's dignity guarded?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا يُقَابَلُ بِجَفَاءٍ وَلَا بِتَعَالٍ.",
+       "en": "He is not met with harshness nor superiority."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يَفْعَلُ مَنْ لَمْ يَجِدْ مَا يُنْفِقُهُ؟",
+       "en": "What does one who finds nothing to spend do?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا يَسْتَكْثِرُ مِنَ القَوْلِ، فَالكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ.",
+       "en": "He does not multiply words; a good word is charity."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيُّهُمَا خَيْرٌ: فَقِيرٌ صَابِرٌ أَمْ غَنِيٌّ شَاكٍّ؟",
+       "en": "Which is better: a patient poor person or a complaining rich one?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الفَقِيرُ الصَّابِرُ المُتَعَفِّفُ خَيْرٌ.",
+       "en": "The patient poor person who keeps his dignity is better."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الَّذِي يَحْفَظُهُ المُؤْمِنُ فِي مَالِهِ وَقَلْبِهِ؟",
+       "en": "What does the believer guard in his money and his heart?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَحْفَظُ مَالَهُ مِنَ الحَرَامِ، وَقَلْبَهُ مِنْ تَعَلُّقٍ بِغَيْرِ اللهِ.",
+       "en": "He guards his money from the forbidden and his heart from clinging to other than Allah."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 22,
@@ -11818,7 +14050,12 @@
     "surahAr": "سُورَةُ آلِ عِمۡرَانَ",
     "ayah": 185,
     "ar": "كُلُّ نَفْسٍۢ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ ٱلْقِيَٰمَةِ ۖ فَمَن زُحْزِحَ عَنِ ٱلنَّارِ وَأُدْخِلَ ٱلْجَنَّةَ فَقَدْ فَازَ ۗ وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا مَتَٰعُ ٱلْغُرُورِ",
-    "en": "Every soul will taste death, and you will only be given your full reward on the Day of Resurrection."
+    "en": "Every soul will taste death, and you will only be given your full reward on the Day of Resurrection.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/3/185"
+    }
    },
    "review": {
     "words": [
@@ -11841,9 +14078,252 @@
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "نَظَافَة",
+      "en": "cleanliness",
+      "pron": "naẓāfa"
+     },
+     {
+      "ar": "طَهَارَة",
+      "en": "purity",
+      "pron": "ṭahāra"
+     },
+     {
+      "ar": "قَذَارَة",
+      "en": "filth",
+      "pron": "qadhāra"
+     },
+     {
+      "ar": "وَسَخ",
+      "en": "dirt",
+      "pron": "wasakh"
+     },
+     {
+      "ar": "مِيكْرُوب",
+      "en": "microbe",
+      "pron": "mīkrūb"
+     },
+     {
+      "ar": "فِطْرَة",
+      "en": "natural disposition",
+      "pron": "fiṭra"
+     },
+     {
+      "ar": "سِوَاك",
+      "en": "tooth-stick",
+      "pron": "siwāk"
+     },
+     {
+      "ar": "تَطَهُّر",
+      "en": "purifying oneself",
+      "pron": "taṭahhur"
+     },
+     {
+      "ar": "مَرَض",
+      "en": "illness",
+      "pron": "maraḍ"
+     },
+     {
+      "ar": "وِقَايَة",
+      "en": "prevention",
+      "pron": "wiqāya"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "النَّظَافَةُ مِنَ الدِّينِ، وَالمُسْلِمُ نَقِيٌّ فِي بَدَنِهِ وَثَوْبِهِ وَمَكَانِهِ.",
+      "en": "Cleanliness is part of the religion, and a Muslim is clean in his body, his clothes and his place."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «إِنَّ اللهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ».",
+      "en": "Allah said: \"Indeed, Allah loves those who turn to Him and loves those who purify themselves.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/2/222"
+      }
+     },
+     {
+      "ar": "فَجَعَلَ اللهُ مَحَبَّتَهُ لِلْمُتَطَهِّرِينَ، وَالطَّهَارَةُ عِبَادَةٌ لَا عَادَةٌ فَقَطْ.",
+      "en": "Allah made His love for those who purify themselves, and purity is worship, not merely a habit."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «الْفِطْرَةُ خَمْسٌ: الْخِتَانُ، وَالِاسْتِحْدَادُ، وَنَتْفُ الْإِبْطِ، وَتَقْلِيمُ الْأَظْفَارِ، وَقَصُّ الشَّارِبِ».",
+      "en": "The Prophet ﷺ said: \"Five things are of the natural disposition: circumcision, shaving the pubic hair, plucking the armpit hair, trimming the nails, and cutting the moustache.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:5889"
+      }
+     },
+     {
+      "ar": "فَهَذِهِ خَمْسٌ تُحْفَظُ بِهَا النَّظَافَةُ، وَهِيَ مِنَ الفِطْرَةِ الَّتِي خُلِقَ النَّاسُ عَلَيْهَا.",
+      "en": "These five keep cleanliness, and they are of the natural disposition on which people were created."
+     },
+     {
+      "ar": "وَالنَّظَافَةُ تَقِي مِنَ المَرَضِ، فَالأَيْدِي تَنْقُلُ المِيكْرُوبَ إِلَى الفَمِ.",
+      "en": "Cleanliness prevents illness, for hands carry microbes to the mouth."
+     },
+     {
+      "ar": "وَيُغْسَلُ اليَدُ قَبْلَ الطَّعَامِ وَبَعْدَهُ، وَبَعْدَ الخُرُوجِ مِنَ الخَلَاءِ.",
+      "en": "The hand is washed before food and after it, and after leaving the toilet."
+     },
+     {
+      "ar": "وَالسِّوَاكُ لِلْفَمِ، فَالفَمُ بَابُ البَدَنِ، وَرِيحُهُ يُؤْذِي المَلَائِكَةَ وَالنَّاسَ.",
+      "en": "The tooth-stick is for the mouth, for the mouth is the body's gate, and its smell harms the angels and people."
+     },
+     {
+      "ar": "وَلَا يَتْرُكُ المُسْلِمُ ثَوْبَهُ وَسَخًا، فَالثَّوْبُ النَّظِيفُ مِنَ الوَقَارِ.",
+      "en": "A Muslim does not leave his clothes dirty, for clean clothes are part of dignity."
+     },
+     {
+      "ar": "وَنَظَافَةُ المَكَانِ نَظَافَةُ القَلْبِ، فَمَنْ نَظَّفَ حَوْلَهُ رَاحَ النَّاسُ عِنْدَهُ.",
+      "en": "Cleaning the place is cleanliness of the heart: whoever cleans around him puts people at ease with him."
+     },
+     {
+      "ar": "وَلَا نُسْرِفُ فِي المَاءِ، فَالإِسْرَافُ فِي الطَّهَارَةِ خِلَافُ الطَّهَارَةِ.",
+      "en": "We do not waste water, for waste in purification is against purification."
+     },
+     {
+      "ar": "فَطَهِّرْ بَدَنَكَ وَثَوْبَكَ وَمَكَانَكَ، فَإِنَّ النَّظَافَةَ دِينٌ وَوِقَايَةٌ.",
+      "en": "So purify your body, your clothes and your place, for cleanliness is religion and protection."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مِنْ أَيْنَ النَّظَافَةُ فِي الدَّرْسِ؟",
+       "en": "Where does cleanliness belong in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "هِيَ مِنَ الدِّينِ.",
+       "en": "It is part of the religion."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَنْ يُحِبُّ اللهُ فِي الآيَةِ؟",
+       "en": "Whom does Allah love in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُحِبُّ التَّوَّابِينَ وَيُحِبُّ المُتَطَهِّرِينَ.",
+       "en": "He loves those who turn to Him and those who purify themselves."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلِ الطَّهَارَةُ عَادَةٌ فَقَطْ؟",
+       "en": "Is purity merely a habit?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، هِيَ عِبَادَةٌ.",
+       "en": "No, it is worship."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الخَمْسُ الَّتِي مِنَ الفِطْرَةِ فِي الحَدِيثِ؟",
+       "en": "What are the five things of the natural disposition in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الخِتَانُ، وَالاِسْتِحْدَادُ، وَنَتْفُ الإِبْطِ، وَتَقْلِيمُ الأَظْفَارِ، وَقَصُّ الشَّارِبِ.",
+       "en": "Circumcision, shaving the pubic hair, plucking the armpit hair, trimming the nails, and cutting the moustache."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا تُحْفَظُ بِهَذِهِ الخَمْسِ؟",
+       "en": "What is kept by these five?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تُحْفَظُ بِهَا النَّظَافَةُ.",
+       "en": "Cleanliness is kept by them."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مِمَّ تَقِي النَّظَافَةُ؟",
+       "en": "From what does cleanliness protect?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تَقِي مِنَ المَرَضِ.",
+       "en": "It protects from illness."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَتَى تُغْسَلُ اليَدُ؟",
+       "en": "When is the hand washed?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "قَبْلَ الطَّعَامِ وَبَعْدَهُ، وَبَعْدَ الخُرُوجِ مِنَ الخَلَاءِ.",
+       "en": "Before food and after it, and after leaving the toilet."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا يُسْتَعْمَلُ السِّوَاكُ؟",
+       "en": "Why is the tooth-stick used?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لِلْفَمِ، لِأَنَّ رِيحَهُ يُؤْذِي المَلَائِكَةَ وَالنَّاسَ.",
+       "en": "For the mouth, because its smell harms the angels and people."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يَكُونُ الثَّوْبُ؟",
+       "en": "How should clothes be?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَظِيفًا، فَالثَّوْبُ النَّظِيفُ مِنَ الوَقَارِ.",
+       "en": "Clean, for clean clothes are part of dignity."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ شُبِّهَتْ نَظَافَةُ المَكَانِ؟",
+       "en": "To what was cleaning the place compared?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِنَظَافَةِ القَلْبِ، فَيَرْتَاحُ النَّاسُ عِنْدَ مَنْ نَظَّفَ حَوْلَهُ.",
+       "en": "To cleanliness of the heart: people are at ease with one who cleans around him."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ يُسْرَفُ فِي المَاءِ؟",
+       "en": "Is water wasted?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، الإِسْرَافُ فِي الطَّهَارَةِ خِلَافُ الطَّهَارَةِ.",
+       "en": "No, waste in purification is against purification."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا النَّظَافَةُ فِي خَاتِمَةِ الدَّرْسِ؟",
+       "en": "What is cleanliness at the end of the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "دِينٌ وَوِقَايَةٌ، فَنُطَهِّرُ البَدَنَ وَالثَّوْبَ وَالمَكَانَ.",
+       "en": "Religion and protection, so we purify body, clothes and place."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 22,
@@ -12282,7 +14762,12 @@
     "surahAr": "سُورَةُ البَقَرَةِ",
     "ayah": 263,
     "ar": "۞ قَوْلٌۭ مَّعْرُوفٌۭ وَمَغْفِرَةٌ خَيْرٌۭ مِّن صَدَقَةٍۢ يَتْبَعُهَآ أَذًۭى ۗ وَٱللَّهُ غَنِىٌّ حَلِيمٌۭ",
-    "en": "Kind speech and forgiveness are better than charity followed by injury. And Allah is Free of need and Forbearing."
+    "en": "Kind speech and forgiveness are better than charity followed by injury. And Allah is Free of need and Forbearing.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/2/263"
+    }
    },
    "review": {
     "words": [
@@ -12305,9 +14790,252 @@
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "بَاحِث",
+      "en": "researcher",
+      "pron": "bāḥith"
+     },
+     {
+      "ar": "حَقِيقَة",
+      "en": "truth, reality",
+      "pron": "ḥaqīqa"
+     },
+     {
+      "ar": "دَلِيل",
+      "en": "evidence",
+      "pron": "dalīl"
+     },
+     {
+      "ar": "بُرْهَان",
+      "en": "proof",
+      "pron": "burhān"
+     },
+     {
+      "ar": "اِسْتِنْتَاج",
+      "en": "conclusion",
+      "pron": "istintāj"
+     },
+     {
+      "ar": "مَصْدَر",
+      "en": "source",
+      "pron": "maṣdar"
+     },
+     {
+      "ar": "رِيبَة",
+      "en": "doubt",
+      "pron": "rība"
+     },
+     {
+      "ar": "طُمَأْنِينَة",
+      "en": "reassurance",
+      "pron": "ṭumaʾnīna"
+     },
+     {
+      "ar": "صِدْق",
+      "en": "truthfulness",
+      "pron": "ṣidq"
+     },
+     {
+      "ar": "تَحَقُّق",
+      "en": "verification",
+      "pron": "taḥaqquq"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "البَاحِثُ عَنِ الحَقِيقَةِ لَا يَقْبَلُ خَبَرًا بِلَا دَلِيلٍ، وَلَا يَرُدُّ خَبَرًا بِلَا حُجَّةٍ.",
+      "en": "The seeker of truth accepts no report without evidence, and rejects none without proof."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ، إِنَّ السَّمْعَ وَالْبَصَرَ وَالْفُؤَادَ كُلُّ أُولَئِكَ كَانَ عَنْهُ مَسْئُولًا».",
+      "en": "Allah said: \"And do not pursue that of which you have no knowledge. Indeed, the hearing, the sight and the heart, about all those one will be questioned.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/17/36"
+      }
+     },
+     {
+      "ar": "فَالسَّمْعُ وَالبَصَرُ وَالقَلْبُ مَسْؤُولَةٌ عَمَّا نَقَلَتْ وَحَكَمَتْ.",
+      "en": "Hearing, sight and heart are answerable for what they carried and judged."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «دَعْ مَا يَرِيبُكَ إِلَى مَا لَا يَرِيبُكَ، فَإِنَّ الصِّدْقَ طُمَأْنِينَةٌ وَإِنَّ الْكَذِبَ رِيبَةٌ».",
+      "en": "The Prophet ﷺ said: \"Leave what makes you doubt for what does not make you doubt, for truthfulness is reassurance and lying is doubt.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/tirmidhi:2518"
+      }
+     },
+     {
+      "ar": "فَالصِّدْقُ يَسْكُنُ إِلَيْهِ القَلْبُ، وَالكَذِبُ يُقْلِقُهُ وَلَوْ لَمْ يَعْلَمْ صَاحِبُهُ السَّبَبَ.",
+      "en": "Truthfulness calms the heart, while lying unsettles it even if its owner does not know why."
+     },
+     {
+      "ar": "وَالتَّحَقُّقُ قَبْلَ النَّقْلِ: لَا تَنْقُلْ خَبَرًا حَتَّى تَعْرِفَ مَصْدَرَهُ.",
+      "en": "Verify before you transmit: do not pass on a report until you know its source."
+     },
+     {
+      "ar": "وَلَا يُحْكَمُ عَلَى النَّاسِ بِالظَّنِّ، فَالظَّنُّ لَيْسَ عِلْمًا وَلَا حُجَّةً.",
+      "en": "People are not judged on suspicion, for suspicion avails nothing against the truth."
+     },
+     {
+      "ar": "وَالمُبَالَغَةُ فِي الوَصْفِ تُفْسِدُ الحَقِيقَةَ، فَخَيْرُ الكَلَامِ مَا قَارَبَ الوَاقِعَ.",
+      "en": "Exaggeration in description corrupts the truth; the best speech is what comes close to reality."
+     },
+     {
+      "ar": "وَمَنْ نَشَرَ خَبَرًا كَاذِبًا حَمَلَ إِثْمَهُ وَإِثْمَ مَنْ صَدَّقَهُ.",
+      "en": "Whoever spreads a false report bears its sin and the sin of whoever believes it."
+     },
+     {
+      "ar": "وَالحَقِيقَةُ تُطْلَبُ بِالصَّبْرِ، فَالبَحْثُ الجَيِّدُ يَحْتَاجُ وَقْتًا.",
+      "en": "Truth is sought with patience, for good research needs time."
+     },
+     {
+      "ar": "وَالرُّجُوعُ إِلَى الحَقِّ عِنْدَ ظُهُورِهِ شَرَفٌ لَا نَقْصٌ.",
+      "en": "Returning to the truth when it appears is honour, not deficiency."
+     },
+     {
+      "ar": "فَاطْلُبِ الحَقَّ بِدَلِيلِهِ، وَتَثَبَّتْ قَبْلَ الحُكْمِ، وَارْجِعْ إِلَيْهِ إِذَا ظَهَرَ.",
+      "en": "So seek the truth with its evidence, be sure before judging, and return to it when it appears."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "بِمَ لَا يَقْبَلُ البَاحِثُ خَبَرًا؟",
+       "en": "Without what does the researcher not accept a report?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا يَقْبَلُ خَبَرًا بِلَا دَلِيلٍ.",
+       "en": "He accepts no report without evidence."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "عَمَّاذَا نُهِينَا فِي الآيَةِ؟",
+       "en": "What were we forbidden in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نُهِينَا أَنْ نَقْفُوَ مَا لَيْسَ لَنَا بِهِ عِلْمٌ.",
+       "en": "We were forbidden to pursue what we have no knowledge of."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الَّذِي يُسْأَلُ عَنْهُ الإِنْسَانُ فِي الآيَةِ؟",
+       "en": "What is a man questioned about in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "السَّمْعُ وَالبَصَرُ وَالفُؤَادُ.",
+       "en": "Hearing, sight and the heart."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الحَدِيثُ الَّذِي أَمَرَ بِتَرْكِ المَشْكُوكِ؟",
+       "en": "What did the hadith command about what is doubtful?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "«دَعْ مَا يَرِيبُكَ إِلَى مَا لَا يَرِيبُكَ».",
+       "en": "\"Leave what makes you doubt for what does not make you doubt.\""
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا ثَمَرَةُ الصِّدْقِ وَمَا ثَمَرَةُ الكَذِبِ؟",
+       "en": "What is the fruit of truthfulness and of lying?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الصِّدْقُ طُمَأْنِينَةٌ، وَالكَذِبُ رِيبَةٌ.",
+       "en": "Truthfulness is reassurance, and lying is doubt."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَتَى تُنْقَلُ الأَخْبَارُ؟",
+       "en": "When are reports transmitted?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بَعْدَ التَّحَقُّقِ وَمَعْرِفَةِ المَصْدَرِ.",
+       "en": "After verification and knowing the source."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيُحْكَمُ عَلَى النَّاسِ بِالظَّنِّ؟",
+       "en": "Are people judged on suspicion?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، الظَّنُّ لَا يُغْنِي مِنَ الحَقِّ شَيْئًا.",
+       "en": "No, suspicion avails nothing against the truth."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا تُفْسِدُ المُبَالَغَةُ؟",
+       "en": "What does exaggeration corrupt?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تُفْسِدُ الحَقِيقَةَ، فَخَيْرُ الكَلَامِ مَا قَارَبَ الوَاقِعَ.",
+       "en": "It corrupts the truth; the best speech comes close to reality."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا إِثْمُ مَنْ نَشَرَ خَبَرًا كَاذِبًا؟",
+       "en": "What is the sin of one who spreads a false report?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَحْمِلُ إِثْمَهُ وَإِثْمَ مَنْ صَدَّقَهُ.",
+       "en": "He bears its sin and the sin of whoever believes it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ تُطْلَبُ الحَقِيقَةُ؟",
+       "en": "With what is truth sought?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِالصَّبْرِ، فَالبَحْثُ الجَيِّدُ يَحْتَاجُ وَقْتًا.",
+       "en": "With patience, for good research needs time."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُنْظَرُ إِلَى الرُّجُوعِ إِلَى الحَقِّ؟",
+       "en": "How is returning to the truth regarded?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "شَرَفٌ لَا نَقْصٌ.",
+       "en": "It is honour, not deficiency."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خُلَاصَةُ الدَّرْسِ فِي ثَلَاثِ خُطُوَاتٍ؟",
+       "en": "What is the lesson's summary in three steps?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "طَلَبُ الحَقِّ بِدَلِيلِهِ، وَالتَّثَبُّتُ قَبْلَ الحُكْمِ، وَالرُّجُوعُ إِلَيْهِ إِذَا ظَهَرَ.",
+       "en": "Seeking truth with its evidence, being sure before judging, and returning to it when it appears."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 22,
@@ -12746,7 +15474,12 @@
     "surahAr": "سُورَةُ البَقَرَةِ",
     "ayah": 249,
     "ar": "فَلَمَّا فَصَلَ طَالُوتُ بِٱلْجُنُودِ قَالَ إِنَّ ٱللَّهَ مُبْتَلِيكُم بِنَهَرٍۢ فَمَن شَرِبَ مِنْهُ فَلَيْسَ مِنِّى وَمَن لَّمْ يَطْعَمْهُ فَإِنَّهُۥ مِنِّىٓ إِلَّا مَنِ ٱغْتَرَفَ غُرْفَةًۢ بِيَدِهِۦ ۚ فَشَرِبُوا۟ مِنْهُ إِلَّا قَلِيلًۭا مِّنْهُمْ ۚ فَلَمَّا جَاوَزَهُۥ هُوَ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ قَالُوا۟ لَا طَاقَةَ لَنَا ٱلْيَوْمَ بِجَالُوتَ وَجُنُودِهِۦ ۚ قَالَ ٱلَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَٰقُوا۟ ٱللَّهِ كَم مِّن فِئَةٍۢ قَلِيلَةٍ غَلَبَتْ فِئَةًۭ كَثِيرَةًۢ بِإِذْنِ ٱللَّهِ ۗ وَٱللَّهُ مَعَ ٱلصَّٰبِرِينَ",
-    "en": "And when Talut set out with the soldiers, he said: Indeed, Allah will be testing you with a river. So whoever drinks from it is not of me."
+    "en": "And when Talut set out with the soldiers, he said: Indeed, Allah will be testing you with a river. So whoever drinks from it is not of me.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/2/249"
+    }
    },
    "review": {
     "words": [
@@ -12769,9 +15502,248 @@
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "صَدِيق",
+      "en": "friend",
+      "pron": "ṣadīq"
+     },
+     {
+      "ar": "صَدَاقَة",
+      "en": "friendship",
+      "pron": "ṣadāqa"
+     },
+     {
+      "ar": "رَفِيق",
+      "en": "companion",
+      "pron": "rafīq"
+     },
+     {
+      "ar": "زَمِيل",
+      "en": "colleague",
+      "pron": "zamīl"
+     },
+     {
+      "ar": "جَلِيس",
+      "en": "the one you sit with",
+      "pron": "jalīs"
+     },
+     {
+      "ar": "وَفَاء",
+      "en": "loyalty",
+      "pron": "wafāʾ"
+     },
+     {
+      "ar": "نَصِيحَة",
+      "en": "sincere advice",
+      "pron": "naṣīḥa"
+     },
+     {
+      "ar": "صُحْبَة",
+      "en": "companionship",
+      "pron": "ṣuḥba"
+     },
+     {
+      "ar": "أَخِلَّاء",
+      "en": "close friends",
+      "pron": "akhillāʾ"
+     },
+     {
+      "ar": "مُتَقُون",
+      "en": "the God-fearing",
+      "pron": "muttaqūn"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الصَّدِيقُ يُؤَثِّرُ فِي صَاحِبِهِ، فَاخْتَرْ مَنْ يَدُلُّكَ عَلَى الخَيْرِ.",
+      "en": "A friend affects his companion, so choose one who guides you to good."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «الْأَخِلَّاءُ يَوْمَئِذٍ بَعْضُهُمْ لِبَعْضٍ عَدُوٌّ إِلَّا الْمُتَّقِينَ».",
+      "en": "Allah said: \"Close friends, that Day, will be enemies to each other, except for the righteous.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/43/67"
+      }
+     },
+     {
+      "ar": "فَكُلُّ صُحْبَةٍ تَنْقَطِعُ يَوْمَ القِيَامَةِ إِلَّا صُحْبَةَ أَهْلِ التَّقْوَى.",
+      "en": "Every companionship is cut off on the Day of Resurrection except the companionship of the God-fearing."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «مَثَلُ الْجَلِيسِ الصَّالِحِ وَالسَّوْءِ كَحَامِلِ الْمِسْكِ وَنَافِخِ الْكِيرِ، فَحَامِلُ الْمِسْكِ إِمَّا أَنْ يُحْذِيَكَ، وَإِمَّا أَنْ تَبْتَاعَ مِنْهُ، وَإِمَّا أَنْ تَجِدَ مِنْهُ رِيحًا طَيِّبَةً، وَنَافِخُ الْكِيرِ إِمَّا أَنْ يُحْرِقَ ثَوْبَكَ، وَإِمَّا أَنْ تَجِدَ مِنْهُ رِيحًا خَبِيثَةً».",
+      "en": "The Prophet ﷺ said: \"The example of a good companion and a bad one is like the bearer of musk and the blower of the bellows: the bearer of musk may give you some, or you may buy from him, or you find a good scent from him; and the blower of the bellows may burn your clothes, or you find a bad smell from him.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:5534"
+      }
+     },
+     {
+      "ar": "فَالصُّحْبَةُ تُعْطِيكَ أَوْ تَأْخُذُ مِنْكَ، وَلَا تَبْقَى وَسَطًا.",
+      "en": "Companionship gives to you or takes from you; it does not stay in the middle."
+     },
+     {
+      "ar": "وَالصَّدِيقُ الصَّالِحُ يَنْصَحُ فِي السِّرِّ، وَيَسْتُرُ العَيْبَ، وَيُعِينُ عَلَى الطَّاعَةِ.",
+      "en": "A good friend advises in private, covers a fault, and helps towards obedience."
+     },
+     {
+      "ar": "وَمَنْ صَاحَبَكَ لِدُنْيَا فَهُوَ عَدُوٌّ إِذَا انْقَطَعَتْ، فَالصُّحْبَةُ لِلَّهِ تَبْقَى.",
+      "en": "Whoever accompanies you for worldly gain is an enemy when it ends, while companionship for Allah remains."
+     },
+     {
+      "ar": "وَلَا تُصَاحِبْ مَنْ يُسْقِطُ حَيَاءَكَ، فَالحَيَاءُ بَابُ الخَيْرِ كُلِّهِ.",
+      "en": "Do not accompany one who makes you lose your modesty, for modesty is the gate of all good."
+     },
+     {
+      "ar": "وَإِذَا رَأَيْتَ صَاحِبَكَ عَلَى خَطَأٍ فَبَيِّنْ لَهُ بِرِفْقٍ، فَالهَجْرُ آخِرُ الدَّوَاءِ.",
+      "en": "If you see your friend in error, show it to him gently, for keeping away is the last remedy."
+     },
+     {
+      "ar": "وَمَنْ كَانَ لَكَ عَلَى الخَيْرِ عَوْنًا فَاحْفَظْهُ، فَإِنَّ مِثْلَهُ قَلِيلٌ.",
+      "en": "Whoever helps you towards good, keep him, for his like is few."
+     },
+     {
+      "ar": "فَاخْتَرْ صَدِيقًا يُذَكِّرُكَ بِاللهِ، وَكُنْ أَنْتَ كَذَلِكَ لِغَيْرِكَ.",
+      "en": "So choose a friend who reminds you of Allah, and be that for others."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُؤَثِّرُ الصَّدِيقُ فِي صَاحِبِهِ؟",
+       "en": "How does a friend affect his companion?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُؤَثِّرُ فِيهِ، فَنَخْتَارُ مَنْ يَدُلُّ عَلَى الخَيْرِ.",
+       "en": "He affects him, so we choose one who guides to good."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا مَصِيرُ الأَخِلَّاءِ يَوْمَ القِيَامَةِ فِي الآيَةِ؟",
+       "en": "What becomes of close friends on the Day of Resurrection in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَكُونُونَ أَعْدَاءً إِلَّا المُتَّقِينَ.",
+       "en": "They become enemies to each other except the God-fearing."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيُّ صُحْبَةٍ لَا تَنْقَطِعُ؟",
+       "en": "Which companionship is not cut off?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "صُحْبَةُ أَهْلِ التَّقْوَى.",
+       "en": "The companionship of the God-fearing."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ شَبَّهَ النَّبِيُّ ﷺ الجَلِيسَ الصَّالِحَ وَالسَّوْءَ؟",
+       "en": "To what did the Prophet ﷺ compare the good and the bad companion?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِحَامِلِ المِسْكِ وَنَافِخِ الكِيرِ.",
+       "en": "To the bearer of musk and the blower of the bellows."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا نَفْعُ حَامِلِ المِسْكِ؟",
+       "en": "What is the benefit of the bearer of musk?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُعْطِيكَ، أَوْ تَبْتَاعُ مِنْهُ، أَوْ تَجِدُ مِنْهُ رِيحًا طَيِّبَةً.",
+       "en": "He may give you, or you buy from him, or you find a good scent from him."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا ضَرَرُ نَافِخِ الكِيرِ؟",
+       "en": "What is the harm of the blower of the bellows?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُحْرِقُ ثَوْبَكَ، أَوْ تَجِدُ مِنْهُ رِيحًا خَبِيثَةً.",
+       "en": "He may burn your clothes, or you find a bad smell from him."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يَفْعَلُ الصَّدِيقُ الصَّالِحُ؟",
+       "en": "What does a good friend do?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَنْصَحُ فِي السِّرِّ، وَيَسْتُرُ العَيْبَ، وَيُعِينُ عَلَى الطَّاعَةِ.",
+       "en": "He advises in private, covers a fault, and helps towards obedience."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا مَآلُ مَنْ صَاحَبَكَ لِدُنْيَا؟",
+       "en": "What comes of one who accompanies you for worldly gain?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "هُوَ عَدُوٌّ إِذَا انْقَطَعَتِ الدُّنْيَا، وَالصُّحْبَةُ لِلَّهِ تَبْقَى.",
+       "en": "He is an enemy when the worldly gain ends, while companionship for Allah remains."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَنْ لَا تُصَاحِبُهُ؟",
+       "en": "Whom should you not accompany?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "مَنْ يُسْقِطُ حَيَاءَكَ، فَالحَيَاءُ بَابُ الخَيْرِ كُلِّهِ.",
+       "en": "One who makes you lose your modesty, for modesty is the gate of all good."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ تُبَيِّنُ لِصَدِيقِكَ خَطَأَهُ؟",
+       "en": "How do you show your friend his error?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِرِفْقٍ، وَالهَجْرُ آخِرُ الدَّوَاءِ.",
+       "en": "Gently, and keeping away is the last remedy."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا وَاجِبُكَ نَحْوَ مَنْ يُعِينُكَ عَلَى الخَيْرِ؟",
+       "en": "What is your duty towards one who helps you towards good?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ تَحْفَظَهُ، فَإِنَّ مِثْلَهُ قَلِيلٌ.",
+       "en": "To keep him, for his like is few."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا صِفَةُ الصَّدِيقِ الَّذِي تَخْتَارُهُ؟",
+       "en": "What is the quality of the friend you choose?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُذَكِّرُنِي بِاللهِ، وَأَكُونُ كَذَلِكَ لِغَيْرِي.",
+       "en": "He reminds me of Allah, and I am that for others."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 22,
@@ -13215,7 +16187,12 @@
     "surahAr": "سُورَةُ آلِ عِمۡرَانَ",
     "ayah": 109,
     "ar": "وَلِلَّهِ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۚ وَإِلَى ٱللَّهِ تُرْجَعُ ٱلْأُمُورُ",
-    "en": "And to Allah belongs whatever is in the heavens and whatever is in the earth, and to Allah will be returned all matters."
+    "en": "And to Allah belongs whatever is in the heavens and whatever is in the earth, and to Allah will be returned all matters.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/3/109"
+    }
    },
    "review": {
     "words": [
@@ -13238,9 +16215,252 @@
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "ثَقَافَة",
+      "en": "culture",
+      "pron": "thaqāfa"
+     },
+     {
+      "ar": "حَضَارَة",
+      "en": "civilisation",
+      "pron": "ḥaḍāra"
+     },
+     {
+      "ar": "أَثَر",
+      "en": "effect, trace",
+      "pron": "athar"
+     },
+     {
+      "ar": "عُلُوم",
+      "en": "sciences",
+      "pron": "ʿulūm"
+     },
+     {
+      "ar": "فُنُون",
+      "en": "arts",
+      "pron": "funūn"
+     },
+     {
+      "ar": "عِمَارَة",
+      "en": "architecture",
+      "pron": "ʿimāra"
+     },
+     {
+      "ar": "خَطّ",
+      "en": "calligraphy",
+      "pron": "khaṭṭ"
+     },
+     {
+      "ar": "دَعْوَة",
+      "en": "calling to Islam",
+      "pron": "daʿwa"
+     },
+     {
+      "ar": "حِكْمَة",
+      "en": "wisdom",
+      "pron": "ḥikma"
+     },
+     {
+      "ar": "مَوْعِظَة",
+      "en": "good instruction",
+      "pron": "mawʿiẓa"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الثَّقَافَةُ الإِسْلَامِيَّةُ أَثَرٌ فِي العُلُومِ وَالفُنُونِ وَالأَخْلَاقِ.",
+      "en": "Islamic culture is an effect on the sciences, the arts and character."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «ادْعُ إِلَى سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ وَجَادِلْهُمْ بِالَّتِي هِيَ أَحْسَنُ».",
+      "en": "Allah said: \"Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/16/125"
+      }
+     },
+     {
+      "ar": "فَالحِكْمَةُ فِي الدَّعْوَةِ تَقْدِيمُ الصَّوَابِ فِي وَقْتِهِ، وَالمَوْعِظَةُ الحَسَنَةُ رِفْقٌ فِي القَوْلِ.",
+      "en": "Wisdom in calling is giving the right thing at its time, and good instruction is gentleness in speech."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «مَنْ دَعَا إِلَى هُدًى كَانَ لَهُ مِنَ الْأَجْرِ مِثْلُ أُجُورِ مَنْ تَبِعَهُ، لَا يَنْقُصُ ذَلِكَ مِنْ أُجُورِهِمْ شَيْئًا».",
+      "en": "The Prophet ﷺ said: \"Whoever calls to guidance has a reward like the rewards of those who follow him, without that diminishing their rewards at all.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/muslim:2674"
+      }
+     },
+     {
+      "ar": "فَمَنْ دَلَّ عَلَى خَيْرٍ شَارَكَ فِي أَجْرِ مَنْ عَمِلَ بِهِ.",
+      "en": "Whoever points to good shares in the reward of the one who acts on it."
+     },
+     {
+      "ar": "وَأَثَرُ الثَّقَافَةِ يَظْهَرُ فِي العِمَارَةِ وَالخَطِّ وَتَرْتِيبِ المَعَاشِ.",
+      "en": "The effect of culture appears in architecture, calligraphy and the ordering of life."
+     },
+     {
+      "ar": "وَالعِلْمُ فِي الإِسْلَامِ لَا يُقْبَلُ إِلَّا بَعْدَ تَحْقِيقٍ، فَالتَّقْلِيدُ لَيْسَ عِلْمًا.",
+      "en": "In Islam knowledge is accepted only after verification, for imitation is not knowledge."
+     },
+     {
+      "ar": "وَلَا يُعَارَضُ النَّقْلُ الصَّحِيحُ بِالعَقْلِ، بَلْ يُفْهَمُ النَّقْلُ بِالعَقْلِ.",
+      "en": "Sound transmission is not opposed by reason; rather transmission is understood with reason."
+     },
+     {
+      "ar": "وَمِنْ أَثَرِهَا فِي الأَخْلَاقِ: الصِّدْقُ، وَالأَمَانَةُ، وَحِفْظُ اللِّسَانِ.",
+      "en": "Among its effects on character: truthfulness, trustworthiness and guarding the tongue."
+     },
+     {
+      "ar": "وَمَنْ نَقَلَ عِلْمًا نَافِعًا إِلَى قَوْمٍ فَقَدْ بَنَى فِيهِمْ أَثَرًا يَبْقَى.",
+      "en": "Whoever carries useful knowledge to a people has built in them an effect that remains."
+     },
+     {
+      "ar": "وَالخِطَابُ مَعَ النَّاسِ يَكُونُ عَلَى قَدْرِ عُقُولِهِمْ، فَلَيْسَ كُلُّ مَا يُعْلَمُ يُقَالُ.",
+      "en": "Speech with people is according to their understanding, for not all that is known is said."
+     },
+     {
+      "ar": "فَخُذْ مِنَ الثَّقَافَةِ مَا يُصْلِحُ، وَدُلَّ النَّاسَ عَلَى الخَيْرِ، وَكُنْ أَثَرًا حَسَنًا.",
+      "en": "So take from culture what reforms, point people to good, and be a good effect."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "فِيمَ يَظْهَرُ أَثَرُ الثَّقَافَةِ الإِسْلَامِيَّةِ؟",
+       "en": "Where does the effect of Islamic culture appear?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "فِي العُلُومِ وَالفُنُونِ وَالأَخْلَاقِ.",
+       "en": "In the sciences, the arts and character."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ يَكُونُ الدُّعَاءُ إِلَى سَبِيلِ اللهِ فِي الآيَةِ؟",
+       "en": "With what is the call to Allah's way made in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِالحِكْمَةِ وَالمَوْعِظَةِ الحَسَنَةِ وَالجِدَالِ بِالَّتِي هِيَ أَحْسَنُ.",
+       "en": "With wisdom, good instruction, and arguing in the best way."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا مَعْنَى الحِكْمَةِ فِي الدَّعْوَةِ؟",
+       "en": "What does wisdom mean in calling?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تَقْدِيمُ الصَّوَابِ فِي وَقْتِهِ.",
+       "en": "Giving the right thing at its time."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا جَزَاءُ مَنْ دَعَا إِلَى هُدًى فِي الحَدِيثِ؟",
+       "en": "What is the reward of one who calls to guidance in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَهُ مِثْلُ أُجُورِ مَنْ تَبِعَهُ، لَا يَنْقُصُ مِنْ أُجُورِهِمْ شَيْئًا.",
+       "en": "He has the like of the rewards of those who follow him, without diminishing theirs at all."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا نَصِيبُ مَنْ دَلَّ عَلَى خَيْرٍ؟",
+       "en": "What is the share of one who points to good?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُشَارِكُ فِي أَجْرِ مَنْ عَمِلَ بِهِ.",
+       "en": "He shares in the reward of the one who acts on it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيْنَ يَظْهَرُ أَثَرُ الثَّقَافَةِ فِي الحَيَاةِ؟",
+       "en": "Where does the effect of culture appear in life?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "فِي العِمَارَةِ وَالخَطِّ وَتَرْتِيبِ المَعَاشِ.",
+       "en": "In architecture, calligraphy and the ordering of life."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَتَى يُقْبَلُ العِلْمُ؟",
+       "en": "When is knowledge accepted?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بَعْدَ التَّحْقِيقِ، فَالتَّقْلِيدُ لَيْسَ عِلْمًا.",
+       "en": "After verification, for imitation is not knowledge."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُفْهَمُ النَّقْلُ وَالعَقْلُ؟",
+       "en": "How are transmission and reason understood?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا يُعَارَضُ النَّقْلُ الصَّحِيحُ بِالعَقْلِ، بَلْ يُفْهَمُ النَّقْلُ بِالعَقْلِ.",
+       "en": "Sound transmission is not opposed by reason; transmission is understood with reason."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَثَرُهَا فِي الأَخْلَاقِ؟",
+       "en": "What is its effect on character?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الصِّدْقُ وَالأَمَانَةُ وَحِفْظُ اللِّسَانِ.",
+       "en": "Truthfulness, trustworthiness and guarding the tongue."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا يَبْنِي مَنْ نَقَلَ عِلْمًا نَافِعًا؟",
+       "en": "What does one who carries useful knowledge build?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَبْنِي أَثَرًا يَبْقَى فِي القَوْمِ.",
+       "en": "He builds an effect that remains among the people."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يَكُونُ الخِطَابُ مَعَ النَّاسِ؟",
+       "en": "How should speech with people be?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "عَلَى قَدْرِ عُقُولِهِمْ، فَلَيْسَ كُلُّ مَا يُعْلَمُ يُقَالُ.",
+       "en": "According to their understanding, for not all that is known is said."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا خُلَاصَةُ الدَّرْسِ؟",
+       "en": "What is the lesson's summary?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَأْخُذُ مَا يُصْلِحُ، وَنَدُلُّ عَلَى الخَيْرِ، وَنَكُونُ أَثَرًا حَسَنًا.",
+       "en": "We take what reforms, point to good, and be a good effect."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 22,
@@ -13677,7 +16897,12 @@
     "surahAr": "سُورَةُ لُقۡمَانَ",
     "ayah": 17,
     "ar": "يَٰبُنَىَّ أَقِمِ ٱلصَّلَوٰةَ وَأْمُرْ بِٱلْمَعْرُوفِ وَٱنْهَ عَنِ ٱلْمُنكَرِ وَٱصْبِرْ عَلَىٰ مَآ أَصَابَكَ ۖ إِنَّ ذَٰلِكَ مِنْ عَزْمِ ٱلْأُمُورِ",
-    "en": "O my son, establish prayer, enjoin what is right, forbid what is wrong, and be patient over what befalls you."
+    "en": "O my son, establish prayer, enjoin what is right, forbid what is wrong, and be patient over what befalls you.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/31/17"
+    }
    },
    "review": {
     "words": [
@@ -13700,9 +16925,252 @@
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "أَمْن",
+      "en": "security",
+      "pron": "amn"
+     },
+     {
+      "ar": "أَمَان",
+      "en": "safety, trust",
+      "pron": "amān"
+     },
+     {
+      "ar": "خَوْف",
+      "en": "fear",
+      "pron": "khawf"
+     },
+     {
+      "ar": "اِسْتِقْرَار",
+      "en": "stability",
+      "pron": "istiqrār"
+     },
+     {
+      "ar": "فَوْضَى",
+      "en": "chaos",
+      "pron": "fawḍā"
+     },
+     {
+      "ar": "نِظَام",
+      "en": "order, system",
+      "pron": "niẓām"
+     },
+     {
+      "ar": "قَانُون",
+      "en": "law",
+      "pron": "qānūn"
+     },
+     {
+      "ar": "عَدْل",
+      "en": "justice",
+      "pron": "ʿadl"
+     },
+     {
+      "ar": "حُرْمَة",
+      "en": "sanctity",
+      "pron": "ḥurma"
+     },
+     {
+      "ar": "دِمَاء",
+      "en": "bloods",
+      "pron": "dimāʾ"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الأَمْنُ نِعْمَةٌ عَظِيمَةٌ، لَا يُعْرَفُ قَدْرُهَا إِلَّا بَعْدَ فَقْدِهَا.",
+      "en": "Security is a great blessing, whose value is known only after it is lost."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «الَّذِي أَطْعَمَهُمْ مِنْ جُوعٍ وَآمَنَهُمْ مِنْ خَوْفٍ».",
+      "en": "Allah said: \"Who has fed them, saving them from hunger, and made them safe, saving them from fear.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/106/4"
+      }
+     },
+     {
+      "ar": "فَالطَّعَامُ وَالأَمْنُ نِعْمَتَانِ لَا تَقُومُ حَيَاةُ النَّاسِ إِلَّا بِهِمَا.",
+      "en": "Food and security are two blessings without which people's life does not stand."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «فَإِنَّ دِمَاءَكُمْ وَأَمْوَالَكُمْ وَأَعْرَاضَكُمْ بَيْنَكُمْ حَرَامٌ كَحُرْمَةِ يَوْمِكُمْ هَذَا، فِي شَهْرِكُمْ هَذَا، فِي بَلَدِكُمْ هَذَا».",
+      "en": "The Prophet ﷺ said: \"Your blood, your wealth and your honour are sacred among you like the sanctity of this day of yours, in this month of yours, in this land of yours.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:67"
+      }
+     },
+     {
+      "ar": "فَحِمَايَةُ الدَّمِ وَالمَالِ وَالعِرْضِ أَسَاسُ الأَمْنِ فِي المُجْتَمَعِ.",
+      "en": "Protecting blood, wealth and honour is the foundation of security in a community."
+     },
+     {
+      "ar": "وَالأَمْنُ يَحْتَاجُ إِلَى عَدْلٍ، فَالعَدْلُ يَمْنَعُ الفَوْضَى وَيُطْمِئِنُّ النَّاسَ.",
+      "en": "Security needs justice, for justice prevents chaos and calms people."
+     },
+     {
+      "ar": "وَالقَانُونُ يُطَبَّقُ عَلَى القَوِيِّ وَالضَّعِيفِ، فَلَا يَزِيدُ القَوِيَّ ظُلْمًا وَلَا يُضِيعُ حَقَّ الضَّعِيفِ.",
+      "en": "The law applies to the strong and the weak, so it does not add oppression to the strong nor lose the right of the weak."
+     },
+     {
+      "ar": "وَالأَمْنُ لَا يَقُومُ بِالخَوْفِ وَحْدَهُ، بَلْ بِالثِّقَةِ بَيْنَ النَّاسِ وَبِالرَّحْمَةِ.",
+      "en": "Security does not stand on fear alone, but on trust between people and on mercy."
+     },
+     {
+      "ar": "وَمِنَ الأَمْنِ أَمْنُ الطَّرِيقِ، وَأَمْنُ البَيْتِ، وَأَمْنُ اللِّسَانِ مِنَ الغِيبَةِ.",
+      "en": "Security includes the safety of the road, the safety of the home, and the tongue's safety from backbiting."
+     },
+     {
+      "ar": "وَالخَوْفُ مِنَ اللهِ يُثْمِرُ أَمْنًا فِي القَلْبِ، فَمَنْ خَافَ اللهَ أَمِنَ النَّاسَ.",
+      "en": "Fear of Allah yields security in the heart: whoever fears Allah is safe from people."
+     },
+     {
+      "ar": "وَمَنْ رَأَى مُنْكَرًا فَلْيُنْكِرْهُ بِلِسَانِهِ أَوْ بِقَلْبِهِ، وَلَا يَكُونُ سَبَبًا فِي فَوْضَى.",
+      "en": "Whoever sees a wrong should reject it with his tongue or his heart, and not be a cause of chaos."
+     },
+     {
+      "ar": "فَاحْفَظِ الأَمْنَ بِالعَدْلِ وَالصِّدْقِ، فَإِنَّ الأَمْنَ أَسَاسُ العِمَارَةِ.",
+      "en": "So guard security with justice and truthfulness, for security is the foundation of building."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَتَى يُعْرَفُ قَدْرُ الأَمْنِ؟",
+       "en": "When is the value of security known?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بَعْدَ فَقْدِهِ.",
+       "en": "After it is lost."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا النِّعْمَتَانِ فِي الآيَةِ؟",
+       "en": "What are the two blessings in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الطَّعَامُ وَالأَمْنُ.",
+       "en": "Food and security."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ تَقُومُ حَيَاةُ النَّاسِ بِلَا أَمْنٍ؟",
+       "en": "Does people's life stand without security?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، لَا تَقُومُ إِلَّا بِالطَّعَامِ وَالأَمْنِ.",
+       "en": "No, it does not stand except with food and security."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا الثَّلَاثَةُ الَّتِي هِيَ حَرَامٌ فِي الحَدِيثِ؟",
+       "en": "What three things are sacred in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الدِّمَاءُ وَالأَمْوَالُ وَالأَعْرَاضُ.",
+       "en": "Blood, wealth and honour."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَسَاسُ الأَمْنِ فِي المُجْتَمَعِ؟",
+       "en": "What is the foundation of security in a community?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "حِمَايَةُ الدَّمِ وَالمَالِ وَالعِرْضِ.",
+       "en": "Protecting blood, wealth and honour."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "إِلَامَ يَحْتَاجُ الأَمْنُ؟",
+       "en": "What does security need?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَحْتَاجُ إِلَى عَدْلٍ يَمْنَعُ الفَوْضَى.",
+       "en": "It needs justice that prevents chaos."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُطَبَّقُ القَانُونُ؟",
+       "en": "How is the law applied?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "عَلَى القَوِيِّ وَالضَّعِيفِ، فَلَا يَزِيدُ القَوِيَّ ظُلْمًا وَلَا يُضِيعُ حَقَّ الضَّعِيفِ.",
+       "en": "To the strong and the weak, so it adds no oppression to the strong nor loses the right of the weak."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "عَلَامَ يَقُومُ الأَمْنُ؟",
+       "en": "On what does security stand?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "عَلَى الثِّقَةِ بَيْنَ النَّاسِ وَالرَّحْمَةِ، لَا عَلَى الخَوْفِ وَحْدَهُ.",
+       "en": "On trust between people and mercy, not on fear alone."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا بَعْضُ صُوَرِ الأَمْنِ فِي الدَّرْسِ؟",
+       "en": "What are some forms of security in the lesson?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَمْنُ الطَّرِيقِ، وَأَمْنُ البَيْتِ، وَأَمْنُ اللِّسَانِ مِنَ الغِيبَةِ.",
+       "en": "The safety of the road, of the home, and of the tongue from backbiting."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا ثَمَرَةُ الخَوْفِ مِنَ اللهِ؟",
+       "en": "What is the fruit of fearing Allah?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَمْنٌ فِي القَلْبِ، فَمَنْ خَافَ اللهَ أَمِنَ النَّاسَ.",
+       "en": "Security in the heart: whoever fears Allah is safe from people."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُنْكِرُ المُسْلِمُ المُنْكَرَ؟",
+       "en": "How does a Muslim reject a wrong?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِلِسَانِهِ أَوْ بِقَلْبِهِ، وَلَا يَكُونُ سَبَبًا فِي فَوْضَى.",
+       "en": "With his tongue or his heart, and he is not a cause of chaos."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِمَ يُحْفَظُ الأَمْنُ؟",
+       "en": "With what is security guarded?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِالعَدْلِ وَالصِّدْقِ، فَإِنَّ الأَمْنَ أَسَاسُ العِمَارَةِ.",
+       "en": "With justice and truthfulness, for security is the foundation of building."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 22,
@@ -14146,7 +17614,12 @@
     "surahAr": "سُورَةُ البَقَرَةِ",
     "ayah": 43,
     "ar": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَٱرْكَعُوا۟ مَعَ ٱلرَّٰكِعِينَ",
-    "en": "And establish prayer and give zakah and bow with those who bow."
+    "en": "And establish prayer and give zakah and bow with those who bow.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/2/43"
+    }
    },
    "review": {
     "words": [
@@ -14169,9 +17642,252 @@
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "تَلَوُّث",
+      "en": "pollution",
+      "pron": "talawwuth"
+     },
+     {
+      "ar": "حِمَايَة",
+      "en": "protection",
+      "pron": "ḥimāya"
+     },
+     {
+      "ar": "بِيئَة",
+      "en": "environment",
+      "pron": "bīʾa"
+     },
+     {
+      "ar": "هَوَاء",
+      "en": "air",
+      "pron": "hawāʾ"
+     },
+     {
+      "ar": "نَفَايَات",
+      "en": "waste, refuse",
+      "pron": "nafāyāt"
+     },
+     {
+      "ar": "غَرْس",
+      "en": "planting",
+      "pron": "ghars"
+     },
+     {
+      "ar": "شَجَرَة",
+      "en": "tree",
+      "pron": "shajara"
+     },
+     {
+      "ar": "مَاء",
+      "en": "water",
+      "pron": "māʾ"
+     },
+     {
+      "ar": "إِسْرَاف",
+      "en": "wastefulness",
+      "pron": "isrāf"
+     },
+     {
+      "ar": "نَظَافَة",
+      "en": "cleanliness",
+      "pron": "naẓāfa"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الأَرْضُ بَيْتُ النَّاسِ، وَإِفْسَادُهَا إِفْسَادٌ لِحَيَاةِ مَنْ بَعْدَنَا.",
+      "en": "The earth is people's home, and corrupting it corrupts the life of those after us."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي النَّاسِ لِيُذِيقَهُمْ بَعْضَ الَّذِي عَمِلُوا لَعَلَّهُمْ يَرْجِعُونَ».",
+      "en": "Allah said: \"Corruption has appeared throughout the land and sea by what the hands of people have earned, so He may let them taste part of what they have done, that perhaps they will return.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/30/41"
+      }
+     },
+     {
+      "ar": "فَالفَسَادُ فِي الأَرْضِ نَتِيجَةُ عَمَلِ النَّاسِ، وَرَجَاءُ الرُّجُوعِ إِلَى الصَّوَابِ.",
+      "en": "Corruption in the land is the result of people's deeds, and the hope is that they return to what is right."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «مَا مِنْ مُسْلِمٍ يَغْرِسُ غَرْسًا، أَوْ يَزْرَعُ زَرْعًا، فَيَأْكُلُ مِنْهُ طَيْرٌ أَوْ إِنْسَانٌ أَوْ بَهِيمَةٌ، إِلَّا كَانَ لَهُ بِهِ صَدَقَةٌ».",
+      "en": "The Prophet ﷺ said: \"No Muslim plants a plant or sows a crop from which a bird, a person or an animal eats but it is a charity for him.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:2320"
+      }
+     },
+     {
+      "ar": "فَالغَرْسُ عِبَادَةٌ، وَالنَّظَافَةُ حِفْظٌ لِلْأَرْضِ الَّتِي أَعْطَاهَا اللهُ لَنَا.",
+      "en": "Planting is worship, and cleanliness is guarding the earth Allah gave us."
+     },
+     {
+      "ar": "وَلَا يُلْقَى الأَذَى فِي الطَّرِيقِ، فَإِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ مِنَ الإِيمَانِ.",
+      "en": "Harm is not thrown in the road, for removing harm from the road is part of faith."
+     },
+     {
+      "ar": "وَالنَّفَايَاتُ تُجْمَعُ فِي مَوْضِعِهَا، وَلَا تُحْرَقُ فِي الهَوَاءِ فَتُؤْذِي الصِّغَارَ وَالمَرْضَى.",
+      "en": "Waste is gathered in its place, and not burnt in the air to harm the young and the sick."
+     },
+     {
+      "ar": "وَيُقَلَّلُ التَّلَوُّثُ بِتَرْشِيدِ الاسْتِهْلَاكِ، فَلَا نَأْخُذُ أَكْثَرَ مِمَّا نَحْتَاجُ.",
+      "en": "Pollution is reduced by controlling consumption: we do not take more than we need."
+     },
+     {
+      "ar": "وَالنَّظَافَةُ تَقِي مِنَ المَرَضِ، وَالبِيئَةُ النَّقِيَّةُ تُعِينُ عَلَى العِبَادَةِ.",
+      "en": "Cleanliness prevents illness, and a clean environment helps towards worship."
+     },
+     {
+      "ar": "وَمَنْ أَفْسَدَ مَا لَا يَمْلِكُهُ فَقَدْ تَعَدَّى عَلَى حَقِّ النَّاسِ بَعْدَهُ.",
+      "en": "Whoever spoils what he does not own has transgressed against the right of those after him."
+     },
+     {
+      "ar": "وَالرَّسُولُ ﷺ نَهَى عَنِ الإِسْرَافِ فِي المَاءِ، فَالمَاءُ نِعْمَةٌ تُحْفَظُ.",
+      "en": "The Messenger ﷺ forbade waste in water, for water is a blessing to be guarded."
+     },
+     {
+      "ar": "فَاحْفَظِ الأَرْضَ وَالمَاءَ وَالهَوَاءَ، فَإِنَّ ذَلِكَ مِنْ شُكْرِ نِعَمِ اللهِ.",
+      "en": "So guard the earth, the water and the air, for that is part of thanking Allah's blessings."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "بِمَ وَصَفَ الدَّرْسُ الأَرْضَ؟",
+       "en": "How did the lesson describe the earth?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "وَصَفَهَا بِأَنَّهَا بَيْتُ النَّاسِ.",
+       "en": "It described it as people's home."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا سَبَبُ الفَسَادِ فِي البَرِّ وَالبَحْرِ فِي الآيَةِ؟",
+       "en": "What is the cause of corruption in land and sea in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِمَا كَسَبَتْ أَيْدِي النَّاسِ.",
+       "en": "What the hands of people have earned."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "لِمَاذَا يُذِيقُ اللهُ النَّاسَ بَعْضَ الَّذِي عَمِلُوا؟",
+       "en": "Why does Allah let people taste part of what they did?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَعَلَّهُمْ يَرْجِعُونَ إِلَى الصَّوَابِ.",
+       "en": "That perhaps they return to what is right."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا أَجْرُ مَنْ يَغْرِسُ غَرْسًا يَأْكُلُ مِنْهُ الطَّيْرُ وَالإِنْسَانُ فِي الحَدِيثِ؟",
+       "en": "What is the reward of one who plants something eaten by birds and people in the hadith?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "كَانَ لَهُ بِهِ صَدَقَةٌ.",
+       "en": "It is a charity for him."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ وُصِفَ الغَرْسُ وَالنَّظَافَةُ؟",
+       "en": "How were planting and cleanliness described?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الغَرْسُ عِبَادَةٌ، وَالنَّظَافَةُ حِفْظٌ لِلْأَرْضِ.",
+       "en": "Planting is worship, and cleanliness is guarding the earth."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حُكْمُ إِمَاطَةِ الأَذَى عَنِ الطَّرِيقِ؟",
+       "en": "What is the ruling on removing harm from the road?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "هِيَ مِنَ الإِيمَانِ.",
+       "en": "It is part of faith."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "أَيْنَ تُوضَعُ النَّفَايَاتُ؟",
+       "en": "Where is waste placed?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تُجْمَعُ فِي مَوْضِعِهَا، وَلَا تُحْرَقُ فِي الهَوَاءِ فَتُؤْذِي الصِّغَارَ وَالمَرْضَى.",
+       "en": "It is gathered in its place and not burnt in the air to harm the young and the sick."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُقَلَّلُ التَّلَوُّثُ؟",
+       "en": "How is pollution reduced?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِتَرْشِيدِ الاِسْتِهْلَاكِ، فَلَا نَأْخُذُ أَكْثَرَ مِمَّا نَحْتَاجُ.",
+       "en": "By controlling consumption: we take no more than we need."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا نَفْعُ النَّظَافَةِ وَالبِيئَةِ النَّقِيَّةِ؟",
+       "en": "What is the benefit of cleanliness and a clean environment?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "النَّظَافَةُ تَقِي مِنَ المَرَضِ، وَالبِيئَةُ النَّقِيَّةُ تُعِينُ عَلَى العِبَادَةِ.",
+       "en": "Cleanliness prevents illness, and a clean environment helps towards worship."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا حُكْمُ مَنْ أَفْسَدَ مَا لَا يَمْلِكُهُ؟",
+       "en": "What of one who spoils what he does not own?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "تَعَدَّى عَلَى حَقِّ النَّاسِ بَعْدَهُ.",
+       "en": "He has transgressed against the right of those after him."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "عَمَّاذَا نَهَى الرَّسُولُ ﷺ فِي المَاءِ؟",
+       "en": "What did the Messenger ﷺ forbid concerning water?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَهَى عَنِ الإِسْرَافِ فِي المَاءِ، فَالمَاءُ نِعْمَةٌ تُحْفَظُ.",
+       "en": "He forbade waste in water, for water is a blessing to be guarded."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا وَاجِبُنَا نَحْوَ الأَرْضِ وَالمَاءِ وَالهَوَاءِ؟",
+       "en": "What is our duty towards earth, water and air?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ نَحْفَظَهَا، فَذَلِكَ مِنْ شُكْرِ نِعَمِ اللهِ.",
+       "en": "To guard them, for that is part of thanking Allah's blessings."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 22,
@@ -14616,7 +18332,12 @@
     "surahAr": "سُورَةُ البَقَرَةِ",
     "ayah": 110,
     "ar": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ۚ وَمَا تُقَدِّمُوا۟ لِأَنفُسِكُم مِّنْ خَيْرٍۢ تَجِدُوهُ عِندَ ٱللَّهِ ۗ إِنَّ ٱللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌۭ",
-    "en": "And establish prayer and give zakah, and whatever good you put forward for yourselves, you will find it with Allah."
+    "en": "And establish prayer and give zakah, and whatever good you put forward for yourselves, you will find it with Allah.",
+    "source": {
+     "ar": "المَصْدَر",
+     "en": "Source",
+     "url": "https://quran.com/2/110"
+    }
    },
    "review": {
     "words": [
@@ -14639,9 +18360,252 @@
     ]
    },
    "religious": {
-    "vocab": [],
-    "lesson": [],
-    "questions": []
+    "vocab": [
+     {
+      "ar": "طَاقَة",
+      "en": "energy",
+      "pron": "ṭāqa"
+     },
+     {
+      "ar": "نَفْط",
+      "en": "oil",
+      "pron": "nafṭ"
+     },
+     {
+      "ar": "غَاز",
+      "en": "gas",
+      "pron": "ghāz"
+     },
+     {
+      "ar": "فَحْم",
+      "en": "coal",
+      "pron": "faḥm"
+     },
+     {
+      "ar": "كَهْرَبَاء",
+      "en": "electricity",
+      "pron": "kahrabāʾ"
+     },
+     {
+      "ar": "رِيَاح",
+      "en": "winds",
+      "pron": "riyāḥ"
+     },
+     {
+      "ar": "إِسْرَاف",
+      "en": "wastefulness",
+      "pron": "isrāf"
+     },
+     {
+      "ar": "اِقْتِصَاد",
+      "en": "economy, thrift",
+      "pron": "iqtiṣād"
+     },
+     {
+      "ar": "تَوْفِير",
+      "en": "saving",
+      "pron": "tawfīr"
+     },
+     {
+      "ar": "شُكْر",
+      "en": "thankfulness",
+      "pron": "shukr"
+     }
+    ],
+    "lesson": [
+     {
+      "ar": "الطَّاقَةُ نِعْمَةٌ سَخَّرَهَا اللهُ لِلنَّاسِ، وَالانْتِفَاعُ بِهَا يَكُونُ بِاعْتِدَالٍ.",
+      "en": "Energy is a blessing Allah made available to people, and its use is with moderation."
+     },
+     {
+      "ar": "قَالَ اللهُ تَعَالَى: «وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا إِنَّهُ لَا يُحِبُّ الْمُسْرِفِينَ».",
+      "en": "Allah said: \"Eat and drink, but be not excessive. Indeed, He does not love those who commit excess.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://quran.com/7/31"
+      }
+     },
+     {
+      "ar": "فَالنَّهْيُ عَنِ الإِسْرَافِ يَشْمَلُ الطَّعَامَ وَالمَاءَ وَالكَهْرَبَاءَ وَكُلَّ نِعْمَةٍ.",
+      "en": "The prohibition of excess covers food, water, electricity and every blessing."
+     },
+     {
+      "ar": "وَقَالَ النَّبِيُّ ﷺ فِي الشَّمْسِ: «فَإِنَّهَا تَذْهَبُ حَتَّى تَسْجُدَ تَحْتَ الْعَرْشِ، فَتَسْتَأْذِنَ فَيُؤْذَنَ لَهَا».",
+      "en": "The Prophet ﷺ said of the sun: \"It goes until it prostrates beneath the Throne, then asks permission and is permitted.\"",
+      "source": {
+       "ar": "المَصْدَر",
+       "en": "Source",
+       "url": "https://sunnah.com/bukhari:3199"
+      }
+     },
+     {
+      "ar": "فَالشَّمْسُ تَجْرِي بِأَمْرِ اللهِ، وَمِنْهَا الطَّاقَةُ الَّتِي يَنْتَفِعُ بِهَا النَّاسُ.",
+      "en": "The sun runs by Allah's command, and from it comes the energy people use."
+     },
+     {
+      "ar": "وَالمَصَانِعُ تُنْتِجُ الكَهْرَبَاءَ، وَعَلَيْهَا أَنْ لَا تُفْسِدَ الهَوَاءَ وَالمَاءَ.",
+      "en": "Factories produce electricity, and they must not spoil the air and the water."
+     },
+     {
+      "ar": "وَيُوَفَّرُ الاِسْتِهْلَاكُ بِإِطْفَاءِ المِصْبَاحِ عِنْدَ الخُرُوجِ، وَبِتَرْشِيدِ المَاءِ وَالوَقُودِ.",
+      "en": "Consumption is reduced by turning off the light when leaving, and by using water and fuel wisely."
+     },
+     {
+      "ar": "وَالإِسْرَافُ فِي الطَّاقَةِ إِسْرَافٌ فِي مَالِ النَّاسِ جَمِيعًا.",
+      "en": "Waste in energy is waste in the wealth of all people."
+     },
+     {
+      "ar": "وَمَنْ أَسْرَفَ فَقَدْ خَالَفَ أَمْرَ اللهِ، وَلَوْ كَانَ غَنِيًّا.",
+      "en": "Whoever is excessive has opposed Allah's command, even if he is rich."
+     },
+     {
+      "ar": "وَالعَمَلُ فِي الطَّاقَةِ عَمَلٌ نَافِعٌ، يُكْرَمُ فِيهِ المُتْقِنُ وَيُنْصَحُ المُقَصِّرُ.",
+      "en": "Work in energy is useful work, in which the skilled are honoured and the negligent are advised."
+     },
+     {
+      "ar": "وَالشُّكْرُ عَلَى النِّعْمَةِ حِفْظُهَا وَعَدَمُ إِضَاعَتِهَا.",
+      "en": "Thankfulness for a blessing is guarding it and not wasting it."
+     },
+     {
+      "ar": "فَاسْتَعْمِلِ الطَّاقَةَ بِاعْتِدَالٍ، وَاحْفَظْ نِعْمَةَ اللهِ، فَإِنَّ الشُّكْرَ يَزِيدُ النِّعْمَةَ.",
+      "en": "So use energy with moderation, guard Allah's blessing, for thankfulness increases the blessing."
+     }
+    ],
+    "questions": [
+     {
+      "prompt": {
+       "ar": "مَنْ سَخَّرَ الطَّاقَةَ لِلنَّاسِ؟",
+       "en": "Who made energy available to people?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "اللهُ سَخَّرَهَا لِلنَّاسِ.",
+       "en": "Allah made it available to people."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "عَمَّاذَا نَهَى اللهُ فِي الآيَةِ؟",
+       "en": "What did Allah forbid in the verse?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "نَهَى عَنِ الإِسْرَافِ.",
+       "en": "He forbade excess."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "عَلَى أَيِّ شَيْءٍ يَشْمَلُ النَّهْيُ عَنِ الإِسْرَافِ؟",
+       "en": "What does the prohibition of excess cover?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يَشْمَلُ الطَّعَامَ وَالمَاءَ وَالكَهْرَبَاءَ وَكُلَّ نِعْمَةٍ.",
+       "en": "It covers food, water, electricity and every blessing."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَاذَا قَالَ النَّبِيُّ ﷺ عَنِ الشَّمْسِ؟",
+       "en": "What did the Prophet ﷺ say about the sun?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "إِنَّهَا تَذْهَبُ حَتَّى تَسْجُدَ تَحْتَ العَرْشِ، فَتَسْتَأْذِنَ فَيُؤْذَنَ لَهَا.",
+       "en": "It goes until it prostrates beneath the Throne, then asks permission and is permitted."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "بِأَمْرِ مَنْ تَجْرِي الشَّمْسُ؟",
+       "en": "By whose command does the sun run?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِأَمْرِ اللهِ.",
+       "en": "By Allah's command."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا وَاجِبُ المَصَانِعِ؟",
+       "en": "What is the duty of factories?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "أَنْ تُنْتِجَ الكَهْرَبَاءَ وَلَا تُفْسِدَ الهَوَاءَ وَالمَاءَ.",
+       "en": "To produce electricity and not spoil the air and water."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُوَفَّرُ الاِسْتِهْلَاكُ؟",
+       "en": "How is consumption reduced?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "بِإِطْفَاءِ المِصْبَاحِ عِنْدَ الخُرُوجِ، وَتَرْشِيدِ المَاءِ وَالوَقُودِ.",
+       "en": "By turning off the light when leaving, and using water and fuel wisely."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "الإِسْرَافُ فِي الطَّاقَةِ إِسْرَافٌ فِي مَالِ مَنْ؟",
+       "en": "Waste in energy is waste in whose wealth?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "فِي مَالِ النَّاسِ جَمِيعًا.",
+       "en": "In the wealth of all people."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "هَلْ يُبَاحُ الإِسْرَافُ لِلْغَنِيِّ؟",
+       "en": "Is excess permitted to the rich?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "لَا، فَمَنْ أَسْرَفَ خَالَفَ أَمْرَ اللهِ وَلَوْ كَانَ غَنِيًّا.",
+       "en": "No, whoever is excessive has opposed Allah's command even if rich."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "كَيْفَ يُعَامَلُ المُتْقِنُ وَالمُقَصِّرُ فِي العَمَلِ؟",
+       "en": "How are the skilled and the negligent treated in work?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "يُكْرَمُ المُتْقِنُ وَيُنْصَحُ المُقَصِّرُ.",
+       "en": "The skilled is honoured and the negligent is advised."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا مَعْنَى الشُّكْرِ عَلَى النِّعْمَةِ؟",
+       "en": "What does thankfulness for a blessing mean?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "حِفْظُهَا وَعَدَمُ إِضَاعَتِهَا.",
+       "en": "Guarding it and not wasting it."
+      }
+     },
+     {
+      "prompt": {
+       "ar": "مَا ثَمَرَةُ الشُّكْرِ؟",
+       "en": "What is the fruit of thankfulness?"
+      },
+      "options": [],
+      "answer": {
+       "ar": "الشُّكْرُ يَزِيدُ النِّعْمَةَ.",
+       "en": "Thankfulness increases the blessing."
+      }
+     }
+    ]
    },
    "vocabStat": {
     "new": 22,
