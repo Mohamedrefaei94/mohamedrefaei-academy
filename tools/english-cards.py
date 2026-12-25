@@ -22,6 +22,7 @@ CSS = """<style id="card-en-css">
 .line-en{font-family:Arial,Helvetica,sans-serif;direction:ltr;text-align:left;font-size:19px;line-height:1.65;margin:8px 0 12px}
 .ref-en{font-family:Arial,Helvetica,sans-serif;direction:ltr;text-align:left;font-size:15px;font-weight:700;color:var(--teal)}
 .ayah-en{font-family:Arial,Helvetica,sans-serif;direction:ltr;text-align:left;font-size:15px;line-height:1.65;color:var(--ink2);margin:10px 0 0}
+.ayah{direction:rtl;text-align:right}
 @media(max-width:420px){.line-en{font-size:17px}.ayah-en{font-size:14px}}
 </style>"""
 
@@ -33,6 +34,11 @@ def esc(t):
 def main():
     html = open(PAGE, encoding="utf-8").read()
     data = json.load(open(DATA, encoding="utf-8"))
+
+    # the page is for people who do not read Arabic: English left to right,
+    # the verse itself stays Arabic right to left.
+    html = html.replace('<html lang="ar" dir="rtl">', '<html lang="en" dir="ltr">', 1)
+    html = re.sub(r'<title>.*?</title>', '<title>The Prophet\'s Life for Children — 85 lessons</title>', html, count=1, flags=re.S)
 
     if 'id="card-en-css"' in html:
         html = re.sub(r'<style id="card-en-css">.*?</style>', CSS, html, flags=re.S)
