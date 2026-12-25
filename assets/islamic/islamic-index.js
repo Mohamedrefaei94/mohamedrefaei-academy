@@ -5657,15 +5657,28 @@ window.AG_ISLAMIC_INDEX = {
   "balagha": {
    "title": "Arabic rhetoric",
    "titleAr": "علم البلاغة",
-   "available": false,
-   "items": 0,
-   "games": 0,
+   "available": true,
+   "items": 44,
+   "games": 5,
    "counts": {
-    "beginner": 0,
+    "beginner": 44,
     "intermediate": 0,
     "advanced": 0
    },
-   "sections": []
+   "sections": [
+    {
+     "id": "balagha",
+     "title": "Rhetoric: meanings, figurative speech and embellishment",
+     "items": 44,
+     "levels": {
+      "beginner": {
+       "questions": 44,
+       "games": 5,
+       "files": 1
+      }
+     }
+    }
+   ]
   },
   "dawah": {
    "title": "Dawah and khutbah",
