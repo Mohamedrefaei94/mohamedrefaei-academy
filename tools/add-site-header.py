@@ -39,7 +39,6 @@ HEADER = """<header class="site">
   </a>
   <nav>
     <a href="/islamic">Islamic Studies</a>
-    <a href="/islamic/sira">Seerah</a>
     <a href="/arabic">Learn Arabic</a>
     <a href="/books">Library</a>
     <a href="/games">Games</a>
