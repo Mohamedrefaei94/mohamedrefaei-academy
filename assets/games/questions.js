@@ -5481,10 +5481,10 @@ window.AG_ISLAMIC_INDEX = {
    "title": "Islamic history",
    "titleAr": "التاريخ الإسلامي",
    "available": true,
-   "items": 42,
-   "games": 5,
+   "items": 83,
+   "games": 10,
    "counts": {
-    "beginner": 42,
+    "beginner": 83,
     "intermediate": 0,
     "advanced": 0
    },
@@ -5496,6 +5496,18 @@ window.AG_ISLAMIC_INDEX = {
      "levels": {
       "beginner": {
        "questions": 42,
+       "games": 5,
+       "files": 1
+      }
+     }
+    },
+    {
+     "id": "later-eras",
+     "title": "Later eras: Ali, the Umayyads, the Abbasids, Andalusia and the Ottomans",
+     "items": 41,
+     "levels": {
+      "beginner": {
+       "questions": 41,
        "games": 5,
        "files": 1
       }
