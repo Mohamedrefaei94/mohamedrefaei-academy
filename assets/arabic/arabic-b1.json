@@ -2627,7 +2627,7 @@
     "text": [
      {
       "ar": "المَرَضُ لَيْسَ عُقُوبَةً دَائِمَةً، بَلْ قَدْ يَكُونُ تَطْهِيرًا وَرِفْعَةً لِلْمَرِيضِ.",
-      "en": "Illness is not always a punishment; it may be a purification and a raising of the sick person's rank."
+      "en": "Illness is not a lasting punishment; it may be a purification and a raising of the sick person's rank."
      },
      {
       "ar": "قَالَ النَّبِيُّ ﷺ: مَا يُصِيبُ المُسْلِمَ مِنْ نَصَبٍ وَلَا وَصَبٍ وَلَا هَمٍّ وَلَا حُزْنٍ وَلَا أَذًى وَلَا غَمٍّ، حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلَّا كَفَّرَ اللهُ بِهَا مِنْ خَطَايَاهُ.",
@@ -3048,7 +3048,7 @@
     "lesson": [
      {
       "ar": "المَرَضُ لَيْسَ عُقُوبَةً دَائِمَةً، بَلْ قَدْ يَكُونُ تَطْهِيرًا وَرِفْعَةً لِلْمَرِيضِ.",
-      "en": "Illness is not always a punishment; it may be a purification and a raising of the sick person's rank."
+      "en": "Illness is not a lasting punishment; it may be a purification and a raising of the sick person's rank."
      },
      {
       "ar": "قَالَ النَّبِيُّ ﷺ: مَا يُصِيبُ المُسْلِمَ مِنْ نَصَبٍ وَلَا وَصَبٍ وَلَا هَمٍّ وَلَا حُزْنٍ وَلَا أَذًى وَلَا غَمٍّ، حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلَّا كَفَّرَ اللهُ بِهَا مِنْ خَطَايَاهُ.",
@@ -3392,7 +3392,7 @@
    "extra_text": [
     {
      "ar": "المَرَضُ لَيْسَ عُقُوبَةً دَائِمَةً، بَلْ قَدْ يَكُونُ تَطْهِيرًا وَرِفْعَةً لِلْمَرِيضِ.",
-     "en": "Illness is not always a punishment; it may be a purification and a raising of the sick person's rank."
+     "en": "Illness is not a lasting punishment; it may be a purification and a raising of the sick person's rank."
     },
     {
      "ar": "قَالَ النَّبِيُّ ﷺ: مَا يُصِيبُ المُسْلِمَ مِنْ نَصَبٍ وَلَا وَصَبٍ وَلَا هَمٍّ وَلَا حُزْنٍ وَلَا أَذًى وَلَا غَمٍّ، حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلَّا كَفَّرَ اللهُ بِهَا مِنْ خَطَايَاهُ.",
@@ -5995,7 +5995,7 @@
      },
      {
       "ar": "أُفَضِّلُ أَنْ أَمْشِيَ بَعْدَ العَصْرِ.",
-      "en": "I prefer to walk after the afternoon.",
+      "en": "I prefer to walk after the afternoon prayer.",
       "pron": "ufaḍḍilu an amshiya baʿda l-ʿaṣr"
      },
      {
@@ -6383,7 +6383,7 @@
      },
      {
       "ar": "أُفَضِّلُ أَنْ أَمْشِيَ بَعْدَ العَصْرِ.",
-      "en": "I prefer to walk after the afternoon.",
+      "en": "I prefer to walk after the afternoon prayer.",
       "pron": "ufaḍḍilu an amshiya baʿda l-ʿaṣr"
      },
      {
@@ -7567,12 +7567,12 @@
        "en": "The family does not agree to anything without the young woman's consent."
       },
       {
-       "ar": "فَقَدْ قَالَ النَّبِيُّ ﷺ: لَا تُنْكَحُ البِكْرُ إِلَّا بِإِذْنِهَا.",
-       "en": "The Prophet ﷺ said: A previously unmarried woman is not given in marriage except with her permission.",
+       "ar": "فَقَدْ قَالَ النَّبِيُّ ﷺ: لَا تُنْكَحُ الأَيِّمُ حَتَّى تُسْتَأْمَرَ، وَلَا تُنْكَحُ البِكْرُ حَتَّى تُسْتَأْذَنَ.",
+       "en": "The Prophet ﷺ said: a previously married woman is not given in marriage until she is consulted, and a virgin is not given in marriage until her permission is sought.",
        "source": {
-        "ar": "صحيح البخاري ٥١٨٨",
-        "en": "Sahih al-Bukhari 5188",
-        "url": "https://sunnah.com/bukhari:5188"
+        "ar": "صحيح البخاري ٥١٣٦",
+        "en": "Sahih al-Bukhari 5136",
+        "url": "https://sunnah.com/bukhari:5136"
        }
       },
       {
@@ -17670,12 +17670,17 @@
       "en": "The Muslim does not choose work in which there is what is unlawful, even if its wage is large."
      },
      {
-      "ar": "وَيُتْقِنُ عَمَلَهُ، فَإِنَّ اللهَ يُحِبُّ إِذَا عَمِلَ أَحَدُكُمْ عَمَلًا أَنْ يُتْقِنَهُ.",
-      "en": "He perfects his work, for Allah loves that when one of you does a deed he perfects it."
+      "ar": "وَيُتْقِنُ عَمَلَهُ، فَإِنَّ إِتْقَانَ العَمَلِ مِنْ أَخْلَاقِ المُسْلِمِ.",
+      "en": "He perfects his work, for perfecting work is among the Muslim's character."
      },
      {
-      "ar": "وَيُؤَدِّي الأَجِيرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ.",
-      "en": "He gives the hired worker his wage before his sweat dries."
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: أَعْطُوا الأَجِيرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ.",
+      "en": "The Prophet ﷺ said: give the hired worker his wage before his sweat dries.",
+      "source": {
+       "ar": "سنن ابن ماجه ٢٤٤٣",
+       "en": "Sunan Ibn Majah 2443",
+       "url": "https://sunnah.com/ibnmajah:2443"
+      }
      },
      {
       "ar": "وَلَا يَغُشُّ فِي عَمَلِهِ، فَالغِشُّ خِيَانَةٌ لَا تَرْضَاهَا المِهْنَةُ.",
@@ -18057,12 +18062,17 @@
       "en": "The Muslim does not choose work in which there is what is unlawful, even if its wage is large."
      },
      {
-      "ar": "وَيُتْقِنُ عَمَلَهُ، فَإِنَّ اللهَ يُحِبُّ إِذَا عَمِلَ أَحَدُكُمْ عَمَلًا أَنْ يُتْقِنَهُ.",
-      "en": "He perfects his work, for Allah loves that when one of you does a deed he perfects it."
+      "ar": "وَيُتْقِنُ عَمَلَهُ، فَإِنَّ إِتْقَانَ العَمَلِ مِنْ أَخْلَاقِ المُسْلِمِ.",
+      "en": "He perfects his work, for perfecting work is among the Muslim's character."
      },
      {
-      "ar": "وَيُؤَدِّي الأَجِيرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ.",
-      "en": "He gives the hired worker his wage before his sweat dries."
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: أَعْطُوا الأَجِيرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ.",
+      "en": "The Prophet ﷺ said: give the hired worker his wage before his sweat dries.",
+      "source": {
+       "ar": "سنن ابن ماجه ٢٤٤٣",
+       "en": "Sunan Ibn Majah 2443",
+       "url": "https://sunnah.com/ibnmajah:2443"
+      }
      },
      {
       "ar": "وَلَا يَغُشُّ فِي عَمَلِهِ، فَالغِشُّ خِيَانَةٌ لَا تَرْضَاهَا المِهْنَةُ.",
@@ -18389,12 +18399,17 @@
      "en": "The Muslim does not choose work in which there is what is unlawful, even if its wage is large."
     },
     {
-     "ar": "وَيُتْقِنُ عَمَلَهُ، فَإِنَّ اللهَ يُحِبُّ إِذَا عَمِلَ أَحَدُكُمْ عَمَلًا أَنْ يُتْقِنَهُ.",
-     "en": "He perfects his work, for Allah loves that when one of you does a deed he perfects it."
+     "ar": "وَيُتْقِنُ عَمَلَهُ، فَإِنَّ إِتْقَانَ العَمَلِ مِنْ أَخْلَاقِ المُسْلِمِ.",
+     "en": "He perfects his work, for perfecting work is among the Muslim's character."
     },
     {
-     "ar": "وَيُؤَدِّي الأَجِيرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ.",
-     "en": "He gives the hired worker his wage before his sweat dries."
+     "ar": "وَقَالَ النَّبِيُّ ﷺ: أَعْطُوا الأَجِيرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ.",
+     "en": "The Prophet ﷺ said: give the hired worker his wage before his sweat dries.",
+     "source": {
+      "ar": "سنن ابن ماجه ٢٤٤٣",
+      "en": "Sunan Ibn Majah 2443",
+      "url": "https://sunnah.com/ibnmajah:2443"
+     }
     },
     {
      "ar": "وَلَا يَغُشُّ فِي عَمَلِهِ، فَالغِشُّ خِيَانَةٌ لَا تَرْضَاهَا المِهْنَةُ.",
@@ -18602,7 +18617,7 @@
     },
     {
      "ar": "يَخْرُجُ العُمَّالُ مِنَ المَصْنَعِ بَعْدَ العَصْرِ.",
-     "en": "The workers go out of the factory after the afternoon."
+     "en": "The workers go out of the factory after the afternoon prayer."
     },
     {
      "ar": "يَجْلِسُ المُدِيرُ فِي مَكْتَبِهِ الصَّبَاحَ.",
@@ -32368,8 +32383,7 @@
      "lines": [
       {
        "ar": "كَمْ مَرَّةً تَغْسِلُ أَسْنَانَكَ؟",
-       "en": "How many times do you wash your teeth?",
-       "audio": "b1-19-s03.mp3"
+       "en": "How many times do you wash your teeth?"
       },
       {
        "ar": "ثَلَاثَ مَرَّاتٍ فِي اليَوْمِ.",
@@ -34385,8 +34399,8 @@
       "en": "So act upon the pillars of your religion, and make your character good, for the religion is deed and character."
      },
      {
-      "ar": "وَاعْلَمْ أَنَّ أَحَبَّ النَّاسِ إِلَى اللهِ أَحْسَنُهُمْ خُلُقًا.",
-      "en": "And know that the dearest of people to Allah is the best of them in character."
+      "ar": "وَاعْلَمْ أَنَّ حُسْنَ الخُلُقِ أَسَاسُ مُعَامَلَةِ النَّاسِ.",
+      "en": "And know that good character is the foundation of dealing with people."
      }
     ],
     "glossary": [
@@ -34772,8 +34786,8 @@
       "en": "So act upon the pillars of your religion, and make your character good, for the religion is deed and character."
      },
      {
-      "ar": "وَاعْلَمْ أَنَّ أَحَبَّ النَّاسِ إِلَى اللهِ أَحْسَنُهُمْ خُلُقًا.",
-      "en": "And know that the dearest of people to Allah is the best of them in character."
+      "ar": "وَاعْلَمْ أَنَّ حُسْنَ الخُلُقِ أَسَاسُ مُعَامَلَةِ النَّاسِ.",
+      "en": "And know that good character is the foundation of dealing with people."
      }
     ],
     "questions": [
@@ -35104,8 +35118,8 @@
      "en": "So act upon the pillars of your religion, and make your character good, for the religion is deed and character."
     },
     {
-     "ar": "وَاعْلَمْ أَنَّ أَحَبَّ النَّاسِ إِلَى اللهِ أَحْسَنُهُمْ خُلُقًا.",
-     "en": "And know that the dearest of people to Allah is the best of them in character."
+     "ar": "وَاعْلَمْ أَنَّ حُسْنَ الخُلُقِ أَسَاسُ مُعَامَلَةِ النَّاسِ.",
+     "en": "And know that good character is the foundation of dealing with people."
     }
    ],
    "vocabStat": {
@@ -37679,7 +37693,7 @@
      },
      {
       "ar": "وَالْفَرَاغُ نِعْمَةٌ إِنْ صُرِفَ إِلَى الْخَيْرِ، وَنِقْمَةٌ إِنْ صُرِفَ إِلَى الْبَاطِلِ.",
-      "en": "Free time is a blessing if spent on good, and a loss if spent on falsehood."
+      "en": "Free time is a blessing if spent on good, and a calamity if spent on falsehood."
      },
      {
       "ar": "وَلِذَلِكَ يَجْعَلُ الشَّابُّ لِوَقْتِهِ جَدْوَلًا: لِلْعِلْمِ، وَلِلْعِبَادَةِ، وَلِلرِّيَاضَةِ، وَلِلْأَهْلِ.",
@@ -37763,7 +37777,7 @@
      },
      {
       "ar": "وَمَتَى يَكُونُ نِقْمَةً؟",
-      "en": "And when is it a loss?",
+      "en": "And when is it a calamity?",
       "answer": {
        "ar": "إِذَا صُرِفَ فِي الْبَاطِلِ.",
        "en": "When it is spent in falsehood."
@@ -38058,7 +38072,7 @@
      },
      {
       "ar": "وَالْفَرَاغُ نِعْمَةٌ إِنْ صُرِفَ إِلَى الْخَيْرِ، وَنِقْمَةٌ إِنْ صُرِفَ إِلَى الْبَاطِلِ.",
-      "en": "Free time is a blessing if spent on good, and a loss if spent on falsehood."
+      "en": "Free time is a blessing if spent on good, and a calamity if spent on falsehood."
      },
      {
       "ar": "وَلِذَلِكَ يَجْعَلُ الشَّابُّ لِوَقْتِهِ جَدْوَلًا: لِلْعِلْمِ، وَلِلْعِبَادَةِ، وَلِلرِّيَاضَةِ، وَلِلْأَهْلِ.",
@@ -38141,7 +38155,7 @@
      {
       "prompt": {
        "ar": "وَمَتَى يَكُونُ نِقْمَةً؟",
-       "en": "And when is it a loss?"
+       "en": "And when is it a calamity?"
       },
       "options": [],
       "answer": {
@@ -38379,7 +38393,7 @@
     },
     {
      "ar": "وَالْفَرَاغُ نِعْمَةٌ إِنْ صُرِفَ إِلَى الْخَيْرِ، وَنِقْمَةٌ إِنْ صُرِفَ إِلَى الْبَاطِلِ.",
-     "en": "Free time is a blessing if spent on good, and a loss if spent on falsehood."
+     "en": "Free time is a blessing if spent on good, and a calamity if spent on falsehood."
     },
     {
      "ar": "وَلِذَلِكَ يَجْعَلُ الشَّابُّ لِوَقْتِهِ جَدْوَلًا: لِلْعِلْمِ، وَلِلْعِبَادَةِ، وَلِلرِّيَاضَةِ، وَلِلْأَهْلِ.",
@@ -39299,7 +39313,7 @@
      {
       "ar": "لَا تَسْهَرْ، فَإِنَّ الْجِسْمَ أَمَانَةٌ.",
       "en": "Do not stay up late, for the body is a trust.",
-      "pron": "lā tashar fa-inna al-jsma amāna"
+      "pron": "lā tashar fa-inna al-jisma amāna"
      },
      {
       "ar": "نَظِّمْ وَقْتَكَ.",
@@ -39691,7 +39705,7 @@
      {
       "ar": "لَا تَسْهَرْ، فَإِنَّ الْجِسْمَ أَمَانَةٌ.",
       "en": "Do not stay up late, for the body is a trust.",
-      "pron": "lā tashar fa-inna al-jsma amāna"
+      "pron": "lā tashar fa-inna al-jisma amāna"
      },
      {
       "ar": "نَظِّمْ وَقْتَكَ.",
@@ -41001,7 +41015,7 @@
      {
       "ar": "الْأُمَّةُ الْوَاحِدَةُ تَجْتَمِعُ بِالْأَخْلَاقِ.",
       "en": "The one community gathers by character.",
-      "pron": "al-ummato al-wāḥidato tajtamiʿu bil-akhlāq"
+      "pron": "al-ummatu al-wāḥidatu tajtamiʿu bil-akhlāq"
      }
     ],
     "kind": "article",
@@ -41377,7 +41391,7 @@
      {
       "ar": "الْأُمَّةُ الْوَاحِدَةُ تَجْتَمِعُ بِالْأَخْلَاقِ.",
       "en": "The one community gathers by character.",
-      "pron": "al-ummato al-wāḥidato tajtamiʿu bil-akhlāq"
+      "pron": "al-ummatu al-wāḥidatu tajtamiʿu bil-akhlāq"
      }
     ],
     "lesson": [
@@ -42630,9 +42644,9 @@
       "pron": "al-taʿāwunu yuqawwī al-umma"
      },
      {
-      "ar": "خَيْرُ النَّاسِ أَنْفَعُهُمْ لِلنَّاسِ.",
-      "en": "The best of people is the most useful to people.",
-      "pron": "khayru al-nāsi anfaʿuhum lil-nās"
+      "ar": "نَفْعُ النَّاسِ مِنْ أَفْضَلِ الأَعْمَالِ.",
+      "en": "Benefiting people is among the best of deeds.",
+      "pron": "nafʿu al-nāsi min afḍali al-aʿmāl"
      },
      {
       "ar": "السَّتْرُ مِنْ أَعْمَالِ الرَّحْمَةِ.",
@@ -42692,8 +42706,8 @@
       "en": "So help, even with a word, and relieve, even with a supplication."
      },
      {
-      "ar": "وَاعْلَمْ أَنَّ خَيْرَ النَّاسِ أَنْفَعُهُمْ لِلنَّاسِ فِي الْعَمَلِ.",
-      "en": "And know that the best of people is the most useful to people in deed."
+      "ar": "وَاعْلَمْ أَنَّ نَفْعَ النَّاسِ مِنْ أَفْضَلِ الأَعْمَالِ.",
+      "en": "And know that benefiting people is among the best of deeds."
      }
     ],
     "glossary": [
@@ -42808,11 +42822,11 @@
       }
      },
      {
-      "ar": "مَنْ خَيْرُ النَّاسِ فِي الْعَمَلِ؟",
-      "en": "Who is the best of people in deed?",
+      "ar": "مَا مِنْ أَفْضَلِ الأَعْمَالِ؟",
+      "en": "What is among the best of deeds?",
       "answer": {
-       "ar": "أَنْفَعُهُمْ لِلنَّاسِ.",
-       "en": "The most useful to people."
+       "ar": "نَفْعُ النَّاسِ.",
+       "en": "Benefiting people."
       }
      }
     ],
@@ -43010,9 +43024,9 @@
       "pron": "al-taʿāwunu yuqawwī al-umma"
      },
      {
-      "ar": "خَيْرُ النَّاسِ أَنْفَعُهُمْ لِلنَّاسِ.",
-      "en": "The best of people is the most useful to people.",
-      "pron": "khayru al-nāsi anfaʿuhum lil-nās"
+      "ar": "نَفْعُ النَّاسِ مِنْ أَفْضَلِ الأَعْمَالِ.",
+      "en": "Benefiting people is among the best of deeds.",
+      "pron": "nafʿu al-nāsi min afḍali al-aʿmāl"
      },
      {
       "ar": "السَّتْرُ مِنْ أَعْمَالِ الرَّحْمَةِ.",
@@ -43071,8 +43085,8 @@
       "en": "So help, even with a word, and relieve, even with a supplication."
      },
      {
-      "ar": "وَاعْلَمْ أَنَّ خَيْرَ النَّاسِ أَنْفَعُهُمْ لِلنَّاسِ فِي الْعَمَلِ.",
-      "en": "And know that the best of people is the most useful to people in deed."
+      "ar": "وَاعْلَمْ أَنَّ نَفْعَ النَّاسِ مِنْ أَفْضَلِ الأَعْمَالِ.",
+      "en": "And know that benefiting people is among the best of deeds."
      }
     ],
     "questions": [
@@ -43210,13 +43224,13 @@
      },
      {
       "prompt": {
-       "ar": "مَنْ خَيْرُ النَّاسِ فِي الْعَمَلِ؟",
-       "en": "Who is the best of people in deed?"
+       "ar": "مَا مِنْ أَفْضَلِ الأَعْمَالِ؟",
+       "en": "What is among the best of deeds?"
       },
       "options": [],
       "answer": {
-       "ar": "أَنْفَعُهُمْ لِلنَّاسِ.",
-       "en": "The most useful to people."
+       "ar": "نَفْعُ النَّاسِ.",
+       "en": "Benefiting people."
       }
      }
     ],
@@ -43392,8 +43406,8 @@
      "en": "So help, even with a word, and relieve, even with a supplication."
     },
     {
-     "ar": "وَاعْلَمْ أَنَّ خَيْرَ النَّاسِ أَنْفَعُهُمْ لِلنَّاسِ فِي الْعَمَلِ.",
-     "en": "And know that the best of people is the most useful to people in deed."
+     "ar": "وَاعْلَمْ أَنَّ نَفْعَ النَّاسِ مِنْ أَفْضَلِ الأَعْمَالِ.",
+     "en": "And know that benefiting people is among the best of deeds."
     }
    ],
    "vocabStat": {
@@ -47639,7 +47653,7 @@
       "en": "So be gentle with the earth, for it is our vessel and the house of our children."
      },
      {
-      "ar": "وَاعْلَمْ أَنَّ دِينَاسْنَ يُحِبُّ النَّظَافَةَ وَالْجَمَالَ.",
+      "ar": "وَاعْلَمْ أَنَّ دِينَنَا يُحِبُّ النَّظَافَةَ وَالْجَمَالَ.",
       "en": "Know that our religion loves cleanliness and beauty."
      },
      {
@@ -48018,7 +48032,7 @@
       "en": "So be gentle with the earth, for it is our vessel and the house of our children."
      },
      {
-      "ar": "وَاعْلَمْ أَنَّ دِينَاسْنَ يُحِبُّ النَّظَافَةَ وَالْجَمَالَ.",
+      "ar": "وَاعْلَمْ أَنَّ دِينَنَا يُحِبُّ النَّظَافَةَ وَالْجَمَالَ.",
       "en": "Know that our religion loves cleanliness and beauty."
      },
      {
@@ -48339,7 +48353,7 @@
      "en": "So be gentle with the earth, for it is our vessel and the house of our children."
     },
     {
-     "ar": "وَاعْلَمْ أَنَّ دِينَاسْنَ يُحِبُّ النَّظَافَةَ وَالْجَمَالَ.",
+     "ar": "وَاعْلَمْ أَنَّ دِينَنَا يُحِبُّ النَّظَافَةَ وَالْجَمَالَ.",
      "en": "Know that our religion loves cleanliness and beauty."
     },
     {
@@ -50950,8 +50964,8 @@
       "en": "By clean energy the environment is preserved for generations."
      },
      {
-      "ar": "فَلَا تَحْرِقْ مَا لَا حَاجَةَ لِحَرْقِهِ، وَلَا تَتْرُكْ جِهَازًا فِي الخَلَاءِ.",
-      "en": "So do not burn what there is no need to burn, and do not leave an appliance unused."
+      "ar": "فَلَا تَحْرِقْ مَا لَا حَاجَةَ لِحَرْقِهِ، وَلَا تَتْرُكْ جِهَازًا فِي وَضْعِ الِانْتِظَارِ.",
+      "en": "So do not burn what there is no need to burn, and do not leave an appliance on standby."
      },
      {
       "ar": "وَاشْكُرِ اللهَ عَلَى نِعْمَةِ الطَّاقَةِ بِالْعَمَلِ لَا بِالْقَوْلِ.",
@@ -51329,8 +51343,8 @@
       "en": "By clean energy the environment is preserved for generations."
      },
      {
-      "ar": "فَلَا تَحْرِقْ مَا لَا حَاجَةَ لِحَرْقِهِ، وَلَا تَتْرُكْ جِهَازًا فِي الخَلَاءِ.",
-      "en": "So do not burn what there is no need to burn, and do not leave an appliance unused."
+      "ar": "فَلَا تَحْرِقْ مَا لَا حَاجَةَ لِحَرْقِهِ، وَلَا تَتْرُكْ جِهَازًا فِي وَضْعِ الِانْتِظَارِ.",
+      "en": "So do not burn what there is no need to burn, and do not leave an appliance on standby."
      },
      {
       "ar": "وَاشْكُرِ اللهَ عَلَى نِعْمَةِ الطَّاقَةِ بِالْعَمَلِ لَا بِالْقَوْلِ.",
@@ -51650,8 +51664,8 @@
      "en": "By clean energy the environment is preserved for generations."
     },
     {
-     "ar": "فَلَا تَحْرِقْ مَا لَا حَاجَةَ لِحَرْقِهِ، وَلَا تَتْرُكْ جِهَازًا فِي الخَلَاءِ.",
-     "en": "So do not burn what there is no need to burn, and do not leave an appliance unused."
+     "ar": "فَلَا تَحْرِقْ مَا لَا حَاجَةَ لِحَرْقِهِ، وَلَا تَتْرُكْ جِهَازًا فِي وَضْعِ الِانْتِظَارِ.",
+     "en": "So do not burn what there is no need to burn, and do not leave an appliance on standby."
     },
     {
      "ar": "وَاشْكُرِ اللهَ عَلَى نِعْمَةِ الطَّاقَةِ بِالْعَمَلِ لَا بِالْقَوْلِ.",
@@ -52536,9 +52550,9 @@
       "pron": "inna allāha lā yanẓuru ilā ajsādikum wa lā ilā ṣuwarikum wa lākin yanẓuru ilā qulūbikum"
      },
      {
-      "ar": "الْأَعْمَالُ بِالنِّيَّاتِ.",
-      "en": "Deeds are by intentions.",
-      "pron": "al-aʿmālu bil-niyyāt"
+      "ar": "النِّيَّةُ الصَّادِقَةُ أَسَاسُ الْعَمَلِ.",
+      "en": "A sincere intention is the foundation of the deed.",
+      "pron": "al-niyyatu al-ṣādiqatu asāsu al-ʿamal"
      },
      {
       "ar": "الْإِخْلَاصُ أَسَاسُ الْعَمَلِ.",
@@ -52916,9 +52930,9 @@
       "pron": "inna allāha lā yanẓuru ilā ajsādikum wa lā ilā ṣuwarikum wa lākin yanẓuru ilā qulūbikum"
      },
      {
-      "ar": "الْأَعْمَالُ بِالنِّيَّاتِ.",
-      "en": "Deeds are by intentions.",
-      "pron": "al-aʿmālu bil-niyyāt"
+      "ar": "النِّيَّةُ الصَّادِقَةُ أَسَاسُ الْعَمَلِ.",
+      "en": "A sincere intention is the foundation of the deed.",
+      "pron": "al-niyyatu al-ṣādiqatu asāsu al-ʿamal"
      },
      {
       "ar": "الْإِخْلَاصُ أَسَاسُ الْعَمَلِ.",
