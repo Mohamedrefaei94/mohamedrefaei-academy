@@ -35,7 +35,16 @@ def latin(t):
 CSS = """<style id="sira-plan-css">
 .unit-head{font-size:23px;margin:34px 0 12px;color:#d6ad58;border-bottom:1px solid #e3ddcd;padding-bottom:6px}
 .unit-head small{display:block;font-size:17px;color:#4a5a54;font-family:"Scheherazade New",serif}
-.card-closed{background:#fbfaf6;border-style:dashed}
+.wrap{max-width:1160px}
+.plan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.plan-grid>.unit-head{grid-column:1/-1}
+.plan-grid>.card{min-width:0;margin:0}
+.card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:1100px){.plan-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media(max-width:700px){.plan-grid{grid-template-columns:1fr;gap:14px}}
+.card-closed{background:#fbfaf6}
+.card-closed img{filter:saturate(.85) brightness(.97)}
+.card-closed .cbody{position:relative}
 .chead{align-items:flex-start}
 .card h3{overflow-wrap:anywhere;word-break:break-word}
 .unit-head small{display:block;line-height:1.7;margin:2px 0 0;overflow-wrap:anywhere}
@@ -85,12 +94,17 @@ def lesson_url(n, old_to_new, done_new):
     return None
 
 
+def unit_image(unit):
+    f = "images/unit-%02d.jpg" % int(unit)
+    return f if os.path.exists(os.path.join(SIRA, f)) else "images/soon.jpg"
+
+
 def image_for(n, published, old_to_new, done_new):
     """The lesson's own picture when it is published, the shared placeholder otherwise."""
     def there(k):
         return os.path.exists(os.path.join(SIRA, "images", "lesson-%02d.jpg" % k))
     if not published:
-        return "images/soon.jpg"
+        return unit_image(unit) if unit is not None else "images/soon.jpg"
     if n in done_new and there(n):
         return "images/lesson-%02d.jpg" % n
     for old, new in old_to_new.items():
@@ -99,13 +113,13 @@ def image_for(n, published, old_to_new, done_new):
     return "images/soon.jpg"
 
 
-def card(it, old_to_new, done_new):
+def card(it, old_to_new, done_new, unit=None):
     n = int(it["n"])
     en = latin((it.get("title_en") or "").strip()) or "Lesson %d" % n
     ar = latin((it.get("title_ar") or "").strip())
     head = '<div class="chead"><span class="num">%d</span><h3>%s</h3></div>' % (n, html.escape(en))
     arline = '<p class="line-ar" lang="ar" dir="rtl">%s</p>' % html.escape(ar) if ar else ""
-    img = '<img src="%s" alt="" loading="lazy">' % image_for(n, bool(it.get("published")), old_to_new, done_new)
+    img = '<img src="%s" alt="" loading="lazy">' % image_for(n, bool(it.get("published")), old_to_new, done_new) if it.get("published") else '<img src="%s" alt="" loading="lazy">' % unit_image(unit)
     if it.get("published"):
         url = lesson_url(n, old_to_new, done_new)
         if url:
@@ -143,7 +157,7 @@ def main(write):
             body.append('<h2 class="unit-head" id="u%s%s">Unit %s — %s%s%s</h2>'
                         % (unit, "" if not more else "-" + str(n), unit, html.escape(unit_en), more,
                            ("<small lang=\"ar\" dir=\"rtl\">%s</small>" % html.escape(unit_ar)) if unit_ar else ""))
-        c = card(it, old_to_new, done_new)
+        c = card(it, old_to_new, done_new, unit)
         if it.get("published") and 'class="more"' in c:
             live += 1
         else:
@@ -173,7 +187,7 @@ def main(write):
             '<div class="unit-links">%s</div></details>' % (len(units_list), chips))
     head_html = re.sub(r'<nav><a href="#u1">.*?</nav>|<details class="unit-menu">.*?</details>',
                        menu, head_html, count=1, flags=re.S)
-    page = head_html + sub + "\n" + "\n".join(body) + "\n" + tail
+    page = head_html + sub + '\n<div class="plan-grid">\n' + "\n".join(body) + "\n</div>\n" + tail
 
     if write:
         io.open(PAGE, "w", encoding="utf-8").write(page)

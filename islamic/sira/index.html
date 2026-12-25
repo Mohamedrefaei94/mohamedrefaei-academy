@@ -69,7 +69,16 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 <style id="sira-plan-css">
 .unit-head{font-size:23px;margin:34px 0 12px;color:#d6ad58;border-bottom:1px solid #e3ddcd;padding-bottom:6px}
 .unit-head small{display:block;font-size:17px;color:#4a5a54;font-family:"Scheherazade New",serif}
-.card-closed{background:#fbfaf6;border-style:dashed}
+.wrap{max-width:1160px}
+.plan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.plan-grid>.unit-head{grid-column:1/-1}
+.plan-grid>.card{min-width:0;margin:0}
+.card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:1100px){.plan-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media(max-width:700px){.plan-grid{grid-template-columns:1fr;gap:14px}}
+.card-closed{background:#fbfaf6}
+.card-closed img{filter:saturate(.85) brightness(.97)}
+.card-closed .cbody{position:relative}
 .chead{align-items:flex-start}
 .card h3{overflow-wrap:anywhere;word-break:break-word}
 .unit-head small{display:block;line-height:1.7;margin:2px 0 0;overflow-wrap:anywhere}
@@ -109,6 +118,7 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 <details class="unit-menu"><summary>Units · الوحدات (12) — tap to open</summary><div class="unit-links"><a href="#u1">1. Before Prophethood</a><a href="#u2">2. The Beginning of the Call and the Pledges</a><a href="#u3">3. The Migration and Madinah</a><a href="#u4">4. Badr and After</a><a href="#u5">5. The Trench and After</a><a href="#u6">6. After the Truce</a><a href="#u7">7. The Conquest and After</a><a href="#u8">8. The Farewell and the Companions</a><a href="#u9">9. Character, Distinctive Traits and Rights</a><a href="#u10">10. Proofs of Prophethood and Miracles</a><a href="#u11">11. His Companions and Their Lives</a><a href="#u12">12. His Daily Guidance</a></div></details>
 <h1>The Prophet's Life for Children</h1>
 <p class="sub">340 lessons in 12 units — 44 published so far. Every lesson has a picture, one sentence, and a verse or hadith with its reference.</p>
+<div class="plan-grid">
 <h2 class="unit-head" id="u1">Unit 1 — Before Prophethood<small lang="ar" dir="rtl">قَبْلَ النُّبُوَّة</small></h2>
 <article class="card" id="l1">
  <img src="images/lesson-01.jpg" alt="" loading="lazy">
@@ -118,7 +128,7 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l2">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">2</span><h3>The People of the Elephant and the Protection of the House</h3></div><p class="line-ar" lang="ar" dir="rtl">أَصْحَابُ الْفِيلِ وَحِمَايَةُ الْبَيْتِ</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -132,28 +142,28 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l4">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">4</span><h3>Qusayy, Abd Manaf, Hashim and Abd al-Muttalib</h3></div><p class="line-ar" lang="ar" dir="rtl">قُصَيٌّ وَعَبْدُ مَنَافٍ وَهَاشِمٌ وَعَبْدُ الْمُطَّلِبِ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l5">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">5</span><h3>Abd al-Muttalib&#x27;s Vow and the Story of Abdullah</h3></div><p class="line-ar" lang="ar" dir="rtl">نَذْرُ عَبْدِ الْمُطَّلِبِ وَقِصَّةُ عَبْدِ اللهِ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l6">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">6</span><h3>Abdullah&#x27;s Marriage and the Prophet&#x27;s Lineage to Adnan</h3></div><p class="line-ar" lang="ar" dir="rtl">زواج عبد الله بآمنة ونسب النبي إلى عدنان</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l7">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">7</span><h3>Al-Hums, the Sacred Boundaries and the Customs of Ignorance</h3></div><p class="line-ar" lang="ar" dir="rtl">الْحَمْسُ وَالْحُدُودُ وَسُنَنُ الْجَاهِلِيَّة</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -167,7 +177,7 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l9">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">9</span><h3>Reports of His Birth and What Appeared on That Day</h3></div><p class="line-ar" lang="ar" dir="rtl">مَا وَرَدَ فِي آثَارِ مَوْلِدِهِ وَمَا ظَهَرَ يَوْمَهُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -181,42 +191,42 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l11">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">11</span><h3>The Splitting of the Chest in Childhood</h3></div><p class="line-ar" lang="ar" dir="rtl">شَقُّ الصَّدْرِ فِي الصِّغَر</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l12">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">12</span><h3>The death of his father, then his mother, then his grandfather</h3></div><p class="line-ar" lang="ar" dir="rtl">وَفَاةُ أَبِيهِ ثُمَّ أُمِّهِ ثُمَّ جَدِّهِ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l13">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">13</span><h3>The guardianship of Abu Talib</h3></div><p class="line-ar" lang="ar" dir="rtl">كَفَالَةُ أَبِي طَالِبٍ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l14">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">14</span><h3>Tending the sheep</h3></div><p class="line-ar" lang="ar" dir="rtl">رَعْيُهُ الْغَنَمَ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l15">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">15</span><h3>His youth and his journey to Syria with Abu Talib</h3></div><p class="line-ar" lang="ar" dir="rtl">شَبَابُهُ وَسَفَرُهُ مَعَ أَبِي طَالِبٍ إِلَى الشَّامِ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l16">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">16</span><h3>His uncles and aunts</h3></div><p class="line-ar" lang="ar" dir="rtl">عُمُومَتُهُ وَعَمَّاتُهُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -230,14 +240,14 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l18">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">18</span><h3>His marriage to Khadija</h3></div><p class="line-ar" lang="ar" dir="rtl">زَوَاجُهُ بِخَدِيجَةَ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l19">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">19</span><h3>The Sacrilegious War and the League of the Virtuous</h3></div><p class="line-ar" lang="ar" dir="rtl">حرب الفجار وحلف الفضول</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -251,84 +261,84 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l21">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">21</span><h3>Zayd ibn Amr ibn Nufayl and the Search for the Religion of Ibrahim</h3></div><p class="line-ar" lang="ar" dir="rtl">زَيْدُ بْنُ عَمْرِو بْنِ نُفَيْلٍ وَالْبَحْثُ عَنْ دِينِ إِبْرَاهِيم</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l22">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">22</span><h3>The Soothsayers, Rabbis and Monks Foretelling Him Before the Mission</h3></div><p class="line-ar" lang="ar" dir="rtl">إِخْبَارُ الْكُهَّانِ وَالْأَحْبَارِ وَالرُّهْبَانِ بِهِ قَبْلَ الْبَعْثَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l23">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">23</span><h3>The Warning of the Jews About the Messenger of Allah</h3></div><p class="line-ar" lang="ar" dir="rtl">إِنْذَارُ يَهُودَ بِرَسُولِ اللهِ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l24">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">24</span><h3>His retreat in the cave and the true dream</h3></div><p class="line-ar" lang="ar" dir="rtl">تَحَنُّثُهُ فِي الْغَارِ وَالرُّؤْيَا الصَّادِقَةُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l25">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">25</span><h3>The first revelation</h3></div><p class="line-ar" lang="ar" dir="rtl">أَوَّلُ الْوَحْيِ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l26">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">26</span><h3>Waraqah ibn Nawfal and Khadija Testing the Revelation</h3></div><p class="line-ar" lang="ar" dir="rtl">وَرَقَةُ بْنُ نَوْفَلٍ وَخَدِيجَةُ تَخْتَبِرُ الْوَحْي</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l27">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">27</span><h3>The Pause of Revelation</h3></div><p class="line-ar" lang="ar" dir="rtl">فترة الوحي</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l28">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">28</span><h3>His physical description</h3></div><p class="line-ar" lang="ar" dir="rtl">صِفَتُهُ الْخَلْقِيَّةُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l29">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">29</span><h3>His names and his kunya</h3></div><p class="line-ar" lang="ar" dir="rtl">أَسْمَاؤُهُ وَكُنْيَتُهُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l30">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">30</span><h3>The seal of prophethood</h3></div><p class="line-ar" lang="ar" dir="rtl">خَاتَمُ النُّبُوَّةِ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l31">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">31</span><h3>Offering Himself to the Tribes</h3></div><p class="line-ar" lang="ar" dir="rtl">عرض النبي نفسه على القبائل</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l32">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-01.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">32</span><h3>The People of the Book Foretelling Him and the Search for That</h3></div><p class="line-ar" lang="ar" dir="rtl">إِخْبَارُ أَهْلِ الْكِتَابِ بِهِ قَبْلَ الْبَعْثَةِ وَتَحَرِّي ذَلِك</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -350,14 +360,14 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l35">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-02.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">35</span><h3>Al-Walid ibn al-Mughirah and Quraysh Listening to the Quran</h3></div><p class="line-ar" lang="ar" dir="rtl">الْوَلِيدُ بْنُ الْمُغِيرَةِ وَاسْتِمَاعُ قُرَيْشٍ لِلْقُرْآن</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l36">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-02.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">36</span><h3>The First to Recite the Quran Openly in Makkah</h3></div><p class="line-ar" lang="ar" dir="rtl">أَوَّلُ مَنْ جَهَرَ بِالْقُرْآنِ بِمَكَّة</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -371,49 +381,49 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l38">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-02.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">38</span><h3>The Torture of the Weak: Bilal, Ammar and Sumayyah</h3></div><p class="line-ar" lang="ar" dir="rtl">تَعْذِيبُ الْمُسْتَضْعَفِينَ: بِلَالٌ وَعَمَّارٌ وَسُمَيَّة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l39">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-02.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">39</span><h3>Hamza and Umar Embrace Islam</h3></div><p class="line-ar" lang="ar" dir="rtl">إسلام حمزة وعمر</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l40">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-02.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">40</span><h3>The Islam of Tufayl al-Dawsi and the People of Daws</h3></div><p class="line-ar" lang="ar" dir="rtl">إِسْلَامُ الطُّفَيْلِ الدَّوْسِيِّ وَأَهْلِ دَوْس</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l41">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-02.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">41</span><h3>The Islam of Abu Dharr al-Ghifari</h3></div><p class="line-ar" lang="ar" dir="rtl">إِسْلَامُ أَبِي ذَرٍّ الْغِفَارِيّ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l42">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-02.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">42</span><h3>The First Believers of His Household</h3></div><p class="line-ar" lang="ar" dir="rtl">أول من أسلم من أهل بيته</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l43">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-02.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">43</span><h3>The Islam of Abu Bakr and His Call</h3></div><p class="line-ar" lang="ar" dir="rtl">إِسْلَامُ أَبِي بَكْرٍ وَدَعْوَتُهُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l44">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-02.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">44</span><h3>The Beginning of the Obligation of Prayer</h3></div><p class="line-ar" lang="ar" dir="rtl">ابْتِدَاءُ فَرْضِ الصَّلَاة</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -441,21 +451,21 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l48">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-02.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">48</span><h3>The Delegation of the Jinn and Their Hearing of the Quran</h3></div><p class="line-ar" lang="ar" dir="rtl">وَفْدُ الْجِنِّ وَاسْتِمَاعُهُمُ الْقُرْآن</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l49">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-02.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">49</span><h3>The Second Migration to Abyssinia</h3></div><p class="line-ar" lang="ar" dir="rtl">الهجرة الثانية إلى الحبشة وكتاب النجاشي</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l50">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-02.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">50</span><h3>His Proposal to Aisha and His Marriage to Her</h3></div><p class="line-ar" lang="ar" dir="rtl">خِطْبَتُهُ لِعَائِشَةَ وَبِنَاؤُهُ بِهَا</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -469,7 +479,7 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l52">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-02.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">52</span><h3>The Night Journey and the Obligation of the Five Prayers</h3></div><p class="line-ar" lang="ar" dir="rtl">الْمِعْرَاجُ وَفَرْضُ الصَّلَوَاتِ الْخَمْس</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -483,14 +493,14 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l54">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-02.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">54</span><h3>The Plot at Dar al-Nadwa</h3></div><p class="line-ar" lang="ar" dir="rtl">مؤامرة دار الندوة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l55">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-02.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">55</span><h3>The Muslims&#x27; Migration to Madinah</h3></div><p class="line-ar" lang="ar" dir="rtl">هجرة المسلمين إلى المدينة قبل النبي</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -505,28 +515,28 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l57">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-03.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">57</span><h3>Suraqah ibn Malik in Pursuit of the Prophet</h3></div><p class="line-ar" lang="ar" dir="rtl">سُرَاقَةُ بْنُ مَالِكٍ فِي أَثَرِ النَّبِيّ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l58">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-03.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">58</span><h3>Umm Ma&#x27;bad and the Blessed Sheep</h3></div><p class="line-ar" lang="ar" dir="rtl">أُمُّ مَعْبَدٍ وَشَاةُ الْبَرَكَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l59">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-03.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">59</span><h3>The Mosque of Quba and the First Friday Prayer in Islam</h3></div><p class="line-ar" lang="ar" dir="rtl">مَسْجِدُ قُبَاءٍ وَأَوَّلُ جُمُعَةٍ فِي الْإِسْلَام</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l60">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-03.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">60</span><h3>The People of Madinah Receive Him and His Stay at Abu Ayyub&#x27;s House</h3></div><p class="line-ar" lang="ar" dir="rtl">اسْتِقْبَالُ أَهْلِ الْمَدِينَةِ وَنُزُولُهُ فِي دَارِ أَبِي أَيُّوب</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -547,35 +557,35 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l63">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-03.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">63</span><h3>His character</h3></div><p class="line-ar" lang="ar" dir="rtl">صِفَتُهُ الْخُلُقِيَّةُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l64">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-03.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">64</span><h3>His detachment and humility</h3></div><p class="line-ar" lang="ar" dir="rtl">زُهْدُهُ وَتَوَاضُعُهُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l65">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-03.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">65</span><h3>His mercy to the young and the weak</h3></div><p class="line-ar" lang="ar" dir="rtl">رَحْمَتُهُ بِالصِّغَارِ وَالضُّعَفَاءِ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l66">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-03.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">66</span><h3>His courage and his justice</h3></div><p class="line-ar" lang="ar" dir="rtl">شَجَاعَتُهُ وَعَدْلُهُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l67">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-03.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">67</span><h3>His modesty and his humour</h3></div><p class="line-ar" lang="ar" dir="rtl">حَيَاؤُهُ وَمُزَاحُهُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -589,21 +599,21 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l69">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-03.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">69</span><h3>His servants</h3></div><p class="line-ar" lang="ar" dir="rtl">خَدَمُهُ وَمَوَالِيهِ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l70">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-03.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">70</span><h3>Signs of Prophethood and His Miracles</h3></div><p class="line-ar" lang="ar" dir="rtl">دلائل النبوة ومعجزاته</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l71">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-03.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">71</span><h3>The Obligation of the Fast of Ramadan, Zakat and the Two Eids</h3></div><p class="line-ar" lang="ar" dir="rtl">فَرْضُ صَوْمِ رَمَضَانَ وَالزَّكَاةِ وَالْأَعْيَاد</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -618,56 +628,56 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l73">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">73</span><h3>The Expedition of Sayf al-Bahr</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية سيف البحر</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l74">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">74</span><h3>The Expedition of Rabigh</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية رابغ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l75">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">75</span><h3>The Expedition of al-Kharrar</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية الخرار</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l76">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">76</span><h3>The Expedition of al-Abwa and Waddan</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة الأبواء وودان</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l77">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">77</span><h3>The Expedition of Buwat</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة بواط</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l78">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">78</span><h3>The Expedition of Safwan, the First Badr</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة سفوان — بدر الأولى</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l79">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">79</span><h3>The Expedition of Dhu al-Ashira</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة ذي العشيرة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l80">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">80</span><h3>The Expedition of Nakhlah</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية نخلة</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -688,35 +698,35 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l83">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">83</span><h3>The Expedition of Banu Sulaym at al-Kudr</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة بني سليم بالكدر</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l84">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">84</span><h3>The Expedition of Banu Qaynuqa</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة بني قينقاع</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l85">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">85</span><h3>The Expedition of Dhu Amr</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة ذي أمر</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l86">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">86</span><h3>The Expedition of Bahran</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة بحران</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l87">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">87</span><h3>Zayd&#x27;s Expedition to al-Qarda</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية زيد بن حارثة إلى القردة</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -751,14 +761,14 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l92">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">92</span><h3>The Expedition of Hamra&#x27; al-Asad</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة حمراء الأسد</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l93">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">93</span><h3>Ibn Anis Sent against Khalid ibn Sufyan</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية ابن أنيس لقتل خالد بن سفيان</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -786,42 +796,42 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l97">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">97</span><h3>The Expedition of Dhat al-Riqa</h3></div><p class="line-ar" lang="ar" dir="rtl">غَزْوَةُ ذَاتِ الرِّقَاع</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l98">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">98</span><h3>The Expedition of Banu Lihyan</h3></div><p class="line-ar" lang="ar" dir="rtl">غَزْوَةُ بَنِي لِحْيَان</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l99">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">99</span><h3>The Mission of Amr ibn Umayya</h3></div><p class="line-ar" lang="ar" dir="rtl">بعث عمرو بن أمية الضمري</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l100">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">100</span><h3>The Expedition of Dumat al-Jandal</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة دومة الجندل</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l101">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">101</span><h3>Abd al-Rahman ibn Awf&#x27;s Expedition</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية عبد الرحمن بن عوف إلى دومة الجندل</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l102">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-04.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">102</span><h3>Kurz ibn Jabir&#x27;s Expedition</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية كرز بن جابر</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -878,21 +888,21 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l110">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-05.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">110</span><h3>Ibn Anis Sent against Sufyan ibn Khalid</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية ابن أنيس إلى سفيان بن خالد</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l111">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-05.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">111</span><h3>Zayd&#x27;s Expedition to Banu Fazara</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة زيد بن حارثة إلى بني فزارة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l112">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-05.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">112</span><h3>Zayd&#x27;s Expedition to Judham</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة زيد بن حارثة إلى جذام</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -920,35 +930,35 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l116">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-05.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">116</span><h3>The mothers of the believers, part one</h3></div><p class="line-ar" lang="ar" dir="rtl">أَزْوَاجُهُ أُمَّهَاتُ الْمُؤْمِنِينَ — الْجُزْءُ الْأَوَّلُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l117">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-05.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">117</span><h3>The mothers of the believers, part two</h3></div><p class="line-ar" lang="ar" dir="rtl">أَزْوَاجُهُ أُمَّهَاتُ الْمُؤْمِنِينَ — الْجُزْءُ الثَّانِي</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l118">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-05.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">118</span><h3>Zayd&#x27;s Expedition to Madyan</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية زيد بن حارثة إلى مدين</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l119">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-05.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">119</span><h3>The Expedition of Dhu Qarad</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة ذي قرد — الغابة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l120">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-05.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">120</span><h3>Ibn Rawaha&#x27;s Expedition to Khaybar</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية ابن رواحة إلى خيبر</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -976,14 +986,14 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l124">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-05.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">124</span><h3>The Compensatory Umrah</h3></div><p class="line-ar" lang="ar" dir="rtl">عمرة القضاء</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l125">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-05.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">125</span><h3>The Expedition of Dhat al-Salasil</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية ذات السلاسل</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -1012,119 +1022,119 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
  </div>
 </article>
 <article class="card card-closed" id="l129">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">129</span><h3>The fall of Khaybar</h3></div><p class="line-ar" lang="ar" dir="rtl">فتح خيبر</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l130">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">130</span><h3>The Expedition of Wadi al-Qura and Tayma</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة وادي القرى وتيماء</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l131">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">131</span><h3>The Arrival of Ja&#x27;far and the Ash&#x27;arites from Abyssinia</h3></div><p class="line-ar" lang="ar" dir="rtl">قَدُومُ جَعْفَرٍ وَالْأَشْعَرِيِّينَ مِنَ الْحَبَشَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l132">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">132</span><h3>Destroying the Great Idols</h3></div><p class="line-ar" lang="ar" dir="rtl">هدم العزى وسواع ومناة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l133">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">133</span><h3>The poisoned meal and the expeditions</h3></div><p class="line-ar" lang="ar" dir="rtl">السم والسرايا</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l134">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">134</span><h3>The battle of Mu&#x27;ta</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة مؤتة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l135">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">135</span><h3>After Mu&#x27;ta</h3></div><p class="line-ar" lang="ar" dir="rtl">بعد مؤتة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l136">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">136</span><h3>The breaking of the treaty</h3></div><p class="line-ar" lang="ar" dir="rtl">نقض الحديبية</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l137">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">137</span><h3>Setting out for Mecca</h3></div><p class="line-ar" lang="ar" dir="rtl">الخروج إلى مكة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l138">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">138</span><h3>The opening of Mecca</h3></div><p class="line-ar" lang="ar" dir="rtl">فتح مكة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l139">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">139</span><h3>After the opening</h3></div><p class="line-ar" lang="ar" dir="rtl">بعد الفتح</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l140">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">140</span><h3>Bilal on the Kaaba</h3></div><p class="line-ar" lang="ar" dir="rtl">بلال على الكعبة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l141">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">141</span><h3>The idols are removed</h3></div><p class="line-ar" lang="ar" dir="rtl">هدم الأصنام</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l142">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">142</span><h3>The Clash at al-Khandama</h3></div><p class="line-ar" lang="ar" dir="rtl">وقعة الخندمة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l143">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">143</span><h3>The Expedition of Awtas</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية أوطاس</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l144">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">144</span><h3>The battle of Hunayn</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة حنين</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l145">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-06.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">145</span><h3>The siege of Ta&#x27;if</h3></div><p class="line-ar" lang="ar" dir="rtl">حصار الطائف</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -1132,259 +1142,259 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 </article>
 <h2 class="unit-head" id="u7">Unit 7 — The Conquest and After<small lang="ar" dir="rtl">الْفَتْحُ وَمَا بَعْدَهُ</small></h2>
 <article class="card card-closed" id="l146">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">146</span><h3>The Prophet&#x27;s word about Ta&#x27;if</h3></div><p class="line-ar" lang="ar" dir="rtl">قول النبي صلى الله عليه وسلم في ثقيف</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l147">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">147</span><h3>The delegations of the Arabs</h3></div><p class="line-ar" lang="ar" dir="rtl">وُفُودُ الْعَرَبِ عَلَيْهِ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l148">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">148</span><h3>The Delegation of Thaqif</h3></div><p class="line-ar" lang="ar" dir="rtl">وفد ثقيف وإسلامهم</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l149">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">149</span><h3>The Hawazin Delegation and the Captives</h3></div><p class="line-ar" lang="ar" dir="rtl">وفد هوازن وسبايا حنين</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l150">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">150</span><h3>The Year of Delegations</h3></div><p class="line-ar" lang="ar" dir="rtl">عام الوفود</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l151">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">151</span><h3>Ali Sent to Destroy the Idol of Tayy</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية علي إلى الفلس</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l152">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">152</span><h3>The expedition of Tabuk</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة تبوك</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l153">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">153</span><h3>The peace with Ayla</h3></div><p class="line-ar" lang="ar" dir="rtl">صلح أهل أيلة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l154">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">154</span><h3>Rulings after Tabuk</h3></div><p class="line-ar" lang="ar" dir="rtl">أحكام بعد تبوك</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l155">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">155</span><h3>The Mosque of Dissension</h3></div><p class="line-ar" lang="ar" dir="rtl">مسجد الضرار</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l156">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">156</span><h3>The Detachment of Amr ibn al-As to Salasil and What Happened</h3></div><p class="line-ar" lang="ar" dir="rtl">سَرِيَّةُ عَمْرِو بْنِ الْعَاصِ إِلَى سَلَاسِلَ وَمَا جَرَى فِيهَا</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l157">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">157</span><h3>Ka&#x27;b ibn Malik and the Three Who Stayed Behind</h3></div><p class="line-ar" lang="ar" dir="rtl">كعب بن مالك والثلاثة الذين خُلِّفوا</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l158">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">158</span><h3>Surd&#x27;s Expedition to Jurash</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة صرد بن عبد الله لجرش</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l159">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">159</span><h3>The delegation of Najran</h3></div><p class="line-ar" lang="ar" dir="rtl">وفود نجران</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l160">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">160</span><h3>The Delegation of Banu Hanifah</h3></div><p class="line-ar" lang="ar" dir="rtl">وَفْدُ بَنِي حَنِيفَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l161">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">161</span><h3>The Delegations of Tayy, Banu Amir, Banu Tamim and Abd al-Qays</h3></div><p class="line-ar" lang="ar" dir="rtl">وَفْدُ طَيٍّ وَبَنِي عَامِرٍ وَبَنِي تَمِيمٍ وَعَبْدِ الْقَيْس</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l162">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">162</span><h3>Musaylima the liar</h3></div><p class="line-ar" lang="ar" dir="rtl">مسيلمة الكذاب</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l163">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">163</span><h3>The Prophet&#x27;s household</h3></div><p class="line-ar" lang="ar" dir="rtl">بيت النبي صلى الله عليه وسلم</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l164">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">164</span><h3>Jabir and his father</h3></div><p class="line-ar" lang="ar" dir="rtl">قصة جابر وأبيه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l165">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">165</span><h3>Damam ibn Tha&#x27;laba</h3></div><p class="line-ar" lang="ar" dir="rtl">ضمام بن ثعلبة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l166">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">166</span><h3>Letters to kings and tribes</h3></div><p class="line-ar" lang="ar" dir="rtl">رسائل النبي صلى الله عليه وسلم إلى الملوك</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l167">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">167</span><h3>His mounts</h3></div><p class="line-ar" lang="ar" dir="rtl">دَوَابُّهُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l168">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">168</span><h3>His weapons</h3></div><p class="line-ar" lang="ar" dir="rtl">سِلَاحُهُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l169">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">169</span><h3>His ring, his clothes and his cloak</h3></div><p class="line-ar" lang="ar" dir="rtl">خَاتَمُهُ وَثِيَابُهُ وَبُرْدُهُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l170">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">170</span><h3>His scribes and his messengers</h3></div><p class="line-ar" lang="ar" dir="rtl">كُتَّابُهُ وَرُسُلُهُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l171">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">171</span><h3>Uyayna&#x27;s Expedition to Banu Tamim</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية عيينة بن حصن إلى بني تميم</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l172">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">172</span><h3>Qutba&#x27;s Expedition to Khath&#x27;am</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية قطبة بن عامر إلى خثعم</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l173">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">173</span><h3>Al-Dahhak&#x27;s Expedition to Banu Kilab</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية الضحاك بن سفيان إلى بني كلاب</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l174">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">174</span><h3>Alqama&#x27;s Expedition to the Coast of Jeddah</h3></div><p class="line-ar" lang="ar" dir="rtl">سرية علقمة بن مجزز إلى سواحل جدة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l175">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">175</span><h3>The farewell pilgrimage and sermon</h3></div><p class="line-ar" lang="ar" dir="rtl">حجة الوداع والخطبة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l176">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">176</span><h3>His age</h3></div><p class="line-ar" lang="ar" dir="rtl">عُمْرُهُ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l177">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">177</span><h3>The farewell pilgrimage in detail, and its sermon</h3></div><p class="line-ar" lang="ar" dir="rtl">حَجَّةُ الْوَدَاعِ بِتَفَاصِيلِهَا وَخُطْبَتِهَا</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l178">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">178</span><h3>The rites of pilgrimage</h3></div><p class="line-ar" lang="ar" dir="rtl">مناسك الحج</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l179">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">179</span><h3>Abu Bakr Leading the People in Hajj in the Year Nine</h3></div><p class="line-ar" lang="ar" dir="rtl">حَجُّ أَبِي بَكْرٍ بِالنَّاسِ سَنَةَ تِسْع</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l180">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">180</span><h3>The Umrah of al-Ji&#x27;ranah</h3></div><p class="line-ar" lang="ar" dir="rtl">عُمْرَةُ الْجِعْرَانَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l181">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">181</span><h3>Teachers sent to Yemen</h3></div><p class="line-ar" lang="ar" dir="rtl">بعوث اليمن</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l182">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-07.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">182</span><h3>Ali&#x27;s Expeditions to Yemen</h3></div><p class="line-ar" lang="ar" dir="rtl">غزوة علي بن أبي طالب اليمن</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -1392,175 +1402,175 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 </article>
 <h2 class="unit-head" id="u8">Unit 8 — The Farewell and the Companions<small lang="ar" dir="rtl">الْوَدَاعُ وَالصَّحَابَة</small></h2>
 <article class="card card-closed" id="l183">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">183</span><h3>The end of the false prophets</h3></div><p class="line-ar" lang="ar" dir="rtl">مقتل الأسود ومسيلمة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l184">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">184</span><h3>The Prophet&#x27;s care for the Ansar</h3></div><p class="line-ar" lang="ar" dir="rtl">وصية النبي صلى الله عليه وسلم بالأنصار</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l185">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">185</span><h3>The pen and the paper</h3></div><p class="line-ar" lang="ar" dir="rtl">حديث القرطاس والدواة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l186">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">186</span><h3>The choice offered to the Prophet</h3></div><p class="line-ar" lang="ar" dir="rtl">تخيير النبي صلى الله عليه وسلم</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l187">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">187</span><h3>Prayer upon him and his preparation</h3></div><p class="line-ar" lang="ar" dir="rtl">الصلاة عليه وتجهيزه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l188">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">188</span><h3>His washing and his burial</h3></div><p class="line-ar" lang="ar" dir="rtl">تَغْسِيلُهُ وَدَفْنُهُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l189">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">189</span><h3>His effect on the companions after his death</h3></div><p class="line-ar" lang="ar" dir="rtl">أَثَرُهُ فِي الصَّحَابَةِ بَعْدَ وَفَاتِهِ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l190">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">190</span><h3>The Mission of Usama ibn Zayd</h3></div><p class="line-ar" lang="ar" dir="rtl">بعث أسامة بن زيد</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l191">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">191</span><h3>The pledge to Abu Bakr</h3></div><p class="line-ar" lang="ar" dir="rtl">بيعة أبي بكر الصديق</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l192">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">192</span><h3>Khadija bint Khuwaylid</h3></div><p class="line-ar" lang="ar" dir="rtl">خديجة بنت خويلد</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l193">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">193</span><h3>Sallam ibn Abi al-Huqayq</h3></div><p class="line-ar" lang="ar" dir="rtl">سلام بن أبي الحقيق</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l194">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">194</span><h3>The children of the Prophet</h3></div><p class="line-ar" lang="ar" dir="rtl">أولاد النبي صلى الله عليه وسلم</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l195">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">195</span><h3>His grandsons: al-Hasan and al-Husayn</h3></div><p class="line-ar" lang="ar" dir="rtl">أَحْفَادُهُ: الْحَسَنُ وَالْحُسَيْنُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l196">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">196</span><h3>The death of the Prophet&#x27;s son</h3></div><p class="line-ar" lang="ar" dir="rtl">وفاة ابن النبي صلى الله عليه وسلم</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l197">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">197</span><h3>His household and his last illness</h3></div><p class="line-ar" lang="ar" dir="rtl">بيت النبي صلى الله عليه وسلم ومرضه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l198">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">198</span><h3>His family and the scribes of revelation</h3></div><p class="line-ar" lang="ar" dir="rtl">أقارب النبي صلى الله عليه وسلم وكتّاب الوحي</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l199">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">199</span><h3>The companions of the Prophet</h3></div><p class="line-ar" lang="ar" dir="rtl">أصحاب النبي صلى الله عليه وسلم</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l200">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">200</span><h3>The ten given glad tidings of paradise</h3></div><p class="line-ar" lang="ar" dir="rtl">الْعَشَرَةُ الْمُبَشَّرُونَ بِالْجَنَّةِ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l201">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">201</span><h3>The people of Badr</h3></div><p class="line-ar" lang="ar" dir="rtl">أَهْلُ بَدْرٍ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l202">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">202</span><h3>The martyrs</h3></div><p class="line-ar" lang="ar" dir="rtl">الشُّهَدَاءُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l203">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">203</span><h3>Famous companions and their stands, part one</h3></div><p class="line-ar" lang="ar" dir="rtl">مَشَاهِيرُ الصَّحَابَةِ وَمَوَاقِفُهُمْ — 1</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l204">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">204</span><h3>Famous companions and their stands, part two</h3></div><p class="line-ar" lang="ar" dir="rtl">مَشَاهِيرُ الصَّحَابَةِ وَمَوَاقِفُهُمْ — 2</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l205">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">205</span><h3>Uthman and the army of hardship</h3></div><p class="line-ar" lang="ar" dir="rtl">عثمان في جيش العسرة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l206">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">206</span><h3>Salman the Persian</h3></div><p class="line-ar" lang="ar" dir="rtl">سلمان الفارسي</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l207">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-08.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">207</span><h3>Great companions</h3></div><p class="line-ar" lang="ar" dir="rtl">أعلام الصحابة</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -1568,273 +1578,273 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 </article>
 <h2 class="unit-head" id="u9">Unit 9 — Character, Distinctive Traits and Rights<small lang="ar" dir="rtl">الشَّمَائِلُ وَالْخَصَائِصُ وَالْحُقُوق</small></h2>
 <article class="card card-closed" id="l208">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">208</span><h3>His Hair, His Perfume and His Clothing</h3></div><p class="line-ar" lang="ar" dir="rtl">شَعْرُهُ وَطِيبُهُ وَلِبَاسُه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l209">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">209</span><h3>His Walking, His Speech and His Laughter</h3></div><p class="line-ar" lang="ar" dir="rtl">مَشْيُهُ وَكَلَامُهُ وَضَحِكُه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l210">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">210</span><h3>His Voice, His Recitation and His Weeping</h3></div><p class="line-ar" lang="ar" dir="rtl">صَوْتُهُ وَقِرَاءَتُهُ وَبُكَاؤُه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l211">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">211</span><h3>His Sandals, His Boots, His Turban and His Bed</h3></div><p class="line-ar" lang="ar" dir="rtl">نَعْلُهُ وَخُفُّهُ وَعِمَامَتُهُ وَفِرَاشُه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l212">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">212</span><h3>His Generosity, His Kindness and His Fidelity</h3></div><p class="line-ar" lang="ar" dir="rtl">جُودُهُ وَكَرَمُه وَوَفَاؤُه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l213">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">213</span><h3>His Patience, His Forbearance and His Pardon</h3></div><p class="line-ar" lang="ar" dir="rtl">صَبْرُهُ وَحِلْمُهُ وَعَفْوُه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l214">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">214</span><h3>His Trustworthiness and Truthfulness Before and After the Mission</h3></div><p class="line-ar" lang="ar" dir="rtl">أَمَانَتُهُ وَصِدْقُهُ قَبْلَ الْبَعْثَةِ وَبَعْدَهَا</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l215">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">215</span><h3>His Worship and His Standing in Prayer at Night</h3></div><p class="line-ar" lang="ar" dir="rtl">عِبَادَتُهُ وَقِيَامُهُ بِاللَّيْلِ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l216">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">216</span><h3>The Meaning of His Unique Privileges and Their Kinds</h3></div><p class="line-ar" lang="ar" dir="rtl">مَعْنَى الْخَصَائِصِ وَأَنْوَاعُهَا</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l217">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">217</span><h3>Allah&#x27;s Praise of Him in His Book</h3></div><p class="line-ar" lang="ar" dir="rtl">ثَنَاءُ اللهِ عَلَيْهِ فِي كِتَابِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l218">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">218</span><h3>Allah Perfecting Him in Form and Character</h3></div><p class="line-ar" lang="ar" dir="rtl">تَكْمِيلُ اللهِ لَهُ الْمَحَاسِنَ خَلْقًا وَخُلُقًا</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l219">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">219</span><h3>His Excellence Over the Other Prophets and the Covenant Taken From Them</h3></div><p class="line-ar" lang="ar" dir="rtl">تَفْضِيلُهُ عَلَى سَائِرِ الْأَنْبِيَاءِ وَأَخْذُ الْمِيثَاقِ عَلَيْهِمْ لَهُ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l220">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">220</span><h3>The Great Intercession and the Praised Station</h3></div><p class="line-ar" lang="ar" dir="rtl">الشَّفَاعَةُ الْعُظْمَى وَالْمَقَامُ الْمَحْمُود</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l221">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">221</span><h3>The Basin and Drinking From It</h3></div><p class="line-ar" lang="ar" dir="rtl">الْحَوْضُ وَالشُّرْبُ مِنْه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l222">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">222</span><h3>His Protection From Sins and From Satan</h3></div><p class="line-ar" lang="ar" dir="rtl">الْعِصْمَةُ مِنَ الذُّنُوبِ وَمِنَ الشَّيْطَان</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l223">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">223</span><h3>His Knowledge of the Unseen as Allah Informed Him</h3></div><p class="line-ar" lang="ar" dir="rtl">عِلْمُهُ بِالْغَيْبِ بِمَا أَطْلَعَهُ اللهُ عَلَيْه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l224">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">224</span><h3>His Reports of Things to Come and the Truth of His News</h3></div><p class="line-ar" lang="ar" dir="rtl">إِخْبَارُهُ عَنِ الْمُغَيَّبَاتِ وَصِدْقُ خَبَرِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l225">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">225</span><h3>His Special Rulings on Marriage and His Wives</h3></div><p class="line-ar" lang="ar" dir="rtl">خَصَائِصُهُ فِي النِّكَاحِ وَفِي نِسَائِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l226">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">226</span><h3>Zakat Being Forbidden for Him and His Family</h3></div><p class="line-ar" lang="ar" dir="rtl">تَحْرِيمُ الزَّكَاةِ عَلَيْهِ وَعَلَى آلِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l227">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">227</span><h3>The Obligation of Praying for Him and Greeting Him</h3></div><p class="line-ar" lang="ar" dir="rtl">وُجُوبُ الصَّلَاةِ وَالسَّلَامِ عَلَيْه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l228">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">228</span><h3>The Privileges of Friday and the Privileges of His Community</h3></div><p class="line-ar" lang="ar" dir="rtl">خَصَائِصُ يَوْمِ الْجُمُعَةِ وَخَصَائِصُ أُمَّتِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l229">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">229</span><h3>The Treasures of the Earth, the Fay&#x27; and the Khums for Him</h3></div><p class="line-ar" lang="ar" dir="rtl">خَزَائِنُ الْأَرْضِ وَالْفَيْءُ وَالْخُمُسُ لَه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l230">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">230</span><h3>Seeing Him in a Dream</h3></div><p class="line-ar" lang="ar" dir="rtl">رُؤْيَتُهُ فِي الْمَنَام</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l231">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">231</span><h3>The Presentation of the Community&#x27;s Deeds to Him</h3></div><p class="line-ar" lang="ar" dir="rtl">عَرْضُ أَعْمَالِ الْأُمَّةِ عَلَيْه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l232">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">232</span><h3>The Sanctity of Madinah and What Allah Favoured It With</h3></div><p class="line-ar" lang="ar" dir="rtl">حُرْمَةُ الْمَدِينَةِ وَمَا خَصَّهُ اللهُ بِهَا</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l233">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">233</span><h3>The Obligation of Faith in Him and Its Meaning</h3></div><p class="line-ar" lang="ar" dir="rtl">فَرْضُ الْإِيمَانِ بِهِ وَمَعْنَاه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l234">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">234</span><h3>The Obligation of Obeying Him and Submitting to His Judgement</h3></div><p class="line-ar" lang="ar" dir="rtl">وُجُوبُ طَاعَتِهِ وَالِانْقِيَادُ لِحُكْمِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l235">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">235</span><h3>Following His Sunnah and Holding to It</h3></div><p class="line-ar" lang="ar" dir="rtl">اتِّبَاعُ سُنَّتِهِ وَلُزُومُهَا</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l236">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">236</span><h3>Love of Him: Its Reality and Its Signs</h3></div><p class="line-ar" lang="ar" dir="rtl">مَحَبَّتُهُ وَحَقِيقَتُهَا وَعَلَامَاتُهَا</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l237">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">237</span><h3>Honouring Him, Reverence for Him and Kindness to Him</h3></div><p class="line-ar" lang="ar" dir="rtl">تَعْظِيمُهُ وَتَوْقِيرُهُ وَبِرُّه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l238">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">238</span><h3>Prayer Upon Him: Its Virtue and Its Etiquette</h3></div><p class="line-ar" lang="ar" dir="rtl">الصَّلَاةُ عَلَيْهِ وَفَضْلُهَا وَآدَابُهَا</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l239">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">239</span><h3>The Rights of His Family and His Wives</h3></div><p class="line-ar" lang="ar" dir="rtl">حُقُوقُ آلِ بَيْتِهِ وَأَزْوَاجِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l240">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">240</span><h3>The Rights of His Companions and Refraining From Their Faults</h3></div><p class="line-ar" lang="ar" dir="rtl">حُقُوقُ أَصْحَابِهِ وَالْكَفُّ عَنْ مَسَاوِيهِم</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l241">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">241</span><h3>Kindness to His Children and Descendants</h3></div><p class="line-ar" lang="ar" dir="rtl">بِرُّ أَوْلَادِهِ وَذُرِّيَّتِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l242">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">242</span><h3>The Sanctity of His Speech and His Sunnah</h3></div><p class="line-ar" lang="ar" dir="rtl">حُرْمَةُ حَدِيثِهِ وَسُنَّتِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l243">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">243</span><h3>What Is Due to Him in Religion and the Impossibility of What Contradicts His Perfection</h3></div><p class="line-ar" lang="ar" dir="rtl">مَا يَجِبُ لَهُ فِي الْأُمُورِ الدِّينِيَّةِ وَاسْتِحَالَةُ مَا يُنَافِي كَمَالَه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l244">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">244</span><h3>Human Matters That Happened to Him</h3></div><p class="line-ar" lang="ar" dir="rtl">الْأُمُورُ الْبَشَرِيَّةُ الَّتِي تَطْرَأُ عَلَيْه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l245">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">245</span><h3>Defining Insult and Disparagement of Him</h3></div><p class="line-ar" lang="ar" dir="rtl">تَعْرِيفُ السَّبِّ وَالنَّقْصِ فِي حَقِّه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l246">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">246</span><h3>The Ruling on One Who Insults or Disparages Him</h3></div><p class="line-ar" lang="ar" dir="rtl">حُكْمُ مَنْ سَبَّهُ أَوْ تَنَقَّصَه</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -1842,161 +1852,161 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 </article>
 <h2 class="unit-head" id="u10">Unit 10 — Proofs of Prophethood and Miracles<small lang="ar" dir="rtl">دَلَائِلُ النُّبُوَّةِ وَالْمُعْجِزَات</small></h2>
 <article class="card card-closed" id="l247">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">247</span><h3>The Noble Quran as the Greatest Miracle</h3></div><p class="line-ar" lang="ar" dir="rtl">الْقُرْآنُ الْكَرِيمُ أَعْظَمُ الْمُعْجِزَات</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l248">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">248</span><h3>Signs of Prophethood Before the Mission</h3></div><p class="line-ar" lang="ar" dir="rtl">عَلَامَاتُ النُّبُوَّةِ قَبْلَ الْبَعْثَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l249">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">249</span><h3>What Happened at His Birth</h3></div><p class="line-ar" lang="ar" dir="rtl">مَا حَدَثَ عِنْدَ مَوْلِدِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l250">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">250</span><h3>The Splitting of the Moon</h3></div><p class="line-ar" lang="ar" dir="rtl">انْشِقَاقُ الْقَمَر</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l251">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">251</span><h3>The Multiplication of Food</h3></div><p class="line-ar" lang="ar" dir="rtl">تَكْثِيرُ الطَّعَام</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l252">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">252</span><h3>The Multiplication of Water and Its Blessing</h3></div><p class="line-ar" lang="ar" dir="rtl">تَكْثِيرُ الْمَاءِ وَبَرَكَتُه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l253">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">253</span><h3>The Palm Trunk Crying for Him</h3></div><p class="line-ar" lang="ar" dir="rtl">حَنِينُ الْجِذْعِ إِلَيْه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l254">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">254</span><h3>The Camel Complaining to Him</h3></div><p class="line-ar" lang="ar" dir="rtl">شَكْوَى الْجَمَلِ وَالْبَعِيرِ إِلَيْه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l255">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">255</span><h3>Healing the Sick and the Afflicted</h3></div><p class="line-ar" lang="ar" dir="rtl">إِبْرَاءُ الْمَرْضَى وَذَوِي الْعَاهَات</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l256">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">256</span><h3>Restoring the Eye and the Hand and Healing With His Saliva</h3></div><p class="line-ar" lang="ar" dir="rtl">رَدُّ الْعَيْنِ وَالْيَدِ وَالشِّفَاءُ بِرِيقِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l257">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">257</span><h3>The Blessing of His Hair and His Water</h3></div><p class="line-ar" lang="ar" dir="rtl">بَرَكَةُ شَعْرِهِ وَمَائِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l258">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">258</span><h3>His Answered Prayer</h3></div><p class="line-ar" lang="ar" dir="rtl">دُعَاؤُهُ الْمُسْتَجَاب</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l259">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">259</span><h3>His Reports of Trials, Great Battles and What Comes After</h3></div><p class="line-ar" lang="ar" dir="rtl">إِخْبَارُهُ بِالْفِتَنِ وَالْمَلَاحِمِ وَمَا يَكُونُ بَعْدَه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l260">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">260</span><h3>His Reports of the States of His Community After Him</h3></div><p class="line-ar" lang="ar" dir="rtl">إِخْبَارُهُ عَنْ أَحْوَالِ أُمَّتِهِ بَعْدَه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l261">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">261</span><h3>The Testimony of Stones, Trees and Animals for Him</h3></div><p class="line-ar" lang="ar" dir="rtl">شَهَادَةُ الْحَجَرِ وَالشَّجَرِ وَالْحَيَوَانِ لَه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l262">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">262</span><h3>The Abundance of Angels and Their Descent in His Battles</h3></div><p class="line-ar" lang="ar" dir="rtl">كَثْرَةُ الْمَلَائِكَةِ وَنُزُولُهَا فِي غَزَوَاتِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l263">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">263</span><h3>His Victory Through Fear, the Smallness of His Numbers and the Multitude of His Enemies</h3></div><p class="line-ar" lang="ar" dir="rtl">نَصْرُهُ بِالرُّعْبِ وَقِلَّةُ عَدَدِهِ وَكَثْرَةُ عَدُوِّه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l264">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">264</span><h3>The Monks and Rabbis Foretelling Him and the Islam of Those Who Knew Him</h3></div><p class="line-ar" lang="ar" dir="rtl">إِخْبَارُ الرُّهْبَانِ وَالْأَحْبَارِ بِهِ وَإِسْلَامُ مَنْ عَرَفَه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l265">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">265</span><h3>His Protection From People and Allah&#x27;s Guarding of Him</h3></div><p class="line-ar" lang="ar" dir="rtl">عِصْمَتُهُ مِنَ النَّاسِ وَحِفْظُ اللهِ لَه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l266">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">266</span><h3>Signs That Appeared in His Illness and Death</h3></div><p class="line-ar" lang="ar" dir="rtl">مَا ظَهَرَ فِي مَرَضِهِ وَوَفَاتِه مِنْ دَلَائِل</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l267">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">267</span><h3>The Answering of His Prayer Against His Enemies</h3></div><p class="line-ar" lang="ar" dir="rtl">اسْتِجَابَةُ دُعَائِهِ عَلَى أَعْدَائِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l268">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">268</span><h3>The Blessing of His House and the Food of His Family</h3></div><p class="line-ar" lang="ar" dir="rtl">بَرَكَةُ بَيْتِهِ وَطَعَامِ أَهْلِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l269">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">269</span><h3>What the Companions Saw of the Marks of Prophethood in His Face</h3></div><p class="line-ar" lang="ar" dir="rtl">مَا رَآهُ الصَّحَابَةُ مِنْ آثَارِ النُّبُوَّةِ فِي وَجْهِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -2004,105 +2014,105 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 </article>
 <h2 class="unit-head" id="u11">Unit 11 — His Companions and Their Lives<small lang="ar" dir="rtl">أَصْحَابُهُ وَحَيَاتُهُم</small></h2>
 <article class="card card-closed" id="l270">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">270</span><h3>The First to Enter Islam</h3></div><p class="line-ar" lang="ar" dir="rtl">السَّابِقُونَ الْأَوَّلُونَ إِلَى الْإِسْلَام</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l271">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">271</span><h3>The Emigrants, the Helpers and the Brotherhood Between Them</h3></div><p class="line-ar" lang="ar" dir="rtl">الْمُهَاجِرُونَ وَالْأَنْصَارُ وَالْمُؤَاخَاةُ بَيْنَهُم</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l272">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">272</span><h3>The People of the Pledge of Ridwan</h3></div><p class="line-ar" lang="ar" dir="rtl">أَهْلُ بَيْعَةِ الرِّضْوَان</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l273">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">273</span><h3>The Virtuous Women Companions: Aisha, Asma and Umm Salamah</h3></div><p class="line-ar" lang="ar" dir="rtl">الصَّحَابِيَّاتُ الْفَاضِلَات: عَائِشَةُ وَأَسْمَاءُ وَأُمُّ سَلَمَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l274">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">274</span><h3>Selflessness and Brotherhood in the Life of the Companions</h3></div><p class="line-ar" lang="ar" dir="rtl">الْإِيثَارُ وَالْمُؤَاخَاةُ فِي حَيَاةِ الصَّحَابَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l275">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">275</span><h3>Asceticism and Contentment in the Life of the Companions</h3></div><p class="line-ar" lang="ar" dir="rtl">الزُّهْدُ وَالِاسْتِغْنَاءُ فِي حَيَاةِ الصَّحَابَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l276">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">276</span><h3>Knowledge and Teaching in the Life of the Companions</h3></div><p class="line-ar" lang="ar" dir="rtl">الْعِلْمُ وَالتَّعْلِيمُ فِي حَيَاةِ الصَّحَابَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l277">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">277</span><h3>Calling to Allah in the Life of the Companions</h3></div><p class="line-ar" lang="ar" dir="rtl">الدَّعْوَةُ إِلَى اللهِ فِي حَيَاةِ الصَّحَابَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l278">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">278</span><h3>Steadfastness and Bearing Hardship in the Life of the Companions</h3></div><p class="line-ar" lang="ar" dir="rtl">الثَّبَاتُ وَتَحَمُّلُ الشَّدَائِدِ فِي حَيَاةِ الصَّحَابَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l279">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">279</span><h3>The Companions&#x27; Character With People and With Non-Muslims</h3></div><p class="line-ar" lang="ar" dir="rtl">أَخْلَاقُ الصَّحَابَةِ مَعَ النَّاسِ وَمَعَ غَيْرِ الْمُسْلِمِين</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l280">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">280</span><h3>The Worship of the Companions and Their Remembrance</h3></div><p class="line-ar" lang="ar" dir="rtl">عِبَادَةُ الصَّحَابَةِ وَذِكْرُهُم</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l281">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">281</span><h3>The Blessing of the Prophet&#x27;s Company and Its Effect on Them</h3></div><p class="line-ar" lang="ar" dir="rtl">بَرَكَةُ صُحْبَةِ النَّبِيِّ وَأَثَرُهَا فِيهِم</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l282">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">282</span><h3>His Uncles and Their Stances: al-Abbas, Abu Talib and Abu Lahab</h3></div><p class="line-ar" lang="ar" dir="rtl">عُمُومَتُهُ وَمَوَاقِفُهُمْ: الْعَبَّاسُ وَأَبُو طَالِبٍ وَأَبُو لَهَب</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l283">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">283</span><h3>Mariyah the Copt and Her Son Ibrahim</h3></div><p class="line-ar" lang="ar" dir="rtl">مَارِيَةُ الْقِبْطِيَّةُ وَوَلَدُه إِبْرَاهِيم</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l284">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">284</span><h3>Fatimah, the Daughter of the Prophet</h3></div><p class="line-ar" lang="ar" dir="rtl">فَاطِمَةُ بِنْتُ النَّبِيّ</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -2110,147 +2120,147 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 </article>
 <h2 class="unit-head" id="u12">Unit 12 — His Daily Guidance<small lang="ar" dir="rtl">هَدْيُهُ فِي حَيَاتِهِ الْيَوْمِيَّة</small></h2>
 <article class="card card-closed" id="l285">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">285</span><h3>His Guidance in Purity and Ablution</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الطَّهَارَةِ وَالْوُضُوء</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l286">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">286</span><h3>His Guidance in the Obligatory Prayer</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الصَّلَاةِ الْمَفْرُوضَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l287">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">287</span><h3>His Guidance in the Night Prayer and Witr</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي صَلَاةِ اللَّيْلِ وَالْوِتْر</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l288">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">288</span><h3>His Guidance on Friday and the Two Eids</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الْجُمُعَةِ وَالْعِيدَيْن</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l289">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">289</span><h3>His Guidance in Eclipse and Rain Prayers</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الْكُسُوفِ وَالِاسْتِسْقَاء</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l290">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">290</span><h3>His Guidance in Fasting and I&#x27;tikaf</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الصِّيَامِ وَالِاعْتِكَاف</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l291">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">291</span><h3>His Guidance in Sacrifice and Offering</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الْأُضْحِيَةِ وَالْهَدْي</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l292">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">292</span><h3>His Guidance in Food and Drink</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الطَّعَامِ وَالشَّرَاب</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l293">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">293</span><h3>His Guidance in Clothing and Adornment</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي اللِّبَاسِ وَالزِّينَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l294">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">294</span><h3>His Guidance in Sleep and Waking</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي النَّوْمِ وَالْيَقَظَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l295">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">295</span><h3>His Guidance in Travel</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي السَّفَر</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l296">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">296</span><h3>His Guidance in Remembrance and Supplication</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الذِّكْرِ وَالدُّعَاء</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l297">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">297</span><h3>His Guidance in Seeking Forgiveness and Repentance</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الِاسْتِغْفَارِ وَالتَّوْبَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l298">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">298</span><h3>His Guidance in Charity and Spending</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الصَّدَقَةِ وَالْإِنْفَاق</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l299">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">299</span><h3>His Guidance in Trade and Transactions</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الْبُيُوعِ وَالْمُعَامَلَات</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l300">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">300</span><h3>His Guidance in Marriage and Companionship</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي النِّكَاحِ وَالْمُعَاشَرَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l301">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">301</span><h3>His Guidance in Judgement and Disputes</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الْقَضَاءِ وَالْخُصُومَات</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l302">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">302</span><h3>His Guidance in Medicine and Treatment</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الطِّبِّ وَالْعِلَاج</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l303">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">303</span><h3>His Guidance in Jihad and War</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الْجِهَادِ وَالْحَرْب</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l304">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">304</span><h3>His Guidance in Consultation, Leadership and Sending Missions</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الشُّورَى وَالْوِلَايَةِ وَالْبُعُوث</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l305">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">305</span><h3>His Guidance in Dealing With the People of the Book and the Polytheists</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي التَّعَامُلِ مَعَ أَهْلِ الْكِتَابِ وَالْمُشْرِكِين</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -2258,126 +2268,126 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 </article>
 <h2 class="unit-head" id="u9-306">Unit 9 — Character, Distinctive Traits and Rights (continued)<small lang="ar" dir="rtl">الشَّمَائِلُ وَالْخَصَائِصُ وَالْحُقُوق</small></h2>
 <article class="card card-closed" id="l306">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">306</span><h3>What Is Reported on His Hair and Its Combing</h3></div><p class="line-ar" lang="ar" dir="rtl">بَابُ مَا جَاءَ فِي شَعْرِهِ وَتَرْجِيلِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l307">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">307</span><h3>What Is Reported on His Dye and His Perfume</h3></div><p class="line-ar" lang="ar" dir="rtl">بَابُ مَا جَاءَ فِي خِضَابِه وَطِيبِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l308">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">308</span><h3>What Is Reported on His Turban and His Clothing</h3></div><p class="line-ar" lang="ar" dir="rtl">بَابُ مَا جَاءَ فِي عِمَامَتِه وَلِبَاسِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l309">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">309</span><h3>What Is Reported on His Sandals and His Boots</h3></div><p class="line-ar" lang="ar" dir="rtl">بَابُ مَا جَاءَ فِي نَعْلِه وَخُفِّه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l310">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">310</span><h3>What Is Reported on His Ring and Its Inscription</h3></div><p class="line-ar" lang="ar" dir="rtl">بَابُ مَا جَاءَ فِي خَاتَمِه وَمَا نُقِشَ عَلَيْه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l311">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">311</span><h3>What Is Reported on His Bed and His Sleep</h3></div><p class="line-ar" lang="ar" dir="rtl">بَابُ مَا جَاءَ فِي فِرَاشِه وَنَوْمِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l312">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">312</span><h3>What Is Reported on His Food and Drink</h3></div><p class="line-ar" lang="ar" dir="rtl">بَابُ مَا جَاءَ فِي طَعَامِه وَشَرَابِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l313">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">313</span><h3>What Is Reported on His Speech and Laughter</h3></div><p class="line-ar" lang="ar" dir="rtl">بَابُ مَا جَاءَ فِي كَلَامِه وَضَحِكِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l314">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">314</span><h3>What Is Reported on His Weeping and His Awe</h3></div><p class="line-ar" lang="ar" dir="rtl">بَابُ مَا جَاءَ فِي بُكَائِه وَخَشْيَتِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l315">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">315</span><h3>What Is Reported on His Walking and His Sitting</h3></div><p class="line-ar" lang="ar" dir="rtl">بَابُ مَا جَاءَ فِي مَشْيِه وَجِلْسَتِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l316">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">316</span><h3>What Is Reported on the Description of His Face and His Eyes</h3></div><p class="line-ar" lang="ar" dir="rtl">بَابُ مَا جَاءَ فِي صِفَةِ وَجْهِهِ وَعَيْنَيْه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l317">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">317</span><h3>What Is Reported on His Sweat and the Blessing of His Touch</h3></div><p class="line-ar" lang="ar" dir="rtl">بَابُ مَا جَاءَ فِي عَرَقِه وَبَرَكَةِ لَمْسِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l318">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">318</span><h3>What Is Reported on His Staff, His Rod and His Handkerchief</h3></div><p class="line-ar" lang="ar" dir="rtl">بَابُ مَا جَاءَ فِي عَصَاهُ وَمِخْصَرَتِهِ وَمِنْدِيلِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l319">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">319</span><h3>What Is Reported on His Vessels and the Furniture of His House</h3></div><p class="line-ar" lang="ar" dir="rtl">بَابُ مَا جَاءَ فِي أَوَانِيهِ وَمَتَاعِ بَيْتِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l320">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">320</span><h3>His Description in the Torah and the Gospel and the Prophets&#x27; Glad Tidings of Him</h3></div><p class="line-ar" lang="ar" dir="rtl">صِفَتُهُ فِي التَّوْرَاةِ وَالْإِنْجِيلِ وَبِشَارَةُ الْأَنْبِيَاءِ بِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l321">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">321</span><h3>His Noble Names and Their Meanings</h3></div><p class="line-ar" lang="ar" dir="rtl">أَسْمَاؤُهُ الشَّرِيفَةُ وَمَعَانِيهَا</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l322">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">322</span><h3>His Privileges in the Quran and the Virtues Allah Singled Him Out With</h3></div><p class="line-ar" lang="ar" dir="rtl">خَصَائِصُهُ فِي الْقُرْآنِ وَمَا اخْتَصَّهُ اللهُ بِهِ مِنَ الْفَضَائِل</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l323">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-09.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">323</span><h3>The Privileges of His Community and Its Excellence Over Other Nations</h3></div><p class="line-ar" lang="ar" dir="rtl">خَصَائِصُ أُمَّتِهِ وَتَفْضِيلُهَا عَلَى الْأُمَم</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -2385,28 +2395,28 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 </article>
 <h2 class="unit-head" id="u10-324">Unit 10 — Proofs of Prophethood and Miracles (continued)<small lang="ar" dir="rtl">دَلَائِلُ النُّبُوَّةِ وَالْمُعْجِزَات</small></h2>
 <article class="card card-closed" id="l324">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">324</span><h3>His Reports of the Hypocrites and What Was in Their Hearts</h3></div><p class="line-ar" lang="ar" dir="rtl">إِخْبَارُهُ بِأَحْوَالِ الْمُنَافِقِينَ وَمَا فِي قُلُوبِهِم</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l325">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">325</span><h3>The Answering of His Prayer for Rain, Drought and Plenty</h3></div><p class="line-ar" lang="ar" dir="rtl">اسْتِجَابَةُ دُعَائِهِ فِي الْمَطَرِ وَالْجَدْبِ وَالْخَصْب</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l326">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">326</span><h3>The Testimony of Animals: the Wolf, the Gazelle and the Camel</h3></div><p class="line-ar" lang="ar" dir="rtl">شَهَادَةُ الْحَيَوَانَاتِ: الذِّئْبُ وَالظَّبْيَةُ وَالْجَمَل</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l327">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-10.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">327</span><h3>His Knowledge of What Would Befall His Family and Companions</h3></div><p class="line-ar" lang="ar" dir="rtl">عِلْمُهُ بِمَا سَيَقَعُ لِأَهْلِ بَيْتِه وَأَصْحَابِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -2414,63 +2424,63 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 </article>
 <h2 class="unit-head" id="u11-328">Unit 11 — His Companions and Their Lives (continued)<small lang="ar" dir="rtl">أَصْحَابُهُ وَحَيَاتُهُم</small></h2>
 <article class="card card-closed" id="l328">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">328</span><h3>His Maternal Uncles and His Foster Sisters</h3></div><p class="line-ar" lang="ar" dir="rtl">أَخْوَالُهُ وَأَخَوَاتُهُ مِنَ الرَّضَاعَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l329">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">329</span><h3>The Biographies of the Companions in al-Isabah and al-Isti&#x27;ab and Their Method</h3></div><p class="line-ar" lang="ar" dir="rtl">تَرَاجِمُ الصَّحَابَةِ فِي الْإِصَابَةِ وَالِاسْتِيعَابِ وَمَنْهَجُهُمَا</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l330">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">330</span><h3>The First Emigrants to Abyssinia</h3></div><p class="line-ar" lang="ar" dir="rtl">الْمُهَاجِرُونَ الْأَوَّلُونَ إِلَى الْحَبَشَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l331">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">331</span><h3>The People of the Great Battles: Badr, Uhud, the Trench and Khaybar</h3></div><p class="line-ar" lang="ar" dir="rtl">أَصْحَابُ الْمَشَاهِدِ الْكُبْرَى: بَدْرٌ وَأُحُدٌ وَالْخَنْدَقُ وَخَيْبَر</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l332">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">332</span><h3>The Companions Who Narrated Many Hadiths</h3></div><p class="line-ar" lang="ar" dir="rtl">الرُّوَاةُ الْمُكْثِرُونَ مِنَ الْحَدِيثِ مِنَ الصَّحَابَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l333">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">333</span><h3>The Companions Who Were Martyred After the Prophet</h3></div><p class="line-ar" lang="ar" dir="rtl">الصَّحَابَةُ الَّذِينَ اسْتُشْهِدُوا بَعْدَ النَّبِيّ</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l334">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">334</span><h3>The Freed Slaves of the Companions and the People of the Bench Among Non-Arabs</h3></div><p class="line-ar" lang="ar" dir="rtl">مَوَالِي الصَّحَابَةِ وَأَهْلُ الصُّفَّةِ مِنْ غَيْرِ الْعَرَب</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l335">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">335</span><h3>The Women Companions in Jihad, Nursing and Narration</h3></div><p class="line-ar" lang="ar" dir="rtl">نِسَاءُ الصَّحَابَةِ فِي الْجِهَادِ وَالتَّمْرِيضِ وَالرِّوَايَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l336">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-11.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">336</span><h3>The Children of the Companions and the Successors After Them</h3></div><p class="line-ar" lang="ar" dir="rtl">أَبْنَاءُ الصَّحَابَةِ وَالتَّابِعُونَ لَهُم</p>
   <span class="badge-soon">قريبًا · Soon</span>
@@ -2478,33 +2488,34 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 </article>
 <h2 class="unit-head" id="u12-337">Unit 12 — His Daily Guidance (continued)<small lang="ar" dir="rtl">هَدْيُهُ فِي حَيَاتِهِ الْيَوْمِيَّة</small></h2>
 <article class="card card-closed" id="l337">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">337</span><h3>His Guidance in the Sermon and in Address</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الْخُطْبَةِ وَالْخِطَاب</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l338">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">338</span><h3>His Guidance in Teaching and Raising His Companions</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي التَّعْلِيمِ وَتَرْبِيَةِ أَصْحَابِه</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l339">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">339</span><h3>His Guidance in Dealing With Servants and the Weak</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي مُعَامَلَةِ الْخَدَمِ وَالضُّعَفَاء</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
 <article class="card card-closed" id="l340">
- <img src="images/soon.jpg" alt="" loading="lazy">
+ <img src="images/unit-12.jpg" alt="" loading="lazy">
  <div class="cbody">
   <div class="chead"><span class="num">340</span><h3>His Guidance in Keeping Covenants and Trusts</h3></div><p class="line-ar" lang="ar" dir="rtl">هَدْيُهُ فِي الْوَفَاءِ بِالْعَهْدِ وَالْأَمَانَة</p>
   <span class="badge-soon">قريبًا · Soon</span>
  </div>
 </article>
+</div>
 
 </div>
 <script src="/assets/header-nav.js" defer></script>
