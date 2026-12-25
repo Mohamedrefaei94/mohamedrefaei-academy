@@ -5538,15 +5538,28 @@ window.AG_ISLAMIC_INDEX = {
   "dawah": {
    "title": "Dawah and khutbah",
    "titleAr": "الدعوة والخطابة",
-   "available": false,
-   "items": 0,
-   "games": 0,
+   "available": true,
+   "items": 40,
+   "games": 5,
    "counts": {
-    "beginner": 0,
+    "beginner": 40,
     "intermediate": 0,
     "advanced": 0
    },
-   "sections": []
+   "sections": [
+    {
+     "id": "mixed-1",
+     "title": "Dawah and khutbah: Calling to Allah: method and manners, The caller's duty and its limits",
+     "items": 40,
+     "levels": {
+      "beginner": {
+       "questions": 40,
+       "games": 5,
+       "files": 1
+      }
+     }
+    }
+   ]
   }
  }
 };
