@@ -5439,15 +5439,28 @@ window.AG_ISLAMIC_INDEX = {
   "seerah": {
    "title": "Seerah",
    "titleAr": "السيرة",
-   "available": false,
-   "items": 0,
-   "games": 0,
+   "available": true,
+   "items": 41,
+   "games": 5,
    "counts": {
-    "beginner": 0,
+    "beginner": 41,
     "intermediate": 0,
     "advanced": 0
    },
-   "sections": []
+   "sections": [
+    {
+     "id": "seerah",
+     "title": "The life of the Prophet in the Quran and the reports",
+     "items": 41,
+     "levels": {
+      "beginner": {
+       "questions": 41,
+       "games": 5,
+       "files": 1
+      }
+     }
+    }
+   ]
   },
   "tarikh": {
    "title": "Islamic history",
@@ -5505,10 +5518,10 @@ window.AG_ISLAMIC_INDEX = {
    "title": "Adab and manners",
    "titleAr": "الآداب والأخلاق",
    "available": true,
-   "items": 40,
-   "games": 5,
+   "items": 42,
+   "games": 6,
    "counts": {
-    "beginner": 40,
+    "beginner": 42,
     "intermediate": 0,
     "advanced": 0
    },
@@ -5516,11 +5529,11 @@ window.AG_ISLAMIC_INDEX = {
     {
      "id": "mixed-1",
      "title": "Adab and manners: Parents and family, Speech and gatherings, Neighbours, guests and daily conduct",
-     "items": 40,
+     "items": 42,
      "levels": {
       "beginner": {
-       "questions": 40,
-       "games": 5,
+       "questions": 42,
+       "games": 6,
        "files": 1
       }
      }
@@ -5570,10 +5583,10 @@ window.AG_ISLAMIC_INDEX = {
    "title": "Dawah and khutbah",
    "titleAr": "الدعوة والخطابة",
    "available": true,
-   "items": 40,
-   "games": 5,
+   "items": 42,
+   "games": 6,
    "counts": {
-    "beginner": 40,
+    "beginner": 42,
     "intermediate": 0,
     "advanced": 0
    },
@@ -5581,11 +5594,11 @@ window.AG_ISLAMIC_INDEX = {
     {
      "id": "mixed-1",
      "title": "Dawah and khutbah: Calling to Allah: method and manners, The caller's duty and its limits",
-     "items": 40,
+     "items": 42,
      "levels": {
       "beginner": {
-       "questions": 40,
-       "games": 5,
+       "questions": 42,
+       "games": 6,
        "files": 1
       }
      }

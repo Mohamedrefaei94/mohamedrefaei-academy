@@ -548,7 +548,7 @@
        "en": "I agree, and I wrote the chapter in haste then did not review it."
       },
       {
-       "ar": "وَالْمَلَاحَظَةُ الثَّانِيَةُ: اسْتِنَادُكَ إِلَى مَصَادِرَ قَدِيمَةٍ بِلَا تَحْقِيقٍ.",
+       "ar": "وَالْمَلَاحَظَةُ الثَّانِيَةُ: اِسْتِنَادُكَ إِلَى مَصَادِرَ قَدِيمَةٍ بِلَا تَحْقِيقٍ.",
        "en": "The second remark: your reliance on old sources without verification."
       },
       {
@@ -1395,7 +1395,7 @@
       "en": "Investigation comes before judgement, and regret after haste cannot be undone."
      },
      {
-      "ar": "وَقَالَ النَّبِيُّ ﷺ: «بِحَسْبِ امْرِئٍ مِنَ الشَّرِّ أَنْ يَحْقِرَ أَخَاهُ الْمُسْلِمَ، كُلُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ حَرَامٌ دَمُهُ وَمَالُهُ وَعِرْضُهُ».",
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: «بِحَسْبِ اِمْرِئٍ مِنَ الشَّرِّ أَنْ يَحْقِرَ أَخَاهُ الْمُسْلِمَ، كُلُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ حَرَامٌ دَمُهُ وَمَالُهُ وَعِرْضُهُ».",
       "en": "The Prophet ﷺ said: \"It is enough evil for a man to look down on his Muslim brother: every Muslim's blood, wealth and honour are sacred to every Muslim.\"",
       "source": {
        "ar": "صحيح مسلم ٢٥٦٤",
@@ -1446,7 +1446,7 @@
      },
      {
       "prompt": {
-       "ar": "مَاذَا أَمَرَ اللهُ عِنْدَ جَاءَ نَبَإٍ فِي الآيَةِ؟",
+       "ar": "مَاذَا أَمَرَ اللهُ عِنْدَ مَجِيءِ نَبَإٍ فِي الآيَةِ؟",
        "en": "What did Allah command when a report comes in the verse?"
       },
       "options": [],
@@ -1837,7 +1837,7 @@
       "audio": "c2-02-r10.mp3"
      },
      {
-      "ar": "أَعَادَ الصِّيَاغَةَ مَرَّتَيْنِ حَتَّى اسْتَقَامَ الأُسْلُوبُ.",
+      "ar": "أَعَادَ الصِّيَاغَةَ مَرَّتَيْنِ حَتَّى اِسْتَقَامَ الأُسْلُوبُ.",
       "en": "He reworded it twice until the style came right.",
       "audio": "c2-02-r11.mp3"
      },
@@ -2947,7 +2947,7 @@
       "en": "Editing is a trust: the writer's word is carried as it is, and what is spoiled in his text is repaired."
      },
      {
-      "ar": "قَالَ اللهُ تَعَالَى: «يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللهَ وَقُولُوا قَوْلًا سَدِيدًا».",
+      "ar": "قَالَ اللهُ تَعَالَى: «يَا أَيُّهَا الَّذِينَ آمَنُوا اِتَّقُوا اللهَ وَقُولُوا قَوْلًا سَدِيدًا».",
       "en": "Allah said: \"O you who have believed, fear Allah and speak words of appropriate justice.\"",
       "source": {
        "ar": "الأَحْزَاب ٧٠",
@@ -2977,7 +2977,7 @@
       "en": "The first act of editing is cutting the extra, for a surplus word loosens the text."
      },
      {
-      "ar": "وَالثَّانِي تَرَابُطُ الجُمَلِ، فَإِنَّ انْقِطَاعَ الرَّبْطِ يُتْعِبُ القَارِئَ.",
+      "ar": "وَالثَّانِي تَرَابُطُ الجُمَلِ، فَإِنَّ اِنْقِطَاعَ الرَّبْطِ يُتْعِبُ القَارِئَ.",
       "en": "The second is cohesion of sentences, for a broken link tires the reader."
      },
      {
@@ -2993,7 +2993,7 @@
       "en": "Trust shows in transmission: add nothing, omit nothing, and do not put your opinion inside the report."
      },
      {
-      "ar": "فَحَرِّرْ نَصَّكَ بِحَذْفِ الزَّائِدِ وَرَبْطِ الجُمَلِ، وَقُلْ خَيْرًا أَوِ اصْمُتْ.",
+      "ar": "فَحَرِّرْ نَصَّكَ بِحَذْفِ الزَّائِدِ وَرَبْطِ الجُمَلِ، وَقُلْ خَيْرًا أَوِ اُصْمُتْ.",
       "en": "So edit your text by cutting the extra and joining the sentences, and say what is good or be silent."
      }
     ],
@@ -4003,7 +4003,7 @@
        "en": "A critic said: because the translator took the first meaning in the dictionary."
       },
       {
-       "ar": "وَلَمْ يَنْظُرْ إِلَى السِّيَاقِ وَلَا إِلَى اصْطِلَاحِ الفَنِّ.",
+       "ar": "وَلَمْ يَنْظُرْ إِلَى السِّيَاقِ وَلَا إِلَى اِصْطِلَاحِ الفَنِّ.",
        "en": "He did not look at the context nor at the field's technical usage."
       },
       {
@@ -4394,7 +4394,7 @@
        "en": "He said to him: ask your own heart."
       },
       {
-       "ar": "وَقَالَ ﷺ: البِرُّ مَا اطْمَأَنَّتْ إِلَيْهِ النَّفْسُ، وَالإِثْمُ مَا حَاكَ فِي الصَّدْرِ.",
+       "ar": "وَقَالَ ﷺ: البِرُّ مَا اِطْمَأَنَّتْ إِلَيْهِ النَّفْسُ، وَالإِثْمُ مَا حَاكَ فِي الصَّدْرِ.",
        "en": "And the Prophet ﷺ said: righteousness is what the soul is at peace with, and sin is what stirs in the breast.",
        "source": {
         "ar": "رياض الصالحين ٥٩٠",
@@ -4417,7 +4417,7 @@
        "en": "ask for a ruling"
       },
       {
-       "ar": "اطْمَأَنَّتْ",
+       "ar": "اِطْمَأَنَّتْ",
        "en": "was at peace"
       },
       {
@@ -4438,7 +4438,7 @@
        "ar": "مَا البِرُّ؟",
        "en": "What is righteousness?",
        "answer": {
-        "ar": "مَا اطْمَأَنَّتْ إِلَيْهِ النَّفْسُ.",
+        "ar": "مَا اِطْمَأَنَّتْ إِلَيْهِ النَّفْسُ.",
         "en": "What the soul is at peace with."
        }
       },
@@ -4534,7 +4534,7 @@
       }
      },
      {
-      "ar": "فَالاسْتِمَاعُ أَوَّلًا، ثُمَّ التَّمْيِيزُ بَيْنَ الأَقْوَالِ، ثُمَّ اتِّبَاعُ الأَحْسَنِ.",
+      "ar": "فَالاسْتِمَاعُ أَوَّلًا، ثُمَّ التَّمْيِيزُ بَيْنَ الأَقْوَالِ، ثُمَّ اِتِّبَاعُ الأَحْسَنِ.",
       "en": "Listening comes first, then distinguishing between sayings, then following the best."
      },
      {
@@ -4555,7 +4555,7 @@
       "en": "\"He knew\" is not \"he recognised\": the first is grasping a thing's reality, the second is grasping after ignorance."
      },
      {
-      "ar": "وَ«سَمِعَ» غَيْرُ «أَنْصَتَ»: السَّمَاعُ وُصُولُ الصَّوْتِ، وَالإِنْصَاتُ اسْتِمَاعٌ بِقَصْدٍ.",
+      "ar": "وَ«سَمِعَ» غَيْرُ «أَنْصَتَ»: السَّمَاعُ وُصُولُ الصَّوْتِ، وَالإِنْصَاتُ اِسْتِمَاعٌ بِقَصْدٍ.",
       "en": "\"He heard\" is not \"he listened\": hearing is the sound reaching you, and listening is attending on purpose."
      },
      {
@@ -4594,7 +4594,7 @@
       },
       "options": [],
       "answer": {
-       "ar": "الاسْتِمَاعُ، ثُمَّ التَّمْيِيزُ، ثُمَّ اتِّبَاعُ الأَحْسَنِ.",
+       "ar": "الاسْتِمَاعُ، ثُمَّ التَّمْيِيزُ، ثُمَّ اِتِّبَاعُ الأَحْسَنِ.",
        "en": "Listening, then distinguishing, then following the best."
       }
      },
@@ -4638,7 +4638,7 @@
       },
       "options": [],
       "answer": {
-       "ar": "السَّمَاعُ وُصُولُ الصَّوْتِ، وَالإِنْصَاتُ اسْتِمَاعٌ بِقَصْدٍ.",
+       "ar": "السَّمَاعُ وُصُولُ الصَّوْتِ، وَالإِنْصَاتُ اِسْتِمَاعٌ بِقَصْدٍ.",
        "en": "Hearing is the sound reaching you, and listening is attending on purpose."
       }
      },
@@ -7654,7 +7654,7 @@
       "audio": "c2-05-m03.mp3"
      },
      {
-      "ar": "اسْتِثْنَاء",
+      "ar": "اِسْتِثْنَاء",
       "en": "exception",
       "pron": "istithnāʾ",
       "audio": "c2-05-m04.mp3"
@@ -8587,7 +8587,7 @@
        "en": "Your saying: he carried out the process of explaining the lesson, when the aim is: he explained the lesson."
       },
       {
-       "ar": "فَالإِيجَازُ إِذًا لَيْسَ اخْتِصَارًا أَعْمَى، بَلْ حَذْفُ مَا لَا يَحْمِلُ مَعْنًى.",
+       "ar": "فَالإِيجَازُ إِذًا لَيْسَ اِخْتِصَارًا أَعْمَى، بَلْ حَذْفُ مَا لَا يَحْمِلُ مَعْنًى.",
        "en": "So brevity is not blind shortening, but deleting what carries no meaning."
       },
       {
@@ -9251,7 +9251,7 @@
     },
     {
      "title": {
-      "ar": "قُلْ خَيْرًا أَوِ اصْمُتْ",
+      "ar": "قُلْ خَيْرًا أَوِ اُصْمُتْ",
       "en": "Say good or be silent"
      },
      "lines": [
@@ -9347,7 +9347,7 @@
       "audio": "c2-06-m03.mp3"
      },
      {
-      "ar": "اخْتِصَار",
+      "ar": "اِخْتِصَار",
       "en": "abridgement",
       "pron": "ikhtiṣār",
       "audio": "c2-06-m04.mp3"
@@ -9383,7 +9383,7 @@
       "audio": "c2-06-m09.mp3"
      },
      {
-      "ar": "اقْتِضَاب",
+      "ar": "اِقْتِضَاب",
       "en": "concise wording",
       "pron": "iqtidāb",
       "audio": "c2-06-m10.mp3"
@@ -9421,7 +9421,7 @@
       "en": "Two words joined the command of steadfastness and the good news of good."
      },
      {
-      "ar": "وَالإِطْنَابُ يَكُونُ مَحْمُودًا إِذَا احْتَاجَ المَعْنَى إِلَيْهِ، كَالتَّكْرَارِ لِلتَّوْكِيدِ.",
+      "ar": "وَالإِطْنَابُ يَكُونُ مَحْمُودًا إِذَا اِحْتَاجَ المَعْنَى إِلَيْهِ، كَالتَّكْرَارِ لِلتَّوْكِيدِ.",
       "en": "Expansion is praiseworthy when the meaning needs it, such as repetition for emphasis."
      },
      {
@@ -9497,7 +9497,7 @@
       },
       "options": [],
       "answer": {
-       "ar": "إِذَا احْتَاجَ المَعْنَى إِلَيْهِ، كَالتَّكْرَارِ لِلتَّوْكِيدِ.",
+       "ar": "إِذَا اِحْتَاجَ المَعْنَى إِلَيْهِ، كَالتَّكْرَارِ لِلتَّوْكِيدِ.",
        "en": "When the meaning needs it, such as repetition for emphasis."
       }
      },
@@ -10870,7 +10870,7 @@
    "stories": [
     {
      "title": {
-      "ar": "قُلْ آمَنْتُ ثُمَّ اسْتَقِمْ",
+      "ar": "قُلْ آمَنْتُ ثُمَّ اِسْتَقِمْ",
       "en": "Say: I believe, then be steadfast"
      },
      "lines": [
@@ -10884,7 +10884,7 @@
        }
       },
       {
-       "ar": "فَقَالَ ﷺ: قُلْ آمَنْتُ بِاللهِ ثُمَّ اسْتَقِمْ.",
+       "ar": "فَقَالَ ﷺ: قُلْ آمَنْتُ بِاللهِ ثُمَّ اِسْتَقِمْ.",
        "en": "The Prophet ﷺ said: say, I believe in Allah, then be steadfast.",
        "source": {
         "ar": "صحيح مسلم ٣٨",
@@ -10893,7 +10893,7 @@
        }
       },
       {
-       "ar": "فَفِي الجُمْلَةِ إِنْشَاءٌ طَلَبِيٌّ: «قُلْ»، وَ«اسْتَقِمْ».",
+       "ar": "فَفِي الجُمْلَةِ إِنْشَاءٌ طَلَبِيٌّ: «قُلْ»، وَ«اِسْتَقِمْ».",
        "en": "In the sentence there is a request-type non-statement: «say» and «be steadfast».",
        "source": {
         "ar": "صحيح مسلم ٣٨",
@@ -10907,7 +10907,7 @@
       }
      ],
      "takeaway": {
-      "ar": "أَمْرُ النَّبِيِّ ﷺ يَدُلُّ عَلَى عَمَلٍ لَا عَلَى خَبَرٍ فَقَطْ، وَالإِيمَانُ قَوْلٌ مَعَ اسْتِقَامَةٍ.",
+      "ar": "أَمْرُ النَّبِيِّ ﷺ يَدُلُّ عَلَى عَمَلٍ لَا عَلَى خَبَرٍ فَقَطْ، وَالإِيمَانُ قَوْلٌ مَعَ اِسْتِقَامَةٍ.",
       "en": "The Prophet's ﷺ command points to action, not mere information, and faith is a word with steadfastness."
      },
      "glossary": [
@@ -10937,12 +10937,12 @@
        "ar": "مَاذَا أَمَرَهُ النَّبِيُّ ﷺ؟",
        "en": "What did the Prophet ﷺ command him?",
        "answer": {
-        "ar": "قُلْ آمَنْتُ بِاللهِ ثُمَّ اسْتَقِمْ.",
+        "ar": "قُلْ آمَنْتُ بِاللهِ ثُمَّ اِسْتَقِمْ.",
         "en": "Say, I believe in Allah, then be steadfast."
        }
       },
       {
-       "ar": "مَا نَوْعُ «اسْتَقِمْ»؟",
+       "ar": "مَا نَوْعُ «اِسْتَقِمْ»؟",
        "en": "What type is «be steadfast»?",
        "answer": {
         "ar": "أَمْرٌ، وَهُوَ إِنْشَاءٌ طَلَبِيٌّ.",
@@ -11075,7 +11075,7 @@
       "audio": "c2-07-m06.mp3"
      },
      {
-      "ar": "اسْتِفْهَام",
+      "ar": "اِسْتِفْهَام",
       "en": "question",
       "pron": "istifhām",
       "audio": "c2-07-m07.mp3"
@@ -11127,7 +11127,7 @@
       }
      },
      {
-      "ar": "فَ«آمَنْتُ» خَبَرٌ، وَ«اسْتَقِمْ» أَمْرٌ، وَهُوَ إِنْشَاءٌ لَا يُقَالُ فِيهِ صِدْقٌ أَوْ كَذِبٌ.",
+      "ar": "فَ«آمَنْتُ» خَبَرٌ، وَ«اِسْتَقِمْ» أَمْرٌ، وَهُوَ إِنْشَاءٌ لَا يُقَالُ فِيهِ صِدْقٌ أَوْ كَذِبٌ.",
       "en": "\"I believed\" is a statement, and \"be steadfast\" is a command, which is a non-statement to which truth or falsehood is not applied."
      },
      {
@@ -11191,12 +11191,12 @@
      },
      {
       "prompt": {
-       "ar": "مَا نَوْعُ «آمَنْتُ» وَ«اسْتَقِمْ» فِي الحَدِيثِ؟",
+       "ar": "مَا نَوْعُ «آمَنْتُ» وَ«اِسْتَقِمْ» فِي الحَدِيثِ؟",
        "en": "What kind are \"I believed\" and \"be steadfast\" in the hadith?"
       },
       "options": [],
       "answer": {
-       "ar": "«آمَنْتُ» خَبَرٌ، وَ«اسْتَقِمْ» أَمْرٌ وَهُوَ إِنْشَاءٌ.",
+       "ar": "«آمَنْتُ» خَبَرٌ، وَ«اِسْتَقِمْ» أَمْرٌ وَهُوَ إِنْشَاءٌ.",
        "en": "\"I believed\" is a statement, and \"be steadfast\" is a command, a non-statement."
       }
      },
@@ -12880,7 +12880,7 @@
      },
      {
       "prompt": {
-       "ar": "مَنِ اسْتُثْنِيَ مِنَ الشُّعَرَاءِ؟",
+       "ar": "مَنِ اِسْتُثْنِيَ مِنَ الشُّعَرَاءِ؟",
        "en": "Who was excepted among the poets?"
       },
       "options": [],
@@ -16319,7 +16319,7 @@
       },
       "options": [],
       "answer": {
-       "ar": "بِقَدْرِ عُقُولِهِمْ، بِلَا اسْتِعْلَاءٍ.",
+       "ar": "بِقَدْرِ عُقُولِهِمْ، بِلَا اِسْتِعْلَاءٍ.",
        "en": "According to their understanding, without rising above them."
       }
      },
@@ -16697,7 +16697,7 @@
       "audio": "c2-11-r07.mp3"
      },
      {
-      "ar": "وَخُلَاصَةُ الحَدِيثِ: احْفَظْ سَاعَتَكَ تَحْفَظْ سَنَتَكَ.",
+      "ar": "وَخُلَاصَةُ الحَدِيثِ: اِحْفَظْ سَاعَتَكَ تَحْفَظْ سَنَتَكَ.",
       "en": "The conclusion of the talk: guard your hour and your year is guarded.",
       "audio": "c2-11-r08.mp3"
      },
@@ -16735,7 +16735,7 @@
      "audio": "c2-11-s02.mp3"
     },
     {
-     "ar": "وَخُلَاصَةُ الحَدِيثِ: احْفَظْ سَاعَتَكَ تَحْفَظْ سَنَتَكَ.",
+     "ar": "وَخُلَاصَةُ الحَدِيثِ: اِحْفَظْ سَاعَتَكَ تَحْفَظْ سَنَتَكَ.",
      "en": "The conclusion of the talk: guard your hour and your year is guarded.",
      "audio": "c2-11-s03.mp3"
     },
@@ -16795,11 +16795,11 @@
       "en": "Which sentence closes a talk?"
      },
      "options": [
-      "وَخُلَاصَةُ الحَدِيثِ: احْفَظْ سَاعَتَكَ",
+      "وَخُلَاصَةُ الحَدِيثِ: اِحْفَظْ سَاعَتَكَ",
       "أَوَّلًا: الوَقْتُ لَا يَعُودُ",
       "ثَانِيًا: كَثْرَةُ الأَعْمَالِ"
      ],
-     "answer": "وَخُلَاصَةُ الحَدِيثِ: احْفَظْ سَاعَتَكَ",
+     "answer": "وَخُلَاصَةُ الحَدِيثِ: اِحْفَظْ سَاعَتَكَ",
      "stage": "new"
     },
     {
@@ -16923,8 +16923,8 @@
     {
      "type": "fill",
      "prompt": {
-      "ar": "أَكْمِلْ: «… الحَدِيثِ: احْفَظْ سَاعَتَكَ»",
-      "en": "Complete: «… الحَدِيثِ: احْفَظْ سَاعَتَكَ»"
+      "ar": "أَكْمِلْ: «… الحَدِيثِ: اِحْفَظْ سَاعَتَكَ»",
+      "en": "Complete: «… الحَدِيثِ: اِحْفَظْ سَاعَتَكَ»"
      },
      "answer": "وَخُلَاصَةُ",
      "stage": "new",
@@ -17059,7 +17059,7 @@
        "en": "I fear I stop in the middle."
       },
       {
-       "ar": "اِتْرُكْ وَقْفَةً قَصِيرَةً، فَالصَّمْتُ فِي مَوْضِعِهِ أَبْلَغُ مِنَ الكَلَامِ.",
+       "ar": "اُتْرُكْ وَقْفَةً قَصِيرَةً، فَالصَّمْتُ فِي مَوْضِعِهِ أَبْلَغُ مِنَ الكَلَامِ.",
        "en": "Leave a short pause, for silence in its place is more eloquent than speech."
       },
       {
@@ -17834,7 +17834,7 @@
       "audio": "c2-11-m05.mp3"
      },
      {
-      "ar": "اسْتِشْهَاد",
+      "ar": "اِسْتِشْهَاد",
       "en": "citing evidence",
       "pron": "istishhād",
       "audio": "c2-11-m06.mp3"
@@ -17870,7 +17870,7 @@
       "en": "Spoken speech is a structure: an introduction, then three ideas, then a conclusion."
      },
      {
-      "ar": "قَالَ اللهُ تَعَالَى: «وَلَا تَسْتَوِي الْحَسَنَةُ وَلَا السَّيِّئَةُ، ادْفَعْ بِالَّتِي هِيَ أَحْسَنُ».",
+      "ar": "قَالَ اللهُ تَعَالَى: «وَلَا تَسْتَوِي الْحَسَنَةُ وَلَا السَّيِّئَةُ، اِدْفَعْ بِالَّتِي هِيَ أَحْسَنُ».",
       "en": "Allah said: \"And not equal are the good deed and the bad: repel evil by that which is better.\"",
       "source": {
        "ar": "فُصِّلَت ٣٤",
@@ -18674,11 +18674,11 @@
      "words": [
       "بِدَلِيلِهَا",
       "الحُجَّةَ",
-      "اذْكُرِ",
+      "اُذْكُرِ",
       "ثُمَّ",
       "عَارِضْهَا"
      ],
-     "answer": "اذْكُرِ الحُجَّةَ ثُمَّ عَارِضْهَا بِدَلِيلِهَا",
+     "answer": "اُذْكُرِ الحُجَّةَ ثُمَّ عَارِضْهَا بِدَلِيلِهَا",
      "stage": "new"
     },
     {
@@ -19614,7 +19614,7 @@
       "en": "Citing a text that has not been verified is not accepted, for transmitting without care spoils the essay."
      },
      {
-      "ar": "وَخَيْرُ المَقَالِ مَا انْتَهَى إِلَى نَتِيجَةٍ تُوَافِقُ الأُطْرُوحَةَ مِنْ غَيْرِ تَكَلُّفٍ.",
+      "ar": "وَخَيْرُ المَقَالِ مَا اِنْتَهَى إِلَى نَتِيجَةٍ تُوَافِقُ الأُطْرُوحَةَ مِنْ غَيْرِ تَكَلُّفٍ.",
       "en": "The best essay ends in a conclusion that matches the thesis without strain."
      },
      {
@@ -19729,7 +19729,7 @@
       },
       "options": [],
       "answer": {
-       "ar": "مَا انْتَهَى إِلَى نَتِيجَةٍ تُوَافِقُ الأُطْرُوحَةَ بِلَا تَكَلُّفٍ.",
+       "ar": "مَا اِنْتَهَى إِلَى نَتِيجَةٍ تُوَافِقُ الأُطْرُوحَةَ بِلَا تَكَلُّفٍ.",
        "en": "One that ends in a conclusion matching the thesis without strain."
       }
      },
@@ -21156,7 +21156,7 @@
        "en": "The teacher asked him: what is the meaning of the sentence? He did not answer."
       },
       {
-       "ar": "فَقَالَ المُعَلِّمُ: اِفْهَمِ المَعْنَى أَوَّلًا، ثُمَّ اسْأَلْ عَنِ الإِعْرَابِ.",
+       "ar": "فَقَالَ المُعَلِّمُ: اِفْهَمِ المَعْنَى أَوَّلًا، ثُمَّ اِسْأَلْ عَنِ الإِعْرَابِ.",
        "en": "The teacher said: understand the meaning first, then ask about the parsing."
       },
       {
@@ -21195,7 +21195,7 @@
         "en": "What did the teacher say after that?"
        },
        "answer": {
-        "ar": "اِفْهَمِ المَعْنَى أَوَّلًا ثُمَّ اسْأَلْ عَنِ الإِعْرَابِ.",
+        "ar": "اِفْهَمِ المَعْنَى أَوَّلًا ثُمَّ اِسْأَلْ عَنِ الإِعْرَابِ.",
         "en": "Understand the meaning first, then ask about the parsing."
        }
       }
@@ -21893,7 +21893,7 @@
        "en": "Begin by summarising the lesson on one sheet."
       },
       {
-       "ar": "ثُمَّ اسْأَلْ نَفْسَكَ ثَلَاثَةَ أَسْئِلَةٍ: مَا القَاعِدَةُ؟ وَمَا دَلِيلُهَا؟ وَمَا مِثَالُهَا؟",
+       "ar": "ثُمَّ اِسْأَلْ نَفْسَكَ ثَلَاثَةَ أَسْئِلَةٍ: مَا القَاعِدَةُ؟ وَمَا دَلِيلُهَا؟ وَمَا مِثَالُهَا؟",
        "en": "Then ask yourself three questions: what is the rule? what is its evidence? what is its example?"
       },
       {
@@ -21973,7 +21973,7 @@
        "en": "Parse: «إِنَّ النَّقْدَ لَنَافِعٌ»."
       },
       "answer": {
-       "ar": "إِنَّ: حَرْفُ تَوْكِيدٍ وَنَصْبٍ. النَّقْدَ: اسْمُهَا مَنْصُوبٌ. لَنَافِعٌ: خَبَرُهَا مَرْفُوعٌ، وَاللَّامُ لِلتَّوْكِيدِ.",
+       "ar": "إِنَّ: حَرْفُ تَوْكِيدٍ وَنَصْبٍ. النَّقْدَ: اِسْمُهَا مَنْصُوبٌ. لَنَافِعٌ: خَبَرُهَا مَرْفُوعٌ، وَاللَّامُ لِلتَّوْكِيدِ.",
        "en": "«إِنَّ» is a particle of emphasis and accusative; «النَّقْدَ» is its noun, accusative; «لَنَافِعٌ» is its predicate, nominative, with the lām for emphasis."
       }
      },
@@ -22212,7 +22212,7 @@
       "en": "The scholar acknowledges that his knowledge is from Allah, and this keeps him humble."
      },
      {
-      "ar": "قَالَ اللهُ تَعَالَى: «اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ».",
+      "ar": "قَالَ اللهُ تَعَالَى: «اِقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ».",
       "en": "Allah said: \"Recite in the name of your Lord who created.\"",
       "source": {
        "ar": "العَلَق ١",
@@ -22290,7 +22290,7 @@
       },
       "options": [],
       "answer": {
-       "ar": "بِالأَمْرِ بِالقِرَاءَةِ: اقْرَأْ بِاسْمِ رَبِّكَ.",
+       "ar": "بِالأَمْرِ بِالقِرَاءَةِ: اِقْرَأْ بِاسْمِ رَبِّكَ.",
        "en": "With the command to read: recite in the name of your Lord."
       }
      },
@@ -22400,7 +22400,7 @@
       "en": "Parse: «إِنَّ النَّقْدَ لَنَافِعٌ»."
      },
      "answer": {
-      "ar": "إِنَّ: حَرْفُ تَوْكِيدٍ وَنَصْبٍ. النَّقْدَ: اسْمُهَا مَنْصُوبٌ. لَنَافِعٌ: خَبَرُهَا مَرْفُوعٌ، وَاللَّامُ لِلتَّوْكِيدِ.",
+      "ar": "إِنَّ: حَرْفُ تَوْكِيدٍ وَنَصْبٍ. النَّقْدَ: اِسْمُهَا مَنْصُوبٌ. لَنَافِعٌ: خَبَرُهَا مَرْفُوعٌ، وَاللَّامُ لِلتَّوْكِيدِ.",
       "en": "«إِنَّ» is a particle of emphasis and accusative; «النَّقْدَ» is its noun, accusative; «لَنَافِعٌ» is its predicate, nominative, with the lām for emphasis."
      }
     },
@@ -22513,7 +22513,7 @@
        "en": "essay"
       },
       {
-       "ar": "اعْتِذَار",
+       "ar": "اِعْتِذَار",
        "en": "apology"
       }
      ],
@@ -23888,7 +23888,7 @@
        "en": "Another read the instructions twice, and knew that one question asked for a reason, not a list."
       },
       {
-       "ar": "فَلَمَّا انْتَهَى الوَقْتُ، كَانَ الأَوَّلُ قَدْ كَتَبَ كَثِيرًا فِي غَيْرِ المَطْلُوبِ.",
+       "ar": "فَلَمَّا اِنْتَهَى الوَقْتُ، كَانَ الأَوَّلُ قَدْ كَتَبَ كَثِيرًا فِي غَيْرِ المَطْلُوبِ.",
        "en": "When the time ended, the first had written much on what was not asked."
       },
       {
