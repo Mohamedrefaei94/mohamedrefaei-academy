@@ -25921,8 +25921,8 @@
       "level": "B2",
       "lesson": "b2-25",
       "kind": "dialogue",
-      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ أَحَقُّ بِحُسْنِ صَحَابَتِي؟ قَالَ: أُمُّكَ.",
-      "en": "The Prophet ﷺ was asked: who most deserves my good companionship? He said: your mother."
+      "ar": "وَسُئِلَ النَّبِيُّ ﷺ: مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟ قَالَ: أُمُّكَ.",
+      "en": "The Prophet ﷺ was asked: who among people most deserves my good companionship? He said: your mother."
     },
     {
       "file": "b2-25-d01-07.mp3",
@@ -26121,8 +26121,8 @@
       "level": "B2",
       "lesson": "b2-25",
       "kind": "reading",
-      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ أَحَقُّ بِحُسْنِ صَحَابَتِي؟ قَالَ: أُمُّكَ.",
-      "en": "The Prophet ﷺ was asked: who most deserves my good companionship? He said: your mother."
+      "ar": "وَسُئِلَ النَّبِيُّ ﷺ: مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟ قَالَ: أُمُّكَ.",
+      "en": "The Prophet ﷺ was asked: who among people most deserves my good companionship? He said: your mother."
     },
     {
       "file": "b2-25-t01-06.mp3",
@@ -26233,8 +26233,8 @@
       "level": "B2",
       "lesson": "b2-25",
       "kind": "memorize",
-      "ar": "مَنْ أَحَقُّ بِحُسْنِ صَحَابَتِي؟ قَالَ: أُمُّكَ.",
-      "en": "Who most deserves my good companionship? He said: your mother."
+      "ar": "وَسُئِلَ النَّبِيُّ ﷺ: مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟ قَالَ: أُمُّكَ.",
+      "en": "The Prophet ﷺ was asked: who among people most deserves my good companionship? He said: your mother."
     },
     {
       "file": "b2-25-m02.mp3",
@@ -26305,8 +26305,8 @@
       "level": "B2",
       "lesson": "b2-25",
       "kind": "extra-text",
-      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ أَحَقُّ بِحُسْنِ صَحَابَتِي؟ قَالَ: أُمُّكَ.",
-      "en": "The Prophet ﷺ was asked: who most deserves my good companionship? He said: your mother."
+      "ar": "وَسُئِلَ النَّبِيُّ ﷺ: مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟ قَالَ: أُمُّكَ.",
+      "en": "The Prophet ﷺ was asked: who among people most deserves my good companionship? He said: your mother."
     },
     {
       "file": "b2-25-h03.mp3",
@@ -27770,7 +27770,7 @@
       "lesson": "b2-27",
       "kind": "example",
       "ar": "أَكْرَمَ الرَّجُلُ ضَيْفَهُ إِكْرَامًا.",
-      "en": "The man honoured his guest with honouring."
+      "en": "The man honoured his guest."
     },
     {
       "file": "b2-27-r02.mp3",
@@ -27834,7 +27834,7 @@
       "lesson": "b2-27",
       "kind": "example",
       "ar": "أَعْطَى الرَّجُلُ الصَّدَقَةَ إِعْطَاءً.",
-      "en": "The man gave the charity with giving."
+      "en": "The man gave the charity."
     },
     {
       "file": "b2-27-r10.mp3",
@@ -27842,7 +27842,7 @@
       "lesson": "b2-27",
       "kind": "example",
       "ar": "أَسْرَعَ الطَّالِبُ إِسْرَاعًا.",
-      "en": "The student hurried with hurrying."
+      "en": "The student hurried."
     },
     {
       "file": "b2-27-r11.mp3",
@@ -27850,7 +27850,7 @@
       "lesson": "b2-27",
       "kind": "example",
       "ar": "أَقَامُوا الصَّلَاةَ إِقَامَةً.",
-      "en": "They established the prayer with establishing."
+      "en": "They established the prayer."
     },
     {
       "file": "b2-27-r12.mp3",
@@ -27858,7 +27858,7 @@
       "lesson": "b2-27",
       "kind": "example",
       "ar": "أَنْهَى الْعَامِلُ عَمَلَهُ إِنْهَاءً.",
-      "en": "The worker finished his work with finishing."
+      "en": "The worker finished his work."
     },
     {
       "file": "b2-27-c01.mp3",
@@ -27866,7 +27866,7 @@
       "lesson": "b2-27",
       "kind": "context",
       "ar": "أَكْرَمَ الرَّجُلُ ضَيْفَهُ إِكْرَامًا.",
-      "en": "The man honoured his guest with honouring."
+      "en": "The man honoured his guest."
     },
     {
       "file": "b2-27-c02.mp3",
@@ -27874,7 +27874,7 @@
       "lesson": "b2-27",
       "kind": "context",
       "ar": "أَقْدَمَ الشُّجَاعُ إِقْدَامًا.",
-      "en": "The brave one advanced with advancing."
+      "en": "The brave one advanced."
     },
     {
       "file": "b2-27-c03.mp3",
@@ -27882,7 +27882,7 @@
       "lesson": "b2-27",
       "kind": "context",
       "ar": "أَقَامَ الْمُؤْمِنُ إِقَامَةً.",
-      "en": "The believer stayed with staying."
+      "en": "The believer stayed."
     },
     {
       "file": "b2-27-c04.mp3",
@@ -27890,7 +27890,7 @@
       "lesson": "b2-27",
       "kind": "context",
       "ar": "أَبَانَ الْمُتَحَدِّثُ عَنْ مَقْصُودِهِ إِبَانَةً.",
-      "en": "The speaker made his purpose clear with clarity."
+      "en": "The speaker made his purpose clear."
     },
     {
       "file": "b2-27-c05.mp3",
@@ -27898,7 +27898,7 @@
       "lesson": "b2-27",
       "kind": "context",
       "ar": "أَنْزَلَ اللهُ الْمَاءَ إِنْزَالًا.",
-      "en": "Allah sent down the water with sending down."
+      "en": "Allah sent down the water."
     },
     {
       "file": "b2-27-c06.mp3",
@@ -27906,7 +27906,7 @@
       "lesson": "b2-27",
       "kind": "context",
       "ar": "أَسْقَى الرَّجُلُ الْكَلْبَ إِسْقَاءً.",
-      "en": "The man gave the dog water with giving drink."
+      "en": "The man gave the dog water."
     },
     {
       "file": "b2-27-c07.mp3",
@@ -27914,7 +27914,7 @@
       "lesson": "b2-27",
       "kind": "context",
       "ar": "أَصْلَحَ الْأَبُ بَيْتَهُ إِصْلَاحًا.",
-      "en": "The father repaired his house with repairing."
+      "en": "The father repaired his house."
     },
     {
       "file": "b2-27-c08.mp3",
@@ -27922,7 +27922,7 @@
       "lesson": "b2-27",
       "kind": "context",
       "ar": "أَنْفَقَ الرَّجُلُ مَالَهُ إِنْفَاقًا.",
-      "en": "The man spent his wealth with spending."
+      "en": "The man spent his wealth."
     },
     {
       "file": "b2-27-c09.mp3",
@@ -27930,7 +27930,7 @@
       "lesson": "b2-27",
       "kind": "context",
       "ar": "أَحْيَا الْمَاءُ الْأَرْضَ إِحْيَاءً.",
-      "en": "The water revived the earth with reviving."
+      "en": "The water revived the earth."
     },
     {
       "file": "b2-27-c10.mp3",
@@ -27938,7 +27938,7 @@
       "lesson": "b2-27",
       "kind": "context",
       "ar": "أَسْرَفَ بَعْضُ النَّاسِ فِي الْمَاءِ إِسْرَافًا.",
-      "en": "Some people were extravagant with water with extravagance."
+      "en": "Some people were extravagant with water."
     },
     {
       "file": "b2-27-c11.mp3",
@@ -27946,7 +27946,7 @@
       "lesson": "b2-27",
       "kind": "context",
       "ar": "أَعَدَّ الطَّالِبُ دَرْسَهُ إِعْدَادًا.",
-      "en": "The student prepared his lesson with preparing."
+      "en": "The student prepared his lesson."
     },
     {
       "file": "b2-27-s01.mp3",
@@ -27954,7 +27954,7 @@
       "lesson": "b2-27",
       "kind": "sentence",
       "ar": "أَكْرَمَ الرَّجُلُ ضَيْفَهُ إِكْرَامًا.",
-      "en": "The man honoured his guest with honouring."
+      "en": "The man honoured his guest."
     },
     {
       "file": "b2-27-s02.mp3",
@@ -28002,7 +28002,7 @@
       "lesson": "b2-27",
       "kind": "dialogue",
       "ar": "اللهُ أَنْزَلَهُ إِنْزَالًا.",
-      "en": "Allah sent it down with sending down."
+      "en": "Allah sent it down."
     },
     {
       "file": "b2-27-d01-03.mp3",
@@ -28018,7 +28018,7 @@
       "lesson": "b2-27",
       "kind": "dialogue",
       "ar": "اللهُ أَحْيَاهَا إِحْيَاءً.",
-      "en": "Allah revived it with reviving."
+      "en": "Allah revived it."
     },
     {
       "file": "b2-27-d01-05.mp3",
@@ -28026,7 +28026,7 @@
       "lesson": "b2-27",
       "kind": "dialogue",
       "ar": "فَالْمَاءُ نِعْمَةٌ، وَلَا نُسْرِفُ فِيهِ إِسْرَافًا.",
-      "en": "Water is a blessing, and we do not waste it with extravagance."
+      "en": "Water is a blessing, and we do not waste it."
     },
     {
       "file": "b2-27-d01-06.mp3",
@@ -28042,7 +28042,7 @@
       "lesson": "b2-27",
       "kind": "dialogue",
       "ar": "نُصْلِحُهَا إِصْلَاحًا، بِلَا إِسْرَافٍ.",
-      "en": "We repair it with repairing, without extravagance."
+      "en": "We repair it without extravagance."
     },
     {
       "file": "b2-27-d01-08.mp3",
@@ -28050,7 +28050,7 @@
       "lesson": "b2-27",
       "kind": "dialogue",
       "ar": "وَقَالَ النَّبِيُّ ﷺ: كَانَ يَغْتَسِلُ بِالصَّاعِ إِلَى خَمْسَةِ أَمْدَادٍ، وَيَتَوَضَّأُ بِالْمُدِّ.",
-      "en": "The Prophet ﷺ used to wash with a ṣāʿ up to five mudds, and perform ablution with a mudd."
+      "en": "Anas reported that the Prophet ﷺ used to bathe with a ṣāʿ up to five mudds, and perform ablution with a mudd."
     },
     {
       "file": "b2-27-d01-09.mp3",
@@ -28066,7 +28066,7 @@
       "lesson": "b2-27",
       "kind": "dialogue",
       "ar": "سَأُصْلِحُ الصُّنْبُورَ الْيَوْمَ إِصْلَاحًا.",
-      "en": "I will repair the tap today with repairing."
+      "en": "I will repair the tap today."
     },
     {
       "file": "b2-27-d02-01.mp3",
@@ -28082,7 +28082,7 @@
       "lesson": "b2-27",
       "kind": "dialogue",
       "ar": "أُصْلِحُهُ إِصْلَاحًا، وَأُعِدُّ الْأَرْضَ إِعْدَادًا.",
-      "en": "I fix it with fixing, and prepare the land with preparing."
+      "en": "I fix it, and prepare the land."
     },
     {
       "file": "b2-27-d02-03.mp3",
@@ -28114,7 +28114,7 @@
       "lesson": "b2-27",
       "kind": "dialogue",
       "ar": "أُسْقِيهِ إِسْقَاءً مُنَظَّمًا.",
-      "en": "I water it with regular watering."
+      "en": "I water it regularly."
     },
     {
       "file": "b2-27-d02-07.mp3",
@@ -28202,7 +28202,7 @@
       "lesson": "b2-27",
       "kind": "reading",
       "ar": "الْمَاءُ أَصْلُ الْحَيَاةِ، وَاللهُ أَنْزَلَهُ إِنْزَالًا.",
-      "en": "Water is the origin of life, and Allah sent it down with sending down."
+      "en": "Water is the origin of life, and Allah sent it down."
     },
     {
       "file": "b2-27-t01-02.mp3",
@@ -28210,7 +28210,7 @@
       "lesson": "b2-27",
       "kind": "reading",
       "ar": "وَبِهِ أَحْيَا الْأَرْضَ إِحْيَاءً بَعْدَ مَوْتٍ.",
-      "en": "By it He revived the earth with reviving after death."
+      "en": "By it He revived the earth after death."
     },
     {
       "file": "b2-27-t01-03.mp3",
@@ -28250,7 +28250,7 @@
       "lesson": "b2-27",
       "kind": "reading",
       "ar": "وَقَالَ النَّبِيُّ ﷺ: كَانَ يَغْتَسِلُ بِالصَّاعِ إِلَى خَمْسَةِ أَمْدَادٍ، وَيَتَوَضَّأُ بِالْمُدِّ.",
-      "en": "The Prophet ﷺ used to wash with a ṣāʿ up to five mudds, and perform ablution with a mudd."
+      "en": "Anas reported that the Prophet ﷺ used to bathe with a ṣāʿ up to five mudds, and perform ablution with a mudd."
     },
     {
       "file": "b2-27-t01-08.mp3",
@@ -28345,8 +28345,8 @@
       "level": "B2",
       "lesson": "b2-27",
       "kind": "memorize",
-      "ar": "كَانَ النَّبِيُّ ﷺ يَتَوَضَّأُ بِالْمُدِّ.",
-      "en": "The Prophet ﷺ used to perform ablution with a mudd."
+      "ar": "وَرَوَى أَنَسٌ أَنَّ النَّبِيَّ ﷺ كَانَ يَتَوَضَّأُ بِالْمُدِّ.",
+      "en": "Anas reported that the Prophet ﷺ used to perform ablution with a mudd."
     },
     {
       "file": "b2-27-m02.mp3",
@@ -28354,7 +28354,7 @@
       "lesson": "b2-27",
       "kind": "memorize",
       "ar": "أَنْزَلَ اللهُ الْمَاءَ إِنْزَالًا.",
-      "en": "Allah sent down the water with sending down."
+      "en": "Allah sent down the water."
     },
     {
       "file": "b2-27-m03.mp3",
@@ -28362,7 +28362,7 @@
       "lesson": "b2-27",
       "kind": "memorize",
       "ar": "أَكْرَمَ إِكْرَامًا.",
-      "en": "He honoured with honouring."
+      "en": "He honoured."
     },
     {
       "file": "b2-27-m04.mp3",
@@ -28370,7 +28370,7 @@
       "lesson": "b2-27",
       "kind": "memorize",
       "ar": "أَقَامَ إِقَامَةً.",
-      "en": "He stayed with staying."
+      "en": "He stayed."
     },
     {
       "file": "b2-27-m05.mp3",
@@ -28378,7 +28378,7 @@
       "lesson": "b2-27",
       "kind": "memorize",
       "ar": "أَصْلَحَ إِصْلَاحًا.",
-      "en": "He repaired with repairing."
+      "en": "He repaired it."
     },
     {
       "file": "b2-27-m06.mp3",
@@ -28417,8 +28417,8 @@
       "level": "B2",
       "lesson": "b2-27",
       "kind": "extra-text",
-      "ar": "وَقَالَ النَّبِيُّ ﷺ: كَانَ يَغْسِلُ أَوْ كَانَ يَغْتَسِلُ بِالصَّاعِ إِلَى خَمْسَةِ أَمْدَادٍ، وَيَتَوَضَّأُ بِالْمُدِّ.",
-      "en": "The Prophet ﷺ used to wash, or used to bathe, with a ṣāʿ up to five mudds, and to perform ablution with a mudd."
+      "ar": "وَرَوَى أَنَسٌ أَنَّ النَّبِيَّ ﷺ كَانَ يَغْتَسِلُ بِالصَّاعِ إِلَى خَمْسَةِ أَمْدَادٍ، وَيَتَوَضَّأُ بِالْمُدِّ.",
+      "en": "Anas reported that the Prophet ﷺ used to bathe with a ṣāʿ up to five mudds, and to perform ablution with a mudd."
     },
     {
       "file": "b2-27-h03.mp3",
@@ -28434,7 +28434,7 @@
       "lesson": "b2-27",
       "kind": "extra-text",
       "ar": "وَاللهُ أَنْزَلَ الْمَاءَ إِنْزَالًا، وَأَحْيَا بِهِ الْأَرْضَ إِحْيَاءً.",
-      "en": "Allah sent down the water with sending down, and revived the earth by it with reviving."
+      "en": "Allah sent down the water, and revived the earth by it."
     },
     {
       "file": "b2-27-h05.mp3",
@@ -28810,7 +28810,7 @@
       "lesson": "b2-28",
       "kind": "example",
       "ar": "تَعَلَّمَ الطُّلَّابُ تَعَلُّمًا.",
-      "en": "The students learned with learning."
+      "en": "The students learned."
     },
     {
       "file": "b2-28-r02.mp3",
@@ -28818,7 +28818,7 @@
       "lesson": "b2-28",
       "kind": "example",
       "ar": "تَقَدَّمَ الحَافِظُ تَقَدُّمًا.",
-      "en": "The memoriser advanced with advancing."
+      "en": "The memoriser advanced."
     },
     {
       "file": "b2-28-r03.mp3",
@@ -28874,7 +28874,7 @@
       "lesson": "b2-28",
       "kind": "example",
       "ar": "اِخْتَلَفَ النَّاسُ اِخْتِلَافًا.",
-      "en": "People differed with differing."
+      "en": "People differed."
     },
     {
       "file": "b2-28-r10.mp3",
@@ -28882,7 +28882,7 @@
       "lesson": "b2-28",
       "kind": "example",
       "ar": "اِنْتَشَرَ الْعِلْمُ اِنْتِشَارًا.",
-      "en": "Knowledge spread with spreading."
+      "en": "Knowledge spread."
     },
     {
       "file": "b2-28-r11.mp3",
@@ -28890,7 +28890,7 @@
       "lesson": "b2-28",
       "kind": "example",
       "ar": "اِزْدَادَ الْمَاءُ اِزْدِيَادًا.",
-      "en": "The water increased with increasing."
+      "en": "The water increased."
     },
     {
       "file": "b2-28-r12.mp3",
@@ -28898,7 +28898,7 @@
       "lesson": "b2-28",
       "kind": "example",
       "ar": "اِسْتَقَامَ الطَّالِبُ اِسْتِقَامَةً.",
-      "en": "The student became upright with uprightness."
+      "en": "The student became upright."
     },
     {
       "file": "b2-28-c01.mp3",
@@ -28906,7 +28906,7 @@
       "lesson": "b2-28",
       "kind": "context",
       "ar": "تَعَلَّمَ الطُّلَّابُ تَعَلُّمًا.",
-      "en": "The students learned with learning."
+      "en": "The students learned."
     },
     {
       "file": "b2-28-c02.mp3",
@@ -28914,7 +28914,7 @@
       "lesson": "b2-28",
       "kind": "context",
       "ar": "تَقَدَّمَ الْحَافِظُ تَقَدُّمًا.",
-      "en": "The memoriser advanced with advancing."
+      "en": "The memoriser advanced."
     },
     {
       "file": "b2-28-c03.mp3",
@@ -28922,7 +28922,7 @@
       "lesson": "b2-28",
       "kind": "context",
       "ar": "اِشْتَدَّ الْحَرُّ اِشْتِدَادًا.",
-      "en": "The heat intensified with intensifying."
+      "en": "The heat intensified."
     },
     {
       "file": "b2-28-c04.mp3",
@@ -28930,7 +28930,7 @@
       "lesson": "b2-28",
       "kind": "context",
       "ar": "اِصْفَرَّ الزَّرْعُ اِصْفِرَارًا.",
-      "en": "The crop turned yellow with yellowing."
+      "en": "The crop turned yellow."
     },
     {
       "file": "b2-28-c05.mp3",
@@ -28938,7 +28938,7 @@
       "lesson": "b2-28",
       "kind": "context",
       "ar": "اِنْطَلَقَ الْمَاءُ اِنْطِلَاقًا.",
-      "en": "The water flowed away with flowing."
+      "en": "The water flowed away."
     },
     {
       "file": "b2-28-c06.mp3",
@@ -28946,7 +28946,7 @@
       "lesson": "b2-28",
       "kind": "context",
       "ar": "اِجْتَمَعَ النَّاسُ اِجْتِمَاعًا.",
-      "en": "People gathered with gathering."
+      "en": "People gathered."
     },
     {
       "file": "b2-28-c07.mp3",
@@ -28954,7 +28954,7 @@
       "lesson": "b2-28",
       "kind": "context",
       "ar": "اِسْتَخْرَجَ الْعَامِلُ الْمَاءَ اِسْتِخْرَاجًا.",
-      "en": "The worker extracted the water with extracting."
+      "en": "The worker extracted the water."
     },
     {
       "file": "b2-28-c08.mp3",
@@ -28962,7 +28962,7 @@
       "lesson": "b2-28",
       "kind": "context",
       "ar": "اِرْتَفَعَ الْمَاءُ اِرْتِفَاعًا.",
-      "en": "The water rose with rising."
+      "en": "The water rose."
     },
     {
       "file": "b2-28-c09.mp3",
@@ -28970,7 +28970,7 @@
       "lesson": "b2-28",
       "kind": "context",
       "ar": "اِنْخَفَضَ الْمَاءُ اِنْخِفَاضًا.",
-      "en": "The water fell with falling."
+      "en": "The water fell."
     },
     {
       "file": "b2-28-c10.mp3",
@@ -28978,7 +28978,7 @@
       "lesson": "b2-28",
       "kind": "context",
       "ar": "اِنْصَبَّ الْمَطَرُ اِنْصِبَابًا.",
-      "en": "The rain poured with pouring."
+      "en": "The rain poured."
     },
     {
       "file": "b2-28-c11.mp3",
@@ -28986,7 +28986,7 @@
       "lesson": "b2-28",
       "kind": "context",
       "ar": "اِسْتَعْمَلَ الرَّجُلُ الْمَاءَ اِسْتِعْمَالًا.",
-      "en": "The man used the water with using."
+      "en": "The man used the water."
     },
     {
       "file": "b2-28-s01.mp3",
@@ -28994,7 +28994,7 @@
       "lesson": "b2-28",
       "kind": "sentence",
       "ar": "تَعَلَّمَ الطُّلَّابُ تَعَلُّمًا.",
-      "en": "The students learned with learning."
+      "en": "The students learned."
     },
     {
       "file": "b2-28-s02.mp3",
@@ -29034,7 +29034,7 @@
       "lesson": "b2-28",
       "kind": "dialogue",
       "ar": "اِنْصَبَّ الْمَطَرُ الْيَوْمَ اِنْصِبَابًا شَدِيدًا.",
-      "en": "The rain poured today with heavy pouring."
+      "en": "The rain poured heavily today."
     },
     {
       "file": "b2-28-d01-02.mp3",
@@ -29042,7 +29042,7 @@
       "lesson": "b2-28",
       "kind": "dialogue",
       "ar": "نَعَمْ، وَارْتَفَعَ الْمَاءُ فِي الْحَقْلِ اِرْتِفَاعًا.",
-      "en": "Yes, and the water rose in the field with a rising."
+      "en": "Yes, and the water rose in the field."
     },
     {
       "file": "b2-28-d01-03.mp3",
@@ -29074,7 +29074,7 @@
       "lesson": "b2-28",
       "kind": "dialogue",
       "ar": "اِنْطَلَقَ إِلَى الْقَنَاةِ اِنْطِلَاقًا.",
-      "en": "It flowed to the channel with flowing."
+      "en": "It flowed to the channel."
     },
     {
       "file": "b2-28-d01-07.mp3",
@@ -29090,7 +29090,7 @@
       "lesson": "b2-28",
       "kind": "dialogue",
       "ar": "نَسْتَخْرِجُهُ اِسْتِخْرَاجًا، ثُمَّ نُسْتَعْمِلُهُ اِسْتِعْمَالًا.",
-      "en": "We extract it with extracting, then use it with using."
+      "en": "We extract it, then use it."
     },
     {
       "file": "b2-28-d01-09.mp3",
@@ -29114,7 +29114,7 @@
       "lesson": "b2-28",
       "kind": "dialogue",
       "ar": "اِجْتَمَعَ الطُّلَّابُ اِجْتِمَاعًا كَبِيرًا.",
-      "en": "The students gathered with a big gathering."
+      "en": "The students gathered in a big gathering."
     },
     {
       "file": "b2-28-d02-02.mp3",
@@ -29122,7 +29122,7 @@
       "lesson": "b2-28",
       "kind": "dialogue",
       "ar": "نَعَمْ، وَتَقَدَّمَ الْحَافِظُ تَقَدُّمًا.",
-      "en": "Yes, and the memoriser advanced with advancing."
+      "en": "Yes, and the memoriser advanced."
     },
     {
       "file": "b2-28-d02-03.mp3",
@@ -29130,7 +29130,7 @@
       "lesson": "b2-28",
       "kind": "dialogue",
       "ar": "وَهَلْ تَعَلَّمَ الجَمِيعُ تَعَلُّمًا حَسَنًا؟",
-      "en": "And did all learn with good learning?"
+      "en": "And did all learn well?"
     },
     {
       "file": "b2-28-d02-04.mp3",
@@ -29138,7 +29138,7 @@
       "lesson": "b2-28",
       "kind": "dialogue",
       "ar": "نَعَمْ، وَاشْتَدَّ فِي الدَّرْسِ اِشْتِدَادًا.",
-      "en": "Yes, and he intensified in the lesson with intensifying."
+      "en": "Yes, and he worked hard in the lesson."
     },
     {
       "file": "b2-28-d02-05.mp3",
@@ -29186,7 +29186,7 @@
       "lesson": "b2-28",
       "kind": "dialogue",
       "ar": "كَانَ يَصِلُ بِالْقَنَاةِ، ثُمَّ نَسْتَخْرِجُهُ اِسْتِخْرَاجًا.",
-      "en": "It reached by the channel, then we extracted it with extracting."
+      "en": "It reached by the channel, then we extracted it."
     },
     {
       "file": "b2-28-d03-03.mp3",
@@ -29202,7 +29202,7 @@
       "lesson": "b2-28",
       "kind": "dialogue",
       "ar": "نَعَمْ، كَانَ يَرْتَفِعُ اِرْتِفَاعًا كَبِيرًا.",
-      "en": "Yes, it rose with a big rising."
+      "en": "Yes, it rose a lot."
     },
     {
       "file": "b2-28-d03-05.mp3",
@@ -29218,7 +29218,7 @@
       "lesson": "b2-28",
       "kind": "dialogue",
       "ar": "كُنَّا نَجْتَمِعُ اِجْتِمَاعًا صَغِيرًا وَنُصْلِحُ الْقَنَاةَ إِصْلَاحًا.",
-      "en": "We gathered in a small gathering and repaired the channel with repairing."
+      "en": "We gathered in a small gathering and repaired the channel."
     },
     {
       "file": "b2-28-d03-07.mp3",
@@ -29250,7 +29250,7 @@
       "lesson": "b2-28",
       "kind": "reading",
       "ar": "اِنْصَبَّ الْمَطَرُ عَلَى الْأَرْضِ اِنْصِبَابًا.",
-      "en": "The rain poured on the earth with pouring."
+      "en": "The rain poured on the earth."
     },
     {
       "file": "b2-28-t01-02.mp3",
@@ -29258,7 +29258,7 @@
       "lesson": "b2-28",
       "kind": "reading",
       "ar": "فَارْتَفَعَ الْمَاءُ فِي الْحَقْلِ اِرْتِفَاعًا، ثُمَّ اِنْطَلَقَ إِلَى الْقَنَاةِ اِنْطِلَاقًا.",
-      "en": "The water rose in the field with rising, then flowed to the channel with flowing."
+      "en": "The water rose in the field, then flowed to the channel."
     },
     {
       "file": "b2-28-t01-03.mp3",
@@ -29274,7 +29274,7 @@
       "lesson": "b2-28",
       "kind": "reading",
       "ar": "وَاسْتَخْرَجُوا الْمَاءَ اِسْتِخْرَاجًا، وَاسْتَعْمَلُوهُ اِسْتِعْمَالًا حَسَنًا.",
-      "en": "They extracted the water with extracting, and used it with good using."
+      "en": "They extracted the water, and used it well."
     },
     {
       "file": "b2-28-t01-05.mp3",
@@ -29402,7 +29402,7 @@
       "lesson": "b2-28",
       "kind": "memorize",
       "ar": "اِنْصَبَّ الْمَطَرُ اِنْصِبَابًا.",
-      "en": "The rain poured with pouring."
+      "en": "The rain poured."
     },
     {
       "file": "b2-28-m03.mp3",
@@ -29410,7 +29410,7 @@
       "lesson": "b2-28",
       "kind": "memorize",
       "ar": "اِجْتَمَعَ النَّاسُ اِجْتِمَاعًا.",
-      "en": "People gathered with gathering."
+      "en": "People gathered."
     },
     {
       "file": "b2-28-m04.mp3",
@@ -29418,7 +29418,7 @@
       "lesson": "b2-28",
       "kind": "memorize",
       "ar": "اِسْتَخْرَجَ اِسْتِخْرَاجًا.",
-      "en": "He extracted with extracting."
+      "en": "He extracted it."
     },
     {
       "file": "b2-28-m05.mp3",
@@ -29426,7 +29426,7 @@
       "lesson": "b2-28",
       "kind": "memorize",
       "ar": "اِصْفَرَّ اِصْفِرَارًا.",
-      "en": "It turned yellow with yellowing."
+      "en": "It turned yellow."
     },
     {
       "file": "b2-28-m06.mp3",
@@ -29474,7 +29474,7 @@
       "lesson": "b2-28",
       "kind": "extra-text",
       "ar": "فَنَقُولُ: اِنْصَبَّ الْمَطَرُ اِنْصِبَابًا، وَارْتَفَعَ الْمَاءُ اِرْتِفَاعًا.",
-      "en": "We say: the rain poured with pouring, and the water rose with rising."
+      "en": "We say: the rain poured, and the water rose."
     },
     {
       "file": "b2-28-h04.mp3",
@@ -29482,7 +29482,7 @@
       "lesson": "b2-28",
       "kind": "extra-text",
       "ar": "وَنَقُولُ: اِجْتَمَعَ النَّاسُ اِجْتِمَاعًا، وَاسْتَخْرَجُوا الْمَاءَ اِسْتِخْرَاجًا.",
-      "en": "We say: people gathered with gathering, and they extracted the water with extracting."
+      "en": "We say: people gathered, and they extracted the water."
     },
     {
       "file": "b2-28-h05.mp3",
@@ -29521,7 +29521,7 @@
       "level": "B2",
       "lesson": "b2-28",
       "kind": "extra-text",
-      "ar": "وَلَا نُنْسَى: الْمَاءُ حَيَاةٌ، وَحِفْظُهُ شُكْرٌ.",
+      "ar": "وَلَا نَنْسَى: الْمَاءُ حَيَاةٌ، وَحِفْظُهُ شُكْرٌ.",
       "en": "And we do not forget: water is life, and guarding it is thanks."
     },
     {
@@ -29530,7 +29530,7 @@
       "lesson": "b2-28",
       "kind": "extra-text",
       "ar": "فَاجْتَمِعُوا عَلَى الْخَيْرِ اِجْتِمَاعًا.",
-      "en": "So gather upon good with a gathering."
+      "en": "So gather upon good."
     },
     {
       "file": "b2-28-h11.mp3",
@@ -29538,7 +29538,7 @@
       "lesson": "b2-28",
       "kind": "extra-text",
       "ar": "وَتَقَدَّمُوا فِي الْعِلْمِ تَقَدُّمًا.",
-      "en": "And advance in knowledge with advancing."
+      "en": "And advance in knowledge."
     },
     {
       "file": "b2-28-h12.mp3",
@@ -31209,8 +31209,8 @@
       "level": "B2",
       "lesson": "b2-30",
       "kind": "dialogue",
-      "ar": "وَقَالَ النَّبِيُّ ﷺ: كَانَ إِذَا تَكَلَّمَ بِكَلِمَةٍ أَعَادَهَا ثَلَاثًا حَتَّى تُفْهَمَ عَنْهُ.",
-      "en": "The Prophet ﷺ, when he spoke a word, would repeat it three times so that it would be understood from him."
+      "ar": "وَرَوَى أَنَسٌ أَنَّ النَّبِيَّ ﷺ كَانَ إِذَا تَكَلَّمَ بِكَلِمَةٍ أَعَادَهَا ثَلَاثًا حَتَّى تُفْهَمَ عَنْهُ.",
+      "en": "Anas reported that the Prophet ﷺ, when he spoke a word, would repeat it three times so that it would be understood from him."
     },
     {
       "file": "b2-30-d01-10.mp3",
@@ -31281,8 +31281,8 @@
       "level": "B2",
       "lesson": "b2-30",
       "kind": "dialogue",
-      "ar": "وَقَالَ النَّبِيُّ ﷺ: كَانَ إِذَا تَكَلَّمَ بِكَلِمَةٍ أَعَادَهَا ثَلَاثًا حَتَّى تُفْهَمَ عَنْهُ.",
-      "en": "The Prophet ﷺ, when he spoke a word, would repeat it three times so that it would be understood from him."
+      "ar": "وَرَوَى أَنَسٌ أَنَّ النَّبِيَّ ﷺ كَانَ إِذَا تَكَلَّمَ بِكَلِمَةٍ أَعَادَهَا ثَلَاثًا حَتَّى تُفْهَمَ عَنْهُ.",
+      "en": "Anas reported that the Prophet ﷺ, when he spoke a word, would repeat it three times so that it would be understood from him."
     },
     {
       "file": "b2-30-d03-01.mp3",
@@ -31401,8 +31401,8 @@
       "level": "B2",
       "lesson": "b2-30",
       "kind": "reading",
-      "ar": "وَقَالَ النَّبِيُّ ﷺ: كَانَ إِذَا تَكَلَّمَ بِكَلِمَةٍ أَعَادَهَا ثَلَاثًا حَتَّى تُفْهَمَ عَنْهُ.",
-      "en": "The Prophet ﷺ, when he spoke a word, would repeat it three times so that it would be understood from him."
+      "ar": "وَرَوَى أَنَسٌ أَنَّ النَّبِيَّ ﷺ كَانَ إِذَا تَكَلَّمَ بِكَلِمَةٍ أَعَادَهَا ثَلَاثًا حَتَّى تُفْهَمَ عَنْهُ.",
+      "en": "Anas reported that the Prophet ﷺ, when he spoke a word, would repeat it three times so that it would be understood from him."
     },
     {
       "file": "b2-30-t01-08.mp3",
@@ -31497,8 +31497,8 @@
       "level": "B2",
       "lesson": "b2-30",
       "kind": "memorize",
-      "ar": "كَانَ إِذَا تَكَلَّمَ بِكَلِمَةٍ أَعَادَهَا ثَلَاثًا حَتَّى تُفْهَمَ عَنْهُ.",
-      "en": "When he spoke a word he would repeat it three times so that it would be understood from him."
+      "ar": "وَرَوَى أَنَسٌ أَنَّ النَّبِيَّ ﷺ كَانَ إِذَا تَكَلَّمَ بِكَلِمَةٍ أَعَادَهَا ثَلَاثًا حَتَّى تُفْهَمَ عَنْهُ.",
+      "en": "Anas reported that the Prophet ﷺ, when he spoke a word, would repeat it three times so that it would be understood from him."
     },
     {
       "file": "b2-30-m02.mp3",
@@ -31569,8 +31569,8 @@
       "level": "B2",
       "lesson": "b2-30",
       "kind": "extra-text",
-      "ar": "وَقَالَ النَّبِيُّ ﷺ: كَانَ إِذَا تَكَلَّمَ بِكَلِمَةٍ أَعَادَهَا ثَلَاثًا حَتَّى تُفْهَمَ عَنْهُ.",
-      "en": "The Prophet ﷺ, when he spoke a word, would repeat it three times so that it would be understood from him."
+      "ar": "وَرَوَى أَنَسٌ أَنَّ النَّبِيَّ ﷺ كَانَ إِذَا تَكَلَّمَ بِكَلِمَةٍ أَعَادَهَا ثَلَاثًا حَتَّى تُفْهَمَ عَنْهُ.",
+      "en": "Anas reported that the Prophet ﷺ, when he spoke a word, would repeat it three times so that it would be understood from him."
     },
     {
       "file": "b2-30-h03.mp3",
@@ -33033,7 +33033,7 @@
       "level": "B2",
       "lesson": "b2-32",
       "kind": "example",
-      "ar": "الطَّالِبُ مُجْتَهِدٌ دَرْسَهُ.",
+      "ar": "الطَّالِبُ مُجْتَهِدٌ فِي دَرْسِهِ.",
       "en": "The student is diligent in his lesson."
     },
     {
@@ -33129,7 +33129,7 @@
       "level": "B2",
       "lesson": "b2-32",
       "kind": "context",
-      "ar": "الطَّالِبُ مُجْتَهِدٌ دَرْسَهُ.",
+      "ar": "الطَّالِبُ مُجْتَهِدٌ فِي دَرْسِهِ.",
       "en": "The student is diligent in his lesson."
     },
     {
@@ -33209,7 +33209,7 @@
       "level": "B2",
       "lesson": "b2-32",
       "kind": "sentence",
-      "ar": "الطَّالِبُ مُجْتَهِدٌ دَرْسَهُ.",
+      "ar": "الطَّالِبُ مُجْتَهِدٌ فِي دَرْسِهِ.",
       "en": "The student is diligent in his lesson."
     },
     {
@@ -33473,7 +33473,7 @@
       "level": "B2",
       "lesson": "b2-32",
       "kind": "reading",
-      "ar": "وَالطَّالِبُ مُجْتَهِدٌ دَرْسَهُ، وَالْأُمُّ مُرَبِّيَةٌ أَوْلَادَهَا.",
+      "ar": "وَالطَّالِبُ مُجْتَهِدٌ فِي دَرْسِهِ، وَالْأُمُّ مُرَبِّيَةٌ أَوْلَادَهَا.",
       "en": "The student is diligent in his lesson, and the mother is raising her children."
     },
     {
@@ -33609,7 +33609,7 @@
       "level": "B2",
       "lesson": "b2-32",
       "kind": "memorize",
-      "ar": "الطَّالِبُ مُجْتَهِدٌ دَرْسَهُ.",
+      "ar": "الطَّالِبُ مُجْتَهِدٌ فِي دَرْسِهِ.",
       "en": "The student is diligent in his lesson."
     },
     {
@@ -33681,7 +33681,7 @@
       "level": "B2",
       "lesson": "b2-32",
       "kind": "extra-text",
-      "ar": "فَنَقُولُ: أَنَا مُحْتَرِمٌ أَبِي، وَالطَّالِبُ مُجْتَهِدٌ دَرْسَهُ.",
+      "ar": "فَنَقُولُ: أَنَا مُحْتَرِمٌ أَبِي، وَالطَّالِبُ مُجْتَهِدٌ فِي دَرْسِهِ.",
       "en": "We say: I am respecting my father, and the student is diligent in his lesson."
     },
     {
