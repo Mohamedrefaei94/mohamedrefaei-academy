@@ -1562,33 +1562,116 @@
         paint();
         if (winner(board) || board.indexOf("") < 0) finish();
       }
-      function onlinePanel() {
+      /* ---- invite: a link, a QR, and the four letters as a fallback ---- */
+      function inviteLink(code) { return location.origin + "/games/#hajji/" + code; }
+      function inviteMsg(code) { return "Play X and O with me · العب معايا: " + inviteLink(code); }
+      function copyText(t, done) {
+        var fallback = function () {
+          var ta = document.createElement("textarea");
+          ta.value = t; ta.style.cssText = "position:fixed;top:0;left:0;opacity:0";
+          document.body.appendChild(ta);
+          try { ta.focus(); ta.select(); } catch (e) {}
+          var ok = false;
+          try { ok = document.execCommand("copy"); } catch (e) {}
+          document.body.removeChild(ta);
+          done(ok);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(t).then(function () { done(true); }, fallback);
+        } else fallback();
+      }
+      function qrLoad(cb) {
+        if (window.qrcode) { cb(); return; }
+        var sc = document.createElement("script");
+        sc.src = "/assets/games/qr.js";
+        sc.onload = function () { cb(); };
+        document.head.appendChild(sc);
+      }
+      function qrEl(url) {
+        var box = h("div", "");
+        box.style.cssText = "display:flex;justify-content:center;margin:8px 0 2px";
+        var holder = h("div", "");
+        holder.style.cssText = "background:#fff;border:2px solid #e6dfc9;border-radius:12px;padding:10px;line-height:0;min-width:60px;min-height:60px";
+        box.appendChild(holder);
+        qrLoad(function () {
+          try {
+            var qr = window.qrcode(0, "M");
+            qr.addData(url); qr.make();
+            holder.innerHTML = qr.createSvgTag(5, 1);
+            var svg = holder.querySelector("svg");
+            if (svg) {
+              svg.style.width = "176px"; svg.style.height = "176px";
+              svg.setAttribute("shape-rendering", "crispEdges");
+            }
+          } catch (e) {}
+        });
+        return box;
+      }
+      function invitePanel(code) {
+        var wrap = h("div", "");
+        wrap.style.cssText = "margin:14px 0 4px;text-align:center";
+        wrap.appendChild(qrEl(inviteLink(code)));
+        wrap.appendChild(h("div", "ag-hint ag-center", "Point the other phone's camera at the code · صوّر الكود بكاميرا الموبايل"));
+        var acts = h("div", "ag-actions");
+        var said = h("div", "ag-hint ag-center", "");
+        var share = h("button", "ag-btn", "Invite player · ادعُ لاعب");
+        share.onclick = function () {
+          if (navigator.share) {
+            navigator.share({ title: "ELREFAEI ACADEMY", text: inviteMsg(code), url: inviteLink(code) }).catch(function () {});
+            return;
+          }
+          copyText(inviteLink(code), function (ok) {
+            said.textContent = ok ? "Link copied. Send it to the other player. · اتنسخ، ابعته للتاني." : inviteLink(code);
+          });
+        };
+        var copy = h("button", "ag-btn ghost", "Copy link · انسخ اللينك");
+        copy.onclick = function () {
+          copyText(inviteLink(code), function (ok) {
+            said.textContent = ok ? "Link copied. · اتنسخ اللينك." : inviteLink(code);
+          });
+        };
+        var wa = document.createElement("a");
+        wa.className = "ag-btn ghost";
+        wa.textContent = "WhatsApp · واتساب";
+        wa.href = "https://wa.me/?text=" + encodeURIComponent(inviteMsg(code));
+        wa.target = "_blank"; wa.rel = "noopener";
+        acts.appendChild(share); acts.appendChild(copy); acts.appendChild(wa);
+        wrap.appendChild(acts);
+        wrap.appendChild(said);
+        return wrap;
+      }
+
+      function onlinePanel(room) {
         clear(stage); api.meta("");
+        var pre = String(room || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 4);
         stage.appendChild(h("div", "ag-prompt ag-center", "Play online"));
-        stage.appendChild(h("div", "ag-hint ag-center", "One player makes a room and reads out the four letters. The other one types them."));
-        stage.appendChild(h("div", "ag-hint ag-center", "لاعب يعمل غرفة ويقول الكود، والتاني يكتبه في جهازه."));
+        stage.appendChild(h("div", "ag-hint ag-center", "Make a room, send the link, and the other player taps it. · اعمل غرفة وابعت اللينك، والتاني يكبس ويدخل."));
 
         var box = h("div", "ag-ayah-wrap");
         var nameIn = h("input", "");
         nameIn.type = "text"; nameIn.maxLength = 18;
-        nameIn.value = names[0] || "Player 1";
+        nameIn.value = pre ? (names[1] || "Player 2") : (names[0] || "Player 1");
         nameIn.setAttribute("aria-label", "Your name");
         nameIn.style.cssText = "width:100%;padding:12px 14px;border:2px solid #e6dfc9;border-radius:10px;font-size:18px;margin:6px 0 12px;background:#fff;color:#092b24;font-family:Arial";
         box.appendChild(h("div", "ag-en", "Your name · اسمك")); box.appendChild(nameIn);
         var codeIn = h("input", "");
         codeIn.type = "text"; codeIn.maxLength = 4;
         codeIn.placeholder = "ABCD";
+        codeIn.value = pre;
         codeIn.setAttribute("aria-label", "Room code");
         codeIn.style.cssText = "width:100%;padding:14px;border:2px solid #e6dfc9;border-radius:10px;font:800 24px Arial;letter-spacing:.35em;text-align:center;text-transform:uppercase;margin:6px 0 12px;background:#fff;color:#092b24";
-        box.appendChild(h("div", "ag-en", "Room code · كود الغرفة")); box.appendChild(codeIn);
+        box.appendChild(h("div", "ag-en", "Room code (fallback) · كود الغرفة (احتياطي)")); box.appendChild(codeIn);
         stage.appendChild(box);
 
         var status = h("div", "ag-hint ag-center", "");
+        var inviteSlot = h("div", "");
+        inviteSlot.style.display = "none";
         var acts = h("div", "ag-actions");
         var make = h("button", "ag-btn", "Make a room · اعمل غرفة");
-        var join = h("button", "ag-btn ghost", "Join · ادخل بالكود");
+        var join = h("button", "ag-btn ghost", "Join with the code · ادخل بالكود");
         var back = h("button", "ag-btn ghost", "Back · رجوع");
         back.onclick = function () { netClose(); setup(); };
+
         make.onclick = function () {
           var me = (nameIn.value || "").trim() || "Player 1";
           onlineLoad(function () {
@@ -1596,7 +1679,12 @@
             var code = roomCode();
             var peer = new Peer("mrf-hajji-" + code, { debug: 0 });
             net = { peer: peer, conn: null, role: "host", code: code };
-            status.innerHTML = "Room code · كود الغرفة: <b style=\"font-size:26px;letter-spacing:.3em\">" + code + "</b><br>Waiting for the other player… · مستني اللاعب التاني…";
+            status.innerHTML = "Room · الغرفة: <b style=\"font-size:26px;letter-spacing:.3em\">" + code + "</b><br>Waiting for the other player… · مستني اللاعب التاني…";
+            box.style.display = "none";
+            acts.style.display = "none";
+            clear(inviteSlot);
+            inviteSlot.appendChild(invitePanel(code));
+            inviteSlot.style.display = "";
             peer.on("error", function (e) {
               status.textContent = /unavailable/.test((e && e.type) || "") ? "That code is busy. Try again. · الكود مشغول، جرّب تاني." : "Connection problem. Try again.";
             });
@@ -1604,6 +1692,7 @@
               net.conn = conn;
               conn.on("open", function () {
                 status.innerHTML = "Connected! You are X. · اتوصلتوا. انت X.";
+                inviteSlot.style.display = "none";
                 conn.on("data", function (m) {
                   if (m && m.t === "hello") { netNames = [me, (m.name || "Player 2").slice(0, 18)]; mode = "online"; starter = "X"; newRound(); netSend({ t: "start", names: netNames, starter: "X" }); }
                   else netApply(m);
@@ -1613,19 +1702,31 @@
             });
           });
         };
-        join.onclick = function () {
-          var me = (nameIn.value || "").trim() || "Player 2";
-          var code = (codeIn.value || "").trim().toUpperCase();
-          if (code.length !== 4) { status.textContent = "Type the four letters of the code. · اكتب الأربع حروف."; return; }
+
+        function doJoin(rawName, rawCode) {
+          var me = (rawName || "").trim() || "Player 2";
+          var code = (rawCode || "").trim().toUpperCase().replace(/[^A-Z0-9]/g, "");
+          if (code.length !== 4) { status.textContent = "Type the four letters of the code. · اكتب الأربع حروف."; try { codeIn.focus(); } catch (e) {} return; }
+          codeIn.value = code;
           onlineLoad(function () {
             netClose();
             var peer = new Peer({ debug: 0 });
             net = { peer: peer, conn: null, role: "guest", code: code };
-            status.textContent = "Connecting… · بتوصل…";
+            status.textContent = "Joining room " + code + "… · بدخل الغرفة…";
+            box.style.display = "none";
+            acts.style.display = "none";
+            var opened = false;
+            var giveUp = function () {
+              if (opened) return;
+              status.textContent = "Room " + code + " is not open. Ask for a fresh link. · الغرفة مش مفتوحة، اطلب لينك جديد.";
+              box.style.display = ""; acts.style.display = "";
+            };
+            setTimeout(giveUp, 12000);
             peer.on("open", function () {
               var conn = peer.connect("mrf-hajji-" + code, { reliable: true });
               net.conn = conn;
               conn.on("open", function () {
+                opened = true;
                 status.textContent = "Connected! You are O. · اتوصلت. انت O.";
                 conn.send({ t: "hello", name: me });
               });
@@ -1635,12 +1736,21 @@
               });
               conn.on("close", function () { if (mode === "online") setFb(fb, false, "The other player left. · اللاعب التاني خرج."); });
             });
-            peer.on("error", function () { status.textContent = "Could not reach that room. Check the code. · مقدرتش أوصل للغرفة، راجع الكود."; });
+            peer.on("error", function () { giveUp(); });
           });
-        };
+        }
+
+        join.onclick = function () { doJoin(nameIn.value, codeIn.value); };
+        codeIn.onkeydown = function (e) { if (e.key === "Enter") doJoin(nameIn.value, codeIn.value); };
         acts.appendChild(make); acts.appendChild(join); acts.appendChild(back);
-        stage.appendChild(status); stage.appendChild(acts);
+        stage.appendChild(status); stage.appendChild(acts); stage.appendChild(inviteSlot);
         stage.appendChild(h("div", "ag-hint ag-center", "Nothing is saved: the room lives only while you both have the page open. · مفيش أي حاجة بتتخزن: الغرفة بتعيش طول ما الصفحة مفتوحة."));
+
+        if (pre.length === 4) {
+          /* came in from an invite link: join straight away, no typing */
+          var guestName = (names[1] || "").trim() || "Player 2";
+          doJoin(guestName, pre);
+        }
       }
       window.addEventListener("pagehide", netClose);
 
@@ -1799,6 +1909,7 @@
         if (mode === "cpu" && turn === "O") setTimeout(cpu, 320);
       }
 
+      if (api.opts && api.opts.room) { onlinePanel(api.opts.room); return; }
       setup();
     }
   });

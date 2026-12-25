@@ -64,7 +64,7 @@
 <script src="/assets/games/data.js?v=20261225a"></script>
 <script src="/assets/games/questions.js?v=20261225a"></script>
 <script src="/assets/read/lessons.js"></script>
-<script src="/assets/games/games.js"></script>
+<script src="/assets/games/games.js?v=20261225b"></script>
 <script src="/assets/games/catalog.js"></script>
 <script>
 (function(){
@@ -77,9 +77,10 @@
       AcademyGames.mountQuestions(root,{science:qs[0]||"",section:qs[1]||"",level:qs[2]||"",onBack:function(){location.hash="";}});return;
     }
     if(id.indexOf("hajji/")===0){
-      /* the link carries only the room code, so open the first Hajji board and let it join */
+      /* the invite link carries the room code, so open the board and let it join by itself */
       var hj=AcademyGames.games.filter(function(g){return /^hajji-game/.test(g.id);})[0];
-      if(hj){AcademyGames.play(hj.id,root,{});return;}
+      var room=(id.split("/")[1]||"").toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,4);
+      if(hj){AcademyGames.play(hj.id,root,{room:room});return;}
     }
     var known=AcademyGames.games.some(function(g){return g.id===id;});
     if(known){AcademyGames.play(id,root,{});return;}
