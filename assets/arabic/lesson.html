@@ -567,14 +567,16 @@ window.addEventListener("load",function(){
 </script>
 <!-- شرح فوق الدرس: طبقة رسم للمعلم فوق الصفحة، تعمل باللمس والقلم -->
 <style>
-#expFab{position:fixed;inset-inline-end:16px;bottom:96px;z-index:9800;width:46px;height:46px;border:0;border-radius:50%;background:#092b24;color:#faf8f1;box-shadow:0 6px 18px rgba(9,43,36,.32);display:flex;align-items:center;justify-content:center;cursor:pointer;touch-action:none;padding:0}
+#expFab{position:fixed;right:16px;inset-inline-end:16px;bottom:96px;z-index:9800;-webkit-tap-highlight-color:transparent;width:46px;height:46px;border:0;border-radius:50%;background:#092b24;color:#faf8f1;box-shadow:0 6px 18px rgba(9,43,36,.32);display:flex;align-items:center;justify-content:center;cursor:pointer;touch-action:none;padding:0}
 #expFab svg{width:24px;height:24px;display:block}
 #expFab.on{background:#d6ad58;color:#092b24}
-#expLayer{position:fixed;inset:0;z-index:9500;display:none}
+#expLayer{position:fixed;top:0;left:0;right:0;bottom:0;inset:0;z-index:9500;display:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html.exp-mode{-webkit-user-select:none;user-select:none;overscroll-behavior:none;-webkit-overscroll-behavior:none}
+html.exp-mode body{overscroll-behavior:none;-webkit-overscroll-behavior:none}
 #expLayer.on{display:block}
-#expCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
-#expLayer.pass #expCanvas{pointer-events:none;touch-action:auto;cursor:default}
-#expRow4{position:fixed;inset-inline:0;bottom:62px;z-index:9600;display:none;gap:8px;align-items:center;justify-content:center;padding:6px 4px;background:rgba(9,43,36,.97)}
+#expCanvas{position:absolute;top:0;left:0;right:0;bottom:0;inset:0;width:100%;height:100%;touch-action:none;-ms-touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;cursor:crosshair}
+#expLayer.pass #expCanvas{pointer-events:none;touch-action:auto;-ms-touch-action:auto;cursor:default}
+#expRow4{position:fixed;left:0;right:0;inset-inline:0;bottom:62px;z-index:9600;touch-action:manipulation;-webkit-tap-highlight-color:transparent;display:none;gap:8px;align-items:center;justify-content:center;padding:6px 4px;background:rgba(9,43,36,.97)}
 #expRow4.on{display:flex}
 #expRow4 button{flex:0 0 auto;min-width:46px;min-height:44px;border:0;border-radius:12px;background:rgba(255,255,255,.10);color:#faf8f1;font-weight:700;font-family:Arial,sans-serif;cursor:pointer}
 #expRow4 button.on{background:#d6ad58;color:#092b24}
@@ -582,8 +584,8 @@ window.addEventListener("load",function(){
 .exp-inp{position:fixed;z-index:9700;min-width:130px;max-width:80vw;min-height:40px;padding:4px 8px;border:2px dashed #d6ad58;border-radius:8px;background:rgba(255,255,255,.97);font-family:"Scheherazade New","Amiri",Arial,sans-serif;line-height:1.45;resize:none;overflow:hidden;outline:none;direction:auto}
 html.exp-mode header,html.exp-mode .install-bar,html.exp-mode #installBar{display:none !important}
 html.exp-mode body{padding-top:0 !important}
-#expBar{position:fixed;inset-inline:0;bottom:0;z-index:9600;display:flex;gap:3px;align-items:center;justify-content:center;padding:6px 4px calc(6px + env(safe-area-inset-bottom));background:rgba(9,43,36,.95);backdrop-filter:blur(4px)}
-#expRow2,#expRow3{position:fixed;inset-inline:0;z-index:9600;display:none;gap:4px;align-items:center;justify-content:center;padding:6px 4px;background:rgba(9,43,36,.97)}
+#expBar{position:fixed;left:0;right:0;inset-inline:0;bottom:0;z-index:9600;touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;display:flex;gap:3px;align-items:center;justify-content:center;padding:6px 4px calc(6px + env(safe-area-inset-bottom));background:rgba(9,43,36,.95);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+#expRow2,#expRow3{position:fixed;left:0;right:0;inset-inline:0;z-index:9600;touch-action:manipulation;-webkit-tap-highlight-color:transparent;display:none;gap:4px;align-items:center;justify-content:center;padding:6px 4px;background:rgba(9,43,36,.97)}
 #expRow2.on,#expRow3.on{display:flex}
 #expRow2{bottom:62px}
 #expRow3{bottom:62px}
@@ -757,7 +759,8 @@ html.exp-mode body{padding-top:0 !important}
   /* what sits under the finger: the mark is tied to that element, so when the
      lesson text grows the mark travels with the word it was drawn on */
   function anchorAt(x,y){
-    var els=document.elementsFromPoint(x,y)||[], el=null;
+    var efp=document.elementsFromPoint||document.webkitElementsFromPoint;
+    var els=efp?efp.call(document,x,y)||[]:[], el=null;
     for(var i=0;i<els.length;i++){
       var e=els[i];
       if(e===layer||e===canvas||e===fab||layer.contains(e)) continue;
@@ -768,7 +771,8 @@ html.exp-mode body{padding-top:0 !important}
     return {el:el, l:r.left, t:r.top, w:r.width||1, h:r.height||1};
   }
   function mapper(a){
-    if(!a||!a.el||!a.el.isConnected) return null;
+    if(!a||!a.el) return null;
+    if(a.el.isConnected===false && document.documentElement.contains(a.el)===false) return null;
     var r=a.el.getBoundingClientRect();
     if(Math.abs(r.left-a.l)<0.5&&Math.abs(r.top-a.t)<0.5&&Math.abs(r.width-a.w)<0.5&&Math.abs(r.height-a.h)<0.5) return null;
     return {sx:a.w?r.width/a.w:1, sy:a.h?r.height/a.h:1, l:a.l, t:a.t, nl:r.left, nt:r.top};
@@ -879,10 +883,23 @@ html.exp-mode body{padding-top:0 !important}
     });
     inp.addEventListener("blur",function(){ done(true); });
   }
-  canvas.addEventListener("pointerdown",down,{passive:false});
-  canvas.addEventListener("pointermove",move,{passive:false});
-  canvas.addEventListener("pointerup",up);
-  canvas.addEventListener("pointercancel",up);
+  if(window.PointerEvent){
+    canvas.addEventListener("pointerdown",down,{passive:false});
+    canvas.addEventListener("pointermove",move,{passive:false});
+    canvas.addEventListener("pointerup",up);
+    canvas.addEventListener("pointercancel",up);
+  } else {
+    /* older Safari has no pointer events: the same handlers run off touches */
+    var fake=function(t){ return {clientX:t.clientX, clientY:t.clientY, pointerId:t.identifier||1, pointerType:"touch", button:0, preventDefault:function(){}, stopPropagation:function(){}}; };
+    var first=function(list){ return list&&list.length?fake(list[0]):null; };
+    canvas.addEventListener("touchstart",function(e){ var t=first(e.changedTouches); if(!t) return; e.preventDefault(); down(t); },{passive:false});
+    canvas.addEventListener("touchmove",function(e){ var t=first(e.changedTouches); if(!t) return; e.preventDefault(); move(t); },{passive:false});
+    canvas.addEventListener("touchend",function(e){ var t=first(e.changedTouches)||fake({clientX:0,clientY:0}); e.preventDefault(); up(t); },{passive:false});
+    canvas.addEventListener("touchcancel",function(e){ var t=first(e.changedTouches)||fake({clientX:0,clientY:0}); up(t); },{passive:false});
+  }
+  /* while the layer is open, stop the page behind it from rubber-banding or
+     zooming on a double tap (Safari and Android both do this) */
+  layer.addEventListener("touchmove",function(e){ if(barOn) e.preventDefault(); },{passive:false});
   canvas.addEventListener("contextmenu",function(e){e.preventDefault();});
 
   function onClick(e){
@@ -963,6 +980,7 @@ html.exp-mode body{padding-top:0 !important}
     document.documentElement.style.overflow="hidden";
     fab.classList.add("on");
     size();
+    ensureBarVisible();
   }
   function hideBar(){
     barOn=false; bar.classList.add("hide");
@@ -977,7 +995,7 @@ html.exp-mode body{padding-top:0 !important}
       layer.classList.add("on"); layer.setAttribute("aria-hidden","false");
       document.documentElement.classList.add("exp-mode");
     }
-    showBar(); redraw(); place();
+    showBar(); redraw(); place(); ensureBarVisible();
   }
   function closeAll(){
     /* leaving explain mode: the header comes back and the ink is hidden.
@@ -992,9 +1010,7 @@ html.exp-mode body{padding-top:0 !important}
     fab.classList.remove("on");
     place();
   }
-  fab.addEventListener("click",function(){
-    if(!layerOn) openLayer(); else closeAll();
-  });
+
 
   /* ---------- the floating button and the bar always sit inside what you can see ----------
      On an iPad a pinch zoom moves the visible area over the page; a plain fixed element
@@ -1040,38 +1056,78 @@ html.exp-mode body{padding-top:0 !important}
   }
   watchVV();
 
-  /* the little pen button can be dragged out of the way */
+  /* the little pen button can be dragged out of the way.
+     A finger is never perfectly still, so a tap is anything under 12px of travel:
+     the tap itself is handled on pointerup, which cannot be swallowed the way a
+     click can when the browser decides the touch was a scroll or a drag. */
+  var TAP_SLOP=12, lastTapAt=0;
+  function toggleFab(){ if(!layerOn) openLayer(); else closeAll(); }
   (function(){
-    var sx=0,sy=0,ox=0,oy=0,drag=false;
+    var sx=0,sy=0,ox=0,oy=0,moved=false;
+    function bindFab(){
     fab.addEventListener("pointerdown",function(e){
-      drag=false; sx=e.clientX; sy=e.clientY;
+      moved=false; sx=e.clientX; sy=e.clientY;
       var r=fab.getBoundingClientRect(); ox=r.left; oy=r.top;
-      fab.setPointerCapture(e.pointerId);
       function mv(ev){
-        if(Math.abs(ev.clientX-sx)>6||Math.abs(ev.clientY-sy)>6){
-          drag=true;
-          var b=visibleBox();
-          var nx=Math.max(6,Math.min((b?b.w:window.innerWidth)-52, ox+ev.clientX-sx));
-          var ny=Math.max(6,Math.min((b?b.h:window.innerHeight)-52, oy+ev.clientY-sy));
-          if(document.documentElement.classList.contains("exp-mode")){ fab.style.left=nx+"px"; fab.style.top=ny+"px"; fab.style.right="auto"; fab.style.bottom="auto"; }
-          else { userPos={x:nx,y:ny}; place(); }
-        }
+        var dx=ev.clientX-sx, dy=ev.clientY-sy;
+        if(!moved && Math.hypot(dx,dy)<TAP_SLOP) return;
+        if(!moved){ moved=true; try{ fab.setPointerCapture(e.pointerId); }catch(err){} }
+        var b=visibleBox();
+        var nx=Math.max(6,Math.min((b?b.w:window.innerWidth)-52, ox+dx));
+        var ny=Math.max(6,Math.min((b?b.h:window.innerHeight)-52, oy+dy));
+        if(document.documentElement.classList.contains("exp-mode")){ fab.style.left=nx+"px"; fab.style.top=ny+"px"; fab.style.right="auto"; fab.style.bottom="auto"; }
+        else { userPos={x:nx,y:ny}; place(); }
       }
       function end(){
         fab.removeEventListener("pointermove",mv); fab.removeEventListener("pointerup",end);
-        if(drag) fab.dataset.dragged="1";
+        fab.removeEventListener("pointercancel",end);
+        if(moved){ fab.dataset.dragged="1"; }
+        else { lastTapAt=Date.now(); toggleFab(); }
       }
       fab.addEventListener("pointermove",mv); fab.addEventListener("pointerup",end);
+      fab.addEventListener("pointercancel",end);
     });
-    fab.addEventListener("click",function(e){ if(fab.dataset.dragged){ fab.dataset.dragged=""; e.stopPropagation(); } },true);
+    }
+    if(window.PointerEvent){ bindFab(); }
+    else {
+      /* no pointer events: a plain touch or click toggles, and a long touch drags */
+      fab.addEventListener("touchend",function(e){
+        var t=e.changedTouches&&e.changedTouches[0];
+        if(!t) return;
+        if(fab.dataset.dragged){ fab.dataset.dragged=""; e.preventDefault(); return; }
+        e.preventDefault(); lastTapAt=Date.now(); toggleFab();
+      },{passive:false});
+    }
+    /* a click only counts when no pointer sequence just handled it (keyboard, or a
+       browser that sends click without pointer events) */
+    fab.addEventListener("click",function(e){
+      if(fab.dataset.dragged){ fab.dataset.dragged=""; e.stopPropagation(); return; }
+      if(Date.now()-lastTapAt<800){ e.stopPropagation(); return; }
+      toggleFab();
+    },true);
   })();
+
+  /* nothing silent: if the bar is somehow not on screen after opening, put it back */
+  function ensureBarVisible(){
+    if(!barOn) return;
+    bar.classList.remove("hide");
+    var r=bar.getBoundingClientRect();
+    if(!r.width || r.top>=window.innerHeight || r.bottom<=0){
+      [bar,row2,row3,row4].forEach(function(el){ el.style.left=""; el.style.width=""; el.style.right=""; el.style.top=""; el.style.bottom=""; });
+      bar.classList.remove("hide");
+      r=bar.getBoundingClientRect();
+      if(!r.width || r.top>=window.innerHeight){
+        bar.style.left="0"; bar.style.width="100%"; bar.style.right="auto"; bar.style.top="auto"; bar.style.bottom="0";
+      }
+    }
+  }
 
   window.addEventListener("resize",function(){ if(layerOn) size(); place(); });
   window.addEventListener("scroll",place,{passive:true});
   window.addEventListener("orientationchange",function(){ setTimeout(function(){ if(layerOn) size(); place(); },250); });
 
   build(); syncButtons(); bar.classList.add("hide"); syncZoom(); place();
-  window.__expLayer={state:state, undo:undo, redo:redo, open:openLayer, close:closeAll, showBar:showBar, hideBar:hideBar, zoom:applyZoom, place:place, get z(){return zoom;}};
+  window.__expLayer={state:state, undo:undo, redo:redo, open:openLayer, close:closeAll, showBar:showBar, hideBar:hideBar, zoom:applyZoom, place:place, ensureBarVisible:ensureBarVisible, get z(){return zoom;}};
 })();
 </script>
 
