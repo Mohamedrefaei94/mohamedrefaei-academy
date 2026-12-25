@@ -574,8 +574,6 @@ window.addEventListener("load",function(){
 #expLayer.on{display:block}
 #expCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
 #expLayer.pass #expCanvas{pointer-events:none;touch-action:auto;cursor:default}
-/* while explaining, the pen button moves to the top corner so the bar and its rows never sit on it */
-html.exp-mode #expFab{top:12px !important;bottom:auto !important;right:12px !important;left:auto !important}
 #expRow4{position:fixed;inset-inline:0;bottom:62px;z-index:9600;display:none;gap:8px;align-items:center;justify-content:center;padding:6px 4px;background:rgba(9,43,36,.97)}
 #expRow4.on{display:flex}
 #expRow4 button{flex:0 0 auto;min-width:46px;min-height:44px;border:0;border-radius:12px;background:rgba(255,255,255,.10);color:#faf8f1;font-weight:700;font-family:Arial,sans-serif;cursor:pointer}
@@ -979,7 +977,7 @@ html.exp-mode body{padding-top:0 !important}
       layer.classList.add("on"); layer.setAttribute("aria-hidden","false");
       document.documentElement.classList.add("exp-mode");
     }
-    showBar(); redraw();
+    showBar(); redraw(); place();
   }
   function closeAll(){
     /* leaving explain mode: the header comes back and the ink is hidden.
@@ -992,10 +990,55 @@ html.exp-mode body{padding-top:0 !important}
     document.documentElement.classList.remove("exp-mode");
     document.documentElement.style.overflow="";
     fab.classList.remove("on");
+    place();
   }
   fab.addEventListener("click",function(){
     if(!layerOn) openLayer(); else closeAll();
   });
+
+  /* ---------- the floating button and the bar always sit inside what you can see ----------
+     On an iPad a pinch zoom moves the visible area over the page; a plain fixed element
+     stays at the old corner and looks as if it vanished. So both are placed against
+     window.visualViewport every time it moves, and they live straight on <body> so no
+     transformed or clipped parent can trap them. */
+  var vv=window.visualViewport, userPos=null, seen={};
+  (function(){
+    if(fab.parentNode!==document.body) document.body.appendChild(fab);
+    if(layer.parentNode!==document.body) document.body.appendChild(layer);
+  })();
+  function visibleBox(){
+    if(!vv) return null;
+    var s=vv.scale||1;
+    if(Math.abs(s-1)<0.01 && !vv.offsetLeft && !vv.offsetTop) return null;
+    return {l:vv.offsetLeft, t:vv.offsetTop, w:vv.width, h:vv.height};
+  }
+  function place(){
+    var b=visibleBox(), W=window.innerWidth, H=window.innerHeight, explaining=document.documentElement.classList.contains("exp-mode");
+    if(!b){
+      if(explaining){ fab.style.left="auto"; fab.style.right="12px"; fab.style.top="12px"; fab.style.bottom="auto"; }
+      else if(userPos){ fab.style.left=userPos.x+"px"; fab.style.top=userPos.y+"px"; fab.style.right="auto"; fab.style.bottom="auto"; }
+      else { fab.style.left="auto"; fab.style.right="16px"; fab.style.top="auto"; fab.style.bottom="96px"; }
+      [bar,row2,row3,row4].forEach(function(el){ el.style.left=""; el.style.width=""; el.style.right=""; el.style.bottom=""; el.style.top=""; });
+      return;
+    }
+    var x=Math.round(b.l+b.w-16-46), y=explaining?Math.round(b.t+12):Math.round(b.t+b.h-96-46);
+    if(!explaining&&userPos){
+      x=Math.round(b.l+Math.min(Math.max(6,userPos.x-b.l),b.w-52));
+      y=Math.round(b.t+Math.min(Math.max(6,userPos.y-b.t),b.h-52));
+    }
+    fab.style.left=x+"px"; fab.style.top=y+"px"; fab.style.right="auto"; fab.style.bottom="auto";
+    var shift=Math.round(H-(b.t+b.h));
+    [bar,row2,row3,row4].forEach(function(el){
+      el.style.left=Math.round(b.l)+"px"; el.style.width=Math.round(b.w)+"px";
+      el.style.right="auto"; el.style.bottom=(shift+(el===bar?0:62))+"px"; el.style.top="auto";
+    });
+  }
+  function watchVV(){
+    place();
+    if(!vv) return;
+    if(vv.addEventListener){ vv.addEventListener("resize",place); vv.addEventListener("scroll",place); }
+  }
+  watchVV();
 
   /* the little pen button can be dragged out of the way */
   (function(){
@@ -1007,9 +1050,11 @@ html.exp-mode body{padding-top:0 !important}
       function mv(ev){
         if(Math.abs(ev.clientX-sx)>6||Math.abs(ev.clientY-sy)>6){
           drag=true;
-          var nx=Math.max(6,Math.min(window.innerWidth-52, ox+ev.clientX-sx));
-          var ny=Math.max(6,Math.min(window.innerHeight-52, oy+ev.clientY-sy));
-          fab.style.insetInlineEnd="auto"; fab.style.left=nx+"px"; fab.style.top=ny+"px"; fab.style.bottom="auto";
+          var b=visibleBox();
+          var nx=Math.max(6,Math.min((b?b.w:window.innerWidth)-52, ox+ev.clientX-sx));
+          var ny=Math.max(6,Math.min((b?b.h:window.innerHeight)-52, oy+ev.clientY-sy));
+          if(document.documentElement.classList.contains("exp-mode")){ fab.style.left=nx+"px"; fab.style.top=ny+"px"; fab.style.right="auto"; fab.style.bottom="auto"; }
+          else { userPos={x:nx,y:ny}; place(); }
         }
       }
       function end(){
@@ -1021,11 +1066,12 @@ html.exp-mode body{padding-top:0 !important}
     fab.addEventListener("click",function(e){ if(fab.dataset.dragged){ fab.dataset.dragged=""; e.stopPropagation(); } },true);
   })();
 
-  window.addEventListener("resize",function(){ if(layerOn) size(); });
-  window.addEventListener("orientationchange",function(){ setTimeout(function(){ if(layerOn) size(); },250); });
+  window.addEventListener("resize",function(){ if(layerOn) size(); place(); });
+  window.addEventListener("scroll",place,{passive:true});
+  window.addEventListener("orientationchange",function(){ setTimeout(function(){ if(layerOn) size(); place(); },250); });
 
-  build(); syncButtons(); bar.classList.add("hide"); syncZoom();
-  window.__expLayer={state:state, undo:undo, redo:redo, open:openLayer, close:closeAll, showBar:showBar, hideBar:hideBar, zoom:applyZoom, get z(){return zoom;}};
+  build(); syncButtons(); bar.classList.add("hide"); syncZoom(); place();
+  window.__expLayer={state:state, undo:undo, redo:redo, open:openLayer, close:closeAll, showBar:showBar, hideBar:hideBar, zoom:applyZoom, place:place, get z(){return zoom;}};
 })();
 </script>
 
