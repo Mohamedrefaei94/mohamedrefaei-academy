@@ -19839,8 +19839,12 @@
      },
      "lines": [
       {
-       "ar": "الطَّالِبُ: أَعْرَبْتُ الكَلِمَةَ فَاعِلًا، فَقَالَ المُعَلِّمُ: رَاجِعِ المَعْنَى.",
-       "en": "The student: I parsed the word as a doer, and the teacher said: check the meaning."
+       "ar": "الطَّالِبُ: أَعْرَبْتُ الكَلِمَةَ فَاعِلًا.",
+       "en": "The student: I parsed the word as a doer."
+      },
+      {
+       "ar": "المُعَلِّمُ: رَاجِعِ المَعْنَى.",
+       "en": "The teacher: check the meaning."
       },
       {
        "ar": "الطَّالِبُ: المَعْنَى أَنَّ العَمَلَ وَقَعَ مِنْ زَيْدٍ.",
@@ -20489,7 +20493,7 @@
        "en": "A student read a verse and said \"inna Allāha ghafūrun raḥīm\" with the hamza in the kasra form."
       },
       {
-       "ar": "فَقَالَ الشَّيْخُ: أَحْسَنْتَ، فَهَذِهِ جُمْلَةٌ مُبْتَدَأَةٌ.",
+       "ar": "فَقَالَ المُعَلِّمُ: أَحْسَنْتَ، فَهَذِهِ جُمْلَةٌ مُبْتَدَأَةٌ.",
        "en": "The teacher said: you did well, for this is a new sentence."
       },
       {
@@ -20497,8 +20501,8 @@
        "en": "Then another read \"anna Allāha\" with the hamza in the fatha form, in the accusative place."
       },
       {
-       "ar": "فَقَالَ: لَا تَقْرَأْهَا مُبْتَدَأَةً، فَالمَوْضِعُ يَغَيَّرُ بِالحَرْفِ.",
-       "en": "He said: do not read it as a new sentence, for the place changes with the particle."
+       "ar": "فَقَالَ المُعَلِّمُ: لَا تَقْرَأْهَا مُبْتَدَأَةً، فَالمَوْضِعُ يَغَيَّرُ بِالحَرْفِ.",
+       "en": "The teacher said: do not read it as a new sentence, for the place changes with the particle."
       }
      ],
      "takeaway": {
