@@ -32,7 +32,8 @@ CSS = """<style id="sira-plan-css">
 .card h3{overflow-wrap:anywhere;word-break:break-word}
 .unit-head small{display:block;line-height:1.7;margin:2px 0 0;overflow-wrap:anywhere}
 .line-ar,.unit-head small{padding:0}
-@media(min-width:700px){.wrap>nav{flex-wrap:wrap;overflow:visible}}
+.wrap>nav{flex-wrap:wrap;overflow:visible}
+@media(max-width:699px){.wrap>nav a{font-size:14px;padding:5px 11px}}
 .card-closed h3{color:#3c4a45}
 .line-ar{font-family:"Scheherazade New",serif;font-size:21px;line-height:1.85;margin:6px 0 10px;color:#2b3a35;direction:rtl;text-align:right}
 .badge-live,.badge-soon{display:inline-block;border-radius:999px;padding:3px 12px;font:700 13px/1.7 Arial,sans-serif}
