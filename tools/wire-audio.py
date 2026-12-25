@@ -95,6 +95,10 @@ def main():
                     put(x, "%s-r%02d.mp3" % (lid, m + 1))
                 for m, w in enumerate(l.get("extra_vocab") or []):
                     put(w, "%s-e%02d.mp3" % (lid, m + 1))
+                for m, w in enumerate(((l.get("religious") or {}).get("vocab") or [])):
+                    put(w, "%s-m%02d.mp3" % (lid, m + 1))
+                for m, w in enumerate(((l.get("review") or {}).get("words") or [])):
+                    put(w, "%s-wr%02d.mp3" % (lid, m + 1))
             for n, st in enumerate(l.get("stories") or []):
                 for m, line in enumerate(st.get("lines") or []):
                     put(line, "%s-h%02d-%02d.mp3" % (lid, n + 1, m + 1))

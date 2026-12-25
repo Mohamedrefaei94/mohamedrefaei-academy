@@ -5373,7 +5373,7 @@
      },
      {
       "ar": "أُفَضِّلُ أَنْ أَمْشِيَ بَعْدَ العَصْرِ.",
-      "en": "I prefer to walk after the afternoon."
+      "en": "I prefer to walk after the afternoon prayer."
      },
      {
       "ar": "أَتَمَنَّى أَنْ أُسَافِرَ إِلَى مَكَّةَ.",
@@ -32368,8 +32368,7 @@
      "lines": [
       {
        "ar": "كَمْ مَرَّةً تَغْسِلُ أَسْنَانَكَ؟",
-       "en": "How many times do you wash your teeth?",
-       "audio": "b1-19-s03.mp3"
+       "en": "How many times do you wash your teeth?"
       },
       {
        "ar": "ثَلَاثَ مَرَّاتٍ فِي اليَوْمِ.",

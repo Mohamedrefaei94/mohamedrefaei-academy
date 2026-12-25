@@ -790,7 +790,7 @@
       },
       {
        "ar": "أَبْوَابُ المَدْرَسَةِ تُفْتَحُ فِي الصَّبَاحِ، وَتُغْلَقُ بَعْدَ العَصْرِ.",
-       "en": "The doors of the school open in the morning, and close after the afternoon."
+       "en": "The doors of the school open in the morning, and close after the afternoon prayer."
       },
       {
        "ar": "نُحِبُّ مَدْرَسَتَنَا وَنُحَافِظُ عَلَى نَظَافَتِهَا.",
@@ -1224,35 +1224,43 @@
     "words": [
      {
       "ar": "كِتَاب",
-      "en": "a book"
+      "en": "a book",
+      "audio": "a2-01-wr01.mp3"
      },
      {
       "ar": "بَيْت",
-      "en": "a house"
+      "en": "a house",
+      "audio": "a2-01-wr02.mp3"
      },
      {
       "ar": "طَالِب",
-      "en": "a student"
+      "en": "a student",
+      "audio": "a2-01-wr03.mp3"
      },
      {
       "ar": "مَسْجِد",
-      "en": "a mosque"
+      "en": "a mosque",
+      "audio": "a2-01-wr04.mp3"
      },
      {
       "ar": "مُعَلِّم",
-      "en": "a teacher"
+      "en": "a teacher",
+      "audio": "a2-01-wr05.mp3"
      },
      {
       "ar": "مَدْرَسَة",
-      "en": "a school"
+      "en": "a school",
+      "audio": "a2-01-wr06.mp3"
      },
      {
       "ar": "يَد",
-      "en": "a hand"
+      "en": "a hand",
+      "audio": "a2-01-wr07.mp3"
      },
      {
       "ar": "قَرْيَة",
-      "en": "a village"
+      "en": "a village",
+      "audio": "a2-01-wr08.mp3"
      }
     ]
    },
@@ -1341,52 +1349,62 @@
      {
       "ar": "طُلَّاب",
       "en": "students",
-      "pron": "ṭullāb"
+      "pron": "ṭullāb",
+      "audio": "a2-01-m01.mp3"
      },
      {
       "ar": "مَجْلِس",
       "en": "a gathering",
-      "pron": "majlis"
+      "pron": "majlis",
+      "audio": "a2-01-m02.mp3"
      },
      {
       "ar": "مِصْبَاح",
       "en": "a lamp",
-      "pron": "miṣbāḥ"
+      "pron": "miṣbāḥ",
+      "audio": "a2-01-m03.mp3"
      },
      {
       "ar": "العَابِد",
       "en": "the worshipper",
-      "pron": "al-ʿābid"
+      "pron": "al-ʿābid",
+      "audio": "a2-01-m04.mp3"
      },
      {
       "ar": "يُقَاطِعُ",
       "en": "he interrupts",
-      "pron": "yuqāṭiʿu"
+      "pron": "yuqāṭiʿu",
+      "audio": "a2-01-m05.mp3"
      },
      {
       "ar": "ازْدَادَ",
       "en": "he increased",
-      "pron": "azdāda"
+      "pron": "azdāda",
+      "audio": "a2-01-m06.mp3"
      },
      {
       "ar": "طَالِبَانِ",
       "en": "two students",
-      "pron": "ṭālibāni"
+      "pron": "ṭālibāni",
+      "audio": "a2-01-m07.mp3"
      },
      {
       "ar": "مُعَلِّمَات",
       "en": "female teachers",
-      "pron": "muʿallimāt"
+      "pron": "muʿallimāt",
+      "audio": "a2-01-m08.mp3"
      },
      {
       "ar": "يَسْأَلُ",
       "en": "he asks",
-      "pron": "yasʾalu"
+      "pron": "yasʾalu",
+      "audio": "a2-01-m09.mp3"
      },
      {
       "ar": "يَجْلِسُ",
       "en": "he sits",
-      "pron": "yajlisu"
+      "pron": "yajlisu",
+      "audio": "a2-01-m10.mp3"
      }
     ],
     "lesson": [
@@ -2701,7 +2719,7 @@
      },
      {
       "ar": "وَالْكَذُوبُ قَلِيلٌ، وَالصَّادِقُ أَمِينٌ يُوثَقُ بِهِ.",
-      "en": "The liar is little, and the truthful man is trustworthy and relied upon."
+      "en": "The habitual liar is of little account, and the truthful man is trustworthy and relied upon."
      },
      {
       "ar": "وَكَانَ النَّبِيُّ ﷺ أَحْسَنَ النَّاسِ خُلُقًا، لَطِيفًا هَادِئًا صَبُورًا.",
@@ -2989,35 +3007,43 @@
     "words": [
      {
       "ar": "طَالِب",
-      "en": "a student"
+      "en": "a student",
+      "audio": "a2-02-wr01.mp3"
      },
      {
       "ar": "مُعَلِّم",
-      "en": "a teacher"
+      "en": "a teacher",
+      "audio": "a2-02-wr02.mp3"
      },
      {
       "ar": "كَبِير",
-      "en": "big"
+      "en": "big",
+      "audio": "a2-02-wr03.mp3"
      },
      {
       "ar": "جَدِيد",
-      "en": "new"
+      "en": "new",
+      "audio": "a2-02-wr04.mp3"
      },
      {
       "ar": "قَدِيم",
-      "en": "old"
+      "en": "old",
+      "audio": "a2-02-wr05.mp3"
      },
      {
       "ar": "جَمِيل",
-      "en": "beautiful"
+      "en": "beautiful",
+      "audio": "a2-02-wr06.mp3"
      },
      {
       "ar": "مَسْجِد",
-      "en": "a mosque"
+      "en": "a mosque",
+      "audio": "a2-02-wr07.mp3"
      },
      {
       "ar": "مَاء",
-      "en": "water"
+      "en": "water",
+      "audio": "a2-02-wr08.mp3"
      }
     ]
    },
@@ -3110,52 +3136,62 @@
      {
       "ar": "أَخْلَاق",
       "en": "manners",
-      "pron": "akhlāq"
+      "pron": "akhlāq",
+      "audio": "a2-02-m01.mp3"
      },
      {
       "ar": "حَلِيم",
       "en": "forbearing",
-      "pron": "ḥalīm"
+      "pron": "ḥalīm",
+      "audio": "a2-02-m02.mp3"
      },
      {
       "ar": "عَجُول",
       "en": "hasty",
-      "pron": "ʿajūl"
+      "pron": "ʿajūl",
+      "audio": "a2-02-m03.mp3"
      },
      {
       "ar": "سَخِيّ",
       "en": "generous",
-      "pron": "sakhiyy"
+      "pron": "sakhiyy",
+      "audio": "a2-02-m04.mp3"
      },
      {
       "ar": "يَمْنَعُ",
       "en": "he withholds",
-      "pron": "yamnaʿu"
+      "pron": "yamnaʿu",
+      "audio": "a2-02-m05.mp3"
      },
      {
       "ar": "جَبَان",
       "en": "cowardly",
-      "pron": "jabān"
+      "pron": "jabān",
+      "audio": "a2-02-m06.mp3"
      },
      {
       "ar": "قَوِيّ",
       "en": "strong",
-      "pron": "qawiyy"
+      "pron": "qawiyy",
+      "audio": "a2-02-m07.mp3"
      },
      {
       "ar": "ضَعِيف",
       "en": "weak",
-      "pron": "ḍaʿīf"
+      "pron": "ḍaʿīf",
+      "audio": "a2-02-m08.mp3"
      },
      {
       "ar": "يَغْضَبُ",
       "en": "he becomes angry",
-      "pron": "yaghḍabu"
+      "pron": "yaghḍabu",
+      "audio": "a2-02-m09.mp3"
      },
      {
       "ar": "يَحْلُمُ",
       "en": "he is forbearing",
-      "pron": "yaḥlumu"
+      "pron": "yaḥlumu",
+      "audio": "a2-02-m10.mp3"
      }
     ],
     "lesson": [
@@ -3181,7 +3217,7 @@
      },
      {
       "ar": "وَالْكَذُوبُ قَلِيلٌ، وَالصَّادِقُ أَمِينٌ يُوثَقُ بِهِ.",
-      "en": "The liar is little, and the truthful man is trustworthy and relied upon."
+      "en": "The habitual liar is of little account, and the truthful man is trustworthy and relied upon."
      },
      {
       "ar": "وَكَانَ النَّبِيُّ ﷺ أَحْسَنَ النَّاسِ خُلُقًا، لَطِيفًا هَادِئًا صَبُورًا.",
@@ -3496,7 +3532,7 @@
     },
     {
      "ar": "وَالْكَذُوبُ قَلِيلٌ، وَالصَّادِقُ أَمِينٌ يُوثَقُ بِهِ.",
-     "en": "The liar is little, and the truthful man is trustworthy and relied upon."
+     "en": "The habitual liar is of little account, and the truthful man is trustworthy and relied upon."
     },
     {
      "ar": "وَكَانَ النَّبِيُّ ﷺ أَحْسَنَ النَّاسِ خُلُقًا، لَطِيفًا هَادِئًا صَبُورًا.",
@@ -3839,7 +3875,7 @@
     },
     {
      "ar": "أَخْرُجُ مِنَ البَيْتِ قَبْلَ الفَجْرِ، وَأَرْجِعُ بَعْدَ العَصْرِ.",
-     "en": "I leave the house before dawn, and return after the afternoon.",
+     "en": "I leave the house before dawn, and return after the afternoon prayer.",
      "audio": "a2-03-s04.mp3"
     }
    ],
@@ -4744,35 +4780,43 @@
     "words": [
      {
       "ar": "بَيْت",
-      "en": "a house"
+      "en": "a house",
+      "audio": "a2-03-wr01.mp3"
      },
      {
       "ar": "مَسْجِد",
-      "en": "a mosque"
+      "en": "a mosque",
+      "audio": "a2-03-wr02.mp3"
      },
      {
       "ar": "مَكْتَب",
-      "en": "a desk"
+      "en": "a desk",
+      "audio": "a2-03-wr03.mp3"
      },
      {
       "ar": "مِفْتَاح",
-      "en": "a key"
+      "en": "a key",
+      "audio": "a2-03-wr04.mp3"
      },
      {
       "ar": "بَاب",
-      "en": "a door"
+      "en": "a door",
+      "audio": "a2-03-wr05.mp3"
      },
      {
       "ar": "كُرْسِيّ",
-      "en": "a chair"
+      "en": "a chair",
+      "audio": "a2-03-wr06.mp3"
      },
      {
       "ar": "حَقِيبَة",
-      "en": "a bag"
+      "en": "a bag",
+      "audio": "a2-03-wr07.mp3"
      },
      {
       "ar": "مَدْرَسَة",
-      "en": "a school"
+      "en": "a school",
+      "audio": "a2-03-wr08.mp3"
      }
     ]
    },
@@ -4861,52 +4905,62 @@
      {
       "ar": "سِرْب",
       "en": "a flock",
-      "pron": "sirb"
+      "pron": "sirb",
+      "audio": "a2-03-m01.mp3"
      },
      {
       "ar": "مُعَافًى",
       "en": "in good health",
-      "pron": "muʿāfan"
+      "pron": "muʿāfan",
+      "audio": "a2-03-m02.mp3"
      },
      {
       "ar": "قُوت",
       "en": "sustenance",
-      "pron": "qūt"
+      "pron": "qūt",
+      "audio": "a2-03-m03.mp3"
      },
      {
       "ar": "حَطَب",
       "en": "firewood",
-      "pron": "ḥaṭab"
+      "pron": "ḥaṭab",
+      "audio": "a2-03-m04.mp3"
      },
      {
       "ar": "الكُوز",
       "en": "the jug",
-      "pron": "al-kūz"
+      "pron": "al-kūz",
+      "audio": "a2-03-m05.mp3"
      },
      {
       "ar": "شَجَرَة",
       "en": "a tree",
-      "pron": "shajara"
+      "pron": "shajara",
+      "audio": "a2-03-m06.mp3"
      },
      {
       "ar": "نَهْر",
       "en": "a river",
-      "pron": "nahr"
+      "pron": "nahr",
+      "audio": "a2-03-m07.mp3"
      },
      {
       "ar": "كُرْسِيّ",
       "en": "a chair",
-      "pron": "kursiyy"
+      "pron": "kursiyy",
+      "audio": "a2-03-m08.mp3"
      },
      {
       "ar": "طَائِر",
       "en": "a bird",
-      "pron": "ṭāʾir"
+      "pron": "ṭāʾir",
+      "audio": "a2-03-m09.mp3"
      },
      {
       "ar": "يُغَنِّي",
       "en": "it sings",
-      "pron": "yughannī"
+      "pron": "yughannī",
+      "audio": "a2-03-m10.mp3"
      }
     ],
     "lesson": [
@@ -6497,35 +6551,43 @@
     "words": [
      {
       "ar": "قَرَأَ",
-      "en": "he read"
+      "en": "he read",
+      "audio": "a2-04-wr01.mp3"
      },
      {
       "ar": "كَتَبَ",
-      "en": "he wrote"
+      "en": "he wrote",
+      "audio": "a2-04-wr02.mp3"
      },
      {
       "ar": "أَكَلَ",
-      "en": "he ate"
+      "en": "he ate",
+      "audio": "a2-04-wr03.mp3"
      },
      {
       "ar": "شَرِبَ",
-      "en": "he drank"
+      "en": "he drank",
+      "audio": "a2-04-wr04.mp3"
      },
      {
       "ar": "فَتَحَ",
-      "en": "he opened"
+      "en": "he opened",
+      "audio": "a2-04-wr05.mp3"
      },
      {
       "ar": "حَمَلَ",
-      "en": "he carried"
+      "en": "he carried",
+      "audio": "a2-04-wr06.mp3"
      },
      {
       "ar": "رَأَى",
-      "en": "he saw"
+      "en": "he saw",
+      "audio": "a2-04-wr07.mp3"
      },
      {
       "ar": "سَمِعَ",
-      "en": "he heard"
+      "en": "he heard",
+      "audio": "a2-04-wr08.mp3"
      }
     ]
    },
@@ -6614,52 +6676,62 @@
      {
       "ar": "أَمَانَة",
       "en": "trustworthiness",
-      "pron": "amāna"
+      "pron": "amāna",
+      "audio": "a2-04-m01.mp3"
      },
      {
       "ar": "يَحْفَظُ",
       "en": "he keeps",
-      "pron": "yaḥfaẓu"
+      "pron": "yaḥfaẓu",
+      "audio": "a2-04-m02.mp3"
      },
      {
       "ar": "يَرُدُّ",
       "en": "he returns",
-      "pron": "yaruddu"
+      "pron": "yaruddu",
+      "audio": "a2-04-m03.mp3"
      },
      {
       "ar": "خِيَانَة",
       "en": "betrayal",
-      "pron": "khiyāna"
+      "pron": "khiyāna",
+      "audio": "a2-04-m04.mp3"
      },
      {
       "ar": "خَلَاق",
       "en": "character",
-      "pron": "khalāq"
+      "pron": "khalāq",
+      "audio": "a2-04-m05.mp3"
      },
      {
       "ar": "ائْتَمَنَكَ",
       "en": "he trusted you",
-      "pron": "iʾtamanaka"
+      "pron": "iʾtamanaka",
+      "audio": "a2-04-m06.mp3"
      },
      {
       "ar": "الصَّادِق",
       "en": "the truthful",
-      "pron": "aṣ-ṣādiq"
+      "pron": "aṣ-ṣādiq",
+      "audio": "a2-04-m07.mp3"
      },
      {
       "ar": "الأَمِين",
       "en": "the trustworthy",
-      "pron": "al-amīn"
+      "pron": "al-amīn",
+      "audio": "a2-04-m08.mp3"
      },
      {
       "ar": "مَال",
       "en": "wealth",
-      "pron": "māl"
+      "pron": "māl",
+      "audio": "a2-04-m09.mp3"
      },
      {
       "ar": "يُضِيعُ",
       "en": "he loses",
-      "pron": "yuḍīʿu"
+      "pron": "yuḍīʿu",
+      "audio": "a2-04-m10.mp3"
      }
     ],
     "lesson": [
@@ -7332,7 +7404,7 @@
     },
     {
      "ar": "أَنَا مُتَفَرِّغٌ بَعْدَ العَصْرِ.",
-     "en": "I am free after the afternoon.",
+     "en": "I am free after the afternoon prayer.",
      "audio": "a2-05-s03.mp3"
     },
     {
@@ -8215,35 +8287,43 @@
     "words": [
      {
       "ar": "وَقْت",
-      "en": "time"
+      "en": "time",
+      "audio": "a2-05-wr01.mp3"
      },
      {
       "ar": "سَاعَة",
-      "en": "hour"
+      "en": "hour",
+      "audio": "a2-05-wr02.mp3"
      },
      {
       "ar": "يَوْم",
-      "en": "day"
+      "en": "day",
+      "audio": "a2-05-wr03.mp3"
      },
      {
       "ar": "دَقِيقَة",
-      "en": "minute"
+      "en": "minute",
+      "audio": "a2-05-wr04.mp3"
      },
      {
       "ar": "غَدًا",
-      "en": "tomorrow"
+      "en": "tomorrow",
+      "audio": "a2-05-wr05.mp3"
      },
      {
       "ar": "أَمْسِ",
-      "en": "yesterday"
+      "en": "yesterday",
+      "audio": "a2-05-wr06.mp3"
      },
      {
       "ar": "مَسْجِد",
-      "en": "a mosque"
+      "en": "a mosque",
+      "audio": "a2-05-wr07.mp3"
      },
      {
       "ar": "دَرْس",
-      "en": "a lesson"
+      "en": "a lesson",
+      "audio": "a2-05-wr08.mp3"
      }
     ]
    },
@@ -8332,52 +8412,62 @@
      {
       "ar": "مَغْبُون",
       "en": "cheated, at a loss",
-      "pron": "maghbūn"
+      "pron": "maghbūn",
+      "audio": "a2-05-m01.mp3"
      },
      {
       "ar": "الفَرَاغ",
       "en": "free time",
-      "pron": "al-farāgh"
+      "pron": "al-farāgh",
+      "audio": "a2-05-m02.mp3"
      },
      {
       "ar": "أَخْلَفَ",
       "en": "he broke a promise",
-      "pron": "akhlafa"
+      "pron": "akhlafa",
+      "audio": "a2-05-m03.mp3"
      },
      {
       "ar": "اؤْتُمِنَ",
       "en": "he was trusted",
-      "pron": "uʾtumina"
+      "pron": "uʾtumina",
+      "audio": "a2-05-m04.mp3"
      },
      {
       "ar": "عُهُود",
       "en": "covenants",
-      "pron": "ʿuhūd"
+      "pron": "ʿuhūd",
+      "audio": "a2-05-m05.mp3"
      },
      {
       "ar": "الوَقْت",
       "en": "time",
-      "pron": "al-waqt"
+      "pron": "al-waqt",
+      "audio": "a2-05-m06.mp3"
      },
      {
       "ar": "الصِّحَّة",
       "en": "health",
-      "pron": "aṣ-ṣiḥḥa"
+      "pron": "aṣ-ṣiḥḥa",
+      "audio": "a2-05-m07.mp3"
      },
      {
       "ar": "مِيعَاد",
       "en": "an appointment",
-      "pron": "mīʿād"
+      "pron": "mīʿād",
+      "audio": "a2-05-m08.mp3"
      },
      {
       "ar": "يَحْضُرُ",
       "en": "he attends",
-      "pron": "yaḥḍuru"
+      "pron": "yaḥḍuru",
+      "audio": "a2-05-m09.mp3"
      },
      {
       "ar": "يَتَأَخَّرُ",
       "en": "he is late",
-      "pron": "yataʾakhkharu"
+      "pron": "yataʾakhkharu",
+      "audio": "a2-05-m10.mp3"
      }
     ],
     "lesson": [
@@ -9918,35 +10008,43 @@
     "words": [
      {
       "ar": "بَيْت",
-      "en": "a house"
+      "en": "a house",
+      "audio": "a2-06-wr01.mp3"
      },
      {
       "ar": "بَلَد",
-      "en": "a country"
+      "en": "a country",
+      "audio": "a2-06-wr02.mp3"
      },
      {
       "ar": "سَفَر",
-      "en": "travel"
+      "en": "travel",
+      "audio": "a2-06-wr03.mp3"
      },
      {
       "ar": "وَقْت",
-      "en": "time"
+      "en": "time",
+      "audio": "a2-06-wr04.mp3"
      },
      {
       "ar": "حَقِيبَة",
-      "en": "a bag"
+      "en": "a bag",
+      "audio": "a2-06-wr05.mp3"
      },
      {
       "ar": "بَاب",
-      "en": "a door"
+      "en": "a door",
+      "audio": "a2-06-wr06.mp3"
      },
      {
       "ar": "مَسَافَة",
-      "en": "a distance"
+      "en": "a distance",
+      "audio": "a2-06-wr07.mp3"
      },
      {
       "ar": "مُسَافِر",
-      "en": "a traveller"
+      "en": "a traveller",
+      "audio": "a2-06-wr08.mp3"
      }
     ]
    },
@@ -9976,7 +10074,7 @@
       },
       {
        "ar": "فَلَمَّا وَصَلَ سَأَلَ عَنْ مَسْجِدِ الْجَامِعَةِ وَعَنْ مَكْتَبَتِهَا.",
-       "en": "When he arrived he asked about the university mosque and its library."
+       "en": "When he arrived he asked about the main mosque and its library."
       },
       {
        "ar": "وَبَدَأَ يَقْرَأُ وَيَسْأَلُ حَتَّى صَارَ عَالِمًا.",
@@ -10039,52 +10137,62 @@
      {
       "ar": "مَشَقَّة",
       "en": "hardship",
-      "pron": "mashaqqa"
+      "pron": "mashaqqa",
+      "audio": "a2-06-m01.mp3"
      },
      {
       "ar": "قِطْعَة",
       "en": "a piece",
-      "pron": "qiṭʿa"
+      "pron": "qiṭʿa",
+      "audio": "a2-06-m02.mp3"
      },
      {
       "ar": "يُوَدِّعُ",
       "en": "he bids farewell",
-      "pron": "yuwaddiʿu"
+      "pron": "yuwaddiʿu",
+      "audio": "a2-06-m03.mp3"
      },
      {
       "ar": "سَفِير",
       "en": "an envoy",
-      "pron": "safīr"
+      "pron": "safīr",
+      "audio": "a2-06-m04.mp3"
      },
      {
       "ar": "الغُرْبَة",
       "en": "estrangement",
-      "pron": "al-ghurba"
+      "pron": "al-ghurba",
+      "audio": "a2-06-m05.mp3"
      },
      {
       "ar": "يُبْرِزُ",
       "en": "he brings out",
-      "pron": "yubrizu"
+      "pron": "yubrizu",
+      "audio": "a2-06-m06.mp3"
      },
      {
       "ar": "سَفَر",
       "en": "travel",
-      "pron": "safar"
+      "pron": "safar",
+      "audio": "a2-06-m07.mp3"
      },
      {
       "ar": "يَرْجِعُ",
       "en": "he returns",
-      "pron": "yarjiʿu"
+      "pron": "yarjiʿu",
+      "audio": "a2-06-m08.mp3"
      },
      {
       "ar": "يُسَافِرُ",
       "en": "he travels",
-      "pron": "yusāfiru"
+      "pron": "yusāfiru",
+      "audio": "a2-06-m09.mp3"
      },
      {
       "ar": "بَلَد",
       "en": "a country",
-      "pron": "balad"
+      "pron": "balad",
+      "audio": "a2-06-m10.mp3"
      }
     ],
     "lesson": [
@@ -11644,35 +11752,43 @@
     "words": [
      {
       "ar": "صِحَّة",
-      "en": "health"
+      "en": "health",
+      "audio": "a2-07-wr01.mp3"
      },
      {
       "ar": "نَوْم",
-      "en": "sleep"
+      "en": "sleep",
+      "audio": "a2-07-wr02.mp3"
      },
      {
       "ar": "مَاء",
-      "en": "water"
+      "en": "water",
+      "audio": "a2-07-wr03.mp3"
      },
      {
       "ar": "طَعَام",
-      "en": "food"
+      "en": "food",
+      "audio": "a2-07-wr04.mp3"
      },
      {
       "ar": "مَسْجِد",
-      "en": "a mosque"
+      "en": "a mosque",
+      "audio": "a2-07-wr05.mp3"
      },
      {
       "ar": "بَيْت",
-      "en": "a house"
+      "en": "a house",
+      "audio": "a2-07-wr06.mp3"
      },
      {
       "ar": "يَوْم",
-      "en": "a day"
+      "en": "a day",
+      "audio": "a2-07-wr07.mp3"
      },
      {
       "ar": "مَوْعِد",
-      "en": "an appointment"
+      "en": "an appointment",
+      "audio": "a2-07-wr08.mp3"
      }
     ]
    },
@@ -11761,52 +11877,62 @@
      {
       "ar": "عَانَى",
       "en": "he suffered",
-      "pron": "ʿānā"
+      "pron": "ʿānā",
+      "audio": "a2-07-m01.mp3"
      },
      {
       "ar": "عِيَادَة",
       "en": "visiting the sick",
-      "pron": "ʿiyāda"
+      "pron": "ʿiyāda",
+      "audio": "a2-07-m02.mp3"
      },
      {
       "ar": "يُكَفِّرُ",
       "en": "it expiates",
-      "pron": "yukaffiru"
+      "pron": "yukaffiru",
+      "audio": "a2-07-m03.mp3"
      },
      {
       "ar": "سَبَب",
       "en": "a means",
-      "pron": "sabab"
+      "pron": "sabab",
+      "audio": "a2-07-m04.mp3"
      },
      {
       "ar": "قَدْر",
       "en": "value, decree",
-      "pron": "qadr"
+      "pron": "qadr",
+      "audio": "a2-07-m05.mp3"
      },
      {
       "ar": "يَتَدَاوَى",
       "en": "he takes medicine",
-      "pron": "yatadāwā"
+      "pron": "yatadāwā",
+      "audio": "a2-07-m06.mp3"
      },
      {
       "ar": "الصِّحَّة",
       "en": "health",
-      "pron": "aṣ-ṣiḥḥa"
+      "pron": "aṣ-ṣiḥḥa",
+      "audio": "a2-07-m07.mp3"
      },
      {
       "ar": "مَرِيض",
       "en": "ill",
-      "pron": "marīḍ"
+      "pron": "marīḍ",
+      "audio": "a2-07-m08.mp3"
      },
      {
       "ar": "يَشْكُرُ",
       "en": "he thanks",
-      "pron": "yashkuru"
+      "pron": "yashkuru",
+      "audio": "a2-07-m09.mp3"
      },
      {
       "ar": "دَوَاء",
       "en": "medicine",
-      "pron": "dawāʾ"
+      "pron": "dawāʾ",
+      "audio": "a2-07-m10.mp3"
      }
     ],
     "lesson": [
@@ -13347,35 +13473,43 @@
     "words": [
      {
       "ar": "عَمَل",
-      "en": "work"
+      "en": "work",
+      "audio": "a2-08-wr01.mp3"
      },
      {
       "ar": "مَكْتَب",
-      "en": "an office"
+      "en": "an office",
+      "audio": "a2-08-wr02.mp3"
      },
      {
       "ar": "مُدِير",
-      "en": "a manager"
+      "en": "a manager",
+      "audio": "a2-08-wr03.mp3"
      },
      {
       "ar": "رَاتِب",
-      "en": "a salary"
+      "en": "a salary",
+      "audio": "a2-08-wr04.mp3"
      },
      {
       "ar": "اِجْتِمَاع",
-      "en": "a meeting"
+      "en": "a meeting",
+      "audio": "a2-08-wr05.mp3"
      },
      {
       "ar": "مَشْرُوع",
-      "en": "a project"
+      "en": "a project",
+      "audio": "a2-08-wr06.mp3"
      },
      {
       "ar": "شَرِكَة",
-      "en": "a company"
+      "en": "a company",
+      "audio": "a2-08-wr07.mp3"
      },
      {
       "ar": "خِبْرَة",
-      "en": "experience"
+      "en": "experience",
+      "audio": "a2-08-wr08.mp3"
      }
     ]
    },
@@ -13464,52 +13598,62 @@
      {
       "ar": "إِتْقَان",
       "en": "doing well",
-      "pron": "itqān"
+      "pron": "itqān",
+      "audio": "a2-08-m01.mp3"
      },
      {
       "ar": "كَدّ",
       "en": "toil",
-      "pron": "kadd"
+      "pron": "kadd",
+      "audio": "a2-08-m02.mp3"
      },
      {
       "ar": "يَظْلِمُ",
       "en": "he wrongs",
-      "pron": "yaẓlimu"
+      "pron": "yaẓlimu",
+      "audio": "a2-08-m03.mp3"
      },
      {
       "ar": "عَهْد",
       "en": "a covenant",
-      "pron": "ʿahd"
+      "pron": "ʿahd",
+      "audio": "a2-08-m04.mp3"
      },
      {
       "ar": "رُفِعَ",
       "en": "he was raised",
-      "pron": "rufiʿa"
+      "pron": "rufiʿa",
+      "audio": "a2-08-m05.mp3"
      },
      {
       "ar": "حَلَاوَة",
       "en": "sweetness",
-      "pron": "ḥalāwa"
+      "pron": "ḥalāwa",
+      "audio": "a2-08-m06.mp3"
      },
      {
       "ar": "عَمَل",
       "en": "work",
-      "pron": "ʿamal"
+      "pron": "ʿamal",
+      "audio": "a2-08-m07.mp3"
      },
      {
       "ar": "مِهْنَة",
       "en": "a craft",
-      "pron": "mihna"
+      "pron": "mihna",
+      "audio": "a2-08-m08.mp3"
      },
      {
       "ar": "صِدْق",
       "en": "truthfulness",
-      "pron": "ṣidq"
+      "pron": "ṣidq",
+      "audio": "a2-08-m09.mp3"
      },
      {
       "ar": "أَجِير",
       "en": "a hired worker",
-      "pron": "ajīr"
+      "pron": "ajīr",
+      "audio": "a2-08-m10.mp3"
      }
     ],
     "lesson": [
@@ -14113,7 +14257,7 @@
      },
      {
       "ar": "أَسْتَمِعُ إِلَى الدَّرْسِ بَعْدَ العَصْرِ.",
-      "en": "I listen to the lesson after the afternoon."
+      "en": "I listen to the lesson after the afternoon prayer."
      },
      {
       "ar": "أَرْسُمُ شَجَرَةً بِقَلَمٍ رَصَاصٍ.",
@@ -14415,7 +14559,7 @@
       },
       {
        "ar": "نَعَمْ، غَدًا بَعْدَ العَصْرِ فِي النَّادِي.",
-       "en": "Yes, tomorrow after the afternoon at the club."
+       "en": "Yes, tomorrow after the afternoon prayer at the club."
       },
       {
        "ar": "سَآتِي إِنْ شَاءَ اللهُ.",
@@ -14462,7 +14606,7 @@
        "en": "When is the match?",
        "answer": {
         "ar": "غَدًا بَعْدَ العَصْرِ فِي النَّادِي.",
-        "en": "Tomorrow after the afternoon at the club."
+        "en": "Tomorrow after the afternoon prayer at the club."
        }
       }
      ]
@@ -14766,7 +14910,7 @@
       "en": "Play that contains strength and activity has no prohibition and no sin in it."
      },
      {
-      "ar": "وَقَالَ ﷺ: لَا سَبَقَ إِلَّا فِي نَضْلٍ أَوْ خِفٍّ أَوْ حَافِرٍ.",
+      "ar": "وَقَالَ ﷺ: لَا سَبَقَ إِلَّا فِي نَضْلٍ أَوْ خُفٍّ أَوْ حَافِرٍ.",
       "en": "He ﷺ said: no wager except in archery, or a camel race, or a horse race."
      },
      {
@@ -14849,7 +14993,7 @@
       "ar": "فِي أَيِّ شَيْءٍ يَكُونُ السَّبَقُ؟",
       "en": "In what is a wager allowed?",
       "answer": {
-       "ar": "فِي نَضْلٍ أَوْ خِفٍّ أَوْ حَافِرٍ.",
+       "ar": "فِي نَضْلٍ أَوْ خُفٍّ أَوْ حَافِرٍ.",
        "en": "In archery, a camel race or a horse race."
       }
      },
@@ -14942,7 +15086,7 @@
       },
       "answer": {
        "ar": "هِوَايَتِي القِرَاءَةُ، أَقْرَأُ بَعْدَ العَصْرِ.",
-       "en": "My hobby is reading; I read after the afternoon."
+       "en": "My hobby is reading; I read after the afternoon prayer."
       }
      },
      {
@@ -15043,35 +15187,43 @@
     "words": [
      {
       "ar": "وَقْت",
-      "en": "time"
+      "en": "time",
+      "audio": "a2-09-wr01.mp3"
      },
      {
       "ar": "لَعِب",
-      "en": "playing"
+      "en": "playing",
+      "audio": "a2-09-wr02.mp3"
      },
      {
       "ar": "قِرَاءَة",
-      "en": "reading"
+      "en": "reading",
+      "audio": "a2-09-wr03.mp3"
      },
      {
       "ar": "حَدِيقَة",
-      "en": "a garden"
+      "en": "a garden",
+      "audio": "a2-09-wr04.mp3"
      },
      {
       "ar": "صَدِيق",
-      "en": "a friend"
+      "en": "a friend",
+      "audio": "a2-09-wr05.mp3"
      },
      {
       "ar": "يَوْم",
-      "en": "a day"
+      "en": "a day",
+      "audio": "a2-09-wr06.mp3"
      },
      {
       "ar": "مَسْجِد",
-      "en": "a mosque"
+      "en": "a mosque",
+      "audio": "a2-09-wr07.mp3"
      },
      {
       "ar": "بَيْت",
-      "en": "a house"
+      "en": "a house",
+      "audio": "a2-09-wr08.mp3"
      }
     ]
    },
@@ -15160,52 +15312,62 @@
      {
       "ar": "مُبَاح",
       "en": "permitted",
-      "pron": "mubāḥ"
+      "pron": "mubāḥ",
+      "audio": "a2-09-m01.mp3"
      },
      {
       "ar": "حِرَاب",
       "en": "spears",
-      "pron": "ḥirāb"
+      "pron": "ḥirāb",
+      "audio": "a2-09-m02.mp3"
      },
      {
       "ar": "نَضْل",
       "en": "archery",
-      "pron": "naḍl"
+      "pron": "naḍl",
+      "audio": "a2-09-m03.mp3"
      },
      {
       "ar": "خِفّ",
       "en": "lightness",
-      "pron": "khiff"
+      "pron": "khiff",
+      "audio": "a2-09-m04.mp3"
      },
      {
       "ar": "حَافِر",
       "en": "hoof",
-      "pron": "ḥāfir"
+      "pron": "ḥāfir",
+      "audio": "a2-09-m05.mp3"
      },
      {
       "ar": "لَغْو",
       "en": "idle talk",
-      "pron": "laghw"
+      "pron": "laghw",
+      "audio": "a2-09-m06.mp3"
      },
      {
       "ar": "لَعِب",
       "en": "play",
-      "pron": "laʿib"
+      "pron": "laʿib",
+      "audio": "a2-09-m07.mp3"
      },
      {
       "ar": "رَاحَة",
       "en": "rest",
-      "pron": "rāḥa"
+      "pron": "rāḥa",
+      "audio": "a2-09-m08.mp3"
      },
      {
       "ar": "يُقَوِّي",
       "en": "he strengthens",
-      "pron": "yuqawwī"
+      "pron": "yuqawwī",
+      "audio": "a2-09-m09.mp3"
      },
      {
       "ar": "الفَرَاغ",
       "en": "free time",
-      "pron": "al-farāgh"
+      "pron": "al-farāgh",
+      "audio": "a2-09-m10.mp3"
      }
     ],
     "lesson": [
@@ -15226,7 +15388,7 @@
       "en": "Play that contains strength and activity has no prohibition and no sin in it."
      },
      {
-      "ar": "وَقَالَ ﷺ: لَا سَبَقَ إِلَّا فِي نَضْلٍ أَوْ خِفٍّ أَوْ حَافِرٍ.",
+      "ar": "وَقَالَ ﷺ: لَا سَبَقَ إِلَّا فِي نَضْلٍ أَوْ خُفٍّ أَوْ حَافِرٍ.",
       "en": "He ﷺ said: no wager except in archery, or a camel race, or a horse race."
      },
      {
@@ -15292,7 +15454,7 @@
       },
       "options": [],
       "answer": {
-       "ar": "فِي نَضْلٍ أَوْ خِفٍّ أَوْ حَافِرٍ.",
+       "ar": "فِي نَضْلٍ أَوْ خُفٍّ أَوْ حَافِرٍ.",
        "en": "In archery, a camel race or a horse race."
       }
      },
@@ -15416,7 +15578,7 @@
      },
      "answer": {
       "ar": "هِوَايَتِي القِرَاءَةُ، أَقْرَأُ بَعْدَ العَصْرِ.",
-      "en": "My hobby is reading; I read after the afternoon."
+      "en": "My hobby is reading; I read after the afternoon prayer."
      }
     },
     {
@@ -15522,7 +15684,7 @@
      "en": "Play that contains strength and activity has no prohibition and no sin in it."
     },
     {
-     "ar": "وَقَالَ ﷺ: لَا سَبَقَ إِلَّا فِي نَضْلٍ أَوْ خِفٍّ أَوْ حَافِرٍ.",
+     "ar": "وَقَالَ ﷺ: لَا سَبَقَ إِلَّا فِي نَضْلٍ أَوْ خُفٍّ أَوْ حَافِرٍ.",
      "en": "He ﷺ said: no wager except in archery, or a camel race, or a horse race."
     },
     {
@@ -16725,35 +16887,43 @@
     "words": [
      {
       "ar": "يَقْرَأُ",
-      "en": "he reads"
+      "en": "he reads",
+      "audio": "a2-10-wr01.mp3"
      },
      {
       "ar": "يَكْتُبُ",
-      "en": "he writes"
+      "en": "he writes",
+      "audio": "a2-10-wr02.mp3"
      },
      {
       "ar": "يَأْكُلُ",
-      "en": "he eats"
+      "en": "he eats",
+      "audio": "a2-10-wr03.mp3"
      },
      {
       "ar": "يَشْرَبُ",
-      "en": "he drinks"
+      "en": "he drinks",
+      "audio": "a2-10-wr04.mp3"
      },
      {
       "ar": "الآنَ",
-      "en": "now"
+      "en": "now",
+      "audio": "a2-10-wr05.mp3"
      },
      {
       "ar": "مَشْغُول",
-      "en": "busy"
+      "en": "busy",
+      "audio": "a2-10-wr06.mp3"
      },
      {
       "ar": "بَاب",
-      "en": "a door"
+      "en": "a door",
+      "audio": "a2-10-wr07.mp3"
      },
      {
       "ar": "غُرْفَة",
-      "en": "a room"
+      "en": "a room",
+      "audio": "a2-10-wr08.mp3"
      }
     ]
    },
@@ -16838,52 +17008,62 @@
      {
       "ar": "أَدْوَم",
       "en": "most constant",
-      "pron": "adwam"
+      "pron": "adwam",
+      "audio": "a2-10-m01.mp3"
      },
      {
       "ar": "مُنْقَطِع",
       "en": "stopping",
-      "pron": "munqaṭiʿ"
+      "pron": "munqaṭiʿ",
+      "audio": "a2-10-m02.mp3"
      },
      {
       "ar": "يَغْفُلُ",
       "en": "he is heedless",
-      "pron": "yaghfulu"
+      "pron": "yaghfulu",
+      "audio": "a2-10-m03.mp3"
      },
      {
       "ar": "حَاضِر",
       "en": "present",
-      "pron": "ḥāḍir"
+      "pron": "ḥāḍir",
+      "audio": "a2-10-m04.mp3"
      },
      {
       "ar": "ذَاكِر",
       "en": "remembering",
-      "pron": "dhākir"
+      "pron": "dhākir",
+      "audio": "a2-10-m05.mp3"
      },
      {
       "ar": "لَغْو",
       "en": "idle talk",
-      "pron": "laghw"
+      "pron": "laghw",
+      "audio": "a2-10-m06.mp3"
      },
      {
       "ar": "يَعْمَلُ",
       "en": "he works",
-      "pron": "yaʿmalu"
+      "pron": "yaʿmalu",
+      "audio": "a2-10-m07.mp3"
      },
      {
       "ar": "يَسْتَرِيحُ",
       "en": "he rests",
-      "pron": "yastarīḥu"
+      "pron": "yastarīḥu",
+      "audio": "a2-10-m08.mp3"
      },
      {
       "ar": "يَرَاهُ",
       "en": "He sees him",
-      "pron": "yarāhu"
+      "pron": "yarāhu",
+      "audio": "a2-10-m09.mp3"
      },
      {
       "ar": "نَائِم",
       "en": "sleeping",
-      "pron": "nāʾim"
+      "pron": "nāʾim",
+      "audio": "a2-10-m10.mp3"
      }
     ],
     "lesson": [
@@ -17983,7 +18163,7 @@
       },
       {
        "ar": "وَكَانَ جَارُنَا مَرِيضًا، فَزُرْنَاهُ بَعْدَ العَصْرِ.",
-       "en": "Our neighbour was ill, so we visited him after the afternoon."
+       "en": "Our neighbour was ill, so we visited him after the afternoon prayer."
       },
       {
        "ar": "فَأَمْسَى سَعِيدًا بِزِيَارَتِنَا، وَقَالَ: لَيْسَ الدَّوَاءُ وَحْدَهُ شِفَاءً.",
@@ -18387,35 +18567,43 @@
     "words": [
      {
       "ar": "جَوّ",
-      "en": "weather"
+      "en": "weather",
+      "audio": "a2-11-wr01.mp3"
      },
      {
       "ar": "بَارِد",
-      "en": "cold"
+      "en": "cold",
+      "audio": "a2-11-wr02.mp3"
      },
      {
       "ar": "حَارّ",
-      "en": "hot"
+      "en": "hot",
+      "audio": "a2-11-wr03.mp3"
      },
      {
       "ar": "مَرِيض",
-      "en": "ill"
+      "en": "ill",
+      "audio": "a2-11-wr04.mp3"
      },
      {
       "ar": "طَالِب",
-      "en": "a student"
+      "en": "a student",
+      "audio": "a2-11-wr05.mp3"
      },
      {
       "ar": "مَسْجِد",
-      "en": "a mosque"
+      "en": "a mosque",
+      "audio": "a2-11-wr06.mp3"
      },
      {
       "ar": "أَب",
-      "en": "a father"
+      "en": "a father",
+      "audio": "a2-11-wr07.mp3"
      },
      {
       "ar": "يَوْم",
-      "en": "a day"
+      "en": "a day",
+      "audio": "a2-11-wr08.mp3"
      }
     ]
    },
@@ -18504,52 +18692,62 @@
      {
       "ar": "الدُّنْيَا",
       "en": "this world",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-11-m01.mp3"
      },
      {
       "ar": "الآخِرَة",
       "en": "the hereafter",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-11-m02.mp3"
      },
      {
       "ar": "غَرِيب",
       "en": "a stranger",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-11-m03.mp3"
      },
      {
       "ar": "عَابِرُ سَبِيلٍ",
       "en": "a traveller on a road",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-11-m04.mp3"
      },
      {
       "ar": "يَمْرَضُ",
       "en": "he becomes ill",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-11-m05.mp3"
      },
      {
       "ar": "صِحَّة",
       "en": "health",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-11-m06.mp3"
      },
      {
       "ar": "يَصِيرُ",
       "en": "he becomes",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-11-m07.mp3"
      },
      {
       "ar": "يُصْبِحُ",
       "en": "he becomes in the morning",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-11-m08.mp3"
      },
      {
       "ar": "يُمْسِي",
       "en": "he becomes in the evening",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-11-m09.mp3"
      },
      {
       "ar": "عَمَل",
       "en": "a deed",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-11-m10.mp3"
      }
     ],
     "lesson": [
@@ -20051,35 +20249,43 @@
     "words": [
      {
       "ar": "عِلْم",
-      "en": "knowledge"
+      "en": "knowledge",
+      "audio": "a2-12-wr01.mp3"
      },
      {
       "ar": "صَبْر",
-      "en": "patience"
+      "en": "patience",
+      "audio": "a2-12-wr02.mp3"
      },
      {
       "ar": "خَيْر",
-      "en": "good"
+      "en": "good",
+      "audio": "a2-12-wr03.mp3"
      },
      {
       "ar": "حَقّ",
-      "en": "truth"
+      "en": "truth",
+      "audio": "a2-12-wr04.mp3"
      },
      {
       "ar": "نُور",
-      "en": "light"
+      "en": "light",
+      "audio": "a2-12-wr05.mp3"
      },
      {
       "ar": "صِدْق",
-      "en": "truthfulness"
+      "en": "truthfulness",
+      "audio": "a2-12-wr06.mp3"
      },
      {
       "ar": "أَمَانَة",
-      "en": "trust"
+      "en": "trust",
+      "audio": "a2-12-wr07.mp3"
      },
      {
       "ar": "قَلْب",
-      "en": "a heart"
+      "en": "a heart",
+      "audio": "a2-12-wr08.mp3"
      }
     ]
    },
@@ -20168,52 +20374,62 @@
      {
       "ar": "بَعَثَ",
       "en": "he sent",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-12-m01.mp3"
      },
      {
       "ar": "دَاعِيَة",
       "en": "one who calls to Islam",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-12-m02.mp3"
      },
      {
       "ar": "رِفْق",
       "en": "gentleness",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-12-m03.mp3"
      },
      {
       "ar": "شَهَادَة",
       "en": "testimony",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-12-m04.mp3"
      },
      {
       "ar": "فَرَضَ",
       "en": "he made obligatory",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-12-m05.mp3"
      },
      {
       "ar": "أَطَاعَ",
       "en": "he obeyed",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-12-m06.mp3"
      },
      {
       "ar": "عَلَّمَ",
       "en": "he taught",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-12-m07.mp3"
      },
      {
       "ar": "قَوْم",
       "en": "a people",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-12-m08.mp3"
      },
      {
       "ar": "يَدْعُو",
       "en": "he calls",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-12-m09.mp3"
      },
      {
       "ar": "يَأْتِي",
       "en": "he comes",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-12-m10.mp3"
      }
     ],
     "lesson": [
@@ -21780,35 +21996,43 @@
     "words": [
      {
       "ar": "أَدَب",
-      "en": "manners"
+      "en": "manners",
+      "audio": "a2-13-wr01.mp3"
      },
      {
       "ar": "لُطْف",
-      "en": "kindness"
+      "en": "kindness",
+      "audio": "a2-13-wr02.mp3"
      },
      {
       "ar": "صَوْت",
-      "en": "a voice"
+      "en": "a voice",
+      "audio": "a2-13-wr03.mp3"
      },
      {
       "ar": "كَلِمَة",
-      "en": "a word"
+      "en": "a word",
+      "audio": "a2-13-wr04.mp3"
      },
      {
       "ar": "صَبْر",
-      "en": "patience"
+      "en": "patience",
+      "audio": "a2-13-wr05.mp3"
      },
      {
       "ar": "مُعَلِّم",
-      "en": "a teacher"
+      "en": "a teacher",
+      "audio": "a2-13-wr06.mp3"
      },
      {
       "ar": "مَسْجِد",
-      "en": "a mosque"
+      "en": "a mosque",
+      "audio": "a2-13-wr07.mp3"
      },
      {
       "ar": "شُكْر",
-      "en": "thanks"
+      "en": "thanks",
+      "audio": "a2-13-wr08.mp3"
      }
     ]
    },
@@ -21897,52 +22121,62 @@
      {
       "ar": "الغَضَب",
       "en": "anger",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-13-m01.mp3"
      },
      {
       "ar": "يَسْكُتْ",
       "en": "he is silent",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-13-m02.mp3"
      },
      {
       "ar": "يُتْعِبُ",
       "en": "he tires",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-13-m03.mp3"
      },
      {
       "ar": "الكَلِمَة",
       "en": "a word",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-13-m04.mp3"
      },
      {
       "ar": "الطَّيِّبَة",
       "en": "the good, the kind",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-13-m05.mp3"
      },
      {
       "ar": "صَدَقَة",
       "en": "a charity",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-13-m06.mp3"
      },
      {
       "ar": "يَسْتَأْذِنُ",
       "en": "he asks permission",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-13-m07.mp3"
      },
      {
       "ar": "الإِذْن",
       "en": "permission",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-13-m08.mp3"
      },
      {
       "ar": "يُقَاطِعُ",
       "en": "he interrupts",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-13-m09.mp3"
      },
      {
       "ar": "مَعْذِرَة",
       "en": "excuse me",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-13-m10.mp3"
      }
     ],
     "lesson": [
@@ -23516,35 +23750,43 @@
     "words": [
      {
       "ar": "غَدًا",
-      "en": "tomorrow"
+      "en": "tomorrow",
+      "audio": "a2-14-wr01.mp3"
      },
      {
       "ar": "المُسْتَقْبَل",
-      "en": "the future"
+      "en": "the future",
+      "audio": "a2-14-wr02.mp3"
      },
      {
       "ar": "خُطَّة",
-      "en": "a plan"
+      "en": "a plan",
+      "audio": "a2-14-wr03.mp3"
      },
      {
       "ar": "أَمَل",
-      "en": "hope"
+      "en": "hope",
+      "audio": "a2-14-wr04.mp3"
      },
      {
       "ar": "الجَامِعَة",
-      "en": "the university"
+      "en": "the university",
+      "audio": "a2-14-wr05.mp3"
      },
      {
       "ar": "الطَّبِيب",
-      "en": "the doctor"
+      "en": "the doctor",
+      "audio": "a2-14-wr06.mp3"
      },
      {
       "ar": "الرِّحْلَة",
-      "en": "the trip"
+      "en": "the trip",
+      "audio": "a2-14-wr07.mp3"
      },
      {
       "ar": "أَجْتَهِدُ",
-      "en": "I strive"
+      "en": "I strive",
+      "audio": "a2-14-wr08.mp3"
      }
     ]
    },
@@ -23633,52 +23875,62 @@
      {
       "ar": "احْرِصْ",
       "en": "be eager",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-14-m01.mp3"
      },
      {
       "ar": "يَنْفَعُكَ",
       "en": "benefits you",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-14-m02.mp3"
      },
      {
       "ar": "اسْتَعِنْ",
       "en": "seek help",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-14-m03.mp3"
      },
      {
       "ar": "لَا تَعْجَزْ",
       "en": "do not be incapable",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-14-m04.mp3"
      },
      {
       "ar": "غَدًا",
       "en": "tomorrow",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-14-m05.mp3"
      },
      {
       "ar": "يُؤَجِّلُ",
       "en": "he postpones",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-14-m06.mp3"
      },
      {
       "ar": "أَدْوَمُهَا",
       "en": "the most constant",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-14-m07.mp3"
      },
      {
       "ar": "أَجْتَهِدُ",
       "en": "I strive",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-14-m08.mp3"
      },
      {
       "ar": "التَّوْفِيق",
       "en": "success granted by Allah",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-14-m09.mp3"
      },
      {
       "ar": "المُسْتَقْبَل",
       "en": "the future",
-      "pron": ""
+      "pron": "",
+      "audio": "a2-14-m10.mp3"
      }
     ],
     "lesson": [
@@ -24961,7 +25213,7 @@
      },
      {
       "ar": "وَالَّذِي يَزُورُ المَرِيضَ يَدْعُو لَهُ النَّاسُ بِالخَيْرِ.",
-      "en": "The one who visits the sick, people pray good for him."
+      "en": "People pray for good for the one who visits the sick."
      },
      {
       "ar": "وَالَّتِي تُعَلِّمُ أَوْلَادَهَا الخَيْرَ لَهَا أَجْرٌ كَبِيرٌ.",
@@ -25225,35 +25477,43 @@
     "words": [
      {
       "ar": "الَّذِي",
-      "en": "who (m.)"
+      "en": "who (m.)",
+      "audio": "a2-15-wr01.mp3"
      },
      {
       "ar": "الَّتِي",
-      "en": "who (f.)"
+      "en": "who (f.)",
+      "audio": "a2-15-wr02.mp3"
      },
      {
       "ar": "العِلْم",
-      "en": "knowledge"
+      "en": "knowledge",
+      "audio": "a2-15-wr03.mp3"
      },
      {
       "ar": "القُرْآن",
-      "en": "the Quran"
+      "en": "the Quran",
+      "audio": "a2-15-wr04.mp3"
      },
      {
       "ar": "الجَار",
-      "en": "the neighbour"
+      "en": "the neighbour",
+      "audio": "a2-15-wr05.mp3"
      },
      {
       "ar": "الطَّبِيب",
-      "en": "the doctor"
+      "en": "the doctor",
+      "audio": "a2-15-wr06.mp3"
      },
      {
       "ar": "الحَقْل",
-      "en": "the field"
+      "en": "the field",
+      "audio": "a2-15-wr07.mp3"
      },
      {
       "ar": "يَحْفَظُ",
-      "en": "he memorises"
+      "en": "he memorises",
+      "audio": "a2-15-wr08.mp3"
      }
     ]
    },
@@ -25266,7 +25526,7 @@
      "lines": [
       {
        "ar": "كَانَ فِي الْحَيِّ شَابٌّ يَجْمَعُ الصِّبْيَانَ فِي الْمَسْجِدِ بَعْدَ الْعَصْرِ.",
-       "en": "In the district was a young man who gathered the children in the mosque after the afternoon."
+       "en": "In the district was a young man who gathered the children in the mosque after the afternoon prayer."
       },
       {
        "ar": "يُعَلِّمُهُمُ الْقُرْآنَ وَالْحُرُوفَ.",
@@ -25314,7 +25574,7 @@
        "en": "Where did the young man gather the children?",
        "answer": {
         "ar": "فِي الْمَسْجِدِ بَعْدَ الْعَصْرِ.",
-        "en": "In the mosque after the afternoon."
+        "en": "In the mosque after the afternoon prayer."
        }
       },
       {
@@ -25342,52 +25602,62 @@
      {
       "ar": "خَيْرُكُمْ",
       "en": "the best of you",
-      "pron": "khayrukum"
+      "pron": "khayrukum",
+      "audio": "a2-15-m01.mp3"
      },
      {
       "ar": "تَعَلَّمَ",
       "en": "he learned",
-      "pron": "taʿallama"
+      "pron": "taʿallama",
+      "audio": "a2-15-m02.mp3"
      },
      {
       "ar": "عَلَّمَ",
       "en": "he taught",
-      "pron": "ʿallama"
+      "pron": "ʿallama",
+      "audio": "a2-15-m03.mp3"
      },
      {
       "ar": "سَلِمَ",
       "en": "he was safe",
-      "pron": "salima"
+      "pron": "salima",
+      "audio": "a2-15-m04.mp3"
      },
      {
       "ar": "اللِّسَان",
       "en": "the tongue",
-      "pron": "al-lisān"
+      "pron": "al-lisān",
+      "audio": "a2-15-m05.mp3"
      },
      {
       "ar": "اليَد",
       "en": "the hand",
-      "pron": "al-yad"
+      "pron": "al-yad",
+      "audio": "a2-15-m06.mp3"
      },
      {
       "ar": "حَاجَة",
       "en": "a need",
-      "pron": "ḥāja"
+      "pron": "ḥāja",
+      "audio": "a2-15-m07.mp3"
      },
      {
       "ar": "المَرِيض",
       "en": "the sick one",
-      "pron": "al-marīḍ"
+      "pron": "al-marīḍ",
+      "audio": "a2-15-m08.mp3"
      },
      {
       "ar": "الرَّحْمَة",
       "en": "mercy",
-      "pron": "ar-raḥma"
+      "pron": "ar-raḥma",
+      "audio": "a2-15-m09.mp3"
      },
      {
       "ar": "أَجْر",
       "en": "a reward",
-      "pron": "ajr"
+      "pron": "ajr",
+      "audio": "a2-15-m10.mp3"
      }
     ],
     "lesson": [
@@ -25417,7 +25687,7 @@
      },
      {
       "ar": "وَالَّذِي يَزُورُ المَرِيضَ يَدْعُو لَهُ النَّاسُ بِالخَيْرِ.",
-      "en": "The one who visits the sick, people pray good for him."
+      "en": "People pray for good for the one who visits the sick."
      },
      {
       "ar": "وَالَّتِي تُعَلِّمُ أَوْلَادَهَا الخَيْرَ لَهَا أَجْرٌ كَبِيرٌ.",
@@ -25713,7 +25983,7 @@
     },
     {
      "ar": "وَالَّذِي يَزُورُ المَرِيضَ يَدْعُو لَهُ النَّاسُ بِالخَيْرِ.",
-     "en": "The one who visits the sick, people pray good for him."
+     "en": "People pray for good for the one who visits the sick."
     },
     {
      "ar": "وَالَّتِي تُعَلِّمُ أَوْلَادَهَا الخَيْرَ لَهَا أَجْرٌ كَبِيرٌ.",
@@ -26960,35 +27230,43 @@
     "words": [
      {
       "ar": "وَ",
-      "en": "and"
+      "en": "and",
+      "audio": "a2-16-wr01.mp3"
      },
      {
       "ar": "ثُمَّ",
-      "en": "then"
+      "en": "then",
+      "audio": "a2-16-wr02.mp3"
      },
      {
       "ar": "أَوْ",
-      "en": "or"
+      "en": "or",
+      "audio": "a2-16-wr03.mp3"
      },
      {
       "ar": "لَكِنْ",
-      "en": "but"
+      "en": "but",
+      "audio": "a2-16-wr04.mp3"
      },
      {
       "ar": "السُّوق",
-      "en": "the market"
+      "en": "the market",
+      "audio": "a2-16-wr05.mp3"
      },
      {
       "ar": "الخُبْز",
-      "en": "bread"
+      "en": "bread",
+      "audio": "a2-16-wr06.mp3"
      },
      {
       "ar": "الحَلِيب",
-      "en": "milk"
+      "en": "milk",
+      "audio": "a2-16-wr07.mp3"
      },
      {
       "ar": "الثَّوْب",
-      "en": "the garment"
+      "en": "the garment",
+      "audio": "a2-16-wr08.mp3"
      }
     ]
    },
@@ -27073,52 +27351,62 @@
      {
       "ar": "الْبُنْيَان",
       "en": "a building",
-      "pron": "al-bunyān"
+      "pron": "al-bunyān",
+      "audio": "a2-16-m01.mp3"
      },
      {
       "ar": "يَشُدُّ",
       "en": "he strengthens",
-      "pron": "yashuddu"
+      "pron": "yashuddu",
+      "audio": "a2-16-m02.mp3"
      },
      {
       "ar": "الْجَسَد",
       "en": "the body",
-      "pron": "al-jasad"
+      "pron": "al-jasad",
+      "audio": "a2-16-m03.mp3"
      },
      {
       "ar": "عُضْو",
       "en": "a limb",
-      "pron": "ʿuḍw"
+      "pron": "ʿuḍw",
+      "audio": "a2-16-m04.mp3"
      },
      {
       "ar": "تَدَاعَى",
       "en": "it answered together",
-      "pron": "tadāʿā"
+      "pron": "tadāʿā",
+      "audio": "a2-16-m05.mp3"
      },
      {
       "ar": "نَفَّسَ",
       "en": "he relieved",
-      "pron": "naffasa"
+      "pron": "naffasa",
+      "audio": "a2-16-m06.mp3"
      },
      {
       "ar": "كُرْبَة",
       "en": "a hardship",
-      "pron": "kurba"
+      "pron": "kurba",
+      "audio": "a2-16-m07.mp3"
      },
      {
       "ar": "التَّعَاوُن",
       "en": "cooperation",
-      "pron": "at-taʿāwun"
+      "pron": "at-taʿāwun",
+      "audio": "a2-16-m08.mp3"
      },
      {
       "ar": "الأَهَمّ",
       "en": "the most important",
-      "pron": "al-ahamm"
+      "pron": "al-ahamm",
+      "audio": "a2-16-m09.mp3"
      },
      {
       "ar": "يُسَاعِدُ",
       "en": "he helps",
-      "pron": "yusāʿidu"
+      "pron": "yusāʿidu",
+      "audio": "a2-16-m10.mp3"
      }
     ],
     "lesson": [
@@ -28746,56 +29034,64 @@
     "words": [
      {
       "ar": "مَاذَا",
-      "en": "what"
+      "en": "what",
+      "audio": "a2-17-wr01.mp3"
      },
      {
       "ar": "أَيْنَ",
-      "en": "where"
+      "en": "where",
+      "audio": "a2-17-wr02.mp3"
      },
      {
       "ar": "مَتَى",
-      "en": "when"
+      "en": "when",
+      "audio": "a2-17-wr03.mp3"
      },
      {
       "ar": "كَيْفَ",
-      "en": "how"
+      "en": "how",
+      "audio": "a2-17-wr04.mp3"
      },
      {
       "ar": "السَّاعَة",
-      "en": "the hour"
+      "en": "the hour",
+      "audio": "a2-17-wr05.mp3"
      },
      {
       "ar": "اليَوْم",
-      "en": "the day"
+      "en": "the day",
+      "audio": "a2-17-wr06.mp3"
      },
      {
       "ar": "الطَّرِيق",
-      "en": "the road"
+      "en": "the road",
+      "audio": "a2-17-wr07.mp3"
      },
      {
       "ar": "قَرِيب",
-      "en": "near"
+      "en": "near",
+      "audio": "a2-17-wr08.mp3"
      }
     ]
    },
    "stories": [
     {
      "title": {
-      "ar": "الجَارُ",
-      "en": "The neighbour"
+      "ar": "حُسْنُ الجِوَارِ",
+      "en": "Good neighbourliness"
      },
      "lines": [
       {
-       "ar": "سَأَلَ رَجُلٌ النَّبِيَّ ﷺ: كَيْفَ أَعْرِفُ مَنْ يُحِبُّنِي؟",
-       "en": "A man asked the Prophet ﷺ: how do I know who loves me?"
+       "ar": "كَانَ فِي الحَيِّ جَارَانِ، أَحَدُهُمَا يُحْسِنُ إِلَى جَارِهِ، وَالآخَرُ يُؤْذِيهِ.",
+       "en": "In the district were two neighbours: one did good to his neighbour, and the other harmed him."
       },
       {
-       "ar": "فَقَالَ: انْظُرْ إِلَى جَارِكَ، فَإِنْ كَانَ يَحْفَظُكَ فَأَنْتَ مَحْبُوبٌ.",
-       "en": "He said: look at your neighbour; if he protects you, then you are loved."
+       "ar": "فَكَانَ النَّاسُ يُحِبُّونَ الأَوَّلَ وَيُثْنُونَ عَلَيْهِ، وَيَبْعُدُونَ عَنِ الثَّانِي.",
+       "en": "People loved the first and praised him, and kept away from the second."
       },
       {
-       "ar": "وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ.",
-       "en": "He said, peace be upon him: Gabriel kept advising me about the neighbour until I thought he would make him an heir.",
+       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ.",
+       "en": "The Prophet ﷺ said: Gabriel kept advising me about the neighbour until I thought he would make him an heir.",
        "source": {
         "ar": "صحيح البخاري ٦٠١٥",
         "en": "Sahih al-Bukhari 6015",
@@ -28803,12 +29099,8 @@
        }
       },
       {
-       "ar": "فَمَنْ أَحْسَنَ إِلَى جَارِهِ أَحَبَّهُ النَّاسُ.",
-       "en": "Whoever does good to his neighbour, people love him."
-      },
-      {
-       "ar": "وَمَنْ آذَى جَارَهُ أَبْعَدَهُ النَّاسُ.",
-       "en": "And whoever harms his neighbour, people keep away from him."
+       "ar": "فَمَنْ أَحْسَنَ إِلَى جَارِهِ أَحَبَّهُ النَّاسُ، وَمَنْ آذَى جَارَهُ أَبْعَدَهُ النَّاسُ.",
+       "en": "Whoever does good to his neighbour, people love him; and whoever harms his neighbour, people keep away from him."
       }
      ],
      "takeaway": {
@@ -28817,29 +29109,29 @@
      },
      "glossary": [
       {
-       "ar": "يَحْفَظُكَ",
-       "en": "protects you"
+       "ar": "يُحْسِنُ",
+       "en": "does good"
+      },
+      {
+       "ar": "يُؤْذِيهِ",
+       "en": "harms him"
       },
       {
        "ar": "سَيُوَرِّثُهُ",
        "en": "he will make him an heir"
-      },
-      {
-       "ar": "آذَى",
-       "en": "he harmed"
       }
      ],
      "questions": [
       {
-       "ar": "عَنْ مَاذَا سَأَلَ الرَّجُلُ؟",
-       "en": "What did the man ask about?",
+       "ar": "كَمْ جَارًا فِي الحَكَايَةِ؟",
+       "en": "How many neighbours are in the story?",
        "answer": {
-        "ar": "كَيْفَ يَعْرِفُ مَنْ يُحِبُّهُ.",
-        "en": "How he knows who loves him."
+        "ar": "جَارَانِ.",
+        "en": "Two neighbours."
        }
       },
       {
-       "ar": "مَا وَصِيَّةُ جِبْرِيلَ فِي الْحَدِيثِ؟",
+       "ar": "مَا وَصِيَّةُ جِبْرِيلَ فِي الحَدِيثِ؟",
        "en": "What was Gabriel's advice in the hadith?",
        "answer": {
         "ar": "بِالْجَارِ.",
@@ -28863,52 +29155,62 @@
      {
       "ar": "أَعْرَابِيّ",
       "en": "a bedouin",
-      "pron": "aʿrābiyy"
+      "pron": "aʿrābiyy",
+      "audio": "a2-17-m01.mp3"
      },
      {
       "ar": "السَّاعَة",
       "en": "the Hour",
-      "pron": "as-sāʿa"
+      "pron": "as-sāʿa",
+      "audio": "a2-17-m02.mp3"
      },
      {
       "ar": "أَعْدَدْتَ",
       "en": "you prepared",
-      "pron": "aʿdadt"
+      "pron": "aʿdadt",
+      "audio": "a2-17-m03.mp3"
      },
      {
       "ar": "الصِّيَام",
       "en": "fasting",
-      "pron": "aṣ-ṣiyām"
+      "pron": "aṣ-ṣiyām",
+      "audio": "a2-17-m04.mp3"
      },
      {
       "ar": "أُحِبُّ",
       "en": "I love",
-      "pron": "uḥibbu"
+      "pron": "uḥibbu",
+      "audio": "a2-17-m05.mp3"
      },
      {
       "ar": "اسْتَعَنْتَ",
       "en": "you sought help",
-      "pron": "istaʿant"
+      "pron": "istaʿant",
+      "audio": "a2-17-m06.mp3"
      },
      {
       "ar": "نَكْتُمُ",
       "en": "we hide",
-      "pron": "naktumu"
+      "pron": "naktumu",
+      "audio": "a2-17-m07.mp3"
      },
      {
       "ar": "نُجِيبُ",
       "en": "we answer",
-      "pron": "nujību"
+      "pron": "nujību",
+      "audio": "a2-17-m08.mp3"
      },
      {
       "ar": "أَعْلَمُ",
       "en": "I know",
-      "pron": "aʿlamu"
+      "pron": "aʿlamu",
+      "audio": "a2-17-m09.mp3"
      },
      {
       "ar": "يَعْنِيكَ",
       "en": "concerns you",
-      "pron": "yaʿnīk"
+      "pron": "yaʿnīk",
+      "audio": "a2-17-m10.mp3"
      }
     ],
     "lesson": [
@@ -30569,43 +30871,51 @@
     "words": [
      {
       "ar": "القِرَاءَة",
-      "en": "reading"
+      "en": "reading",
+      "audio": "a2-18-wr01.mp3"
      },
      {
       "ar": "الكِتَابَة",
-      "en": "writing"
+      "en": "writing",
+      "audio": "a2-18-wr02.mp3"
      },
      {
       "ar": "الدَّفْتَر",
-      "en": "the notebook"
+      "en": "the notebook",
+      "audio": "a2-18-wr03.mp3"
      },
      {
       "ar": "القَلَم",
-      "en": "the pen"
+      "en": "the pen",
+      "audio": "a2-18-wr04.mp3"
      },
      {
       "ar": "الصَّفْحَة",
-      "en": "the page"
+      "en": "the page",
+      "audio": "a2-18-wr05.mp3"
      },
      {
       "ar": "مَدْرَسَة",
-      "en": "a school"
+      "en": "a school",
+      "audio": "a2-18-wr06.mp3"
      },
      {
       "ar": "بِنْت",
-      "en": "a daughter"
+      "en": "a daughter",
+      "audio": "a2-18-wr07.mp3"
      },
      {
       "ar": "حَدِيقَة",
-      "en": "a garden"
+      "en": "a garden",
+      "audio": "a2-18-wr08.mp3"
      }
     ]
    },
    "stories": [
     {
      "title": {
-      "ar": "الطُّهُورُ شَطْرُ الْإِيمَانِ",
-      "en": "Purification is half of faith"
+      "ar": "رَجُلٌ تَعَلَّمَ الطَّهَارَةَ",
+      "en": "A man who learned purity"
      },
      "lines": [
       {
@@ -30682,52 +30992,62 @@
      {
       "ar": "اقْرَأْ",
       "en": "read!",
-      "pron": "iqraʾ"
+      "pron": "iqraʾ",
+      "audio": "a2-18-m01.mp3"
      },
      {
       "ar": "حَرْف",
       "en": "a letter",
-      "pron": "ḥarf"
+      "pron": "ḥarf",
+      "audio": "a2-18-m02.mp3"
      },
      {
       "ar": "حَسَنَة",
       "en": "a good deed",
-      "pron": "ḥasana"
+      "pron": "ḥasana",
+      "audio": "a2-18-m03.mp3"
      },
      {
       "ar": "تُضَاعَفُ",
       "en": "it is multiplied",
-      "pron": "tuḍāʿafu"
+      "pron": "tuḍāʿafu",
+      "audio": "a2-18-m04.mp3"
      },
      {
       "ar": "بَلِّغُوا",
       "en": "convey",
-      "pron": "ballighū"
+      "pron": "ballighū",
+      "audio": "a2-18-m05.mp3"
      },
      {
       "ar": "آيَة",
       "en": "a verse",
-      "pron": "āya"
+      "pron": "āya",
+      "audio": "a2-18-m06.mp3"
      },
      {
       "ar": "يَحْفَظُ",
       "en": "he preserves",
-      "pron": "yaḥfaẓu"
+      "pron": "yaḥfaẓu",
+      "audio": "a2-18-m07.mp3"
      },
      {
       "ar": "يُصَحِّحُ",
       "en": "he corrects",
-      "pron": "yuṣaḥḥiḥu"
+      "pron": "yuṣaḥḥiḥu",
+      "audio": "a2-18-m08.mp3"
      },
      {
       "ar": "نَافِع",
       "en": "useful",
-      "pron": "nāfiʿ"
+      "pron": "nāfiʿ",
+      "audio": "a2-18-m09.mp3"
      },
      {
       "ar": "دَفْتَر",
       "en": "a notebook",
-      "pron": "daftar"
+      "pron": "daftar",
+      "audio": "a2-18-m10.mp3"
      }
     ],
     "lesson": [
@@ -32088,7 +32408,7 @@
       "en": "The traveller does not harm the people of the hotel, and no one harms him."
      },
      {
-      "ar": "وَالْأَمَانَةُ أَسَاسٌ: لَا يَأْخُذُ إِلَّا مَا اتَّفَقَ عَلَيْهِ، وَلَا يَمْشِي بِلَا دَفْعٍ.",
+      "ar": "وَالْأَمَانَةُ أَسَاسٌ: لَا يَأْخُذُ إِلَّا مَا اتَّفَقَ عَلَيْهِ، وَلَا يَخْرُجُ بِلَا دَفْعٍ.",
       "en": "Trustworthiness is the foundation: he takes only what was agreed, and does not leave without paying."
      },
      {
@@ -32183,7 +32503,7 @@
       "ar": "كَيْفَ يَحْفَظُ المُسَافِرُ الأَمَانَةَ؟",
       "en": "How does the traveller keep trustworthiness?",
       "answer": {
-       "ar": "لَا يَأْخُذُ إِلَّا مَا اتَّفَقَ عَلَيْهِ، وَلَا يَمْشِي بِلَا دَفْعٍ.",
+       "ar": "لَا يَأْخُذُ إِلَّا مَا اتَّفَقَ عَلَيْهِ، وَلَا يَخْرُجُ بِلَا دَفْعٍ.",
        "en": "He takes only what was agreed and does not leave without paying."
       }
      },
@@ -32389,35 +32709,43 @@
     "words": [
      {
       "ar": "الفُنْدُوق",
-      "en": "the hotel"
+      "en": "the hotel",
+      "audio": "a2-19-wr01.mp3"
      },
      {
       "ar": "الغُرْفَة",
-      "en": "the room"
+      "en": "the room",
+      "audio": "a2-19-wr02.mp3"
      },
      {
       "ar": "اللَّيْلَة",
-      "en": "the night"
+      "en": "the night",
+      "audio": "a2-19-wr03.mp3"
      },
      {
       "ar": "الثَّمَن",
-      "en": "the price"
+      "en": "the price",
+      "audio": "a2-19-wr04.mp3"
      },
      {
       "ar": "الفَاتُورَة",
-      "en": "the bill"
+      "en": "the bill",
+      "audio": "a2-19-wr05.mp3"
      },
      {
       "ar": "الأَمَانَة",
-      "en": "trustworthiness"
+      "en": "trustworthiness",
+      "audio": "a2-19-wr06.mp3"
      },
      {
       "ar": "حَلَال",
-      "en": "lawful"
+      "en": "lawful",
+      "audio": "a2-19-wr07.mp3"
      },
      {
       "ar": "مُرِيح",
-      "en": "comfortable"
+      "en": "comfortable",
+      "audio": "a2-19-wr08.mp3"
      }
     ]
    },
@@ -32506,52 +32834,62 @@
      {
       "ar": "سَافَرَ",
       "en": "he travelled",
-      "pron": "sāfara"
+      "pron": "sāfara",
+      "audio": "a2-19-m01.mp3"
      },
      {
       "ar": "حَجَزَ",
       "en": "he booked",
-      "pron": "ḥajaza"
+      "pron": "ḥajaza",
+      "audio": "a2-19-m02.mp3"
      },
      {
       "ar": "أَحَلّ",
       "en": "most lawful",
-      "pron": "aḥall"
+      "pron": "aḥall",
+      "audio": "a2-19-m03.mp3"
      },
      {
       "ar": "يَغُشُّ",
       "en": "he deceives",
-      "pron": "yaghushshu"
+      "pron": "yaghushshu",
+      "audio": "a2-19-m04.mp3"
      },
      {
       "ar": "عَيْب",
       "en": "a fault",
-      "pron": "ʿayb"
+      "pron": "ʿayb",
+      "audio": "a2-19-m05.mp3"
      },
      {
       "ar": "ضَرَر",
       "en": "harm",
-      "pron": "ḍarar"
+      "pron": "ḍarar",
+      "audio": "a2-19-m06.mp3"
      },
      {
       "ar": "ضِرَار",
       "en": "reciprocating harm",
-      "pron": "ḍirār"
+      "pron": "ḍirār",
+      "audio": "a2-19-m07.mp3"
      },
      {
       "ar": "أَمَانَة",
       "en": "trustworthiness",
-      "pron": "amāna"
+      "pron": "amāna",
+      "audio": "a2-19-m08.mp3"
      },
      {
       "ar": "يُسْرِفُ",
       "en": "he wastes",
-      "pron": "yusrifu"
+      "pron": "yusrifu",
+      "audio": "a2-19-m09.mp3"
      },
      {
       "ar": "يَشْكُرُهُ",
       "en": "he thanks Him",
-      "pron": "yashkuruhu"
+      "pron": "yashkuruhu",
+      "audio": "a2-19-m10.mp3"
      }
     ],
     "lesson": [
@@ -32590,7 +32928,7 @@
       "en": "The traveller does not harm the people of the hotel, and no one harms him."
      },
      {
-      "ar": "وَالْأَمَانَةُ أَسَاسٌ: لَا يَأْخُذُ إِلَّا مَا اتَّفَقَ عَلَيْهِ، وَلَا يَمْشِي بِلَا دَفْعٍ.",
+      "ar": "وَالْأَمَانَةُ أَسَاسٌ: لَا يَأْخُذُ إِلَّا مَا اتَّفَقَ عَلَيْهِ، وَلَا يَخْرُجُ بِلَا دَفْعٍ.",
       "en": "Trustworthiness is the foundation: he takes only what was agreed, and does not leave without paying."
      },
      {
@@ -32681,7 +33019,7 @@
       },
       "options": [],
       "answer": {
-       "ar": "لَا يَأْخُذُ إِلَّا مَا اتَّفَقَ عَلَيْهِ، وَلَا يَمْشِي بِلَا دَفْعٍ.",
+       "ar": "لَا يَأْخُذُ إِلَّا مَا اتَّفَقَ عَلَيْهِ، وَلَا يَخْرُجُ بِلَا دَفْعٍ.",
        "en": "He takes only what was agreed and does not leave without paying."
       }
      },
@@ -32938,7 +33276,7 @@
      "en": "The traveller does not harm the people of the hotel, and no one harms him."
     },
     {
-     "ar": "وَالْأَمَانَةُ أَسَاسٌ: لَا يَأْخُذُ إِلَّا مَا اتَّفَقَ عَلَيْهِ، وَلَا يَمْشِي بِلَا دَفْعٍ.",
+     "ar": "وَالْأَمَانَةُ أَسَاسٌ: لَا يَأْخُذُ إِلَّا مَا اتَّفَقَ عَلَيْهِ، وَلَا يَخْرُجُ بِلَا دَفْعٍ.",
      "en": "Trustworthiness is the foundation: he takes only what was agreed, and does not leave without paying."
     },
     {
@@ -34227,35 +34565,43 @@
     "words": [
      {
       "ar": "المَصْرِف",
-      "en": "the bank"
+      "en": "the bank",
+      "audio": "a2-20-wr01.mp3"
      },
      {
       "ar": "الحِسَاب",
-      "en": "the account"
+      "en": "the account",
+      "audio": "a2-20-wr02.mp3"
      },
      {
       "ar": "النُّقُود",
-      "en": "money"
+      "en": "money",
+      "audio": "a2-20-wr03.mp3"
      },
      {
       "ar": "القَرْض",
-      "en": "the loan"
+      "en": "the loan",
+      "audio": "a2-20-wr04.mp3"
      },
      {
       "ar": "الدَّيْن",
-      "en": "the debt"
+      "en": "the debt",
+      "audio": "a2-20-wr05.mp3"
      },
      {
       "ar": "الرِّبَا",
-      "en": "interest"
+      "en": "interest",
+      "audio": "a2-20-wr06.mp3"
      },
      {
       "ar": "أَمِين",
-      "en": "trustworthy"
+      "en": "trustworthy",
+      "audio": "a2-20-wr07.mp3"
      },
      {
       "ar": "يُسَاوِي",
-      "en": "equals"
+      "en": "equals",
+      "audio": "a2-20-wr08.mp3"
      }
     ]
    },
@@ -34339,52 +34685,62 @@
      {
       "ar": "قَرْض",
       "en": "a loan",
-      "pron": "qarḍ"
+      "pron": "qarḍ",
+      "audio": "a2-20-m01.mp3"
      },
      {
       "ar": "الرِّبَا",
       "en": "interest",
-      "pron": "ar-ribā"
+      "pron": "ar-ribā",
+      "audio": "a2-20-m02.mp3"
      },
      {
       "ar": "لَعَنَ",
       "en": "he cursed",
-      "pron": "laʿana"
+      "pron": "laʿana",
+      "audio": "a2-20-m03.mp3"
      },
      {
       "ar": "آكِلَهُ",
       "en": "its taker",
-      "pron": "ākilahu"
+      "pron": "ākilahu",
+      "audio": "a2-20-m04.mp3"
      },
      {
       "ar": "مُوكِلَهُ",
       "en": "its payer",
-      "pron": "mūkilahu"
+      "pron": "mūkilahu",
+      "audio": "a2-20-m05.mp3"
      },
      {
       "ar": "مَطْل",
       "en": "delay in repaying",
-      "pron": "maṭl"
+      "pron": "maṭl",
+      "audio": "a2-20-m06.mp3"
      },
      {
       "ar": "السَّدَاد",
       "en": "repayment",
-      "pron": "as-sadād"
+      "pron": "as-sadād",
+      "audio": "a2-20-m07.mp3"
      },
      {
       "ar": "الدَّائِن",
       "en": "the lender",
-      "pron": "ad-dāʾin"
+      "pron": "ad-dāʾin",
+      "audio": "a2-20-m08.mp3"
      },
      {
       "ar": "المَدِين",
       "en": "the debtor",
-      "pron": "al-madīn"
+      "pron": "al-madīn",
+      "audio": "a2-20-m09.mp3"
      },
      {
       "ar": "القَنَاعَة",
       "en": "contentment",
-      "pron": "al-qanāʿa"
+      "pron": "al-qanāʿa",
+      "audio": "a2-20-m10.mp3"
      }
     ],
     "lesson": [
@@ -36016,35 +36372,43 @@
     "words": [
      {
       "ar": "مُثَنَّى",
-      "en": "dual"
+      "en": "dual",
+      "audio": "a2-21-wr01.mp3"
      },
      {
       "ar": "جَمْع",
-      "en": "plural"
+      "en": "plural",
+      "audio": "a2-21-wr02.mp3"
      },
      {
       "ar": "مَاضِي",
-      "en": "past"
+      "en": "past",
+      "audio": "a2-21-wr03.mp3"
      },
      {
       "ar": "مُضَارِع",
-      "en": "present"
+      "en": "present",
+      "audio": "a2-21-wr04.mp3"
      },
      {
       "ar": "عَدَد",
-      "en": "a number"
+      "en": "a number",
+      "audio": "a2-21-wr05.mp3"
      },
      {
       "ar": "فُنْدُق",
-      "en": "a hotel"
+      "en": "a hotel",
+      "audio": "a2-21-wr06.mp3"
      },
      {
       "ar": "مَصْرِف",
-      "en": "a bank"
+      "en": "a bank",
+      "audio": "a2-21-wr07.mp3"
      },
      {
       "ar": "مُرَاجَعَة",
-      "en": "review"
+      "en": "review",
+      "audio": "a2-21-wr08.mp3"
      }
     ]
    },
@@ -36128,52 +36492,62 @@
      {
       "ar": "أَمَانَة",
       "en": "a trust",
-      "pron": "amāna"
+      "pron": "amāna",
+      "audio": "a2-21-m01.mp3"
      },
      {
       "ar": "صِدْق",
       "en": "truthfulness",
-      "pron": "ṣidq"
+      "pron": "ṣidq",
+      "audio": "a2-21-m02.mp3"
      },
      {
       "ar": "أَدَب",
       "en": "good manners",
-      "pron": "adab"
+      "pron": "adab",
+      "audio": "a2-21-m03.mp3"
      },
      {
       "ar": "عِلْم",
       "en": "knowledge",
-      "pron": "ʿilm"
+      "pron": "ʿilm",
+      "audio": "a2-21-m04.mp3"
      },
      {
       "ar": "وَقْت",
       "en": "time",
-      "pron": "waqt"
+      "pron": "waqt",
+      "audio": "a2-21-m05.mp3"
      },
      {
       "ar": "خُلَاصَة",
       "en": "summary",
-      "pron": "khulāṣa"
+      "pron": "khulāṣa",
+      "audio": "a2-21-m06.mp3"
      },
      {
       "ar": "طُمَأْنِينَة",
       "en": "tranquillity",
-      "pron": "ṭumaʾnīna"
+      "pron": "ṭumaʾnīna",
+      "audio": "a2-21-m07.mp3"
      },
      {
       "ar": "مِفْتَاح",
       "en": "a key",
-      "pron": "miftāḥ"
+      "pron": "miftāḥ",
+      "audio": "a2-21-m08.mp3"
      },
      {
       "ar": "شُكْر",
       "en": "thankfulness",
-      "pron": "shukr"
+      "pron": "shukr",
+      "audio": "a2-21-m09.mp3"
      },
      {
       "ar": "صَبْر",
       "en": "patience",
-      "pron": "ṣabr"
+      "pron": "ṣabr",
+      "audio": "a2-21-m10.mp3"
      }
     ],
     "lesson": [
