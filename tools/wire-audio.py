@@ -29,7 +29,9 @@ def prune(lesson, have, counter):
     def walk(o):
         if isinstance(o, dict):
             a = o.get("audio")
-            if isinstance(a, str) and a and a not in have:
+            # a story line's recording is declared before it is recorded (st keys):
+            # keep the key so the clip lands in place when it arrives.
+            if isinstance(a, str) and a and a not in have and not a.split("/")[-1].count("-st"):
                 o.pop("audio")
                 counter[0] += 1
             for k, v in o.items():

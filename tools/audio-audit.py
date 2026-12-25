@@ -54,11 +54,12 @@ def main():
         k = keys(lv)
         asked |= k
         mine = set(f for f in disk if f.startswith(lv + "-"))
-        missing = sorted(f for f in k if f not in disk)
+        missing = sorted(f for f in k if f not in disk and "-st" not in f)
+        pending = sorted(f for f in k if f not in disk and "-st" in f)
         idle = sorted(f for f in mine if f not in k and f not in known)
         skipped = sorted(f for f in mine if f not in k and f in known)
-        print("%s | clips: %d | asked: %d | asked but missing: %d | on disk but never asked: %d | known idle: %d"
-              % (lv.upper(), len(mine), len(k), len(missing), len(idle), len(skipped)))
+        print("%s | clips: %d | asked: %d | asked but missing: %d | on disk but never asked: %d | known idle: %d | waiting to be recorded: %d"
+              % (lv.upper(), len(mine), len(k), len(missing), len(idle), len(skipped), len(pending)))
         for f in missing[:5]:
             print("   missing:", f)
         for f in idle[:5]:

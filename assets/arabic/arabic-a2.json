@@ -1256,6 +1256,86 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "خَمْسٌ فِي الفِطْرَةِ",
+      "en": "Five in the natural disposition"
+     },
+     "lines": [
+      {
+       "ar": "جَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ يَسْأَلُهُ عَنِ الطَّهَارَةِ.",
+       "en": "A man came to the Prophet ﷺ asking him about purity."
+      },
+      {
+       "ar": "فَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: الْفِطْرَةُ خَمْسٌ.",
+       "en": "He said, peace be upon him: the natural disposition is five."
+      },
+      {
+       "ar": "الْخِتَانُ، وَالاِسْتِحْدَادُ، وَقَصُّ الشَّارِبِ، وَتَقْلِيمُ الْأَظْفَارِ، وَنَتْفُ الْآبَاطِ.",
+       "en": "Circumcision, shaving the pubic hair, trimming the moustache, clipping the nails, and plucking the armpits.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:5891"
+       }
+      },
+      {
+       "ar": "فَسَمِعَ الرَّجُلُ خِصَالًا خَمْسًا، فَعَدَّهُنَّ فِي قَلْبِهِ.",
+       "en": "The man heard five qualities, and counted them in his heart."
+      },
+      {
+       "ar": "وَعَادَ إِلَى أَهْلِهِ يُعَلِّمُهُمْ مَا سَمِعَ.",
+       "en": "He returned to his family teaching them what he had heard."
+      }
+     ],
+     "takeaway": {
+      "ar": "الفِطْرَةُ خَمْسُ خِصَالٍ، وَمَنْ حَفِظَهَا حَفِظَ نَظَافَتَهُ.",
+      "en": "The natural disposition is five qualities, and whoever keeps them keeps his cleanliness."
+     },
+     "glossary": [
+      {
+       "ar": "الْخِتَان",
+       "en": "circumcision"
+      },
+      {
+       "ar": "نَتْفُ الْآبَاطِ",
+       "en": "plucking the armpits"
+      },
+      {
+       "ar": "خِصَال",
+       "en": "qualities"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "كَمْ خِصَالًا فِي الْفِطْرَةِ؟",
+       "en": "How many qualities are in the natural disposition?",
+       "answer": {
+        "ar": "خَمْسٌ.",
+        "en": "Five."
+       }
+      },
+      {
+       "ar": "أَيْنَ عَدَّ الرَّجُلُ الْخِصَالَ؟",
+       "en": "Where did the man count the qualities?",
+       "answer": {
+        "ar": "فِي قَلْبِهِ.",
+        "en": "In his heart."
+       }
+      },
+      {
+       "ar": "إِلَامَ عَادَ الرَّجُلُ؟",
+       "en": "To what did the man return?",
+       "answer": {
+        "ar": "إِلَى أَهْلِهِ يُعَلِّمُهُمْ.",
+        "en": "To his family, teaching them."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -2941,6 +3021,90 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "المُؤْمِنُ القَوِيُّ",
+      "en": "The strong believer"
+     },
+     "lines": [
+      {
+       "ar": "سَأَلَ رَجُلٌ النَّبِيَّ ﷺ: أَيُّ النَّاسِ أَحَبُّ إِلَى اللهِ؟",
+       "en": "A man asked the Prophet ﷺ: which people are dearest to Allah?"
+      },
+      {
+       "ar": "فَذَكَرَ النَّبِيُّ ﷺ الْمُؤْمِنَ الْقَوِيَّ.",
+       "en": "The Prophet ﷺ mentioned the strong believer."
+      },
+      {
+       "ar": "وَقَالَ: الْمُؤْمِنُ الْقَوِيُّ خَيْرٌ وَأَحَبُّ إِلَى اللَّهِ مِنَ الْمُؤْمِنِ الضَّعِيفِ.",
+       "en": "He said: the strong believer is better and dearer to Allah than the weak believer.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/muslim:2664"
+       }
+      },
+      {
+       "ar": "فَقَوِيُّ الْجِسْمِ نَافِعٌ، وَقَوِيُّ الْقَلْبِ أَنْفَعُ.",
+       "en": "Strength of body is useful, and strength of heart is more useful."
+      },
+      {
+       "ar": "فَسَأَلَ الرَّجُلُ: وَكَيْفَ أَكُونُ قَوِيًّا؟",
+       "en": "The man asked: and how do I become strong?"
+      },
+      {
+       "ar": "فَقَالَ النَّبِيُّ ﷺ: احْرِصْ عَلَى مَا يَنْفَعُكَ، وَاسْتَعِنْ بِاللَّهِ.",
+       "en": "The Prophet ﷺ said: be eager for what benefits you, and seek help from Allah."
+      }
+     ],
+     "takeaway": {
+      "ar": "القُوَّةُ قُوَّةُ قَلْبٍ قَبْلَ قُوَّةِ جِسْمٍ.",
+      "en": "Strength is strength of heart before strength of body."
+     },
+     "glossary": [
+      {
+       "ar": "أَحَبّ",
+       "en": "dearer"
+      },
+      {
+       "ar": "قَوِيّ",
+       "en": "strong"
+      },
+      {
+       "ar": "ضَعِيف",
+       "en": "weak"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "أَيُّ المُؤْمِنَيْنِ أَحَبُّ إِلَى اللهِ؟",
+       "en": "Which of the two believers is dearer to Allah?",
+       "answer": {
+        "ar": "القَوِيُّ.",
+        "en": "The strong one."
+       }
+      },
+      {
+       "ar": "مَا مَعْنَى «احْرِصْ عَلَى مَا يَنْفَعُكَ»؟",
+       "en": "What is the meaning of «be eager for what benefits you»?",
+       "answer": {
+        "ar": "اِجْتَهِدْ فِيمَا يَنْفَعُ.",
+        "en": "Strive in what benefits."
+       }
+      },
+      {
+       "ar": "مِمَّنْ نَسْتَعِينُ؟",
+       "en": "From whom do we seek help?",
+       "answer": {
+        "ar": "مِنَ اللهِ.",
+        "en": "From Allah."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -4612,6 +4776,86 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "الأَذَى فِي الطَّرِيقِ",
+      "en": "Harm on the road"
+     },
+     "lines": [
+      {
+       "ar": "مَرَّ رَجُلٌ بِغُصْنٍ فِي الطَّرِيقِ يُؤْذِي النَّاسَ.",
+       "en": "A man passed by a branch on the road that harmed people."
+      },
+      {
+       "ar": "فَأَخَذَهُ وَأَمَاطَهُ عَنِ الطَّرِيقِ.",
+       "en": "He took it and removed it from the road."
+      },
+      {
+       "ar": "وَقَالَ النَّبِيُّ ﷺ: وَيُمِيطُ الْأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ.",
+       "en": "The Prophet ﷺ said: and he removes harm from the road as a charity.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:2989"
+       }
+      },
+      {
+       "ar": "فَالْأَذَى فِي الطَّرِيقِ يُؤْذِي الْمَاشِيَ وَالرَّاكِبَ.",
+       "en": "Harm on the road hurts the walker and the rider."
+      },
+      {
+       "ar": "وَمَنْ أَمَاطَهُ فَقَدْ أَحْسَنَ إِلَى النَّاسِ.",
+       "en": "Whoever removes it has done good to people."
+      }
+     ],
+     "takeaway": {
+      "ar": "إِمَاطَةُ الْأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ يَسِيرَةٌ.",
+      "en": "Removing harm from the road is an easy charity."
+     },
+     "glossary": [
+      {
+       "ar": "غُصْن",
+       "en": "a branch"
+      },
+      {
+       "ar": "أَمَاطَهُ",
+       "en": "removed it"
+      },
+      {
+       "ar": "الرَّاكِب",
+       "en": "the rider"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا وَجَدَ الرَّجُلُ فِي الطَّرِيقِ؟",
+       "en": "What did the man find on the road?",
+       "answer": {
+        "ar": "غُصْنًا يُؤْذِي النَّاسَ.",
+        "en": "A branch harming people."
+       }
+      },
+      {
+       "ar": "مَاذَا فَعَلَ بِهِ؟",
+       "en": "What did he do with it?",
+       "answer": {
+        "ar": "أَمَاطَهُ عَنِ الطَّرِيقِ.",
+        "en": "He removed it from the road."
+       }
+      },
+      {
+       "ar": "بِمَ سُمِّيَ ذَلِكَ فِي الْحَدِيثِ؟",
+       "en": "What was that called in the hadith?",
+       "answer": {
+        "ar": "صَدَقَةً.",
+        "en": "A charity."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -6285,6 +6529,86 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "عَمَلُ اليَدِ",
+      "en": "The work of the hand"
+     },
+     "lines": [
+      {
+       "ar": "كَانَ النَّبِيُّ ﷺ يَعْمَلُ بِيَدِهِ.",
+       "en": "The Prophet ﷺ used to work with his hand."
+      },
+      {
+       "ar": "وَكَانَ دَاوُدُ عَلَيْهِ السَّلَامُ يَأْكُلُ مِنْ عَمَلِ يَدِهِ.",
+       "en": "David, peace be upon him, used to eat from the work of his hand."
+      },
+      {
+       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَا أَكَلَ أَحَدٌ طَعَامًا قَطُّ خَيْرًا مِنْ أَنْ يَأْكُلَ مِنْ عَمَلِ يَدِهِ.",
+       "en": "The Prophet ﷺ said: no one has ever eaten a better food than what he eats from the work of his hand.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:2072"
+       }
+      },
+      {
+       "ar": "فَالْعَامِلُ يَأْخُذُ أَجْرَهُ مِنْ عَمَلِهِ، وَيَأْكُلُ طَيِّبًا.",
+       "en": "The worker takes his wage from his work, and eats what is good."
+      },
+      {
+       "ar": "وَالسُّؤَالُ مَعَ الْقُدْرَةِ مَذَلَّةٌ.",
+       "en": "Asking while able is humiliation."
+      }
+     ],
+     "takeaway": {
+      "ar": "الْعَمَلُ شَرَفٌ، وَالْأَكْلُ مِنْ عَمَلِ الْيَدِ خَيْرُ الطَّعَامِ.",
+      "en": "Work is honour, and eating from the work of the hand is the best of food."
+     },
+     "glossary": [
+      {
+       "ar": "أَجْر",
+       "en": "a wage"
+      },
+      {
+       "ar": "قُدْرَة",
+       "en": "ability"
+      },
+      {
+       "ar": "مَذَلَّة",
+       "en": "humiliation"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مِمَّ كَانَ دَاوُدُ يَأْكُلُ؟",
+       "en": "From what did David eat?",
+       "answer": {
+        "ar": "مِنْ عَمَلِ يَدِهِ.",
+        "en": "From the work of his hand."
+       }
+      },
+      {
+       "ar": "مَا أَفْضَلُ الطَّعَامِ فِي الْحَدِيثِ؟",
+       "en": "What is the best food in the hadith?",
+       "answer": {
+        "ar": "مَا يَأْكُلُهُ الْإِنْسَانُ مِنْ عَمَلِ يَدِهِ.",
+        "en": "What a person eats from the work of his hand."
+       }
+      },
+      {
+       "ar": "مَا حُكْمُ السُّؤَالِ مَعَ الْقُدْرَةِ؟",
+       "en": "What is the ruling on asking while able?",
+       "answer": {
+        "ar": "مَذَلَّةٌ.",
+        "en": "Humiliation."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -7923,6 +8247,86 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "لِبَدَنِكَ عَلَيْكَ حَقٌّ",
+      "en": "Your body has a right over you"
+     },
+     "lines": [
+      {
+       "ar": "زَارَ النَّبِيُّ ﷺ عَبْدَ اللهِ بْنَ عَمْرٍو، فَرَآهُ يَصُومُ كُلَّ يَوْمٍ وَيَقُومُ كُلَّ لَيْلٍ.",
+       "en": "The Prophet ﷺ visited Abdullah ibn Amr, and saw him fasting every day and standing every night."
+      },
+      {
+       "ar": "فَقَالَ لَهُ: إِنَّ لِبَدَنِكَ عَلَيْكَ حَقًّا.",
+       "en": "He said to him: your body has a right over you.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:1974"
+       }
+      },
+      {
+       "ar": "فَصُمْ وَأَفْطِرْ، وَقُمْ وَنَمْ.",
+       "en": "So fast and break the fast, and stand and sleep."
+      },
+      {
+       "ar": "فَالْوَقْتُ كُلُّهُ لِلْعِبَادَةِ، وَالْجِسْمُ يَحْتَاجُ إِلَى رَاحَةٍ.",
+       "en": "All time is for worship, and the body needs rest."
+      },
+      {
+       "ar": "وَمَنْ أَعْطَى كُلَّ ذِي حَقٍّ حَقَّهُ فَقَدْ عَدَلَ.",
+       "en": "Whoever gives every owner of a right his right has been fair."
+      }
+     ],
+     "takeaway": {
+      "ar": "الْعِبَادَةُ عَدْلٌ: لِرَبِّكَ حَقٌّ، وَلِبَدَنِكَ حَقٌّ، وَلِأَهْلِكَ حَقٌّ.",
+      "en": "Worship is fairness: your Lord has a right, your body has a right, and your family has a right."
+     },
+     "glossary": [
+      {
+       "ar": "يَصُوم",
+       "en": "he fasts"
+      },
+      {
+       "ar": "يَقُومُ",
+       "en": "he stands in prayer"
+      },
+      {
+       "ar": "عَدَلَ",
+       "en": "was fair"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا كَانَ عَبْدُ اللهِ يَفْعَلُ؟",
+       "en": "What did Abdullah use to do?",
+       "answer": {
+        "ar": "يَصُومُ كُلَّ يَوْمٍ وَيَقُومُ كُلَّ لَيْلٍ.",
+        "en": "He fasted every day and stood every night."
+       }
+      },
+      {
+       "ar": "مَا قَالَ لَهُ النَّبِيُّ ﷺ؟",
+       "en": "What did the Prophet ﷺ say to him?",
+       "answer": {
+        "ar": "إِنَّ لِبَدَنِكَ عَلَيْكَ حَقًّا.",
+        "en": "Your body has a right over you."
+       }
+      },
+      {
+       "ar": "مَا حَقُّ الْجِسْمِ؟",
+       "en": "What is the body's right?",
+       "answer": {
+        "ar": "الرَّاحَةُ وَالنَّوْمُ.",
+        "en": "Rest and sleep."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -9546,6 +9950,90 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "فِي طَرِيقِ العِلْمِ",
+      "en": "On the road of knowledge"
+     },
+     "lines": [
+      {
+       "ar": "خَرَجَ طَالِبٌ مِنْ قَرْيَتِهِ إِلَى مَدِينَةٍ بَعِيدَةٍ يَطْلُبُ الْعِلْمَ.",
+       "en": "A student went out from his village to a distant city seeking knowledge."
+      },
+      {
+       "ar": "وَكَانَ يَسِيرُ فِي الطَّرِيقِ أَيَّامًا.",
+       "en": "He travelled on the road for days."
+      },
+      {
+       "ar": "وَقَالَ النَّبِيُّ ﷺ: وَمَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ.",
+       "en": "The Prophet ﷺ said: whoever walks a road seeking knowledge in it, Allah eases for him by it a road to Paradise.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/muslim:2699"
+       }
+      },
+      {
+       "ar": "فَلَمَّا وَصَلَ سَأَلَ عَنْ مَسْجِدِ الْجَامِعَةِ وَعَنْ مَكْتَبَتِهَا.",
+       "en": "When he arrived he asked about the university mosque and its library."
+      },
+      {
+       "ar": "وَبَدَأَ يَقْرَأُ وَيَسْأَلُ حَتَّى صَارَ عَالِمًا.",
+       "en": "He began to read and ask until he became a scholar."
+      },
+      {
+       "ar": "ثُمَّ رَجَعَ إِلَى قَرْيَتِهِ يُعَلِّمُ أَهْلَهَا.",
+       "en": "Then he returned to his village teaching its people."
+      }
+     ],
+     "takeaway": {
+      "ar": "مَنْ خَرَجَ فِي طَرِيقِ الْعِلْمِ فَهُوَ فِي طَرِيقٍ إِلَى الْجَنَّةِ.",
+      "en": "Whoever goes out on the road of knowledge is on a road to Paradise."
+     },
+     "glossary": [
+      {
+       "ar": "يَلْتَمِسُ",
+       "en": "seeks"
+      },
+      {
+       "ar": "سَلَكَ",
+       "en": "walked"
+      },
+      {
+       "ar": "عَالِم",
+       "en": "a scholar"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مِنْ أَيْنَ خَرَجَ الطَّالِبُ؟",
+       "en": "From where did the student go out?",
+       "answer": {
+        "ar": "مِنْ قَرْيَتِهِ إِلَى مَدِينَةٍ بَعِيدَةٍ.",
+        "en": "From his village to a distant city."
+       }
+      },
+      {
+       "ar": "مَا ثَمَرَةُ طَرِيقِ الْعِلْمِ فِي الْحَدِيثِ؟",
+       "en": "What is the fruit of the road of knowledge in the hadith?",
+       "answer": {
+        "ar": "تَسْهِيلُ طَرِيقٍ إِلَى الْجَنَّةِ.",
+        "en": "The easing of a road to Paradise."
+       }
+      },
+      {
+       "ar": "مَاذَا فَعَلَ بَعْدَ أَنْ صَارَ عَالِمًا؟",
+       "en": "What did he do after becoming a scholar?",
+       "answer": {
+        "ar": "رَجَعَ يُعَلِّمُ أَهْلَ قَرْيَتِهِ.",
+        "en": "He returned teaching his village's people."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -11188,6 +11676,86 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "الدَّاءُ وَالدَّوَاءُ",
+      "en": "Illness and cure"
+     },
+     "lines": [
+      {
+       "ar": "مَرِضَ رَجُلٌ فَذَهَبَ إِلَى الطَّبِيبِ.",
+       "en": "A man fell ill and went to the doctor."
+      },
+      {
+       "ar": "فَقَالَ الطَّبِيبُ: لَا تَخَفْ، فَاللهُ أَنْزَلَ لِكُلِّ دَاءٍ دَوَاءً.",
+       "en": "The doctor said: do not fear, for Allah has sent down for every illness a cure."
+      },
+      {
+       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَا أَنْزَلَ اللَّهُ دَاءً إِلَّا أَنْزَلَ لَهُ شِفَاءً.",
+       "en": "The Prophet ﷺ said: Allah has not sent down an illness but He has sent down its cure.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:5678"
+       }
+      },
+      {
+       "ar": "فَأَخَذَ الرَّجُلُ الدَّوَاءَ بَعْدَ الطَّعَامِ كَمَا أَمَرَهُ الطَّبِيبُ.",
+       "en": "The man took the medicine after food as the doctor ordered him."
+      },
+      {
+       "ar": "وَبَعْدَ أَيَّامٍ شُفِيَ وَحَمِدَ اللهَ.",
+       "en": "After some days he was cured and praised Allah."
+      }
+     ],
+     "takeaway": {
+      "ar": "التَّدَاوِي أَخْذٌ بِالْأَسْبَابِ، وَالشِّفَاءُ مِنَ اللهِ.",
+      "en": "Seeking treatment is taking the means, and healing is from Allah."
+     },
+     "glossary": [
+      {
+       "ar": "دَاء",
+       "en": "an illness"
+      },
+      {
+       "ar": "شِفَاء",
+       "en": "a cure"
+      },
+      {
+       "ar": "شُفِيَ",
+       "en": "he was cured"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "إِلَى أَيْنَ ذَهَبَ الرَّجُلُ؟",
+       "en": "Where did the man go?",
+       "answer": {
+        "ar": "إِلَى الطَّبِيبِ.",
+        "en": "To the doctor."
+       }
+      },
+      {
+       "ar": "مَتَى أَخَذَ الدَّوَاءَ؟",
+       "en": "When did he take the medicine?",
+       "answer": {
+        "ar": "بَعْدَ الطَّعَامِ.",
+        "en": "After food."
+       }
+      },
+      {
+       "ar": "مِمَّنِ الشِّفَاءُ؟",
+       "en": "From whom is healing?",
+       "answer": {
+        "ar": "مِنَ اللهِ.",
+        "en": "From Allah."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -12811,6 +13379,86 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "الصِّدْقُ فِي البَيْعِ",
+      "en": "Truthfulness in selling"
+     },
+     "lines": [
+      {
+       "ar": "كَانَ تَاجِرٌ يَبِيعُ الطَّعَامَ فِي السُّوقِ.",
+       "en": "A merchant used to sell food in the market."
+      },
+      {
+       "ar": "وَكَانَ يَصْدُقُ فِي وَصْفِ السِّلْعَةِ وَلَا يَغُشُّ.",
+       "en": "He was truthful in describing the goods and did not cheat."
+      },
+      {
+       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
+       "en": "The Prophet ﷺ said: whoever cheats us is not one of us.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/muslim:101"
+       }
+      },
+      {
+       "ar": "فَكَثُرَ النَّاسُ عِنْدَهُ، وَبَارَكَ اللهُ فِي تِجَارَتِهِ.",
+       "en": "People multiplied at his shop, and Allah blessed his trade."
+      },
+      {
+       "ar": "وَجَاءَ تَاجِرٌ آخَرُ يَغُشُّ، فَقَلَّ النَّاسُ عِنْدَهُ.",
+       "en": "Another merchant came who cheated, and people dwindled at his shop."
+      }
+     ],
+     "takeaway": {
+      "ar": "الصِّدْقُ رَأْسُ مَالِ التَّاجِرِ.",
+      "en": "Truthfulness is the merchant's capital."
+     },
+     "glossary": [
+      {
+       "ar": "سِلْعَة",
+       "en": "goods"
+      },
+      {
+       "ar": "يَغُشّ",
+       "en": "he cheats"
+      },
+      {
+       "ar": "بَارَكَ",
+       "en": "blessed"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "كَيْفَ كَانَ التَّاجِرُ يَبِيعُ؟",
+       "en": "How did the merchant sell?",
+       "answer": {
+        "ar": "بِصِدْقٍ بِلَا غِشٍّ.",
+        "en": "Truthfully, without cheating."
+       }
+      },
+      {
+       "ar": "مَا حُكْمُ الْغِشِّ فِي الْحَدِيثِ؟",
+       "en": "What is the ruling on cheating in the hadith?",
+       "answer": {
+        "ar": "مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
+        "en": "Whoever cheats us is not one of us."
+       }
+      },
+      {
+       "ar": "مَا أَثَرُ الصِّدْقِ فِي التِّجَارَةِ؟",
+       "en": "What is the effect of truthfulness in trade?",
+       "answer": {
+        "ar": "بَرَكَةٌ وَكَثْرَةُ النَّاسِ.",
+        "en": "Blessing and many people."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -14427,6 +15075,86 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "سَابَقْتُهُ فَسَبَقَنِي",
+      "en": "I raced him and he outstripped me"
+     },
+     "lines": [
+      {
+       "ar": "كَانَتْ عَائِشَةُ رَضِيَ اللهُ عَنْهَا مَعَ النَّبِيِّ ﷺ فِي سَفَرٍ.",
+       "en": "Aisha, may Allah be pleased with her, was with the Prophet ﷺ on a journey."
+      },
+      {
+       "ar": "فَسَابَقْتُهُ فَسَبَقْتُهُ عَلَى رِجْلَيَّ.",
+       "en": "I raced him and outstripped him on my feet."
+      },
+      {
+       "ar": "فَلَمَّا حَمَلْتُ اللَّحْمَ سَابَقْتُهُ فَسَبَقَنِي، فَقَالَ: هَذِهِ بِتِلْكَ.",
+       "en": "When I became fleshy I raced him and he outstripped me, and he said: this is for that.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/abudawud:2578"
+       }
+      },
+      {
+       "ar": "فَفِي هَذَا رِفْقُ النَّبِيِّ ﷺ بِأَهْلِهِ وَلَعِبُهُ مَعَهُمْ.",
+       "en": "In this is the Prophet's ﷺ gentleness with his family and his play with them."
+      },
+      {
+       "ar": "وَالتَّرْوِيحُ الْمُبَاحُ لَا يُنْقِصُ الدِّينَ.",
+       "en": "Permissible recreation does not diminish the religion."
+      }
+     ],
+     "takeaway": {
+      "ar": "الرِّفْقُ بِالْأَهْلِ عِبَادَةٌ، وَاللَّعِبُ الْمُبَاحُ رَاحَةٌ.",
+      "en": "Gentleness with family is worship, and permissible play is rest."
+     },
+     "glossary": [
+      {
+       "ar": "سَابَقَ",
+       "en": "he raced"
+      },
+      {
+       "ar": "سَبَقَ",
+       "en": "he outstripped"
+      },
+      {
+       "ar": "اللَّحْم",
+       "en": "flesh"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَنْ سَابَقَ النَّبِيَّ ﷺ؟",
+       "en": "Who raced the Prophet ﷺ?",
+       "answer": {
+        "ar": "عَائِشَةُ رَضِيَ اللهُ عَنْهَا.",
+        "en": "Aisha, may Allah be pleased with her."
+       }
+      },
+      {
+       "ar": "مَا قَالَ النَّبِيُّ ﷺ حِينَ سَبَقَهَا؟",
+       "en": "What did the Prophet ﷺ say when he outstripped her?",
+       "answer": {
+        "ar": "هَذِهِ بِتِلْكَ.",
+        "en": "This is for that."
+       }
+      },
+      {
+       "ar": "هَلِ اللَّعِبُ الْمُبَاحُ حَرَامٌ؟",
+       "en": "Is permissible play forbidden?",
+       "answer": {
+        "ar": "لَا.",
+        "en": "No."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -16029,6 +16757,82 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "يَتَكَلَّمُ الآنَ",
+      "en": "He is speaking now"
+     },
+     "lines": [
+      {
+       "ar": "جَلَسَ رَجُلٌ فِي الْمَجْلِسِ وَهُوَ يَتَكَلَّمُ فِي أَعْرَاضِ النَّاسِ.",
+       "en": "A man sat in the gathering speaking about people's honour."
+      },
+      {
+       "ar": "فَقَالَ لَهُ صَاحِبُهُ: اتَّقِ اللهَ، فَإِنَّكَ تَتَكَلَّمُ الآنَ وَيُكْتَبُ كَلَامُكَ.",
+       "en": "His companion said to him: fear Allah, for you are speaking now and your speech is being written."
+      },
+      {
+       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ.",
+       "en": "The Prophet ﷺ said: whoever believes in Allah and the Last Day, let him speak good or be silent.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:6018"
+       }
+      },
+      {
+       "ar": "فَسَكَتَ الرَّجُلُ، ثُمَّ قَامَ يَسْتَغْفِرُ اللهَ.",
+       "en": "The man fell silent, then stood seeking Allah's forgiveness."
+      }
+     ],
+     "takeaway": {
+      "ar": "الْكَلِمَةُ تُكْتَبُ، فَلْيَقُلِ الْمُسْلِمُ خَيْرًا أَوْ يَصْمُتْ.",
+      "en": "The word is written, so let the Muslim speak good or be silent."
+     },
+     "glossary": [
+      {
+       "ar": "أَعْرَاض",
+       "en": "honour, reputations"
+      },
+      {
+       "ar": "يُكْتَبُ",
+       "en": "is written"
+      },
+      {
+       "ar": "يَسْتَغْفِرُ",
+       "en": "seeks forgiveness"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "فِيمَ كَانَ الرَّجُلُ يَتَكَلَّمُ؟",
+       "en": "In what was the man speaking?",
+       "answer": {
+        "ar": "فِي أَعْرَاضِ النَّاسِ.",
+        "en": "In people's honour."
+       }
+      },
+      {
+       "ar": "مَا نَصِيحَةُ صَاحِبِهِ؟",
+       "en": "What was his companion's advice?",
+       "answer": {
+        "ar": "اتَّقِ اللهَ، فَكَلَامُكَ يُكْتَبُ.",
+        "en": "Fear Allah, for your speech is written."
+       }
+      },
+      {
+       "ar": "مَاذَا فَعَلَ الرَّجُلُ بَعْدَ ذَلِكَ؟",
+       "en": "What did the man do after that?",
+       "answer": {
+        "ar": "سَكَتَ ثُمَّ اسْتَغْفَرَ.",
+        "en": "He was silent then sought forgiveness."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -17615,6 +18419,86 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "مَنْ لَا يَشْكُرُ النَّاسَ",
+      "en": "Whoever does not thank people"
+     },
+     "lines": [
+      {
+       "ar": "كَانَ رَجُلٌ يُحْسِنُ إِلَى جَارِهِ سِنِينَ.",
+       "en": "A man used to do good to his neighbour for years."
+      },
+      {
+       "ar": "ثُمَّ مَرِضَ، فَلَمْ يَجِدْ مَنْ يَشْكُرُهُ.",
+       "en": "Then he fell ill, and found no one to thank him."
+      },
+      {
+       "ar": "فَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَشْكُرُ النَّاسَ لَا يَشْكُرُ اللهَ.",
+       "en": "The Prophet ﷺ said: whoever does not thank people does not thank Allah.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/tirmidhi:1954"
+       }
+      },
+      {
+       "ar": "فَالشُّكْرُ بَابٌ مِنْ أَبْوَابِ الْخَيْرِ.",
+       "en": "Thanking is a door from the doors of good."
+      },
+      {
+       "ar": "وَمَنْ كَفَرَ النِّعْمَةَ لَمْ تُبَارَكْ لَهُ.",
+       "en": "Whoever denies the blessing is not blessed in it."
+      }
+     ],
+     "takeaway": {
+      "ar": "الشُّكْرُ يَحْفَظُ النِّعْمَةَ وَيَزِيدُهَا.",
+      "en": "Thanks preserves the blessing and increases it."
+     },
+     "glossary": [
+      {
+       "ar": "يُحْسِنُ",
+       "en": "does good"
+      },
+      {
+       "ar": "كُفْرَان",
+       "en": "denial"
+      },
+      {
+       "ar": "بَاب",
+       "en": "a door"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "إِلَامَ كَانَ الرَّجُلُ يُحْسِنُ؟",
+       "en": "To whom did the man do good?",
+       "answer": {
+        "ar": "إِلَى جَارِهِ.",
+        "en": "To his neighbour."
+       }
+      },
+      {
+       "ar": "مَا نَصُّ الْحَدِيثِ؟",
+       "en": "What is the text of the hadith?",
+       "answer": {
+        "ar": "مَنْ لَا يَشْكُرُ النَّاسَ لَا يَشْكُرُ اللهَ.",
+        "en": "Whoever does not thank people does not thank Allah."
+       }
+      },
+      {
+       "ar": "مَا أَثَرُ الشُّكْرِ فِي النِّعْمَةِ؟",
+       "en": "What is the effect of thanks on the blessing?",
+       "answer": {
+        "ar": "يَحْفَظُهَا وَيَزِيدُهَا.",
+        "en": "It preserves it and increases it."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -19199,6 +20083,86 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "مَنْ يُرِدِ اللهُ بِهِ خَيْرًا",
+      "en": "Whoever Allah wishes good for"
+     },
+     "lines": [
+      {
+       "ar": "كَانَ رَجُلٌ يَجْلِسُ إِلَى الْعُلَمَاءِ وَلَا يَسْأَلُ.",
+       "en": "A man used to sit with the scholars and not ask."
+      },
+      {
+       "ar": "فَقَالَ لَهُ عَالِمٌ: إِنَّ السُّؤَالَ مِفْتَاحُ الْعِلْمِ.",
+       "en": "A scholar said to him: asking is the key of knowledge."
+      },
+      {
+       "ar": "فَقَالَ النَّبِيُّ ﷺ: مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ.",
+       "en": "The Prophet ﷺ said: whoever Allah wishes good for, He makes him understand the religion.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:71"
+       }
+      },
+      {
+       "ar": "فَبَدَأَ الرَّجُلُ يَسْأَلُ وَيَتَعَلَّمُ حَتَّى صَارَ يُعَلِّمُ غَيْرَهُ.",
+       "en": "The man began to ask and learn until he became one who teaches others."
+      },
+      {
+       "ar": "إِنَّ الْعِلْمَ نُورٌ، وَمَنْ سَأَلَ وَجَدَ.",
+       "en": "Knowledge is light, and whoever asks finds."
+      }
+     ],
+     "takeaway": {
+      "ar": "الْفِقْهُ فِي الدِّينِ عَطَاءٌ مِنَ اللهِ، وَالسُّؤَالُ طَرِيقُهُ.",
+      "en": "Understanding in the religion is a gift from Allah, and asking is its road."
+     },
+     "glossary": [
+      {
+       "ar": "يُفَقِّهْهُ",
+       "en": "makes him understand"
+      },
+      {
+       "ar": "مِفْتَاح",
+       "en": "a key"
+      },
+      {
+       "ar": "الْعُلَمَاء",
+       "en": "the scholars"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا كَانَ الرَّجُلُ يَفْعَلُ؟",
+       "en": "What did the man use to do?",
+       "answer": {
+        "ar": "يَجْلِسُ وَلَا يَسْأَلُ.",
+        "en": "He sat and did not ask."
+       }
+      },
+      {
+       "ar": "مَا مِفْتَاحُ الْعِلْمِ؟",
+       "en": "What is the key of knowledge?",
+       "answer": {
+        "ar": "السُّؤَالُ.",
+        "en": "Asking."
+       }
+      },
+      {
+       "ar": "مَا نَصُّ الْحَدِيثِ؟",
+       "en": "What is the text of the hadith?",
+       "answer": {
+        "ar": "مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ.",
+        "en": "Whoever Allah wishes good for, He makes him understand the religion."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -20848,6 +21812,86 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "فَكَافِئُوهُ",
+      "en": "So reward him"
+     },
+     "lines": [
+      {
+       "ar": "أَحْسَنَ رَجُلٌ إِلَى جَارِهِ، فَحَمَلَ لَهُ مَتَاعَهُ إِلَى بَيْتِهِ.",
+       "en": "A man did good to his neighbour, carrying his goods to his house."
+      },
+      {
+       "ar": "فَقَالَ الْجَارُ: جَزَاكَ اللهُ خَيْرًا.",
+       "en": "The neighbour said: may Allah reward you with good."
+      },
+      {
+       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ صَنَعَ إِلَيْكُمْ مَعْرُوفًا فَكَافِئُوهُ، فَإِنْ لَمْ تَجِدُوا مَا تُكَافِئُونَهُ فَادْعُوا لَهُ.",
+       "en": "The Prophet ﷺ said: whoever does you a kindness, reward him; and if you do not find what to reward him with, supplicate for him.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/abudawud:1672"
+       }
+      },
+      {
+       "ar": "فَالدُّعَاءُ مُكَافَأَةٌ لِمَنْ لَا يَجِدُ مَالًا.",
+       "en": "Supplication is a reward for one who finds no money."
+      },
+      {
+       "ar": "وَمَنْ لَا يَشْكُرُ النَّاسَ لَا يَشْكُرُ اللهَ.",
+       "en": "And whoever does not thank people does not thank Allah."
+      }
+     ],
+     "takeaway": {
+      "ar": "الْمُكَافَأَةُ بِالْقَوْلِ وَالْفِعْلِ، وَالدُّعَاءُ أَقَلُّهَا كُلْفَةً وَأَعْظَمُهَا أَثَرًا.",
+      "en": "Rewarding is by word and deed, and supplication is the least in cost and the greatest in effect."
+     },
+     "glossary": [
+      {
+       "ar": "مَتَاع",
+       "en": "goods"
+      },
+      {
+       "ar": "مَعْرُوف",
+       "en": "a kindness"
+      },
+      {
+       "ar": "مُكَافَأَة",
+       "en": "reward"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا حَمَلَ الرَّجُلُ لِجَارِهِ؟",
+       "en": "What did the man carry for his neighbour?",
+       "answer": {
+        "ar": "مَتَاعَهُ إِلَى بَيْتِهِ.",
+        "en": "His goods to his house."
+       }
+      },
+      {
+       "ar": "بِمَ أَمَرَ النَّبِيُّ ﷺ؟",
+       "en": "With what did the Prophet ﷺ command?",
+       "answer": {
+        "ar": "بِمُكَافَأَةِ مَنْ صَنَعَ مَعْرُوفًا.",
+        "en": "Rewarding whoever does a kindness."
+       }
+      },
+      {
+       "ar": "مَا الْبَدِيلُ إِنْ لَمْ يَجِدْ مَالًا؟",
+       "en": "What is the alternative if he finds no money?",
+       "answer": {
+        "ar": "الدُّعَاءُ لَهُ.",
+        "en": "Supplicating for him."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -22504,6 +23548,86 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "سَيَأْتِي الفَرَجُ",
+      "en": "Relief will come"
+     },
+     "lines": [
+      {
+       "ar": "مَرِضَ رَجُلٌ مُدَّةً طَوِيلَةً، وَكَانَ يَصْبِرُ وَيَحْمَدُ اللهَ.",
+       "en": "A man was ill for a long time, and he was patient and praised Allah."
+      },
+      {
+       "ar": "فَقَالَ لَهُ صَاحِبُهُ: سَوْفَ تَشْفَى إِنْ شَاءَ اللهُ.",
+       "en": "His companion said to him: you will be cured, if Allah wills."
+      },
+      {
+       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَا يُصِيبُ الْمُسْلِمَ مِنْ نَصَبٍ وَلَا وَصَبٍ وَلَا هَمٍّ وَلَا حُزْنٍ وَلَا أَذًى وَلَا غَمٍّ، حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلَّا كَفَّرَ اللهُ بِهَا مِنْ خَطَايَاهُ.",
+       "en": "The Prophet ﷺ said: no fatigue, illness, worry, sadness, harm or grief befalls a Muslim, even a thorn that pricks him, but Allah removes some of his sins for it.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:5641"
+       }
+      },
+      {
+       "ar": "فَلَنْ يَذْهَبَ صَبْرُهُ بِلَا أَجْرٍ.",
+       "en": "His patience will not go without reward."
+      },
+      {
+       "ar": "وَسَيَأْتِي الْفَرَجُ بَعْدَ الشِّدَّةِ.",
+       "en": "Relief will come after hardship."
+      }
+     ],
+     "takeaway": {
+      "ar": "الصَّبْرُ عَلَى الْمَرَضِ يُكَفِّرُ الْخَطَايَا.",
+      "en": "Patience in illness atones for sins."
+     },
+     "glossary": [
+      {
+       "ar": "نَصَب",
+       "en": "fatigue"
+      },
+      {
+       "ar": "الشَّوْكَة",
+       "en": "the thorn"
+      },
+      {
+       "ar": "الْفَرَج",
+       "en": "relief"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "كَيْفَ كَانَ الرَّجُلُ فِي مَرَضِهِ؟",
+       "en": "How was the man in his illness?",
+       "answer": {
+        "ar": "يَصْبِرُ وَيَحْمَدُ اللهَ.",
+        "en": "Patient and praising Allah."
+       }
+      },
+      {
+       "ar": "مَا يُكَفِّرُ اللهُ بِالْمَرَضِ؟",
+       "en": "What does Allah atone by illness?",
+       "answer": {
+        "ar": "مِنْ خَطَايَا الْمُسْلِمِ.",
+        "en": "Some of the Muslim's sins."
+       }
+      },
+      {
+       "ar": "مَاذَا يَأْتِي بَعْدَ الشِّدَّةِ؟",
+       "en": "What comes after hardship?",
+       "answer": {
+        "ar": "الْفَرَجُ.",
+        "en": "Relief."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -24133,6 +25257,86 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "الَّذِينَ يَتَعَلَّمُونَ",
+      "en": "Those who learn"
+     },
+     "lines": [
+      {
+       "ar": "كَانَ فِي الْحَيِّ شَابٌّ يَجْمَعُ الصِّبْيَانَ فِي الْمَسْجِدِ بَعْدَ الْعَصْرِ.",
+       "en": "In the district was a young man who gathered the children in the mosque after the afternoon."
+      },
+      {
+       "ar": "يُعَلِّمُهُمُ الْقُرْآنَ وَالْحُرُوفَ.",
+       "en": "He taught them the Quran and the letters."
+      },
+      {
+       "ar": "وَقَالَ النَّبِيُّ ﷺ: خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ.",
+       "en": "The Prophet ﷺ said: the best of you is the one who learns the Quran and teaches it.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:5027"
+       }
+      },
+      {
+       "ar": "فَالَّذِينَ يَتَعَلَّمُونَ خَيْرٌ، وَالَّذِينَ يُعَلِّمُونَ أَفْضَلُ.",
+       "en": "Those who learn are good, and those who teach are better."
+      },
+      {
+       "ar": "وَجَاءَ أَهْلُ الْحَيِّ يَشْكُرُونَهُ عَلَى ذَلِكَ.",
+       "en": "The people of the district came thanking him for that."
+      }
+     ],
+     "takeaway": {
+      "ar": "مَنْ تَعَلَّمَ وَعَلَّمَ فَهُوَ مِنْ خَيْرِ النَّاسِ.",
+      "en": "Whoever learns and teaches is among the best of people."
+     },
+     "glossary": [
+      {
+       "ar": "الصِّبْيَان",
+       "en": "the children"
+      },
+      {
+       "ar": "يَجْمَعُ",
+       "en": "gathers"
+      },
+      {
+       "ar": "أَفْضَل",
+       "en": "better"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "أَيْنَ كَانَ الشَّابُّ يَجْمَعُ الصِّبْيَانَ؟",
+       "en": "Where did the young man gather the children?",
+       "answer": {
+        "ar": "فِي الْمَسْجِدِ بَعْدَ الْعَصْرِ.",
+        "en": "In the mosque after the afternoon."
+       }
+      },
+      {
+       "ar": "مَاذَا كَانَ يُعَلِّمُهُمْ؟",
+       "en": "What did he teach them?",
+       "answer": {
+        "ar": "الْقُرْآنَ وَالْحُرُوفَ.",
+        "en": "The Quran and the letters."
+       }
+      },
+      {
+       "ar": "مَنْ خَيْرُ النَّاسِ فِي الْحَدِيثِ؟",
+       "en": "Who is the best of people in the hadith?",
+       "answer": {
+        "ar": "مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ.",
+        "en": "Whoever learns the Quran and teaches it."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -25788,6 +26992,82 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "جَسَدٌ وَاحِدٌ",
+      "en": "One body"
+     },
+     "lines": [
+      {
+       "ar": "مَرِضَ رَجُلٌ فِي بَلَدٍ بَعِيدٍ، فَسَمِعَ بِهِ إِخْوَتُهُ فَحَزِنُوا.",
+       "en": "A man fell ill in a distant country, and his brothers heard of him and grieved."
+      },
+      {
+       "ar": "فَأَرْسَلُوا إِلَيْهِ الْمَالَ وَالدَّوَاءَ وَالدُّعَاءَ.",
+       "en": "They sent him money, medicine and supplication."
+      },
+      {
+       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُمِهِمْ وَتَعَاطُفِهِمْ مَثَلُ الْجَسَدِ، إِذَا اشْتَكَى مِنْهُ عُضْوٌ تَدَاعَى لَهُ سَائِرُ الْجَسَدِ بِالسَّهَرِ وَالْحُمَّى.",
+       "en": "The Prophet ﷺ said: the likeness of the believers in their mutual love, mercy and compassion is that of one body; when one limb of it aches, the rest of the body answers it with sleeplessness and fever.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/muslim:2586"
+       }
+      },
+      {
+       "ar": "فَالْمُؤْمِنُونَ جَسَدٌ وَاحِدٌ وَإِنْ تَبَاعَدَتْ بِلَادُهُمْ.",
+       "en": "The believers are one body even if their countries are far apart."
+      }
+     ],
+     "takeaway": {
+      "ar": "الْمُؤْمِنُ يَحْمِلُ هَمَّ أَخِيهِ، فَهُوَ مِنْهُ وَإِنْ بَعُدَ.",
+      "en": "The believer carries his brother's concern, for he is of him even if far."
+     },
+     "glossary": [
+      {
+       "ar": "تَوَادّ",
+       "en": "mutual love"
+      },
+      {
+       "ar": "تَعَاطُف",
+       "en": "compassion"
+      },
+      {
+       "ar": "تَدَاعَى",
+       "en": "answers"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "مَاذَا أَرْسَلَ الْإِخْوَةُ إِلَى أَخِيهِمْ؟",
+       "en": "What did the brothers send to their brother?",
+       "answer": {
+        "ar": "الْمَالَ وَالدَّوَاءَ وَالدُّعَاءَ.",
+        "en": "Money, medicine and supplication."
+       }
+      },
+      {
+       "ar": "بِمَ شُبِّهَ الْمُؤْمِنُونَ؟",
+       "en": "To what were the believers likened?",
+       "answer": {
+        "ar": "بِالْجَسَدِ الْوَاحِدِ.",
+        "en": "To one body."
+       }
+      },
+      {
+       "ar": "مَا يَفْعَلُ سَائِرُ الْجَسَدِ إِذَا اشْتَكَى عُضْوٌ؟",
+       "en": "What does the rest of the body do when a limb aches?",
+       "answer": {
+        "ar": "يَتَدَاعَى بِالسَّهَرِ وَالْحُمَّى.",
+        "en": "It answers with sleeplessness and fever."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -27513,6 +28793,86 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "الجَارُ",
+      "en": "The neighbour"
+     },
+     "lines": [
+      {
+       "ar": "سَأَلَ رَجُلٌ النَّبِيَّ ﷺ: كَيْفَ أَعْرِفُ مَنْ يُحِبُّنِي؟",
+       "en": "A man asked the Prophet ﷺ: how do I know who loves me?"
+      },
+      {
+       "ar": "فَقَالَ: انْظُرْ إِلَى جَارِكَ، فَإِنْ كَانَ يَحْفَظُكَ فَأَنْتَ مَحْبُوبٌ.",
+       "en": "He said: look at your neighbour; if he protects you, then you are loved."
+      },
+      {
+       "ar": "وَقَالَ عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ: مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ.",
+       "en": "He said, peace be upon him: Gabriel kept advising me about the neighbour until I thought he would make him an heir.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:6015"
+       }
+      },
+      {
+       "ar": "فَمَنْ أَحْسَنَ إِلَى جَارِهِ أَحَبَّهُ النَّاسُ.",
+       "en": "Whoever does good to his neighbour, people love him."
+      },
+      {
+       "ar": "وَمَنْ آذَى جَارَهُ أَبْعَدَهُ النَّاسُ.",
+       "en": "And whoever harms his neighbour, people keep away from him."
+      }
+     ],
+     "takeaway": {
+      "ar": "الْجَارُ حَقٌّ عَظِيمٌ، وَحُسْنُ الْجِوَارِ مِنَ الْإِيمَانِ.",
+      "en": "The neighbour is a great right, and good neighbourliness is part of faith."
+     },
+     "glossary": [
+      {
+       "ar": "يَحْفَظُكَ",
+       "en": "protects you"
+      },
+      {
+       "ar": "سَيُوَرِّثُهُ",
+       "en": "he will make him an heir"
+      },
+      {
+       "ar": "آذَى",
+       "en": "he harmed"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "عَنْ مَاذَا سَأَلَ الرَّجُلُ؟",
+       "en": "What did the man ask about?",
+       "answer": {
+        "ar": "كَيْفَ يَعْرِفُ مَنْ يُحِبُّهُ.",
+        "en": "How he knows who loves him."
+       }
+      },
+      {
+       "ar": "مَا وَصِيَّةُ جِبْرِيلَ فِي الْحَدِيثِ؟",
+       "en": "What was Gabriel's advice in the hadith?",
+       "answer": {
+        "ar": "بِالْجَارِ.",
+        "en": "About the neighbour."
+       }
+      },
+      {
+       "ar": "مَنْ يُحِبُّهُ النَّاسُ؟",
+       "en": "Whom do people love?",
+       "answer": {
+        "ar": "مَنْ أَحْسَنَ إِلَى جَارِهِ.",
+        "en": "Whoever does good to his neighbour."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -29286,6 +30646,82 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "الطُّهُورُ شَطْرُ الْإِيمَانِ",
+      "en": "Purification is half of faith"
+     },
+     "lines": [
+      {
+       "ar": "كَانَ رَجُلٌ لَا يُبَالِي بِالطَّهَارَةِ، فَنَصَحَهُ صَاحِبُهُ.",
+       "en": "A man used not to care about purity, so his companion advised him."
+      },
+      {
+       "ar": "فَقَالَ النَّبِيُّ ﷺ: الطُّهُورُ شَطْرُ الْإِيمَانِ.",
+       "en": "The Prophet ﷺ said: purification is half of faith.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/muslim:223"
+       }
+      },
+      {
+       "ar": "فَبَدَأَ الرَّجُلُ يَتَوَضَّأُ قَبْلَ كُلِّ صَلَاةٍ وَيُنَظِّفُ بَيْتَهُ.",
+       "en": "The man began to perform ablution before every prayer and to clean his house."
+      },
+      {
+       "ar": "فَصَارَ نَظِيفًا مَحْبُوبًا بَيْنَ أَهْلِ حَيِّهِ.",
+       "en": "He became clean and loved among the people of his district."
+      }
+     ],
+     "takeaway": {
+      "ar": "الطَّهَارَةُ شَطْرُ الدِّينِ، وَالنَّظَافَةُ عِبَادَةٌ.",
+      "en": "Purity is half of the religion, and cleanliness is worship."
+     },
+     "glossary": [
+      {
+       "ar": "شَطْر",
+       "en": "half"
+      },
+      {
+       "ar": "يُبَالِي",
+       "en": "cares"
+      },
+      {
+       "ar": "يَتَوَضَّأُ",
+       "en": "performs ablution"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "بِمَ نَصَحَ الصَّاحِبُ صَاحِبَهُ؟",
+       "en": "With what did the companion advise him?",
+       "answer": {
+        "ar": "بِالطَّهَارَةِ.",
+        "en": "With purity."
+       }
+      },
+      {
+       "ar": "مَا نَصُّ الْحَدِيثِ؟",
+       "en": "What is the text of the hadith?",
+       "answer": {
+        "ar": "الطُّهُورُ شَطْرُ الْإِيمَانِ.",
+        "en": "Purification is half of faith."
+       }
+      },
+      {
+       "ar": "كَيْفَ صَارَ الرَّجُلُ؟",
+       "en": "How did the man become?",
+       "answer": {
+        "ar": "نَظِيفًا مَحْبُوبًا.",
+        "en": "Clean and loved."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -31030,6 +32466,91 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "كُلُّ سُلَامَى صَدَقَةٌ",
+      "en": "Every joint is a charity"
+     },
+     "lines": [
+      {
+       "ar": "قَالَ النَّبِيُّ ﷺ: كُلُّ سُلَامَى مِنَ النَّاسِ عَلَيْهِ صَدَقَةٌ كُلَّ يَوْمٍ تَطْلُعُ فِيهِ الشَّمْسُ.",
+       "en": "The Prophet ﷺ said: every joint of a person owes a charity every day the sun rises.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:2989"
+       }
+      },
+      {
+       "ar": "يَعْدِلُ بَيْنَ الِاثْنَيْنِ صَدَقَةٌ، وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ.",
+       "en": "To judge justly between two people is a charity, and the good word is a charity."
+      },
+      {
+       "ar": "وَكُلُّ خَطْوَةٍ يَخْطُوهَا إِلَى الصَّلَاةِ صَدَقَةٌ، وَيُمِيطُ الْأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ.",
+       "en": "Every step he takes to the prayer is a charity, and he removes harm from the road as a charity.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:2989"
+       }
+      },
+      {
+       "ar": "فَفِي الْيَوْمِ الْوَاحِدِ صَدَقَاتٌ كَثِيرَةٌ لَا تَحْتَاجُ إِلَى مَالٍ.",
+       "en": "So in one day there are many charities that need no money."
+      },
+      {
+       "ar": "وَعَدَّ رَجُلٌ صَدَقَاتِهِ فَوَجَدَهَا كَثِيرَةً.",
+       "en": "A man counted his charities and found them many."
+      }
+     ],
+     "takeaway": {
+      "ar": "الصَّدَقَةُ أَوْسَعُ مِنَ الْمَالِ: كَلِمَةٌ وَخُطْوَةٌ وَإِمَاطَةُ أَذًى.",
+      "en": "Charity is wider than money: a word, a step and removing harm."
+     },
+     "glossary": [
+      {
+       "ar": "سُلَامَى",
+       "en": "joints"
+      },
+      {
+       "ar": "يَعْدِلُ",
+       "en": "judges justly"
+      },
+      {
+       "ar": "خَطْوَة",
+       "en": "a step"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "كَمْ صَدَقَةً عَلَى كُلِّ سُلَامَى فِي الْيَوْمِ؟",
+       "en": "How many charities are owed on every joint in a day?",
+       "answer": {
+        "ar": "صَدَقَةٌ وَاحِدَةٌ.",
+        "en": "One charity."
+       }
+      },
+      {
+       "ar": "هَلْ تَحْتَاجُ هَذِهِ الصَّدَقَاتُ مَالًا؟",
+       "en": "Do these charities need money?",
+       "answer": {
+        "ar": "لَا.",
+        "en": "No."
+       }
+      },
+      {
+       "ar": "مَا مِثَالُ الصَّدَقَةِ بِلَا مَالٍ؟",
+       "en": "What is an example of charity without money?",
+       "answer": {
+        "ar": "الْكَلِمَةُ الطَّيِّبَةُ وَإِمَاطَةُ الْأَذَى.",
+        "en": "The good word and removing harm."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -32788,6 +34309,81 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "الدَّيْنُ أَمَانَةٌ",
+      "en": "Debt is a trust"
+     },
+     "lines": [
+      {
+       "ar": "اِسْتَدَانَ رَجُلٌ مِنْ جَارِهِ مِئَةَ دِرْهَمٍ وَقَالَ: سَأَرُدُّهَا بَعْدَ شَهْرٍ.",
+       "en": "A man borrowed a hundred dirhams from his neighbour and said: I will return them after a month."
+      },
+      {
+       "ar": "وَكَتَبَ الْمَبْلَغَ وَالْمَوْعِدَ فِي وَرَقَةٍ.",
+       "en": "He wrote the amount and the date on a paper."
+      },
+      {
+       "ar": "وَبَعْدَ شَهْرٍ رَدَّ الْمَالَ كَامِلًا قَبْلَ أَنْ يُطَالِبَهُ أَحَدٌ.",
+       "en": "After a month he returned the money in full before anyone asked him."
+      },
+      {
+       "ar": "فَقَالَ الْجَارُ: بَارَكَ اللهُ فِيكَ، فَقَدْ أَدَّيْتَ الْأَمَانَةَ.",
+       "en": "The neighbour said: may Allah bless you, for you have fulfilled the trust."
+      },
+      {
+       "ar": "وَالْأَمِينُ يَحْفَظُ الْوَرَقَةَ، فَإِنَّ الْكِتَابَةَ تَمْنَعُ النِّزَاعَ.",
+       "en": "The trustworthy one keeps the paper, for writing prevents dispute."
+      }
+     ],
+     "takeaway": {
+      "ar": "الدَّيْنُ يُكْتَبُ وَيُرَدُّ فِي وَقْتِهِ، فَهَذَا أَمَانَةٌ.",
+      "en": "Debt is written and returned at its time, for this is a trust."
+     },
+     "glossary": [
+      {
+       "ar": "اِسْتَدَانَ",
+       "en": "he borrowed"
+      },
+      {
+       "ar": "دِرْهَم",
+       "en": "a dirham"
+      },
+      {
+       "ar": "مَوْعِد",
+       "en": "an appointed time"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "كَمْ اِسْتَدَانَ الرَّجُلُ؟",
+       "en": "How much did the man borrow?",
+       "answer": {
+        "ar": "مِئَةَ دِرْهَمٍ.",
+        "en": "A hundred dirhams."
+       }
+      },
+      {
+       "ar": "مَتَى رَدَّ الْمَالَ؟",
+       "en": "When did he return the money?",
+       "answer": {
+        "ar": "بَعْدَ شَهْرٍ كَامِلًا.",
+        "en": "After a month, in full."
+       }
+      },
+      {
+       "ar": "مَا فَائِدَةُ كِتَابَةِ الدَّيْنِ؟",
+       "en": "What is the benefit of writing the debt?",
+       "answer": {
+        "ar": "تَمْنَعُ النِّزَاعَ.",
+        "en": "It prevents dispute."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
@@ -34502,6 +36098,81 @@
      }
     ]
    },
+   "stories": [
+    {
+     "title": {
+      "ar": "مُرَاجَعَةُ عَامٍ",
+      "en": "A year's review"
+     },
+     "lines": [
+      {
+       "ar": "فِي آخِرِ السَّنَةِ جَلَسَ طُلَّابُ الْمَسْجِدِ يَتَذَاكَرُونَ مَا تَعَلَّمُوا.",
+       "en": "At the end of the year the mosque's students sat recalling what they had learned."
+      },
+      {
+       "ar": "فَقَالَ أَحَدُهُمْ: تَعَلَّمْتُ الْمُثَنَّى وَالْجَمْعَ.",
+       "en": "One said: I learned the dual and the plural."
+      },
+      {
+       "ar": "وَقَالَ آخَرُ: تَعَلَّمْتُ كَانَ وَأَخَوَاتِهَا.",
+       "en": "Another said: I learned kāna and its sisters."
+      },
+      {
+       "ar": "وَقَالَ ثَالِثٌ: تَعَلَّمْتُ الْحُرُوفَ وَالْأَعْدَادَ.",
+       "en": "A third said: I learned the particles and the numbers."
+      },
+      {
+       "ar": "فَقَالَ الْأُسْتَاذُ: مَنْ رَاجَعَ ثَبَتَ عِلْمُهُ، وَمَنْ نَسِيَ فَلْيَبْدَأْ مِنْ جَدِيدٍ.",
+       "en": "The teacher said: whoever reviews, his knowledge is firm; and whoever forgot, let him begin again."
+      }
+     ],
+     "takeaway": {
+      "ar": "الْمُرَاجَعَةُ تَحْفَظُ الْعِلْمَ، وَالتَّعَلُّمُ بِلَا مُرَاجَعَةٍ يَذْهَبُ.",
+      "en": "Review preserves knowledge, and learning without review goes away."
+     },
+     "glossary": [
+      {
+       "ar": "يَتَذَاكَرُونَ",
+       "en": "they recall together"
+      },
+      {
+       "ar": "ثَبَتَ",
+       "en": "became firm"
+      },
+      {
+       "ar": "مُرَاجَعَة",
+       "en": "review"
+      }
+     ],
+     "questions": [
+      {
+       "ar": "أَيْنَ جَلَسَ الطُّلَّابُ؟",
+       "en": "Where did the students sit?",
+       "answer": {
+        "ar": "فِي الْمَسْجِدِ.",
+        "en": "In the mosque."
+       }
+      },
+      {
+       "ar": "مَاذَا تَعَلَّمَ الْأَوَّلُ؟",
+       "en": "What did the first learn?",
+       "answer": {
+        "ar": "الْمُثَنَّى وَالْجَمْعَ.",
+        "en": "The dual and the plural."
+       }
+      },
+      {
+       "ar": "مَا نَصِيحَةُ الْأُسْتَاذِ؟",
+       "en": "What was the teacher's advice?",
+       "answer": {
+        "ar": "الْمُرَاجَعَةُ تُثَبِّتُ الْعِلْمَ.",
+        "en": "Review makes knowledge firm."
+       }
+      }
+     ],
+     "covers": []
+    }
+   ],
    "religious": {
     "vocab": [
      {
