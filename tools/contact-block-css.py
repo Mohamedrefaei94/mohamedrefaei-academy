@@ -28,6 +28,16 @@ h2 .en-lbl{margin-top:2px;font-size:.8em;color:#4a5a54}
 </style>
 """
 
+# nothing on a lesson page may be wider than the phone: the contact block's photo had
+# no rule at all on the new pages, so a 700px image widened the whole page and pushed
+# the lesson sideways. These rules hold for every lesson, not just this block.
+FIT = """<style id="fit-narrow">
+img{max-width:100%;height:auto}
+h1,h2,h3{overflow-wrap:anywhere}
+body{overflow-x:hidden}
+</style>
+"""
+
 changed = 0
 for f in sorted(glob.glob("islamic/sira/lesson-*/index.html")):
     s = io.open(f, encoding="utf-8").read()
@@ -37,6 +47,10 @@ for f in sorted(glob.glob("islamic/sira/lesson-*/index.html")):
         s = re.sub(r'<style id="contact-block-css">.*?</style>', CSS.strip(), s, count=1, flags=re.S)
     else:
         s = s.replace("</head>", CSS + "</head>", 1)
+    if 'id="fit-narrow"' in s:
+        s = re.sub(r'<style id="fit-narrow">.*?</style>', FIT.strip(), s, count=1, flags=re.S)
+    else:
+        s = s.replace("</head>", FIT + "</head>", 1)
     io.open(f, "w", encoding="utf-8").write(s)
     changed += 1
 print("pages styled:", changed)
