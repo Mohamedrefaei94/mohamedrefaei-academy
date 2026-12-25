@@ -16,16 +16,21 @@
     chip=document.createElement("a");
     chip.id="pwaInstall"; chip.href="#"; chip.rel="nofollow";
     chip.textContent=label();
-    /* the reader has its own top and bottom bars: sit under the top bar, where the page is empty */
+    /* in the reader the chip lives inside the top bar itself, never over the page */
     var inReader=!!document.getElementById("top");
-    var place=inReader?"top:54px;left:14px":"left:14px;"+(document.getElementById("bar")?"bottom:80px":"bottom:14px");
-    chip.style.cssText="display:none;position:fixed;"+place+";z-index:8900;background:#d6ad58;color:#092b24;font:700 13px Arial,sans-serif;padding:9px 14px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(9,43,36,.28)";
+    if(inReader){
+      chip.style.cssText="display:none;flex:0 0 auto;background:#d6ad58;color:#092b24;font:700 12px Arial,sans-serif;padding:7px 11px;border-radius:999px;text-decoration:none;white-space:nowrap";
+      document.getElementById("top").appendChild(chip);
+    } else {
+      chip.style.cssText="display:none;position:fixed;left:14px;"+(document.getElementById("bar")?"bottom:80px":"bottom:14px")+";z-index:8900;background:#d6ad58;color:#092b24;font:700 13px Arial,sans-serif;padding:9px 14px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(9,43,36,.28)";
+      document.body.appendChild(chip);
+    }
     chip.addEventListener("click",function(e){
       e.preventDefault();
       if(deferred){ try{ deferred.prompt(); }catch(err){} deferred=null; hide(); }
       else { try{ alert(hint()); }catch(err){} }
     });
-    document.body.appendChild(chip);
+    if(!inReader) document.body.appendChild(chip);
     return chip;
   }
   function show(){ if(standalone()) return; make().style.display="inline-block"; }
