@@ -36,4 +36,11 @@
   <url><loc>https://mohamedrefaei.com/games</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mohamedrefaei.com/questions</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mohamedrefaei.com/read</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mohamedrefaei.com/islamic</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mohamedrefaei.com/islamic/sira</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mohamedrefaei.com/islamic/sira/lesson-01</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mohamedrefaei.com/islamic/sira/lesson-02</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mohamedrefaei.com/islamic/sira/lesson-03</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mohamedrefaei.com/books</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mohamedrefaei.com/books/reader</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 </urlset>
