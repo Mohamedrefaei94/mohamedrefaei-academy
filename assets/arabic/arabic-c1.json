@@ -1651,7 +1651,11 @@
        "en": "No, harm is neither obedience nor manliness."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 30,
@@ -3084,8 +3088,8 @@
        "en": "He saw people sitting in the road and forbade them that."
       },
       {
-       "ar": "وَقَالَ: أَرِيحُوا الطَّرِيقَ لِلْمَارِّينَ.",
-       "en": "He said: give the road rest for those who pass."
+       "ar": "وَقَالَ لَهُمْ: أَرِيحُوا الطَّرِيقَ لِلْمَارِّينَ.",
+       "en": "He said to them: give the road rest for those who pass."
       },
       {
        "ar": "فَكَانَ يَحْفَظُ رَاحَةَ النَّاسِ فِي طُرُقِهِمْ وَأَسْوَاقِهِمْ.",
@@ -3397,7 +3401,11 @@
        "en": "To take strength for good."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 26,
@@ -5091,7 +5099,11 @@
        "en": "Because a home is built on character before wealth."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 26,
@@ -6772,7 +6784,11 @@
        "en": "I visit with good conduct, pray with humility, and guard the sanctity of the place."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 26,
@@ -8449,7 +8465,11 @@
        "en": "To a light that shines for its owner."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 26,
@@ -8985,8 +9005,8 @@
        "en": "And the salary at the beginning?"
       },
       {
-       "ar": "قَلِيلٌ، وَلَكِنَّهُ يَزِيدُ مَعَ الخِبْرَةِ وَالاِسْتِشَارَةِ.",
-       "en": "Little, but it rises with experience and consultation."
+       "ar": "قَلِيلٌ، وَلَكِنَّهُ يَزِيدُ مَعَ الخِبْرَةِ وَالتَّدْرِيبِ.",
+       "en": "Little, but it rises with experience and training."
       },
       {
        "ar": "أَخَافُ أَنْ أَخْتَارَ خَطَأً ثُمَّ أَنْدَمَ.",
@@ -10129,7 +10149,11 @@
        "en": "Choose work you love, do well and that is useful, for provision is in Allah's hand."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 26,
@@ -10370,8 +10394,8 @@
       "en": "Give me a little pen."
      },
      {
-      "ar": "فِي البَحْرِ بُحَيْرَةٌ صَغِيرَةٌ.",
-      "en": "In the sea there is a small lake."
+      "ar": "فِي الجَبَلِ بُحَيْرَةٌ صَغِيرَةٌ.",
+      "en": "In the mountain there is a small lake."
      },
      {
       "ar": "مَعَهُ عُصَيْفِيرٌ جَمِيلٌ.",
@@ -10681,8 +10705,8 @@
        "en": "And does Arabic have a special eloquence and rhetoric?"
       },
       {
-       "ar": "نَعَمْ، وَفِي كِتَابٍ صَغِيرٍ كُتَيِّبٍ تَجِدُ مَا يَفْتَحُ لَكَ البَابَ.",
-       "en": "Yes, and in a small book you will find what opens the door for you."
+       "ar": "نَعَمْ، وَفِي كُتَيِّبٍ لِلمُبْتَدِئِينَ تَجِدُ مَا يَفْتَحُ لَكَ البَابَ.",
+       "en": "Yes, and in a little book for beginners you will find what opens the door for you."
       },
       {
        "ar": "سَأَبْدَأُ مِنَ الغَدِ، وَلَا أَتْرُكُ يَوْمًا بِلَا صَفْحَةٍ.",
@@ -10983,8 +11007,8 @@
        "en": "The student read what came before and after it and understood."
       },
       {
-       "ar": "فَقَالَ: صَدَقْتَ، فَالمَعْنَى فِي السِّيَاقِ لَا فِي الكَلِمَةِ وَحْدَهَا.",
-       "en": "He said: you are right; the meaning is in the context, not in the word alone."
+       "ar": "فَقَالَ الطَّالِبُ: صَدَقْتَ، فَالمَعْنَى فِي السِّيَاقِ لَا فِي الكَلِمَةِ وَحْدَهَا.",
+       "en": "The student said: you are right; the meaning is in the context, not in the word alone."
       },
       {
        "ar": "فَكَتَبَ الطَّالِبُ المُلَاحَظَةَ فِي كُتَيِّبٍ صَغِيرٍ لَهُ.",
@@ -11683,7 +11707,11 @@
        "en": "Learning the language of the Quran, reading with reflection, and teaching others."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 26,
@@ -11899,8 +11927,8 @@
      "en": "The extra ba in the predicate of «laysa» and «mā»"
     },
     "explanation": {
-     "ar": "يَجُوزُ زِيَادَةُ البَاءِ فِي خَبَرِ «لَيْسَ»: لَيْسَ العَالِمُ بِغَافِلٍ. وَتَجِبُ زِيَادَتُهَا فِي خَبَرِ «مَا» الحِجَازِيَّةِ الَّتِي تَعْمَلُ عَمَلَ «لَيْسَ»: مَا هَذَا بِكِتَابٍ، مَا زَيْدٌ بِقَائِمٍ. وَالبَاءُ هُنَا حَرْفُ جَرٍّ زَائِدٌ لِلتَّوْكِيدِ، لَا يُغَيِّرُ إِعْرَابَ الخَبَرِ، وَالخَبَرُ يَبْقَى مَنْصُوبًا أَوْ مَرْفُوعًا حَسَبَ مَوْقِعِهِ.",
-     "en": "An extra ba may be added to the predicate of «لَيْسَ»: لَيْسَ العَالِمُ بِغَافِلٍ. It must be added in the predicate of the Hijazi «مَا», which works like «لَيْسَ»: مَا هَذَا بِكِتَابٍ, مَا زَيْدٌ بِقَائِمٍ. The ba here is an extra preposition for emphasis; it does not change the case of the predicate."
+     "ar": "يَجُوزُ زِيَادَةُ البَاءِ فِي خَبَرِ «لَيْسَ»: لَيْسَ العَالِمُ بِغَافِلٍ. وَتَجِبُ زِيَادَتُهَا فِي خَبَرِ «مَا» الحِجَازِيَّةِ الَّتِي تَعْمَلُ عَمَلَ «لَيْسَ»: مَا هَذَا بِكِتَابٍ، مَا زَيْدٌ بِقَائِمٍ. وَالبَاءُ هُنَا حَرْفُ جَرٍّ زَائِدٌ لِلتَّوْكِيدِ، لَا يُغَيِّرُ إِعْرَابَ الخَبَرِ، وَالخَبَرُ يَبْقَى مَنْصُوبًا فِي المَحَلِّ.",
+     "en": "An extra ba may be added to the predicate of «لَيْسَ»: لَيْسَ العَالِمُ بِغَافِلٍ. It must be added in the predicate of the Hijazi «مَا», which works like «لَيْسَ»: مَا هَذَا بِكِتَابٍ, مَا زَيْدٌ بِقَائِمٍ. The ba here is an extra preposition for emphasis; it does not change the case of the predicate, which stays in the accusative in place."
     },
     "examples": [
      {
@@ -12529,8 +12557,8 @@
        "en": "The student asked: and why?"
       },
       {
-       "ar": "قَالَ: لِأَنَّ البَحْثَ الصَّغِيرَ الكَامِلَ خَيْرٌ مِنَ الكَبِيرِ النَّاقِصِ.",
-       "en": "He said: because a small complete research is better than a big incomplete one."
+       "ar": "قَالَ الأُسْتَاذُ: لِأَنَّ البَحْثَ الصَّغِيرَ الكَامِلَ خَيْرٌ مِنَ الكَبِيرِ النَّاقِصِ.",
+       "en": "The teacher said: because a small complete research is better than a big incomplete one."
       },
       {
        "ar": "فَاخْتَارَ الطَّالِبُ مَوْضُوعًا صَغِيرًا وَأَتَمَّهُ فِي سَنَةٍ.",
@@ -13227,7 +13255,11 @@
        "en": "It is sought for action, along with honouring its people and humility."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 26,
@@ -13820,8 +13852,8 @@
        "en": "price"
       },
       {
-       "ar": "اِقْتَصَدَ",
-       "en": "to be thrifty"
+       "ar": "رَخِيص",
+       "en": "cheap"
       }
      ],
      "questions": [
@@ -13937,7 +13969,12 @@
       },
       {
        "ar": "وَالكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ، وَالإِشَارَةُ فِي حَاجَةٍ صَدَقَةٌ.",
-       "en": "A good word is charity, and help in a need is charity."
+       "en": "A good word is charity, and help in a need is charity.",
+       "source": {
+        "ar": "صحيح البخاري ٢٩٨٩",
+        "en": "Sahih al-Bukhari 2989",
+        "url": "https://sunnah.com/bukhari:2989"
+       }
       },
       {
        "ar": "فَأَعْطِ وَلَا تُؤْذِ، وَاسْتُرْ وَلَا تُذِعْ.",
@@ -14287,7 +14324,11 @@
        "en": "He guards his money from the forbidden and his heart from clinging to other than Allah."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 22,
@@ -14367,12 +14408,12 @@
        "en": "A man came to his friend complaining of little money."
       },
       {
-       "ar": "فَقَالَ لَهُ: كَمْ تَأْكُلُ فِي اليَوْمِ؟ قَالَ: أَكْلَةً وَاحِدَةً.",
-       "en": "He said: how much do you eat a day? He said: one meal."
+       "ar": "فَقَالَ لَهُ صَاحِبُهُ: كَمْ تَأْكُلُ فِي اليَوْمِ؟ فَقَالَ: أَكْلَةً وَاحِدَةً.",
+       "en": "His friend said to him: how much do you eat a day? He said: one meal."
       },
       {
-       "ar": "قَالَ: فَأَنْتَ أَغْنَى مِنْ رَجُلٍ يَأْكُلُ ثَلَاثًا وَلَا يَشْبَعُ.",
-       "en": "He said: then you are richer than a man who eats three and is not satisfied."
+       "ar": "فَقَالَ صَاحِبُهُ: فَأَنْتَ أَغْنَى مِنْ رَجُلٍ يَأْكُلُ ثَلَاثًا وَلَا يَشْبَعُ.",
+       "en": "His friend said: then you are richer than a man who eats three and is not satisfied."
       },
       {
        "ar": "فَضَحِكَ الرَّجُلُ، وَعَلِمَ أَنَّ الغِنَى غِنَى النَّفْسِ.",
@@ -15612,7 +15653,11 @@
        "en": "Religion and protection, so we purify body, clothes and place."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 22,
@@ -16936,7 +16981,11 @@
        "en": "Seeking truth with its evidence, being sure before judging, and returning to it when it appears."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 22,
@@ -17024,8 +17073,8 @@
        "en": "Those present said: we have not seen anything more honourable than your returning."
       },
       {
-       "ar": "قَالَ: الحَقُّ أَحَقُّ أَنْ يُتَّبَعَ.",
-       "en": "He said: the truth is more worthy of being followed."
+       "ar": "قَالَ الأَوَّلُ: الحَقُّ أَحَقُّ أَنْ يُتَّبَعَ.",
+       "en": "The first man said: the truth is more worthy of being followed."
       }
      ],
      "takeaway": {
@@ -18256,7 +18305,11 @@
        "en": "He reminds me of Allah, and I am that for others."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 22,
@@ -18280,12 +18333,12 @@
        "en": "His friend said to him in private: I love you, and I fear for you in this."
       },
       {
-       "ar": "فَقَالَ: لِمَاذَا لَمْ تَقُلْ لِي قَبْلَ اليَوْمِ؟",
-       "en": "He said: why did you not tell me before today?"
+       "ar": "فَقَالَ الرَّجُلُ: لِمَاذَا لَمْ تَقُلْ لِي قَبْلَ اليَوْمِ؟",
+       "en": "The man said: why did you not tell me before today?"
       },
       {
-       "ar": "قَالَ: لِأَنِّي أَرَدْتُ أَنْ أَنْصَحَكَ وَلَا أُخْجِلَكَ.",
-       "en": "He said: because I wanted to advise you without shaming you."
+       "ar": "قَالَ صَدِيقُهُ: لِأَنِّي أَرَدْتُ أَنْ أَنْصَحَكَ وَلَا أُخْجِلَكَ.",
+       "en": "His friend said: because I wanted to advise you and not shame you."
       }
      ],
      "takeaway": {
@@ -18340,8 +18393,8 @@
        "en": "Then he sat with others studying knowledge, and his speech changed."
       },
       {
-       "ar": "فَقَالَ: مَا رَأَيْتُ أَثَرًا فِي نَفْسِي كَأَثَرِ الجَلِيسِ.",
-       "en": "He said: I have seen no effect on myself like the effect of a companion."
+       "ar": "فَقَالَ الشَّابُّ: مَا رَأَيْتُ أَثَرًا فِي نَفْسِي كَأَثَرِ الجَلِيسِ.",
+       "en": "The young man said: I have not seen an effect on myself like the effect of a companion."
       },
       {
        "ar": "فَصَارَ يَخْتَارُ مَنْ يَجْلِسُ مَعَهُ.",
@@ -19585,7 +19638,11 @@
        "en": "We take what reforms, point to good, and be a good effect."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 22,
@@ -19609,8 +19666,8 @@
        "en": "A man asked him: why do you not write it in a month?"
       },
       {
-       "ar": "قَالَ: لِأَنَّ مَا كُتِبَ فِي شَهْرٍ يُنْسَى فِي شَهْرٍ.",
-       "en": "He said: because what is written in a month is forgotten in a month."
+       "ar": "قَالَ الخَطَّاطُ: لِأَنَّ مَا كُتِبَ فِي شَهْرٍ يُنْسَى فِي شَهْرٍ.",
+       "en": "The calligrapher said: because what is written in a month is forgotten in a month."
       },
       {
        "ar": "فَبَقِيَ خَطُّهُ يُقْرَأُ بَعْدَ مِائَةِ سَنَةٍ.",
@@ -19673,8 +19730,8 @@
        "en": "He learned Arabic for two years, then spoke to patients himself."
       },
       {
-       "ar": "فَقَالَ: اللُّغَةُ نِصْفُ الطِّبِّ.",
-       "en": "He said: language is half of medicine."
+       "ar": "فَقَالَ الطَّبِيبُ: اللُّغَةُ نِصْفُ الطِّبِّ.",
+       "en": "The doctor said: language is half of medicine."
       }
      ],
      "takeaway": {
@@ -20907,7 +20964,11 @@
        "en": "With justice and truthfulness, for security is the foundation of building."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 22,
@@ -22236,7 +22297,11 @@
        "en": "To guard them, for that is part of thanking Allah's blessings."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 22,
@@ -22320,8 +22385,8 @@
        "en": "His neighbour said: it will harm people with its branches."
       },
       {
-       "ar": "قَالَ: سَأَرْفَعُ غُصُونَهَا كُلَّ سَنَةٍ، وَيَجْلِسُ النَّاسُ فِي ظِلِّهَا.",
-       "en": "He said: I will lift its branches every year, and people will sit in its shade."
+       "ar": "قَالَ الرَّجُلُ: سَأَرْفَعُ غُصُونَهَا كُلَّ سَنَةٍ، وَيَجْلِسُ النَّاسُ فِي ظِلِّهَا.",
+       "en": "The man said: I will raise its branches every year, and people will sit in its shade."
       },
       {
        "ar": "فَصَارَتِ الشَّجَرَةُ مَكَانًا يَتَحَدَّثُ فِيهِ النَّاسُ.",
@@ -23566,7 +23631,11 @@
        "en": "Thankfulness increases the blessing."
       }
      }
-    ]
+    ],
+    "title": {
+     "ar": "زِيَادَةٌ لِمَنْ أَرَادَ",
+     "en": "An extension for whoever wants more"
+    }
    },
    "vocabStat": {
     "new": 22,
@@ -23654,8 +23723,8 @@
        "en": "The factory saved much fuel, and its owner rewarded him."
       },
       {
-       "ar": "قَالَ: الوَفْرُ فِكْرَةٌ قَبْلَ أَنْ يَكُونَ مَالًا.",
-       "en": "He said: saving is an idea before it is money."
+       "ar": "قَالَ العَامِلُ: الوَفْرُ فِكْرَةٌ قَبْلَ أَنْ يَكُونَ مَالًا.",
+       "en": "The worker said: saving is an idea before it is money."
       }
      ],
      "takeaway": {
