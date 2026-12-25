@@ -4378,11 +4378,11 @@
    "practice": [
     {
      "prompt": {
-      "ar": "اِجْعَلِ المَصْدَرَ عَامِلًا: «التَّعَاوُنُ … (الزَّوْجَيْنِ)» فِي جُمْلَةٍ.",
-      "en": "Make the verbal noun work: «التَّعَاوُنُ … (الزَّوْجَيْنِ)» in a sentence."
+      "ar": "اِجْعَلِ المَصْدَرَ عَامِلًا: «تَعَاوُنُ … (الزَّوْجَيْنِ)» فِي جُمْلَةٍ.",
+      "en": "Make the verbal noun work: «تَعَاوُنُ … (الزَّوْجَيْنِ)» in a sentence."
      },
      "answer": {
-      "ar": "التَّعَاوُنُ الزَّوْجَيْنِ يُبْقِي المَوَدَّةَ.",
+      "ar": "تَعَاوُنُ الزَّوْجَيْنِ يُبْقِي المَوَدَّةَ.",
       "en": "The spouses' cooperation keeps affection."
      }
     },
@@ -4596,12 +4596,12 @@
        "en": "The Prophet ﷺ married his daughter Fatima to Ali ibn Abi Talib."
       },
       {
-       "ar": "وَكَانَ المَهْرُ بَسِيطًا، وَالجِهَازُ قَلِيلًا.",
+       "ar": "وَكَانَ المَهْرُ بَسِيطًا، وَالجِهَازُ قَلِيلٌ.",
        "en": "The dowry was simple and the furnishings few."
       },
       {
-       "ar": "وَقَالَ ﷺ فِي بَرَكَةِ التَّيْسِيرِ مَا يُعْلَمُ.",
-       "en": "The Prophet ﷺ spoke of the blessing of ease as is known."
+       "ar": "وَالتَّيْسِيرُ فِي المَهْرِ بَرَكَةٌ لِلْبَيْتِ.",
+       "en": "Ease in the dowry is a blessing for the home."
       },
       {
        "ar": "فَكَانَ بَيْتُهُمَا مِثَالًا فِي المَوَدَّةِ وَالتَّعَاوُنِ.",

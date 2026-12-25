@@ -953,63 +953,51 @@
     "words": [
      {
       "ar": "نَقْد",
-      "en": "criticism",
-      "audio": "c2-01-r01.mp3"
+      "en": "criticism"
      },
      {
       "ar": "صِيَاغَة",
-      "en": "wording",
-      "audio": "c2-01-r02.mp3"
+      "en": "wording"
      },
      {
       "ar": "مَعْنًى",
-      "en": "meaning",
-      "audio": "c2-01-r03.mp3"
+      "en": "meaning"
      },
      {
       "ar": "دَقِيق",
-      "en": "precise",
-      "audio": "c2-01-r04.mp3"
+      "en": "precise"
      },
      {
       "ar": "نَاقِد",
-      "en": "a critic",
-      "audio": "c2-01-r05.mp3"
+      "en": "a critic"
      },
      {
       "ar": "مِعْيَار",
-      "en": "a criterion",
-      "audio": "c2-01-r06.mp3"
+      "en": "a criterion"
      },
      {
       "ar": "تَحَيُّز",
-      "en": "bias",
-      "audio": "c2-01-r07.mp3"
+      "en": "bias"
      },
      {
       "ar": "مَزِيَّة",
-      "en": "a merit",
-      "audio": "c2-01-r08.mp3"
+      "en": "a merit"
      },
      {
       "ar": "عَيْب",
-      "en": "a fault",
-      "audio": "c2-01-r09.mp3"
+      "en": "a fault"
      },
      {
       "ar": "تَحْلِيل",
-      "en": "analysis",
-      "audio": "c2-01-r10.mp3"
+      "en": "analysis"
      },
      {
       "ar": "حُجَّة",
-      "en": "an argument",
-      "audio": "c2-01-r11.mp3"
+      "en": "an argument"
      },
      {
       "ar": "جَوْدَة",
-      "en": "quality",
-      "audio": "c2-01-r12.mp3"
+      "en": "quality"
      }
     ]
    },
@@ -1751,7 +1739,7 @@
     },
     "explanation": {
      "ar": "أَدَوَاتُ الرَّبْطِ تَصِلُ الجُمَلَ وَتُبَيِّنُ العَلَاقَةَ بَيْنَ مَعَانِيهَا: «الوَاوُ» لِلْجَمْعِ المُطْلَقِ، «الفَاءُ» لِلتَّرْتِيبِ مَعَ التَّعْقِيبِ، «ثُمَّ» لِلتَّرْتِيبِ مَعَ التَّرَاخِي، «لَكِنْ» وَ«إِلَّا» لِلِاسْتِدْرَاكِ، «بَلْ» لِلْإِضْرَابِ، «أَوْ» لِلتَّخْيِيرِ أَوِ الشَّكِّ، «لِذَلِكَ» وَ«مِنْ ثَمَّ» لِلنَّتِيجَةِ، «لِأَنَّ» لِلتَّعْلِيلِ.",
-     "en": "Linking words join sentences and show the relation between their meanings: «الواو» for simple joining; «الفاء» for order with immediacy; «ثُمَّ» for order with a gap; «لكن» and «إلّا» for contrast; «بل» for correction; «أو» for choice or doubt; «لذلك» and «من ثم» for result; «لأنّ» for cause."
+     "en": "Linking words join sentences and show the relation between their meanings: «وَاو» for simple joining; «فَاء» for order with immediacy; «ثُمَّ» for order with a gap; «لَكِنْ» and «إِلَّا» for contrast; «بَلْ» for correction; «أَوْ» for choice or doubt; «لِذَلِكَ» and «مِنْ ثَمَّ» for result; «لِأَنَّ» for cause."
     },
     "examples": [
      {
@@ -2486,63 +2474,51 @@
     "words": [
      {
       "ar": "تَحْرِير",
-      "en": "editing",
-      "audio": "c2-02-r01.mp3"
+      "en": "editing"
      },
      {
       "ar": "صِيَاغَة",
-      "en": "wording",
-      "audio": "c2-02-r02.mp3"
+      "en": "wording"
      },
      {
       "ar": "رَبْط",
-      "en": "linking",
-      "audio": "c2-02-r03.mp3"
+      "en": "linking"
      },
      {
       "ar": "وُضُوح",
-      "en": "clarity",
-      "audio": "c2-02-r04.mp3"
+      "en": "clarity"
      },
      {
       "ar": "غُمُوض",
-      "en": "obscurity",
-      "audio": "c2-02-r05.mp3"
+      "en": "obscurity"
      },
      {
       "ar": "حَذْف",
-      "en": "deletion",
-      "audio": "c2-02-r06.mp3"
+      "en": "deletion"
      },
      {
       "ar": "تَكْرَار",
-      "en": "repetition",
-      "audio": "c2-02-r07.mp3"
+      "en": "repetition"
      },
      {
       "ar": "أُسْلُوب",
-      "en": "style",
-      "audio": "c2-02-r08.mp3"
+      "en": "style"
      },
      {
       "ar": "تَمْهِيد",
-      "en": "an introduction",
-      "audio": "c2-02-r09.mp3"
+      "en": "an introduction"
      },
      {
       "ar": "خَاتِمَة",
-      "en": "a conclusion",
-      "audio": "c2-02-r10.mp3"
+      "en": "a conclusion"
      },
      {
       "ar": "تَرَابُط",
-      "en": "cohesion",
-      "audio": "c2-02-r11.mp3"
+      "en": "cohesion"
      },
      {
       "ar": "إِيجَاز",
-      "en": "brevity",
-      "audio": "c2-02-r12.mp3"
+      "en": "brevity"
      }
     ]
    },
@@ -4018,63 +3994,51 @@
     "words": [
      {
       "ar": "عَلِمَ",
-      "en": "he knew",
-      "audio": "c2-03-r01.mp3"
+      "en": "he knew"
      },
      {
       "ar": "عَرَفَ",
-      "en": "he recognised",
-      "audio": "c2-03-r02.mp3"
+      "en": "he recognised"
      },
      {
       "ar": "سَمِعَ",
-      "en": "he heard",
-      "audio": "c2-03-r03.mp3"
+      "en": "he heard"
      },
      {
       "ar": "أَنْصَتَ",
-      "en": "he listened",
-      "audio": "c2-03-r04.mp3"
+      "en": "he listened"
      },
      {
       "ar": "نَظَرَ",
-      "en": "he looked",
-      "audio": "c2-03-r05.mp3"
+      "en": "he looked"
      },
      {
       "ar": "رَأَى",
-      "en": "he saw",
-      "audio": "c2-03-r06.mp3"
+      "en": "he saw"
      },
      {
       "ar": "ذَكَرَ",
-      "en": "he mentioned",
-      "audio": "c2-03-r07.mp3"
+      "en": "he mentioned"
      },
      {
       "ar": "تَذَكَّرَ",
-      "en": "he remembered",
-      "audio": "c2-03-r08.mp3"
+      "en": "he remembered"
      },
      {
       "ar": "فَهِمَ",
-      "en": "he understood",
-      "audio": "c2-03-r09.mp3"
+      "en": "he understood"
      },
      {
       "ar": "اِسْتَوْعَبَ",
-      "en": "he comprehended",
-      "audio": "c2-03-r10.mp3"
+      "en": "he comprehended"
      },
      {
       "ar": "مُتَشَابِه",
-      "en": "similar",
-      "audio": "c2-03-r11.mp3"
+      "en": "similar"
      },
      {
       "ar": "سِيَاق",
-      "en": "context",
-      "audio": "c2-03-r12.mp3"
+      "en": "context"
      }
     ]
    },
@@ -5553,63 +5517,51 @@
     "words": [
      {
       "ar": "رَغِبَ فِي",
-      "en": "he desired",
-      "audio": "c2-04-r01.mp3"
+      "en": "he desired"
      },
      {
       "ar": "رَغِبَ عَنْ",
-      "en": "he turned away from",
-      "audio": "c2-04-r02.mp3"
+      "en": "he turned away from"
      },
      {
       "ar": "بَحَثَ عَنْ",
-      "en": "he searched for",
-      "audio": "c2-04-r03.mp3"
+      "en": "he searched for"
      },
      {
       "ar": "بَحَثَ فِي",
-      "en": "he researched",
-      "audio": "c2-04-r04.mp3"
+      "en": "he researched"
      },
      {
       "ar": "غَضِبَ مِنْ",
-      "en": "he was angry at",
-      "audio": "c2-04-r05.mp3"
+      "en": "he was angry at"
      },
      {
       "ar": "رَضِيَ عَنْ",
-      "en": "he was pleased with",
-      "audio": "c2-04-r06.mp3"
+      "en": "he was pleased with"
      },
      {
       "ar": "اِعْتَذَرَ عَنْ",
-      "en": "he apologised for",
-      "audio": "c2-04-r07.mp3"
+      "en": "he apologised for"
      },
      {
       "ar": "شَكَرَ لِـ",
-      "en": "he thanked",
-      "audio": "c2-04-r08.mp3"
+      "en": "he thanked"
      },
      {
       "ar": "حَنَّ إِلَى",
-      "en": "he longed for",
-      "audio": "c2-04-r09.mp3"
+      "en": "he longed for"
      },
      {
       "ar": "اِشْتَهَرَ بِـ",
-      "en": "he became known for",
-      "audio": "c2-04-r10.mp3"
+      "en": "he became known for"
      },
      {
       "ar": "اِتَّصَفَ بِـ",
-      "en": "he was characterised by",
-      "audio": "c2-04-r11.mp3"
+      "en": "he was characterised by"
      },
      {
       "ar": "تَحَرَّرَ مِنْ",
-      "en": "he freed himself from",
-      "audio": "c2-04-r12.mp3"
+      "en": "he freed himself from"
      }
     ]
    },
@@ -7217,63 +7169,51 @@
     "words": [
      {
       "ar": "نَقْد",
-      "en": "criticism",
-      "audio": "c2-05-r01.mp3"
+      "en": "criticism"
      },
      {
       "ar": "صِيَاغَة",
-      "en": "wording",
-      "audio": "c2-05-r02.mp3"
+      "en": "wording"
      },
      {
       "ar": "مَعْنًى",
-      "en": "meaning",
-      "audio": "c2-05-r03.mp3"
+      "en": "meaning"
      },
      {
       "ar": "دَقِيق",
-      "en": "precise",
-      "audio": "c2-05-r04.mp3"
+      "en": "precise"
      },
      {
       "ar": "تَرَادُف",
-      "en": "synonymy",
-      "audio": "c2-05-r05.mp3"
+      "en": "synonymy"
      },
      {
       "ar": "فَرْق",
-      "en": "difference",
-      "audio": "c2-05-r06.mp3"
+      "en": "difference"
      },
      {
       "ar": "حَرْف",
-      "en": "preposition",
-      "audio": "c2-05-r07.mp3"
+      "en": "preposition"
      },
      {
       "ar": "اِسْتِثْنَاء",
-      "en": "exception",
-      "audio": "c2-05-r08.mp3"
+      "en": "exception"
      },
      {
       "ar": "نَفْي",
-      "en": "negation",
-      "audio": "c2-05-r09.mp3"
+      "en": "negation"
      },
      {
       "ar": "تَوْكِيد",
-      "en": "emphasis",
-      "audio": "c2-05-r10.mp3"
+      "en": "emphasis"
      },
      {
       "ar": "اِقْتَصَرَ",
-      "en": "he limited himself to",
-      "audio": "c2-05-r11.mp3"
+      "en": "he limited himself to"
      },
      {
       "ar": "أَثْبَتَ",
-      "en": "he affirmed",
-      "audio": "c2-05-r12.mp3"
+      "en": "he affirmed"
      }
     ]
    },
@@ -8878,63 +8818,51 @@
     "words": [
      {
       "ar": "قَصْر",
-      "en": "restriction",
-      "audio": "c2-06-r01.mp3"
+      "en": "restriction"
      },
      {
       "ar": "تَوْكِيد",
-      "en": "emphasis",
-      "audio": "c2-06-r02.mp3"
+      "en": "emphasis"
      },
      {
       "ar": "اِسْتِثْنَاء",
-      "en": "exception",
-      "audio": "c2-06-r03.mp3"
+      "en": "exception"
      },
      {
       "ar": "نَفْي",
-      "en": "negation",
-      "audio": "c2-06-r04.mp3"
+      "en": "negation"
      },
      {
       "ar": "تَرَادُف",
-      "en": "synonymy",
-      "audio": "c2-06-r05.mp3"
+      "en": "synonymy"
      },
      {
       "ar": "فَرْق",
-      "en": "difference",
-      "audio": "c2-06-r06.mp3"
+      "en": "difference"
      },
      {
       "ar": "صِيَاغَة",
-      "en": "wording",
-      "audio": "c2-06-r07.mp3"
+      "en": "wording"
      },
      {
       "ar": "نَقْد",
-      "en": "criticism",
-      "audio": "c2-06-r08.mp3"
+      "en": "criticism"
      },
      {
       "ar": "مَعْنًى",
-      "en": "meaning",
-      "audio": "c2-06-r09.mp3"
+      "en": "meaning"
      },
      {
       "ar": "دَقِيق",
-      "en": "precise",
-      "audio": "c2-06-r10.mp3"
+      "en": "precise"
      },
      {
       "ar": "أَوْجَزَ",
-      "en": "he was brief",
-      "audio": "c2-06-r11.mp3"
+      "en": "he was brief"
      },
      {
       "ar": "حَذَفَ",
-      "en": "he omitted",
-      "audio": "c2-06-r12.mp3"
+      "en": "he omitted"
      }
     ]
    },
@@ -10540,63 +10468,51 @@
     "words": [
      {
       "ar": "قَصْر",
-      "en": "restriction",
-      "audio": "c2-07-r01.mp3"
+      "en": "restriction"
      },
      {
       "ar": "تَوْكِيد",
-      "en": "emphasis",
-      "audio": "c2-07-r02.mp3"
+      "en": "emphasis"
      },
      {
       "ar": "إِيجَاز",
-      "en": "brevity",
-      "audio": "c2-07-r03.mp3"
+      "en": "brevity"
      },
      {
       "ar": "إِطْنَاب",
-      "en": "expansion",
-      "audio": "c2-07-r04.mp3"
+      "en": "expansion"
      },
      {
       "ar": "حَشْو",
-      "en": "padding",
-      "audio": "c2-07-r05.mp3"
+      "en": "padding"
      },
      {
       "ar": "نَفْي",
-      "en": "negation",
-      "audio": "c2-07-r06.mp3"
+      "en": "negation"
      },
      {
       "ar": "اِسْتِثْنَاء",
-      "en": "exception",
-      "audio": "c2-07-r07.mp3"
+      "en": "exception"
      },
      {
       "ar": "مَعْنًى",
-      "en": "meaning",
-      "audio": "c2-07-r08.mp3"
+      "en": "meaning"
      },
      {
       "ar": "صِيَاغَة",
-      "en": "wording",
-      "audio": "c2-07-r09.mp3"
+      "en": "wording"
      },
      {
       "ar": "نَقْد",
-      "en": "criticism",
-      "audio": "c2-07-r10.mp3"
+      "en": "criticism"
      },
      {
       "ar": "اِعْتَرَفَ",
-      "en": "he admitted",
-      "audio": "c2-07-r11.mp3"
+      "en": "he admitted"
      },
      {
       "ar": "شَهِدَ",
-      "en": "he testified",
-      "audio": "c2-07-r12.mp3"
+      "en": "he testified"
      }
     ]
    },
@@ -12197,63 +12113,51 @@
     "words": [
      {
       "ar": "خَبَر",
-      "en": "statement",
-      "audio": "c2-08-r01.mp3"
+      "en": "statement"
      },
      {
       "ar": "إِنْشَاء",
-      "en": "non-statement",
-      "audio": "c2-08-r02.mp3"
+      "en": "non-statement"
      },
      {
       "ar": "تَوْكِيد",
-      "en": "emphasis",
-      "audio": "c2-08-r03.mp3"
+      "en": "emphasis"
      },
      {
       "ar": "قَصْر",
-      "en": "restriction",
-      "audio": "c2-08-r04.mp3"
+      "en": "restriction"
      },
      {
       "ar": "إِيجَاز",
-      "en": "brevity",
-      "audio": "c2-08-r05.mp3"
+      "en": "brevity"
      },
      {
       "ar": "إِطْنَاب",
-      "en": "expansion",
-      "audio": "c2-08-r06.mp3"
+      "en": "expansion"
      },
      {
       "ar": "نَقْد",
-      "en": "criticism",
-      "audio": "c2-08-r07.mp3"
+      "en": "criticism"
      },
      {
       "ar": "صِيَاغَة",
-      "en": "wording",
-      "audio": "c2-08-r08.mp3"
+      "en": "wording"
      },
      {
       "ar": "مَعْنًى",
-      "en": "meaning",
-      "audio": "c2-08-r09.mp3"
+      "en": "meaning"
      },
      {
       "ar": "دَقِيق",
-      "en": "precise",
-      "audio": "c2-08-r10.mp3"
+      "en": "precise"
      },
      {
       "ar": "العَزَائِمُ",
-      "en": "resolves",
-      "audio": "c2-08-r11.mp3"
+      "en": "resolves"
      },
      {
       "ar": "القَضَاءُ",
-      "en": "fate",
-      "audio": "c2-08-r12.mp3"
+      "en": "fate"
      }
     ]
    },
@@ -13856,63 +13760,51 @@
     "words": [
      {
       "ar": "حِكْمَة",
-      "en": "wisdom",
-      "audio": "c2-09-r01.mp3"
+      "en": "wisdom"
      },
      {
       "ar": "مَثَل",
-      "en": "a proverb",
-      "audio": "c2-09-r02.mp3"
+      "en": "a proverb"
      },
      {
       "ar": "عَدْل",
-      "en": "justice",
-      "audio": "c2-09-r03.mp3"
+      "en": "justice"
      },
      {
       "ar": "ظُلْم",
-      "en": "injustice",
-      "audio": "c2-09-r04.mp3"
+      "en": "injustice"
      },
      {
       "ar": "صَبْر",
-      "en": "patience",
-      "audio": "c2-09-r05.mp3"
+      "en": "patience"
      },
      {
       "ar": "قَنَاعَة",
-      "en": "contentment",
-      "audio": "c2-09-r06.mp3"
+      "en": "contentment"
      },
      {
       "ar": "تَوَاضُع",
-      "en": "humility",
-      "audio": "c2-09-r07.mp3"
+      "en": "humility"
      },
      {
       "ar": "كِبْر",
-      "en": "arrogance",
-      "audio": "c2-09-r08.mp3"
+      "en": "arrogance"
      },
      {
       "ar": "صِدْق",
-      "en": "truthfulness",
-      "audio": "c2-09-r09.mp3"
+      "en": "truthfulness"
      },
      {
       "ar": "كَذِب",
-      "en": "lying",
-      "audio": "c2-09-r10.mp3"
+      "en": "lying"
      },
      {
       "ar": "إِيجَاز",
-      "en": "brevity",
-      "audio": "c2-09-r11.mp3"
+      "en": "brevity"
      },
      {
       "ar": "مَوْعِظَة",
-      "en": "an admonition",
-      "audio": "c2-09-r12.mp3"
+      "en": "an admonition"
      }
     ]
    },
@@ -15513,63 +15405,51 @@
     "words": [
      {
       "ar": "وَقْت",
-      "en": "time",
-      "audio": "c2-10-r01.mp3"
+      "en": "time"
      },
      {
       "ar": "قِرَاءَة",
-      "en": "reading",
-      "audio": "c2-10-r02.mp3"
+      "en": "reading"
      },
      {
       "ar": "صَبْر",
-      "en": "patience",
-      "audio": "c2-10-r03.mp3"
+      "en": "patience"
      },
      {
       "ar": "حَسْرَة",
-      "en": "regret",
-      "audio": "c2-10-r04.mp3"
+      "en": "regret"
      },
      {
       "ar": "اِسْتِعَارَة",
-      "en": "metaphor",
-      "audio": "c2-10-r05.mp3"
+      "en": "metaphor"
      },
      {
       "ar": "رَابِط",
-      "en": "a connector",
-      "audio": "c2-10-r06.mp3"
+      "en": "a connector"
      },
      {
       "ar": "فِقْرَة",
-      "en": "a paragraph",
-      "audio": "c2-10-r07.mp3"
+      "en": "a paragraph"
      },
      {
       "ar": "فِكْرَة",
-      "en": "an idea",
-      "audio": "c2-10-r08.mp3"
+      "en": "an idea"
      },
      {
       "ar": "إِيجَاز",
-      "en": "brevity",
-      "audio": "c2-10-r09.mp3"
+      "en": "brevity"
      },
      {
       "ar": "حِكْمَة",
-      "en": "wisdom",
-      "audio": "c2-10-r10.mp3"
+      "en": "wisdom"
      },
      {
       "ar": "عَاقِبَة",
-      "en": "outcome",
-      "audio": "c2-10-r11.mp3"
+      "en": "outcome"
      },
      {
       "ar": "اِنْتِبَاه",
-      "en": "attention",
-      "audio": "c2-10-r12.mp3"
+      "en": "attention"
      }
     ]
    },
@@ -17182,63 +17062,51 @@
     "words": [
      {
       "ar": "مُنَاقَشَة",
-      "en": "a discussion",
-      "audio": "c2-11-r01.mp3"
+      "en": "a discussion"
      },
      {
       "ar": "دَلِيل",
-      "en": "evidence",
-      "audio": "c2-11-r02.mp3"
+      "en": "evidence"
      },
      {
       "ar": "اِعْتِرَاض",
-      "en": "an objection",
-      "audio": "c2-11-r03.mp3"
+      "en": "an objection"
      },
      {
       "ar": "خُلَاصَة",
-      "en": "a conclusion",
-      "audio": "c2-11-r04.mp3"
+      "en": "a conclusion"
      },
      {
       "ar": "نَبْرَة",
-      "en": "tone",
-      "audio": "c2-11-r05.mp3"
+      "en": "tone"
      },
      {
       "ar": "صَمْت",
-      "en": "silence",
-      "audio": "c2-11-r06.mp3"
+      "en": "silence"
      },
      {
       "ar": "مُقَدِّمَة",
-      "en": "an opening",
-      "audio": "c2-11-r07.mp3"
+      "en": "an opening"
      },
      {
       "ar": "خَاتِمَة",
-      "en": "a closing",
-      "audio": "c2-11-r08.mp3"
+      "en": "a closing"
      },
      {
       "ar": "حُجَّة",
-      "en": "an argument",
-      "audio": "c2-11-r09.mp3"
+      "en": "an argument"
      },
      {
       "ar": "مَقَال",
-      "en": "an essay",
-      "audio": "c2-11-r10.mp3"
+      "en": "an essay"
      },
      {
       "ar": "وُضُوح",
-      "en": "clarity",
-      "audio": "c2-11-r11.mp3"
+      "en": "clarity"
      },
      {
       "ar": "تَرْكِيز",
-      "en": "focus",
-      "audio": "c2-11-r12.mp3"
+      "en": "focus"
      }
     ]
    },
@@ -18852,63 +18720,51 @@
     "words": [
      {
       "ar": "مَقَال",
-      "en": "an essay",
-      "audio": "c2-12-r01.mp3"
+      "en": "an essay"
      },
      {
       "ar": "أُطْرُوحَة",
-      "en": "a thesis",
-      "audio": "c2-12-r02.mp3"
+      "en": "a thesis"
      },
      {
       "ar": "حُجَّة",
-      "en": "an argument",
-      "audio": "c2-12-r03.mp3"
+      "en": "an argument"
      },
      {
       "ar": "دَلِيل",
-      "en": "evidence",
-      "audio": "c2-12-r04.mp3"
+      "en": "evidence"
      },
      {
       "ar": "اِقْتِبَاس",
-      "en": "a quotation",
-      "audio": "c2-12-r05.mp3"
+      "en": "a quotation"
      },
      {
       "ar": "مَصْدَر",
-      "en": "a source",
-      "audio": "c2-12-r06.mp3"
+      "en": "a source"
      },
      {
       "ar": "تَعْمِيم",
-      "en": "generalisation",
-      "audio": "c2-12-r07.mp3"
+      "en": "generalisation"
      },
      {
       "ar": "إِقْنَاع",
-      "en": "persuasion",
-      "audio": "c2-12-r08.mp3"
+      "en": "persuasion"
      },
      {
       "ar": "مُقَدِّمَة",
-      "en": "an introduction",
-      "audio": "c2-12-r09.mp3"
+      "en": "an introduction"
      },
      {
       "ar": "خَاتِمَة",
-      "en": "a conclusion",
-      "audio": "c2-12-r10.mp3"
+      "en": "a conclusion"
      },
      {
       "ar": "تَرَابُط",
-      "en": "cohesion",
-      "audio": "c2-12-r11.mp3"
+      "en": "cohesion"
      },
      {
       "ar": "وُضُوح",
-      "en": "clarity",
-      "audio": "c2-12-r12.mp3"
+      "en": "clarity"
      }
     ]
    },
@@ -20238,63 +20094,51 @@
     "words": [
      {
       "ar": "مُبْتَدَأ",
-      "en": "subject",
-      "audio": "c2-13-r01.mp3"
+      "en": "subject"
      },
      {
       "ar": "خَبَر",
-      "en": "predicate",
-      "audio": "c2-13-r02.mp3"
+      "en": "predicate"
      },
      {
       "ar": "فَاعِل",
-      "en": "doer",
-      "audio": "c2-13-r03.mp3"
+      "en": "doer"
      },
      {
       "ar": "مَفْعُولٌ بِهِ",
-      "en": "object",
-      "audio": "c2-13-r04.mp3"
+      "en": "object"
      },
      {
       "ar": "نَعْت",
-      "en": "adjective",
-      "audio": "c2-13-r05.mp3"
+      "en": "adjective"
      },
      {
       "ar": "حَال",
-      "en": "circumstance",
-      "audio": "c2-13-r06.mp3"
+      "en": "circumstance"
      },
      {
       "ar": "تَمْيِيز",
-      "en": "specifying accusative",
-      "audio": "c2-13-r07.mp3"
+      "en": "specifying accusative"
      },
      {
       "ar": "بَدَل",
-      "en": "appositive",
-      "audio": "c2-13-r08.mp3"
+      "en": "appositive"
      },
      {
       "ar": "مُضَافٌ إِلَيْهِ",
-      "en": "construct complement",
-      "audio": "c2-13-r09.mp3"
+      "en": "construct complement"
      },
      {
       "ar": "مُعْرَب",
-      "en": "declinable",
-      "audio": "c2-13-r10.mp3"
+      "en": "declinable"
      },
      {
       "ar": "مَبْنِيّ",
-      "en": "indeclinable",
-      "audio": "c2-13-r11.mp3"
+      "en": "indeclinable"
      },
      {
       "ar": "مَحَلّ",
-      "en": "position",
-      "audio": "c2-13-r12.mp3"
+      "en": "position"
      }
     ]
    },
@@ -21615,63 +21459,51 @@
     "words": [
      {
       "ar": "نَقْد",
-      "en": "criticism",
-      "audio": "c2-14-r01.mp3"
+      "en": "criticism"
      },
      {
       "ar": "تَحْرِير",
-      "en": "editing",
-      "audio": "c2-14-r02.mp3"
+      "en": "editing"
      },
      {
       "ar": "قَصْر",
-      "en": "restriction",
-      "audio": "c2-14-r03.mp3"
+      "en": "restriction"
      },
      {
       "ar": "إِيجَاز",
-      "en": "brevity",
-      "audio": "c2-14-r04.mp3"
+      "en": "brevity"
      },
      {
       "ar": "إِطْنَاب",
-      "en": "expansion",
-      "audio": "c2-14-r05.mp3"
+      "en": "expansion"
      },
      {
       "ar": "خَبَر",
-      "en": "statement",
-      "audio": "c2-14-r06.mp3"
+      "en": "statement"
      },
      {
       "ar": "إِنْشَاء",
-      "en": "non-statement",
-      "audio": "c2-14-r07.mp3"
+      "en": "non-statement"
      },
      {
       "ar": "أُطْرُوحَة",
-      "en": "a thesis",
-      "audio": "c2-14-r08.mp3"
+      "en": "a thesis"
      },
      {
       "ar": "إِعْرَاب",
-      "en": "parsing",
-      "audio": "c2-14-r09.mp3"
+      "en": "parsing"
      },
      {
       "ar": "حَال",
-      "en": "circumstance",
-      "audio": "c2-14-r10.mp3"
+      "en": "circumstance"
      },
      {
       "ar": "سَجْع",
-      "en": "rhymed prose",
-      "audio": "c2-14-r11.mp3"
+      "en": "rhymed prose"
      },
      {
       "ar": "خُلَاصَة",
-      "en": "a conclusion",
-      "audio": "c2-14-r12.mp3"
+      "en": "a conclusion"
      }
     ]
    },
@@ -22424,7 +22256,7 @@
      },
      {
       "ar": "حَوِّلِ الجُمْلَةَ إِلَى القَصْرِ.",
-      "en": "Turn the sentence into a restriction: use «ما … إلا» or «إنما».",
+      "en": "Turn the sentence into a restriction: use «مَا … إِلَّا» or «إِنَّمَا».",
       "audio": "c2-15-r09.mp3"
      },
      {
@@ -22986,63 +22818,51 @@
     "words": [
      {
       "ar": "اِمْتِحَان",
-      "en": "an examination",
-      "audio": "c2-15-r01.mp3"
+      "en": "an examination"
      },
      {
       "ar": "تَعْلِيمَات",
-      "en": "instructions",
-      "audio": "c2-15-r02.mp3"
+      "en": "instructions"
      },
      {
       "ar": "دِقَّة",
-      "en": "precision",
-      "audio": "c2-15-r03.mp3"
+      "en": "precision"
      },
      {
       "ar": "وُضُوح",
-      "en": "clarity",
-      "audio": "c2-15-r04.mp3"
+      "en": "clarity"
      },
      {
       "ar": "مُرَاجَعَة",
-      "en": "review",
-      "audio": "c2-15-r05.mp3"
+      "en": "review"
      },
      {
       "ar": "تَصْحِيح",
-      "en": "correction",
-      "audio": "c2-15-r06.mp3"
+      "en": "correction"
      },
      {
       "ar": "إِعْرَاب",
-      "en": "parsing",
-      "audio": "c2-15-r07.mp3"
+      "en": "parsing"
      },
      {
       "ar": "قَصْر",
-      "en": "restriction",
-      "audio": "c2-15-r08.mp3"
+      "en": "restriction"
      },
      {
       "ar": "إِيجَاز",
-      "en": "brevity",
-      "audio": "c2-15-r09.mp3"
+      "en": "brevity"
      },
      {
       "ar": "أُطْرُوحَة",
-      "en": "a thesis",
-      "audio": "c2-15-r10.mp3"
+      "en": "a thesis"
      },
      {
       "ar": "حُجَّة",
-      "en": "an argument",
-      "audio": "c2-15-r11.mp3"
+      "en": "an argument"
      },
      {
       "ar": "خُلَاصَة",
-      "en": "a conclusion",
-      "audio": "c2-15-r12.mp3"
+      "en": "a conclusion"
      }
     ]
    },
