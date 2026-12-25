@@ -23,6 +23,7 @@ SIRA = os.path.join(ROOT, "islamic", "sira")
 PAGE = os.path.join(SIRA, "index.html")
 PLAN = os.path.join(SIRA, "plan.json")
 MAP = os.path.join(SIRA, "number-map.json")
+TITLES = os.path.join(SIRA, "titles-ar.json")
 
 AR2LAT = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
 
@@ -46,7 +47,8 @@ CSS = """<style id="sira-plan-css">
 .card-closed img{filter:saturate(.85) brightness(.97)}
 .card-closed .cbody{position:relative}
 .chead{align-items:flex-start}
-.card h3{overflow-wrap:anywhere;word-break:break-word}
+.card h3{overflow-wrap:break-word;word-break:normal}
+.line-ar .saw,.saw{white-space:nowrap;display:inline-block}
 .unit-head small{display:block;line-height:1.7;margin:2px 0 0;overflow-wrap:anywhere}
 .line-ar,.unit-head small{padding:0}
 .unit-menu{background:#f4efec;border:1px solid #e3ddcd;border-radius:14px;padding:0;margin:14px 0 4px}
@@ -113,12 +115,31 @@ def image_for(n, published, old_to_new, done_new):
     return "images/soon.jpg"
 
 
-def card(it, old_to_new, done_new, unit=None):
+SAW = "صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ"
+SAW_ALT = "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ"
+
+
+def ar_title(it, titles):
+    """The lesson's fully vocalized Arabic title (titles-ar.json), never a bare one."""
+    t = (titles or {}).get(str(int(it["n"]))) or (it.get("title_ar") or "")
+    return latin(t.strip())
+
+
+def protect(escaped):
+    """Keep «صلى الله عليه وسلم» on one line, glued to the word before it."""
+    for form in (SAW, SAW_ALT):
+        if form in escaped:
+            escaped = escaped.replace(" " + form, "&nbsp;<span class=\"saw\">" + form + "</span>")
+            escaped = escaped.replace(form, "<span class=\"saw\">" + form + "</span>")
+    return escaped
+
+
+def card(it, old_to_new, done_new, unit=None, titles=None):
     n = int(it["n"])
     en = latin((it.get("title_en") or "").strip()) or "Lesson %d" % n
-    ar = latin((it.get("title_ar") or "").strip())
+    ar = ar_title(it, titles)
     head = '<div class="chead"><span class="num">%d</span><h3>%s</h3></div>' % (n, html.escape(en))
-    arline = '<p class="line-ar" lang="ar" dir="rtl">%s</p>' % html.escape(ar) if ar else ""
+    arline = '<p class="line-ar" lang="ar" dir="rtl">%s</p>' % protect(html.escape(ar)) if ar else ""
     img = '<img src="%s" alt="" loading="lazy">' % image_for(n, bool(it.get("published")), old_to_new, done_new) if it.get("published") else '<img src="%s" alt="" loading="lazy">' % unit_image(unit)
     if it.get("published"):
         url = lesson_url(n, old_to_new, done_new)
@@ -133,6 +154,13 @@ def card(it, old_to_new, done_new, unit=None):
 
 def main(write):
     plan = json.load(io.open(PLAN, encoding="utf-8"))
+    titles = {}
+    if os.path.exists(TITLES):
+        tdoc = json.load(io.open(TITLES, encoding="utf-8"))
+        titles = tdoc.get("lessons") or {}
+        unit_titles = tdoc.get("units") or {}
+    else:
+        unit_titles = {}
     old_to_new = {int(k): int(v) for k, v in
                   json.load(io.open(MAP, encoding="utf-8"))["old_to_new"].items()}
 
@@ -140,7 +168,8 @@ def main(write):
     rows = []
     for u in plan.get("units") or []:
         for it in u.get("lessons") or []:
-            rows.append((int(it["n"]), u.get("unit"), u.get("title_ar") or "", it,
+            rows.append((int(it["n"]), u.get("unit"),
+                         unit_titles.get(str(u.get("unit"))) or u.get("title_ar") or "", it,
                          u.get("title_en") or ""))
     rows.sort(key=lambda r: r[0])
 
@@ -156,8 +185,8 @@ def main(write):
             first_id.setdefault(unit, "u%s%s" % (unit, "" if not more else "-" + str(n)))
             body.append('<h2 class="unit-head" id="u%s%s">Unit %s — %s%s%s</h2>'
                         % (unit, "" if not more else "-" + str(n), unit, html.escape(unit_en), more,
-                           ("<small lang=\"ar\" dir=\"rtl\">%s</small>" % html.escape(unit_ar)) if unit_ar else ""))
-        c = card(it, old_to_new, done_new, unit)
+                           ("<small lang=\"ar\" dir=\"rtl\">%s</small>" % protect(html.escape(unit_ar))) if unit_ar else ""))
+        c = card(it, old_to_new, done_new, unit, titles)
         if it.get("published") and 'class="more"' in c:
             live += 1
         else:
