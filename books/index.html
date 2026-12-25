@@ -55,10 +55,18 @@ body{font-family:Arial,sans-serif;background:#2b1a10;color:#faf8f1;min-height:10
 (function(){
   var books=[];
   var row=document.getElementById("row"),q=document.getElementById("q"),sort=document.getElementById("sort");
+  /* Arabic search should not care about hamza, tashkeel or alef/ya spelling */
+  function norm(t){
+    return (t||"").toString().toLowerCase()
+      .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g,"")
+      .replace(/[\u0622\u0623\u0625\u0671]/g,"\u0627")
+      .replace(/\u0649/g,"\u064A").replace(/\u0629/g,"\u0647")
+      .replace(/[\u0640]/g,"").replace(/\s+/g," ");
+  }
   function draw(){
     var list=books.slice();
-    var s=(q.value||"").trim();
-    if(s) list=list.filter(function(b){ return ((b.titleAr||"")+" "+(b.title||"")).toLowerCase().indexOf(s.toLowerCase())>=0; });
+    var s=norm(q.value||"").trim();
+    if(s) list=list.filter(function(b){ return norm((b.titleAr||"")+" "+(b.title||"")+" "+(b.author||"")).indexOf(s)>=0; });
     if(sort.value==="pages") list.sort(function(a,b){return (a.pages||0)-(b.pages||0);});
     else list.sort(function(a,b){return (a.titleAr||a.title||"").localeCompare(b.titleAr||b.title||"","ar");});
     row.innerHTML="";

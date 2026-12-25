@@ -61,6 +61,7 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
   <input id="pg" inputmode="numeric" aria-label="Page number" value="1">
   <button data-act="next" title="Next" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
   <button data-act="last" title="Last" aria-label="Last"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l10 6L6 18"/><path d="M18 5v14"/></svg></button>
+  <button data-act="view" title="صفحة واحدة أو صفحتين" aria-label="صفحة واحدة أو صفحتين"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="8" height="16" rx="1"/><rect x="13" y="4" width="8" height="16" rx="1"/></svg></button>
   <button data-act="thumbs" title="Pages" aria-label="Pages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="7"/><rect x="14" y="4" width="7" height="7"/><rect x="3" y="13" width="7" height="7"/><rect x="14" y="13" width="7" height="7"/></svg></button>
   <button data-act="zout" title="Smaller" aria-label="Smaller">A−</button>
   <button data-act="zin" title="Bigger" aria-label="Bigger">A+</button>
@@ -75,6 +76,8 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
   var bookId=(q.get("book")||"demo").replace(/[^a-z0-9_-]/gi,"");
   var base="/books/"+bookId+"/";
   var book=null,pages=[],page=1,spread=1,zoom=1,penOn=false;
+  /* how many pages at a time: "one" or "two", remembered on this device */
+  var view=(function(){ try{ var v=localStorage.getItem("book-view"); if(v==="one"||v==="two") return v; }catch(e){} return window.innerWidth>=760?"two":"one"; })();
   var leafA=document.getElementById("leafA"),leafB=document.getElementById("leafB"),
       bookEl=document.getElementById("book"),spine=document.getElementById("spine"),
       pgBox=document.getElementById("pg"),thumbs=document.getElementById("thumbs"),
@@ -82,7 +85,7 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
       canvas=document.getElementById("penLayer"),ctx=canvas.getContext("2d");
   var strokes={},past=[],cur=null,drawing=false;
 
-  function twoUp(){ return window.innerWidth>=760; }
+  function twoUp(){ return view==="two" && window.innerWidth>=520; }
   function pageUrl(n){ return base+"pages/"+String(n).padStart(3,"0")+".webp"; }
   function showHint(t){ hint.textContent=t; hint.classList.add("on"); setTimeout(function(){hint.classList.remove("on");},1400); }
 
@@ -124,6 +127,7 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
     var wide=twoUp();
     if(wide){
       /* the book is RTL: reading starts on the right, so the lower number is the right page */
+      if(page%2===0) page=page-1;   /* keep the page he is on inside the spread (3-4, not 4-5) */
       var rtl=(book&&book.dir)==="rtl";
       var first=page, second=page+1;
       setLeaf(leafA, first<=pages.length?first:0);
@@ -154,6 +158,15 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
   function step(d){
     var inc=twoUp()?2:1;
     go(page+d*inc,d);
+  }
+  function markView(){
+    var b=document.querySelector('#bar [data-act="view"]'); if(!b) return;
+    var two=twoUp();
+    b.classList.toggle("on",two);
+    b.innerHTML=two
+      ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="8" height="16" rx="1"/><rect x="13" y="4" width="8" height="16" rx="1"/></svg>'
+      : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="3" width="12" height="18" rx="1"/></svg>';
+    b.title=two?"صفحتين مع بعض":"صفحة واحدة";
   }
   function closeThumbs(){ thumbs.classList.remove("on"); [].forEach.call(document.querySelectorAll('#bar [data-act="thumbs"]'),function(x){ x.classList.remove("on"); }); }
   function markThumbs(){
@@ -200,6 +213,13 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
     else if(a==="last") go(pages.length);
     else if(a==="next") step(1);
     else if(a==="prev") step(-1);
+    else if(a==="view"){
+      if(window.innerWidth<520){ showHint("الشاشة ضيقة للصفحتين، افتحه على التابلت"); return; }
+      view=(view==="two")?"one":"two";
+      try{ localStorage.setItem("book-view",view); }catch(e){}
+      layout(); render(); markView();
+      showHint(view==="two"?"صفحتين مع بعض":"صفحة واحدة");
+    }
     else if(a==="thumbs"){ thumbs.classList.toggle("on"); b.classList.toggle("on"); }
     else if(a==="zin"){ zoom=Math.min(2,zoom+0.15); document.getElementById("zoomWrap").style.transform="scale("+zoom+")"; }
     else if(a==="zout"){ zoom=Math.max(0.7,zoom-0.15); document.getElementById("zoomWrap").style.transform="scale("+zoom+")"; }
@@ -221,7 +241,7 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
     if(e.key==="ArrowLeft") step(1);
     else if(e.key==="ArrowRight") step(-1);
   });
-  window.addEventListener("resize",function(){ layout(); render(); });
+  window.addEventListener("resize",function(){ layout(); render(); markView(); });
 
   /* swipe */
   var sx=0,sy=0;
@@ -236,7 +256,7 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
   fetch(base+"book.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(b){
     book=b; pages=new Array(b.pages).fill(0);
     document.getElementById("ttl").textContent=b.titleAr||b.title||"كتاب";
-    layout(); buildThumbs(); render();
+    layout(); buildThumbs(); render(); markView();
   }).catch(function(){
     document.getElementById("ttl").textContent="الكتاب مش موجود";
   });
