@@ -43,7 +43,22 @@ CSS = """<style id="mind-css">
 .mind .q-en,.mind .a-en{font:400 14px/1.6 Arial,sans-serif;color:#4a5a54;margin:0 0 8px;direction:ltr;text-align:left}
 .mind .a-en{color:#6a7a74}
 .mind .mref{display:none}
+.mind .saw{white-space:nowrap;display:inline-block}
 </style>"""
+
+
+SAW = "صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ"
+SAW_ALT = "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ"
+
+
+def protect(text):
+    """«صلى الله عليه وسلم» stays on one line, glued to the word before it."""
+    t = html.escape(text)
+    for form in (SAW, SAW_ALT):
+        if form in t:
+            t = t.replace(" " + form, "&nbsp;<span class=\"saw\">" + form + "</span>")
+            t = t.replace(form, "<span class=\"saw\">" + form + "</span>")
+    return t
 
 
 def build_section(items):
@@ -56,14 +71,19 @@ def build_section(items):
         if not (q_ar or q_en):
             continue
         ref = (it.get("ref") or "").strip()
-        rows.append(
-            "<li>"
-            + ('<p class="q-ar" lang="ar" dir="rtl">%s</p>' % html.escape(q_ar) if q_ar else "")
-            + ('<p class="q-en" dir="ltr">%s</p>' % html.escape(q_en) if q_en else "")
-            + ('<p class="a-ar" lang="ar" dir="rtl">%s</p>' % html.escape(a_ar) if a_ar else "")
-            + ('<p class="a-en" dir="ltr">%s</p>' % html.escape(a_en) if a_en else "")
-            + ('<span class="mref" hidden>%s</span>' % html.escape(ref) if ref else "")
-            + "</li>")
+        parts = ["<li>"]
+        if q_ar:
+            parts.append('<p class="q-ar" lang="ar" dir="rtl">%s</p>' % protect(q_ar))
+        if q_en:
+            parts.append('<p class="q-en" dir="ltr">%s</p>' % protect(q_en))
+        if a_ar:
+            parts.append('<p class="a-ar" lang="ar" dir="rtl">%s</p>' % protect(a_ar))
+        if a_en:
+            parts.append('<p class="a-en" dir="ltr">%s</p>' % protect(a_en))
+        if ref:
+            parts.append('<span class="mref" hidden>%s</span>' % html.escape(ref))
+        parts.append("</li>")
+        rows.append("".join(parts))
     if not rows:
         return ""
     return ('<section class="mind" id="mind"><h2 class="mindh">'
@@ -75,7 +95,6 @@ def build_section(items):
 def place(s, section):
     """After the parent's card (the lesson summary), before the references."""
     s = re.sub(r'<section class="mind" id="mind">.*?</section>', "", s, flags=re.S)
-    s = re.sub(r'<script type="application/json" id="mind-questions">.*?</script>', "", s, flags=re.S)
     if not section:
         return s
     m = re.search(r'<h2><span class="ar-lbl">الْمَرَاجِعُ', s)
