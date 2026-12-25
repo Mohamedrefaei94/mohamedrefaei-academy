@@ -8812,7 +8812,7 @@
       },
       {
        "ar": "أُحْسِنُ إِلَيْهِ، فَالْإِحْسَانُ يَدْفَعُ الْإِسَاءَةَ.",
-       "en": "I treat him well, for good repels harm."
+       "en": "I treat him well, for good repels ill-treatment."
       },
       {
        "ar": "وَكُلَّمَا زُرْتَهُ زَادَ الْوِئَامُ.",
@@ -9200,7 +9200,7 @@
      },
      {
       "ar": "الْإِحْسَانُ يَدْفَعُ الْإِسَاءَةَ.",
-      "en": "Good repels harm.",
+      "en": "Good repels ill-treatment.",
       "pron": "al-iḥsānu yadfaʿu al-isāʾa"
      },
      {
@@ -9580,7 +9580,7 @@
      },
      {
       "ar": "الْإِحْسَانُ يَدْفَعُ الْإِسَاءَةَ.",
-      "en": "Good repels harm.",
+      "en": "Good repels ill-treatment.",
       "pron": "al-iḥsānu yadfaʿu al-isāʾa"
      },
      {
@@ -10843,7 +10843,7 @@
      {
       "ar": "الْمَتْنُ كَلَامُ النَّبِيِّ ﷺ.",
       "en": "The text is the Prophet's ﷺ words.",
-      "pron": "al-matnu kalāmu al-nabiyy"
+      "pron": "al-matnu kalāmu al-nabiyyi"
      },
      {
       "ar": "لَا يُبْنَى الْحُكْمُ عَلَى الْحَدِيثِ الضَّعِيفِ.",
@@ -11223,7 +11223,7 @@
      {
       "ar": "الْمَتْنُ كَلَامُ النَّبِيِّ ﷺ.",
       "en": "The text is the Prophet's ﷺ words.",
-      "pron": "al-matnu kalāmu al-nabiyy"
+      "pron": "al-matnu kalāmu al-nabiyyi"
      },
      {
       "ar": "لَا يُبْنَى الْحُكْمُ عَلَى الْحَدِيثِ الضَّعِيفِ.",
@@ -15916,7 +15916,7 @@
       "en": "Know that giving does not decrease wealth, but blesses it."
      },
      {
-      "ar": "فَأَعْطِ الْفَقِيرَ، وَكْسُ الْعُرْيَانَ، وَعَلِّمِ الْجَاهِلَ.",
+      "ar": "فَأَعْطِ الْفَقِيرَ، وَاكْسُ الْعُرْيَانَ، وَعَلِّمِ الْجَاهِلَ.",
       "en": "So give the poor, clothe the naked, and teach the ignorant."
      },
      {
@@ -16295,7 +16295,7 @@
       "en": "Know that giving does not decrease wealth, but blesses it."
      },
      {
-      "ar": "فَأَعْطِ الْفَقِيرَ، وَكْسُ الْعُرْيَانَ، وَعَلِّمِ الْجَاهِلَ.",
+      "ar": "فَأَعْطِ الْفَقِيرَ، وَاكْسُ الْعُرْيَانَ، وَعَلِّمِ الْجَاهِلَ.",
       "en": "So give the poor, clothe the naked, and teach the ignorant."
      },
      {
@@ -16616,7 +16616,7 @@
      "en": "Know that giving does not decrease wealth, but blesses it."
     },
     {
-     "ar": "فَأَعْطِ الْفَقِيرَ، وَكْسُ الْعُرْيَانَ، وَعَلِّمِ الْجَاهِلَ.",
+     "ar": "فَأَعْطِ الْفَقِيرَ، وَاكْسُ الْعُرْيَانَ، وَعَلِّمِ الْجَاهِلَ.",
      "en": "So give the poor, clothe the naked, and teach the ignorant."
     },
     {
@@ -17422,7 +17422,7 @@
        "en": "He teaches the students and tells them what he saw in the laboratories."
       },
       {
-       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+       "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَشْكُرْ النَّاسَ لَا يَشْكُرْ اللَّهَ.",
        "en": "The Prophet ﷺ said: whoever does not thank people does not thank Allah."
       },
       {
@@ -17499,7 +17499,7 @@
     },
     "memorize": [
      {
-      "ar": "مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+      "ar": "مَنْ لَا يَشْكُرْ النَّاسَ لَا يَشْكُرْ اللَّهَ.",
       "en": "Whoever does not thank people does not thank Allah.",
       "pron": "man lā yashkur al-nāsa lā yashkur allāh"
      },
@@ -17546,7 +17546,7 @@
       "en": "Knowledge is light, and the scholar is a lamp for his community."
      },
      {
-      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَشْكُرْ النَّاسَ لَا يَشْكُرْ اللَّهَ.",
       "en": "The Prophet ﷺ said: whoever does not thank people does not thank Allah.",
       "source": {
        "ar": "جامع الترمذي ١٩٥٤",
@@ -17622,7 +17622,7 @@
       "ar": "مَا الْحَدِيثُ فِي الدَّرْسِ؟",
       "en": "What is the hadith in the lesson?",
       "answer": {
-       "ar": "مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+       "ar": "مَنْ لَا يَشْكُرْ النَّاسَ لَا يَشْكُرْ اللَّهَ.",
        "en": "Whoever does not thank people does not thank Allah."
       }
      },
@@ -17879,7 +17879,7 @@
    "religious": {
     "vocab": [
      {
-      "ar": "مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+      "ar": "مَنْ لَا يَشْكُرْ النَّاسَ لَا يَشْكُرْ اللَّهَ.",
       "en": "Whoever does not thank people does not thank Allah.",
       "pron": "man lā yashkur al-nāsa lā yashkur allāh"
      },
@@ -17925,7 +17925,7 @@
       "en": "Knowledge is light, and the scholar is a lamp for his community."
      },
      {
-      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+      "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَشْكُرْ النَّاسَ لَا يَشْكُرْ اللَّهَ.",
       "en": "The Prophet ﷺ said: whoever does not thank people does not thank Allah.",
       "source": {
        "ar": "جامع الترمذي ١٩٥٤",
@@ -17993,7 +17993,7 @@
       },
       "options": [],
       "answer": {
-       "ar": "مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+       "ar": "مَنْ لَا يَشْكُرْ النَّاسَ لَا يَشْكُرْ اللَّهَ.",
        "en": "Whoever does not thank people does not thank Allah."
       }
      },
@@ -18246,7 +18246,7 @@
      "en": "Knowledge is light, and the scholar is a lamp for his community."
     },
     {
-     "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَشْكُرِ النَّاسَ لَا يَشْكُرِ اللَّهَ.",
+     "ar": "وَقَالَ النَّبِيُّ ﷺ: مَنْ لَا يَشْكُرْ النَّاسَ لَا يَشْكُرْ اللَّهَ.",
      "en": "The Prophet ﷺ said: whoever does not thank people does not thank Allah.",
      "source": {
       "ar": "جامع الترمذي ١٩٥٤",
