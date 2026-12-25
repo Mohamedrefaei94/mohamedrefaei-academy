@@ -1,0 +1,60 @@
+{
+ "sections": {
+  "1": {
+   "purpose": "The child learns who his Lord is, what worship is due to Him alone, and the pillars of faith, so his heart settles on there is no god but Allah.",
+   "source": "From the series “Aqeedah of the Muslim” (485 lessons, Arabic and English). Lessons are shortened and simplified, never copied as they are.",
+   "new": "The level-one lessons (ages 5-6) are written fresh in a child's language. Levels 10-12 need the terms (shirk, hypocrisy, shortcomings) rewritten with modern examples."
+  },
+  "2": {
+   "purpose": "The child reads the Quran correctly on his own, then understands the short surahs he reads, and memorises them.",
+   "source": "From the series “How to Read the Quran” (17 lessons: letters, vowels, sukoon, tanween, elongations, shaddah), adapted for children.",
+   "new": "All the Juz Amma lessons are new: one surah per lesson, with word meanings, the story of its revelation and its rulings. The simplified recitation rules are new too."
+  },
+  "3": {
+   "purpose": "The child walks with the Prophet, peace be upon him, from his birth to his death, and comes to know him, love him and follow him.",
+   "source": "From the series “Habibullah” (85 lessons), the one section whose lesson count matches its source series exactly.",
+   "new": "Every lesson is rebuilt for a child: one sentence, one image, audio, and a verse or hadith with its number, then the full lesson in the fixed template. This is the section that is built and published today."
+  },
+  "4": {
+   "purpose": "The child knows the prophets of Allah in order, and takes from each story one clear lesson to live by.",
+   "source": "From the series “Stories of the Prophets” (169 lessons), itself drawn from Abu Ammar's book of the same name.",
+   "new": "Every lesson is new for children: one scene chosen from the story, simpler language, vocabulary, questions and a practice. Long stories (Yusuf, Musa) are split into short lessons."
+  },
+  "5": {
+   "purpose": "The child finishes having been raised on the manners of the Prophet, peace be upon him, at home, at school and with people.",
+   "source": "From the encyclopedia “Manners and Morals” (20 chapters, 711 topics, 55 volumes). Topics are taken from it, not texts.",
+   "new": "Every lesson in this section is written fresh for children. The encyclopedia is for adults; its material and hadith are taken and rebuilt for a child."
+  },
+  "6": {
+   "purpose": "The child memorises one sound hadith in each lesson, understands it, and acts on it the same day.",
+   "source": "No earlier series for this section. It is built fresh from the two Sahihs and the Sunan.",
+   "new": "The whole section is new. Each hadith has its text, its narrator, its number in the source, word meanings, an explanation and four questions. Hadiths are chosen short, sound, well known and suited to a child's age."
+  },
+  "7": {
+   "purpose": "The child learns that the Quran tells true stories, takes a lesson from them, and loves the Quran because of them.",
+   "source": "No earlier series. It is built fresh from the stories of the Quran.",
+   "new": "The whole section is new. Each story is told from the Quran's own text, with the verses and a simple explanation, and nothing is added that is not in revelation."
+  },
+  "8": {
+   "purpose": "The child knows his Lord through His names and attributes, calls on Him by them and loves Him.",
+   "source": "Already inside “Aqeedah of the Muslim” (the names lessons), but never pulled out as its own section.",
+   "new": "The whole section is built fresh for a child: one name per lesson, its meaning, what it plants in the heart, and a supplication with it."
+  },
+  "9": {
+   "purpose": "The child prays, fasts and gives charity correctly, and knows the rulings of his worship without complication.",
+   "source": "No separate earlier series. It is built fresh.",
+   "new": "The whole section is new. Fiqh is taught by doing: step by step, with examples, then questions and practice. Rulings are given without the differences of opinion, on what is agreed and known of the religion."
+  },
+  "10": {
+   "purpose": "The child meets the seasons of worship ready for them, knowing their rulings and their manners.",
+   "source": "No earlier series. It is built fresh.",
+   "new": "The whole section is new. Each season: its standing, its acts, its simplified rulings, and how a child behaves in it."
+  }
+ },
+ "bands": {
+  "5-6": "Ages 5-6",
+  "7-9": "Ages 7-9",
+  "10-12": "Ages 10-12"
+ },
+ "lessons": {}
+}
