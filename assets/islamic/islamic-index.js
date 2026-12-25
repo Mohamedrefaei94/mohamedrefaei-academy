@@ -5421,15 +5421,28 @@ window.AG_ISLAMIC_INDEX = {
   "firaq": {
    "title": "Sects and religions",
    "titleAr": "الفرق والأديان",
-   "available": false,
-   "items": 0,
-   "games": 0,
+   "available": true,
+   "items": 41,
+   "games": 5,
    "counts": {
-    "beginner": 0,
+    "beginner": 41,
     "intermediate": 0,
     "advanced": 0
    },
-   "sections": []
+   "sections": [
+    {
+     "id": "firaq",
+     "title": "Sects, the People of the Book and other religions",
+     "items": 41,
+     "levels": {
+      "beginner": {
+       "questions": 41,
+       "games": 5,
+       "files": 1
+      }
+     }
+    }
+   ]
   },
   "seerah": {
    "title": "Seerah",
