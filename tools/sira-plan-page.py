@@ -43,6 +43,8 @@ CSS = """<style id="sira-plan-css">
 .unit-links a:hover{background:#092b24;color:#fff}
 .card-closed h3{color:#3c4a45}
 .line-ar{font-family:"Scheherazade New",serif;font-size:21px;line-height:1.85;margin:6px 0 10px;color:#2b3a35;direction:rtl;text-align:right}
+.card-closed img{opacity:.92}
+.badge-soon{display:inline-block}
 .badge-live,.badge-soon{display:inline-block;border-radius:999px;padding:3px 12px;font:700 13px/1.7 Arial,sans-serif}
 .badge-live{background:#092b24;color:#fff}
 .badge-soon{background:#eef3ee;color:#4a5a54;border:1px solid #d9e3da}
@@ -75,22 +77,36 @@ def lesson_url(n, old_to_new, done_new):
     return None
 
 
+def image_for(n, published, old_to_new, done_new):
+    """The lesson's own picture when it is published, the shared placeholder otherwise."""
+    def there(k):
+        return os.path.exists(os.path.join(SIRA, "images", "lesson-%02d.jpg" % k))
+    if not published:
+        return "images/soon.jpg"
+    if n in done_new and there(n):
+        return "images/lesson-%02d.jpg" % n
+    for old, new in old_to_new.items():
+        if new == n and there(old):
+            return "images/lesson-%02d.jpg" % old
+    return "images/soon.jpg"
+
+
 def card(it, old_to_new, done_new):
     n = int(it["n"])
     en = (it.get("title_en") or "").strip() or "Lesson %d" % n
     ar = (it.get("title_ar") or "").strip()
     head = '<div class="chead"><span class="num">%d</span><h3>%s</h3></div>' % (n, html.escape(en))
-    arline = '<p class="line-ar" lang="ar">%s</p>' % html.escape(ar) if ar else ""
+    arline = '<p class="line-ar" lang="ar" dir="rtl">%s</p>' % html.escape(ar) if ar else ""
+    img = '<img src="%s" alt="" loading="lazy">' % image_for(n, bool(it.get("published")), old_to_new, done_new)
     if it.get("published"):
         url = lesson_url(n, old_to_new, done_new)
         if url:
-            return ('<article class="card" id="l%d">\n  <div class="cbody">\n    %s%s'
-                    '<span class="badge-live">Published</span>\n    '
-                    '<a class="more" href="%s">Full lesson →</a>\n  </div>\n</article>'
-                    % (n, head, arline, url))
-    return ('<article class="card card-closed" id="l%d">\n  <div class="cbody">\n    %s%s'
-            '<span class="badge-soon">قريبًا · Soon</span>\n  </div>\n</article>'
-            % (n, head, arline))
+            return ('<article class="card" id="l%d">\n %s\n <div class="cbody">\n  %s%s\n  '
+                    '<a class="more" href="%s">Full lesson →</a>\n </div>\n</article>'
+                    % (n, img, head, arline, url))
+    return ('<article class="card card-closed" id="l%d">\n %s\n <div class="cbody">\n  %s%s\n  '
+            '<span class="badge-soon">قريبًا · Soon</span>\n </div>\n</article>'
+            % (n, img, head, arline))
 
 
 def main(write):
@@ -120,7 +136,7 @@ def main(write):
                         % (unit, "" if not more else "-" + str(n), unit, html.escape(unit_en), more,
                            ("<small lang=\"ar\" dir=\"rtl\">%s</small>" % html.escape(unit_ar)) if unit_ar else ""))
         c = card(it, old_to_new, done_new)
-        if 'badge-live' in c:
+        if it.get("published") and 'class="more"' in c:
             live += 1
         else:
             closed += 1
