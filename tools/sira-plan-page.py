@@ -11,6 +11,7 @@ says «قريبًا» and cannot be tapped.
   python3 tools/sira-plan-page.py            # report only
   python3 tools/sira-plan-page.py --write    # rewrite the section page
 """
+import glob
 import hashlib
 import html
 import io
@@ -69,6 +70,11 @@ CSS = """<style id="sira-plan-css">
 .badge-live,.badge-soon{display:inline-block;border-radius:999px;padding:3px 12px;font:700 13px/1.7 Arial,sans-serif}
 .badge-live{background:#092b24;color:#fff}
 .badge-soon{background:#eef3ee;color:#4a5a54;border:1px solid #d9e3da}
+.old-head{margin:54px 0 6px;border-bottom:1px solid #e3ddcd;padding-bottom:8px}
+.old-head .ar-lbl{display:block;font-family:"Scheherazade New",serif;font-size:25px;color:#092b24}
+.old-head .en-lbl{display:block;font:700 15px/1.5 Arial,sans-serif;color:#8a7b52;margin-top:3px;letter-spacing:.3px}
+.old-note{color:#4a5a54;font-size:14px;line-height:1.6;margin:8px 0 16px}
+.old-note .ar{display:block;font-family:"Scheherazade New",serif;font-size:19px;color:#2b3a35;margin-bottom:4px}
 </style>"""
 
 
@@ -112,15 +118,10 @@ def image_for(n, published, old_to_new, done_new, unit=None):
     """
     # a published card opens its real page: show that page's own cover, which is on
     # the page's subject, until the new lesson replaces it
-    if published and not (n in done_new and os.path.exists(
-            os.path.join(SIRA, "lesson-%02d" % n, "index.html"))):
-        if True:
-            for old_n, new_n in old_to_new.items():
-                if new_n == n and os.path.exists(
-                        os.path.join(SIRA, "lesson-%02d" % old_n, "index.html")):
-                    cover = "images/lesson-%02d.jpg" % old_n
-                    if os.path.exists(os.path.join(SIRA, cover)):
-                        return cover
+    if n in done_new and os.path.exists(os.path.join(SIRA, "lesson-%02d" % n, "index.html")):
+        cover = "images/lesson-%02d.jpg" % n
+        if os.path.exists(os.path.join(SIRA, cover)):
+            return cover
     own = "images/card-%02d.jpg" % n
     full = os.path.join(SIRA, own)
     if os.path.exists(full):
@@ -170,12 +171,10 @@ def card(it, old_to_new, done_new, unit=None, titles=None, cardt=None):
     head = '<div class="chead"><span class="num">%d</span><h3>%s</h3></div>' % (n, html.escape(en))
     arline = '<p class="line-ar" lang="ar" dir="rtl">%s</p>' % protect(html.escape(ar)) if ar else ""
     img = '<img src="%s" alt="" loading="lazy">' % image_for(n, bool(it.get("published")), old_to_new, done_new, unit)
-    if it.get("published"):
-        url = lesson_url(n, old_to_new, done_new)
-        if url:
-            return ('<article class="card" id="l%d">\n %s\n <div class="cbody">\n  %s%s\n  '
-                    '<a class="more" href="%s">Full lesson →</a>\n </div>\n</article>'
-                    % (n, img, head, arline, url))
+    if n in done_new and os.path.exists(os.path.join(SIRA, "lesson-%02d" % n, "index.html")):
+        return ('<article class="card" id="l%d">\n %s\n <div class="cbody">\n  %s%s\n  '
+                '<a class="more" href="lesson-%02d/">Full lesson →</a>\n </div>\n</article>'
+                % (n, img, head, arline, n))
     return ('<article class="card card-closed" id="l%d">\n %s\n <div class="cbody">\n  %s%s\n  '
             '<span class="badge-soon">قريبًا · Soon</span>\n </div>\n</article>'
             % (n, img, head, arline))
@@ -226,9 +225,45 @@ def main(write):
         body.append(c)
 
     total = len(rows)
-    sub = ('<p class="sub">%d lessons in %d units — %d published so far. Every lesson has a '
-           'picture, one sentence, and a verse or hadith with its reference.</p>'
-           % (total, len(plan.get("units") or []), live))
+    # the lessons published earlier keep their own list under the grid: same page,
+    # same link, their own title and cover
+    old_cards = []
+    for d in sorted(glob.glob(os.path.join(SIRA, "lesson-*", "index.html"))):
+        m = re.search(r"lesson-(\d+)$", os.path.dirname(d))
+        if not m:
+            continue
+        k = int(m.group(1))
+        if k in done_new:
+            continue
+        s2 = io.open(d, encoding="utf-8").read()
+        m1 = re.search(r"<h1[^>]*>(.*?)</h1>", s2, re.S)
+        ar = re.sub(r"^[\u0660-\u0669\d]+\s*[.\-]\s*", "", html.unescape(re.sub(r"<[^>]+>", "", m1.group(1)))).strip() if m1 else ""
+        m2 = re.search(r'<p class="en-title"[^>]*>(.*?)</p>', s2, re.S)
+        en = html.unescape(re.sub(r"<[^>]+>", "", m2.group(1))).strip() if m2 else ""
+        if not ar:
+            continue
+        img = "images/lesson-%02d.jpg" % k
+        if not os.path.exists(os.path.join(SIRA, img)):
+            img = "images/soon.jpg"
+        old_cards.append(
+            '<article class="card"><img src="%s" alt="" loading="lazy">\n <div class="cbody">\n  '
+            '<div class="chead"><span class="num">%d</span><h3>%s</h3></div>'
+            '<p class="line-ar" lang="ar" dir="rtl">%s</p>\n  '
+            '<a class="more" href="lesson-%02d/">Full lesson →</a>\n </div>\n</article>'
+            % (img, k, html.escape(latin(en)), protect(html.escape(latin(ar))), k))
+    old_block = ""
+    if old_cards:
+        old_block = ('\n<h2 class="unit-head old-head" id="old">'
+                     '<span class="ar-lbl">دُرُوسُ السِّيرَةِ الْمَنْشُورَةُ سَابِقًا</span>'
+                     '<span class="en-lbl">Seerah lessons published earlier</span></h2>'
+                     '<p class="old-note"><span class="ar" lang="ar" dir="rtl">دُرُوسٌ مَنْشُورَةٌ عَلَى الْمَوْقِعِ بِعُنْوَانِهَا الْحَقِيقِيِّ، وَلَهَا لِينَكاتُهَا كَمَا هِيَ.</span>'
+                     'These lessons are already live with their real titles; their links work as before.</p>'
+                     '<div class="plan-grid">\n%s\n</div>' % "\n".join(old_cards))
+
+    sub = ('<p class="sub">%d lessons in %d units — %d published so far; %d earlier lessons '
+           'are listed at the end of this page. Every lesson has a picture, one sentence, and a '
+           'verse or hadith with its reference.</p>'
+           % (total, len(plan.get("units") or []), live, len(old_cards)))
     title = "The Prophet's Life for Children — %d lessons" % total
 
     page = io.open(PAGE, encoding="utf-8").read()
@@ -248,7 +283,7 @@ def main(write):
             '<div class="unit-links">%s</div></details>' % (len(units_list), chips))
     head_html = re.sub(r'<nav><a href="#u1">.*?</nav>|<details class="unit-menu">.*?</details>',
                        menu, head_html, count=1, flags=re.S)
-    page = head_html + sub + '\n<div class="plan-grid">\n' + "\n".join(body) + "\n</div>\n" + tail
+    page = head_html + sub + '\n<div class="plan-grid">\n' + "\n".join(body) + "\n</div>\n" + old_block + "\n" + tail
 
     if write:
         io.open(PAGE, "w", encoding="utf-8").write(page)
