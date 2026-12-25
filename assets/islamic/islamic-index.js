@@ -5269,10 +5269,10 @@ window.AG_ISLAMIC_INDEX = {
    "title": "Fiqh",
    "titleAr": "الفقه",
    "available": true,
-   "items": 220,
-   "games": 27,
+   "items": 268,
+   "games": 30,
    "counts": {
-    "beginner": 220,
+    "beginner": 268,
     "intermediate": 0,
     "advanced": 0
    },
@@ -5280,11 +5280,11 @@ window.AG_ISLAMIC_INDEX = {
     {
      "id": "mixed-1",
      "title": "Fiqh: Purification, Prayer",
-     "items": 41,
+     "items": 51,
      "levels": {
       "beginner": {
-       "questions": 41,
-       "games": 5,
+       "questions": 51,
+       "games": 6,
        "files": 1
       }
      }
@@ -5292,11 +5292,11 @@ window.AG_ISLAMIC_INDEX = {
     {
      "id": "mixed-2",
      "title": "Fiqh: Zakat, Fasting",
-     "items": 43,
+     "items": 55,
      "levels": {
       "beginner": {
-       "questions": 43,
-       "games": 5,
+       "questions": 55,
+       "games": 6,
        "files": 1
       }
      }
@@ -5304,11 +5304,11 @@ window.AG_ISLAMIC_INDEX = {
     {
      "id": "mixed-3",
      "title": "Fiqh: Hajj, Trade and money",
-     "items": 43,
+     "items": 53,
      "levels": {
       "beginner": {
-       "questions": 43,
-       "games": 5,
+       "questions": 53,
+       "games": 6,
        "files": 1
       }
      }
@@ -5316,10 +5316,10 @@ window.AG_ISLAMIC_INDEX = {
     {
      "id": "mixed-4",
      "title": "Fiqh: Marriage, Inheritance",
-     "items": 46,
+     "items": 54,
      "levels": {
       "beginner": {
-       "questions": 46,
+       "questions": 54,
        "games": 6,
        "files": 1
       }
@@ -5328,10 +5328,10 @@ window.AG_ISLAMIC_INDEX = {
     {
      "id": "mixed-5",
      "title": "Fiqh: Crimes and penalties, Oaths and expiations",
-     "items": 47,
+     "items": 55,
      "levels": {
       "beginner": {
-       "questions": 47,
+       "questions": 55,
        "games": 6,
        "files": 1
       }
