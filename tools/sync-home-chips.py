@@ -23,6 +23,8 @@ SECTIONS = [
     ("Fiqh for Kids", "/islamic/fiqh-kids", False),
     ("Tajweed", "/islamic/tajweed", False),
     ("Stories of the Followers", "/islamic/followers", False),
+    ("Tafsir", "/islamic/tafsir", False),
+    ("Quran Memorization", "/islamic/memorization", False),
 ]
 
 CSS = """<style id="is-sections-css">

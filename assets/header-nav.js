@@ -17,7 +17,9 @@
     { label: "Duas and Adhkar", href: "/islamic/duas" },
     { label: "Fiqh for Kids", href: "/islamic/fiqh-kids" },
     { label: "Tajweed", href: "/islamic/tajweed" },
-    { label: "Stories of the Followers", href: "/islamic/followers" }
+    { label: "Stories of the Followers", href: "/islamic/followers" },
+    { label: "Tafsir", href: "/islamic/tafsir" },
+    { label: "Quran Memorization", href: "/islamic/memorization" }
   ];
   var CSS = ""
     + "header.site nav{direction:ltr}"

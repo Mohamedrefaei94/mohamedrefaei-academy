@@ -31,6 +31,8 @@ ICONS = {
     "quran-stories": '<path d="M3 6h7v13H3zM14 6h7v13h-7z"/><path d="M10 6v13M14 6v13"/>',
     "names": '<circle cx="12" cy="12" r="8"/><path d="M12 8v8M8.5 12h7"/>',
     "fiqh": '<path d="M12 3v18"/><path d="M5 7h14"/><path d="M7 7l-3 6h6L7 7zM17 7l-3 6h6l-3-6z"/><path d="M8 21h8"/>',
+    "tafsir": '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H17v11H6.5A2.5 2.5 0 0 0 4 16.5z"/><path d="M6 17h11"/><circle cx="15.5" cy="17.5" r="3"/><path d="M17.8 19.8L21 23"/>',
+    "memorization": '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M19 18v3H6.5"/><path d="M11.5 8.4a1.9 1.9 0 0 1 2.7 2.5l-2.7 2.6-2.7-2.6a1.9 1.9 0 0 1 2.7-2.5z"/>',
     "seasons": '<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/><circle cx="12" cy="12" r="3"/>',
 }
 
@@ -51,6 +53,8 @@ SECTIONS = [
     ("14", "fiqh-kids", "Fiqh for Kids", "الفقه للصغار"),
     ("15", "tajweed", "Tajweed", "التجويد"),
     ("16", "followers", "Stories of the Followers", "قصص التابعين"),
+    ("17", "tafsir", "Tafsir", "التفسير"),
+    ("18", "memorization", "Quran Memorization", "تحفيظ القرآن"),
 ]
 
 CSS = """
@@ -145,7 +149,9 @@ def build(write):
             body = [f'<a class="back" href="/islamic">← All sections</a>',
                     f"<h1>{html.escape(name_en)}</h1>",
                     f'<p class="ar-name" lang="ar" dir="rtl">{html.escape(name_ar)}</p>',
-                    f'<p class="note">This section is being written. {len(planned)} lessons are planned.</p>',
+                    (f'<p class="note">This section is being written. {len(planned)} lessons are planned.</p>'
+                     if planned else
+                     '<p class="note">This section is coming soon. Its lessons will be listed here. <span class="soon">Soon</span></p>'),
                     '<ol class="rows">']
             for i, t in enumerate(planned, 1):
                 en = EN.get("lessons", {}).get(t, {})
