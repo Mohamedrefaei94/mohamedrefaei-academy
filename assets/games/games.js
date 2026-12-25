@@ -7,7 +7,23 @@
   var QB = window.AG_QUESTIONS || { beginner: [], intermediate: [], advanced: [] };
   /* English clips; the Sheikh's Arabic recordings are kept beside them as *-ar.mp3 and are not used.
      If a clip is missing the game plays a soft two-note tone instead. */
-  var SOUND = { ok: "/assets/audio/games-well-done.mp3", no: "/assets/audio/games-try-again.mp3" };
+  /* a correct answer gets a neutral chime, never speech; the only spoken
+     praise on the site is «ما شاء الله», and it plays on a win only */
+  var SOUND = { no: "/assets/audio/games-try-again.mp3" };
+  var PRAISE_WIN = "/assets/audio/masha-allah-ar.mp3";
+  var praisedAt = 0;
+  function mashaAllah() {
+    var now = Date.now();
+    if (now - praisedAt < 2500) return;      /* once per result, never twice */
+    praisedAt = now;
+    try {
+      var a = clips[PRAISE_WIN];
+      if (!a) { a = clips[PRAISE_WIN] = new Audio(PRAISE_WIN); a.preload = "auto"; }
+      a.currentTime = 0; a.volume = 1;
+      var pr = a.play();
+      if (pr && pr.catch) pr.catch(function () {});
+    } catch (e) {}
+  }
   /* a catalogue game = one engine + one content pack + a difficulty */
   var PACK = null, GID = "";
   function bank(kind, full) { return (PACK && PACK[kind]) ? PACK[kind] : full; }
@@ -49,7 +65,8 @@
     var now = Date.now();
     if (now - lastAt < 500) return;
     lastAt = now;
-    var src = SOUND[kind] || SOUND.ok;
+    if (kind === "ok") { tone(660, 990, 0.25, 0.1); return; }
+    var src = SOUND[kind] || SOUND.no;
     try {
       var a = clips[src];
       if (!a) { a = clips[src] = new Audio(src); a.preload = "auto"; }
@@ -221,7 +238,7 @@
     if (o.extra) acts.appendChild(o.extra);
     r.appendChild(acts);
     stage.appendChild(r);
-    if (o.win) { praise(null); starsAdd(o.stars || 1); }
+    if (o.win) { mashaAllah(); starsAdd(o.stars || 1); }
   }
 
   /* ---------- the runner ---------- */
@@ -1626,7 +1643,7 @@
           change.onclick = setup;
           acts.appendChild(again); acts.appendChild(change);
           stage.appendChild(acts);
-          if (w.who === "X" || mode === "two") praise(null); else cue("no");
+          if (w.who === "X" || mode === "two") mashaAllah(); else cue("no");
           return true;
         }
         if (board.indexOf("") < 0) {
@@ -1650,7 +1667,6 @@
         if (over || board[i]) return;
         if (mode === "cpu" && turn === "O") return;
         board[i] = turn;
-        praise(null);
         turn = turn === "X" ? "O" : "X";
         paint();
         if (finish()) return;
