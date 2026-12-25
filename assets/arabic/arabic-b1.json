@@ -1150,7 +1150,263 @@
     "total": 1213,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 25 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 1213 كَلِمَةً.",
     "en": "You have learned 25 new words in this lesson, and your total is now 1213."
-   }
+   },
+   "mistakes": [
+    {
+     "wrong": "نَقُولُ: أَنَا مَرِيضٌ وَالدُّنْيَا سَوْدَاءُ.",
+     "right": "نَقُولُ: أَنَا مَرِيضٌ وَأَرْجُو الشِّفَاءَ مِنَ اللهِ.",
+     "note": {
+      "ar": "الشَّكْوَى إِلَى النَّاسِ تُذْهِبُ الأَجْرَ، وَالرَّجَاءُ عِبَادَةٌ.",
+      "en": "Complaining to people takes away the reward, and hoping in Allah is worship."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: الدَّوَاءُ وَحْدَهُ يَشْفِي.",
+     "right": "نَقُولُ: اللهُ يَشْفِي، وَالدَّوَاءُ سَبَبٌ.",
+     "note": {
+      "ar": "الشِّفَاءُ مِنَ اللهِ، وَالدَّوَاءُ سَبَبٌ نَأْخُذُ بِهِ.",
+      "en": "Healing is from Allah, and medicine is a means we take."
+     }
+    },
+    {
+     "wrong": "نَقُولُ لِلْمَرِيضِ: أَنْتَ سَبَبُ مَرَضِكَ.",
+     "right": "نَقُولُ لِلْمَرِيضِ: لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللهُ.",
+     "note": {
+      "ar": "لَا نَلُومُ المَرِيضَ، بَلْ نُطَيِّبُ قَلْبَهُ.",
+      "en": "We do not blame the sick; we comfort his heart."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: الصِّحَّةُ مِنَ الصُّدْفَةِ.",
+     "right": "نَقُولُ: الصِّحَّةُ نِعْمَةٌ مِنَ اللهِ.",
+     "note": {
+      "ar": "النِّعْمَةُ تُنْسَبُ إِلَى اللهِ لَا إِلَى الصُّدْفَةِ.",
+      "en": "A blessing is ascribed to Allah, not to chance."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ إِذَا أَحْسَسْتَ بِتَعَبٍ.",
+      "en": "Say what you do when you feel tired."
+     },
+     "answer": {
+      "ar": "أَسْتَرِيحُ، وَأَنَامُ مُبَكِّرًا.",
+      "en": "I rest and sleep early."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اسْأَلْ صَدِيقَكَ عَنْ نَوْمِهِ.",
+      "en": "Ask your friend about his sleep."
+     },
+     "answer": {
+      "ar": "كَمْ سَاعَةً تَنَامُ فِي اللَّيْلِ؟",
+      "en": "How many hours do you sleep at night?"
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَتَى تَغْسِلُ يَدَيْكَ.",
+      "en": "Say when you wash your hands."
+     },
+     "answer": {
+      "ar": "أَغْسِلُ يَدَيَّ قَبْلَ الطَّعَامِ وَبَعْدَهُ.",
+      "en": "I wash my hands before food and after it."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اذْكُرْ ثَلَاثَةَ أَشْيَاءَ تَحْفَظُ بِهَا صِحَّتَكَ.",
+      "en": "Mention three things that keep you healthy."
+     },
+     "answer": {
+      "ar": "أَنَامُ مُبَكِّرًا، وَآكُلُ قَلِيلًا، وَأَمْشِي كُلَّ يَوْمٍ.",
+      "en": "I sleep early, I eat little, and I walk every day."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ نَصِيحَةً لِأَخِيكَ إِذَا سَهِرَ كَثِيرًا.",
+      "en": "Say a piece of advice to your brother if he stays up too late."
+     },
+     "answer": {
+      "ar": "لَا تَسْهَرْ كَثِيرًا، فَجَسَدُكَ أَمَانَةٌ.",
+      "en": "Do not stay up too late, for your body is a trust."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "احْمَدْ اللهَ عَلَى نِعْمَةٍ فِيكَ.",
+      "en": "Thank Allah for a blessing you have."
+     },
+     "answer": {
+      "ar": "الحَمْدُ لِلَّهِ عَلَى نِعْمَةِ الصِّحَّةِ وَالنَّظَرِ.",
+      "en": "Praise be to Allah for health and sight."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اسْأَلْ عَنْ وَقْتِ الدَّوَاءِ فِي الصَّيْدَلِيَّةِ.",
+      "en": "Ask about the time of the medicine at the pharmacy."
+     },
+     "answer": {
+      "ar": "مَتَى آخُذُ الدَّوَاءَ؟",
+      "en": "When do I take the medicine?"
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ لِمَرِيضٍ كَلِمَةً طَيِّبَةً.",
+      "en": "Say a kind word to a sick person."
+     },
+     "answer": {
+      "ar": "لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللهُ.",
+      "en": "No harm; it is a purification, if Allah wills."
+     }
+    }
+   ],
+   "extra_vocab": [
+    {
+     "ar": "صِحَّة",
+     "en": "health",
+     "pron": "ṣiḥḥa",
+     "audio": "b1-01-w21.mp3"
+    },
+    {
+     "ar": "دَاء",
+     "en": "disease",
+     "pron": "dāʾ"
+    },
+    {
+     "ar": "دَوَاء",
+     "en": "medicine",
+     "pron": "dawāʾ",
+     "audio": "b1-01-w05.mp3"
+    },
+    {
+     "ar": "عِلَاج",
+     "en": "treatment",
+     "pron": "ʿilāj"
+    },
+    {
+     "ar": "طَبِيب",
+     "en": "doctor",
+     "pron": "ṭabīb",
+     "audio": "b1-01-w07.mp3"
+    },
+    {
+     "ar": "أَمَانَة",
+     "en": "a trust",
+     "pron": "amāna"
+    },
+    {
+     "ar": "عَافِيَة",
+     "en": "well-being",
+     "pron": "ʿāfiya"
+    },
+    {
+     "ar": "شُكْر",
+     "en": "thankfulness",
+     "pron": "shukr"
+    },
+    {
+     "ar": "وِقَايَة",
+     "en": "prevention",
+     "pron": "wiqāya"
+    },
+    {
+     "ar": "حَقّ",
+     "en": "a right",
+     "pron": "ḥaqq"
+    }
+   ],
+   "stories": [
+    {
+     "title": {
+      "ar": "الدَّرْسُ الدِّينِيّ",
+      "en": "The religious lesson"
+     },
+     "lines": [
+      {
+       "ar": "الصِّحَّةُ نِعْمَةٌ كَبِيرَةٌ، وَكَثِيرٌ مِنَ النَّاسِ لَا يَشْعُرُونَ بِهَا إِلَّا بَعْدَ أَنْ يَمْرَضُوا.",
+       "en": "Health is a great blessing, and many people do not feel it until they fall ill."
+      },
+      {
+       "ar": "جَاءَ رَجُلٌ إِلَى الطَّبِيبِ فَقَالَ: أَشْعُرُ بِتَعَبٍ فِي صَدْرِي، وَلَا أَنَامُ إِلَّا سَاعَتَيْنِ.",
+       "en": "A man came to the doctor and said: I feel tiredness in my chest, and I sleep only two hours."
+      },
+      {
+       "ar": "فَسَأَلَهُ الطَّبِيبُ: كَمْ سَاعَةً تَعْمَلُ فِي اليَوْمِ؟ فَقَالَ: أَرْبَعَ عَشْرَةَ سَاعَةً.",
+       "en": "The doctor asked him: how many hours do you work in a day? He said: fourteen hours."
+      },
+      {
+       "ar": "فَقَالَ الطَّبِيبُ: جَسَدُكَ أَمَانَةٌ عِنْدَكَ، وَلَهُ عَلَيْكَ حَقٌّ.",
+       "en": "The doctor said: your body is a trust with you, and it has a right over you."
+      },
+      {
+       "ar": "لَا تَأْكُلْ كَثِيرًا، وَلَا تَسْهَرْ كَثِيرًا، وَامْشِ كُلَّ يَوْمٍ نِصْفَ سَاعَةٍ.",
+       "en": "Do not eat too much, do not stay up too late, and walk half an hour every day."
+      },
+      {
+       "ar": "قَالَ النَّبِيُّ ﷺ: مَا أَنْزَلَ اللهُ دَاءً إِلَّا أَنْزَلَ لَهُ شِفَاءً.",
+       "en": "The Prophet ﷺ said: Allah has not sent down a disease but He has sent down its cure.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:5678"
+       }
+      },
+      {
+       "ar": "فَالدَّوَاءُ مَوْجُودٌ، وَعَلَيْنَا أَنْ نَطْلُبَهُ بِعِلْمٍ وَلَا نَيْأَسَ.",
+       "en": "So the cure exists, and we must seek it with knowledge and not despair."
+      },
+      {
+       "ar": "وَقَالَ ﷺ: المُؤْمِنُ القَوِيُّ خَيْرٌ وَأَحَبُّ إِلَى اللهِ مِنَ المُؤْمِنِ الضَّعِيفِ.",
+       "en": "He ﷺ said: the strong believer is better and dearer to Allah than the weak believer.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/muslim:2664"
+       }
+      },
+      {
+       "ar": "وَالقُوَّةُ تَكُونُ فِي الجِسْمِ وَفِي القَلْبِ جَمِيعًا.",
+       "en": "Strength is in the body and in the heart together."
+      },
+      {
+       "ar": "وَنَغْسِلُ أَيْدِيَنَا قَبْلَ الطَّعَامِ، فَالأَيْدِي تَنْقُلُ المَرَضَ إِلَى الفَمِ.",
+       "en": "We wash our hands before food, for hands carry illness to the mouth."
+      },
+      {
+       "ar": "قَالَ ﷺ: الطُّهُورُ شَطْرُ الإِيمَانِ.",
+       "en": "He ﷺ said: cleanliness is half of faith.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/muslim:223"
+       }
+      },
+      {
+       "ar": "وَنَشْكُرُ اللهَ عَلَى العَافِيَةِ، فَإِنَّ الشُّكْرَ يَزِيدُ النِّعْمَةَ.",
+       "en": "We thank Allah for good health, for thankfulness increases the blessing."
+      },
+      {
+       "ar": "وَإِذَا مَرِضْنَا زُرْنَا الطَّبِيبَ، وَلَا نُؤَخِّرُ العِلَاجَ إِلَى الغَدِ.",
+       "en": "When we are ill we go to the doctor, and we do not delay treatment until tomorrow."
+      },
+      {
+       "ar": "وَالصِّحَّةُ لَا تُشْتَرَى بِمَالٍ، فَاحْفَظْهَا قَبْلَ أَنْ تَضِيعَ.",
+       "en": "Health cannot be bought with money, so guard it before it is lost."
+      },
+      {
+       "ar": "وَالجَارُ الصَّالِحُ يُذَكِّرُ جَارَهُ إِذَا رَآهُ مُتْعَبًا، فَيَقُولُ لَهُ: ارْتَحْ قَلِيلًا.",
+       "en": "A good neighbour reminds his neighbour when he sees him tired, and says to him: rest a little."
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "b1-02",
@@ -2247,7 +2503,254 @@
     "total": 1233,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 20 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 1233 كَلِمَةً.",
     "en": "You have learned 20 new words in this lesson, and your total is now 1233."
-   }
+   },
+   "mistakes": [
+    {
+     "wrong": "نَقُولُ لِلْمَرِيضِ: أَنْتَ مُذْنِبٌ فَمَرِضْتَ.",
+     "right": "نَقُولُ لِلْمَرِيضِ: لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللهُ.",
+     "note": {
+      "ar": "لَا نَنْسِبُ المَرَضَ إِلَى ذَنْبٍ بِعَيْنِهِ.",
+      "en": "We do not ascribe illness to a particular sin."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: لَا أَذْهَبُ إِلَى الطَّبِيبِ، فَأَنَا مُتَوَكِّلٌ.",
+     "right": "نَقُولُ: أَذْهَبُ إِلَى الطَّبِيبِ وَأَتَوَكَّلُ عَلَى اللهِ.",
+     "note": {
+      "ar": "التَّوَكُّلُ مَعَ الأَخْذِ بِالأَسْبَابِ.",
+      "en": "Trust in Allah goes together with taking the means."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: المَرِيضُ لَا يَنَامُ وَلَا يَأْكُلُ.",
+     "right": "نَقُولُ: المَرِيضُ يَحْتَاجُ إِلَى الرَّاحَةِ وَالطَّعَامِ الخَفِيفِ.",
+     "note": {
+      "ar": "نَصِفُ الحَالَ بِاعْتِدَالٍ.",
+      "en": "We describe the situation in a balanced way."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: زِيَارَةُ المَرِيضِ سَاعَاتٌ طَوِيلَةٌ.",
+     "right": "نَقُولُ: زِيَارَةُ المَرِيضِ قَصِيرَةٌ مُرِيحَةٌ.",
+     "note": {
+      "ar": "الإِطَالَةُ تُتْعِبُ المَرِيضَ.",
+      "en": "Lengthening the visit tires the sick person."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "prompt": {
+      "ar": "قُلْ لِمَرِيضٍ مَا تَقُولُهُ عِنْدَ زِيَارَتِهِ.",
+      "en": "Say to a sick person what you say when you visit him."
+     },
+     "answer": {
+      "ar": "لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللهُ.",
+      "en": "No harm; it is a purification, if Allah wills."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اسْأَلْ عَنْ حَالِ جَارِكَ المَرِيضِ.",
+      "en": "Ask about your sick neighbour."
+     },
+     "answer": {
+      "ar": "كَيْفَ حَالُكَ اليَوْمَ؟",
+      "en": "How are you today?"
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ ثَلَاثَ طُرُقٍ لِلوِقَايَةِ مِنَ المَرَضِ.",
+      "en": "Say three ways of preventing illness."
+     },
+     "answer": {
+      "ar": "غَسْلُ اليَدَيْنِ، وَطَبْخُ الطَّعَامِ، وَشُرْبُ مَاءٍ نَظِيفٍ.",
+      "en": "Washing hands, cooking food, and drinking clean water."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اذْكُرْ مَا تَفْعَلُهُ إِذَا انْتَشَرَ المَرَضُ فِي الحَيِّ.",
+      "en": "Mention what you do if illness spreads in the neighbourhood."
+     },
+     "answer": {
+      "ar": "أَبْقَى فِي البَيْتِ إِلَّا لِحَاجَةٍ.",
+      "en": "I stay at home except for a need."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ كَيْفَ تَصْبِرُ عَلَى التَّعَبِ.",
+      "en": "Say how you are patient with tiredness."
+     },
+     "answer": {
+      "ar": "أَذْكُرُ أَجْرَ الصَّابِرِينَ وَأَحْمَدُ اللهَ.",
+      "en": "I remember the reward of the patient and praise Allah."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "احْمَدْ اللهَ عَلَى نِعْمَةٍ فَقَدَهَا غَيْرُكَ.",
+      "en": "Praise Allah for a blessing others lack."
+     },
+     "answer": {
+      "ar": "الحَمْدُ لِلَّهِ عَلَى الصِّحَّةِ وَالسَّمْعِ.",
+      "en": "Praise be to Allah for health and hearing."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ لِأَخِيكَ: لَا تَسْهَرْ كَثِيرًا.",
+      "en": "Say to your brother: do not stay up too late."
+     },
+     "answer": {
+      "ar": "لَا تَسْهَرْ كَثِيرًا، فَالصِّحَّةُ لَا تُشْتَرَى.",
+      "en": "Do not stay up too late, for health cannot be bought."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اسْأَلِ الطَّبِيبَ عَنْ وَقْتِ الدَّوَاءِ.",
+      "en": "Ask the doctor about the time of the medicine."
+     },
+     "answer": {
+      "ar": "مَتَى آخُذُ الدَّوَاءَ يَا طَبِيبُ؟",
+      "en": "When do I take the medicine, doctor?"
+     }
+    }
+   ],
+   "extra_vocab": [
+    {
+     "ar": "مَرَض",
+     "en": "illness",
+     "pron": "maraḍ",
+     "audio": "b1-01-w03.mp3"
+    },
+    {
+     "ar": "صَبْر",
+     "en": "patience",
+     "pron": "ṣabr"
+    },
+    {
+     "ar": "جَزَع",
+     "en": "impatience",
+     "pron": "jazaʿ"
+    },
+    {
+     "ar": "أَجْر",
+     "en": "reward",
+     "pron": "ajr",
+     "audio": "b1-11-w06.mp3"
+    },
+    {
+     "ar": "شَكْوَى",
+     "en": "complaint",
+     "pron": "shakwā",
+     "audio": "b1-02-w18.mp3"
+    },
+    {
+     "ar": "عِيَادَة",
+     "en": "visit (to the sick)",
+     "pron": "ʿiyāda"
+    },
+    {
+     "ar": "وِقَايَة",
+     "en": "prevention",
+     "pron": "wiqāya"
+    },
+    {
+     "ar": "رَاحَة",
+     "en": "rest",
+     "pron": "rāḥa",
+     "audio": "b1-03-w02.mp3"
+    },
+    {
+     "ar": "عَافِيَة",
+     "en": "well-being",
+     "pron": "ʿāfiya"
+    },
+    {
+     "ar": "تَطْهِير",
+     "en": "purification",
+     "pron": "taṭhīr"
+    }
+   ],
+   "stories": [
+    {
+     "title": {
+      "ar": "الدَّرْسُ الدِّينِيّ",
+      "en": "The religious lesson"
+     },
+     "lines": [
+      {
+       "ar": "المَرَضُ لَيْسَ عُقُوبَةً دَائِمَةً، بَلْ قَدْ يَكُونُ تَطْهِيرًا وَرِفْعَةً لِلْمَرِيضِ.",
+       "en": "Illness is not always a punishment; it may be a purification and a raising of the sick person's rank."
+      },
+      {
+       "ar": "قَالَ النَّبِيُّ ﷺ: مَا يُصِيبُ المُسْلِمَ مِنْ نَصَبٍ وَلَا وَصَبٍ وَلَا هَمٍّ وَلَا حُزْنٍ وَلَا أَذًى وَلَا غَمٍّ، حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلَّا كَفَّرَ اللهُ بِهَا مِنْ خَطَايَاهُ.",
+       "en": "The Prophet ﷺ said: no fatigue, illness, worry, sadness, harm or grief befalls a Muslim, even a thorn that pricks him, but Allah removes some of his sins for it.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:5641"
+       }
+      },
+      {
+       "ar": "فَالصَّبْرُ عَلَى المَرَضِ عِبَادَةٌ، وَالجَزَعُ لَيْسَ مِنَ الصَّبْرِ.",
+       "en": "So patience in illness is worship, and panicking is not part of patience."
+      },
+      {
+       "ar": "وَيَجُوزُ أَنْ يَقُولَ المَرِيضُ: أَشْعُرُ بِتَعَبٍ، وَلَكِنْ لَا يَشْكُو اللهَ إِلَى النَّاسِ.",
+       "en": "The sick person may say: I feel tired, but he does not complain of Allah to people."
+      },
+      {
+       "ar": "وَإِذَا كَانَ فِي القَلْبِ رِضًا فَالكَلَامُ يَبْقَى حَدِيثًا عَادِيًّا.",
+       "en": "If the heart is content, the words stay ordinary talk."
+      },
+      {
+       "ar": "وَالمَرِيضُ يَحْتَاجُ إِلَى مَنْ يَجْلِسُ مَعَهُ، وَيُذَكِّرُهُ بِفَضْلِ اللهِ.",
+       "en": "The sick person needs someone to sit with him and remind him of Allah's bounty."
+      },
+      {
+       "ar": "وَنَقُولُ لِلْمَرِيضِ: لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللهُ.",
+       "en": "We say to the sick person: no harm; it is a purification, if Allah wills."
+      },
+      {
+       "ar": "وَالوِقَايَةُ أَفْضَلُ مِنَ العِلَاجِ: نَغْسِلُ اليَدَيْنِ، وَنَطْبُخُ الطَّعَامَ جَيِّدًا، وَنَشْرَبُ مَاءً نَظِيفًا.",
+       "en": "Prevention is better than treatment: we wash our hands, cook food well, and drink clean water."
+      },
+      {
+       "ar": "وَإِذَا انْتَشَرَ المَرَضُ فِي الحَيِّ فَلَا نَخْرُجُ بِلَا حَاجَةٍ، وَنَحْفَظُ أَطْفَالَنَا.",
+       "en": "If illness spreads in the neighbourhood we do not go out without need, and we protect our children."
+      },
+      {
+       "ar": "وَزِيَارَةُ المَرِيضِ حَقٌّ عَلَى الجَارِ وَالصَّدِيقِ، وَفِيهَا أَجْرٌ كَبِيرٌ.",
+       "en": "Visiting the sick is a right of the neighbour and the friend, and in it is a great reward."
+      },
+      {
+       "ar": "وَلَا نُطِيلُ الزِّيَارَةَ، فَالمَرِيضُ يَحْتَاجُ إِلَى الرَّاحَةِ أَكْثَرَ مِنَ الحَدِيثِ.",
+       "en": "We do not lengthen the visit, for the sick person needs rest more than talk."
+      },
+      {
+       "ar": "وَالدَّوَاءُ بِإِذْنِ اللهِ، وَمَنْ أَهْمَلَ العِلَاجَ فَقَدْ عَرَّضَ نَفْسَهُ لِلضَّرَرِ.",
+       "en": "Medicine works by Allah's permission, and whoever neglects treatment exposes himself to harm."
+      },
+      {
+       "ar": "وَالصِّحَّةُ لَا تَدُومُ لِأَحَدٍ، فَالعَاقِلُ يَشْكُرُ فِي العَافِيَةِ وَيَصْبِرُ فِي المَرَضِ.",
+       "en": "Health does not last for anyone, so the wise man thanks Allah in health and is patient in illness."
+      },
+      {
+       "ar": "وَعِيَادَةُ المَرِيضِ تُذَكِّرُ بِالنِّعْمَةِ، فَنَحْمَدُ اللهَ عَلَى العَافِيَةِ.",
+       "en": "Visiting the sick reminds us of the blessing, so we praise Allah for good health."
+      },
+      {
+       "ar": "فَاحْمَدِ اللهَ كُلَّ صَبَاحٍ عَلَى نَفَسٍ تَتَنَفَّسُهُ بِلَا ثَمَنٍ.",
+       "en": "So praise Allah every morning for a breath you breathe for no price."
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "b1-03",
@@ -3341,7 +3844,244 @@
     "total": 1255,
     "ar": "تَعَلَّمْتَ فِي هَذَا الدَّرْسِ 22 كَلِمَةً، وَمَجْمُوعُكَ الآنَ 1255 كَلِمَةً.",
     "en": "You have learned 22 new words in this lesson, and your total is now 1255."
-   }
+   },
+   "mistakes": [
+    {
+     "wrong": "نَقُولُ: الرَّاحَةُ كَسَلٌ.",
+     "right": "نَقُولُ: الرَّاحَةُ حَقٌّ، وَالكَسَلُ تَرْكُ العَمَلِ.",
+     "note": {
+      "ar": "الرَّاحَةُ تُعِينُ عَلَى العَمَلِ، وَالكَسَلُ يَمْنَعُهُ.",
+      "en": "Rest helps work, and laziness prevents it."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: أَلْعَبُ وَأَتْرُكُ الصَّلَاةَ.",
+     "right": "نَقُولُ: أَلْعَبُ بَعْدَ الصَّلَاةِ.",
+     "note": {
+      "ar": "الصَّلَاةُ أَوَّلُ الوَقْتِ لَا آخِرُهُ.",
+      "en": "The prayer comes first in the time, not last."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: المُزَاحُ كَذِبٌ.",
+     "right": "نَقُولُ: المُزَاحُ الطَّيِّبُ بِلَا كَذِبٍ.",
+     "note": {
+      "ar": "الكَذِبُ لَيْسَ مُزَاحًا.",
+      "en": "Lying is not joking."
+     }
+    },
+    {
+     "wrong": "نَقُولُ: الجُلُوسُ مَعَ الأَهْلِ ضَيَاعُ وَقْتٍ.",
+     "right": "نَقُولُ: الجُلُوسُ مَعَ الأَهْلِ عِبَادَةٌ وَرَاحَةٌ.",
+     "note": {
+      "ar": "فِيهِ حَقُّ الأَهْلِ وَتَقْوِيَةُ القَلْبِ.",
+      "en": "In it is the family's right and strengthening of the heart."
+     }
+    }
+   ],
+   "practice": [
+    {
+     "prompt": {
+      "ar": "قُلْ مَاذَا تَفْعَلُ فِي سَاعَةِ رَاحَتِكَ.",
+      "en": "Say what you do in your hour of rest."
+     },
+     "answer": {
+      "ar": "أَمْشِي مَعَ أَوْلَادِي فِي الحَيِّ.",
+      "en": "I walk with my children in the neighbourhood."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اسْأَلْ صَدِيقَكَ عَنْ وَقْتِ رَاحَتِهِ.",
+      "en": "Ask your friend about his rest time."
+     },
+     "answer": {
+      "ar": "مَتَى تَسْتَرِيحُ فِي اليَوْمِ؟",
+      "en": "When do you rest in the day?"
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ نَصِيحَةً لِمَنْ يَعْمَلُ بِلَا رَاحَةٍ.",
+      "en": "Say a piece of advice to one who works without rest."
+     },
+     "answer": {
+      "ar": "اِسْتَرِحْ، فَلِبَدَنِكَ عَلَيْكَ حَقٌّ.",
+      "en": "Rest, for your body has a right over you."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اذْكُرْ لَعِبًا مُبَاحًا وَآخَرَ مُحَرَّمًا.",
+      "en": "Mention permitted play and forbidden play."
+     },
+     "answer": {
+      "ar": "المَشْيُ مُبَاحٌ، وَالغِيبَةُ حَرَامٌ.",
+      "en": "Walking is permitted, and backbiting is forbidden."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ كَيْفَ تَجْمَعُ بَيْنَ العَمَلِ وَالرَّاحَةِ.",
+      "en": "Say how you balance work and rest."
+     },
+     "answer": {
+      "ar": "أَعْمَلُ سِتَّ سَاعَاتٍ ثُمَّ أَسْتَرِيحُ سَاعَةً.",
+      "en": "I work six hours then rest an hour."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "اعْزِمْ عَلَى زِيَارَةِ صَدِيقٍ هَذَا الأُسْبُوعَ.",
+      "en": "Resolve to visit a friend this week."
+     },
+     "answer": {
+      "ar": "سَأَزُورُ صَدِيقِي يَوْمَ الجُمُعَةِ.",
+      "en": "I will visit my friend on Friday."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "قُلْ مَا تَقُولُ لِأَهْلِكَ عِنْدَ الجُلُوسِ مَعَهُمْ.",
+      "en": "Say what you say to your family when you sit with them."
+     },
+     "answer": {
+      "ar": "أَجْلِسُ مَعَكُمْ قَلِيلًا بَعْدَ العَشَاءِ.",
+      "en": "I will sit with you a little after dinner."
+     }
+    },
+    {
+     "prompt": {
+      "ar": "احْمَدْ اللهَ عَلَى نِعْمَةِ الرَّاحَةِ.",
+      "en": "Thank Allah for the blessing of rest."
+     },
+     "answer": {
+      "ar": "الحَمْدُ لِلَّهِ الَّذِي جَعَلَ لَنَا اللَّيْلَ لِنَسْكُنَ فِيهِ.",
+      "en": "Praise be to Allah who made the night for us to rest in."
+     }
+    }
+   ],
+   "extra_vocab": [
+    {
+     "ar": "رَاحَة",
+     "en": "rest",
+     "pron": "rāḥa"
+    },
+    {
+     "ar": "تَرْوِيح",
+     "en": "relaxation",
+     "pron": "tarwīḥ",
+     "audio": "b1-03-w01.mp3"
+    },
+    {
+     "ar": "نَشَاط",
+     "en": "energy",
+     "pron": "nashāṭ",
+     "audio": "b1-03-w08.mp3"
+    },
+    {
+     "ar": "غِيبَة",
+     "en": "backbiting",
+     "pron": "ghība"
+    },
+    {
+     "ar": "سُخْرِيَة",
+     "en": "mockery",
+     "pron": "sukhriyya"
+    },
+    {
+     "ar": "مُزَاح",
+     "en": "joking",
+     "pron": "muzāḥ"
+    },
+    {
+     "ar": "أَهْل",
+     "en": "family",
+     "pron": "ahl"
+    },
+    {
+     "ar": "حَقّ",
+     "en": "a right",
+     "pron": "ḥaqq"
+    },
+    {
+     "ar": "اعْتَدَلَ",
+     "en": "to be balanced",
+     "pron": "iʿtadala"
+    },
+    {
+     "ar": "نَدَامَة",
+     "en": "regret",
+     "pron": "nadāma"
+    }
+   ],
+   "stories": [
+    {
+     "title": {
+      "ar": "الدَّرْسُ الدِّينِيّ",
+      "en": "The religious lesson"
+     },
+     "lines": [
+      {
+       "ar": "الرَّاحَةُ لَيْسَتْ ضَيَاعَ وَقْتٍ، بَلْ حَقٌّ لِلْجِسْمِ وَالعَقْلِ.",
+       "en": "Rest is not a waste of time; it is a right of the body and the mind."
+      },
+      {
+       "ar": "قَالَ النَّبِيُّ ﷺ لِعَبْدِ اللهِ بْنِ عَمْرٍو: إِنَّ لِبَدَنِكَ عَلَيْكَ حَقًّا.",
+       "en": "The Prophet ﷺ said to Abdullah ibn Amr: your body has a right over you.",
+       "source": {
+        "ar": "المَصْدَر",
+        "en": "Source",
+        "url": "https://sunnah.com/bukhari:1974"
+       }
+      },
+      {
+       "ar": "فَمَنْ عَمِلَ بِلَا رَاحَةٍ تَعِبَ جِسْمُهُ، وَضَعُفَ عَمَلُهُ.",
+       "en": "Whoever works without rest tires his body, and his work weakens."
+      },
+      {
+       "ar": "وَنَقُولُ: أَلْعَبُ مَعَ أَوْلَادِي سَاعَةً بَعْدَ العَصْرِ، ثُمَّ أَعُودُ إِلَى دَرْسِي.",
+       "en": "We say: I play with my children for an hour after the afternoon prayer, then I return to my lesson."
+      },
+      {
+       "ar": "وَاللَّعِبُ المُبَاحُ يُنَشِّطُ القَلْبَ: المَشْيُ، وَالسِّبَاحَةُ، وَالرُّكُوبُ.",
+       "en": "Permitted play enlivens the heart: walking, swimming, and riding."
+      },
+      {
+       "ar": "وَالتَّرْوِيحُ يَكُونُ حَلَالًا: لَا غِيبَةَ فِيهِ، وَلَا كَذِبَ، وَلَا إِضَاعَةَ لِلصَّلَاةِ.",
+       "en": "Relaxation is lawful when there is no backbiting in it, no lying, and no losing of the prayer."
+      },
+      {
+       "ar": "وَالمُزَاحُ الطَّيِّبُ يَجْمَعُ القُلُوبَ، وَلَكِنْ بِلَا كَذِبٍ وَلَا سُخْرِيَةٍ.",
+       "en": "Kind joking brings hearts together, but without lying and without mockery."
+      },
+      {
+       "ar": "وَالجُلُوسُ مَعَ الأَهْلِ يُطَيِّبُ النَّفْسَ وَيُقَوِّي الرَّابِطَةَ.",
+       "en": "Sitting with one's family sweetens the soul and strengthens the bond."
+      },
+      {
+       "ar": "وَأَحْسَنُ التَّرْوِيحِ مَا كَانَ فِي طَاعَةٍ: زِيَارَةُ صَدِيقٍ، أَوْ سَفَرٌ نَتَأَمَّلُ فِيهِ خَلْقَ اللهِ.",
+       "en": "The best relaxation is that which is in obedience: visiting a friend, or a journey in which we contemplate Allah's creation."
+      },
+      {
+       "ar": "وَإِذَا اعْتَدَلَتِ الرَّاحَةُ وَالعَمَلُ كَانَ الإِنْسَانُ نَشِيطًا مُبْتَسِمًا.",
+       "en": "When rest and work are balanced, a person is active and smiling."
+      },
+      {
+       "ar": "فَخُذْ مِنْ يَوْمِكَ سَاعَةً لِنَفْسِكَ، وَأَعْطِ كُلَّ ذِي حَقٍّ حَقَّهُ.",
+       "en": "Take an hour of your day for yourself, and give every owner of a right his right."
+      },
+      {
+       "ar": "وَالعَبَثُ المُحَرَّمُ يُورِثُ النَّدَامَةَ، وَاللَّعِبُ المُبَاحُ يُورِثُ النَّشَاطَ.",
+       "en": "Forbidden idle play leaves regret, and permitted play leaves energy."
+      },
+      {
+       "ar": "وَاذْكُرِ اللهَ فِي رَاحَتِكَ وَفِي عَمَلِكَ، فَالمُؤْمِنُ فِي كُلِّ حَالٍ رَابِحٌ.",
+       "en": "Remember Allah in your rest and in your work, for the believer is a winner in every state."
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "b1-04",
