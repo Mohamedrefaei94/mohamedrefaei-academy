@@ -70,7 +70,9 @@ def publish(zip_path, n):
     s = s.replace("LEADMARK", "").replace("LEADEND", "")
     # the build ships the audio styling but no player: add it under the hero when the
     # recording for this lesson is on disk, so the page and its audio always agree
-    if "<audio" not in s and os.path.exists(os.path.join(SIRA, "audio", "sira-%02d-en.mp3" % n)):
+    got_audio = os.path.exists(os.path.join(SIRA, "audio", "sira-%02d-en.mp3" % n)) and any(
+        f.lower().endswith(".mp3") for f in (os.listdir(zip_path) if os.path.isdir(zip_path) else []))
+    if "<audio" not in s and got_audio:
         sec = ('<section class="audiosec"><h2>Listen to the lesson</h2>'
                '<p class="audnote">English audio reading</p>'
                '<div class="aud"><audio controls preload="metadata" '
