@@ -26,7 +26,10 @@ header{display:none!important}
 #barLang{border:0;border-radius:8px;background:#d6ad58;color:#092b24;font:bold 13px Arial;padding:8px 12px;min-height:40px}
 #boardBar .back{min-height:40px;display:inline-flex;align-items:center}
 #boardBar .bar-credit{font-size:11px;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:38vw}
-@media(max-width:760px){#boardBar .bar-credit{display:none}}
+@media(max-width:760px){#boardBar .bar-credit{display:none}
+  /* on a phone the top bar carries the academy name with the name beneath it, as the header does */
+  #boardBar .brand{display:inline-flex;flex-direction:column;line-height:1.05}
+  #boardBar .brand:after{content:"Imam Mohamed Refaei";font-size:9.5px;font-weight:600;letter-spacing:.02em;opacity:.8;margin-top:1px}}
 .badge{background:#d6ad58;color:#092b24;font-size:12px;font-weight:bold;padding:3px 8px;border-radius:20px}
 
 .tools{flex:0 0 auto;background:#fffdf6;border-bottom:1px solid #e6e0cd;padding:8px 10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;position:relative;z-index:20}
