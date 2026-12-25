@@ -20,20 +20,20 @@ h2{font-size:25px;margin:34px 0 10px}
 h3{font-size:22px;margin:22px 0 8px}
 p{margin:0 0 12px}
 nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);margin:0 -18px 18px;padding:10px 12px;
- display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;z-index:5}
+ display:flex;flex-wrap:wrap;gap:8px;overflow:visible;z-index:5}
 nav a{flex:0 0 auto;text-decoration:none;color:var(--ink);background:var(--sand);border:1px solid var(--line);
  border-radius:999px;padding:6px 14px;font-size:17px;white-space:nowrap}
 nav a b{color:var(--teal)}
 .lead{background:var(--tealsoft);border-radius:16px;padding:16px 18px;font-size:19px}
 ol.tpl{list-style:none;counter-reset:t;padding:0;margin:0}
-ol.tpl li{counter-increment:t;position:relative;padding:10px 52px 10px 0;border-bottom:1px solid var(--line)}
-ol.tpl li:before{content:counter(t);position:absolute;right:0;top:12px;width:34px;height:34px;border-radius:50%;
+ol.tpl li{counter-increment:t;position:relative;padding:12px 0 12px 54px;border-bottom:1px solid var(--line);min-height:34px;display:block}
+ol.tpl li:before{content:counter(t);position:absolute;left:0;right:auto;top:10px;width:34px;height:34px;border-radius:50%;
  background:var(--teal);color:#fff;text-align:center;line-height:34px;font-size:17px;font-weight:700}
 ol.tpl li b{display:block;font-size:20px}
 ol.tpl li span{color:var(--ink2);font-size:18px}
 table{width:100%;border-collapse:collapse;font-size:18px;margin:10px 0 6px}
-th,td{text-align:right;padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--ink2);font-weight:700;font-size:17px}
+th,td{text-align:left;padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--ink2);font-weight:700;font-size:17px;text-align:left}
 td a{color:var(--teal);text-decoration:none}
 details.sec{border:1px solid var(--line);border-radius:16px;margin:16px 0;background:#fff;overflow:hidden}
 details.sec>summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;
