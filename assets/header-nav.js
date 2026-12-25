@@ -3,23 +3,23 @@
 (function () {
   var SECTIONS = [
     { label: "Seerah", href: "/islamic/sira" },
-    { label: "Creed", href: "/islamic#s1" },
-    { label: "Quran", href: "/islamic#s2" },
-    { label: "Stories of the Prophets", href: "/islamic#s4" },
-    { label: "Manners and Morals", href: "/islamic#s5" },
-    { label: "Hadith", href: "/islamic#s6" },
-    { label: "Stories of the Quran", href: "/islamic#s7" },
-    { label: "The Beautiful Names", href: "/islamic#s8" },
-    { label: "Practical Worship", href: "/islamic#s9" },
-    { label: "Festivals and Seasons", href: "/islamic#s10" },
+    { label: "Creed", href: "/islamic/aqeedah" },
+    { label: "Quran", href: "/islamic/quran" },
+    { label: "Tafsir", href: "/islamic/tafsir" },
+    { label: "Stories of the Prophets", href: "/islamic/prophets" },
+    { label: "Stories of the Followers", href: "/islamic/followers" },
     { label: "Lives of the Companions", href: "/islamic/companions" },
     { label: "Islamic History", href: "/islamic/history" },
+    { label: "Hadith", href: "/islamic/hadith" },
+    { label: "Manners and Morals", href: "/islamic/adab" },
     { label: "Duas and Adhkar", href: "/islamic/duas" },
+    { label: "The Beautiful Names", href: "/islamic/names" },
+    { label: "Practical Worship", href: "/islamic/fiqh" },
     { label: "Fiqh for Kids", href: "/islamic/fiqh-kids" },
     { label: "Tajweed", href: "/islamic/tajweed" },
-    { label: "Stories of the Followers", href: "/islamic/followers" },
-    { label: "Tafsir", href: "/islamic/tafsir" },
-    { label: "Quran Memorization", href: "/islamic/memorization" }
+    { label: "Quran Memorization", href: "/islamic/memorization" },
+    { label: "Festivals and Seasons", href: "/islamic/seasons" },
+    { label: "Stories of the Quran", href: "/islamic/quran-stories" }
   ];
   var CSS = ""
     + "header.site nav{direction:ltr}"

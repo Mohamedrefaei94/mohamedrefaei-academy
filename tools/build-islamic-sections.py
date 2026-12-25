@@ -37,24 +37,24 @@ ICONS = {
 }
 
 SECTIONS = [
-    ("1", "aqeedah", "Creed", "العقيدة"),
-    ("2", "quran", "Quran", "القرآن"),
-    ("3", "sira", "The Prophet's Life", "السيرة"),
-    ("4", "prophets", "Stories of the Prophets", "قصص الأنبياء"),
-    ("5", "adab", "Manners and Morals", "الآداب والأخلاق"),
-    ("6", "hadith", "Hadith", "الحديث الشريف"),
-    ("7", "quran-stories", "Stories of the Quran", "قصص القرآن"),
-    ("8", "names", "The Beautiful Names", "أسماء الله الحسنى"),
-    ("9", "fiqh", "Practical Worship", "الفقه"),
-    ("10", "seasons", "Festivals and Seasons", "الأعياد والمواسم"),
-    ("11", "companions", "Lives of the Companions", "حياة الصحابة"),
-    ("12", "history", "Islamic History", "التاريخ الإسلامي"),
-    ("13", "duas", "Duas and Adhkar", "الأدعية والأذكار"),
+    ("1", "sira", "Seerah", "السيرة"),
+    ("2", "aqeedah", "Creed", "العقيدة"),
+    ("3", "quran", "Quran", "القرآن"),
+    ("4", "tafsir", "Tafsir", "التفسير"),
+    ("5", "prophets", "Stories of the Prophets", "قصص الأنبياء"),
+    ("6", "followers", "Stories of the Followers", "قصص التابعين"),
+    ("7", "companions", "Lives of the Companions", "حياة الصحابة"),
+    ("8", "history", "Islamic History", "التاريخ الإسلامي"),
+    ("9", "hadith", "Hadith", "الحديث الشريف"),
+    ("10", "adab", "Manners and Morals", "الآداب والأخلاق"),
+    ("11", "duas", "Duas and Adhkar", "الأدعية والأذكار"),
+    ("12", "names", "The Beautiful Names", "أسماء الله الحسنى"),
+    ("13", "fiqh", "Practical Worship", "الفقه"),
     ("14", "fiqh-kids", "Fiqh for Kids", "الفقه للصغار"),
     ("15", "tajweed", "Tajweed", "التجويد"),
-    ("16", "followers", "Stories of the Followers", "قصص التابعين"),
-    ("17", "tafsir", "Tafsir", "التفسير"),
-    ("18", "memorization", "Quran Memorization", "تحفيظ القرآن"),
+    ("16", "memorization", "Quran Memorization", "تحفيظ القرآن"),
+    ("17", "seasons", "Festivals and Seasons", "الأعياد والمواسم"),
+    ("18", "quran-stories", "Stories of the Quran", "قصص القرآن"),
 ]
 
 CSS = """
@@ -70,6 +70,7 @@ h1{font-size:clamp(26px,6vw,38px);line-height:1.25;margin:6px 0 4px;color:var(--
 .tile:hover{border-color:var(--gold);transform:translateY(-2px)}
 .tile svg{width:46px;height:46px;stroke:var(--teal);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .tile b{font-size:16px;font-weight:700;line-height:1.3}
+.tile .tile-ar{font-family:"Scheherazade New",serif;font-size:19px;line-height:1.2;color:var(--ink2)}
 .tile .badge{font-size:12px;color:var(--ink2);background:var(--soft);border-radius:999px;padding:2px 9px}
 .tile .badge.live{background:var(--teal);color:#fff}
 .rows{list-style:none;padding:0;margin:18px 0}
@@ -117,11 +118,23 @@ def sira_rows():
         rows.append({"n": n, "ar": ar_t, "en": en_t, "href": f"/islamic/sira/{d}/"})
     return rows
 
-def planned_rows(section_no):
-    path = os.path.join(ISL, "sec-%d.json" % section_no)
-    if not os.path.exists(path):
+def planned_rows(slug):
+    path = None
+    for f in sorted(os.listdir(ISL)):
+        m = re.fullmatch(r"sec-\d+\.json", f)
+        if not m:
+            continue
+        cand = os.path.join(ISL, f)
+        try:
+            d0 = json.load(io.open(cand, encoding="utf-8"))
+        except Exception:
+            continue
+        if d0.get("id") == slug:
+            path = cand
+            d = d0
+            break
+    if not path:
         return []
-    d = json.load(io.open(path, encoding="utf-8"))
     out = []
     for b in d["bands"]:
         for l in b["lessons"]:
@@ -145,7 +158,7 @@ def build(write):
                             f'<span class="ar" lang="ar" dir="rtl">{html.escape(it["ar"])}</span></span></li>')
             body.append("</ol>")
         else:
-            planned = planned_rows(int(no))
+            planned = planned_rows(slug)
             body = [f'<a class="back" href="/islamic">← All sections</a>',
                     f"<h1>{html.escape(name_en)}</h1>",
                     f'<p class="ar-name" lang="ar" dir="rtl">{html.escape(name_ar)}</p>',
@@ -174,7 +187,8 @@ def build(write):
         live = len(sira) if slug == "sira" else 0
         badge = f'<span class="badge live">{live} lessons</span>' if live else '<span class="badge">Soon</span>'
         href = "/islamic/sira/" if slug == "sira" else "/islamic/%s/" % slug
-        tiles.append(f'<a class="tile" href="{href}"><svg viewBox="0 0 24 24">{ICONS[slug]}</svg><b>{html.escape(name_en)}</b>{badge}</a>')
+        tiles.append(f'<a class="tile" href="{href}"><svg viewBox="0 0 24 24">{ICONS[slug]}</svg><b>{html.escape(name_en)}</b>'
+                     f'<span class="tile-ar" lang="ar" dir="rtl">{html.escape(name_ar)}</span>{badge}</a>')
     grid = ('<a class="back" href="/">← Home</a>'
             "<h1>Islamic Studies</h1>"
             '<p class="ar-name" lang="ar" dir="rtl">الدراسات الإسلامية</p>'
