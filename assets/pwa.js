@@ -16,7 +16,8 @@
     chip=document.createElement("a");
     chip.id="pwaInstall"; chip.href="#"; chip.rel="nofollow";
     chip.textContent=label();
-    chip.style.cssText="display:none;position:fixed;left:14px;bottom:14px;z-index:8900;background:#092b24;color:#d6ad58;font:700 13px Arial,sans-serif;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(9,43,36,.28)";
+    var lift=document.getElementById("bar")?"bottom:80px":"bottom:14px";
+    chip.style.cssText="display:none;position:fixed;left:14px;"+lift+";z-index:8900;background:#092b24;color:#d6ad58;font:700 13px Arial,sans-serif;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(9,43,36,.28)";
     chip.addEventListener("click",function(e){
       e.preventDefault();
       if(deferred){ try{ deferred.prompt(); }catch(err){} deferred=null; hide(); }

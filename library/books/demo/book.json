@@ -1,0 +1,10 @@
+{
+  "id": "demo",
+  "title": "Demo Book",
+  "titleAr": "كتاب تجريبي",
+  "subtitle": "Six placeholder pages",
+  "pages": 6,
+  "dir": "rtl",
+  "cover": "pages/001.webp",
+  "accent": "#d6ad58"
+}

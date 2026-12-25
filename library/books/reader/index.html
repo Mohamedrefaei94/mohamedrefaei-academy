@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>قارئ الكتب | ELREFAEI ACADEMY</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-180-v2.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ELREFAEI">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#092b24">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidden;overscroll-behavior:none}
+#top{position:fixed;top:0;left:0;right:0;height:46px;display:flex;align-items:center;gap:10px;padding:0 12px;background:rgba(9,43,36,.96);z-index:30;border-bottom:1px solid rgba(214,173,88,.25)}
+#top a{color:#d6ad58;text-decoration:none;font-weight:700;font-size:14px}
+#top .ttl{flex:1 1 auto;text-align:center;font-weight:700;color:#faf8f1;font-size:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#stage{position:fixed;top:46px;bottom:64px;left:0;right:0;display:flex;align-items:center;justify-content:center;perspective:2000px;overflow:hidden;background:radial-gradient(120% 90% at 50% 0%,#14453a,#08150f 70%)}
+#book{position:relative;display:flex;gap:2px;transform-style:preserve-3d;transition:transform .3s ease;will-change:transform}
+#book.turn-next{animation:turnNext .42s ease}
+#book.turn-prev{animation:turnPrev .42s ease}
+@keyframes turnNext{0%{transform:rotateY(0)}45%{transform:rotateY(-16deg) translateX(-6%) scale(.985)}100%{transform:rotateY(0)}}
+@keyframes turnPrev{0%{transform:rotateY(0)}45%{transform:rotateY(16deg) translateX(6%) scale(.985)}100%{transform:rotateY(0)}}
+.leaf{position:relative;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.45);overflow:hidden;border-radius:2px}
+.leaf img{display:block;width:100%;height:100%;object-fit:contain;background:#faf8f1}
+.leaf.blank{background:#f3efe2}
+#spine{width:10px;background:linear-gradient(90deg,rgba(0,0,0,.25),rgba(0,0,0,.05),rgba(0,0,0,.25));border-radius:2px}
+#zoomWrap{transform-origin:center center;transition:transform .18s ease}
+#bar{position:fixed;left:0;right:0;bottom:0;height:64px;display:flex;align-items:center;justify-content:center;gap:4px;padding:0 6px calc(0px + env(safe-area-inset-bottom));background:rgba(9,43,36,.97);border-top:1px solid rgba(214,173,88,.25);z-index:30}
+#bar button{flex:0 0 auto;min-width:42px;min-height:44px;border:0;border-radius:10px;background:rgba(255,255,255,.10);color:#faf8f1;font:600 13px Arial,sans-serif;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;touch-action:manipulation}
+#bar button.on{background:#d6ad58;color:#092b24}
+#bar button svg{width:22px;height:22px;display:block}
+#pg{width:74px;min-height:40px;border-radius:10px;border:1px solid rgba(214,173,88,.4);background:rgba(255,255,255,.06);color:#faf8f1;text-align:center;font:600 13px Arial,sans-serif}
+#thumbs{position:fixed;left:0;right:0;bottom:64px;height:132px;display:none;gap:8px;padding:10px;overflow-x:auto;background:rgba(6,20,16,.98);z-index:29;border-top:1px solid rgba(214,173,88,.2)}
+#thumbs.on{display:flex}
+#thumbs img{height:108px;width:auto;border:2px solid transparent;border-radius:3px;cursor:pointer;opacity:.75}
+#thumbs img.on{border-color:#d6ad58;opacity:1}
+#penLayer{position:fixed;top:46px;bottom:64px;left:0;right:0;z-index:20;display:none;touch-action:none;-webkit-user-select:none;user-select:none}
+#penLayer.on{display:block}
+#hint{position:fixed;left:50%;transform:translateX(-50%);bottom:80px;background:rgba(0,0,0,.75);color:#fff;font:600 13px Arial,sans-serif;padding:10px 16px;border-radius:999px;z-index:40;display:none}
+#hint.on{display:block}
+@media (max-width:520px){
+  #bar{gap:2px}
+  #bar button{min-width:38px}
+  #pg{width:64px}
+}
+</style>
+</head>
+<body>
+<div id="top"><a href="/library/books/">‹ المكتبة</a><div class="ttl" id="ttl">…</div><a href="#" id="fs2">ملء</a></div>
+<div id="stage"><div id="zoomWrap"><div id="book"><div class="leaf" id="leafA"></div><div id="spine"></div><div class="leaf" id="leafB"></div></div></div></div>
+<div id="thumbs"></div>
+<canvas id="penLayer"></canvas>
+<div id="bar">
+  <button data-act="first" title="First" aria-label="First"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L8 12l10 6"/><path d="M6 5v14"/></svg></button>
+  <button data-act="prev" title="Previous" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <input id="pg" inputmode="numeric" aria-label="Page number" value="1">
+  <button data-act="next" title="Next" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+  <button data-act="last" title="Last" aria-label="Last"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l10 6L6 18"/><path d="M18 5v14"/></svg></button>
+  <button data-act="thumbs" title="Pages" aria-label="Pages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="7" height="7"/><rect x="14" y="4" width="7" height="7"/><rect x="3" y="13" width="7" height="7"/><rect x="14" y="13" width="7" height="7"/></svg></button>
+  <button data-act="zout" title="Smaller" aria-label="Smaller">A−</button>
+  <button data-act="zin" title="Bigger" aria-label="Bigger">A+</button>
+  <button data-act="full" title="Fullscreen" aria-label="Fullscreen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 15v5h-5M20 9V4h-5M4 15v5h5"/></svg></button>
+  <button data-act="pen" title="Pen" aria-label="Pen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l3.5-.8L20 6.7a2.1 2.1 0 0 0-3-3L4.5 16.2 4 20z"/><path d="M14.5 5.5l3 3"/></svg></button>
+  <button data-act="undo" title="Undo" aria-label="Undo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h9a7 7 0 0 1 0 14H8"/></svg></button>
+</div>
+<div id="hint"></div>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);
+  var bookId=(q.get("book")||"demo").replace(/[^a-z0-9_-]/gi,"");
+  var base="/library/books/"+bookId+"/";
+  var book=null,pages=[],page=1,spread=1,zoom=1,penOn=false;
+  var leafA=document.getElementById("leafA"),leafB=document.getElementById("leafB"),
+      bookEl=document.getElementById("book"),spine=document.getElementById("spine"),
+      pgBox=document.getElementById("pg"),thumbs=document.getElementById("thumbs"),
+      stage=document.getElementById("stage"),hint=document.getElementById("hint"),
+      canvas=document.getElementById("penLayer"),ctx=canvas.getContext("2d");
+  var strokes={},past=[],cur=null,drawing=false;
+
+  function twoUp(){ return window.innerWidth>=760; }
+  function pageUrl(n){ return base+"pages/"+String(n).padStart(3,"0")+".webp"; }
+  function showHint(t){ hint.textContent=t; hint.classList.add("on"); setTimeout(function(){hint.classList.remove("on");},1400); }
+
+  function layout(){
+    var vh=window.innerHeight-46-64-24, vw=window.innerWidth, ratio=0.75;   /* page height / width */
+    var wide=twoUp(), w,h;
+    if(wide){
+      /* two pages side by side, as large as the stage allows */
+      w=Math.min((vw-70)/2, vh*ratio);
+      h=w/ratio;
+    } else {
+      h=vh; w=h*ratio;
+      if(w>vw-20){ w=vw-20; h=w/ratio; }
+    }
+    leafA.style.width=w+"px"; leafA.style.height=h+"px";
+    leafB.style.width=w+"px"; leafB.style.height=h+"px";
+    spine.style.height=h+"px";
+    spine.style.display=wide?"block":"none";
+    leafB.style.display=wide?"block":"none";
+    resizeCanvas();
+  }
+  function resizeCanvas(){
+    var dpr=Math.max(1,window.devicePixelRatio||1), r=stage.getBoundingClientRect();
+    canvas.width=Math.round(r.width*dpr); canvas.height=Math.round(r.height*dpr);
+    canvas.style.width=r.width+"px"; canvas.style.height=r.height+"px";
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    redraw();
+  }
+  function fit(img,n){ return img?pageUrl(n):null; }
+  function setLeaf(el,n){
+    if(!n||n<1||n>pages.length){ el.className="leaf blank"; el.innerHTML=""; return; }
+    el.className="leaf";
+    var img=el.querySelector("img");
+    if(!img){ img=document.createElement("img"); img.alt="صفحة "+n; img.loading="lazy"; el.appendChild(img); }
+    var src=pageUrl(n);
+    if(img.getAttribute("src")!==src) img.setAttribute("src",src);
+  }
+  function render(){
+    var wide=twoUp();
+    if(wide){
+      var left=page, right=page+1;      /* RTL: the lower number sits on the right */
+      setLeaf(leafA, right<=pages.length?right:0);
+      setLeaf(leafB, left<=pages.length?left:0);
+      leafA.style.order="1"; leafB.style.order="3"; spine.style.order="2";
+    } else {
+      setLeaf(leafA,page); leafB.style.display="none";
+    }
+    pgBox.value=page+(wide&&page+1<=pages.length?"-"+(page+1):"");
+    pgBox.dataset.page=page;
+    preload();
+    markThumbs();
+    redraw();
+  }
+  function preload(){
+    for(var i=page-2;i<=page+4;i++){ if(i>=1&&i<=pages.length){ var im=new Image(); im.src=pageUrl(i); } }
+  }
+  function go(n,dir){
+    n=Math.max(1,Math.min(pages.length,n));
+    if(n===page) return;
+    var forward=n>page;
+    page=n;
+    bookEl.classList.remove("turn-next","turn-prev");
+    void bookEl.offsetWidth;
+    bookEl.classList.add(forward?"turn-next":"turn-prev");
+    render();
+  }
+  function step(d){
+    var inc=twoUp()?2:1;
+    go(page+d*inc,d);
+  }
+  function markThumbs(){
+    [].forEach.call(thumbs.querySelectorAll("img"),function(t){ t.classList.toggle("on",+t.dataset.p===page); });
+  }
+  function buildThumbs(){
+    thumbs.innerHTML="";
+    for(var i=1;i<=pages.length;i++){
+      var im=document.createElement("img");
+      im.src=pageUrl(i); im.dataset.p=i; im.alt="صفحة "+i; im.loading="lazy";
+      im.addEventListener("click",function(){ go(+this.dataset.p); });
+      thumbs.appendChild(im);
+    }
+    markThumbs();
+  }
+
+  /* ---------- the pen: draws over the book, one set of marks per page ---------- */
+  function penPos(e){ var r=canvas.getBoundingClientRect(); return {x:e.clientX-r.left,y:e.clientY-r.top}; }
+  function redraw(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    (strokes[page]||[]).forEach(function(s){
+      if(s.length<2) return;
+      ctx.beginPath(); ctx.lineWidth=3.2; ctx.lineCap="round"; ctx.lineJoin="round"; ctx.strokeStyle="#d32f2f";
+      ctx.moveTo(s[0].x,s[0].y);
+      for(var i=1;i<s.length;i++) ctx.lineTo(s[i].x,s[i].y);
+      ctx.stroke();
+    });
+  }
+  function penDown(e){ if(!penOn) return; e.preventDefault(); drawing=true; cur=[penPos(e)]; try{canvas.setPointerCapture(e.pointerId);}catch(err){} }
+  function penMove(e){ if(!penOn||!drawing||!cur) return; e.preventDefault(); cur.push(penPos(e));
+    ctx.beginPath(); ctx.lineWidth=3.2; ctx.lineCap="round"; ctx.strokeStyle="#d32f2f";
+    ctx.moveTo(cur[0].x,cur[0].y); for(var i=1;i<cur.length;i++) ctx.lineTo(cur[i].x,cur[i].y); ctx.stroke(); }
+  function penUp(){ if(!drawing) return; drawing=false; if(cur&&cur.length){ (strokes[page]=strokes[page]||[]).push(cur); } cur=null; }
+  canvas.addEventListener("pointerdown",penDown,{passive:false});
+  canvas.addEventListener("pointermove",penMove,{passive:false});
+  canvas.addEventListener("pointerup",penUp);
+  canvas.addEventListener("pointercancel",penUp);
+
+  /* ---------- the bar ---------- */
+  document.getElementById("bar").addEventListener("click",function(e){
+    var b=e.target.closest("button"); if(!b) return;
+    var a=b.dataset.act;
+    if(a==="first") go(1);
+    else if(a==="last") go(pages.length);
+    else if(a==="next") step(1);
+    else if(a==="prev") step(-1);
+    else if(a==="thumbs"){ thumbs.classList.toggle("on"); b.classList.toggle("on"); }
+    else if(a==="zin"){ zoom=Math.min(2,zoom+0.15); document.getElementById("zoomWrap").style.transform="scale("+zoom+")"; }
+    else if(a==="zout"){ zoom=Math.max(0.7,zoom-0.15); document.getElementById("zoomWrap").style.transform="scale("+zoom+")"; }
+    else if(a==="full") toggleFull();
+    else if(a==="pen"){
+      penOn=!penOn; canvas.classList.toggle("on",penOn); b.classList.toggle("on",penOn);
+      if(penOn) showHint("اكتب على الصفحة بقلمك، والممحاة من الزرار اللي جانب القلم");
+    }
+    else if(a==="undo"){ var arr=strokes[page]||[]; arr.pop(); strokes[page]=arr; redraw(); }
+  });
+  document.getElementById("fs2").addEventListener("click",function(e){ e.preventDefault(); toggleFull(); });
+  function toggleFull(){
+    var d=document.documentElement;
+    if(!document.fullscreenElement){ (d.requestFullscreen||d.webkitRequestFullscreen||function(){}).call(d); }
+    else { (document.exitFullscreen||document.webkitExitFullscreen||function(){}).call(document); }
+  }
+  pgBox.addEventListener("change",function(){ var n=parseInt(this.value,10); if(!isNaN(n)) go(n); });
+  document.addEventListener("keydown",function(e){
+    if(e.key==="ArrowLeft") step(1);
+    else if(e.key==="ArrowRight") step(-1);
+  });
+  window.addEventListener("resize",function(){ layout(); render(); });
+
+  /* swipe */
+  var sx=0,sy=0;
+  stage.addEventListener("touchstart",function(e){ sx=e.touches[0].clientX; sy=e.touches[0].clientY; },{passive:true});
+  stage.addEventListener("touchend",function(e){
+    if(penOn) return;
+    var dx=e.changedTouches[0].clientX-sx, dy=e.changedTouches[0].clientY-sy;
+    if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.4){ step(dx<0?-1:1); }   /* RTL: swipe left goes forward */
+  },{passive:true});
+
+  fetch(base+"book.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(b){
+    book=b; pages=new Array(b.pages).fill(0);
+    document.getElementById("ttl").textContent=b.titleAr||b.title||"كتاب";
+    layout(); buildThumbs(); render();
+  }).catch(function(){
+    document.getElementById("ttl").textContent="الكتاب مش موجود";
+  });
+})();
+</script>
+<script defer src="/assets/pwa.js"></script>
+</body>
+</html>
