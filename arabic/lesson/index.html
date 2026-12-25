@@ -563,6 +563,170 @@ window.addEventListener("load",function(){
   new MutationObserver(function(){start();}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
 });
 </script>
+<!-- شرح فوق الدرس: طبقة رسم للمعلم فوق الصفحة، تعمل باللمس والقلم -->
+<style>
+#expOpen{position:fixed;inset-inline-end:18px;bottom:18px;z-index:9000;min-width:72px;min-height:48px;border:0;border-radius:24px;background:#092b24;color:#faf8f1;font:600 15px Arial,sans-serif;box-shadow:0 6px 18px rgba(9,43,36,.3);cursor:pointer;padding:0 18px;touch-action:manipulation}
+#expOpen:active{transform:scale(.97)}
+#expLayer{position:fixed;inset:0;z-index:9500;display:none}
+#expLayer.on{display:block}
+#expCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+#expBar{position:fixed;inset-inline:0;bottom:0;z-index:9600;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;padding:10px 10px calc(10px + env(safe-area-inset-bottom));background:rgba(9,43,36,.94);backdrop-filter:blur(4px)}
+#expBar button{min-width:48px;min-height:44px;border:0;border-radius:12px;background:rgba(255,255,255,.12);color:#faf8f1;font:600 14px Arial,sans-serif;padding:0 12px;cursor:pointer;touch-action:manipulation}
+#expBar button.on{background:#d6ad58;color:#092b24}
+#expBar .sw{width:36px;height:36px;min-width:36px;min-height:36px;border-radius:50%;border:2px solid rgba(250,248,241,.35);padding:0}
+#expBar .sw.on{border-color:#faf8f1;box-shadow:0 0 0 2px rgba(214,173,88,.7)}
+#expBar .sep{width:1px;height:28px;background:rgba(250,248,241,.25)}
+</style>
+<button id="expOpen" type="button" aria-label="Explain">شرح</button>
+<div id="expLayer" aria-hidden="true">
+  <canvas id="expCanvas"></canvas>
+  <div id="expBar">
+    <button type="button" data-tool="pen" class="on" data-en="Pen" data-ar="قلم">قلم</button>
+    <button type="button" data-tool="hl" data-en="Highlighter" data-ar="تظليل">تظليل</button>
+    <button type="button" data-tool="arrow" data-en="Arrow" data-ar="سهم">سهم</button>
+    <button type="button" data-tool="eraser" data-en="Eraser" data-ar="ممحاة">ممحاة</button>
+    <span class="sep" aria-hidden="true"></span>
+    <button type="button" class="sw on" data-color="#c62828" style="background:#c62828" aria-label="red"></button>
+    <button type="button" class="sw" data-color="#d6ad58" style="background:#d6ad58" aria-label="gold"></button>
+    <button type="button" class="sw" data-color="#1b7f4b" style="background:#1b7f4b" aria-label="green"></button>
+    <button type="button" class="sw" data-color="#1565c0" style="background:#1565c0" aria-label="blue"></button>
+    <button type="button" class="sw" data-color="#111111" style="background:#111111" aria-label="black"></button>
+    <span class="sep" aria-hidden="true"></span>
+    <button type="button" id="expUndo" data-en="Undo" data-ar="تراجع">تراجع</button>
+    <button type="button" id="expClear" data-en="Clear" data-ar="مسح">مسح</button>
+    <button type="button" id="expClose" data-en="Done" data-ar="إغلاق">إغلاق</button>
+  </div>
+</div>
+<script>
+/* the teacher's layer: draws over the lesson without touching it.
+   Strokes are kept in an array so a later step can save and reload them. */
+(function(){
+  var openBtn=document.getElementById("expOpen"),
+      layer=document.getElementById("expLayer"),
+      canvas=document.getElementById("expCanvas"),
+      bar=document.getElementById("expBar");
+  if(!openBtn||!layer||!canvas||!bar) return;
+  var ctx=canvas.getContext("2d"),
+      strokes=[], cur=null, tool="pen", color="#c62828", drawing=false,
+      dpr=Math.max(1,window.devicePixelRatio||1), isOpen=false, lastLang="";
+
+  function label(){
+    var ar=(document.documentElement.lang||"").toLowerCase().indexOf("ar")===0;
+    [].forEach.call(bar.querySelectorAll("[data-en]"),function(b){
+      var t=ar?b.getAttribute("data-ar"):b.getAttribute("data-en");
+      if(t) b.textContent=t;
+    });
+    openBtn.textContent=ar?"شرح":"Explain";
+  }
+  function size(){
+    var r=canvas.getBoundingClientRect();
+    canvas.width=Math.round(r.width*dpr); canvas.height=Math.round(r.height*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    redraw();
+  }
+  function style(s){
+    ctx.lineCap="round"; ctx.lineJoin="round";
+    ctx.globalCompositeOperation="source-over";
+    ctx.globalAlpha=1;
+    if(s.tool==="eraser"){ ctx.globalCompositeOperation="destination-out"; ctx.lineWidth=26; ctx.strokeStyle="rgba(0,0,0,1)"; }
+    else if(s.tool==="hl"){ ctx.globalAlpha=.3; ctx.lineWidth=20; ctx.strokeStyle=s.color; }
+    else { ctx.lineWidth=3.2; ctx.strokeStyle=s.color; }
+  }
+  function path(s){
+    if(!s.pts.length) return;
+    if(s.tool==="arrow"){
+      var a=s.pts[0], b=s.pts[s.pts.length-1], dx=b.x-a.x, dy=b.y-a.y,
+          ang=Math.atan2(dy,dx), head=Math.min(22,Math.max(12,Math.hypot(dx,dy)*.28));
+      ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(b.x,b.y);
+      ctx.lineTo(b.x-head*Math.cos(ang-.42), b.y-head*Math.sin(ang-.42));
+      ctx.moveTo(b.x,b.y);
+      ctx.lineTo(b.x-head*Math.cos(ang+.42), b.y-head*Math.sin(ang+.42));
+      ctx.stroke(); return;
+    }
+    ctx.beginPath(); ctx.moveTo(s.pts[0].x,s.pts[0].y);
+    for(var i=1;i<s.pts.length;i++) ctx.lineTo(s.pts[i].x,s.pts[i].y);
+    if(s.pts.length===1){ ctx.lineTo(s.pts[0].x+.1,s.pts[0].y+.1); }
+    ctx.stroke();
+  }
+  function redraw(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    strokes.concat(cur?[cur]:[]).forEach(function(s){ style(s); path(s); });
+    ctx.globalAlpha=1; ctx.globalCompositeOperation="source-over";
+  }
+  function pt(e){
+    var r=canvas.getBoundingClientRect();
+    return {x:e.clientX-r.left, y:e.clientY-r.top};
+  }
+  function down(e){
+    if(e.pointerType==="mouse" && e.button!==0) return;
+    e.preventDefault();
+    drawing=true;
+    try{ canvas.setPointerCapture(e.pointerId); }catch(err){}
+    cur={tool:tool, color:color, pts:[pt(e)]};
+    if(tool!=="eraser") redraw();
+  }
+  function move(e){
+    if(!drawing||!cur) return;
+    e.preventDefault();
+    var evs=e.getCoalescedEvents?e.getCoalescedEvents():[e];
+    for(var i=0;i<evs.length;i++) cur.pts.push(pt(evs[i]));
+    redraw();
+  }
+  function up(e){
+    if(!drawing||!cur) return;
+    drawing=false;
+    if(cur.pts.length) strokes.push(cur);
+    cur=null; redraw();
+    try{ canvas.releasePointerCapture(e.pointerId); }catch(err){}
+  }
+  canvas.addEventListener("pointerdown",down,{passive:false});
+  canvas.addEventListener("pointermove",move,{passive:false});
+  canvas.addEventListener("pointerup",up);
+  canvas.addEventListener("pointercancel",up);
+  canvas.addEventListener("pointerleave",function(e){ if(drawing) up(e); });
+  canvas.addEventListener("contextmenu",function(e){e.preventDefault();});
+
+  bar.addEventListener("click",function(e){
+    var b=e.target.closest("button"); if(!b) return;
+    if(b.dataset.tool){
+      tool=b.dataset.tool;
+      [].forEach.call(bar.querySelectorAll("[data-tool]"),function(x){x.classList.toggle("on",x===b);});
+      return;
+    }
+    if(b.dataset.color){
+      color=b.dataset.color;
+      [].forEach.call(bar.querySelectorAll(".sw"),function(x){x.classList.toggle("on",x===b);});
+      if(tool==="eraser"){ tool="pen"; [].forEach.call(bar.querySelectorAll("[data-tool]"),function(x){x.classList.toggle("on",x.dataset.tool==="pen");}); }
+      return;
+    }
+    if(b.id==="expUndo"){ strokes.pop(); redraw(); return; }
+    if(b.id==="expClear"){ strokes=[]; cur=null; redraw(); return; }
+    if(b.id==="expClose"){ close(); return; }
+  });
+
+  function open(){
+    isOpen=true;
+    layer.classList.add("on"); layer.setAttribute("aria-hidden","false");
+    openBtn.style.display="none";
+    document.documentElement.style.overflow="hidden";
+    size();
+  }
+  function close(){
+    isOpen=false;
+    layer.classList.remove("on"); layer.setAttribute("aria-hidden","true");
+    openBtn.style.display="";
+    document.documentElement.style.overflow="";
+    strokes=[]; cur=null; redraw();
+  }
+  openBtn.addEventListener("click",open);
+  window.addEventListener("resize",function(){ if(isOpen) size(); });
+  window.addEventListener("orientationchange",function(){ setTimeout(function(){ if(isOpen) size(); },250); });
+  new MutationObserver(label).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+  label();
+})();
+</script>
+
 <script defer src="/assets/header-hide.js"></script>
 </body>
 </html>
