@@ -22,6 +22,10 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SIRA = os.path.join(ROOT, "islamic", "sira")
+
+# one switch for the «published earlier» list under the grid: flip to False and the
+# section page drops it, with every old page still on disk untouched
+SHOW_OLD = True
 PAGE = os.path.join(SIRA, "index.html")
 PLAN = os.path.join(SIRA, "plan.json")
 MAP = os.path.join(SIRA, "number-map.json")
@@ -248,6 +252,8 @@ def main(write):
     # same link, their own title and cover
     old_cards = []
     entries = []
+    if not SHOW_OLD:
+        entries = []
     # an old lesson that the new build has not reached yet still sits at its own address
     for d in sorted(glob.glob(os.path.join(SIRA, "lesson-*", "index.html"))):
         m = re.search(r"lesson-(\d+)$", os.path.dirname(d))
