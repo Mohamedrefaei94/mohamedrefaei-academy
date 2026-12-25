@@ -23,6 +23,8 @@ window.AG_ISLAMIC_INDEX = {
   "adab",
   "tazkiya",
   "arabic",
+  "sarf",
+  "balagha",
   "dawah"
  ],
  "levels": [
@@ -5630,6 +5632,45 @@ window.AG_ISLAMIC_INDEX = {
      }
     }
    ]
+  },
+  "sarf": {
+   "title": "Arabic morphology",
+   "titleAr": "علم الصرف",
+   "available": true,
+   "items": 41,
+   "games": 5,
+   "counts": {
+    "beginner": 41,
+    "intermediate": 0,
+    "advanced": 0
+   },
+   "sections": [
+    {
+     "id": "sarf",
+     "title": "Morphology: word forms, verb categories and scales",
+     "items": 41,
+     "levels": {
+      "beginner": {
+       "questions": 41,
+       "games": 5,
+       "files": 1
+      }
+     }
+    }
+   ]
+  },
+  "balagha": {
+   "title": "Arabic rhetoric",
+   "titleAr": "علم البلاغة",
+   "available": false,
+   "items": 0,
+   "games": 0,
+   "counts": {
+    "beginner": 0,
+    "intermediate": 0,
+    "advanced": 0
+   },
+   "sections": []
   },
   "dawah": {
    "title": "Dawah and khutbah",
