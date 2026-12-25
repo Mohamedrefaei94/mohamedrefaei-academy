@@ -184,35 +184,43 @@
    "context": [
     {
      "ar": "اِنْتَقَدَ النَّاقِدُ الكِتَابَ نَقْدًا دَقِيقًا.",
-     "en": "The critic criticised the book precisely."
+     "en": "The critic criticised the book precisely.",
+     "audio": "c2-01-c01.mp3"
     },
     {
      "ar": "أَثْنَى المُقَيِّمُ عَلَى جَوْدَةِ التَّحْلِيلِ.",
-     "en": "The evaluator praised the quality of the analysis."
+     "en": "The evaluator praised the quality of the analysis.",
+     "audio": "c2-01-c02.mp3"
     },
     {
      "ar": "وَازَنَ بَيْنَ مَزَايَا العَمَلِ وَعُيُوبِهِ.",
-     "en": "He weighed the merits of the work against its faults."
+     "en": "He weighed the merits of the work against its faults.",
+     "audio": "c2-01-c03.mp3"
     },
     {
      "ar": "لَا يَصِحُّ الحُكْمُ عَلَى نَصٍّ قَبْلَ قِرَاءَتِهِ كَامِلًا.",
-     "en": "One cannot judge a text before reading it fully."
+     "en": "One cannot judge a text before reading it fully.",
+     "audio": "c2-01-c04.mp3"
     },
     {
      "ar": "التَّحَيُّزُ يُفْسِدُ أَدَقَّ تَقْيِيمٍ.",
-     "en": "Bias spoils the most precise evaluation."
+     "en": "Bias spoils the most precise evaluation.",
+     "audio": "c2-01-c05.mp3"
     },
     {
      "ar": "اِسْتِنْتَاجُهُ صَحِيحٌ لِأَنَّ حُجَجَهُ قَوِيَّةٌ.",
-     "en": "His conclusion is sound because his arguments are strong."
+     "en": "His conclusion is sound because his arguments are strong.",
+     "audio": "c2-01-c06.mp3"
     },
     {
      "ar": "طَلَبَ الأُسْتَاذُ تَعْدِيلَ فِقْرَتَيْنِ فَقَطْ.",
-     "en": "The teacher asked for the amendment of only two paragraphs."
+     "en": "The teacher asked for the amendment of only two paragraphs.",
+     "audio": "c2-01-c07.mp3"
     },
     {
      "ar": "المَوْضُوعِيَّةُ أَسَاسُ النَّقْدِ النَّافِعِ.",
-     "en": "Objectivity is the foundation of useful criticism."
+     "en": "Objectivity is the foundation of useful criticism.",
+     "audio": "c2-01-c08.mp3"
     }
    ],
    "rule": {
@@ -227,51 +235,63 @@
     "examples": [
      {
       "ar": "هَذَا النَّقْدُ أَدَقُّ مِنْ ذَاكَ.",
-      "en": "This criticism is more precise than that one."
+      "en": "This criticism is more precise than that one.",
+      "audio": "c2-01-r01.mp3"
      },
      {
       "ar": "هَذَا أَدَقُّ نَقْدٍ قَرَأْتُهُ.",
-      "en": "This is the most precise criticism I have read."
+      "en": "This is the most precise criticism I have read.",
+      "audio": "c2-01-r02.mp3"
      },
      {
       "ar": "النَّاقِدُ الأَدَقُّ لَا يَتَحَيَّزُ.",
-      "en": "The most precise critic is not biased."
+      "en": "The most precise critic is not biased.",
+      "audio": "c2-01-r03.mp3"
      },
      {
       "ar": "التَّقْيِيمُ الأَوْضَحُ يَبْدَأُ بِالمَعَايِيرِ.",
-      "en": "The clearest evaluation begins with the criteria."
+      "en": "The clearest evaluation begins with the criteria.",
+      "audio": "c2-01-r04.mp3"
      },
      {
       "ar": "هَذَا التَّحْلِيلُ أَشَدُّ إِقْنَاعًا.",
-      "en": "This analysis is more convincing."
+      "en": "This analysis is more convincing.",
+      "audio": "c2-01-r05.mp3"
      },
      {
       "ar": "أَكْثَرُ النُّقَّادِ مَوْضُوعِيَّةً يَذْكُرُ المَزِيَّةَ وَالعَيْبَ.",
-      "en": "The most objective of critics mentions the merit and the fault."
+      "en": "The most objective of critics mentions the merit and the fault.",
+      "audio": "c2-01-r06.mp3"
      },
      {
       "ar": "جَوْدَةُ النَّقْدِ أَهَمُّ مِنْ كَثْرَتِهِ.",
-      "en": "The quality of criticism is more important than its quantity."
+      "en": "The quality of criticism is more important than its quantity.",
+      "audio": "c2-01-r07.mp3"
      },
      {
       "ar": "حُجَّتُهُ أَقْوَى مِنْ حُجَّةِ خَصْمِهِ.",
-      "en": "His argument is stronger than his opponent's."
+      "en": "His argument is stronger than his opponent's.",
+      "audio": "c2-01-r08.mp3"
      },
      {
       "ar": "أَدَقُّ النُّقَّادِ حُكْمًا مَنْ بَدَأَ بِالمَزِيَّةِ ثُمَّ ذَكَرَ العَيْبَ.",
-      "en": "The most precise of critics in judgement is the one who begins with the merit then names the fault."
+      "en": "The most precise of critics in judgement is the one who begins with the merit then names the fault.",
+      "audio": "c2-01-r09.mp3"
      },
      {
       "ar": "كُلَّمَا كَانَ المِعْيَارُ أَوْضَحَ كَانَ التَّقْيِيمُ أَعْدَلَ.",
-      "en": "The clearer the criterion, the fairer the evaluation."
+      "en": "The clearer the criterion, the fairer the evaluation.",
+      "audio": "c2-01-r10.mp3"
      },
      {
       "ar": "لَا تُفَضِّلْ نَقْدًا عَلَى نَقْدٍ قَبْلَ أَنْ تُوَازِنَ بَيْنَ حُجَجِهِمَا.",
-      "en": "Do not prefer one criticism over another before weighing their arguments."
+      "en": "Do not prefer one criticism over another before weighing their arguments.",
+      "audio": "c2-01-r11.mp3"
      },
      {
       "ar": "مَا أَكْثَرَ النُّقَّادَ وَأَقَلَّ المُنْصِفِينَ!",
-      "en": "How many critics there are, and how few are fair!"
+      "en": "How many critics there are, and how few are fair!",
+      "audio": "c2-01-r12.mp3"
      }
     ]
    },
@@ -1673,35 +1693,43 @@
    "context": [
     {
      "ar": "قَدَّمَ المَسْوَدَّةَ إِلَى المُحَرِّرِ فَرَدَّهَا بِتَعْدِيلَاتٍ.",
-     "en": "He submitted the draft to the editor, who returned it with amendments."
+     "en": "He submitted the draft to the editor, who returned it with amendments.",
+     "audio": "c2-02-c01.mp3"
     },
     {
      "ar": "أَضَافَ فِقْرَةً تَمْهِيدِيَّةً قَبْلَ الفِقْرَةِ الأُولَى.",
-     "en": "He added an introductory paragraph before the first one."
+     "en": "He added an introductory paragraph before the first one.",
+     "audio": "c2-02-c02.mp3"
     },
     {
      "ar": "اِخْتَصَرَ الفَصْلَ الأَخِيرَ وَحَذَفَ التَّكْرَارَ.",
-     "en": "He abridged the last chapter and deleted the repetition."
+     "en": "He abridged the last chapter and deleted the repetition.",
+     "audio": "c2-02-c03.mp3"
     },
     {
      "ar": "الغُمُوضُ فِي التَّعْبِيرِ يُضْعِفُ الوُضُوحَ.",
-     "en": "Obscurity in expression weakens clarity."
+     "en": "Obscurity in expression weakens clarity.",
+     "audio": "c2-02-c04.mp3"
     },
     {
      "ar": "رَبَطَ الجُمَلَ بِـ«لِذَلِكَ» فَبَانَتِ النَّتِيجَةُ.",
-     "en": "He linked the sentences with «لِذَلِكَ», so the result showed."
+     "en": "He linked the sentences with «لِذَلِكَ», so the result showed.",
+     "audio": "c2-02-c05.mp3"
     },
     {
      "ar": "صَحَّحَ الأَخْطَاءَ ثُمَّ أَعَادَ القِرَاءَةَ النِّهَائِيَّةَ.",
-     "en": "He corrected the mistakes then made the final reading."
+     "en": "He corrected the mistakes then made the final reading.",
+     "audio": "c2-02-c06.mp3"
     },
     {
      "ar": "تَنَاسُقُ الأُسْلُوبِ يُرِيحُ القَارِئَ.",
-     "en": "Harmony of style puts the reader at ease."
+     "en": "Harmony of style puts the reader at ease.",
+     "audio": "c2-02-c07.mp3"
     },
     {
      "ar": "لَمْ يُحْكِمِ الرَّبْطَ فَتَفَرَّقَ المَعْنَى.",
-     "en": "He did not tighten the linking, so the meaning scattered."
+     "en": "He did not tighten the linking, so the meaning scattered.",
+     "audio": "c2-02-c08.mp3"
     }
    ],
    "rule": {
@@ -1716,55 +1744,68 @@
     "examples": [
      {
       "ar": "حَرَّرَ النَّصَّ ثُمَّ قَدَّمَهُ.",
-      "en": "He edited the text and then submitted it."
+      "en": "He edited the text and then submitted it.",
+      "audio": "c2-02-r01.mp3"
      },
      {
       "ar": "قَرَأَ المَسْوَدَّةَ فَصَحَّحَهَا.",
-      "en": "He read the draft and immediately corrected it."
+      "en": "He read the draft and immediately corrected it.",
+      "audio": "c2-02-r02.mp3"
      },
      {
       "ar": "النَّصُّ وَاضِحٌ لَكِنَّهُ طَوِيلٌ.",
-      "en": "The text is clear but long."
+      "en": "The text is clear but long.",
+      "audio": "c2-02-r03.mp3"
      },
      {
       "ar": "لَمْ يُطِلْ بَلِ اِخْتَصَرَ.",
-      "en": "He did not expand; rather, he abridged."
+      "en": "He did not expand; rather, he abridged.",
+      "audio": "c2-02-r04.mp3"
      },
      {
       "ar": "اِحْذِفِ التَّكْرَارَ لِأَنَّهُ يُغْمِضُ المَعْنَى.",
-      "en": "Delete the repetition because it obscures the meaning."
+      "en": "Delete the repetition because it obscures the meaning.",
+      "audio": "c2-02-r05.mp3"
      },
      {
       "ar": "رَاجَعَ الفِقْرَةَ لِذَلِكَ تَنَاسَقَ الأُسْلُوبُ.",
-      "en": "He reviewed the paragraph, therefore the style became harmonious."
+      "en": "He reviewed the paragraph, therefore the style became harmonious.",
+      "audio": "c2-02-r06.mp3"
      },
      {
       "ar": "أَعِدِ الصِّيَاغَةَ أَوْ أَبْقِ النَّصَّ كَمَا هُوَ.",
-      "en": "Reword it or keep the text as it is."
+      "en": "Reword it or keep the text as it is.",
+      "audio": "c2-02-r07.mp3"
      },
      {
       "ar": "أَحْكَمَ الرَّبْطَ بَيْنَ الجُمَلِ فَوَضَحَ المَعْنَى.",
-      "en": "He tightened the link between sentences, so the meaning became clear."
+      "en": "He tightened the link between sentences, so the meaning became clear.",
+      "audio": "c2-02-r08.mp3"
      },
      {
       "ar": "حَذَفَ الجُمْلَةَ الزَّائِدَةَ فَتَرَابَطَ المَعْنَى.",
-      "en": "He deleted the redundant sentence, so the meaning became cohesive."
+      "en": "He deleted the redundant sentence, so the meaning became cohesive.",
+      "audio": "c2-02-r09.mp3"
      },
      {
       "ar": "لَا تَبْدَأْ بِالخَاتِمَةِ قَبْلَ التَّمْهِيدِ.",
-      "en": "Do not begin with the conclusion before the introduction."
+      "en": "Do not begin with the conclusion before the introduction.",
+      "audio": "c2-02-r10.mp3"
      },
      {
       "ar": "أَعَادَ الصِّيَاغَةَ مَرَّتَيْنِ حَتَّى اسْتَقَامَ الأُسْلُوبُ.",
-      "en": "He reworded it twice until the style came right."
+      "en": "He reworded it twice until the style came right.",
+      "audio": "c2-02-r11.mp3"
      },
      {
       "ar": "مِنْ ثَمَّ كَانَتِ القِرَاءَةُ النِّهَائِيَّةُ لَازِمَةً قَبْلَ النَّشْرِ.",
-      "en": "Hence the final reading was necessary before publication."
+      "en": "Hence the final reading was necessary before publication.",
+      "audio": "c2-02-r12.mp3"
      },
      {
       "ar": "إِنْ حَذَفْتَ الرَّابِطَ ضَاعَ التَّعْلِيلُ.",
-      "en": "If you delete the connector, the causal link is lost."
+      "en": "If you delete the connector, the causal link is lost.",
+      "audio": "c2-02-r13.mp3"
      }
     ]
    },
@@ -3173,35 +3214,43 @@
    "context": [
     {
      "ar": "سَمِعْتُ صَوْتَ المُؤَذِّنِ فَأَنْصَتُّ إِلَى الأَذَانِ.",
-     "en": "I heard the voice of the caller and listened attentively to the call."
+     "en": "I heard the voice of the caller and listened attentively to the call.",
+     "audio": "c2-03-c01.mp3"
     },
     {
      "ar": "عَرَفْتُ الرَّجُلَ مِنْ صَوْتِهِ قَبْلَ أَنْ أَرَاهُ.",
-     "en": "I recognised the man by his voice before I saw him."
+     "en": "I recognised the man by his voice before I saw him.",
+     "audio": "c2-03-c02.mp3"
     },
     {
      "ar": "عَلِمْتُ أَنَّ المَوْعِدَ يَوْمُ الخَمِيسِ.",
-     "en": "I learned that the appointment is on Thursday."
+     "en": "I learned that the appointment is on Thursday.",
+     "audio": "c2-03-c03.mp3"
     },
     {
      "ar": "شَاهَدْتُ المَسْرَحِيَّةَ فَتَذَكَّرْتُ أَيَّامَ الصِّبَا.",
-     "en": "I watched the play and remembered the days of childhood."
+     "en": "I watched the play and remembered the days of childhood.",
+     "audio": "c2-03-c04.mp3"
     },
     {
      "ar": "لَاحَظْتُ التَّعَبَ فِي وَجْهِهِ وَلَمْ يَشْكُ.",
-     "en": "I noticed the tiredness in his face though he did not complain."
+     "en": "I noticed the tiredness in his face though he did not complain.",
+     "audio": "c2-03-c05.mp3"
     },
     {
      "ar": "أَوْعَى الطَّالِبُ الدَّرْسَ وَاسْتَوْعَبَ مَعَانِيَهُ.",
-     "en": "The student took in the lesson and comprehended its meanings."
+     "en": "The student took in the lesson and comprehended its meanings.",
+     "audio": "c2-03-c06.mp3"
     },
     {
      "ar": "كَلَّمَ الأَبُ اِبْنَهُ كَلَامًا قَصِيرًا.",
-     "en": "The father spoke to his son with brief words."
+     "en": "The father spoke to his son with brief words.",
+     "audio": "c2-03-c07.mp3"
     },
     {
      "ar": "اِسْتَذْكَرَ الشَّيْخُ مَا نَسِيَهُ التَّلَامِيذُ.",
-     "en": "The sheikh recalled what the pupils had forgotten."
+     "en": "The sheikh recalled what the pupils had forgotten.",
+     "audio": "c2-03-c08.mp3"
     }
    ],
    "rule": {
@@ -3216,55 +3265,68 @@
     "examples": [
      {
       "ar": "عَلِمْتُ أَنَّ الوَعْدَ حَقٌّ.",
-      "en": "I knew that the promise is true."
+      "en": "I knew that the promise is true.",
+      "audio": "c2-03-r01.mp3"
      },
      {
       "ar": "عَرَفْتُ صَدِيقِي فِي الزِّحَامِ.",
-      "en": "I recognised my friend in the crowd."
+      "en": "I recognised my friend in the crowd.",
+      "audio": "c2-03-r02.mp3"
      },
      {
       "ar": "سَمِعْتُ صَوْتَ الأَذَانِ.",
-      "en": "I heard the sound of the call to prayer."
+      "en": "I heard the sound of the call to prayer.",
+      "audio": "c2-03-r03.mp3"
      },
      {
       "ar": "أَنْصَتَ الطُّلَّابُ إِلَى الدَّرْسِ.",
-      "en": "The students listened attentively to the lesson."
+      "en": "The students listened attentively to the lesson.",
+      "audio": "c2-03-r04.mp3"
      },
      {
       "ar": "نَظَرْتُ إِلَى النُّجُومِ.",
-      "en": "I looked at the stars."
+      "en": "I looked at the stars.",
+      "audio": "c2-03-r05.mp3"
      },
      {
       "ar": "رَأَيْتُ الهِلَالَ فِي السَّمَاءِ.",
-      "en": "I saw the crescent in the sky."
+      "en": "I saw the crescent in the sky.",
+      "audio": "c2-03-r06.mp3"
      },
      {
       "ar": "ذَكَرَ الشَّيْخُ حَدِيثًا.",
-      "en": "The sheikh mentioned a hadith."
+      "en": "The sheikh mentioned a hadith.",
+      "audio": "c2-03-r07.mp3"
      },
      {
       "ar": "تَذَكَّرْتُ مَا نَسِيتُهُ أَمْسِ.",
-      "en": "I remembered what I had forgotten yesterday."
+      "en": "I remembered what I had forgotten yesterday.",
+      "audio": "c2-03-r08.mp3"
      },
      {
       "ar": "لَا تَعْرِفُ الفَرْقَ بَيْنَ الكَلِمَتَيْنِ إِلَّا فِي السِّيَاقِ.",
-      "en": "You do not know the difference between two words except in context."
+      "en": "You do not know the difference between two words except in context.",
+      "audio": "c2-03-r09.mp3"
      },
      {
       "ar": "«شَاهَدَ» أَدَقُّ مِنْ «رَأَى» إِذَا كَانَ المَعْنَى المُشَاهَدَةَ الطَّوِيلَةَ.",
-      "en": "«شَاهَدَ» is more precise than «رَأَى» when the meaning is prolonged watching."
+      "en": "«شَاهَدَ» is more precise than «رَأَى» when the meaning is prolonged watching.",
+      "audio": "c2-03-r10.mp3"
      },
      {
       "ar": "كَلِمَتَانِ مُتَشَابِهَتَانِ فِي المَعْنَى مُخْتَلِفَتَانِ فِي الاِسْتِعْمَالِ.",
-      "en": "Two words similar in meaning but different in usage."
+      "en": "Two words similar in meaning but different in usage.",
+      "audio": "c2-03-r11.mp3"
      },
      {
       "ar": "مَنْ لَمْ يَعْرِفِ الفُرُوقَ لَمْ يُحْسِنِ الاِخْتِيَارَ.",
-      "en": "Whoever does not know the distinctions does not choose well."
+      "en": "Whoever does not know the distinctions does not choose well.",
+      "audio": "c2-03-r12.mp3"
      },
      {
       "ar": "اِسْتَعْمَلَ «أَوْعَى» فِي مَوْضِعِ «فَهِمَ» فَضَعُفَ المَعْنَى.",
-      "en": "He used «أَوْعَى» in place of «فَهِمَ», so the meaning weakened."
+      "en": "He used «أَوْعَى» in place of «فَهِمَ», so the meaning weakened.",
+      "audio": "c2-03-r13.mp3"
      }
     ]
    },
@@ -4672,35 +4734,43 @@
    "context": [
     {
      "ar": "اِشْتَهَرَ الشَّيْخُ بِعِلْمِهِ وَتَوَاضُعِهِ.",
-     "en": "The sheikh became known for his knowledge and humility."
+     "en": "The sheikh became known for his knowledge and humility.",
+     "audio": "c2-04-c01.mp3"
     },
     {
      "ar": "اِتَّصَفَ العَمَلُ بِالدِّقَّةِ وَالوُضُوحِ.",
-     "en": "The work was characterised by precision and clarity."
+     "en": "The work was characterised by precision and clarity.",
+     "audio": "c2-04-c02.mp3"
     },
     {
      "ar": "تَعَلَّقَ القَلْبُ بِالدُّنْيَا فَنَسِيَ الآخِرَةَ.",
-     "en": "The heart clung to this world and forgot the next."
+     "en": "The heart clung to this world and forgot the next.",
+     "audio": "c2-04-c03.mp3"
     },
     {
      "ar": "تَحَرَّرَ مِنْ عَادَتِهِ القَدِيمَةِ بَعْدَ جُهْدٍ.",
-     "en": "He freed himself from his old habit after effort."
+     "en": "He freed himself from his old habit after effort.",
+     "audio": "c2-04-c04.mp3"
     },
     {
      "ar": "شَكَرْتُ لَهُ نَصِيحَتَهُ وَدُعَاءَهُ.",
-     "en": "I thanked him for his advice and his prayer."
+     "en": "I thanked him for his advice and his prayer.",
+     "audio": "c2-04-c05.mp3"
     },
     {
      "ar": "اِعْتَذَرَ عَنْ تَأَخُّرِهِ إِلَى أُسْتَاذِهِ.",
-     "en": "He apologised for his delay to his teacher."
+     "en": "He apologised for his delay to his teacher.",
+     "audio": "c2-04-c06.mp3"
     },
     {
      "ar": "حَثَّ النَّاسَ عَلَى الصَّدَقَةِ وَنَهَاهُمْ عَنِ الغِيبَةِ.",
-     "en": "He urged people to charity and forbade them backbiting."
+     "en": "He urged people to charity and forbade them backbiting.",
+     "audio": "c2-04-c07.mp3"
     },
     {
      "ar": "تَعَجَّبَ مِنْ صَبْرِهِ عَلَى الشِّدَّةِ.",
-     "en": "He marvelled at his patience in hardship."
+     "en": "He marvelled at his patience in hardship.",
+     "audio": "c2-04-c08.mp3"
     }
    ],
    "rule": {
@@ -4715,55 +4785,68 @@
     "examples": [
      {
       "ar": "رَغِبَ فِي العِلْمِ.",
-      "en": "He desired knowledge."
+      "en": "He desired knowledge.",
+      "audio": "c2-04-r01.mp3"
      },
      {
       "ar": "رَغِبَ عَنِ الدُّنْيَا.",
-      "en": "He turned away from worldly things."
+      "en": "He turned away from worldly things.",
+      "audio": "c2-04-r02.mp3"
      },
      {
       "ar": "بَحَثَ عَنْ كِتَابِهِ المَفْقُودِ.",
-      "en": "He searched for his lost book."
+      "en": "He searched for his lost book.",
+      "audio": "c2-04-r03.mp3"
      },
      {
       "ar": "بَحَثَ فِي المَسْأَلَةِ طَوِيلًا.",
-      "en": "He researched the question for a long time."
+      "en": "He researched the question for a long time.",
+      "audio": "c2-04-r04.mp3"
      },
      {
       "ar": "شَكَرْتُ لَهُ صُنْعَهُ.",
-      "en": "I thanked him for his act."
+      "en": "I thanked him for his act.",
+      "audio": "c2-04-r05.mp3"
      },
      {
       "ar": "اِعْتَذَرَ عَنْ خَطَئِهِ إِلَى أُسْتَاذِهِ.",
-      "en": "He apologised for his mistake to his teacher."
+      "en": "He apologised for his mistake to his teacher.",
+      "audio": "c2-04-r06.mp3"
      },
      {
       "ar": "غَضِبَ مِنْ تَأَخُّرِهِ.",
-      "en": "He was angry at his delay."
+      "en": "He was angry at his delay.",
+      "audio": "c2-04-r07.mp3"
      },
      {
       "ar": "رَضِيَ عَنْ نَتِيجَتِهِ.",
-      "en": "He was pleased with his result."
+      "en": "He was pleased with his result.",
+      "audio": "c2-04-r08.mp3"
      },
      {
       "ar": "اِخْتَلَفَ مَعْنَاهُ بِاِخْتِلَافِ الحَرْفِ.",
-      "en": "Its meaning changed with the change of the preposition."
+      "en": "Its meaning changed with the change of the preposition.",
+      "audio": "c2-04-r09.mp3"
      },
      {
       "ar": "اِشْتَهَرَ بِالكَرَمِ وَلَمْ يَشْتَهِرْ بِالمَالِ.",
-      "en": "He became known for generosity, not for wealth."
+      "en": "He became known for generosity, not for wealth.",
+      "audio": "c2-04-r10.mp3"
      },
      {
       "ar": "اِتَّصَفَ العَالِمُ بِالتَّوَاضُعِ.",
-      "en": "The scholar was characterised by humility."
+      "en": "The scholar was characterised by humility.",
+      "audio": "c2-04-r11.mp3"
      },
      {
       "ar": "تَحَرَّرَ مِنَ الخَوْفِ فَقَوِيَتْ حُجَّتُهُ.",
-      "en": "He freed himself from fear, so his argument grew strong."
+      "en": "He freed himself from fear, so his argument grew strong.",
+      "audio": "c2-04-r12.mp3"
      },
      {
       "ar": "رَضِيَ عَنْهُ بَعْدَ أَنْ غَضِبَ مِنْهُ.",
-      "en": "He was pleased with him after having been angry at him."
+      "en": "He was pleased with him after having been angry at him.",
+      "audio": "c2-04-r13.mp3"
      }
     ]
    },
@@ -6162,35 +6245,43 @@
    "context": [
     {
      "ar": "اِقْتَصَرَ البَحْثُ عَلَى مَسْأَلَةٍ وَاحِدَةٍ.",
-     "en": "The study was limited to one question."
+     "en": "The study was limited to one question.",
+     "audio": "c2-05-c01.mp3"
     },
     {
      "ar": "لَا يَنْحَصِرُ النَّجَاحُ فِي المَالِ.",
-     "en": "Success is not confined to money."
+     "en": "Success is not confined to money.",
+     "audio": "c2-05-c02.mp3"
     },
     {
      "ar": "أَكَّدَ الشَّيْخُ أَنَّ العِلْمَ نُورٌ.",
-     "en": "The sheikh emphasised that knowledge is light."
+     "en": "The sheikh emphasised that knowledge is light.",
+     "audio": "c2-05-c03.mp3"
     },
     {
      "ar": "تَأَكَّدْ مِنَ الخَبَرِ قَبْلَ أَنْ تَنْقُلَهُ.",
-     "en": "Make sure of the news before you pass it on."
+     "en": "Make sure of the news before you pass it on.",
+     "audio": "c2-05-c04.mp3"
     },
     {
      "ar": "صَرَّحَ بِرَأْيِهِ أَمَامَ النَّاسِ.",
-     "en": "He declared his opinion openly before people."
+     "en": "He declared his opinion openly before people.",
+     "audio": "c2-05-c05.mp3"
     },
     {
      "ar": "لَمَّحَ إِلَى الخَطَأِ وَلَمْ يُصَرِّحْ بِهِ.",
-     "en": "He alluded to the mistake and did not state it plainly."
+     "en": "He alluded to the mistake and did not state it plainly.",
+     "audio": "c2-05-c06.mp3"
     },
     {
      "ar": "نَفَى مَا نُسِبَ إِلَيْهِ وَأَثْبَتَ بَرَاءَتَهُ.",
-     "en": "He denied what was attributed to him and proved his innocence."
+     "en": "He denied what was attributed to him and proved his innocence.",
+     "audio": "c2-05-c07.mp3"
     },
     {
      "ar": "خَلَا الكَلَامُ مِنَ الغَرَضِ الشَّخْصِيِّ.",
-     "en": "The speech was free of personal motive."
+     "en": "The speech was free of personal motive.",
+     "audio": "c2-05-c08.mp3"
     }
    ],
    "rule": {
@@ -6205,51 +6296,63 @@
     "examples": [
      {
       "ar": "مَا نَجَحَ إِلَّا المُجْتَهِدُ.",
-      "en": "Only the diligent one succeeded."
+      "en": "Only the diligent one succeeded.",
+      "audio": "c2-05-r01.mp3"
      },
      {
       "ar": "لَا إِلَهَ إِلَّا اللهُ.",
-      "en": "There is no god but Allah."
+      "en": "There is no god but Allah.",
+      "audio": "c2-05-r02.mp3"
      },
      {
       "ar": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ.",
-      "en": "Acts are only by intentions."
+      "en": "Acts are only by intentions.",
+      "audio": "c2-05-r03.mp3"
      },
      {
       "ar": "لَمْ يَبْقَ إِلَّا القَلِيلُ.",
-      "en": "Only a little remained."
+      "en": "Only a little remained.",
+      "audio": "c2-05-r04.mp3"
      },
      {
       "ar": "إِنَّ الصَّبْرَ مِفْتَاحُ الفَرَجِ.",
-      "en": "Patience is indeed the key to relief."
+      "en": "Patience is indeed the key to relief.",
+      "audio": "c2-05-r05.mp3"
      },
      {
       "ar": "قَدْ أَفْلَحَ مَنْ صَدَقَ.",
-      "en": "Whoever was truthful has indeed succeeded."
+      "en": "Whoever was truthful has indeed succeeded.",
+      "audio": "c2-05-r06.mp3"
      },
      {
       "ar": "مَا رَأَيْتُ إِلَّا خَيْرًا.",
-      "en": "I saw nothing but good."
+      "en": "I saw nothing but good.",
+      "audio": "c2-05-r07.mp3"
      },
      {
       "ar": "إِنَّ هَذَا القَوْلَ لَهُوَ الصَّوَابُ.",
-      "en": "This saying is indeed the right one."
+      "en": "This saying is indeed the right one.",
+      "audio": "c2-05-r08.mp3"
      },
      {
       "ar": "وَاللهِ لَأَقُولَنَّ الحَقَّ وَلَوْ عَلَى نَفْسِي.",
-      "en": "By Allah, I will surely speak the truth even against myself."
+      "en": "By Allah, I will surely speak the truth even against myself.",
+      "audio": "c2-05-r09.mp3"
      },
      {
       "ar": "اِصْبِرَنَّ عَلَى المَشَقَّةِ تَنَلْ مَا تُرِيدُ.",
-      "en": "Do endure hardship and you will attain what you want."
+      "en": "Do endure hardship and you will attain what you want.",
+      "audio": "c2-05-r10.mp3"
      },
      {
       "ar": "إِنَّمَا يَعْرِفُ قَدْرَ النِّعْمَةِ مَنْ فَقَدَهَا.",
-      "en": "Only the one who has lost a blessing knows its worth."
+      "en": "Only the one who has lost a blessing knows its worth.",
+      "audio": "c2-05-r11.mp3"
      },
      {
       "ar": "مَا بَلَغَ الغَايَةَ إِلَّا مَنْ سَهِرَ اللَّيَالِيَ.",
-      "en": "None reached the goal except the one who stayed up nights."
+      "en": "None reached the goal except the one who stayed up nights.",
+      "audio": "c2-05-r12.mp3"
      }
     ]
    },
@@ -7794,35 +7897,43 @@
    "context": [
     {
      "ar": "أَوْجَزَ الكَاتِبُ فِي رِسَالَتِهِ فَلَمْ يُطِلْ.",
-     "en": "The writer was brief in his letter and did not go on."
+     "en": "The writer was brief in his letter and did not go on.",
+     "audio": "c2-06-c01.mp3"
     },
     {
      "ar": "حَذَفَ المُؤَلِّفُ فِقْرَةً كَامِلَةً مِنَ الفَصْلِ الأَوَّلِ.",
-     "en": "The author deleted a whole paragraph from the first chapter."
+     "en": "The author deleted a whole paragraph from the first chapter.",
+     "audio": "c2-06-c02.mp3"
     },
     {
      "ar": "يَجِبُ أَنْ تُقَدِّرَ الكَلِمَةَ المَحْذُوفَةَ حَتَّى يَصِحَّ المَعْنَى.",
-     "en": "You must supply the omitted word for the meaning to be sound."
+     "en": "You must supply the omitted word for the meaning to be sound.",
+     "audio": "c2-06-c03.mp3"
     },
     {
      "ar": "كَرَّرَ الخَطِيبُ الجُمْلَةَ لِيُثَبِّتَ المَعْنَى فِي القُلُوبِ.",
-     "en": "The speaker repeated the sentence to fix the meaning in hearts."
+     "en": "The speaker repeated the sentence to fix the meaning in hearts.",
+     "audio": "c2-06-c04.mp3"
     },
     {
      "ar": "اِعْتَرَضَ الشَّاعِرُ بَيْنَ المَبْتَدَأِ وَالخَبَرِ بِجُمْلَةٍ قَصِيرَةٍ.",
-     "en": "The poet interposed a short clause between subject and predicate."
+     "en": "The poet interposed a short clause between subject and predicate.",
+     "audio": "c2-06-c05.mp3"
     },
     {
      "ar": "أَبْهَمَ المُحَاضِرُ السُّؤَالَ فَلَمْ يَفْهَمْهُ أَحَدٌ.",
-     "en": "The lecturer left the question vague, so no one understood it."
+     "en": "The lecturer left the question vague, so no one understood it.",
+     "audio": "c2-06-c06.mp3"
     },
     {
      "ar": "اِسْتَطْرَدَ المُحَدِّثُ فَنَسِيَ أَصْلَ الحَدِيثِ.",
-     "en": "The speaker digressed and forgot the main point."
+     "en": "The speaker digressed and forgot the main point.",
+     "audio": "c2-06-c07.mp3"
     },
     {
      "ar": "اِسْتَوْفَى التَّقْرِيرُ كُلَّ جَوَانِبِ المَوْضُوعِ.",
-     "en": "The report covered every side of the subject."
+     "en": "The report covered every side of the subject.",
+     "audio": "c2-06-c08.mp3"
     }
    ],
    "rule": {
@@ -7837,51 +7948,63 @@
     "examples": [
      {
       "ar": "الصِّدْقُ نَجَاةٌ.",
-      "en": "Truthfulness is deliverance."
+      "en": "Truthfulness is deliverance.",
+      "audio": "c2-06-r01.mp3"
      },
      {
       "ar": "العِلْمُ نُورٌ.",
-      "en": "Knowledge is light."
+      "en": "Knowledge is light.",
+      "audio": "c2-06-r02.mp3"
      },
      {
       "ar": "العِلْمُ نُورٌ وَالجَهْلُ ظَلَامٌ.",
-      "en": "Knowledge is light and ignorance is darkness."
+      "en": "Knowledge is light and ignorance is darkness.",
+      "audio": "c2-06-r03.mp3"
      },
      {
       "ar": "حَضَرَ الطُّلَّابُ إِلَى المَدْرَسَةِ فِي الصَّبَاحِ.",
-      "en": "The students came to the school in the morning."
+      "en": "The students came to the school in the morning.",
+      "audio": "c2-06-r04.mp3"
      },
      {
       "ar": "سَأَلْتُهُ: مَاذَا فَعَلْتَ؟ فَقَالَ: خَيْرًا.",
-      "en": "I asked him: what did you do? He said: good."
+      "en": "I asked him: what did you do? He said: good.",
+      "audio": "c2-06-r05.mp3"
      },
      {
       "ar": "اُطْلُبِ العِلْمَ مِنَ المَهْدِ إِلَى اللَّحْدِ.",
-      "en": "Seek knowledge from the cradle to the grave."
+      "en": "Seek knowledge from the cradle to the grave.",
+      "audio": "c2-06-r06.mp3"
      },
      {
       "ar": "فَازَ الفَرِيقُ، فَازَ فَرِيقُ الشَّبَابِ، فَازَ بِجِدِّهِ وَصَبْرِهِ.",
-      "en": "The team won; the team of young men won; it won by its effort and patience."
+      "en": "The team won; the team of young men won; it won by its effort and patience.",
+      "audio": "c2-06-r07.mp3"
      },
      {
       "ar": "فَازَ الفَرِيقُ، وَمَا أَحْلَى الفَوْزَ بَعْدَ التَّعَبِ.",
-      "en": "The team won, and how sweet is victory after weariness."
+      "en": "The team won, and how sweet is victory after weariness.",
+      "audio": "c2-06-r08.mp3"
      },
      {
       "ar": "المُعَلِّمُ، وَهُوَ رَجُلٌ حَكِيمٌ، لَا يَغْضَبُ مِنْ سُؤَالِ طَالِبِهِ.",
-      "en": "The teacher, a wise man, does not grow angry at his student's question."
+      "en": "The teacher, a wise man, does not grow angry at his student's question.",
+      "audio": "c2-06-r09.mp3"
      },
      {
       "ar": "جَاءَ فُلَانٌ، أَيْ ذَلِكَ الرَّجُلُ الَّذِي حَدَّثْتُكَ عَنْهُ.",
-      "en": "So-and-so came, that is, the man I told you about."
+      "en": "So-and-so came, that is, the man I told you about.",
+      "audio": "c2-06-r10.mp3"
      },
      {
       "ar": "خَيْرُ الكَلَامِ مَا قَلَّ وَدَلَّ وَلَمْ يَمَلَّ.",
-      "en": "The best speech is short, clear, and never tires the listener."
+      "en": "The best speech is short, clear, and never tires the listener.",
+      "audio": "c2-06-r11.mp3"
      },
      {
       "ar": "أَمَّا بَعْدُ، فَإِنَّ أَصْدَقَ الحَدِيثِ كِتَابُ اللهِ، وَخَيْرَ الهَدْيِ هَدْيُ مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ.",
-      "en": "To proceed: the truest speech is the Book of Allah, and the best guidance is the guidance of Muhammad, peace be upon him."
+      "en": "To proceed: the truest speech is the Book of Allah, and the best guidance is the guidance of Muhammad, peace be upon him.",
+      "audio": "c2-06-r12.mp3"
      }
     ]
    },
@@ -9423,35 +9546,43 @@
    "context": [
     {
      "ar": "أَخْبَرَ الأَبُ أَبْنَاءَهُ بِالنَّتِيجَةِ.",
-     "en": "The father informed his sons of the result."
+     "en": "The father informed his sons of the result.",
+     "audio": "c2-07-c01.mp3"
     },
     {
      "ar": "صَدَّقَ النَّاسُ خَبَرَ المَطَرِ.",
-     "en": "The people believed the news of rain."
+     "en": "The people believed the news of rain.",
+     "audio": "c2-07-c02.mp3"
     },
     {
      "ar": "كَذَّبَ القَوْمُ مَا نُقِلَ عَنْهُمْ.",
-     "en": "The people declared false what was reported about them."
+     "en": "The people declared false what was reported about them.",
+     "audio": "c2-07-c03.mp3"
     },
     {
      "ar": "اِعْتَرَفَ التِّلْمِيذُ بِتَقْصِيرِهِ.",
-     "en": "The pupil admitted his shortcoming."
+     "en": "The pupil admitted his shortcoming.",
+     "audio": "c2-07-c04.mp3"
     },
     {
      "ar": "أَنْكَرَ الرَّجُلُ مَا لَمْ يَفْعَلْهُ.",
-     "en": "The man disowned what he had not done."
+     "en": "The man disowned what he had not done.",
+     "audio": "c2-07-c05.mp3"
     },
     {
      "ar": "شَهِدَ الشُّهُودُ بِالحَقِّ.",
-     "en": "The witnesses testified to the truth."
+     "en": "The witnesses testified to the truth.",
+     "audio": "c2-07-c06.mp3"
     },
     {
      "ar": "اِفْتَرَى عَلَيْهِ قَوْلًا لَمْ يَقُلْهُ.",
-     "en": "He fabricated a saying against him that he never said."
+     "en": "He fabricated a saying against him that he never said.",
+     "audio": "c2-07-c07.mp3"
     },
     {
      "ar": "أَثْنَى الشَّيْخُ عَلَى حُسْنِ خُلُقِهِ.",
-     "en": "The sheikh praised his good character."
+     "en": "The sheikh praised his good character.",
+     "audio": "c2-07-c08.mp3"
     }
    ],
    "rule": {
@@ -9466,51 +9597,63 @@
     "examples": [
      {
       "ar": "الشَّمْسُ طَالِعَةٌ.",
-      "en": "The sun is rising."
+      "en": "The sun is rising.",
+      "audio": "c2-07-r01.mp3"
      },
      {
       "ar": "زَيْدٌ قَائِمٌ.",
-      "en": "Zayd is standing."
+      "en": "Zayd is standing.",
+      "audio": "c2-07-r02.mp3"
      },
      {
       "ar": "اِجْلِسْ.",
-      "en": "Sit down."
+      "en": "Sit down.",
+      "audio": "c2-07-r03.mp3"
      },
      {
       "ar": "لَا تَقُمْ.",
-      "en": "Do not stand."
+      "en": "Do not stand.",
+      "audio": "c2-07-r04.mp3"
      },
      {
       "ar": "مَتَى تَذْهَبُ؟",
-      "en": "When are you going?"
+      "en": "When are you going?",
+      "audio": "c2-07-r05.mp3"
      },
      {
       "ar": "لَيْتَ الشَّبَابَ يَعُودُ.",
-      "en": "Would that youth returned."
+      "en": "Would that youth returned.",
+      "audio": "c2-07-r06.mp3"
      },
      {
       "ar": "يَا عَبْدَ اللهِ!",
-      "en": "O Abdullah!"
+      "en": "O Abdullah!",
+      "audio": "c2-07-r07.mp3"
      },
      {
       "ar": "نِعْمَ الرَّجُلُ مُحَمَّدٌ.",
-      "en": "Muhammad is an excellent man."
+      "en": "Muhammad is an excellent man.",
+      "audio": "c2-07-r08.mp3"
      },
      {
       "ar": "بِئْسَ الصَّاحِبُ الكَذَّابُ.",
-      "en": "The liar is a bad companion."
+      "en": "The liar is a bad companion.",
+      "audio": "c2-07-r09.mp3"
      },
      {
       "ar": "وَاللهِ لَأَصْدُقَنَّ.",
-      "en": "By Allah, I will surely tell the truth."
+      "en": "By Allah, I will surely tell the truth.",
+      "audio": "c2-07-r10.mp3"
      },
      {
       "ar": "مَا أَجْمَلَ الصِّدْقَ!",
-      "en": "How beautiful truthfulness is!"
+      "en": "How beautiful truthfulness is!",
+      "audio": "c2-07-r11.mp3"
      },
      {
       "ar": "الشَّمْسُ طَالِعَةٌ، إِنَّهَا طَالِعَةٌ، وَاللهِ إِنَّهَا لَطَالِعَةٌ.",
-      "en": "The sun is rising; it is indeed rising; by Allah it is surely rising."
+      "en": "The sun is rising; it is indeed rising; by Allah it is surely rising.",
+      "audio": "c2-07-r12.mp3"
      }
     ]
    },
@@ -11053,35 +11196,43 @@
    "context": [
     {
      "ar": "تَأْتِي العَزَائِمُ عَلَى قَدْرِ أَهْلِ العَزْمِ.",
-     "en": "Resolves come in proportion to the people of resolve."
+     "en": "Resolves come in proportion to the people of resolve.",
+     "audio": "c2-08-c01.mp3"
     },
     {
      "ar": "المَكَارِمُ خُلُقٌ يُعَظِّمُ صَاحِبَهُ.",
-     "en": "Noble traits are a character that makes its owner great."
+     "en": "Noble traits are a character that makes its owner great.",
+     "audio": "c2-08-c02.mp3"
     },
     {
      "ar": "تَصْغُرُ العَظَائِمُ فِي عَيْنِ العَظِيمِ.",
-     "en": "Great deeds look small in the eye of the great."
+     "en": "Great deeds look small in the eye of the great.",
+     "audio": "c2-08-c03.mp3"
     },
     {
      "ar": "دَعْ عَنْكَ اللَّوْمَ وَاِصْبِرْ عَلَى القَضَاءِ.",
-     "en": "Leave off blame and be patient with fate."
+     "en": "Leave off blame and be patient with fate.",
+     "audio": "c2-08-c04.mp3"
     },
     {
      "ar": "لَا تَجْزَعْ فَإِنَّ بَعْدَ العُسْرِ يُسْرٌ.",
-     "en": "Do not be anxious, for after hardship comes ease."
+     "en": "Do not be anxious, for after hardship comes ease.",
+     "audio": "c2-08-c05.mp3"
     },
     {
      "ar": "كُنْ جَلْدًا عِنْدَ الأَهْوَالِ.",
-     "en": "Be steadfast in the face of horrors."
+     "en": "Be steadfast in the face of horrors.",
+     "audio": "c2-08-c06.mp3"
     },
     {
      "ar": "شِيمَةُ الكِرَامِ السَّمَاحَةُ وَالوَفَاءُ.",
-     "en": "The constant trait of the noble is generosity and loyalty."
+     "en": "The constant trait of the noble is generosity and loyalty.",
+     "audio": "c2-08-c07.mp3"
     },
     {
      "ar": "القَنُوعُ غَنِيٌّ وَإِنْ كَانَ فَقِيرًا.",
-     "en": "The content man is rich even if he is poor."
+     "en": "The content man is rich even if he is poor.",
+     "audio": "c2-08-c08.mp3"
     }
    ],
    "rule": {
@@ -11096,51 +11247,63 @@
     "examples": [
      {
       "ar": "عَلَى قَدْرِ أَهْلِ العَزْمِ تَأْتِي العَزَائِمُ … وَتَأْتِي عَلَى قَدْرِ الكِرَامِ المَكَارِمُ",
-      "en": "Resolves come in proportion to the resolve of their people, and noble traits come in proportion to the noble."
+      "en": "Resolves come in proportion to the resolve of their people, and noble traits come in proportion to the noble.",
+      "audio": "c2-08-r01.mp3"
      },
      {
       "ar": "تُعَظِّمُ فِينَا العَالَمِينَ صِغَارُهَا … وَتَصْغُرُ فِي عَيْنِ العَظِيمِ العَظَائِمُ",
-      "en": "Small deeds look great in our eyes, and great deeds look small in the eye of the great."
+      "en": "Small deeds look great in our eyes, and great deeds look small in the eye of the great.",
+      "audio": "c2-08-r02.mp3"
      },
      {
       "ar": "دَعِ الأَيَّامَ تَفْعَلُ مَا تَشَاءُ … وَطِبْ نَفْسًا إِذَا حَكَمَ القَضَاءُ",
-      "en": "Leave the days to do as they will, and be content at heart when fate judges."
+      "en": "Leave the days to do as they will, and be content at heart when fate judges.",
+      "audio": "c2-08-r03.mp3"
      },
      {
       "ar": "وَلَا تَجْزَعْ لِحَادِثَةِ اللَّيَالِي … فَمَا لِحَوَادِثِ الدُّنْيَا بَقَاءُ",
-      "en": "Do not be anxious at what the nights bring, for no hardship of this world lasts."
+      "en": "Do not be anxious at what the nights bring, for no hardship of this world lasts.",
+      "audio": "c2-08-r04.mp3"
      },
      {
       "ar": "وَكُنْ رَجُلًا عَلَى الأَهْوَالِ جَلْدًا … وَشِيمَتُكَ السَّمَاحَةُ وَالوَفَاءُ",
-      "en": "Be a man steadfast in the face of horrors, and let your constant trait be generosity and loyalty."
+      "en": "Be a man steadfast in the face of horrors, and let your constant trait be generosity and loyalty.",
+      "audio": "c2-08-r05.mp3"
      },
      {
       "ar": "إِذَا مَا كُنْتَ ذَا قَلْبٍ قَنُوعٍ … فَأَنْتَ وَمَالِكُ الدُّنْيَا سَوَاءُ",
-      "en": "If you have a contented heart, you and the owner of the world are equal."
+      "en": "If you have a contented heart, you and the owner of the world are equal.",
+      "audio": "c2-08-r06.mp3"
      },
      {
       "ar": "«تَأْتِي عَلَى قَدْرِ الكِرَامِ المَكَارِمُ»: مَكَارِمُ الأَخْلَاقِ تَكُونُ عَلَى قَدْرِ كَرَمِ أَصْحَابِهَا.",
-      "en": "Noble traits come in proportion to the nobility of those who hold them."
+      "en": "Noble traits come in proportion to the nobility of those who hold them.",
+      "audio": "c2-08-r07.mp3"
      },
      {
       "ar": "«فَمَا لِحَوَادِثِ الدُّنْيَا بَقَاءُ»: كُلُّ شِدَّةٍ إِلَى زَوَالٍ.",
-      "en": "No hardship of this world lasts."
+      "en": "No hardship of this world lasts.",
+      "audio": "c2-08-r08.mp3"
      },
      {
       "ar": "«وَشِيمَتُكَ السَّمَاحَةُ وَالوَفَاءُ»: اِجْعَلْ سَجِيَّتَكَ الكَرَمَ وَالوَفَاءَ.",
-      "en": "Let your constant trait be generosity and loyalty."
+      "en": "Let your constant trait be generosity and loyalty.",
+      "audio": "c2-08-r09.mp3"
      },
      {
       "ar": "«فَأَنْتَ وَمَالِكُ الدُّنْيَا سَوَاءُ»: القَنَاعَةُ تُسَاوِي بَيْنَ الفَقِيرِ وَصَاحِبِ المَالِ.",
-      "en": "Contentment makes the poor man and the owner of wealth equal."
+      "en": "Contentment makes the poor man and the owner of wealth equal.",
+      "audio": "c2-08-r10.mp3"
      },
      {
       "ar": "القَافِيَةُ فِي أَبْيَاتِ الشَّافِعِيِّ: القَضَاءُ، بَقَاءُ، الوَفَاءُ، سَوَاءُ، وَالرَّوِيُّ الهَمْزَةُ المَمْدُودَةُ.",
-      "en": "The rhymes in al-Shafiʿi's lines are these words, and the rhyme letter is the hamza with madd."
+      "en": "The rhymes in al-Shafiʿi's lines are these words, and the rhyme letter is the hamza with madd.",
+      "audio": "c2-08-r11.mp3"
      },
      {
       "ar": "البَيْتُ شَطْرَانِ: صَدْرٌ وَعَجُزٌ، وَالقَافِيَةُ فِي آخِرِ العَجُزِ.",
-      "en": "A line has two halves, and the rhyme is at the end of the second."
+      "en": "A line has two halves, and the rhyme is at the end of the second.",
+      "audio": "c2-08-r12.mp3"
      }
     ]
    },
@@ -12678,35 +12841,43 @@
    "context": [
     {
      "ar": "اِعْتَبَرَ النَّاسُ بِمَا جَرَى لِلْقَرْيَةِ.",
-     "en": "People took a lesson from what happened to the village."
+     "en": "People took a lesson from what happened to the village.",
+     "audio": "c2-09-c01.mp3"
     },
     {
      "ar": "نَصِيحَةُ العَالِمِ أَنْفَعُ مِنْ كَثْرَةِ الكَلَامِ.",
-     "en": "The scholar's advice is more useful than much talk."
+     "en": "The scholar's advice is more useful than much talk.",
+     "audio": "c2-09-c02.mp3"
     },
     {
      "ar": "عَاقِبَةُ الظُّلْمِ خَرَابٌ لَا بِنَاءٌ.",
-     "en": "The outcome of injustice is ruin, not building."
+     "en": "The outcome of injustice is ruin, not building.",
+     "audio": "c2-09-c03.mp3"
     },
     {
      "ar": "زَرَعَ الخَيْرَ فَحَصَدَ الجَزَاءَ.",
-     "en": "He planted good and reaped the recompense."
+     "en": "He planted good and reaped the recompense.",
+     "audio": "c2-09-c04.mp3"
     },
     {
      "ar": "الحِرْصُ يُورِثُ الذُّلَّ.",
-     "en": "Greed brings humiliation."
+     "en": "Greed brings humiliation.",
+     "audio": "c2-09-c05.mp3"
     },
     {
      "ar": "الرَّحْمَةُ بَيْنَ النَّاسِ سَبَبُ الأُلْفَةِ.",
-     "en": "Mercy among people is a cause of harmony."
+     "en": "Mercy among people is a cause of harmony.",
+     "audio": "c2-09-c06.mp3"
     },
     {
      "ar": "الكَرَمُ يَبْقَى ذِكْرُهُ بَعْدَ الفَنَاءِ.",
-     "en": "Generosity's remembrance remains after one is gone."
+     "en": "Generosity's remembrance remains after one is gone.",
+     "audio": "c2-09-c07.mp3"
     },
     {
      "ar": "وَجَازَةُ العِبَارَةِ أَبْلَغُ مِنْ طُولِهَا.",
-     "en": "Concision of expression is more eloquent than length."
+     "en": "Concision of expression is more eloquent than length.",
+     "audio": "c2-09-c08.mp3"
     }
    ],
    "rule": {
@@ -12721,51 +12892,63 @@
     "examples": [
      {
       "ar": "الظُّلْمُ مُؤْذِنٌ بِخَرَابِ العُمْرَانِ.",
-      "en": "Injustice heralds the ruin of settled life."
+      "en": "Injustice heralds the ruin of settled life.",
+      "audio": "c2-09-r01.mp3"
      },
      {
       "ar": "العَدْلُ أَسَاسُ المُلكِ.",
-      "en": "Justice is the foundation of rule."
+      "en": "Justice is the foundation of rule.",
+      "audio": "c2-09-r02.mp3"
      },
      {
       "ar": "الصَّبْرُ مِفْتَاحُ الفَرَجِ.",
-      "en": "Patience is the key to relief."
+      "en": "Patience is the key to relief.",
+      "audio": "c2-09-r03.mp3"
      },
      {
       "ar": "مَنْ زَرَعَ الخَيْرَ حَصَدَ الجَزَاءَ.",
-      "en": "Whoever plants good reaps the recompense."
+      "en": "Whoever plants good reaps the recompense.",
+      "audio": "c2-09-r04.mp3"
      },
      {
       "ar": "القَنَاعَةُ غِنًى لَا يَنْفَدُ.",
-      "en": "Contentment is wealth that does not run out."
+      "en": "Contentment is wealth that does not run out.",
+      "audio": "c2-09-r05.mp3"
      },
      {
       "ar": "التَّوَاضُعُ يَرْفَعُ صَاحِبَهُ، وَالكِبْرُ يَضَعُهُ.",
-      "en": "Humility raises its owner, and arrogance lowers him."
+      "en": "Humility raises its owner, and arrogance lowers him.",
+      "audio": "c2-09-r06.mp3"
      },
      {
       "ar": "«مُؤْذِنٌ بِخَرَابِ العُمْرَانِ»: يُنْبِئُ بِخَرَابِ المُجْتَمَعِ قَبْلَ وُقُوعِهِ.",
-      "en": "«heralding the ruin of settled life»: it announces the ruin of a society before it happens."
+      "en": "«heralding the ruin of settled life»: it announces the ruin of a society before it happens.",
+      "audio": "c2-09-r07.mp3"
      },
      {
       "ar": "«لَا يَنْفَدُ»: لَا يَنْقَطِعُ وَلَا يَذْهَبُ.",
-      "en": "«does not run out»: it neither ends nor disappears."
+      "en": "«does not run out»: it neither ends nor disappears.",
+      "audio": "c2-09-r08.mp3"
      },
      {
       "ar": "«التَّوَاضُعُ يَرْفَعُ صَاحِبَهُ»: المُتَوَاضِعُ يَعْلُو قَدْرُهُ بَيْنَ النَّاسِ.",
-      "en": "«Humility raises its owner»: the humble man's standing rises among people."
+      "en": "«Humility raises its owner»: the humble man's standing rises among people.",
+      "audio": "c2-09-r09.mp3"
      },
      {
       "ar": "«وَالكِبْرُ يَضَعُهُ»: المُتَكَبِّرُ يَهْبِطُ قَدْرُهُ وَإِنْ كَانَ غَنِيًّا.",
-      "en": "«and arrogance lowers him»: the arrogant man's standing falls even if he is rich."
+      "en": "«and arrogance lowers him»: the arrogant man's standing falls even if he is rich.",
+      "audio": "c2-09-r10.mp3"
      },
      {
       "ar": "فِي الأَمْثَالِ مُقَابَلَةٌ بَيْنَ الخَيْرِ وَالشَّرِّ: التَّوَاضُعُ وَالكِبْرُ، الصِّدْقُ وَالكَذِبُ.",
-      "en": "In these maxims there is pairing between good and evil: humility and arrogance, truthfulness and lying."
+      "en": "In these maxims there is pairing between good and evil: humility and arrogance, truthfulness and lying.",
+      "audio": "c2-09-r11.mp3"
      },
      {
       "ar": "السَّجْعُ فِي «الصَّبْرُ مِفْتَاحُ الفَرَجِ» يُطْرِبُ السَّمْعَ، وَالمَعْنَى وَاضِحٌ بِلَا تَكَلُّفٍ.",
-      "en": "The rhyme in «الصَّبْرُ مِفْتَاحُ الفَرَجِ» pleases the ear, and the meaning is clear without strain."
+      "en": "The rhyme in «الصَّبْرُ مِفْتَاحُ الفَرَجِ» pleases the ear, and the meaning is clear without strain.",
+      "audio": "c2-09-r12.mp3"
      }
     ]
    },
@@ -14305,35 +14488,43 @@
    "context": [
     {
      "ar": "الوَقْتُ أَنْدَرُ مَا يَمْلِكُهُ الإِنْسَانُ.",
-     "en": "Time is the rarest thing a person owns."
+     "en": "Time is the rarest thing a person owns.",
+     "audio": "c2-10-c01.mp3"
     },
     {
      "ar": "لَا يَنْفَدُ مَالُ مَنْ حَفِظَ وَقْتَهُ.",
-     "en": "The wealth of one who guards his time does not run out."
+     "en": "The wealth of one who guards his time does not run out.",
+     "audio": "c2-10-c02.mp3"
     },
     {
      "ar": "تَسْرِقُ الشَّاشَةُ سَاعَاتٍ لَا تُعِيدُهَا الحَسْرَةُ.",
-     "en": "The screen steals hours that regret does not bring back."
+     "en": "The screen steals hours that regret does not bring back.",
+     "audio": "c2-10-c03.mp3"
     },
     {
      "ar": "يَسْتَرْجِعُ القَارِئُ مَا فَاتَهُ مِنْ عِلْمٍ.",
-     "en": "The reader recovers the knowledge he missed."
+     "en": "The reader recovers the knowledge he missed.",
+     "audio": "c2-10-c04.mp3"
     },
     {
      "ar": "الصَّبْرُ نَادِرٌ فِي زَمَنٍ يُرِيدُ كُلَّ شَيْءٍ سَرِيعًا.",
-     "en": "Patience is rare in an age that wants everything fast."
+     "en": "Patience is rare in an age that wants everything fast.",
+     "audio": "c2-10-c05.mp3"
     },
     {
      "ar": "يُوَاجِهُ الشَّبَابُ تَحَدِّيَ الهَاتِفِ كُلَّ يَوْمٍ.",
-     "en": "Young people face the challenge of the phone every day."
+     "en": "Young people face the challenge of the phone every day.",
+     "audio": "c2-10-c06.mp3"
     },
     {
      "ar": "يُوَازِنُ بَيْنَ العَمَلِ وَالرَّاحَةِ.",
-     "en": "He balances work and rest."
+     "en": "He balances work and rest.",
+     "audio": "c2-10-c07.mp3"
     },
     {
      "ar": "اِنْتِبَاهُ القَارِئِ يَحْتَاجُ هُدُوءًا.",
-     "en": "A reader's attention needs quiet."
+     "en": "A reader's attention needs quiet.",
+     "audio": "c2-10-c08.mp3"
     }
    ],
    "rule": {
@@ -14348,51 +14539,63 @@
     "examples": [
      {
       "ar": "صَارَ الوَقْتُ فِي حَيَاتِنَا أَنْدَرَ مِنَ المَالِ، وَلَكِنَّ كَثِيرًا مِنَّا يُنْفِقُهُ كَأَنَّهُ لَا يَنْفَدُ.",
-      "en": "Time in our lives has become rarer than money, yet many of us spend it as if it does not run out."
+      "en": "Time in our lives has become rarer than money, yet many of us spend it as if it does not run out.",
+      "audio": "c2-10-r01.mp3"
      },
      {
       "ar": "يَبْدَأُ اليَوْمُ بِشَاشَةٍ صَغِيرَةٍ تَسْرِقُ سَاعَةً، ثُمَّ يَنْتَهِي بِحَسْرَةٍ لَا تُعِيدُ مَا ذَهَبَ.",
-      "en": "The day begins with a small screen that steals an hour, then ends with a regret that does not bring back what is gone."
+      "en": "The day begins with a small screen that steals an hour, then ends with a regret that does not bring back what is gone.",
+      "audio": "c2-10-r02.mp3"
      },
      {
       "ar": "وَالقِرَاءَةُ أَرْخَصُ طَرِيقٍ لِاسْتِرْجَاعِ مَا فَاتَ: صَفْحَةٌ فِي اليَوْمِ تَفْتَحُ بَابًا، وَبَابٌ يَفْتَحُ عَالَمًا.",
-      "en": "Reading is the cheapest way to recover what has passed: a page a day opens a door, and a door opens a world."
+      "en": "Reading is the cheapest way to recover what has passed: a page a day opens a door, and a door opens a world.",
+      "audio": "c2-10-r03.mp3"
      },
      {
       "ar": "غَيْرَ أَنَّ القِرَاءَةَ تَحْتَاجُ صَبْرًا، وَالصَّبْرُ نَادِرٌ فِي زَمَنٍ يُرِيدُ كُلَّ شَيْءٍ سَرِيعًا.",
-      "en": "Yet reading needs patience, and patience is rare in an age that wants everything fast."
+      "en": "Yet reading needs patience, and patience is rare in an age that wants everything fast.",
+      "audio": "c2-10-r04.mp3"
      },
      {
       "ar": "فَمَنْ تَعَلَّمَ أَنْ يَجْلِسَ مَعَ الكِتَابِ نِصْفَ سَاعَةٍ بِلَا هَاتِفٍ فَقَدْ غَلَبَ زَمَنَهُ.",
-      "en": "So whoever learns to sit with a book for half an hour without a phone has defeated his age."
+      "en": "So whoever learns to sit with a book for half an hour without a phone has defeated his age.",
+      "audio": "c2-10-r05.mp3"
      },
      {
       "ar": "الفِكْرَةُ الوَاحِدَةُ فِي الفِقْرَةِ: القِرَاءَةُ تُعِيدُ إِلَيْنَا وَقْتَنَا المَسْرُوقَ.",
-      "en": "The one idea of the passage: reading gives us back our stolen time."
+      "en": "The one idea of the passage: reading gives us back our stolen time.",
+      "audio": "c2-10-r06.mp3"
      },
      {
       "ar": "«أَنْدَرَ مِنَ المَالِ» صُورَةٌ قَرِيبَةٌ تُقَارِنُ الوَقْتَ بِالمَالِ لِتُبَيِّنَ قِيمَتَهُ.",
-      "en": "«rarer than money» is a near image comparing time to money to show its value."
+      "en": "«rarer than money» is a near image comparing time to money to show its value.",
+      "audio": "c2-10-r07.mp3"
      },
      {
       "ar": "«تَسْرِقُ سَاعَةً» اِسْتِعَارَةٌ: الشَّاشَةُ لَا تَسْرِقُ حَقِيقَةً، وَلَكِنَّهَا تَأْخُذُ الوَقْتَ.",
-      "en": "«steals an hour» is a metaphor: the screen does not really steal, but it takes time."
+      "en": "«steals an hour» is a metaphor: the screen does not really steal, but it takes time.",
+      "audio": "c2-10-r08.mp3"
      },
      {
       "ar": "«صَفْحَةٌ تَفْتَحُ بَابًا، وَبَابٌ يَفْتَحُ عَالَمًا» تَرَابُطٌ بَيْنَ الجُمْلَتَيْنِ بِتَكْرَارِ اللَّفْظِ.",
-      "en": "«a page opens a door, and a door opens a world» links the two clauses by repeating the word."
+      "en": "«a page opens a door, and a door opens a world» links the two clauses by repeating the word.",
+      "audio": "c2-10-r09.mp3"
      },
      {
       "ar": "«غَيْرَ أَنَّ» رَابِطُ اِسْتِدْرَاكٍ، فَهُوَ يُخَالِفُ مَا قَبْلَهُ وَلَا يَقْطَعُ المَعْنَى.",
-      "en": "«غَيْرَ أَنَّ» is a connector of contrast: it limits what came before without cutting the meaning."
+      "en": "«غَيْرَ أَنَّ» is a connector of contrast: it limits what came before without cutting the meaning.",
+      "audio": "c2-10-r10.mp3"
      },
      {
       "ar": "«فَمَنْ تَعَلَّمَ… فَقَدْ غَلَبَ زَمَنَهُ» خَاتِمَةٌ تُقَرِّرُ الفِكْرَةَ فِي جُمْلَةٍ وَاحِدَةٍ.",
-      "en": "«فَمَنْ تَعَلَّمَ… فَقَدْ غَلَبَ زَمَنَهُ» is a closing that states the idea in one sentence."
+      "en": "«فَمَنْ تَعَلَّمَ… فَقَدْ غَلَبَ زَمَنَهُ» is a closing that states the idea in one sentence.",
+      "audio": "c2-10-r11.mp3"
      },
      {
       "ar": "أُسْلُوبُ الفِقْرَةِ خَبَرِيٌّ هَادِئٌ، لَا خِطَابَ فِيهِ وَلَا تَعَجُّبَ، وَمَعْنَاهُ فِي وُضُوحٍ.",
-      "en": "The style of the passage is calm and declarative, with no address and no exclamation, and its meaning is clear."
+      "en": "The style of the passage is calm and declarative, with no address and no exclamation, and its meaning is clear.",
+      "audio": "c2-10-r12.mp3"
      }
     ]
    },
@@ -15930,35 +16133,43 @@
    "context": [
     {
      "ar": "يُحَاضِرُ الشَّيْخُ فِي المَسْجِدِ كُلَّ جُمُعَةٍ.",
-     "en": "The sheikh lectures in the mosque every Friday."
+     "en": "The sheikh lectures in the mosque every Friday.",
+     "audio": "c2-11-c01.mp3"
     },
     {
      "ar": "نَاقَشَ الطُّلَّابُ المَسْأَلَةَ بِهُدُوءٍ.",
-     "en": "The students discussed the question calmly."
+     "en": "The students discussed the question calmly.",
+     "audio": "c2-11-c02.mp3"
     },
     {
      "ar": "عَرَضَ البَحْثَ فِي خَمْسِ دَقَائِقَ.",
-     "en": "He presented the research in five minutes."
+     "en": "He presented the research in five minutes.",
+     "audio": "c2-11-c03.mp3"
     },
     {
      "ar": "لَخَّصَ المُحَاضِرُ كَلَامَهُ فِي جُمْلَةٍ.",
-     "en": "The lecturer summarised his talk in one sentence."
+     "en": "The lecturer summarised his talk in one sentence.",
+     "audio": "c2-11-c04.mp3"
     },
     {
      "ar": "اِسْتَشْهَدَ بِآيَةٍ عَلَى مَا قَالَ.",
-     "en": "He cited a verse for what he said."
+     "en": "He cited a verse for what he said.",
+     "audio": "c2-11-c05.mp3"
     },
     {
      "ar": "رَدَّ عَلَى الاِعْتِرَاضِ بِهُدُوءٍ.",
-     "en": "He replied to the objection calmly."
+     "en": "He replied to the objection calmly.",
+     "audio": "c2-11-c06.mp3"
     },
     {
      "ar": "أَبْطَأَ فِي الكَلَامِ لِيَفْهَمَ السَّامِعُونَ.",
-     "en": "He slowed his speech so the listeners would understand."
+     "en": "He slowed his speech so the listeners would understand.",
+     "audio": "c2-11-c07.mp3"
     },
     {
      "ar": "أَشَارَ بِيَدِهِ إِلَى اللَّوْحَةِ.",
-     "en": "He gestured with his hand to the board."
+     "en": "He gestured with his hand to the board.",
+     "audio": "c2-11-c08.mp3"
     }
    ],
    "rule": {
@@ -15973,51 +16184,63 @@
     "examples": [
      {
       "ar": "أَتَحَدَّثُ إِلَيْكُمُ اليَوْمَ عَنْ وَقْتِ الطَّالِبِ كَيْفَ يَضِيعُ.",
-      "en": "I speak to you today about the student's time and how it is lost."
+      "en": "I speak to you today about the student's time and how it is lost.",
+      "audio": "c2-11-r01.mp3"
      },
      {
       "ar": "أَوَّلًا: الوَقْتُ لَا يَعُودُ إِذَا ذَهَبَ.",
-      "en": "First: time does not return once it is gone."
+      "en": "First: time does not return once it is gone.",
+      "audio": "c2-11-r02.mp3"
      },
      {
       "ar": "وَدَلِيلُ ذَلِكَ أَنَّ السَّاعَةَ الَّتِي تَمْضِي فِي الهَاتِفِ لَا تُعَوَّضُ بِلَيْلَةٍ.",
-      "en": "The evidence is that an hour spent on the phone is not made up by a night."
+      "en": "The evidence is that an hour spent on the phone is not made up by a night.",
+      "audio": "c2-11-r03.mp3"
      },
      {
       "ar": "ثَانِيًا: كَثْرَةُ الأَعْمَالِ فِي وَقْتٍ وَاحِدٍ تُفْسِدُهَا جَمِيعًا.",
-      "en": "Second: many tasks in one time spoil them all."
+      "en": "Second: many tasks in one time spoil them all.",
+      "audio": "c2-11-r04.mp3"
      },
      {
       "ar": "وَمِثَالُ ذَلِكَ طَالِبٌ يَقْرَأُ ثَلَاثَةَ كُتُبٍ فِي لَيْلَةٍ فَلَا يُتِمُّ وَاحِدًا.",
-      "en": "An example is a student who reads three books in one night and finishes none."
+      "en": "An example is a student who reads three books in one night and finishes none.",
+      "audio": "c2-11-r05.mp3"
      },
      {
       "ar": "ثَالِثًا: القَلِيلُ المُنْتَظِمُ خَيْرٌ مِنَ الكَثِيرِ المُنْقَطِعِ.",
-      "en": "Third: a little done regularly is better than much done in bursts."
+      "en": "Third: a little done regularly is better than much done in bursts.",
+      "audio": "c2-11-r06.mp3"
      },
      {
       "ar": "وَقَدْ يَعْتَرِضُ أَحَدُكُمْ فَيَقُولُ: الوَقْتُ ضَيِّقٌ. وَأَقُولُ: نَعَمْ، وَلِذَلِكَ نَبْدَأُ بِالقَلِيلِ.",
-      "en": "One of you may object and say: time is tight. I say: yes, and that is why we begin with the little."
+      "en": "One of you may object and say: time is tight. I say: yes, and that is why we begin with the little.",
+      "audio": "c2-11-r07.mp3"
      },
      {
       "ar": "وَخُلَاصَةُ الحَدِيثِ: احْفَظْ سَاعَتَكَ تَحْفَظْ سَنَتَكَ.",
-      "en": "The conclusion of the talk: guard your hour and your year is guarded."
+      "en": "The conclusion of the talk: guard your hour and your year is guarded.",
+      "audio": "c2-11-r08.mp3"
      },
      {
       "ar": "أَشْكُرُ لَكُمْ حُسْنَ الاِسْتِمَاعِ، وَأَسْأَلُ اللهَ أَنْ يَنْفَعَنَا وَإِيَّاكُمْ.",
-      "en": "I thank you for listening well, and I ask Allah to benefit us and you."
+      "en": "I thank you for listening well, and I ask Allah to benefit us and you.",
+      "audio": "c2-11-r09.mp3"
      },
      {
       "ar": "أُوَافِقُكَ فِي الفِكْرَةِ وَأُخَالِفُكَ فِي التَّرْتِيبِ.",
-      "en": "I agree with you on the idea and disagree on the order."
+      "en": "I agree with you on the idea and disagree on the order.",
+      "audio": "c2-11-r10.mp3"
      },
      {
       "ar": "لِي مِلَاحَظَةٌ صَغِيرَةٌ عَلَى مَا قُلْتَ.",
-      "en": "I have a small remark on what you said."
+      "en": "I have a small remark on what you said.",
+      "audio": "c2-11-r11.mp3"
      },
      {
       "ar": "أَعِدْ عَلَيَّ الجُمْلَةَ الأَخِيرَةَ مِنْ فَضْلِكَ.",
-      "en": "Repeat the last sentence for me, please."
+      "en": "Repeat the last sentence for me, please.",
+      "audio": "c2-11-r12.mp3"
      }
     ]
    },
@@ -17573,35 +17796,43 @@
    "context": [
     {
      "ar": "يَدْعَمُ رَأْيَهُ بِدَلِيلٍ مِنْ كِتَابٍ مُعْتَبَرٍ.",
-     "en": "He supports his view with evidence from a reputable book."
+     "en": "He supports his view with evidence from a reputable book.",
+     "audio": "c2-12-c01.mp3"
     },
     {
      "ar": "نَقَضَ الخَصْمُ حُجَّتَهُ بِمِثَالٍ وَاحِدٍ.",
-     "en": "The opponent refuted his argument with one example."
+     "en": "The opponent refuted his argument with one example.",
+     "audio": "c2-12-c02.mp3"
     },
     {
      "ar": "نَشَرَ إِحْصَاءً عَنْ عَدَدِ القُرَّاءِ فِي العَالَمِ.",
-     "en": "He published a statistic about the number of readers in the world."
+     "en": "He published a statistic about the number of readers in the world.",
+     "audio": "c2-12-c03.mp3"
     },
     {
      "ar": "أَخَذَ الاقْتِبَاسَ مِنْ مَصْدَرِهِ الأَصْلِيِّ.",
-     "en": "He took the quotation from its original source."
+     "en": "He took the quotation from its original source.",
+     "audio": "c2-12-c04.mp3"
     },
     {
      "ar": "فَنَّدَ الشُّبْهَةَ فَنَقَضَهَا.",
-     "en": "He refuted the doubt and so demolished it."
+     "en": "He refuted the doubt and so demolished it.",
+     "audio": "c2-12-c05.mp3"
     },
     {
      "ar": "لَا تَقَعْ فِي المُغَالَطَةِ فَتُقْنِعُ نَفْسَكَ بِمَا لَيْسَ بِصَحِيحٍ.",
-     "en": "Do not fall into fallacy and so persuade yourself of what is untrue."
+     "en": "Do not fall into fallacy and so persuade yourself of what is untrue.",
+     "audio": "c2-12-c06.mp3"
     },
     {
      "ar": "يُقَارِنُ بَيْنَ الرَّأْيَيْنِ ثُمَّ يُرَجِّحُ أَحَدَهُمَا.",
-     "en": "He compares the two views then prefers one of them."
+     "en": "He compares the two views then prefers one of them.",
+     "audio": "c2-12-c07.mp3"
     },
     {
      "ar": "تَمَاسُكُ الفِقْرَاتِ يَزِيدُ الإِقْنَاعَ.",
-     "en": "Coherence of the paragraphs increases persuasion."
+     "en": "Coherence of the paragraphs increases persuasion.",
+     "audio": "c2-12-c08.mp3"
     }
    ],
    "rule": {
@@ -17616,51 +17847,63 @@
     "examples": [
      {
       "ar": "أُطْرُوحَةُ هَذَا المَقَالِ أَنَّ القِرَاءَةَ اليَوْمِيَّةَ تُحَسِّنُ التَّحْصِيلَ.",
-      "en": "The thesis of this essay is that daily reading improves achievement."
+      "en": "The thesis of this essay is that daily reading improves achievement.",
+      "audio": "c2-12-r01.mp3"
      },
      {
       "ar": "وَأَوَّلُ حُجَّةٍ أَنَّ القَارِئَ يُوَسِّعُ مُفْرَدَاتِهِ.",
-      "en": "The first argument is that the reader widens his vocabulary."
+      "en": "The first argument is that the reader widens his vocabulary.",
+      "audio": "c2-12-r02.mp3"
      },
      {
       "ar": "وَدَلِيلُ ذَلِكَ أَنَّ الطُّلَّابَ الَّذِينَ يَقْرَءُونَ يَكْتُبُونَ بِأَلْفَاظٍ أَكْثَرَ دِقَّةً.",
-      "en": "The evidence is that students who read write with more precise words."
+      "en": "The evidence is that students who read write with more precise words.",
+      "audio": "c2-12-r03.mp3"
      },
      {
       "ar": "وَقَدْ يُقَالُ: القِرَاءَةُ تَأْخُذُ وَقْتًا. وَالجَوَابُ أَنَّ عَشْرَ دَقَائِقَ فِي اليَوْمِ لَا تَضُرُّ بِشَيْءٍ.",
-      "en": "It may be said: reading takes time. The answer is that ten minutes a day harms nothing."
+      "en": "It may be said: reading takes time. The answer is that ten minutes a day harms nothing.",
+      "audio": "c2-12-r04.mp3"
      },
      {
       "ar": "وَثَانِي حُجَّةٍ أَنَّ القِرَاءَةَ تُعَلِّمُ الصَّبْرَ.",
-      "en": "The second argument is that reading teaches patience."
+      "en": "The second argument is that reading teaches patience.",
+      "audio": "c2-12-r05.mp3"
      },
      {
       "ar": "وَلَا يَصِحُّ التَّعْمِيمُ فَلَا نَقُولُ: كُلُّ القُرَّاءِ نَاجِحُونَ.",
-      "en": "Generalisation is not sound, so we do not say: all readers are successful."
+      "en": "Generalisation is not sound, so we do not say: all readers are successful.",
+      "audio": "c2-12-r06.mp3"
      },
      {
       "ar": "وَلَكِنَّ الغَالِبَ فِيمَنْ قَرَأَ أَنْ يَجِدَ فِي عَقْلِهِ سَعَةً.",
-      "en": "But it is mostly the case that one who reads finds room in his mind."
+      "en": "But it is mostly the case that one who reads finds room in his mind.",
+      "audio": "c2-12-r07.mp3"
      },
      {
       "ar": "وَيُمْكِنُ الاِسْتِشْهَادُ بِمَا نُشِرَ مِنْ إِحْصَاءَاتٍ عَنْ عَادَةِ القِرَاءَةِ.",
-      "en": "One can cite what has been published in statistics about reading habits."
+      "en": "One can cite what has been published in statistics about reading habits.",
+      "audio": "c2-12-r08.mp3"
      },
      {
       "ar": "وَأَمَّا المُعَارِضُ فَيَقُولُ: الكِتَابُ وَحْدَهُ لَا يَكْفِي، وَهَذَا حَقٌّ لَا يُنْقَضُ.",
-      "en": "The opponent says: a book alone is not enough, and this is true and is not refuted."
+      "en": "The opponent says: a book alone is not enough, and this is true and is not refuted.",
+      "audio": "c2-12-r09.mp3"
      },
      {
       "ar": "وَمِنْ ثَمَّ نُرَجِّحُ أَنَّ القِرَاءَةَ مَعَ العَمَلِ أَنْفَعُ مِنْ كُلٍّ مِنْهُمَا وَحْدَهُ.",
-      "en": "Hence we judge that reading with practice is more useful than either alone."
+      "en": "Hence we judge that reading with practice is more useful than either alone.",
+      "audio": "c2-12-r10.mp3"
      },
      {
       "ar": "وَفِي الخَاتِمَةِ: لَيْسَ المَقْصُودُ كَثْرَةَ الكُتُبِ بَلْ كَثْرَةَ الاِنْتِفَاعِ.",
-      "en": "In conclusion: the aim is not many books but much benefit."
+      "en": "In conclusion: the aim is not many books but much benefit.",
+      "audio": "c2-12-r11.mp3"
      },
      {
       "ar": "فَمَنْ قَرَأَ صَفْحَةً وَعَمِلَ بِهَا خَيْرٌ مِمَّنْ قَرَأَ كِتَابًا وَنَسِيَهُ.",
-      "en": "Whoever reads a page and acts on it is better than one who reads a book and forgets it."
+      "en": "Whoever reads a page and acts on it is better than one who reads a book and forgets it.",
+      "audio": "c2-12-r12.mp3"
      }
     ]
    },
@@ -19205,35 +19448,43 @@
    "context": [
     {
      "ar": "أَعْرَبَ الطَّالِبُ الجُمْلَةَ إِعْرَابًا كَامِلًا.",
-     "en": "The student parsed the sentence fully."
+     "en": "The student parsed the sentence fully.",
+     "audio": "c2-13-c01.mp3"
     },
     {
      "ar": "الفَاعِلُ مَرْفُوعٌ وَالمَفْعُولُ مَنْصُوبٌ.",
-     "en": "The doer is nominative and the object accusative."
+     "en": "The doer is nominative and the object accusative.",
+     "audio": "c2-13-c02.mp3"
     },
     {
      "ar": "الجَارُّ وَالمَجْرُورُ لَا يَغَيَّرُ إِعْرَابُهُمَا.",
-     "en": "The preposition and its noun keep their parsing."
+     "en": "The preposition and its noun keep their parsing.",
+     "audio": "c2-13-c03.mp3"
     },
     {
      "ar": "النَّعْتُ يَتْبَعُ المَنْعُوتَ فِي إِعْرَابِهِ.",
-     "en": "The adjective follows the noun it describes in case."
+     "en": "The adjective follows the noun it describes in case.",
+     "audio": "c2-13-c04.mp3"
     },
     {
      "ar": "الحَالُ يَأْتِي جَوَابًا لِسُؤَالِ «كَيْفَ؟».",
-     "en": "The circumstance answers the question «how?»."
+     "en": "The circumstance answers the question «how?».",
+     "audio": "c2-13-c05.mp3"
     },
     {
      "ar": "التَّمْيِيزُ يُزِيلُ الإِبْهَامَ عَنِ المِقْدَارِ.",
-     "en": "The specifying accusative removes vagueness about quantity."
+     "en": "The specifying accusative removes vagueness about quantity.",
+     "audio": "c2-13-c06.mp3"
     },
     {
      "ar": "الفِعْلُ اللَّازِمُ لَا يَنْصِبُ مَفْعُولًا.",
-     "en": "An intransitive verb takes no object."
+     "en": "An intransitive verb takes no object.",
+     "audio": "c2-13-c07.mp3"
     },
     {
      "ar": "قَدَّرَ المُعْرِبُ المُبْتَدَأَ المَحْذُوفَ.",
-     "en": "The parser supplied the deleted subject."
+     "en": "The parser supplied the deleted subject.",
+     "audio": "c2-13-c08.mp3"
     }
    ],
    "rule": {
@@ -19248,51 +19499,63 @@
     "examples": [
      {
       "ar": "جَاءَ الطَّالِبُ.",
-      "en": "The student came: «الطَّالِبُ» is the doer, nominative with a visible damma."
+      "en": "The student came: «الطَّالِبُ» is the doer, nominative with a visible damma.",
+      "audio": "c2-13-r01.mp3"
      },
      {
       "ar": "قَرَأْتُ الكِتَابَ.",
-      "en": "I read the book: «الكِتَابَ» is the direct object, accusative with a visible fatḥa."
+      "en": "I read the book: «الكِتَابَ» is the direct object, accusative with a visible fatḥa.",
+      "audio": "c2-13-r02.mp3"
      },
      {
       "ar": "العِلْمُ نُورٌ.",
-      "en": "Knowledge is light: «العِلْمُ» is the subject, nominative; «نُورٌ» is the predicate, nominative."
+      "en": "Knowledge is light: «العِلْمُ» is the subject, nominative; «نُورٌ» is the predicate, nominative.",
+      "audio": "c2-13-r03.mp3"
      },
      {
       "ar": "فِي البَيْتِ رَجُلٌ.",
-      "en": "In the house is a man: the prepositional phrase is fronted, «رَجُلٌ» is a delayed subject, nominative."
+      "en": "In the house is a man: the prepositional phrase is fronted, «رَجُلٌ» is a delayed subject, nominative.",
+      "audio": "c2-13-r04.mp3"
      },
      {
       "ar": "رَأَيْتُ الطَّالِبَ المُجْتَهِدَ.",
-      "en": "I saw the diligent student: «المُجْتَهِدَ» is an adjective of the object, accusative like it."
+      "en": "I saw the diligent student: «المُجْتَهِدَ» is an adjective of the object, accusative like it.",
+      "audio": "c2-13-r05.mp3"
      },
      {
       "ar": "جَاءَ الطَّالِبُ مُسْرِعًا.",
-      "en": "The student came quickly: «مُسْرِعًا» is a circumstance, accusative."
+      "en": "The student came quickly: «مُسْرِعًا» is a circumstance, accusative.",
+      "audio": "c2-13-r06.mp3"
      },
      {
       "ar": "اِمْتَلَأَ الكُوبُ مَاءً.",
-      "en": "The cup filled with water: «مَاءً» is a specifying accusative, accusative."
+      "en": "The cup filled with water: «مَاءً» is a specifying accusative, accusative.",
+      "audio": "c2-13-r07.mp3"
      },
      {
       "ar": "الفَتَى كَرِيمٌ.",
-      "en": "The youth is generous: «الفَتَى» is a subject, nominative with an implied damma."
+      "en": "The youth is generous: «الفَتَى» is a subject, nominative with an implied damma.",
+      "audio": "c2-13-r08.mp3"
      },
      {
       "ar": "قَرَأْتُ كِتَابَ العِلْمِ.",
-      "en": "I read the book of knowledge: «كِتَابَ» is an object; «العِلْمِ» is the complement of the construct, genitive."
+      "en": "I read the book of knowledge: «كِتَابَ» is an object; «العِلْمِ» is the complement of the construct, genitive.",
+      "audio": "c2-13-r09.mp3"
      },
      {
       "ar": "مَا جَاءَ إِلَّا زَيْدٌ.",
-      "en": "None came but Zayd: «زَيْدٌ» is an appositive of the doer, nominative."
+      "en": "None came but Zayd: «زَيْدٌ» is an appositive of the doer, nominative.",
+      "audio": "c2-13-r10.mp3"
      },
      {
       "ar": "جَاءَ الَّذِي أَكْرَمْتُهُ.",
-      "en": "The one whom I honoured came: «الَّذِي» is a relative pronoun in the position of the doer; the clause is its relative clause."
+      "en": "The one whom I honoured came: «الَّذِي» is a relative pronoun in the position of the doer; the clause is its relative clause.",
+      "audio": "c2-13-r11.mp3"
      },
      {
       "ar": "أَكْرَمْتُ زَيْدًا أَخَاهُ.",
-      "en": "I honoured Zayd, his brother: «أَخَاهُ» is an appositive, accusative."
+      "en": "I honoured Zayd, his brother: «أَخَاهُ» is an appositive, accusative.",
+      "audio": "c2-13-r12.mp3"
      }
     ]
    },
@@ -20537,35 +20800,43 @@
    "context": [
     {
      "ar": "رَاجَعَ الطَّالِبُ قَوَاعِدَ المُسْتَوَى قَبْلَ الاِمْتِحَانِ.",
-     "en": "The student reviewed the level's rules before the exam."
+     "en": "The student reviewed the level's rules before the exam.",
+     "audio": "c2-14-c01.mp3"
     },
     {
      "ar": "جَمَعَ الفُرُوقَ بَيْنَ الكَلِمَاتِ فِي دَفْتَرٍ وَاحِدٍ.",
-     "en": "He gathered the distinctions between the words in one notebook."
+     "en": "He gathered the distinctions between the words in one notebook.",
+     "audio": "c2-14-c02.mp3"
     },
     {
      "ar": "أَعْرَبَ الجُمْلَةَ ثُمَّ شَرَحَ مَعْنَاهَا.",
-     "en": "He parsed the sentence then explained its meaning."
+     "en": "He parsed the sentence then explained its meaning.",
+     "audio": "c2-14-c03.mp3"
     },
     {
      "ar": "لَخَّصَ المَقَالَ فِي ثَلَاثِ جُمَلٍ.",
-     "en": "He summarised the essay in three sentences."
+     "en": "He summarised the essay in three sentences.",
+     "audio": "c2-14-c04.mp3"
     },
     {
      "ar": "اِسْتَخْرَجَ الحُجَجَ وَأَدِلَّتَهَا مِنَ النَّصِّ.",
-     "en": "He extracted the arguments and their evidence from the text."
+     "en": "He extracted the arguments and their evidence from the text.",
+     "audio": "c2-14-c05.mp3"
     },
     {
      "ar": "مَيَّزَ الخَبَرَ مِنَ الإِنْشَاءِ فِي كُلِّ جُمْلَةٍ.",
-     "en": "He distinguished statement from non-statement in each sentence."
+     "en": "He distinguished statement from non-statement in each sentence.",
+     "audio": "c2-14-c06.mp3"
     },
     {
      "ar": "اِخْتَارَ المِثَالَ الأَوْضَحَ لِلقَاعِدَةِ.",
-     "en": "He chose the clearest example for the rule."
+     "en": "He chose the clearest example for the rule.",
+     "audio": "c2-14-c07.mp3"
     },
     {
      "ar": "أَخْطَأَ فِي التَّقْدِيرِ فَصَحَّحَ بَعْدَ المُرَاجَعَةِ.",
-     "en": "He erred in the supplied form and corrected it after review."
+     "en": "He erred in the supplied form and corrected it after review.",
+     "audio": "c2-14-c08.mp3"
     }
    ],
    "rule": {
@@ -20580,51 +20851,63 @@
     "examples": [
      {
       "ar": "مَا نَجَحَ إِلَّا المُجْتَهِدُ، وَلِذَلِكَ لَا يَنْفَعُ التَّمَنِّي بِلَا عَمَلٍ.",
-      "en": "Only the diligent one succeeded, and so wishing without work does not help: restriction, then result."
+      "en": "Only the diligent one succeeded, and so wishing without work does not help: restriction, then result.",
+      "audio": "c2-14-r01.mp3"
      },
      {
       "ar": "إِنَّ النَّقْدَ لَنَافِعٌ إِذَا كَانَ عَلَى مِعْيَارٍ.",
-      "en": "Criticism is indeed useful when it rests on a criterion: emphasis with «إِنَّ» and the lām."
+      "en": "Criticism is indeed useful when it rests on a criterion: emphasis with «إِنَّ» and the lām.",
+      "audio": "c2-14-r02.mp3"
      },
      {
       "ar": "الصِّدْقُ نَجَاةٌ.",
-      "en": "Truthfulness is deliverance: brevity by compression."
+      "en": "Truthfulness is deliverance: brevity by compression.",
+      "audio": "c2-14-r03.mp3"
      },
      {
       "ar": "فَازَ الفَرِيقُ، فَازَ فَرِيقُ الشَّبَابِ، فَازَ بِجِدِّهِ.",
-      "en": "The team won, the team of young men won, it won by its effort: approved repetition."
+      "en": "The team won, the team of young men won, it won by its effort: approved repetition.",
+      "audio": "c2-14-r04.mp3"
      },
      {
       "ar": "اِجْلِسْ وَلَا تَقُمْ.",
-      "en": "Sit down and do not stand: two non-statements, a command and a prohibition."
+      "en": "Sit down and do not stand: two non-statements, a command and a prohibition.",
+      "audio": "c2-14-r05.mp3"
      },
      {
       "ar": "دَعِ الأَيَّامَ تَفْعَلُ مَا تَشَاءُ.",
-      "en": "Leave the days to do as they will: a classical half-line, a command with a general object."
+      "en": "Leave the days to do as they will: a classical half-line, a command with a general object.",
+      "audio": "c2-14-r06.mp3"
      },
      {
       "ar": "صَارَ الوَقْتُ أَنْدَرَ مِنَ المَالِ.",
-      "en": "Time has become rarer than money: a contemporary sentence with a comparative."
+      "en": "Time has become rarer than money: a contemporary sentence with a comparative.",
+      "audio": "c2-14-r07.mp3"
      },
      {
       "ar": "أُطْرُوحَةُ المَقَالِ أَنَّ القِرَاءَةَ نَافِعَةٌ، وَدَلِيلُ ذَلِكَ أَنَّ القَارِئَ يَكْتُبُ بِدِقَّةٍ.",
-      "en": "The essay's thesis is that reading is useful, and the evidence is that the reader writes precisely."
+      "en": "The essay's thesis is that reading is useful, and the evidence is that the reader writes precisely.",
+      "audio": "c2-14-r08.mp3"
      },
      {
       "ar": "جَاءَ الطَّالِبُ مُسْرِعًا.",
-      "en": "The student came quickly: a doer nominative, a circumstance accusative."
+      "en": "The student came quickly: a doer nominative, a circumstance accusative.",
+      "audio": "c2-14-r09.mp3"
      },
      {
       "ar": "رَغِبَ فِي العِلْمِ وَلَمْ يَرْغَبْ عَنْهُ.",
-      "en": "He desired knowledge and did not turn away from it: one verb, two prepositions, two meanings."
+      "en": "He desired knowledge and did not turn away from it: one verb, two prepositions, two meanings.",
+      "audio": "c2-14-r10.mp3"
      },
      {
       "ar": "الظُّلْمُ مُؤْذِنٌ بِخَرَابِ العُمْرَانِ.",
-      "en": "Injustice heralds the ruin of settled life: a classical maxim."
+      "en": "Injustice heralds the ruin of settled life: a classical maxim.",
+      "audio": "c2-14-r11.mp3"
      },
      {
       "ar": "وَخُلَاصَةُ القَوْلِ: مَنْ حَفِظَ وَقْتَهُ حَفِظَ عِلْمَهُ.",
-      "en": "In sum: whoever guards his time guards his knowledge: a closing sentence."
+      "en": "In sum: whoever guards his time guards his knowledge: a closing sentence.",
+      "audio": "c2-14-r12.mp3"
      }
     ]
    },
@@ -21882,35 +22165,43 @@
    "context": [
     {
      "ar": "اِقْرَأْ تَعْلِيمَاتِ الاِمْتِحَانِ مَرَّتَيْنِ.",
-     "en": "Read the exam instructions twice."
+     "en": "Read the exam instructions twice.",
+     "audio": "c2-15-c01.mp3"
     },
     {
      "ar": "حَدَّدَ المَطْلُوبَ مِنَ السُّؤَالِ قَبْلَ الجَوَابِ.",
-     "en": "He identified what the question required before answering."
+     "en": "He identified what the question required before answering.",
+     "audio": "c2-15-c02.mp3"
     },
     {
      "ar": "عَلَّلَ إِجَابَتَهُ بِسَبَبٍ وَاضِحٍ.",
-     "en": "He gave the reason for his answer with a clear cause."
+     "en": "He gave the reason for his answer with a clear cause.",
+     "audio": "c2-15-c03.mp3"
     },
     {
      "ar": "قَارَنَ بَيْنَ الرَّأْيَيْنِ فِي سِتَّةِ أَسْطُرٍ.",
-     "en": "He compared the two views in six lines."
+     "en": "He compared the two views in six lines.",
+     "audio": "c2-15-c04.mp3"
     },
     {
      "ar": "لَخَّصَ الفِقْرَةَ دُونَ أَنْ يَنْسَى الفِكْرَةَ الأُولَى.",
-     "en": "He summarised the passage without forgetting the main idea."
+     "en": "He summarised the passage without forgetting the main idea.",
+     "audio": "c2-15-c05.mp3"
     },
     {
      "ar": "صَحَّحَ الخَطَأَ وَأَعَادَ كِتَابَةَ الجُمْلَةِ.",
-     "en": "He corrected the mistake and rewrote the sentence."
+     "en": "He corrected the mistake and rewrote the sentence.",
+     "audio": "c2-15-c06.mp3"
     },
     {
      "ar": "أَعْرَبَ الكَلِمَةَ فَأَخْطَأَ فِي العَلَامَةِ.",
-     "en": "He parsed the word and erred in the marker."
+     "en": "He parsed the word and erred in the marker.",
+     "audio": "c2-15-c07.mp3"
     },
     {
      "ar": "دَخَلَ الاِمْتِحَانَ بِثِقَةٍ بَعْدَ مُرَاجَعَةٍ طَوِيلَةٍ.",
-     "en": "He entered the exam with confidence after a long review."
+     "en": "He entered the exam with confidence after a long review.",
+     "audio": "c2-15-c08.mp3"
     }
    ],
    "rule": {
@@ -21925,51 +22216,63 @@
     "examples": [
      {
       "ar": "أَعْرِبْ مَا تَحْتَهُ خَطٌّ.",
-      "en": "Parse the underlined word: give its kind, its function, its case and its marker."
+      "en": "Parse the underlined word: give its kind, its function, its case and its marker.",
+      "audio": "c2-15-r01.mp3"
      },
      {
       "ar": "اِسْتَخْرِجْ مِنَ النَّصِّ حُجَّةً وَاحِدَةً.",
-      "en": "Extract one argument from the text: take it from the text, do not write your own."
+      "en": "Extract one argument from the text: take it from the text, do not write your own.",
+      "audio": "c2-15-r02.mp3"
      },
      {
       "ar": "عَلِّلْ: لِمَاذَا كَانَ النَّصُّ مُقْنِعًا؟",
-      "en": "Give the reason: why was the text persuasive? Answer with «لِأَنَّ» and a cause."
+      "en": "Give the reason: why was the text persuasive? Answer with «لِأَنَّ» and a cause.",
+      "audio": "c2-15-r03.mp3"
      },
      {
       "ar": "قَارِنْ بَيْنَ الأُسْلُوبَيْنِ فِي سَطْرَيْنِ.",
-      "en": "Compare the two styles in two lines: mention a point of similarity and a point of difference."
+      "en": "Compare the two styles in two lines: mention a point of similarity and a point of difference.",
+      "audio": "c2-15-r04.mp3"
      },
      {
       "ar": "اِخْتَرِ الجَوَابَ الصَّحِيحَ.",
-      "en": "Choose the correct answer: one letter only, and do not explain."
+      "en": "Choose the correct answer: one letter only, and do not explain.",
+      "audio": "c2-15-r05.mp3"
      },
      {
       "ar": "أَكْمِلِ الفَرَاغَ بِمَا يُنَاسِبُ.",
-      "en": "Complete the blank with what fits: one word that makes the sentence sound."
+      "en": "Complete the blank with what fits: one word that makes the sentence sound.",
+      "audio": "c2-15-r06.mp3"
      },
      {
       "ar": "رَتِّبِ الكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً.",
-      "en": "Arrange the words to form a sentence: every word is used once."
+      "en": "Arrange the words to form a sentence: every word is used once.",
+      "audio": "c2-15-r07.mp3"
      },
      {
       "ar": "مَيِّزِ الخَبَرَ مِنَ الإِنْشَاءِ.",
-      "en": "Distinguish statement from non-statement: state which each sentence is."
+      "en": "Distinguish statement from non-statement: state which each sentence is.",
+      "audio": "c2-15-r08.mp3"
      },
      {
       "ar": "حَوِّلِ الجُمْلَةَ إِلَى القَصْرِ.",
-      "en": "Turn the sentence into a restriction: use «ما … إلا» or «إنما»."
+      "en": "Turn the sentence into a restriction: use «ما … إلا» or «إنما».",
+      "audio": "c2-15-r09.mp3"
      },
      {
       "ar": "لَخِّصِ الفِقْرَةَ فِي سَطْرَيْنِ.",
-      "en": "Summarise the passage in two lines: keep the main idea and drop the examples."
+      "en": "Summarise the passage in two lines: keep the main idea and drop the examples.",
+      "audio": "c2-15-r10.mp3"
      },
      {
       "ar": "صَحِّحِ الخَطَأَ فِي الجُمْلَةِ.",
-      "en": "Correct the mistake in the sentence: rewrite the whole sentence, not only the word."
+      "en": "Correct the mistake in the sentence: rewrite the whole sentence, not only the word.",
+      "audio": "c2-15-r11.mp3"
      },
      {
       "ar": "اُكْتُبْ فِي ثَلَاثَةِ أَسْطُرٍ عَنْ…",
-      "en": "Write three lines about…: an opening, one idea with evidence, and a closing."
+      "en": "Write three lines about…: an opening, one idea with evidence, and a closing.",
+      "audio": "c2-15-r12.mp3"
      }
     ]
    },

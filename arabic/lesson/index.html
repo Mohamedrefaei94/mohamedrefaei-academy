@@ -357,6 +357,7 @@ function render(lesson,levelData){
     if(cap)box2.appendChild(el("div","cap",cap));
     if(q.en)box2.appendChild(el("div","bi-en",q.en));
     var qsrc=sourceLine(q); if(qsrc)box2.appendChild(qsrc);
+    var qplay=audioSlot(q.audio); if(qplay&&qplay.children.length)box2.appendChild(qplay);
     body.appendChild(box2);
   }
 
