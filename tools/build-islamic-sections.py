@@ -79,6 +79,8 @@ h1{font-size:clamp(26px,6vw,38px);line-height:1.25;margin:6px 0 4px;color:var(--
 .rows a{color:var(--teal);text-decoration:none;font-weight:700;font-size:18px}
 .rows a:hover{text-decoration:underline}
 .rows .ar{display:block;font-family:"Scheherazade New",serif;font-size:20px;color:var(--ink2);direction:rtl;text-align:right;margin-top:4px}
+.rows li.unit-head{border-bottom:0;padding:22px 0 4px}
+.rows li.unit-head b{font-size:19px;color:var(--gold)}
 .rows .soon{font-size:13px;color:#8a7b52;background:#f4ecd8;border-radius:999px;padding:1px 9px;margin-left:8px}
 .rows .plain{font-weight:700;font-size:18px;color:var(--ink)}
 .cta{display:inline-block;margin:8px 0 0;padding:11px 18px;border-radius:12px;background:var(--gold);color:var(--teal);font-weight:700;text-decoration:none}
@@ -118,6 +120,15 @@ def sira_rows():
         rows.append({"n": n, "ar": ar_t, "en": en_t, "href": f"/islamic/sira/{d}/"})
     return rows
 
+def plan_units(slug):
+    """The full written plan for a section, unit by unit, when it has one."""
+    path = os.path.join(ISL, "plan-%s.json" % slug)
+    if not os.path.exists(path):
+        return None
+    d = json.load(io.open(path, encoding="utf-8"))
+    return d.get("units") or None
+
+
 def planned_rows(slug):
     path = None
     for f in sorted(os.listdir(ISL)):
@@ -141,6 +152,14 @@ def planned_rows(slug):
             out.append(l["t"])
     return out
 
+def built_count(slug, planned):
+    n = 0
+    for i, _ in enumerate(planned, 1):
+        if os.path.exists(os.path.join(ISL, slug, "lesson-%02d" % i, "index.html")):
+            n += 1
+    return n
+
+
 def build(write):
     sira = sira_rows()
     made = 0
@@ -159,20 +178,37 @@ def build(write):
             body.append("</ol>")
         else:
             planned = planned_rows(slug)
+            units = plan_units(slug)
             body = [f'<a class="back" href="/islamic">← All sections</a>',
                     f"<h1>{html.escape(name_en)}</h1>",
                     f'<p class="ar-name" lang="ar" dir="rtl">{html.escape(name_ar)}</p>',
-                    (f'<p class="note">This section is being written. {len(planned)} lessons are planned.</p>'
+                    (f'<p class="note">{len(planned)} lessons in the plan. {built_count(slug, planned)} published so far; the rest are marked Soon.</p>'
                      if planned else
                      '<p class="note">This section is coming soon. Its lessons will be listed here. <span class="soon">Soon</span></p>'),
                     '<ol class="rows">']
-            for i, t in enumerate(planned, 1):
+            counter = [0]
+
+            def lesson_li(t):
+                counter[0] += 1
+                i = counter[0]
                 en = EN.get("lessons", {}).get(t, {})
                 title = html.escape(en.get("t") or t)
-                line = f'<span class="plain">{title}</span> <span class="soon">Soon</span>'
-                if en.get("t"):
-                    line += f'<span class="ar" lang="ar" dir="rtl">{html.escape(t)}</span>'
-                body.append(f'<li><span class="n">{i}</span><span>{line}</span></li>')
+                href = os.path.join(ISL, slug, "lesson-%02d" % i, "index.html")
+                if os.path.exists(href):
+                    head = f'<a href="/islamic/{slug}/lesson-{i:02d}/">{title}</a>'
+                else:
+                    head = f'<span class="plain">{title}</span> <span class="soon">Soon</span>'
+                ar = f'<span class="ar" lang="ar" dir="rtl">{html.escape(t)}</span>' if en.get("t") or True else ""
+                return f'<li><span class="n">{i}</span><span>{head}{ar}</span></li>'
+
+            if units:
+                for u in units:
+                    body.append(f'<li class="unit-head"><span></span><span><b>{html.escape(u["unit"])}</b></span></li>')
+                    for t in u["lessons"]:
+                        body.append(lesson_li(t))
+            else:
+                for t in planned:
+                    body.append(lesson_li(t))
             body.append("</ol>")
         if slug == "sira":
             continue  # the illustrated cards page is the sira section
