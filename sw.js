@@ -1,5 +1,5 @@
 /* ELREFAEI ACADEMY service worker — offline shell for the site */
-const CACHE = "ea-v69";
+const CACHE = "ea-v70";
 const PAGES = ["/", "/index.html", "/read/", "/games/", "/questions/", "/board/"];
 const SHELL = ["/", "/index.html", "/assets/pages.css", "/assets/pages.js", "/manifest.json", "/icons/ios-180.png", "/assets/icon-192.png", "/assets/icon-512-v2.png", "/assets/icon-512-maskable-v2.png", "/assets/apple-touch-180-v2.png"];
 
@@ -19,6 +19,26 @@ self.addEventListener("fetch", (e) => {
   if (url.pathname.startsWith("/api/")) return;
   // pages and data: always try the network first so updates show immediately
   if (/\.(mp3|m4a|wav|ogg)$/i.test(url.pathname)) return; // audio stays on the network
+  // data that changes with every publish: network first, cache only as an offline fallback.
+  // a stale lesson JSON, index or section is worse than a slow one: it shows yesterday's numbers.
+  const isData = /\/assets\/arabic\/[^/]*\.json$/i.test(url.pathname)
+    || /\/assets\/islamic\/[^/]*\.js$/i.test(url.pathname)
+    || url.pathname.indexOf("/assets/islamic/sections/") === 0
+    || url.pathname === "/assets/games/questions.js"
+    || url.pathname === "/assets/games/data.js"
+    || /\/assets\/arabic\/index\.json$/i.test(url.pathname);
+  if (isData) {
+    e.respondWith(
+      fetch(req).then((res) => {
+        if (res && res.ok && !res.redirected) {
+          const copy = res.clone();
+          caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
+        }
+        return res;
+      }).catch(() => caches.match(req))
+    );
+    return;
+  }
   if (req.mode === "navigate") {
     // every page: always the network copy, kept only as an offline fallback
     e.respondWith(
