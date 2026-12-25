@@ -15,11 +15,11 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%}
-body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidden;overscroll-behavior:none}
+body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidden;overscroll-behavior:none;touch-action:pan-y}
 #top{position:fixed;top:0;left:0;right:0;height:46px;display:flex;align-items:center;gap:10px;padding:0 12px;background:rgba(9,43,36,.96);z-index:30;border-bottom:1px solid rgba(214,173,88,.25)}
 #top a{color:#d6ad58;text-decoration:none;font-weight:700;font-size:14px}
 #top .ttl{flex:1 1 auto;text-align:center;font-weight:700;color:#faf8f1;font-size:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-#stage{position:fixed;top:46px;bottom:64px;left:0;right:0;display:flex;align-items:center;justify-content:center;perspective:2000px;overflow:hidden;background:radial-gradient(120% 90% at 50% 0%,#14453a,#08150f 70%)}
+#stage{position:fixed;top:46px;bottom:64px;left:0;right:0;display:flex;align-items:center;justify-content:center;perspective:2000px;overflow:hidden;overscroll-behavior:contain;touch-action:pan-y;background:radial-gradient(120% 90% at 50% 0%,#14453a,#08150f 70%)}
 #book{position:relative;display:flex;gap:2px;transform-style:preserve-3d;transition:transform .3s ease;will-change:transform}
 #book.turn-next{animation:turnNext .42s ease}
 #book.turn-prev{animation:turnPrev .42s ease}
@@ -48,6 +48,11 @@ body{background:#0b1a16;color:#faf8f1;font-family:Arial,sans-serif;overflow:hidd
 html.nolbl .w .lbl{display:none}
 #penLayer{position:fixed;top:46px;bottom:64px;left:0;right:0;z-index:20;display:none;touch-action:none;-webkit-user-select:none;user-select:none}
 #penLayer.on{display:block}
+#navPrev,#navNext{position:fixed;top:46px;bottom:64px;width:46px;z-index:25;border:0;background:rgba(9,43,36,.34);color:#d6ad58;font:700 30px/1 Arial,sans-serif;display:none;align-items:center;justify-content:center;cursor:pointer;touch-action:manipulation;transition:background .15s}
+#navPrev{right:0;border-radius:12px 0 0 12px}
+#navNext{left:0;border-radius:0 12px 12px 0}
+#navPrev:active,#navNext:active{background:rgba(214,173,88,.35)}
+@media (min-width:700px){ #navPrev,#navNext{display:flex} }
 #hint{position:fixed;left:50%;transform:translateX(-50%);bottom:80px;background:rgba(0,0,0,.75);color:#fff;font:600 13px Arial,sans-serif;padding:10px 16px;border-radius:999px;z-index:40;display:none}
 #hint.on{display:block}
 @media (max-width:560px){
@@ -61,6 +66,7 @@ html.nolbl .w .lbl{display:none}
 </head>
 <body>
 <div id="top"><a href="/books/">‹ المكتبة</a><div class="ttl" id="ttl">…</div><a href="#" id="lbl2" title="النطق والترجمة">نطق</a><a href="#" id="fs2">ملء</a></div>
+<button id="navPrev" aria-label="الصفحة السابقة">‹</button><button id="navNext" aria-label="الصفحة التالية">›</button>
 <div id="stage"><div id="zoomWrap"><div id="book"><div class="leaf" id="leafA"></div><div id="spine"></div><div class="leaf" id="leafB"></div></div></div></div>
 <div id="thumbs"></div>
 <canvas id="penLayer"></canvas>
@@ -316,6 +322,14 @@ html.nolbl .w .lbl{display:none}
     else { (document.exitFullscreen||document.webkitExitFullscreen||function(){}).call(document); }
   }
   pgBox.addEventListener("change",function(){ var n=parseInt(this.value,10); if(!isNaN(n)) go(n); });
+  document.getElementById("navPrev").addEventListener("click",function(){ step(-1); });
+  document.getElementById("navNext").addEventListener("click",function(){ step(1); });
+  /* a swipe from the screen edge is the browser's "back" gesture on iPad and Android.
+     one spare history entry absorbs it: the first back stays in the reader. */
+  try{
+    history.pushState({reader:1},"");
+    window.addEventListener("popstate",function(){ try{ history.pushState({reader:1},""); }catch(e){} });
+  }catch(e){}
   document.addEventListener("keydown",function(e){
     if(e.key==="ArrowLeft") step(1);
     else if(e.key==="ArrowRight") step(-1);
