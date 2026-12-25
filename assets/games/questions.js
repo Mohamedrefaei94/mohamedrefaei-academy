@@ -5465,15 +5465,28 @@ window.AG_ISLAMIC_INDEX = {
   "tarikh": {
    "title": "Islamic history",
    "titleAr": "التاريخ الإسلامي",
-   "available": false,
-   "items": 0,
-   "games": 0,
+   "available": true,
+   "items": 42,
+   "games": 5,
    "counts": {
-    "beginner": 0,
+    "beginner": 42,
     "intermediate": 0,
     "advanced": 0
    },
-   "sections": []
+   "sections": [
+    {
+     "id": "tarikh",
+     "title": "From the birth of the Prophet to the caliphate",
+     "items": 42,
+     "levels": {
+      "beginner": {
+       "questions": 42,
+       "games": 5,
+       "files": 1
+      }
+     }
+    }
+   ]
   },
   "ulum-quran": {
    "title": "Quranic sciences and tajweed",
