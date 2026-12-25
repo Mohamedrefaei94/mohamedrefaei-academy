@@ -46,10 +46,10 @@ def main(write):
             continue
         html = io.open(page, encoding="utf-8").read()
         snippet = SNIPPET.format(new=new, mark=MARK)
-        if 'id="%s"' % MARK in html:
-            html = re.sub(r'<link rel="canonical"[^>]*>\s*<script id="%s">.*?</script>' % MARK, snippet.strip(), html, flags=re.S)
-        else:
-            html = html.replace("</head>", snippet + "</head>", 1)
+        # clear whatever an earlier run put there, so the forward is written once
+        html = re.sub(r'<link rel="canonical" href="[^"]*/islamic/sira/lesson-\d+/">\s*', '', html)
+        html = re.sub(r'<script id="%s">.*?</script>\s*' % MARK, '', html, flags=re.S)
+        html = html.replace("</head>", snippet + "</head>", 1)
         if write:
             io.open(page, "w", encoding="utf-8").write(html)
         done += 1
