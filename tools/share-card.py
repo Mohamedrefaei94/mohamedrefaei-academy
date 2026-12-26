@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Make a lesson's share card: 1200x630 PNG with the lesson's own cover.
+"""Make a lesson's share card: 1200x630 JPEG (q90) with the lesson's own cover.
 
   python3 tools/share-card.py 27 30 31
 
 Reads the lesson page for its Arabic title, English title and cover, draws the card
 (cover, gold ELREFAEI ACADEMY line, lesson number, both titles) and writes
-islamic/sira/lesson-NN/card.png. Nothing is cropped off: the text block shrinks to
+islamic/sira/lesson-NN/card.jpg. Nothing is cropped off: the text block shrinks to
 fit and sits on a dark band over the lower half of the cover.
 """
 import base64, io, json, os, re, subprocess, sys, time, urllib.request
@@ -107,7 +107,7 @@ def render(html, out, port=10193):
             {"width": 1200, "height": 630, "deviceScaleFactor": 1, "mobile": False})
         cmd("Page.navigate", {"url": "file://" + tmp})
         time.sleep(4)
-        r = cmd("Page.captureScreenshot", {"format": "png"})
+        r = cmd("Page.captureScreenshot", {"format": "jpeg", "quality": 90})
         with open(out, "wb") as f:
             f.write(base64.b64decode(r["data"]))
         os.remove(tmp)
@@ -121,7 +121,7 @@ def card(n):
     if not cover or not os.path.exists(cover):
         return "lesson %d: no cover at %s" % (n, cover)
     html = TEMPLATE % {"sira": SIRA, "cover": cover, "ar": ar, "en": en, "n": n}
-    out = os.path.join(SIRA, "lesson-%02d" % n, "card.png")
+    out = os.path.join(SIRA, "lesson-%02d" % n, "card.jpg")
     render(html, out)
     return "lesson %d: %s (%d bytes)" % (n, out, os.path.getsize(out))
 

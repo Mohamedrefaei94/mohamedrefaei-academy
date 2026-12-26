@@ -29,9 +29,10 @@
     var card = btn.closest ? btn.closest("[data-share-card]") : null;
     return card ? card.getAttribute("data-share-card") : null;
   }
+  function isJpeg(path) { return /\.jpe?g(\?|$)/i.test(path || ""); }
   function fileName(path, title) {
     var base = (title || "card").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40);
-    return (base || "card") + ".png";
+    return (base || "card") + (isJpeg(path) ? ".jpg" : ".png");
   }
   function shareImage(btn, path) {
     var url = new URL(path, location.href).href;
@@ -41,7 +42,7 @@
       if (!r.ok) throw new Error("card " + r.status);
       return r.blob();
     }).then(function (blob) {
-      var file = new File([blob], fileName(path, title), { type: "image/png" });
+      var file = new File([blob], fileName(path, title), { type: isJpeg(path) ? "image/jpeg" : "image/png" });
       if (navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
         return navigator.share({ files: [file], title: title, text: text }).catch(function (err) {
           if (err && err.name === "AbortError") return;

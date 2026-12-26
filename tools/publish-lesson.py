@@ -85,7 +85,7 @@ def publish(zip_path, n):
     s = re.sub(r'<a [^>]*href="https?://[^"]*"[^>]*>',
                lambda m: m.group(0) if 'target=' in m.group(0) else m.group(0)[:-1] + ' target="_blank" rel="noopener">', s)
     s = s.replace('<button class="pcshare" type="button" data-share>',
-                  '<button class="pcshare" type="button" data-share data-share-card="card.png">', 1)
+                  '<button class="pcshare" type="button" data-share data-share-card="card.jpg">', 1)
     if '<meta name="sira-lesson"' not in s:
         s = s.replace("</head>", '<meta name="sira-lesson" content="%d">\n</head>' % n, 1)
     if "src-link-color" not in s and "</head>" in s:
