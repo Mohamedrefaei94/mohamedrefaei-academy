@@ -1,10 +1,11 @@
 /* Quran reader — ELREFAEI ACADEMY
    Shares the site's palette and header; the mushaf text uses Amiri Quran. */
 @font-face{font-family:"Amiri Quran";src:url("/assets/fonts/amiri-quran-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Amiri";src:url("/islamic/fonts/amiri-400.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
 :root{
   --teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddcd;--soft:#eef3ee;
-  --ar-size:30px;--ar-font:"Amiri Quran","Scheherazade New",serif;
+  --ar-size:30px;--ar-font:"Amiri","Scheherazade New",serif;
 }
 html[data-theme="dark"]{--paper:#0d1512;--ink:#efeadd;--ink2:#a8b3ac;--line:#243430;--soft:#152220;--teal:#0f3a30;--gold:#e0bb6b}
 *{box-sizing:border-box}
@@ -58,13 +59,17 @@ html[data-theme="dark"] .qh-en{color:var(--gold)}
 .w{display:inline-flex;flex-direction:column;align-items:center;gap:1px;padding:1px 0;cursor:pointer}
 .w i{font-style:normal;font-family:var(--ar-font);font-size:var(--ar-size);line-height:1.95;color:var(--ink);white-space:nowrap}
 .w em{font-style:normal;font-family:Arial,Helvetica,sans-serif;font-size:11.5px;line-height:1.25;color:var(--ink2);direction:ltr;text-align:center;max-width:12ch}
+.w em.lit{font-style:italic;color:#8a7b52;font-size:11px}
+html[data-theme="dark"] .w em.lit{color:#b9a877}
 body.no-wbw .w em{display:none}
 body.no-wbw .w i{line-height:1.7}
 .w:hover i{color:var(--gold)}
 .w.speaking i{color:var(--gold)}
 .ay-num{display:inline-flex;align-items:center;justify-content:center;min-width:1.55em;height:1.55em;padding:0 .18em;border:1.6px solid var(--gold);border-radius:999px;font-size:calc(var(--ar-size) * .52);color:var(--gold);align-self:center;flex:0 0 auto;margin:0 8px;line-height:1}
-.ay-num span{font-family:"Amiri Quran","Scheherazade New",serif;line-height:1;padding-bottom:.04em}
-.ay-tr{margin:12px 0 6px;font-size:16px;line-height:1.75;color:var(--ink);direction:ltr;text-align:left}
+.ay-num span{font-family:var(--ar-font),serif;line-height:1;padding-bottom:.04em}
+.ay-lit{margin:10px 0 0;font-size:14.5px;line-height:1.6;font-style:italic;color:var(--ink2);direction:ltr;text-align:left}
+body.no-lit .ay-lit,body.no-lit .w em.lit{display:none}
+.ay-tr{margin:6px 0 6px;font-size:16px;line-height:1.75;color:var(--ink);direction:ltr;text-align:left}
 .ay-tabs{display:flex;flex-wrap:wrap;gap:4px 2px;align-items:center;margin:6px 0 2px}
 .tab{font:600 12.5px/1 Arial,Helvetica,sans-serif;color:var(--ink2);background:none;border:0;border-radius:8px;padding:6px 9px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:5px}
 .tab:hover{background:var(--soft);color:var(--teal)}

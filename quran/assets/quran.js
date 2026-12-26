@@ -14,7 +14,7 @@
   };
 
   var settings = Object.assign({
-    size: 0, mushaf: true, wbw: true, night: false, trans: 20, reciter: 7, tafsir: 169
+    size: 0, font: "amiri", wbw: true, lit: true, night: false, trans: 20, reciter: 7, tafsir: 169
   }, LS.get("quran-settings", {}));
 
   function saveSettings() { LS.set("quran-settings", settings); }
@@ -24,17 +24,20 @@
     if (settings.size) root.style.setProperty("--ar-size", settings.size + "px");
     else root.style.removeProperty("--ar-size");
     document.body.classList.toggle("no-wbw", !settings.wbw);
-    document.body.classList.toggle("no-mushaf", !settings.mushaf);
+    document.body.classList.toggle("no-lit", !settings.lit);
+    var fonts = { "amiri": '"Amiri","Scheherazade New",serif', "amiri-quran": '"Amiri Quran","Scheherazade New",serif', "scheherazade": '"Scheherazade New",serif' };
+    root.style.setProperty("--ar-font", fonts[settings.font] || fonts["amiri"]);
     root.setAttribute("data-theme", settings.night ? "dark" : "light");
     var s = document.getElementById("setSize");
     if (s) s.value = settings.size || 30;
-    var m = document.getElementById("setMushaf"); if (m) m.checked = !!settings.mushaf;
+    var fsel = document.getElementById("setFont"); if (fsel) fsel.value = settings.font || "amiri";
     var w = document.getElementById("setWbw"); if (w) w.checked = !!settings.wbw;
+    var lt = document.getElementById("setLit"); if (lt) lt.checked = !!settings.lit;
     var n = document.getElementById("setNight"); if (n) n.checked = !!settings.night;
     var t = document.getElementById("setTrans"); if (t) t.value = String(settings.trans);
     var r = document.getElementById("setReciter"); if (r) r.value = String(settings.reciter);
   }
-  if (!settings.mushaf) document.documentElement.style.setProperty("--ar-font", '"Scheherazade New",serif');
+
 
   /* ---------------------------------------------------------------- helpers */
   function $(sel, root) { return (root || document).querySelector(sel); }
@@ -131,7 +134,8 @@
   function verseText(el) {
     return {
       ar: $$(".w i", el).map(function (w) { return w.textContent; }).join(" "),
-      tr: ($(".ay-tr", el) || {}).textContent || ""
+      tr: ($(".ay-tr", el) || {}).textContent || "",
+      lit: ($(".ay-lit", el) || {}).textContent || ""
     };
   }
 
@@ -360,14 +364,15 @@
     if (sheet) sheet.addEventListener("click", function (e) { if (e.target === sheet) sheet.hidden = true; });
     var size = document.getElementById("setSize");
     if (size) size.addEventListener("input", function () { settings.size = parseInt(size.value, 10); applySettings(); saveSettings(); });
-    [["setMushaf", "mushaf"], ["setWbw", "wbw"], ["setNight", "night"]].forEach(function (pair) {
+    [["setWbw", "wbw"], ["setLit", "lit"], ["setNight", "night"]].forEach(function (pair) {
       var el = document.getElementById(pair[0]);
       if (el) el.addEventListener("change", function () {
         settings[pair[1]] = el.checked;
-        if (pair[1] === "mushaf") document.documentElement.style.setProperty("--ar-font", el.checked ? '"Amiri Quran","Scheherazade New",serif' : '"Scheherazade New",serif');
         applySettings(); saveSettings();
       });
     });
+    var fsel = document.getElementById("setFont");
+    if (fsel) fsel.addEventListener("change", function () { settings.font = fsel.value; applySettings(); saveSettings(); });
     if (tsel) tsel.addEventListener("change", function () { settings.trans = parseInt(tsel.value, 10); saveSettings(); showTranslation(); });
     if (rsel) rsel.addEventListener("change", function () { settings.reciter = parseInt(rsel.value, 10); saveSettings(); });
 
@@ -443,10 +448,12 @@
     if (sheet) sheet.addEventListener("click", function (e) { if (e.target === sheet) sheet.hidden = true; });
     var size = document.getElementById("setSize");
     if (size) size.addEventListener("input", function () { settings.size = parseInt(size.value, 10); applySettings(); saveSettings(); });
-    [["setMushaf", "mushaf"], ["setWbw", "wbw"], ["setNight", "night"]].forEach(function (pair) {
+    [["setWbw", "wbw"], ["setLit", "lit"], ["setNight", "night"]].forEach(function (pair) {
       var el = document.getElementById(pair[0]);
       if (el) el.addEventListener("change", function () { settings[pair[1]] = el.checked; applySettings(); saveSettings(); });
     });
+    var fsel2 = document.getElementById("setFont");
+    if (fsel2) fsel2.addEventListener("change", function () { settings.font = fsel2.value; applySettings(); saveSettings(); });
     if (tsel) tsel.addEventListener("change", function () { settings.trans = parseInt(tsel.value, 10); saveSettings(); });
     if (rsel) rsel.addEventListener("change", function () { settings.reciter = parseInt(rsel.value, 10); saveSettings(); });
 

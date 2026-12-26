@@ -25,7 +25,7 @@ AUDIO_BASE = "https://verses.quran.com/"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.environ.get("QURAN_CACHE", "/workspace/qcache")
 
-TRANSLATIONS = [20, 131, 19, 22, 85, 84, 149]
+TRANSLATIONS = [20, 131, 19, 22, 85, 84, 149, 57]  # 57 = transliteration
 RECITERS = [7, 2, 9, 6, 4, 3]
 TAFSIRS_EN = [169, 168, 817]
 TAFSIRS_AR = [91, 16, 14, 15, 90]
@@ -107,7 +107,7 @@ def resources():
 
 def surah_data(n, translations):
     tr_ids = ",".join(str(i) for i in TRANSLATIONS)
-    d = cached(f"verses_{n}",
+    d = cached(f"verses3_{n}",
                f"/verses/by_chapter/{n}?language=en&words=true"
                f"&word_fields=text_uthmani,translation,transliteration"
                f"&translations={tr_ids}&fields=text_uthmani&per_page=300")
@@ -121,12 +121,15 @@ def surah_data(n, translations):
                 w.get("text_uthmani") or w.get("text") or "",
                 (w.get("translation") or {}).get("text") or "",
                 w.get("audio_url") or "",
+                (w.get("transliteration") or {}).get("text") or "",
             ])
         trs = {}
         for t in v.get("translations", []):
             trs[str(t["resource_id"])] = clean_translation(t.get("text"))
+        lit = " ".join(w[3] for w in words if len(w) > 3 and w[3]).strip()
         verses.append({
             "k": v["verse_key"],
+            "lit": lit,
             "t": v["text_uthmani"],
             "w": words,
             "tr": trs,
@@ -233,7 +236,8 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 def ayah_html(v, surah_ar):
     num = v["k"].split(":")[1]
     words = "".join(
-        f'<span class="w" data-a="{esc(w[2])}"><i>{esc(w[0])}</i><em>{esc(w[1])}</em></span>'
+        f'<span class="w" data-a="{esc(w[2])}"><i>{esc(w[0])}</i>'
+        f'<em class="lit">{esc(w[3] if len(w) > 3 else "")}</em><em class="gl">{esc(w[1])}</em></span>'
         for w in v["w"])
     default_tr = v["tr"].get("20") or next(iter(v["tr"].values()), "")
     similar_tab = ('        <button type="button" class="tab" data-t="similar">Similar verses</button>\n'
@@ -241,6 +245,7 @@ def ayah_html(v, surah_ar):
     q = urllib.parse.quote(v["t"][:40])
     return f"""    <article class="ayah" id="a{v['k'].replace(':','-')}" data-k="{v['k']}" data-p="{v['p']}" data-j="{v['j']}" data-h="{v['h']}">
       <div class="ay-words" dir="rtl">{words}{ayah_marker(num)}</div>
+      <p class="ay-lit">{esc(v.get("lit") or v["tr"].get("57", ""))}</p>
       <p class="ay-tr">{esc(default_tr)}</p>
       <div class="ay-tabs">
         <button type="button" class="tab" data-t="tafsir">Tafsir</button>
@@ -306,8 +311,9 @@ def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch):
   <div class="sheet-in">
     <div class="sheet-h"><b>Display</b><button class="qbtn" id="closeSettings" aria-label="Close">&#10005;</button></div>
     <label class="row"><span>Arabic size</span><input type="range" id="setSize" min="22" max="52" step="1"></label>
-    <label class="row"><span>Mushaf font</span><input type="checkbox" id="setMushaf"></label>
+    <label class="row"><span>Arabic font</span><select id="setFont"><option value="amiri">Amiri — same as the lessons</option><option value="amiri-quran">Amiri Quran</option><option value="scheherazade">Scheherazade New</option></select></label>
     <label class="row"><span>Word by word</span><input type="checkbox" id="setWbw"></label>
+    <label class="row"><span>Transliteration</span><input type="checkbox" id="setLit"></label>
     <label class="row"><span>Night mode</span><input type="checkbox" id="setNight"></label>
     <label class="row"><span>Translation</span><select id="setTrans"></select></label>
     <label class="row"><span>Reciter</span><select id="setReciter"></select></label>
@@ -358,14 +364,20 @@ def index_page(chs, built, translations, tafsirs, reciters):
     <h2>Juz</h2>
     <div class="jgrid">{''.join(f'<a class="jtile" href="/quran/juz/{j}/">Juz {j}</a>' for j in range(1, 31))}</div>
   </section>
+  <section class="surahs">
+    <h2>Hizb</h2>
+    <div class="jgrid">{''.join(f'<a class="jtile" href="/quran/hizb/{j}/">Hizb {j}</a>' for j in range(1, 61))}</div>
+    <p class="qnote"><a href="/quran/pages/">All 604 mushaf pages &rarr;</a></p>
+  </section>
   <p class="qnote">Text, translations, word-by-word and recitations come from the Quran.com API (King Fahd Complex Uthmani text, KFGQPC Hafs).</p>
 </main>
 <div class="sheet" id="settings" hidden>
   <div class="sheet-in">
     <div class="sheet-h"><b>Display</b><button class="qbtn" id="closeSettings" aria-label="Close">&#10005;</button></div>
     <label class="row"><span>Arabic size</span><input type="range" id="setSize" min="22" max="52" step="1"></label>
-    <label class="row"><span>Mushaf font</span><input type="checkbox" id="setMushaf"></label>
+    <label class="row"><span>Arabic font</span><select id="setFont"><option value="amiri">Amiri — same as the lessons</option><option value="amiri-quran">Amiri Quran</option><option value="scheherazade">Scheherazade New</option></select></label>
     <label class="row"><span>Word by word</span><input type="checkbox" id="setWbw"></label>
+    <label class="row"><span>Transliteration</span><input type="checkbox" id="setLit"></label>
     <label class="row"><span>Night mode</span><input type="checkbox" id="setNight"></label>
     <label class="row"><span>Translation</span><select id="setTrans"></select></label>
     <label class="row"><span>Reciter</span><select id="setReciter"></select></label>
@@ -404,41 +416,78 @@ def norm_ar(t):
     return "".join(out).translate(AR_NORM)
 
 
-def juz_pages(chs):
-    """One page per juz, built from the verse markers already in the surah pages."""
-    by_n = {c["n"]: c for c in chs}
-    juz = {}
+def _verse_marks():
+    """(surah, ayah, page, juz, hizb) for every verse, read back from the built surah pages."""
+    out = []
     for n in range(1, 115):
         fp = os.path.join(ROOT, f"quran/surah/{n}/index.html")
         if not os.path.exists(fp):
             continue
         html = open(fp, encoding="utf-8").read()
-        for m in re.finditer(r'data-k="(\d+):(\d+)" data-p="(\d+)" data-j="(\d+)"', html):
-            surah, ayah, page, j = (int(x) for x in m.groups())
-            juz.setdefault(j, {}).setdefault(surah, []).append(ayah)
-    for j in sorted(juz):
+        for m in re.finditer(r'data-k="(\d+):(\d+)" data-p="(\d+)" data-j="(\d+)" data-h="(\d+)"', html):
+            out.append(tuple(int(x) for x in m.groups()))
+    return out
+
+
+def group_pages(chs, kind, count):
+    """One page per juz or hizb: the surahs it covers, with verse ranges and direct links."""
+    by_n = {c["n"]: c for c in chs}
+    idx = 3 if kind == "juz" else 4
+    label = "Juz" if kind == "juz" else "Hizb"
+    groups = {}
+    for v in _verse_marks():
+        groups.setdefault(v[idx], {}).setdefault(v[0], []).append(v[1])
+    for g in sorted(groups):
         rows = []
-        for surah in sorted(juz[j]):
-            ayahs = sorted(juz[j][surah])
+        for surah in sorted(groups[g]):
+            ayahs = sorted(groups[g][surah])
             ch = by_n[surah]
             span = f"{ayahs[0]}" if len(ayahs) == 1 else f"{ayahs[0]}&ndash;{ayahs[-1]}"
             rows.append(f'<a class="srow" href="/quran/surah/{surah}/#a{surah}-{ayahs[0]}">'
                         f'<span class="sn">{surah}</span>'
                         f'<span class="sm"><b>{esc(ch["en"])}</b><em>{len(ayahs)} verses</em></span>'
                         f'<span class="sa" dir="rtl">{esc(ch["ar"])} · <span dir="ltr">{span}</span></span></a>')
-        prev_link = f'<a class="pnav" href="/quran/juz/{j-1}/">{ICON["left"]}<span>Juz {j-1}</span></a>' if j > 1 else '<span class="pnav off"></span>'
-        next_link = f'<a class="pnav right" href="/quran/juz/{j+1}/"><span>Juz {j+1}</span>{ICON["right"]}</a>' if j < 30 else '<span class="pnav off"></span>'
-        page = HEAD.format(title=f"Juz {j} — Quran — ELREFAEI ACADEMY",
-                           desc=f"Read Juz {j} of the Quran with word-by-word English, translations and tafsir.",
+        prev_link = (f'<a class="pnav" href="/quran/{kind}/{g-1}/">{ICON["left"]}<span>{label} {g-1}</span></a>'
+                     if g > 1 else '<span class="pnav off"></span>')
+        next_link = (f'<a class="pnav right" href="/quran/{kind}/{g+1}/"><span>{label} {g+1}</span>{ICON["right"]}</a>'
+                     if g < count else '<span class="pnav off"></span>')
+        page = HEAD.format(title=f"{label} {g} — Quran — ELREFAEI ACADEMY",
+                           desc=f"Read {label} {g} of the Quran with word-by-word English, translations and tafsir.",
                            page="juz")
         page += (f'<div class="qbar"><a class="qbtn" href="/quran/" aria-label="All surahs">{ICON["list"]}</a>'
-                 f'<div class="qhead"><div class="qh-en">Juz {j}</div>'
-                 f'<div class="qh-meta">{len(juz[j])} surahs in this juz</div></div></div>'
-                 f'<main class="qwrap"><section class="surahs"><h2>Juz {j}</h2>'
+                 f'<div class="qhead"><div class="qh-en">{label} {g}</div>'
+                 f'<div class="qh-meta">{len(groups[g])} surahs</div></div></div>'
+                 f'<main class="qwrap"><section class="surahs"><h2>{label} {g}</h2>'
                  f'<div class="slist">{"".join(rows)}</div></section>'
                  f'<nav class="pager">{prev_link}<a class="pnav center" href="/quran/">All surahs</a>{next_link}</nav></main>'
                  f'<script src="/quran/assets/quran.js" defer></script></body></html>')
-        write(f"/quran/juz/{j}/index.html", page)
+        write(f"/quran/{kind}/{g}/index.html", page)
+
+
+def pages_index(chs):
+    """One page listing all 604 mushaf pages with the first verse of each."""
+    by_n = {c["n"]: c for c in chs}
+    first = {}
+    for surah, ayah, page, juz, hizb in _verse_marks():
+        if page not in first:
+            first[page] = (surah, ayah, juz, hizb)
+    rows = []
+    for page in sorted(first):
+        surah, ayah, juz, hizb = first[page]
+        ch = by_n[surah]
+        rows.append(f'<a class="srow" href="/quran/surah/{surah}/#a{surah}-{ayah}">'
+                    f'<span class="sn">{page}</span>'
+                    f'<span class="sm"><b>{esc(ch["en"])} {surah}:{ayah}</b><em>Juz {juz} · Hizb {hizb}</em></span>'
+                    f'<span class="sa" dir="rtl">{esc(ch["ar"])}</span></a>')
+    page = HEAD.format(title="Quran pages — ELREFAEI ACADEMY",
+                       desc="All 604 pages of the mushaf, each linked to its first verse.",
+                       page="juz")
+    page += (f'<div class="qbar"><a class="qbtn" href="/quran/" aria-label="All surahs">{ICON["list"]}</a>'
+             f'<div class="qhead"><div class="qh-en">Pages</div><div class="qh-meta">604 mushaf pages</div></div></div>'
+             f'<main class="qwrap"><section class="surahs"><h2>Mushaf pages</h2>'
+             f'<div class="slist">{"".join(rows)}</div></section></main>'
+             f'<script src="/quran/assets/quran.js" defer></script></body></html>')
+    write("/quran/pages/index.html", page)
 
 
 def write(path, text):
@@ -497,7 +546,9 @@ def main():
                           "a": norm_ar(v["t"]), "e": v["tr"].get("20", "")})
     write("/quran/data/search.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
 
-    juz_pages(chs)
+    group_pages(chs, "juz", 30)
+    group_pages(chs, "hizb", 60)
+    pages_index(chs)
 
     # index lists every surah; the ones built so far link, the rest say soon
     write("/quran/index.html", index_page(chs, built, translations, tafsirs, reciters))
