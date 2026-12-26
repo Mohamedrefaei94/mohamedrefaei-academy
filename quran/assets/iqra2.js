@@ -5,6 +5,7 @@
    stage 2; the button is here so the shape is final. */
 (function () {
   "use strict";
+  var BUILD = "v129";        // shown in the settings sheet, bumped with each deploy
   var TOTAL_WORDS = 77430;
   var LS = {
     get: function (k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
@@ -142,6 +143,8 @@
     var stat = $("#iqpStat");
     if (stat) stat.setAttribute("title", t("words"));
     $("#iqpSessLabel").textContent = t("session");
+    var ver = $("#iqpVer");
+    if (ver) ver.textContent = "إصدار الموقع: " + BUILD;
     if (cur) render(cur);
   }
 

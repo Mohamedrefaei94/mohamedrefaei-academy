@@ -564,6 +564,7 @@ body.iqp-gold .iqp-sheet-in{background:#f7efdc;color:#241f16;border-top-color:rg
 .iqp-sheet-h button{width:32px;height:32px;border:0;border-radius:8px;background:transparent;color:inherit;font-size:22px;line-height:1}
 .iqp-setrow{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0;border-top:1px solid rgba(214,173,88,.18);font-size:15px}
 .iqp-setrow input{width:20px;height:20px;accent-color:#d6ad58}
+.iqp-setver{margin:10px 0 0;font-size:11.5px;opacity:.55;letter-spacing:.2px;direction:rtl}
 .iqp-sethint{margin:2px 0 0;font-size:12.5px;opacity:.7}
 #iqpInstall[hidden]{display:none}
 .iqp-setbtn{width:100%;margin-top:12px;padding:12px;border:0;border-radius:12px;background:#d6ad58;color:#241f16;font:700 15px Arial;cursor:pointer}
