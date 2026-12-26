@@ -85,7 +85,13 @@
     var hRatio = hTotal > 0 ? availH / hTotal : 1;
     var ratio = Math.min(wRatio, hRatio);
     var fs = Math.max(8, Math.min(base, base * ratio * 0.995)) * manual;
-    lines.forEach(function (l) { l.style.fontSize = fs.toFixed(2) + "px"; });
+    // measure, then correct: line gaps and padding are not part of the ratio
+    for (var pass = 0; pass < 4; pass++) {
+      lines.forEach(function (l) { l.style.fontSize = fs.toFixed(2) + "px"; });
+      var sh = box.scrollHeight, ch = box.clientHeight;
+      if (sh <= ch + 1 || manual > 1) break;
+      fs = Math.max(8, fs * (ch / sh) * 0.985);
+    }
   }
 
   function go(p, push) {
