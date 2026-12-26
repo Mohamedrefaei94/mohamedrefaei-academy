@@ -18,6 +18,7 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 API = "https://api.quran.com/api/v4"
 AUDIO_BASE = "https://verses.quran.com/"
@@ -353,6 +354,10 @@ def index_page(chs, built, translations, tafsirs, reciters):
     <h2>Surahs</h2>
     <div class="slist" id="slist">{''.join(rows)}</div>
   </section>
+  <section class="surahs">
+    <h2>Juz</h2>
+    <div class="jgrid">{''.join(f'<a class="jtile" href="/quran/juz/{j}/">Juz {j}</a>' for j in range(1, 31))}</div>
+  </section>
   <p class="qnote">Text, translations, word-by-word and recitations come from the Quran.com API (King Fahd Complex Uthmani text, KFGQPC Hafs).</p>
 </main>
 <div class="sheet" id="settings" hidden>
@@ -372,6 +377,68 @@ def index_page(chs, built, translations, tafsirs, reciters):
 </html>
 """
     return page
+
+
+def juz_index():
+    """Juz -> first verse, from the API, for the juz pages."""
+    d = cached("juzs", "/juzs")
+    out = []
+    for j in d.get("juzs", []):
+        first = (j.get("verse_mapping") or {})
+        if isinstance(first, dict) and first:
+            surah = sorted(first.keys(), key=lambda x: int(x))[0]
+            out.append({"n": j["juz_number"], "surah": int(surah), "range": first[surah]})
+    return out
+
+
+AR_NORM = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ى": "ي", "ة": "ه", "ؤ": "و", "ئ": "ي"})
+
+
+def norm_ar(t):
+    out = []
+    for ch in t:
+        o = ord(ch)
+        if 0x064B <= o <= 0x065F or o in (0x0670, 0x0640) or 0x06D6 <= o <= 0x06ED:
+            continue
+        out.append(ch)
+    return "".join(out).translate(AR_NORM)
+
+
+def juz_pages(chs):
+    """One page per juz, built from the verse markers already in the surah pages."""
+    by_n = {c["n"]: c for c in chs}
+    juz = {}
+    for n in range(1, 115):
+        fp = os.path.join(ROOT, f"quran/surah/{n}/index.html")
+        if not os.path.exists(fp):
+            continue
+        html = open(fp, encoding="utf-8").read()
+        for m in re.finditer(r'data-k="(\d+):(\d+)" data-p="(\d+)" data-j="(\d+)"', html):
+            surah, ayah, page, j = (int(x) for x in m.groups())
+            juz.setdefault(j, {}).setdefault(surah, []).append(ayah)
+    for j in sorted(juz):
+        rows = []
+        for surah in sorted(juz[j]):
+            ayahs = sorted(juz[j][surah])
+            ch = by_n[surah]
+            span = f"{ayahs[0]}" if len(ayahs) == 1 else f"{ayahs[0]}&ndash;{ayahs[-1]}"
+            rows.append(f'<a class="srow" href="/quran/surah/{surah}/#a{surah}-{ayahs[0]}">'
+                        f'<span class="sn">{surah}</span>'
+                        f'<span class="sm"><b>{esc(ch["en"])}</b><em>{len(ayahs)} verses</em></span>'
+                        f'<span class="sa" dir="rtl">{esc(ch["ar"])} · <span dir="ltr">{span}</span></span></a>')
+        prev_link = f'<a class="pnav" href="/quran/juz/{j-1}/">{ICON["left"]}<span>Juz {j-1}</span></a>' if j > 1 else '<span class="pnav off"></span>'
+        next_link = f'<a class="pnav right" href="/quran/juz/{j+1}/"><span>Juz {j+1}</span>{ICON["right"]}</a>' if j < 30 else '<span class="pnav off"></span>'
+        page = HEAD.format(title=f"Juz {j} — Quran — ELREFAEI ACADEMY",
+                           desc=f"Read Juz {j} of the Quran with word-by-word English, translations and tafsir.",
+                           page="juz")
+        page += (f'<div class="qbar"><a class="qbtn" href="/quran/" aria-label="All surahs">{ICON["list"]}</a>'
+                 f'<div class="qhead"><div class="qh-en">Juz {j}</div>'
+                 f'<div class="qh-meta">{len(juz[j])} surahs in this juz</div></div></div>'
+                 f'<main class="qwrap"><section class="surahs"><h2>Juz {j}</h2>'
+                 f'<div class="slist">{"".join(rows)}</div></section>'
+                 f'<nav class="pager">{prev_link}<a class="pnav center" href="/quran/">All surahs</a>{next_link}</nav></main>'
+                 f'<script src="/quran/assets/quran.js" defer></script></body></html>')
+        write(f"/quran/juz/{j}/index.html", page)
 
 
 def write(path, text):
@@ -398,11 +465,17 @@ def main():
 
     write("/quran/data/chapters.json", json.dumps(chs, ensure_ascii=False, separators=(",", ":")))
 
-    built = {n for n in todo}
+    def fetch_one(n):
+        return n, surah_data(n, translations), audio_data(n, reciters)
+
+    results = {}
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for n, verses, aud in pool.map(fetch_one, todo):
+            results[n] = (verses, aud)
+
     for n in todo:
         ch = by_n[n]
-        verses = surah_data(n, translations)
-        aud = audio_data(n, reciters)
+        verses, aud = results[n]
         write(f"/quran/data/surahs/{n}.json", json.dumps(
             {"n": n, "translations": translations, "reciters": reciters, "audio": aud,
              "verses": [{"k": v["k"], "tr": v["tr"], "w": v["w"]} for v in verses]},
@@ -412,9 +485,22 @@ def main():
         write(f"/quran/surah/{n}/index.html",
               surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch))
 
+    built = {n for n in range(1, 115)
+             if os.path.exists(os.path.join(ROOT, f"quran/data/surahs/{n}.json"))}
+
+    # search index over the surahs built so far
+    index = []
+    for n in sorted(built):
+        ch = by_n[n]
+        for v in surah_data(n, translations):
+            index.append({"k": v["k"], "s": ch["en"], "t": v["t"],
+                          "a": norm_ar(v["t"]), "e": v["tr"].get("20", "")})
+    write("/quran/data/search.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
+
+    juz_pages(chs)
+
     # index lists every surah; the ones built so far link, the rest say soon
-    existing = built
-    write("/quran/index.html", index_page(chs, existing, translations, tafsirs, reciters))
+    write("/quran/index.html", index_page(chs, built, translations, tafsirs, reciters))
 
 
 if __name__ == "__main__":
