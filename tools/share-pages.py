@@ -96,9 +96,10 @@ def build(n):
         if not os.path.exists(img_path):
             continue
         url = "%s/lesson-%s/%s/" % (BASE, nn, slug)
+        img_url = "%s/lesson-%s/%s?v=2" % (BASE, nn, filename)
         desc = "%s — %s. Seerah for children, with the lesson PDF and the English audio." % (heading, label)
         html = PAGE % dict(title=title, desc=desc, url=url,
-                           img="%s/lesson-%s/%s" % (BASE, nn, filename),
+                           img=img_url,
                            w=w, h=h, nn=nn, file=filename, heading="%s · %s" % (heading, label))
         d = os.path.join(SIRA, "lesson-%s" % nn, slug)
         os.makedirs(d, exist_ok=True)
