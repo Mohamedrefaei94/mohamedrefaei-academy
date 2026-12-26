@@ -48,7 +48,7 @@
     // the microphone: the reader sees the mushaf, the matcher sees plain text
     body.classList.add("img-mode");
     body.innerHTML = '<img class="iqp-img" src="/quran/pages/hafs/' + pad3(d.p) + '.webp" ' +
-      'alt="" width="654" height="960" decoding="async" fetchpriority="high">' +
+      'alt="" width="654" height="960" decoding="sync" fetchpriority="high">' +
       '<div class="iqp-words" aria-hidden="true">' + html + '</div>';
     $("#iqpPageNo").textContent = arNum(d.p);
     var meta = idx && idx.pages ? idx.pages[String(d.p)] : null;
