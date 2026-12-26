@@ -233,7 +233,7 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 """
 
 
-def ayah_html(v, surah_ar):
+def ayah_html(v, surah_ar, similar=False):
     num = v["k"].split(":")[1]
     words = "".join(
         f'<span class="w" data-a="{esc(w[2])}"><i>{esc(w[0])}</i>'
@@ -241,7 +241,7 @@ def ayah_html(v, surah_ar):
         for w in v["w"])
     default_tr = v["tr"].get("20") or next(iter(v["tr"].values()), "")
     similar_tab = ('        <button type="button" class="tab" data-t="similar">Similar verses</button>\n'
-                   if SIMILAR else "")
+                   if similar else "")
     q = urllib.parse.quote(v["t"][:40])
     return f"""    <article class="ayah" id="a{v['k'].replace(':','-')}" data-k="{v['k']}" data-p="{v['p']}" data-j="{v['j']}" data-h="{v['h']}">
       <div class="ay-words" dir="rtl">{words}{ayah_marker(num)}</div>
@@ -264,9 +264,9 @@ def ayah_html(v, surah_ar):
     </article>"""
 
 
-def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch):
+def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch, similar=False):
     n = ch["n"]
-    body_verses = "\n".join(ayah_html(v, ch["ar"]) for v in verses)
+    body_verses = "\n".join(ayah_html(v, ch["ar"], similar) for v in verses)
     bism = ""
     if ch["bismillah"]:
         bism = ('<p class="bismillah" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>')
@@ -416,6 +416,55 @@ def norm_ar(t):
     return "".join(out).translate(AR_NORM)
 
 
+def similar_verses(chs):
+    """Verses with similar wording, from the open Mutashabihat dataset (Waqar144/Quran_Mutashabihat_Data)."""
+    src_url = ("https://raw.githubusercontent.com/Waqar144/Quran_Mutashabihat_Data/"
+               "master/mutashabiha_data.json")
+    fp = os.path.join(CACHE, "mutashabiha.json")
+    if not os.path.exists(fp):
+        os.makedirs(CACHE, exist_ok=True)
+        req = urllib.request.Request(src_url, headers={"User-Agent": "mohamedrefaei.com quran builder"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            open(fp, "wb").write(r.read())
+    data = json.load(open(fp, encoding="utf-8"))
+    key_of, text_of = {}, {}
+    i = 0
+    for n in range(1, 115):
+        p = os.path.join(ROOT, f"quran/data/surahs/{n}.json")
+        if not os.path.exists(p):
+            continue
+        for v in json.load(open(p, encoding="utf-8"))["verses"]:
+            i += 1
+            key_of[i] = v["k"]
+            text_of[v["k"]] = v.get("t") or " ".join(w[0] for w in v.get("w", []))
+    if not key_of:
+        print("similar: no verse data yet, skipping")
+        return False
+    def nums(v):
+        return v if isinstance(v, list) else [v]
+
+    pairs = {}
+    for _juz, items in data.items():
+        for it in items:
+            srcs = [key_of[x] for x in nums(it["src"]["ayah"]) if x in key_of]
+            muts = [key_of[y] for m in it.get("muts", []) for y in nums(m["ayah"]) if y in key_of]
+            for a in srcs:
+                for b in muts:
+                    if b == a:
+                        continue
+                    pairs.setdefault(a, set()).add(b)
+                    pairs.setdefault(b, set()).add(a)
+    per_surah = {}
+    for a, bs in pairs.items():
+        n = int(a.split(":")[0])
+        rows = [{"k": b, "t": text_of.get(b, "")} for b in sorted(bs, key=lambda k: (int(k.split(":")[0]), int(k.split(":")[1])))]
+        per_surah.setdefault(n, {})[a] = rows
+    for n, obj in per_surah.items():
+        write(f"/quran/data/similar/{n}.json", json.dumps(obj, ensure_ascii=False, separators=(",", ":")))
+    print("similar: verses covered", len(pairs))
+    return True
+
+
 def _verse_marks():
     """(surah, ayah, page, juz, hizb) for every verse, read back from the built surah pages."""
     out = []
@@ -523,6 +572,16 @@ def main():
             results[n] = (verses, aud)
 
     for n in todo:
+        verses, aud = results[n]
+        write(f"/quran/data/surahs/{n}.json", json.dumps(
+            {"n": n, "translations": translations, "reciters": reciters, "audio": aud,
+             "verses": [{"k": v["k"], "tr": v["tr"], "w": v["w"]} for v in verses]},
+            ensure_ascii=False, separators=(",", ":")))
+
+    global SIMILAR
+    SIMILAR = similar_verses(chs) or os.path.isdir(os.path.join(ROOT, "quran/data/similar"))
+
+    for n in todo:
         ch = by_n[n]
         verses, aud = results[n]
         write(f"/quran/data/surahs/{n}.json", json.dumps(
@@ -532,7 +591,8 @@ def main():
         prev_ch = by_n.get(n - 1)
         next_ch = by_n.get(n + 1)
         write(f"/quran/surah/{n}/index.html",
-              surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch))
+              surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch,
+                         similar=os.path.exists(os.path.join(ROOT, f"quran/data/similar/{n}.json"))))
 
     built = {n for n in range(1, 115)
              if os.path.exists(os.path.join(ROOT, f"quran/data/surahs/{n}.json"))}

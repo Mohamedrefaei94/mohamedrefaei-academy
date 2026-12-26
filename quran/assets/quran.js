@@ -409,21 +409,26 @@
     });
   }
 
+  var similarMap = null;
   function openSimilar(ayah, panel, btn) {
     if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
     closePanels(ayah, btn);
     btn.classList.add("on");
     panel.hidden = false;
+    var key = ayah.dataset.k;
+    function render(map) {
+      var rows = map && map[key];
+      if (!rows || !rows.length) { panel.innerHTML = '<p class="muted">No similar-worded verses listed for this verse.</p>'; return; }
+      panel.innerHTML = "<h4>Verses with similar wording</h4>" + rows.map(function (s) {
+        return '<div class="tr-item"><a href="' + verseLink(s.k) + '">Quran ' + s.k + "</a><div class=\"ar\">" + s.t + "</div></div>";
+      }).join("");
+    }
+    if (similarMap) { render(similarMap); return; }
     panel.innerHTML = '<p class="muted">Loading similar verses…</p>';
-    fetch("/quran/data/similar/" + ayah.dataset.k.replace(":", "_") + ".json")
+    fetch("/quran/data/similar/" + surahN + ".json")
       .then(function (r) { if (!r.ok) throw new Error("none"); return r.json(); })
-      .then(function (d) {
-        if (!d || !d.length) { panel.innerHTML = '<p class="muted">No similar-worded verses found.</p>'; return; }
-        panel.innerHTML = "<h4>Verses with similar wording</h4>" + d.map(function (s) {
-          return '<div class="tr-item"><a href="' + verseLink(s.k) + '">Quran ' + s.k + "</a><div class=\"ar\">" + s.t + "</div></div>";
-        }).join("");
-      })
-      .catch(function () { panel.innerHTML = '<p class="muted">Not available for this verse yet.</p>'; });
+      .then(function (d) { similarMap = d; render(d); })
+      .catch(function () { panel.innerHTML = '<p class="muted">Similar verses are not published for this surah yet.</p>'; });
   }
 
   /* ---------------------------------------------------------------- index page */
