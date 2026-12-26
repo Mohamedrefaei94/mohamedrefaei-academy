@@ -1,0 +1,456 @@
+{
+ "n": 49,
+ "title": "الْهِجْرَةُ الثَّانِيَةُ إِلَى الْحَبَشَةِ وَكِتَابُ النَّجَاشِيِّ",
+ "titleEn": "The Second Migration to Abyssinia and the Letter to Najashi",
+ "subtitle": "الدَّرْسُ التَّاسِعُ وَالْأَرْبَعُونَ · الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitAr": "الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitEn": "Unit 2: The Beginning of the Call and the Pledges",
+ "intro": "لَمَّا اشْتَدَّ الْبَلَاءُ عَلَى الْمُسْلِمِينَ فِي مَكَّةَ خَرَجُوا الْهِجْرَةَ الثَّانِيَةَ إِلَى الْحَبَشَةِ، فَكَانُوا ثَلَاثَةً وَثَمَانِينَ رَجُلًا وَثَمَانِيَ عَشْرَةَ أَوْ تِسْعَ عَشْرَةَ امْرَأَةً، وَأَمِنُوا عِنْدَ النَّجَاشِيِّ. ثُمَّ بَعْدَ صُلْحِ الْحُدَيْبِيَةِ كَتَبَ إِلَيْهِ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَدْعُوهُ إِلَى الْإِسْلَامِ، فَوَضَعَ النَّجَاشِيُّ الْكِتَابَ عَلَى عَيْنِهِ، وَنَزَلَ عَنْ سَرِيرِهِ، وَأَسْلَمَ عَلَى يَدَيْ جَعْفَرِ بْنِ أَبِي طَالِبٍ.",
+ "introEn": "When the harm upon the Muslims in Makkah grew severe they went out in the second migration to Abyssinia: eighty-three men and eighteen or nineteen women, and they were safe with Najashi. Then after the treaty of Hudaybiyah the Prophet, peace be upon him, wrote to him calling him to Islam, and Najashi placed the letter on his eye, came down from his throne, and accepted Islam at the hands of Ja'far ibn Abi Talib.",
+ "vocab": [
+  [
+   "كِتَاب",
+   "مَا يُكْتَبُ وَيُبْعَثُ إِلَى غَيْرِكَ",
+   "a written message sent to someone far away",
+   "letter"
+  ],
+  [
+   "رَسُول",
+   "مَنْ يُبْعَثُ بِالْكِتَابِ أَوِ الْخَبَرِ",
+   "the one sent carrying a letter or news",
+   "messenger"
+  ],
+  [
+   "خَاتَم",
+   "مَا يُخْتَمُ بِهِ الْكِتَابُ",
+   "the ring pressed into wax to seal a letter",
+   "ring seal"
+  ],
+  [
+   "نَقْش",
+   "مَا يُكْتَبُ عَلَى الْخَاتَمِ",
+   "the words cut into the face of a seal",
+   "engraving"
+  ],
+  [
+   "أَصْحَمَة",
+   "اسْمُ النَّجَاشِيِّ مَلِكِ الْحَبَشَةِ",
+   "the personal name of the king of Abyssinia",
+   "Ashamah"
+  ],
+  [
+   "سَرِير",
+   "مَقْعَدُ الْمَلِكِ",
+   "the seat on which a king sits",
+   "throne"
+  ],
+  [
+   "سَفِينَة",
+   "مَا يُسَافَرُ بِهِ فِي الْبَحْرِ",
+   "the vessel that carries people over the sea",
+   "ship"
+  ],
+  [
+   "مُهَاجِر",
+   "مَنْ خَرَجَ مِنْ بَلَدِهِ لِحِفْظِ دِينِهِ",
+   "one who leaves his land to keep his religion safe",
+   "migrant"
+  ],
+  [
+   "جَوَاب",
+   "مَا يُرَدُّ بِهِ عَلَى الْكِتَابِ",
+   "what is written back in answer to a letter",
+   "reply"
+  ],
+  [
+   "مَوْلَى",
+   "مَنْ أُعْتِقَ مِنَ الرَّقِيقِ",
+   "a slave who has been set free",
+   "freed servant"
+  ]
+ ],
+ "elements": [
+  {
+   "t": "١. الْهِجْرَةُ الثَّانِيَةُ وَعَدَدُ الْمُهَاجِرِينَ",
+   "tEn": "1. The second migration and the number of migrants",
+   "p": [
+    "لَمَّا اشْتَدَّ الْبَلَاءُ عَلَى الْمُسْلِمِينَ فِي مَكَّةَ، وَسَطَتْ بِهِمْ عَشَائِرُهُمْ، وَعَزَّ عَلَى قُرَيْشٍ مَا بَلَغَهَا عَنْ حُسْنِ جِوَارِ النَّجَاشِيِّ،",
+    "أَشَارَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَلَى أَصْحَابِهِ بِالْهِجْرَةِ مَرَّةً أُخْرَى.",
+    "وَكَانَتْ هَذِهِ الْهِجْرَةُ أَشَقَّ مِنْ سَابِقَتِهَا، لِأَنَّ قُرَيْشًا تَيَقَّظَتْ لَهَا وَقَرَّرَتْ إِحْبَاطَهَا، لَكِنَّ الْمُسْلِمِينَ كَانُوا أَسْرَعَ.",
+    "وَهَاجَرَ فِيهَا ثَلَاثَةٌ وَثَمَانُونَ رَجُلًا، وَثَمَانِيَ عَشْرَةَ أَوْ تِسْعَ عَشْرَةَ امْرَأَةً."
+   ],
+   "pEn": [
+    "When the harm upon the Muslims in Makkah grew severe and their clans turned against them, and what reached Quraysh of Najashi's good protection galled them,",
+    "the Prophet, peace be upon him, directed his companions to migrate once more.",
+    "This migration was harder than the first, for Quraysh were now alert to it and decided to thwart it,",
+    "but the Muslims were faster. In it eighty-three men migrated, with eighteen or nineteen women."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٣||https://shamela.ws/book/9820/81",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٣||https://shamela.ws/book/9820/81",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٣||https://shamela.ws/book/9820/81",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٣||https://shamela.ws/book/9820/81"
+   ]
+  },
+  {
+   "t": "٢. أَمْنُ الْمُهَاجِرِينَ عِنْدَ النَّجَاشِيِّ",
+   "tEn": "2. The migrants' safety with Najashi",
+   "p": [
+    "أَقَامَ الْمُسْلِمُونَ فِي الْحَبَشَةِ فِي أَحْسَنِ جِوَارٍ، فَأَمِنُوا عَلَى أَنْفُسِهِمْ وَدِينِهِمْ عِنْدَ مَلِكٍ عَادِلٍ لَا يَظْلِمُ عِنْدَهُ أَحَدٌ.",
+    "وَلَمْ تَنْفَعْ مَعَ النَّجَاشِيِّ حُجَّةُ عَمْرِو بْنِ الْعَاصِ وَلَا هَدَايَا قُرَيْشٍ، فَرَدَّهُمْ خَائِبِينَ،",
+    "وَبَقِيَ الْمُهَاجِرُونَ فِي بِلَادِهِ آمِنِينَ إِلَى أَنْ فَتَحَ اللهُ لِلْمُسْلِمِينَ الْمَدِينَةَ."
+   ],
+   "pEn": [
+    "The Muslims stayed in Abyssinia under the best protection, safe for themselves and their religion with a just king with whom no one was wronged.",
+    "Neither Amr ibn al-As's argument nor Quraysh's gifts availed with Najashi, and he sent them back disappointed;",
+    "the migrants remained safe in his land until Allah opened Madinah for the Muslims."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٤||https://shamela.ws/book/9820/82",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٣||https://shamela.ws/book/9820/81",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٣||https://shamela.ws/book/9820/81"
+   ]
+  },
+  {
+   "t": "٣. مَكَاتَبَةُ الْمُلُوكِ بَعْدَ الْحُدَيْبِيَةِ",
+   "tEn": "3. Writing to the kings after Hudaybiyah",
+   "p": [
+    "فِي أَوَاخِرِ السَّنَةِ السَّادِسَةِ، حِينَ رَجَعَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنَ الْحُدَيْبِيَةِ، كَتَبَ إِلَى الْمُلُوكِ يَدْعُوهُمْ إِلَى الْإِسْلَامِ.",
+    "وَاخْتَارَ مِنْ أَصْحَابِهِ رُسُلًا لَهُمْ مَعْرِفَةٌ وَخِبْرَةٌ، وَأَرْسَلَهُمْ إِلَى الْمُلُوكِ،",
+    "وَكَانَ مِنْهُمْ عَمْرُو بْنُ أُمَيَّةَ الضَّمْرِيُّ رَضِيَ اللهُ عَنْهُ الَّذِي حَمَلَ كِتَابَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى النَّجَاشِيِّ."
+   ],
+   "pEn": [
+    "In the last part of the sixth year, when the Messenger of Allah, peace be upon him, returned from Hudaybiyah, he wrote to the kings calling them to Islam.",
+    "He chose from his companions messengers of knowledge and experience and sent them to the kings,",
+    "among them Amr ibn Umayyah ad-Damri, may Allah be pleased with him, who carried the Prophet's letter, peace be upon him, to Najashi."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٠||https://shamela.ws/book/9820/313",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٠||https://shamela.ws/book/9820/313",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٠||https://shamela.ws/book/9820/313"
+   ]
+  },
+  {
+   "t": "٤. الْخَاتَمُ الْفِضِّيُّ وَنَقْشُهُ",
+   "tEn": "4. The silver ring and its engraving",
+   "p": [
+    "وَلَمَّا أَرَادَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنْ يَكْتُبَ إِلَى هَؤُلَاءِ الْمُلُوكِ قِيلَ لَهُ: إِنَّهُمْ لَا يَقْبَلُونَ كِتَابًا إِلَّا وَعَلَيْهِ خَاتَمٌ.",
+    "فَاتَّخَذَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ خَاتَمًا مِنْ فِضَّةٍ،",
+    "نَقْشُهُ: «مُحَمَّدٌ رَسُولُ اللهِ»، وَكَانَ نَقْشُهُ ثَلَاثَةَ أَسْطُرٍ: مُحَمَّدٌ سَطْرٌ، وَرَسُولٌ سَطْرٌ، وَاللهُ سَطْرٌ."
+   ],
+   "pEn": [
+    "When the Prophet, peace be upon him, wanted to write to those kings it was said to him: they accept no letter unless it is sealed.",
+    "So the Prophet, peace be upon him, had a silver ring made, engraved:",
+    "Muhammad, the Messenger of Allah, and its engraving was three lines: Muhammad one line, Messenger one line, and Allah one line."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٠||https://shamela.ws/book/9820/313",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٥٨٧٢ — صَحِيحٌ||https://sunnah.com/bukhari:5872",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٥٨٧٢ — صَحِيحٌ||https://sunnah.com/bukhari:5872"
+   ]
+  },
+  {
+   "t": "٥. كِتَابُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى النَّجَاشِيِّ",
+   "tEn": "5. The Prophet's letter to Najashi",
+   "p": [
+    "وَالنَّجَاشِيُّ اسْمُهُ أَصْحَمَةُ بْنُ الْأَبْجَرِ،",
+    "كَتَبَ إِلَيْهِ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي آخِرِ سَنَةِ سِتٍّ أَوْ فِي الْمُحَرَّمِ سَنَةَ سَبْعٍ مِنَ الْهِجْرَةِ.",
+    "وَرَوَى الْبَيْهَقِيُّ عَنِ ابْنِ إِسْحَاقَ نَصَّ كِتَابٍ كَتَبَهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى النَّجَاشِيِّ،",
+    "فِيهِ: «هَذَا كِتَابٌ مِنْ مُحَمَّدٍ النَّبِيِّ إِلَى النَّجَاشِيِّ الْأَصْحَمِ عَظِيمِ الْحَبَشَةِ، سَلَامٌ عَلَى مَنِ اتَّبَعَ الْهُدَى،",
+    "وَآمَنَ بِاللهِ وَرَسُولِهِ، وَأَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ،",
+    "لَمْ يَتَّخِذْ صَاحِبَةً وَلَا وَلَدًا، وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، وَأَدْعُوكَ بِدِعَايَةِ الْإِسْلَامِ، فَإِنِّي أَنَا رَسُولُهُ،",
+    "فَأَسْلِمْ تَسْلَمْ»، ثُمَّ ذَكَرَ آيَةَ أَهْلِ الْكِتَابِ."
+   ],
+   "pEn": [
+    "Najashi's name was Ashamah ibn al-Abjar,",
+    "and the Prophet, peace be upon him, wrote to him at the end of the sixth year or in Muharram of the seventh year of the Hijrah.",
+    "Al-Bayhaqi reported from Ibn Ishaq the text of a letter the Prophet, peace be upon him, wrote to Najashi:",
+    "this is a letter from Muhammad the Prophet to Najashi Asham the ruler of Abyssinia; peace be on whoever follows guidance and believes in Allah and His messenger;",
+    "I bear witness that there is no god but Allah alone with no partner, He took no wife and no child,",
+    "and that Muhammad is His servant and messenger; I call you with the call of Islam, for I am His messenger, so submit and be safe;",
+    "then he mentioned the verse of the People of the Book."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٠||https://shamela.ws/book/9820/313",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٠||https://shamela.ws/book/9820/313",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢١||https://shamela.ws/book/9820/314",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢١||https://shamela.ws/book/9820/314",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢١||https://shamela.ws/book/9820/314",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢١||https://shamela.ws/book/9820/314",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢١||https://shamela.ws/book/9820/314"
+   ]
+  },
+  {
+   "t": "٦. أَثَرُ الْكِتَابِ فِي قَلْبِ النَّجَاشِيِّ",
+   "tEn": "6. The effect of the letter on Najashi's heart",
+   "p": [
+    "لَمَّا بَلَغَ عَمْرُو بْنُ أُمَيَّةَ الضَّمْرِيُّ بِكِتَابِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى النَّجَاشِيِّ أَخَذَهُ النَّجَاشِيُّ،",
+    "وَوَضَعَهُ عَلَى عَيْنِهِ، وَنَزَلَ عَنْ سَرِيرِهِ عَلَى الْأَرْضِ، وَأَسْلَمَ عَلَى يَدَيْ جَعْفَرِ بْنِ أَبِي طَالِبٍ رَضِيَ اللهُ عَنْهُ.",
+    "فَكَانَ تَوَاضُعُهُ وَإِنْصَافُهُ سَبَبًا لِهِدَايَتِهِ، وَلَمْ يَمْنَعْهُ مُلْكُهُ وَسَرِيرُهُ مِنْ قَبُولِ الْحَقِّ حِينَ عَرَفَهُ."
+   ],
+   "pEn": [
+    "When Amr ibn Umayyah ad-Damri brought the Prophet's letter, peace be upon him, to Najashi, he took it, placed it on his eye,",
+    "came down from his throne to the ground, and accepted Islam at the hands of Ja'far ibn Abi Talib, may Allah be pleased with him.",
+    "His humility and fairness were the cause of his guidance, and his kingdom and throne did not prevent him from accepting the truth when he knew it."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315"
+   ]
+  },
+  {
+   "t": "٧. جَوَابُ النَّجَاشِيِّ إِلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+   "tEn": "7. Najashi's reply to the Prophet, peace be upon him",
+   "p": [
+    "وَكَتَبَ النَّجَاشِيُّ إِلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِإِسْلَامِهِ، وَمِنْ جَوَابِهِ:",
+    "«إِلَى مُحَمَّدٍ رَسُولِ اللهِ مِنَ النَّجَاشِيِّ أَصْحَمَةَ،",
+    "سَلَامٌ عَلَيْكَ يَا نَبِيَّ اللهِ مِنَ اللهِ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ، أَمَّا بَعْدُ:",
+    "فَقَدْ بَلَغَنِي كِتَابُكَ يَا رَسُولَ اللهِ فِيمَا ذَكَرْتَ مِنْ أَمْرِ عِيسَى،",
+    "فَوَرَبِّ السَّمَاءِ وَالْأَرْضِ إِنَّ عِيسَى لَا يَزِيدُ عَلَى مَا ذَكَرْتَ تَفْرُوقًا، أَنَّهُ كَمَا قُلْتَ،",
+    "وَقَدْ عَرَفْنَا مَا بَعَثْتَ بِهِ إِلَيْنَا، وَقَدْ قَرَّبْنَا ابْنَ عَمِّكَ وَأَصْحَابَهُ،",
+    "وَأَشْهَدُ أَنَّكَ رَسُولُ اللهِ صَادِقًا مُصَدَّقًا، وَقَدْ بَايَعْتُكَ وَبَايَعْتُ ابْنَ عَمِّكَ، وَأَسْلَمْتُ عَلَى يَدَيْهِ لِلَّهِ رَبِّ الْعَالَمِينَ».",
+    "فَكَانَ هَذَا الْجَوَابُ شَهَادَةَ عَدْلٍ مِنْ مَلِكٍ عَظِيمٍ لِنَبِيِّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ،",
+    "وَفِيهِ أَنَّ الْحَقَّ يُعْرَفُ بِالْعَقْلِ وَالْإِنْصَافِ وَلَوْ خَالَفَ النَّاسُ."
+   ],
+   "pEn": [
+    "Najashi wrote to the Prophet, peace be upon him, with his acceptance of Islam, and part of his reply is:",
+    "to Muhammad the Messenger of Allah from Najashi Ashamah, peace be on you,",
+    "O prophet of Allah, from Allah, and the mercy of Allah and His blessings. Your letter has reached me,",
+    "O Messenger of Allah, about what you mentioned of the matter of Isa; by the Lord of heaven and earth,",
+    "Isa does not exceed what you said by a hair, he is as you said. We have known what you sent to us,",
+    "we have brought near your cousin and his companions, and I bear witness that you are the Messenger of Allah,",
+    "truthful and confirmed; I have given you allegiance and given allegiance to your cousin, and I accepted Islam at his hands for Allah, Lord of the worlds.",
+    "This reply was the testimony of a fair witness, a great king, for the prophet of Allah, peace be upon him,",
+    "and in it is that truth is known by reason and fairness even if people differ."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315"
+   ]
+  },
+  {
+   "t": "٨. رُجُوعُ جَعْفَرٍ وَوَفَاةُ النَّجَاشِيِّ",
+   "tEn": "8. Ja'far's return and Najashi's death",
+   "p": [
+    "كَانَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَدْ طَلَبَ مِنَ النَّجَاشِيِّ أَنْ يُرْسِلَ جَعْفَرًا وَمَنْ مَعَهُ مِنْ مُهَاجِرِي الْحَبَشَةِ،",
+    "فَأَرْسَلَهُمْ فِي سَفِينَتَيْنِ مَعَ عَمْرِو بْنِ أُمَيَّةَ الضَّمْرِيِّ، فَقَدِمُوا عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَهُوَ بِخَيْبَرَ.",
+    "وَتُوُفِّيَ النَّجَاشِيُّ فِي رَجَبٍ سَنَةَ تِسْعٍ مِنَ الْهِجْرَةِ بَعْدَ تَبُوكَ،",
+    "فَنَعَاهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَوْمَ وَفَاتِهِ وَصَلَّى عَلَيْهِ صَلَاةَ الْغَائِبِ مَعَ أَصْحَابِهِ."
+   ],
+   "pEn": [
+    "The Prophet, peace be upon him, had asked Najashi to send Ja'far and the migrants of Abyssinia with him,",
+    "so he sent them in two ships with Amr ibn Umayyah ad-Damri, and they came to the Prophet, peace be upon him, while he was at Khaybar.",
+    "Najashi died in Rajab of the ninth year of the Hijrah after Tabuk, and the Prophet,",
+    "peace be upon him, announced his death on the day he died and prayed the funeral prayer in his absence with his companions."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٧٧ — صَحِيحٌ||https://sunnah.com/bukhari:3877",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٧٧ — صَحِيحٌ||https://sunnah.com/bukhari:3877"
+   ]
+  }
+ ],
+ "ayahs": [
+  {
+   "key": "3:64",
+   "matnEn": "Say: O People of the Book, come to a word common between us: that we worship none but Allah, associate nothing with Him, and take not one another as lords besides Allah. If they turn away, say: bear witness that we are Muslims.",
+   "tafsir": "هَذِهِ الْآيَةُ كَتَبَهَا النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي كِتَابِهِ إِلَى النَّجَاشِيِّ وَغَيْرِهِ مِنْ أَهْلِ الْكِتَابِ، وَهِيَ دَعْوَةٌ إِلَى أَصْلٍ يَجْتَمِعُ عَلَيْهِ النَّاسُ: تَوْحِيدُ اللهِ وَحْدَهُ.",
+   "tafsirEn": "The Prophet, peace be upon him, wrote this verse in his letter to Najashi and others of the People of the Book; it is a call to a principle people can agree on: the oneness of Allah alone."
+  }
+ ],
+ "hadiths": [
+  {
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٥٨٧٢",
+   "grade": "الدَّرَجَةُ: صَحِيحٌ — أَخْرَجَهُ الْبُخَارِيُّ",
+   "matn": "عَنْ أَنَسِ بْنِ مَالِكٍ رَضِيَ اللهُ عَنْهُ: أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَرَادَ أَنْ يَكْتُبَ إِلَى قَوْمٍ أَوْ إِلَى أُنَاسٍ مِنَ الْعَجَمِ، فَقِيلَ لَهُ: إِنَّهُمْ لَا يَقْبَلُونَ كِتَابًا إِلَّا وَعَلَيْهِ خَاتَمٌ، فَاتَّخَذَ خَاتَمًا مِنْ فِضَّةٍ، نَقْشُهُ: مُحَمَّدٌ رَسُولُ اللهِ.",
+   "matnEn": "Anas ibn Malik, may Allah be pleased with him, said: the Messenger of Allah, peace be upon him, wanted to write to a people or to some non-Arabs, and it was said to him: they accept no letter unless it is sealed. So he had a silver ring made, engraved: Muhammad, the Messenger of Allah.",
+   "sharh": "فِيهِ أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَاعَى عَادَةَ النَّاسِ فِيمَا لَا يُخَالِفُ الشَّرْعَ، وَأَنَّهُ تَوَاضَعَ فَاتَّخَذَ خَاتَمًا مِنْ فِضَّةٍ لَا مِنْ ذَهَبٍ، وَفِيهِ أَنَّ الْكِتَابَ إِلَى الْمُلُوكِ يُخْتَمُ لِيُحْفَظَ وَيُوقَّرَ.",
+   "sharhEn": "In it the Prophet, peace be upon him, respected people's custom in what does not oppose the law, that he was humble and took a ring of silver not gold, and that a letter to kings is sealed so it is preserved and honoured."
+  }
+ ],
+ "sharh": [
+  "هَذَا الدَّرْسُ يَجْمَعُ أَمْرَيْنِ: الْهِجْرَةَ الثَّانِيَةَ إِلَى الْحَبَشَةِ، وَكِتَابَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى النَّجَاشِيِّ.",
+  "فِي الْهِجْرَةِ الثَّانِيَةِ خَرَجَ ثَلَاثَةٌ وَثَمَانُونَ رَجُلًا وَثَمَانِيَ عَشْرَةَ أَوْ تِسْعَ عَشْرَةَ امْرَأَةً، وَكَانَتْ أَشَقَّ مِنْ سَابِقَتِهَا لِأَنَّ قُرَيْشًا تَيَقَّظَتْ لَهَا، لَكِنَّ اللهَ يَسَّرَهَا لَهُمْ، وَأَقَامُوا فِي أَمْنِ النَّجَاشِيِّ.",
+  "ثُمَّ بَعْدَ صُلْحِ الْحُدَيْبِيَةِ كَتَبَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى الْمُلُوكِ، وَاتَّخَذَ خَاتَمًا مِنْ فِضَّةٍ نَقْشُهُ «مُحَمَّدٌ رَسُولُ اللهِ»، وَبَعَثَ كِتَابَهُ إِلَى النَّجَاشِيِّ مَعَ عَمْرِو بْنِ أُمَيَّةَ الضَّمْرِيِّ.",
+  "فَلَمَّا بَلَغَهُ الْكِتَابُ وَضَعَهُ عَلَى عَيْنِهِ، وَنَزَلَ عَنْ سَرِيرِهِ، وَأَسْلَمَ عَلَى يَدَيْ جَعْفَرٍ، وَكَتَبَ إِلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِإِسْلَامِهِ، ثُمَّ أَرْسَلَ جَعْفَرًا وَمَنْ مَعَهُ فِي سَفِينَتَيْنِ فَقَدِمُوا عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَهُوَ بِخَيْبَرَ، وَتُوُفِّيَ النَّجَاشِيُّ سَنَةَ تِسْعٍ وَصَلَّى عَلَيْهِ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ صَلَاةَ الْغَائِبِ."
+ ],
+ "sharhEn": [
+  "This lesson joins two matters: the second migration to Abyssinia, and the Prophet's letter, peace be upon him, to Najashi.",
+  "In the second migration eighty-three men went out with eighteen or nineteen women, and it was harder than the first because Quraysh were alert to it, but Allah made it easy for them, and they stayed in Najashi's safety.",
+  "Then after the treaty of Hudaybiyah the Prophet, peace be upon him, wrote to the kings, took a silver ring engraved 'Muhammad, the Messenger of Allah', and sent his letter to Najashi with Amr ibn Umayyah ad-Damri.",
+  "When the letter reached him he placed it on his eye, came down from his throne and accepted Islam at the hands of Ja'far; he wrote to the Prophet, peace be upon him, with his Islam, then sent Ja'far and those with him in two ships and they came to the Prophet, peace be upon him, while he was at Khaybar; Najashi died in the ninth year and the Prophet, peace be upon him, prayed the funeral prayer for him in his absence."
+ ],
+ "sharhSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٣||https://shamela.ws/book/9820/81",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٠||https://shamela.ws/book/9820/313",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٧٧ — صَحِيحٌ||https://sunnah.com/bukhari:3877"
+ ],
+ "benefits": [
+  "الْهِجْرَةُ الثَّانِيَةُ كَانَتْ أَشَقَّ، وَثَبَتَ فِيهَا الْمُسْلِمُونَ وَلَمْ يَرْجِعُوا عَنْ دِينِهِمْ.",
+  "الْمُسْلِمُونَ وَجَدُوا فِي الْحَبَشَةِ أَمْنًا وَعَدْلًا عِنْدَ مَلِكٍ لَا يَظْلِمُ عِنْدَهُ أَحَدٌ.",
+  "النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَتَبَ إِلَى الْمُلُوكِ يَدْعُوهُمْ إِلَى الْإِسْلَامِ، فَالدَّعْوَةُ لَا تَخْتَصُّ بِالضُّعَفَاءِ.",
+  "الْخَاتَمُ الْفِضِّيُّ نَقْشُهُ «مُحَمَّدٌ رَسُولُ اللهِ»، وَاتَّخَذَهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لِخَتْمِ الْكُتُبِ.",
+  "النَّجَاشِيُّ وَضَعَ الْكِتَابَ عَلَى عَيْنِهِ وَنَزَلَ عَنْ سَرِيرِهِ وَأَسْلَمَ، فَالتَّوَاضُعُ لِلْحَقِّ سَبَبُ الْهِدَايَةِ.",
+  "النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ صَلَّى عَلَى النَّجَاشِيِّ صَلَاةَ الْغَائِبِ، وَفِيهِ وَلَاءٌ بَيْنَ الْمُؤْمِنِينَ وَإِنْ بَعُدَتْ بِلَادُهُمْ."
+ ],
+ "benefitsEn": [
+  "The second migration was harder, and the Muslims stood firm in it and did not turn from their religion.",
+  "The Muslims found safety and justice in Abyssinia with a king with whom no one was wronged.",
+  "The Prophet, peace be upon him, wrote to kings calling them to Islam, for the call is not only for the weak.",
+  "The silver ring was engraved 'Muhammad, the Messenger of Allah', and the Prophet, peace be upon him, took it to seal letters.",
+  "Najashi placed the letter on his eye, came down from his throne and accepted Islam, for humility before the truth brings guidance.",
+  "The Prophet, peace be upon him, prayed the funeral prayer for Najashi in his absence, showing brotherhood among believers even across lands."
+ ],
+ "benefitsSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٣||https://shamela.ws/book/9820/81",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٤||https://shamela.ws/book/9820/82",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٠||https://shamela.ws/book/9820/313",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٥٨٧٢ — صَحِيحٌ||https://sunnah.com/bukhari:5872",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٧٧ — صَحِيحٌ||https://sunnah.com/bukhari:3877"
+ ],
+ "tarbiya": [
+  "أَقُولُ الْحَقَّ بِأَدَبٍ وَلِينٍ، فَإِنَّ الْكَلِمَةَ الطَّيِّبَةَ تَفْتَحُ الْقُلُوبَ.",
+  "أَتَوَاضَعُ لِلْحَقِّ وَلَوْ كُنْتُ فِي مَكَانٍ عَالٍ، كَمَا فَعَلَ النَّجَاشِيُّ.",
+  "أَشْكُرُ مَنْ آوَانِي وَأَعَانَنِي، وَأَدْعُو لَهُ بِالْخَيْرِ.",
+  "أُبَلِّغُ الْخَيْرَ لِكُلِّ النَّاسِ، وَلَا أَحْتَقِرُ أَحَدًا لِصِغَرِهِ أَوْ بُعْدِهِ."
+ ],
+ "tarbiyaEn": [
+  "I speak the truth with courtesy and gentleness, for a good word opens hearts.",
+  "I am humble before the truth even if I am in a high place, as Najashi was.",
+  "I thank those who sheltered and helped me, and pray for good for them.",
+  "I pass on good to all people, and I do not disdain anyone for being small or far."
+ ],
+ "tarbiyaSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٠||https://shamela.ws/book/9820/313",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٢||https://shamela.ws/book/9820/80",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٠||https://shamela.ws/book/9820/313"
+ ],
+ "questions": [
+  [
+   "كَمْ كَانَ عَدَدُ الْمُهَاجِرِينَ فِي الْهِجْرَةِ الثَّانِيَةِ؟",
+   "ثَلَاثَةً وَثَمَانِينَ رَجُلًا، وَثَمَانِيَ عَشْرَةَ أَوْ تِسْعَ عَشْرَةَ امْرَأَةً.",
+   "How many migrated in the second migration?",
+   "Eighty-three men, and eighteen or nineteen women."
+  ],
+  [
+   "لِمَاذَا كَانَتِ الْهِجْرَةُ الثَّانِيَةُ أَشَقَّ مِنَ الْأُولَى؟",
+   "لِأَنَّ قُرَيْشًا تَيَقَّظَتْ لَهَا وَقَرَّرَتْ إِحْبَاطَهَا، لَكِنَّ الْمُسْلِمِينَ كَانُوا أَسْرَعَ.",
+   "Why was the second migration harder than the first?",
+   "Because Quraysh were alert to it and decided to thwart it, but the Muslims were faster."
+  ],
+  [
+   "مَتَى كَتَبَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى الْمُلُوكِ؟",
+   "فِي أَوَاخِرِ السَّنَةِ السَّادِسَةِ بَعْدَ صُلْحِ الْحُدَيْبِيَةِ.",
+   "When did the Prophet, peace be upon him, write to the kings?",
+   "In the last part of the sixth year, after the treaty of Hudaybiyah."
+  ],
+  [
+   "لِمَاذَا اتَّخَذَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ خَاتَمًا؟",
+   "لِأَنَّ الْمُلُوكَ لَا يَقْبَلُونَ كِتَابًا إِلَّا وَعَلَيْهِ خَاتَمٌ.",
+   "Why did the Prophet, peace be upon him, take a ring?",
+   "Because kings accept no letter unless it is sealed."
+  ],
+  [
+   "مَا نَقْشُ خَاتَمِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟",
+   "«مُحَمَّدٌ رَسُولُ اللهِ»، وَكَانَ ثَلَاثَةَ أَسْطُرٍ.",
+   "What was engraved on the Prophet's ring, peace be upon him?",
+   "'Muhammad, the Messenger of Allah', in three lines."
+  ],
+  [
+   "مَا اسْمُ النَّجَاشِيِّ، وَمَنْ حَمَلَ إِلَيْهِ الْكِتَابَ؟",
+   "اسْمُهُ أَصْحَمَةُ بْنُ الْأَبْجَرِ، وَحَمَلَ الْكِتَابَ عَمْرُو بْنُ أُمَيَّةَ الضَّمْرِيُّ.",
+   "What was Najashi's name, and who carried the letter to him?",
+   "His name was Ashamah ibn al-Abjar, and Amr ibn Umayyah ad-Damri carried the letter."
+  ],
+  [
+   "مَاذَا فَعَلَ النَّجَاشِيُّ حِينَ بَلَغَهُ الْكِتَابُ؟",
+   "أَخَذَهُ وَوَضَعَهُ عَلَى عَيْنِهِ، وَنَزَلَ عَنْ سَرِيرِهِ عَلَى الْأَرْضِ، وَأَسْلَمَ عَلَى يَدَيْ جَعْفَرِ بْنِ أَبِي طَالِبٍ.",
+   "What did Najashi do when the letter reached him?",
+   "He took it, placed it on his eye, came down from his throne to the ground, and accepted Islam at the hands of Ja'far ibn Abi Talib."
+  ],
+  [
+   "مَاذَا قَالَ النَّجَاشِيُّ فِي جَوَابِهِ عَنْ عِيسَى عَلَيْهِ السَّلَامُ؟",
+   "قَالَ: إِنَّ عِيسَى لَا يَزِيدُ عَلَى مَا ذَكَرْتَ تَفْرُوقًا، أَنَّهُ كَمَا قُلْتَ.",
+   "What did Najashi say in his reply about Isa, peace be upon him?",
+   "He said: Isa does not exceed what you mentioned by a hair; he is as you said."
+  ],
+  [
+   "كَيْفَ رَجَعَ جَعْفَرٌ وَمَنْ مَعَهُ إِلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟",
+   "أَرْسَلَهُمُ النَّجَاشِيُّ فِي سَفِينَتَيْنِ مَعَ عَمْرِو بْنِ أُمَيَّةَ، فَقَدِمُوا عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَهُوَ بِخَيْبَرَ.",
+   "How did Ja'far and those with him return to the Prophet, peace be upon him?",
+   "Najashi sent them in two ships with Amr ibn Umayyah, and they came to the Prophet, peace be upon him, while he was at Khaybar."
+  ],
+  [
+   "مَتَى تُوُفِّيَ النَّجَاشِيُّ، وَمَاذَا فَعَلَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟",
+   "تُوُفِّيَ فِي رَجَبٍ سَنَةَ تِسْعٍ، فَنَعَاهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَصَلَّى عَلَيْهِ صَلَاةَ الْغَائِبِ.",
+   "When did Najashi die, and what did the Prophet, peace be upon him, do?",
+   "He died in Rajab of the ninth year, and the Prophet, peace be upon him, announced his death and prayed the funeral prayer for him in his absence."
+  ]
+ ],
+ "apply": "أَتَكَلَّمُ بِالْحَقِّ بِأَدَبٍ، وَأَتَوَاضَعُ لِمَنْ يُعَلِّمُنِي الْخَيْرَ، وَأَشْكُرُ مَنْ أَحْسَنَ إِلَيَّ.",
+ "applyEn": "I speak the truth with courtesy, I am humble before whoever teaches me good, and I thank those who were kind to me.",
+ "homework": "اكْتُبْ ثَلَاثَةَ أَسْطُرٍ: كَمْ كَانَ عَدَدُ الْمُهَاجِرِينَ فِي الْهِجْرَةِ الثَّانِيَةِ؟ وَمَا نَقْشُ خَاتَمِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟ وَمَاذَا فَعَلَ النَّجَاشِيُّ حِينَ بَلَغَهُ الْكِتَابُ؟",
+ "homeworkEn": "Write three lines: how many migrated in the second migration, what was engraved on the Prophet's ring, peace be upon him, and what did Najashi do when the letter reached him?",
+ "parentCard": "تَعَلَّمَ الطِّفْلُ الْهِجْرَةَ الثَّانِيَةَ إِلَى الْحَبَشَةِ (٨٣ رَجُلًا وَ١٨ أَوْ ١٩ امْرَأَةً)، وَكِتَابَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى النَّجَاشِيِّ بَعْدَ الْحُدَيْبِيَةِ، وَأَنَّ النَّجَاشِيَّ وَضَعَ الْكِتَابَ عَلَى عَيْنِهِ وَنَزَلَ عَنْ سَرِيرِهِ وَأَسْلَمَ، وَأَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ صَلَّى عَلَيْهِ صَلَاةَ الْغَائِبِ حِينَ مَاتَ.",
+ "parentCardEn": "The child learned about the second migration to Abyssinia (83 men and 18 or 19 women), the Prophet's letter, peace be upon him, to Najashi after Hudaybiyah, that Najashi placed the letter on his eye, came down from his throne and accepted Islam, and that the Prophet, peace be upon him, prayed the funeral prayer for him in his absence when he died.",
+ "refs": [
+  "سُورَةُ آلِ عِمْرَانَ، الْآيَةُ ٦٤||https://quran.com/3/64",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٥٨٧٢||https://sunnah.com/bukhari:5872",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٧٧||https://sunnah.com/bukhari:3877",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٣||https://shamela.ws/book/9820/81",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٠||https://shamela.ws/book/9820/313",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢١||https://shamela.ws/book/9820/314",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315"
+ ],
+ "refsEn": [
+  "Ali Imran, verse 64",
+  "Sahih al-Bukhari, hadith 5872",
+  "Sahih al-Bukhari, hadith 3877",
+  "Ar-Rahiq al-Makhtum, page 83",
+  "Ar-Rahiq al-Makhtum, page 320",
+  "Ar-Rahiq al-Makhtum, page 321",
+  "Ar-Rahiq al-Makhtum, page 322"
+ ],
+ "mindq": [
+  {
+   "q": "لِمَاذَا كَتَبَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى الْمُلُوكِ بَعْدَ الْحُدَيْبِيَةِ خَاصَّةً؟",
+   "qEn": "Why did the Prophet, peace be upon him, write to the kings after Hudaybiyah in particular?",
+   "a": "لِأَنَّ صُلْحَ الْحُدَيْبِيَةِ أَعْطَى الْمُسْلِمِينَ أَمْنًا وَفُرْصَةً لِنَشْرِ الدَّعْوَةِ، فَصَارَ الْكِتَابُ إِلَى الْمُلُوكِ مُمْكِنًا بَعْدَ أَنْ كَانَ النَّاسُ فِي حَرْبٍ. وَهَذَا يُعَلِّمُنَا أَنَّ الْمُسْلِمَ يَنْتَهِزُ فُرْصَةَ الْأَمْنِ لِنَشْرِ الْخَيْرِ، وَأَنَّ التَّخْطِيطَ وَالصَّبْرَ يُفْتَحُ بِهِمَا مَا لَا يُفْتَحُ بِالْعَجَلَةِ.",
+   "aEn": "Because the treaty of Hudaybiyah gave the Muslims safety and a chance to spread the call, so writing to kings became possible after people had been at war. This teaches us that a Muslim takes the opportunity of safety to spread good, and that planning and patience open what haste does not.",
+   "src": "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٠||https://shamela.ws/book/9820/313"
+  },
+  {
+   "q": "مَاذَا نَتَعَلَّمُ مِنْ نُزُولِ النَّجَاشِيِّ عَنْ سَرِيرِهِ وَوَضْعِهِ الْكِتَابَ عَلَى عَيْنِهِ؟",
+   "qEn": "What do we learn from Najashi coming down from his throne and placing the letter on his eye?",
+   "a": "نَتَعَلَّمُ أَنَّ التَّوَاضُعَ لِلْحَقِّ لَا يُنْقِصُ مِنْ قَدْرِ الْإِنْسَانِ، فَالنَّجَاشِيُّ كَانَ مَلِكًا عَظِيمًا فَنَزَلَ عَنْ سَرِيرِهِ لِكِتَابِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَاللهُ رَفَعَهُ بِذَلِكَ. وَالْكِبْرُ هُوَ الَّذِي يَمْنَعُ النَّاسَ مِنْ قَبُولِ الْحَقِّ، كَمَا فَعَلَ أَبُو جَهْلٍ وَمَنْ مَعَهُ.",
+   "aEn": "We learn that humility before the truth does not lower a person: Najashi was a great king and came down from his throne for the Prophet's letter, and Allah raised him by that. Pride is what prevents people from accepting the truth, as Abu Jahl and those with him did.",
+   "src": "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315"
+  },
+  {
+   "q": "كَيْفَ نَفْهَمُ أَنَّ الدَّعْوَةَ لِكُلِّ النَّاسِ وَلَيْسَتْ لِطَبَقَةٍ دُونَ أُخْرَى؟",
+   "qEn": "How do we understand that the call is for all people and not one class only?",
+   "a": "النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ دَعَا الْفُقَرَاءَ وَالْأَغْنِيَاءَ وَالْمُلُوكَ، وَكَتَبَ إِلَى النَّجَاشِيِّ وَقَيْصَرَ وَكِسْرَى، وَكَذَلِكَ أَرْسَلَ إِلَى قَبَائِلِ الْعَرَبِ. فَالدِّينُ لِلْجَمِيعِ، وَالْإِسْلَامُ لَا يَفْرُقُ بَيْنَ سَيِّدٍ وَخَادِمٍ، وَعَلَيْنَا أَنْ نُبَلِّغَ بِالْحِكْمَةِ وَلَا نَسْتَصْغِرَ أَحَدًا.",
+   "aEn": "The Prophet, peace be upon him, called the poor and the rich and the kings: he wrote to Najashi, Caesar and Chosroes, and likewise sent to the tribes of the Arabs. The religion is for all, Islam does not separate master from servant, and we must convey with wisdom and disdain no one.",
+   "src": "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٠||https://shamela.ws/book/9820/313"
+  },
+  {
+   "q": "مَا الْفَرْقُ بَيْنَ مُلْكِ النَّجَاشِيِّ وَمُلْكِ مَنْ كَذَّبَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنْ مُلُوكِ زَمَانِهِ؟",
+   "qEn": "What is the difference between Najashi's kingship and that of those kings of his time who rejected the Prophet, peace be upon him?",
+   "a": "النَّجَاشِيُّ سَمِعَ الْحَقَّ فَأَنْصَفَ وَأَسْلَمَ، فَبَقِيَ لَهُ مُلْكُهُ وَزَادَهُ اللهُ خَيْرًا، وَأَمَّا كِسْرَى فَمَزَّقَ الْكِتَابَ فَمَزَّقَ اللهُ مُلْكَهُ. فَالْعِبْرَةُ لَيْسَتْ فِي عَظَمَةِ الْمُلْكِ بَلْ فِي قَبُولِ الْحَقِّ، وَمَنْ تَوَاضَعَ لِلَّهِ رَفَعَهُ.",
+   "aEn": "Najashi heard the truth, was fair and accepted Islam, so his kingdom remained and Allah increased him in good; Chosroes tore the letter and Allah tore his kingdom. The lesson is not in the greatness of a kingdom but in accepting the truth, and whoever humbles himself for Allah, He raises him.",
+   "src": "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٣٢٢||https://shamela.ws/book/9820/315"
+  }
+ ]
+}

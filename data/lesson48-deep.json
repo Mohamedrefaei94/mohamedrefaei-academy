@@ -1,0 +1,427 @@
+{
+ "n": 48,
+ "title": "وَفْدُ الْجِنِّ وَاسْتِمَاعُهُمُ الْقُرْآنَ",
+ "titleEn": "The Delegation of the Jinn and Their Listening to the Qur'an",
+ "subtitle": "الدَّرْسُ الثَّامِنُ وَالْأَرْبَعُونَ · الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitAr": "الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitEn": "Unit 2: The Beginning of the Call and the Pledges",
+ "intro": "بَعْدَ خُرُوجِهِ مِنَ الطَّائِفِ أَقَامَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي وَادِي نَخْلَةَ أَيَّامًا، وَفِيهَا صَرَفَ اللهُ إِلَيْهِ نَفَرًا مِنَ الْجِنِّ يَسْتَمِعُونَ الْقُرْآنَ، فَلَمَّا سَمِعُوهُ قَالُوا: أَنْصِتُوا، ثُمَّ رَجَعُوا إِلَى قَوْمِهِمْ مُنْذِرِينَ، وَأَخْبَرَ اللهُ نَبِيَّهُ بِذَلِكَ فِي سُورَةِ الْأَحْقَافِ وَسُورَةِ الْجِنِّ.",
+ "introEn": "After leaving Ta'if the Prophet, peace be upon him, stayed some days in the valley of Nakhlah, and there Allah turned a group of the jinn towards him to listen to the Qur'an. When they heard it they said: be silent; then they returned to their people as warners, and Allah told His prophet of that in Surah al-Ahqaf and Surah al-Jinn.",
+ "vocab": [
+  [
+   "جِنّ",
+   "خَلْقٌ مِنْ خَلْقِ اللهِ لَا نَرَاهُمْ",
+   "beings Allah created that we cannot see",
+   "jinn"
+  ],
+  [
+   "نَفَر",
+   "جَمَاعَةٌ قَلِيلَةٌ مِنَ النَّاسِ أَوْ مِنَ الْجِنِّ",
+   "a small number of people or of jinn",
+   "group"
+  ],
+  [
+   "أَنْصِتُوا",
+   "اسْتَمِعُوا بِسُكُونٍ وَلَا تَتَكَلَّمُوا",
+   "listen quietly without speaking",
+   "be silent"
+  ],
+  [
+   "مُنْذِرِين",
+   "مُخَوِّفِينَ يُحَذِّرُونَ قَوْمَهُمْ",
+   "those who warn their people of what is coming",
+   "warners"
+  ],
+  [
+   "رُشْد",
+   "الْهُدَى وَالصَّوَابُ",
+   "the right way that keeps a person from error",
+   "right guidance"
+  ],
+  [
+   "عَجَب",
+   "أَمْرٌ يُعْجِبُ مَنْ يَسْمَعُهُ",
+   "something so strange that it makes the hearer marvel",
+   "wondrous"
+  ],
+  [
+   "وَادِي",
+   "مَا بَيْنَ جَبَلَيْنِ مِنْ أَرْضٍ",
+   "the low ground between two mountains",
+   "valley"
+  ],
+  [
+   "وَفْد",
+   "جَمَاعَةٌ تَأْتِي إِلَى غَيْرِهَا",
+   "a group that comes to another people as visitors",
+   "delegation"
+  ],
+  [
+   "إِنْصَات",
+   "الِاسْتِمَاعُ بِسُكُونٍ",
+   "listening with full quietness",
+   "listening quietly"
+  ],
+  [
+   "تَصْدِيق",
+   "الْإِيمَانُ بِمَا سَمِعَهُ وَاعْتِقَادُ صِدْقِهِ",
+   "believing what he heard and holding it true",
+   "affirmation"
+  ]
+ ],
+ "elements": [
+  {
+   "t": "١. إِقَامَةٌ فِي وَادِي نَخْلَةَ",
+   "tEn": "1. A stay in the valley of Nakhlah",
+   "p": [
+    "بَعْدَ أَنْ أَمَّنَ اللهُ نَبِيَّهُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِمَلَكِ الْجِبَالِ وَاطْمَأَنَّ قَلْبُهُ،",
+    "تَقَدَّمَ فِي طَرِيقِ مَكَّةَ حَتَّى بَلَغَ وَادِي نَخْلَةَ، فَأَقَامَ فِيهِ أَيَّامًا.",
+    "وَفِي وَادِي نَخْلَةَ مَوْضِعَانِ يَصْلُحَانِ لِلْإِقَامَةِ: السَّيْلُ الْكَبِيرُ وَالزَّيْمَةُ، لِمَا بِهِمَا مِنَ الْمَاءِ وَالْخِصْبِ."
+   ],
+   "pEn": [
+    "After Allah reassured His prophet, peace be upon him, with the angel of the mountains and his heart was at peace,",
+    "he went on the road to Makkah until he reached the valley of Nakhlah and stayed there some days.",
+    "In the valley of Nakhlah are two places fit for staying, as-Sayl al-Kabir and az-Zaymah, because of their water and fertility."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113"
+   ]
+  },
+  {
+   "t": "٢. نَفَرٌ مِنَ الْجِنِّ يَسْتَمِعُونَ الْقُرْآنَ",
+   "tEn": "2. A group of the jinn listening to the Qur'an",
+   "p": [
+    "وَفِي أَثْنَاءِ إِقَامَتِهِ هُنَاكَ بَعَثَ اللهُ إِلَيْهِ نَفَرًا مِنَ الْجِنِّ، فَسَمِعُوا الْقُرْآنَ وَهُوَ يَقْرَأُ.",
+    "قَالَ اللهُ تَعَالَى: ﴿وَإِذْ صَرَفْنَا إِلَيْكَ نَفَرًا مِنَ الْجِنِّ يَسْتَمِعُونَ الْقُرْآنَ فَلَمَّا حَضَرُوهُ قَالُوا أَنْصِتُوا فَلَمَّا قُضِيَ وَلَّوْا إِلَى قَوْمِهِمْ مُنْذِرِينَ﴾."
+   ],
+   "pEn": [
+    "During his stay there Allah sent to him a group of the jinn, and they heard the Qur'an as he was reciting it.",
+    "Allah said: and when We turned towards you a group of the jinn listening to the Qur'an, when they attended it they said: be silent; then when it was finished they went back to their people as warners."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113",
+    "سُورَةُ الْأَحْقَافِ، الْآيَةُ ٢٩||https://quran.com/46/29"
+   ]
+  },
+  {
+   "t": "٣. لَمْ يَعْلَمِ النَّبِيُّ بِحُضُورِهِمْ",
+   "tEn": "3. The Prophet did not know of their presence",
+   "p": [
+    "مِنْ سِيَاقِ الْآيَاتِ وَالرِّوَايَاتِ يَتَبَيَّنُ أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَمْ يَعْلَمْ بِحُضُورِ ذَلِكَ النَّفَرِ مِنَ الْجِنِّ،",
+    "وَإِنَّمَا عَلِمَ حِينَ أَطْلَعَهُ اللهُ عَلَيْهِ بِهَذِهِ الْآيَاتِ.",
+    "وَقَدْ رَوَى الْبُخَارِيُّ عَنْ عَبْدِ اللهِ بْنِ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ أَنَّ الَّذِي آذَنَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِهِمْ شَجَرَةٌ،",
+    "فَكَانَ عِلْمُهُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنْ عِنْدِ اللهِ لَا مِنْ عِنْدِ نَفْسِهِ."
+   ],
+   "pEn": [
+    "From the context of the verses and reports it is clear that the Prophet, peace be upon him, did not know of the presence of that group of the jinn,",
+    "and knew only when Allah informed him of it through these verses.",
+    "Al-Bukhari reported from Abdullah ibn Mas'ud, may Allah be pleased with him, that what informed the Prophet, peace be upon him, about them was a tree,",
+    "so his knowledge, peace be upon him, was from Allah, not from himself."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٩ — صَحِيحٌ||https://sunnah.com/bukhari:3859",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٩ — صَحِيحٌ||https://sunnah.com/bukhari:3859"
+   ]
+  },
+  {
+   "t": "٤. رُجُوعُهُمْ إِلَى قَوْمِهِمْ مُنْذِرِينَ",
+   "tEn": "4. They return to their people as warners",
+   "p": [
+    "لَمْ يَكْتَفِ الْجِنُّ بِأَنْ سَمِعُوا، بَلْ رَجَعُوا إِلَى قَوْمِهِمْ يُحَذِّرُونَهُمْ وَيَدْعُونَهُمْ إِلَى الْإِيمَانِ.",
+    "قَالُوا: ﴿يَا قَوْمَنَا إِنَّا سَمِعْنَا كِتَابًا أُنْزِلَ مِنْ بَعْدِ مُوسَى مُصَدِّقًا لِمَا بَيْنَ يَدَيْهِ يَهْدِي إِلَى الْحَقِّ وَإِلَى طَرِيقٍ مُسْتَقِيمٍ﴾."
+   ],
+   "pEn": [
+    "The jinn did not stop at hearing; they returned to their people warning them and calling them to faith.",
+    "They said: O our people, we have heard a Book sent down after Musa, confirming what was before it, guiding to the truth and to a straight path."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113",
+    "سُورَةُ الْأَحْقَافِ، الْآيَةُ ٣٠||https://quran.com/46/30"
+   ]
+  },
+  {
+   "t": "٥. سُورَةُ الْجِنِّ تُحَدِّثُ عَنْهُمْ",
+   "tEn": "5. Surah al-Jinn speaks of them",
+   "p": [
+    "وَنَزَلَتْ سُورَةُ الْجِنِّ تُخْبِرُ عَنْ هَذَا الْحَدَثِ، فَقَالَ اللهُ تَعَالَى: ﴿قُلْ أُوحِيَ إِلَيَّ أَنَّهُ اسْتَمَعَ نَفَرٌ مِنَ الْجِنِّ فَقَالُوا إِنَّا سَمِعْنَا قُرْآنًا عَجَبًا﴾.",
+    "﴿يَهْدِي إِلَى الرُّشْدِ فَآمَنَّا بِهِ وَلَنْ نُشْرِكَ بِرَبِّنَا أَحَدًا﴾،",
+    "فَاعْتَرَفُوا أَنَّ الْقُرْآنَ يَهْدِي إِلَى الرُّشْدِ، وَأَعْلَنُوا إِيمَانَهُمْ وَتَوْحِيدَهُمْ."
+   ],
+   "pEn": [
+    "Surah al-Jinn was revealed telling of this event: say, it has been revealed to me that a group of the jinn listened and said: we have heard a wondrous Qur'an.",
+    "It guides to right guidance, so we believed in it and will never associate anyone with our Lord;",
+    "they acknowledged that the Qur'an guides to right guidance and declared their faith and their oneness of Allah."
+   ],
+   "pSrc": [
+    "سُورَةُ الْجِنِّ، الْآيَةُ ١||https://quran.com/72/1",
+    "سُورَةُ الْجِنِّ، الْآيَةُ ٢||https://quran.com/72/2",
+    "سُورَةُ الْجِنِّ، الْآيَةُ ٢||https://quran.com/72/2"
+   ]
+  },
+  {
+   "t": "٦. الْقُرْآنُ يُغَيِّرُ الْقُلُوبَ",
+   "tEn": "6. The Qur'an changes hearts",
+   "p": [
+    "هَؤُلَاءِ الْجِنُّ سَمِعُوا الْقُرْآنَ مَرَّةً وَاحِدَةً، فَمَا خَرَجُوا مِنْ مَكَانِهِمْ حَتَّى آمَنُوا وَصَارُوا دُعَاةً إِلَى اللهِ.",
+    "فَالْقُرْآنُ كَلَامُ اللهِ، فِيهِ مِنَ الْهُدَى وَالنُّورِ مَا يُغَيِّرُ الْقَلْبَ إِذَا سَمِعَهُ بِصِدْقٍ،",
+    "وَلَوْ كَانَ السَّامِعُ مِنْ غَيْرِ الْإِنْسِ، فَكَيْفَ بِالْإِنْسَانِ الَّذِي يَقْرَأُهُ وَيَتَدَبَّرُهُ؟"
+   ],
+   "pEn": [
+    "These jinn heard the Qur'an once, and did not leave their place until they believed and became callers to Allah.",
+    "The Qur'an is the speech of Allah; in it is guidance and light that changes the heart when it is heard sincerely,",
+    "even if the hearer is not of mankind, so how much more the human who recites it and reflects on it."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113",
+    "اسْتِنْبَاطًا مِنَ السِّيرَةِ||",
+    "اسْتِنْبَاطًا مِنَ السِّيرَةِ||"
+   ]
+  },
+  {
+   "t": "٧. وَفْدُ الْجِنِّ بَعْدَ ذَلِكَ",
+   "tEn": "7. Later delegations of the jinn",
+   "p": [
+    "كَانَ حُضُورُهُمْ هَذَا لِأَوَّلِ مَرَّةٍ، وَيَقْتَضِي سِيَاقُ الرِّوَايَاتِ أَنَّهُمْ وَفَدُوا بَعْدَ ذَلِكَ مِرَارًا،",
+    "وَأَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَلَّمَهُمْ بَعْدُ وَقَرَأَ عَلَيْهِمْ.",
+    "وَكَانَ هَذَا نَصْرًا آخَرَ أَمَدَّ اللهُ بِهِ نَبِيَّهُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنْ جُنُودِهِ الَّتِي لَا يَعْلَمُهَا إِلَّا هُوَ، بَعْدَ أَنْ خَرَجَ مِنَ الطَّائِفِ مَطْرُودًا."
+   ],
+   "pEn": [
+    "Their coming this time was the first, and the reports indicate that they came as delegations many times after that,",
+    "and that the Prophet, peace be upon him, spoke to them later and recited to them.",
+    "This was another victory with which Allah supported His prophet, peace be upon him, from His soldiers that none knows but Him, after he had left Ta'if driven away."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113"
+   ]
+  },
+  {
+   "t": "٨. مَاذَا نَتَعَلَّمُ؟",
+   "tEn": "8. What we learn",
+   "p": [
+    "نَتَعَلَّمُ أَنَّ الدَّعْوَةَ إِلَى اللهِ لَا تَتَوَقَّفُ عَلَى إِيمَانِ النَّاسِ،",
+    "فَقَدْ خَرَجَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنَ الطَّائِفِ مَطْرُودًا، فَفَتَحَ اللهُ لَهُ بَابًا مِنْ عَالَمٍ آخَرَ.",
+    "وَنَتَعَلَّمُ أَنَّ الْقُرْآنَ أَعْظَمُ مَا يُصْلِحُ الْقُلُوبَ،",
+    "فَنُحْسِنُ الِاسْتِمَاعَ إِلَيْهِ وَنَتَدَبَّرُهُ،",
+    "وَنَتَعَلَّمُ أَنَّ مَنْ عَرَفَ الْحَقَّ بَادَرَ إِلَى الدَّعْوَةِ إِلَيْهِ كَمَا فَعَلَ الْجِنُّ مَعَ قَوْمِهِمْ."
+   ],
+   "pEn": [
+    "We learn that calling to Allah does not depend on people accepting:",
+    "the Prophet, peace be upon him, left Ta'if driven away, and Allah opened for him a door from another world.",
+    "We learn that the Qur'an is the greatest thing that sets hearts right,",
+    "so we listen to it well and reflect on it;",
+    "and we learn that whoever knows the truth hastens to call others to it, as the jinn did with their people."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113",
+    "اسْتِنْبَاطًا مِنَ السِّيرَةِ||",
+    "اسْتِنْبَاطًا مِنَ السِّيرَةِ||",
+    "اسْتِنْبَاطًا مِنَ السِّيرَةِ||"
+   ]
+  }
+ ],
+ "ayahs": [
+  {
+   "key": "46:29",
+   "matnEn": "And when We turned towards you a group of the jinn listening to the Qur'an, when they attended it they said: be silent. Then when it was finished they went back to their people as warners.",
+   "tafsir": "فِيهِ أَنَّ اللهَ هُوَ الَّذِي صَرَفَ الْجِنَّ إِلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَأَنَّهُمْ أَمَرُوا بَعْضَهُمْ بِالْإِنْصَاتِ حِينَ سَمِعُوا الْقُرْآنَ، ثُمَّ رَجَعُوا إِلَى قَوْمِهِمْ مُنْذِرِينَ.",
+   "tafsirEn": "In it is that Allah is the One who turned the jinn towards the Prophet, peace be upon him, that they told one another to be silent when they heard the Qur'an, and that they returned to their people as warners."
+  },
+  {
+   "key": "72:1",
+   "matnEn": "Say: it has been revealed to me that a group of the jinn listened and said: we have heard a wondrous Qur'an.",
+   "tafsir": "سُورَةُ الْجِنِّ تُخْبِرُ عَنْ هَذَا الْحَدَثِ، وَفِيهَا أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَلِمَ بِهِ بِالْوَحْيِ، وَأَنَّ الْجِنَّ تَعَجَّبُوا مِنْ هَذَا الْقُرْآنِ وَأَقْبَلُوا عَلَيْهِ.",
+   "tafsirEn": "Surah al-Jinn tells of this event, that the Prophet, peace be upon him, learned of it by revelation, and that the jinn marvelled at this Qur'an and turned to it."
+  }
+ ],
+ "hadiths": [
+  {
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٩",
+   "grade": "الدَّرَجَةُ: صَحِيحٌ — أَخْرَجَهُ الْبُخَارِيُّ",
+   "matn": "عَنْ مَعْنِ بْنِ عَبْدِ الرَّحْمَنِ قَالَ: سَأَلْتُ مَسْرُوقًا: مَنْ آذَنَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِالْجِنِّ لَيْلَةَ اسْتَمَعُوا الْقُرْآنَ؟ فَقَالَ: حَدَّثَنِي أَبُوكَ يَعْنِي عَبْدَ اللهِ بْنَ مَسْعُودٍ أَنَّهُ آذَنَتْ بِهِمْ شَجَرَةٌ.",
+   "matnEn": "Ma'n ibn Abd al-Rahman said: I asked Masruq, who informed the Prophet, peace be upon him, about the jinn on the night they heard the Qur'an? He said: your father, meaning Abdullah ibn Mas'ud, told me that a tree informed him about them.",
+   "sharh": "فِيهِ أَنَّ عِلْمَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِحُضُورِ الْجِنِّ كَانَ بِإِخْبَارِ اللهِ لَهُ، لَا بِمُشَاهَدَةٍ مِنْهُ، وَفِيهِ أَنَّ اللهَ يُطْلِعُ نَبِيَّهُ عَلَى مَا يَشَاءُ مِنْ أُمُورِ الْغَيْبِ، وَأَنَّ عَالَمَ الْجِنِّ عَالَمٌ حَقِيقِيٌّ يَسْمَعُ وَيُؤْمِنُ وَيُنْذِرُ.",
+   "sharhEn": "In it is that the Prophet's, peace be upon him, knowledge of the jinn's presence came by Allah informing him, not by his own seeing; in it is that Allah informs His prophet of whatever He wills of unseen matters, and that the world of the jinn is real: it hears, believes and warns."
+  }
+ ],
+ "sharh": [
+  "هَذَا الدَّرْسُ يُبَيِّنُ حَدَثًا عَظِيمًا بَعْدَ الطَّائِفِ: أَقَامَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي وَادِي نَخْلَةَ أَيَّامًا، وَفِيهَا صَرَفَ اللهُ إِلَيْهِ نَفَرًا مِنَ الْجِنِّ يَسْتَمِعُونَ الْقُرْآنَ.",
+  "فَلَمَّا حَضَرُوا قَالُوا: أَنْصِتُوا، وَاسْتَمَعُوا إِلَى الْقُرْآنِ بِسُكُونٍ، ثُمَّ لَمْ يَكْتَفُوا بِالسَّمَاعِ بَلْ رَجَعُوا إِلَى قَوْمِهِمْ مُنْذِرِينَ يَدْعُونَهُمْ إِلَى الْإِيمَانِ.",
+  "وَلَمْ يَعْلَمِ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِحُضُورِهِمْ حَتَّى أَطْلَعَهُ اللهُ عَلَيْهِ، فَنَزَلَتْ آيَاتُ سُورَةِ الْأَحْقَافِ وَسُورَةِ الْجِنِّ، وَرَوَى الْبُخَارِيُّ عَنِ ابْنِ مَسْعُودٍ أَنَّ الَّذِي آذَنَهُ بِهِمْ شَجَرَةٌ.",
+  "وَكَانَ هَذَا نَصْرًا مِنَ اللهِ لِنَبِيِّهِ بَعْدَ أَنْ خَرَجَ مِنَ الطَّائِفِ مَطْرُودًا، وَدَلِيلًا عَلَى أَنَّ الْقُرْآنَ يُغَيِّرُ الْقُلُوبَ، وَأَنَّ الدَّعْوَةَ لَا تَتَوَقَّفُ عَلَى إِيمَانِ النَّاسِ."
+ ],
+ "sharhEn": [
+  "This lesson shows a great event after Ta'if: the Prophet, peace be upon him, stayed some days in the valley of Nakhlah, and there Allah turned a group of the jinn towards him to listen to the Qur'an.",
+  "When they attended they said: be silent, and listened to the Qur'an quietly; then they did not stop at hearing but returned to their people as warners calling them to faith.",
+  "The Prophet, peace be upon him, did not know of their presence until Allah informed him, and the verses of Surah al-Ahqaf and Surah al-Jinn were revealed; al-Bukhari reported from Ibn Mas'ud that what informed him of them was a tree.",
+  "This was a victory from Allah for His prophet after he left Ta'if driven away, and a proof that the Qur'an changes hearts and that the call does not depend on people accepting."
+ ],
+ "sharhSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113",
+  "سُورَةُ الْأَحْقَافِ، الْآيَةُ ٢٩||https://quran.com/46/29",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٩ — صَحِيحٌ||https://sunnah.com/bukhari:3859",
+  "سُورَةُ الْجِنِّ، الْآيَةُ ١||https://quran.com/72/1"
+ ],
+ "benefits": [
+  "اللهُ يَصْرِفُ إِلَى دِينِهِ مَنْ يَشَاءُ، وَلَوْ كَانَ مِنْ عَالَمٍ لَا نَرَاهُ.",
+  "الْإِنْصَاتُ لِلْقُرْآنِ أَوَّلُ طَرِيقِ الْهِدَايَةِ، وَالْجِنُّ أَمَرُوا بِهِ أَنْفُسَهُمْ.",
+  "مَنْ سَمِعَ الْقُرْآنَ بِقَلْبٍ صَادِقٍ آمَنَ بِهِ، فَهُوَ هُدًى وَنُورٌ.",
+  "عِلْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِالْغَيْبِ مِنْ عِنْدِ اللهِ وَحْدَهُ، لَا مِنْ عِنْدِ نَفْسِهِ.",
+  "مَنْ عَرَفَ الْحَقَّ بَادَرَ إِلَى دَعْوَةِ قَوْمِهِ كَمَا فَعَلَ الْجِنُّ.",
+  "دَعْوَةُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَا تَتَوَقَّفُ، وَاللهُ يَفْتَحُ أَبْوَابًا لَا يَحْتَسِبُهَا الْعَبْدُ."
+ ],
+ "benefitsEn": [
+  "Allah turns to His religion whom He wills, even from a world we do not see.",
+  "Listening quietly to the Qur'an is the first road to guidance, and the jinn told one another to do it.",
+  "Whoever hears the Qur'an with a sincere heart believes in it, for it is guidance and light.",
+  "The Prophet's, peace be upon him, knowledge of the unseen is from Allah alone, not from himself.",
+  "Whoever knows the truth hastens to call his people to it, as the jinn did.",
+  "The call of the Prophet, peace be upon him, does not stop, and Allah opens doors the servant does not expect."
+ ],
+ "benefitsSrc": [
+  "سُورَةُ الْأَحْقَافِ، الْآيَةُ ٢٩||https://quran.com/46/29",
+  "سُورَةُ الْأَحْقَافِ، الْآيَةُ ٢٩||https://quran.com/46/29",
+  "سُورَةُ الْجِنِّ، الْآيَةُ ٢||https://quran.com/72/2",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٩ — صَحِيحٌ||https://sunnah.com/bukhari:3859",
+  "سُورَةُ الْأَحْقَافِ، الْآيَةُ ٣٠||https://quran.com/46/30",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113"
+ ],
+ "tarbiya": [
+  "أُنْصِتُ إِلَى الْقُرْآنِ بِسُكُونٍ وَقَلْبٍ حَاضِرٍ.",
+  "أُبَلِّغُ الْخَيْرَ لِمَنْ حَوْلِي كَمَا بَلَّغَ الْجِنُّ قَوْمَهُمْ.",
+  "لَا أَيْأَسُ إِذَا لَمْ يَقْبَلِ النَّاسُ نُصْحِي، فَاللهُ يَهْدِي مَنْ يَشَاءُ.",
+  "أَعْلَمُ أَنَّ اللهَ يَعْلَمُ مَا لَا أَعْلَمُ، فَأَتَوَكَّلُ عَلَيْهِ وَأُطِيعُهُ."
+ ],
+ "tarbiyaEn": [
+  "I listen to the Qur'an quietly with a present heart.",
+  "I pass on good to those around me as the jinn passed it to their people.",
+  "I do not despair if people do not accept my advice, for Allah guides whom He wills.",
+  "I know that Allah knows what I do not know, so I rely on Him and obey Him."
+ ],
+ "tarbiyaSrc": [
+  "سُورَةُ الْأَحْقَافِ، الْآيَةُ ٢٩||https://quran.com/46/29",
+  "سُورَةُ الْأَحْقَافِ، الْآيَةُ ٣٠||https://quran.com/46/30",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٩ — صَحِيحٌ||https://sunnah.com/bukhari:3859"
+ ],
+ "questions": [
+  [
+   "أَيْنَ أَقَامَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَعْدَ خُرُوجِهِ مِنَ الطَّائِفِ؟",
+   "فِي وَادِي نَخْلَةَ.",
+   "Where did the Prophet, peace be upon him, stay after leaving Ta'if?",
+   "In the valley of Nakhlah."
+  ],
+  [
+   "مَنْ صَرَفَ اللهُ إِلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي وَادِي نَخْلَةَ؟",
+   "نَفَرًا مِنَ الْجِنِّ يَسْتَمِعُونَ الْقُرْآنَ.",
+   "Whom did Allah turn towards the Prophet, peace be upon him, in the valley of Nakhlah?",
+   "A group of the jinn listening to the Qur'an."
+  ],
+  [
+   "مَاذَا قَالَ الْجِنُّ حِينَ حَضَرُوا الْقُرْآنَ؟",
+   "قَالُوا: أَنْصِتُوا.",
+   "What did the jinn say when they attended the Qur'an?",
+   "They said: be silent."
+  ],
+  [
+   "إِلَى أَيْنَ رَجَعَ الْجِنُّ بَعْدَ السَّمَاعِ، وَبِمَاذَا؟",
+   "رَجَعُوا إِلَى قَوْمِهِمْ مُنْذِرِينَ يَدْعُونَهُمْ إِلَى الْإِيمَانِ.",
+   "Where did the jinn return after hearing, and with what?",
+   "They returned to their people as warners calling them to faith."
+  ],
+  [
+   "هَلْ عَلِمَ النَّبُّي صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِحُضُورِهِمْ حِينَ حَضَرُوا؟",
+   "لَا، حَتَّى أَطْلَعَهُ اللهُ عَلَيْهِ.",
+   "Did the Prophet, peace be upon him, know of their presence when they came?",
+   "No, until Allah informed him."
+  ],
+  [
+   "مَا الَّذِي أَخْبَرَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِهِمْ كَمَا فِي حَدِيثِ ابْنِ مَسْعُودٍ؟",
+   "شَجَرَةٌ.",
+   "What informed the Prophet, peace be upon him, about them as in Ibn Mas'ud's hadith?",
+   "A tree."
+  ],
+  [
+   "مَا اسْمُ السُّورَةِ الَّتِي تُخْبِرُ عَنْ هَذَا الْحَدَثِ؟",
+   "سُورَةُ الْجِنِّ، وَذُكِرَ أَيْضًا فِي سُورَةِ الْأَحْقَافِ.",
+   "Which surah tells of this event?",
+   "Surah al-Jinn, and it is also mentioned in Surah al-Ahqaf."
+  ],
+  [
+   "مَاذَا قَالَ الْجِنُّ عَنِ الْقُرْآنِ لِقَوْمِهِمْ؟",
+   "إِنَّا سَمِعْنَا قُرْآنًا عَجَبًا يَهْدِي إِلَى الرُّشْدِ فَآمَنَّا بِهِ.",
+   "What did the jinn say about the Qur'an to their people?",
+   "We have heard a wondrous Qur'an that guides to right guidance, so we believed in it."
+  ],
+  [
+   "مَا الدَّلِيلُ عَلَى أَنَّ الْقُرْآنَ يُغَيِّرُ الْقُلُوبَ؟",
+   "أَنَّ الْجِنَّ سَمِعُوهُ مَرَّةً فَآمَنُوا وَصَارُوا دُعَاةً إِلَيْهِ.",
+   "What is the proof that the Qur'an changes hearts?",
+   "That the jinn heard it once, believed, and became callers to it."
+  ],
+  [
+   "مَاذَا نَتَعَلَّمُ مِنْ إِسْلَامِ الْجِنِّ بَعْدَ الطَّائِفِ؟",
+   "أَنَّ الدَّعْوَةَ لَا تَتَوَقَّفُ، وَأَنَّ اللهَ يَفْتَحُ أَبْوَابًا لَا يَحْتَسِبُهَا الْعَبْدُ.",
+   "What do we learn from the jinn's acceptance of Islam after Ta'if?",
+   "That the call does not stop, and that Allah opens doors the servant does not expect."
+  ]
+ ],
+ "apply": "أُنْصِتُ إِلَى الْقُرْآنِ بِقَلْبِي، وَأُبَلِّغُ الْخَيْرَ لِمَنْ حَوْلِي، وَلَا أَيْأَسُ إِذَا لَمْ يُقْبَلْ نُصْحِي.",
+ "applyEn": "I listen to the Qur'an with my heart, pass on good to those around me, and do not despair if my advice is not accepted.",
+ "homework": "اكْتُبْ ثَلَاثَةَ أَسْطُرٍ: أَيْنَ اسْتَمَعَ الْجِنُّ إِلَى الْقُرْآنِ؟ وَمَاذَا قَالُوا لِقَوْمِهِمْ؟ وَمَنْ أَخْبَرَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِحُضُورِهِمْ؟",
+ "homeworkEn": "Write three lines: where did the jinn listen to the Qur'an, what did they say to their people, and what informed the Prophet, peace be upon him, of their presence?",
+ "parentCard": "تَعَلَّمَ الطِّفْلُ أَنَّ نَفَرًا مِنَ الْجِنِّ اسْتَمَعُوا الْقُرْآنَ فِي وَادِي نَخْلَةَ فَقَالُوا «أَنْصِتُوا»، ثُمَّ رَجَعُوا إِلَى قَوْمِهِمْ مُنْذِرِينَ، وَأَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَمْ يَعْلَمْ بِهِمْ حَتَّى أَخْبَرَهُ اللهُ، وَأَنَّ الْقُرْآنَ يُغَيِّرُ الْقُلُوبَ وَأَنَّ الدَّعْوَةَ لَا تَتَوَقَّفُ.",
+ "parentCardEn": "The child learned that a group of the jinn listened to the Qur'an in the valley of Nakhlah and said 'be silent', then returned to their people as warners, that the Prophet, peace be upon him, did not know of them until Allah informed him, and that the Qur'an changes hearts and the call does not stop.",
+ "refs": [
+  "سُورَةُ الْأَحْقَافِ، الْآيَةُ ٢٩||https://quran.com/46/29",
+  "سُورَةُ الْأَحْقَافِ، الْآيَةُ ٣٠||https://quran.com/46/30",
+  "سُورَةُ الْجِنِّ، الْآيَةُ ١||https://quran.com/72/1",
+  "سُورَةُ الْجِنِّ، الْآيَةُ ٢||https://quran.com/72/2",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٩||https://sunnah.com/bukhari:3859",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113"
+ ],
+ "refsEn": [
+  "Al-Ahqaf, verse 29",
+  "Al-Ahqaf, verse 30",
+  "Al-Jinn, verse 1",
+  "Al-Jinn, verse 2",
+  "Sahih al-Bukhari, hadith 3859",
+  "Ar-Rahiq al-Makhtum, page 115"
+ ],
+ "mindq": [
+  {
+   "q": "لِمَاذَا لَمْ يَعْلَمِ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِحُضُورِ الْجِنِّ، وَكَيْفَ عَلِمَ بَعْدَ ذَلِكَ؟",
+   "qEn": "Why did the Prophet, peace be upon him, not know of the jinn's presence, and how did he learn of it?",
+   "a": "لِأَنَّ الْجِنَّ لَا نَرَاهُمْ، فَلَمْ يَكُنْ لَهُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ سَبِيلٌ إِلَى عِلْمِ حُضُورِهِمْ إِلَّا بِإِخْبَارِ اللهِ، فَأَخْبَرَهُ اللهُ فِي سُورَةِ الْأَحْقَافِ وَسُورَةِ الْجِنِّ. وَفِي هَذَا أَدَبٌ لَنَا: أَنْ لَا نَقُولَ فِي الْغَيْبِ بِظَنٍّ، وَأَنْ نَرُدَّ الْعِلْمَ إِلَى اللهِ.",
+   "aEn": "Because we do not see the jinn, so he, peace be upon him, had no way to know of their presence except by Allah informing him, and Allah informed him in Surah al-Ahqaf and Surah al-Jinn. In this is a lesson for us: not to speak of the unseen by conjecture, but to refer knowledge to Allah.",
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٩ — صَحِيحٌ||https://sunnah.com/bukhari:3859"
+  },
+  {
+   "q": "مَا الَّذِي جَعَلَ الْجِنَّ يُؤْمِنُونَ مِنْ سَمَاعَةٍ وَاحِدَةٍ، وَنَحْنُ نَسْمَعُ الْقُرْآنَ كَثِيرًا؟",
+   "qEn": "What made the jinn believe after one hearing while we hear the Qur'an often?",
+   "a": "لِأَنَّهُمْ سَمِعُوا بِإِنْصَاتٍ وَقَلْبٍ حَاضِرٍ، فَقَالُوا: أَنْصِتُوا، وَعَرَفُوا أَنَّ هَذَا كَلَامٌ لَيْسَ كَلَامَ الْبَشَرِ. فَالْعِلَّةُ فِينَا لَيْسَتْ فِي الْقُرْآنِ بَلْ فِي سَمَاعِنَا: نَسْمَعُ بِأَجْسَادِنَا وَقُلُوبُنَا غَافِلَةٌ. فَإِذَا أَنْصَتْنَا وَتَدَبَّرْنَا وَجَدْنَا مَا وَجَدُوا.",
+   "aEn": "Because they listened quietly with present hearts: they said 'be silent' and knew this was not human speech. The fault in us is not in the Qur'an but in our hearing: we hear with our bodies while our hearts are absent. If we listen quietly and reflect we find what they found.",
+   "src": "سُورَةُ الْأَحْقَافِ، الْآيَةُ ٢٩||https://quran.com/46/29"
+  },
+  {
+   "q": "مَا الْفَرْقُ بَيْنَ مَنْ يَسْمَعُ الْخَيْرَ فَيَنْتَفِعُ وَمَنْ يَسْمَعُهُ فَلَا يَتَغَيَّرُ؟",
+   "qEn": "What is the difference between one who hears good and benefits and one who hears it and does not change?",
+   "a": "الْجِنُّ لَمَّا سَمِعُوا بَادَرُوا: أَمَرُوا بِالْإِنْصَاتِ، ثُمَّ آمَنُوا، ثُمَّ رَجَعُوا يَدْعُونَ قَوْمَهُمْ. فَالسَّامِعُ النَّافِعُ يُتْبِعُ السَّمَاعَ عِلْمًا ثُمَّ عَمَلًا ثُمَّ دَعْوَةً، وَالسَّامِعُ الَّذِي لَا يَتَغَيَّرُ يَقِفُ عِنْدَ السَّمَاعِ فَقَطْ. وَقَدْ وَصَفَ اللهُ أَهْلَ الْخَيْرِ بِأَنَّهُمْ يَسْمَعُونَ فَيَنْتَفِعُونَ.",
+   "aEn": "The jinn, when they heard, acted at once: they told one another to be silent, then believed, then returned calling their people. The hearer who benefits follows hearing with knowledge, then action, then calling others; the one who does not change stops at hearing only. Allah described the people of good as those who hear and benefit.",
+   "src": "سُورَةُ الْأَحْقَافِ، الْآيَةُ ٣٠||https://quran.com/46/30"
+  },
+  {
+   "q": "كَيْفَ نَسْتَفِيدُ مِنْ هَذَا الْحَدَثِ فِي حَيَاتِنَا الْيَوْمَ؟",
+   "qEn": "How do we benefit from this event in our life today?",
+   "a": "نَتَعَلَّمُ أَنَّ اللهَ يَنْصُرُ دِينَهُ بِمَنْ يَشَاءُ، فَلَا نَحْزَنُ إِنْ قَلَّ الْمُسْتَجِيبُونَ، وَنُحْسِنُ الِاسْتِمَاعَ لِلْقُرْآنِ فِي الْبَيْتِ، وَنُبَلِّغُ الْخَيْرَ لِمَنْ نَعْرِفُ كَمَا بَلَّغَ الْجِنُّ قَوْمَهُمْ، وَنُؤَدِّبُ أَطْفَالَنَا عَلَى أَنْ يَقُولُوا فِي الْغَيْبِ مَا عَلِمُوهُ فَقَطْ.",
+   "aEn": "We learn that Allah supports His religion by whom He wills, so we are not sad if few respond; we listen well to the Qur'an at home, we pass on good to those we know as the jinn passed it to their people, and we train our children to say of the unseen only what they know.",
+   "src": "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٥||https://shamela.ws/book/9820/113"
+  }
+ ]
+}

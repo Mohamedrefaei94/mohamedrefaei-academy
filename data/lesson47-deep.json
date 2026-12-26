@@ -1,0 +1,475 @@
+{
+ "n": 47,
+ "title": "الذَّهَابُ إِلَى الطَّائِفِ",
+ "titleEn": "The Journey to Ta'if",
+ "subtitle": "الدَّرْسُ السَّابِعُ وَالْأَرْبَعُونَ · الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitAr": "الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitEn": "Unit 2: The Beginning of the Call and the Pledges",
+ "intro": "بَعْدَ عَامِ الْحُزْنِ خَرَجَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى الطَّائِفِ يَدْعُو أَهْلَهَا إِلَى الْإِسْلَامِ، فَرَدُّوهُ بِسُخْرِيَةٍ وَأَغْرَوْا بِهِ سُفَهَاءَهُمْ فَرَمَوْهُ بِالْحِجَارَةِ، فَلَجَأَ إِلَى حَائِطٍ وَدَعَا اللهَ دُعَاءَ الْمُسْتَضْعَفِ، ثُمَّ عُرِضَ عَلَيْهِ هَلَاكُ قَوْمِهِ فَاخْتَارَ الرَّحْمَةَ، ثُمَّ رَجَعَ إِلَى مَكَّةَ فِي جِوَارِ الْمُطْعِمِ بْنِ عَدِيٍّ.",
+ "introEn": "After the Year of Sorrow the Prophet, peace be upon him, went out to Ta'if calling its people to Islam, but they answered him with mockery and set their foolish ones on him, who threw stones at him. He took shelter by a wall and prayed the prayer of the weak, then the destruction of his people was offered to him and he chose mercy, then he returned to Makkah under the protection of al-Mut'im ibn Adi.",
+ "vocab": [
+  [
+   "طَائِف",
+   "بَلَدٌ قَرِيبٌ مِنْ مَكَّةَ",
+   "the town a short way from Makkah",
+   "Taif"
+  ],
+  [
+   "ثَقِيف",
+   "قَبِيلَةٌ كَانَتْ تَسْكُنُ الطَّائِفَ",
+   "the tribe that lived in Taif",
+   "Thaqif"
+  ],
+  [
+   "سُفَهَاء",
+   "جُهَلَاءُ لَا يَعْقِلُونَ",
+   "people of little sense who act badly",
+   "foolish ones"
+  ],
+  [
+   "حَائِط",
+   "بُسْتَانٌ لَهُ سُورٌ",
+   "a garden closed in by a wall",
+   "walled garden"
+  ],
+  [
+   "عِنَب",
+   "ثَمَرٌ مَعْرُوفٌ",
+   "the fruit that grows in bunches on a vine",
+   "grapes"
+  ],
+  [
+   "جِوَار",
+   "الْأَمَانُ وَالْحِمَايَةُ",
+   "safety given to someone so no harm reaches him",
+   "protection"
+  ],
+  [
+   "أَخْشَبَان",
+   "جَبَلَا مَكَّةَ",
+   "the two mountains that stand over Makkah",
+   "the two mountains"
+  ],
+  [
+   "دَعْوَة",
+   "الدَّعْوَةُ إِلَى الْإِسْلَامِ",
+   "calling people to accept Islam",
+   "call"
+  ],
+  [
+   "رَحْمَة",
+   "الرِّقَّةُ وَالْإِحْسَانُ",
+   "tenderness that moves a person to do good",
+   "mercy"
+  ],
+  [
+   "وَفَاء",
+   "حِفْظُ الْجَمِيلِ وَالْعَهْدِ",
+   "keeping faith with someone who did you good",
+   "loyalty"
+  ]
+ ],
+ "elements": [
+  {
+   "t": "١. الْخُرُوجُ إِلَى الطَّائِفِ",
+   "tEn": "1. Setting out for Ta'if",
+   "p": [
+    "فِي شَوَّالٍ مِنَ السَّنَةِ الْعَاشِرَةِ مِنَ النُّبُوَّةِ خَرَجَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى الطَّائِفِ،",
+    "وَهِيَ تَبْعُدُ عَنْ مَكَّةَ نَحْوَ سِتِّينَ مِيلًا، سَارَهَا مَاشِيًا عَلَى قَدَمَيْهِ ذَهَابًا وَعَوْدًا، وَمَعَهُ مَوْلَاهُ زَيْدُ بْنُ حَارِثَةَ رَضِيَ اللهُ عَنْهُ.",
+    "وَكَانَ كُلَّمَا مَرَّ عَلَى قَبِيلَةٍ فِي الطَّرِيقِ دَعَاهُمْ إِلَى الْإِسْلَامِ، فَلَمْ تُجِبْهُ مِنْهَا وَاحِدَةٌ."
+   ],
+   "pEn": [
+    "In Shawwal of the tenth year of prophethood the Prophet, peace be upon him, went out to Ta'if,",
+    "about sixty miles from Makkah, walking it on foot going and returning, with his freed servant Zayd ibn Harithah, may Allah be pleased with him.",
+    "Whenever he passed a tribe on the way he called them to Islam, and not one of them answered him."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111"
+   ]
+  },
+  {
+   "t": "٢. رُؤَسَاءُ ثَقِيفٍ يَرُدُّونَهُ بِالسُّخْرِيَةِ",
+   "tEn": "2. The leaders of Thaqif answer with mockery",
+   "p": [
+    "لَمَّا انْتَهَى إِلَى الطَّائِفِ جَلَسَ إِلَى ثَلَاثَةِ إِخْوَةٍ مِنْ رُؤَسَاءِ ثَقِيفٍ:",
+    "عَبْدِ يَالِيلَ وَمَسْعُودٍ وَحَبِيبٍ أَبْنَاءِ عَمْرِو بْنِ عُمَيْرٍ، فَدَعَاهُمْ إِلَى اللهِ وَإِلَى نَصْرَةِ الْإِسْلَامِ.",
+    "فَقَالَ أَحَدُهُمْ: هُوَ يُمَرِّطُ ثِيَابَ الْكَعْبَةِ إِنْ كَانَ اللهُ أَرْسَلَكَ!",
+    "وَقَالَ الثَّانِي: أَمَا وَجَدَ اللهُ أَحَدًا غَيْرَكَ؟ وَقَالَ الثَّالِثُ: وَاللهِ لَا أُكَلِّمُكَ أَبَدًا،",
+    "إِنْ كُنْتَ رَسُولًا لَأَنْتَ أَعْظَمُ خَطَرًا مِنْ أَنْ أَرُدَّ عَلَيْكَ الْكَلَامَ، وَلَئِنْ كُنْتَ تَكْذِبُ عَلَى اللهِ مَا يَنْبَغِي أَنْ أُكَلِّمَكَ.",
+    "فَقَامَ عَنْهُمْ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَقَالَ: إِذَا فَعَلْتُمْ مَا فَعَلْتُمْ فَاكْتُمُوا عَنِّي."
+   ],
+   "pEn": [
+    "When he reached Ta'if he sat with three brothers from the leaders of Thaqif,",
+    "Abd Yalil, Mas'ud and Habib, sons of Amr ibn Umayr, and called them to Allah and to supporting Islam.",
+    "One said: he is tearing the cloth of the Ka'bah if Allah has really sent you!",
+    "Another said: did Allah find no one but you? The third said: by Allah I will never speak to you;",
+    "if you are a messenger you are too great for me to answer, and if you are lying about Allah it is not fitting for me to speak to you.",
+    "The Messenger of Allah, peace be upon him, stood up and said: if you have done what you have done, then keep it secret from me."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111"
+   ]
+  },
+  {
+   "t": "٣. عَشَرَةُ أَيَّامٍ فِي الطَّائِفِ",
+   "tEn": "3. Ten days in Ta'if",
+   "p": [
+    "أَقَامَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَيْنَ أَهْلِ الطَّائِفِ عَشَرَةَ أَيَّامٍ، لَا يَدَعُ أَحَدًا مِنْ أَشْرَافِهِمْ إِلَّا جَاءَهُ وَكَلَّمَهُ.",
+    "فَقَالُوا لَهُ: اخْرُجْ مِنْ بِلَادِنَا، وَأَغْرَوْا بِهِ سُفَهَاءَهُمْ،",
+    "فَلَمَّا أَرَادَ الْخُرُوجَ تَبِعَهُ سُفَهَاؤُهُمْ وَعَبِيدُهُمْ يَسُبُّونَهُ وَيَصِيحُونَ بِهِ."
+   ],
+   "pEn": [
+    "The Messenger of Allah, peace be upon him, stayed among the people of Ta'if ten days, leaving no leader of theirs without coming to him and speaking to him.",
+    "They said to him: leave our land, and they set their foolish ones on him;",
+    "when he wanted to leave, their foolish ones and slaves followed him, insulting him and shouting at him."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111"
+   ]
+  },
+  {
+   "t": "٤. الرَّمْيُ بِالْحِجَارَةِ وَزَيْدٌ يَقِيهِ بِنَفْسِهِ",
+   "tEn": "4. The stoning, and Zayd shielding him",
+   "p": [
+    "وَقَفُوا لَهُ صَفَّيْنِ، وَجَعَلُوا يَرْمُونَهُ بِالْحِجَارَةِ وَبِكَلِمَاتٍ مِنَ السَّفَهِ، وَرَجَمُوا عَرَاقِيبَهُ حَتَّى اخْتَضَبَ نَعْلَاهُ بِالدِّمَاءِ.",
+    "وَكَانَ زَيْدُ بْنُ حَارِثَةَ رَضِيَ اللهُ عَنْهُ يَقِيهِ بِنَفْسِهِ حَتَّى أَصَابَهُ شِجَاجٌ فِي رَأْسِهِ،",
+    "وَلَمْ يَزَلْ بِهِ السُّفَهَاءُ حَتَّى أَلْجَئُوهُ إِلَى حَائِطٍ لِعُتْبَةَ وَشَيْبَةَ ابْنَيْ رَبِيعَةَ، عَلَى ثَلَاثَةِ أَمْيَالٍ مِنَ الطَّائِفِ."
+   ],
+   "pEn": [
+    "They stood for him in two rows and began throwing stones and words of folly, striking his heels until his sandals were dyed with blood.",
+    "Zayd ibn Harithah, may Allah be pleased with him, shielded him with his own body until his head was wounded,",
+    "and the foolish ones kept at him until they forced him to a walled garden of Utbah and Shaybah, the two sons of Rabi'ah, three miles from Ta'if."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111"
+   ]
+  },
+  {
+   "t": "٥. دُعَاءُ الْمُسْتَضْعَفِ",
+   "tEn": "5. The prayer of the weak",
+   "p": [
+    "جَلَسَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي ظِلِّ حَبَلَةٍ مِنْ عِنَبٍ إِلَى جِدَارِ الْحَائِطِ،",
+    "فَلَمَّا اطْمَأَنَّ دَعَا اللهَ بِدُعَاءٍ يَدُلُّ عَلَى امْتِلَاءِ قَلْبِهِ حُزْنًا مِمَّا لَقِيَ، وَهُوَ:",
+    "«اللَّهُمَّ إِلَيْكَ أَشْكُو ضَعْفَ قُوَّتِي، وَقِلَّةَ حِيلَتِي، وَهَوَانِي عَلَى النَّاسِ،",
+    "يَا أَرْحَمَ الرَّاحِمِينَ، أَنْتَ رَبُّ الْمُسْتَضْعَفِينَ، وَأَنْتَ رَبِّي،",
+    "إِلَى مَنْ تَكِلُنِي؟ إِلَى بَعِيدٍ يَتَجَهَّمُنِي؟ أَمْ إِلَى عَدُوٍّ مَلَّكْتَهُ أَمْرِي؟",
+    "إِنْ لَمْ يَكُنْ بِكَ عَلَيَّ غَضَبٌ فَلَا أُبَالِي، وَلَكِنْ عَافِيَتُكَ هِيَ أَوْسَعُ لِي،",
+    "أَعُوذُ بِنُورِ وَجْهِكَ الَّذِي أَشْرَقَتْ لَهُ الظُّلُمَاتُ، وَصَلُحَ عَلَيْهِ أَمْرُ الدُّنْيَا وَالْآخِرَةِ،",
+    "مِنْ أَنْ تُنْزِلَ بِي غَضَبَكَ، أَوْ يَحِلَّ عَلَيَّ سَخَطُكَ،",
+    "لَكَ الْعُتْبَى حَتَّى تَرْضَى، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِكَ»."
+   ],
+   "pEn": [
+    "The Messenger of Allah, peace be upon him, sat in the shade of a vine of grapes by the wall of the garden,",
+    "and when he was settled he called on Allah with a prayer showing his heart was full of sorrow at what he had met:",
+    "O Allah, to You I complain of my weakness, my lack of resource and my lowliness before people.",
+    "O Most Merciful, You are the Lord of the weak and You are my Lord.",
+    "To whom do You leave me? To a distant one who frowns at me, or to an enemy You have given power over me?",
+    "If You are not angry with me I do not care, but Your wellbeing is wider for me.",
+    "I seek refuge in the light of Your face by which the darknesses are lit and the affairs of this world and the next are set right,",
+    "from Your anger descending on me or Your wrath falling on me.",
+    "Yours is the plea until You are pleased, and there is no might nor power except with You."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112"
+   ]
+  },
+  {
+   "t": "٦. عَدَّاسٌ وَقِطْفُ الْعِنَبِ",
+   "tEn": "6. Addas and the bunch of grapes",
+   "p": [
+    "فَلَمَّا رَأَى عُتْبَةُ وَشَيْبَةُ مَا بِهِ تَحَرَّكَتْ لَهُمَا رَحِمُهُمَا،",
+    "فَدَعَوْا غُلَامًا لَهُمَا نَصْرَانِيًّا يُقَالُ لَهُ عَدَّاسٌ، وَقَالَا لَهُ: خُذْ قِطْفًا مِنْ هَذَا الْعِنَبِ وَاذْهَبْ بِهِ إِلَى هَذَا الرَّجُلِ.",
+    "فَلَمَّا وَضَعَهُ بَيْنَ يَدَيْهِ مَدَّ يَدَهُ وَقَالَ: «بِاسْمِ اللهِ»، ثُمَّ أَكَلَ. فَقَالَ عَدَّاسٌ:",
+    "إِنَّ هَذَا الْكَلَامَ مَا يَقُولُهُ أَهْلُ هَذِهِ الْبِلَادِ.",
+    "فَسَأَلَهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَنْ بِلَادِهِ وَدِينِهِ، فَقَالَ: أَنَا نَصْرَانِيٌّ مِنْ أَهْلِ نِينَوَى،",
+    "فَقَالَ: «مِنْ قَرْيَةِ الرَّجُلِ الصَّالِحِ يُونُسَ بْنِ مَتَّى»، ثُمَّ قَالَ: «ذَاكَ أَخِي، كَانَ نَبِيًّا وَأَنَا نَبِيٌّ»،",
+    "فَأَكَبَّ عَدَّاسٌ عَلَى رَأْسِهِ وَيَدَيْهِ وَرِجْلَيْهِ يُقَبِّلُهَا."
+   ],
+   "pEn": [
+    "When Utbah and Shaybah saw his state their kinship moved them,",
+    "so they called a Christian servant of theirs named Addas and said: take a bunch of these grapes and go to this man.",
+    "When he placed it before him he stretched out his hand and said: in the name of Allah, then ate.",
+    "Addas said: this is not what the people of this land say.",
+    "The Prophet, peace be upon him, asked him about his land and religion, and he said: I am a Christian from Nineveh. He said:",
+    "from the town of the righteous man Yunus ibn Matta, then said: that is my brother, he was a prophet and I am a prophet;",
+    "and Addas fell on his head, hands and feet kissing them."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112"
+   ]
+  },
+  {
+   "t": "٧. مَلَكُ الْجِبَالِ وَاخْتِيَارُ الرَّحْمَةِ",
+   "tEn": "7. The angel of the mountains and the choice of mercy",
+   "p": [
+    "رَجَعَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي طَرِيقِ مَكَّةَ كَئِيبًا مَحْزُونًا،",
+    "فَلَمَّا بَلَغَ قَرْنَ الْمَنَازِلِ بَعَثَ اللهُ إِلَيْهِ جِبْرِيلَ وَمَعَهُ مَلَكُ الْجِبَالِ، يَسْتَأْمِرُهُ أَنْ يُطْبِقَ الْأَخْشَبَيْنِ عَلَى أَهْلِ مَكَّةَ.",
+    "فَقَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «بَلْ أَرْجُو أَنْ يُخْرِجَ اللهُ مِنْ أَصْلَابِهِمْ مَنْ يَعْبُدُ اللهَ وَحْدَهُ لَا يُشْرِكُ بِهِ شَيْئًا»،",
+    "فَكَانَ هَذَا الْجَوَابُ أَعْظَمَ دَلِيلٍ عَلَى خُلُقِهِ الْعَظِيمِ وَرَحْمَتِهِ بِالنَّاسِ."
+   ],
+   "pEn": [
+    "The Messenger of Allah, peace be upon him, returned on the road to Makkah sad and grieved;",
+    "when he reached Qarn al-Manazil, Allah sent Gabriel to him with the angel of the mountains, asking his command to crush the people of Makkah between the two mountains.",
+    "The Prophet, peace be upon him, said: rather I hope Allah brings out from their descendants those who worship Allah alone and associate nothing with Him;",
+    "and this answer was the greatest proof of his noble character and his mercy to people."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٢٣١ — صَحِيحٌ||https://sunnah.com/bukhari:3231",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٢٣١ — صَحِيحٌ||https://sunnah.com/bukhari:3231"
+   ]
+  },
+  {
+   "t": "٨. الرُّجُوعُ إِلَى مَكَّةَ فِي جِوَارِ الْمُطْعِمِ بْنِ عَدِيٍّ",
+   "tEn": "8. Returning to Makkah under al-Mut'im's protection",
+   "p": [
+    "قَالَ زَيْدُ بْنُ حَارِثَةَ: كَيْفَ تَدْخُلُ عَلَيْهِمْ وَقَدْ أَخْرَجُوكَ؟ فَقَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ:",
+    "«يَا زَيْدُ، إِنَّ اللهَ جَاعِلٌ لِمَا تَرَى فَرَجًا وَمَخْرَجًا، وَإِنَّ اللهَ نَاصِرُ دِينِهِ وَمُظْهِرُ نَبِيِّهِ».",
+    "فَلَمَّا دَنَا مِنْ مَكَّةَ بَعَثَ إِلَى الْمُطْعِمِ بْنِ عَدِيٍّ لِيُجِيرَهُ،",
+    "فَقَالَ الْمُطْعِمُ: نَعَمْ، ثُمَّ تَسَلَّحَ وَدَعَا بَنِيهِ وَقَوْمَهُ فَقَالَ: كُونُوا عِنْدَ أَرْكَانِ الْبَيْتِ، فَإِنِّي قَدْ أَجَرْتُ مُحَمَّدًا.",
+    "فَدَخَلَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَطَافَ وَصَلَّى رَكْعَتَيْنِ، وَالْمُطْعِمُ وَوَلَدُهُ حَوْلَهُ بِالسِّلَاحِ،",
+    "وَحَفِظَ لَهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ هَذَا الصَّنِيعَ."
+   ],
+   "pEn": [
+    "Zayd ibn Harithah said: how will you enter upon them when they drove you out? The Prophet, peace be upon him, said: Zayd,",
+    "Allah will make for what you see a relief and a way out, and Allah will help His religion and make His prophet prevail.",
+    "When he came near Makkah he sent to al-Mut'im ibn Adi to give him protection;",
+    "al-Mut'im said yes, then armed himself and called his sons and people saying: stand at the corners of the House, for I have given protection to Muhammad.",
+    "The Prophet, peace be upon him, entered, walked around the Ka'bah and prayed two rak'ahs while al-Mut'im and his sons surrounded him with weapons,",
+    "and the Prophet, peace be upon him, kept this kindness in mind."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٦||https://shamela.ws/book/9820/114",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٦||https://shamela.ws/book/9820/114",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٦||https://shamela.ws/book/9820/114",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٦||https://shamela.ws/book/9820/114",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٦||https://shamela.ws/book/9820/114",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٦||https://shamela.ws/book/9820/114"
+   ]
+  }
+ ],
+ "ayahs": [
+  {
+   "key": "68:4",
+   "matnEn": "And you are truly of outstanding character.",
+   "tafsir": "مَدَحَ اللهُ نَبِيَّهُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِخُلُقٍ عَظِيمٍ، وَمِنْ ذَلِكَ أَنَّهُ لَمْ يَدْعُ عَلَى أَهْلِ الطَّائِفِ وَلَا عَلَى أَهْلِ مَكَّةَ حِينَ آذَوْهُ، بَلْ رَحِمَهُمْ وَرَجَا الْخَيْرَ فِي ذُرِّيَّاتِهِمْ.",
+   "tafsirEn": "Allah praised His prophet, peace be upon him, for outstanding character, and among that is that he did not pray against the people of Ta'if or Makkah when they harmed him, but had mercy on them and hoped for good in their descendants."
+  },
+  {
+   "key": "21:107",
+   "matnEn": "And We have not sent you except as a mercy to the worlds.",
+   "tafsir": "فِيهِ أَنَّ رِسَالَةَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَحْمَةٌ لِلنَّاسِ جَمِيعًا، وَمِنْ رَحْمَتِهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ لَمْ يَدْعُ عَلَى أَهْلِ الطَّائِفِ وَلَا عَلَى أَهْلِ مَكَّةَ، بَلْ دَعَا لَهُمْ وَرَجَا الْخَيْرَ فِي أَبْنَائِهِمْ.",
+   "tafsirEn": "In it is that the message of the Prophet, peace be upon him, is a mercy to all people, and among his mercy, peace be upon him, is that he did not pray against the people of Ta'if or Makkah, but prayed for them and hoped for good in their children."
+  }
+ ],
+ "hadiths": [
+  {
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٢٣١",
+   "grade": "الدَّرَجَةُ: صَحِيحٌ — أَخْرَجَهُ الْبُخَارِيُّ",
+   "matn": "عَنْ عَائِشَةَ رَضِيَ اللهُ عَنْهَا أَنَّهَا قَالَتْ لِلنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: هَلْ أَتَى عَلَيْكَ يَوْمٌ كَانَ أَشَدَّ مِنْ يَوْمِ أُحُدٍ؟ قَالَ: لَقَدْ لَقِيتُ مِنْ قَوْمِكِ مَا لَقِيتُ، وَكَانَ أَشَدُّ مَا لَقِيتُ مِنْهُمْ يَوْمَ الْعَقَبَةِ، إِذْ عَرَضْتُ نَفْسِي عَلَى ابْنِ عَبْدِ يَالِيلَ بْنِ عَبْدِ كُلَالٍ فَلَمْ يُجِبْنِي إِلَى مَا أَرَدْتُ، فَانْطَلَقْتُ وَأَنَا مَهْمُومٌ، فَلَمْ أَسْتَفِقْ إِلَّا وَأَنَا بِقَرْنِ الثَّعَالِبِ، فَرَفَعْتُ رَأْسِي فَإِذَا سَحَابَةٌ قَدْ أَظَلَّتْنِي، فَإِذَا فِيهَا جِبْرِيلُ، فَنَادَانِي: إِنَّ اللهَ قَدْ سَمِعَ قَوْلَ قَوْمِكَ لَكَ وَمَا رَدُّوا عَلَيْكَ، وَقَدْ بَعَثَ إِلَيْكَ مَلَكَ الْجِبَالِ لِتَأْمُرَهُ بِمَا شِئْتَ، فَنَادَانِي مَلَكُ الْجِبَالِ فَسَلَّمَ عَلَيَّ ثُمَّ قَالَ: يَا مُحَمَّدُ، إِنْ شِئْتَ أَنْ أُطْبِقَ عَلَيْهِمُ الْأَخْشَبَيْنِ. فَقَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: بَلْ أَرْجُو أَنْ يُخْرِجَ اللهُ مِنْ أَصْلَابِهِمْ مَنْ يَعْبُدُ اللهَ وَحْدَهُ لَا يُشْرِكُ بِهِ شَيْئًا.",
+   "matnEn": "Aisha, may Allah be pleased with her, asked the Prophet, peace be upon him: did a day come upon you harder than the day of Uhud? He said: I met from your people what I met, and the hardest of what I met from them was the day of Aqabah, when I presented myself to Ibn Abd Yalil ibn Abd Kulal and he did not answer me as I wished. I went off grieved and did not come to myself until I was at Qarn ath-Tha'alib; I raised my head and there was a cloud shading me, and in it was Gabriel, who called: Allah has heard what your people said to you and what they answered you, and He has sent you the angel of the mountains to order him as you wish. The angel of the mountains called me, greeted me and said: O Muhammad, if you wish I will crush them between the two mountains. The Prophet, peace be upon him, said: rather I hope Allah brings out from their descendants those who worship Allah alone and associate nothing with Him.",
+   "sharh": "فِيهِ شِدَّةُ مَا لَقِيَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي الطَّائِفِ، وَفِيهِ أَنَّ اللهَ نَصَرَهُ بِنَصْرٍ غَيْبِيٍّ، وَفِيهِ عَظَمَةُ خُلُقِهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حَيْثُ اخْتَارَ الرَّحْمَةَ عَلَى الْهَلَاكِ، وَفِيهِ أَنَّ الْعَفْوَ عَنِ الْمُسِيءِ وَالدُّعَاءَ لَهُ مِنْ أَعْلَى مَقَامَاتِ الدِّينِ.",
+   "sharhEn": "In it is the severity of what the Prophet, peace be upon him, met at Ta'if, that Allah supported him with unseen help, the greatness of his character in choosing mercy over destruction, and that forgiving the wrongdoer and praying for him is among the highest stations of the religion."
+  }
+ ],
+ "sharh": [
+  "هَذَا الدَّرْسُ يُبَيِّنُ رِحْلَةَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى الطَّائِفِ بَعْدَ عَامِ الْحُزْنِ: خَرَجَ فِي شَوَّالٍ سَنَةَ عَشْرٍ مِنَ النُّبُوَّةِ مَاشِيًا وَمَعَهُ زَيْدُ بْنُ حَارِثَةَ، يَدْعُو الْقَبَائِلَ فِي الطَّرِيقِ فَلَمْ تُجِبْهُ وَاحِدَةٌ.",
+  "وَفِي الطَّائِفِ رَدَّهُ رُؤَسَاءُ ثَقِيفٍ بِسُخْرِيَةٍ، ثُمَّ أَغْرَوْا بِهِ سُفَهَاءَهُمْ فَرَمَوْهُ بِالْحِجَارَةِ حَتَّى اخْتَضَبَ نَعْلَاهُ بِالدِّمَاءِ، وَزَيْدٌ يَقِيهِ بِنَفْسِهِ حَتَّى شُجَّ رَأْسُهُ.",
+  "فَلَجَأَ إِلَى حَائِطٍ لِعُتْبَةَ وَشَيْبَةَ ابْنَيْ رَبِيعَةَ، وَجَلَسَ فِي ظِلِّ عِنَبٍ وَدَعَا اللهَ دُعَاءَ الْمُسْتَضْعَفِ، ثُمَّ أَكْرَمَهُ اللهُ بِغُلَامٍ نَصْرَانِيٍّ يُقَالُ لَهُ عَدَّاسٌ آمَنَ بِهِ وَلَهُ فِيهِ أُسْوَةٌ بِأَخِيهِ يُونُسَ عَلَيْهِ السَّلَامُ.",
+  "ثُمَّ بَلَغَ قَرْنَ الْمَنَازِلِ فَجَاءَهُ جِبْرِيلُ وَمَلَكُ الْجِبَالِ، فَاخْتَارَ الرَّحْمَةَ وَرَجَا أَنْ يُخْرِجَ اللهُ مِنْ أَصْلَابِهِمْ مَنْ يَعْبُدُهُ، ثُمَّ رَجَعَ إِلَى مَكَّةَ فِي جِوَارِ الْمُطْعِمِ بْنِ عَدِيٍّ، وَحَفِظَ لَهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ صَنِيعَهُ."
+ ],
+ "sharhEn": [
+  "This lesson shows the Prophet's, peace be upon him, journey to Ta'if after the Year of Sorrow: he went out in Shawwal of the tenth year of prophethood on foot with Zayd ibn Harithah, calling the tribes on the way and not one answered him.",
+  "In Ta'if the leaders of Thaqif answered him with mockery, then set their foolish ones on him, who threw stones until his sandals were dyed with blood, while Zayd shielded him with his own body until his head was wounded.",
+  "He took shelter by a walled garden of Utbah and Shaybah, the two sons of Rabi'ah, sat in the shade of a vine, and prayed the prayer of the weak; then Allah honoured him with a Christian servant named Addas who believed in him, and he had in him an example through his brother Yunus, peace be upon him.",
+  "Then he reached Qarn al-Manazil and Gabriel came to him with the angel of the mountains; he chose mercy and hoped Allah would bring out from their descendants those who worship Him, then returned to Makkah under the protection of al-Mut'im ibn Adi, and the Prophet, peace be upon him, kept his kindness in mind."
+ ],
+ "sharhSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٦||https://shamela.ws/book/9820/114"
+ ],
+ "benefits": [
+  "الدَّعْوَةُ إِلَى اللهِ تَحْتَاجُ صَبْرًا، فَلَمْ تُجِبِ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَبِيلَةٌ فِي طَرِيقِهِ وَلَمْ يَيْأَسْ.",
+  "الْمُسْتَهْزِئُونَ بِالْحَقِّ يَنْقَلِبُ سُخْرِيَتُهُمْ عَلَيْهِمْ، وَالْحَقُّ يَبْقَى.",
+  "زَيْدُ بْنُ حَارِثَةَ ضَرَبَ أَعْلَى مِثَالٍ فِي الْوَفَاءِ حِينَ وَقَى النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِنَفْسِهِ.",
+  "الدُّعَاءُ عِنْدَ الضِّيقِ سِلَاحُ الْمُؤْمِنِ، وَاللهُ سَمِيعٌ لِشَكْوَى الْمُسْتَضْعَفِينَ.",
+  "عَظَمَةُ الْخُلُقِ فِي الْعَفْوِ عَنِ الْمُسِيءِ وَالدُّعَاءِ لَهُ بِالْخَيْرِ.",
+  "الْمُطْعِمُ بْنُ عَدِيٍّ أَجَارَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَحَفِظَ لَهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ صَنِيعَهُ وَذَكَرَهُ بِخَيْرٍ."
+ ],
+ "benefitsEn": [
+  "Calling to Allah needs patience: no tribe answered the Prophet, peace be upon him, on his way, and he did not despair.",
+  "Those who mock the truth find their mockery turns against them, and the truth remains.",
+  "Zayd ibn Harithah set the highest example of loyalty when he shielded the Prophet, peace be upon him, with himself.",
+  "Prayer in hardship is the believer's weapon, and Allah hears the complaint of the weak.",
+  "Greatness of character is in forgiving the wrongdoer and praying for good for him.",
+  "Al-Mut'im ibn Adi gave the Prophet, peace be upon him, protection, and the Prophet, peace be upon him, kept his kindness and remembered him well."
+ ],
+ "benefitsSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٢٣١ — صَحِيحٌ||https://sunnah.com/bukhari:3231",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٦||https://shamela.ws/book/9820/114"
+ ],
+ "tarbiya": [
+  "أَصْبِرُ عَلَى مَنْ يُسِيءُ إِلَيَّ وَلَا أَرُدُّ السُّوءَ بِالسُّوءِ.",
+  "أَدْعُو لِمَنْ ظَلَمَنِي بِالْهِدَايَةِ، فَإِنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَجَا الْخَيْرَ فِي ذُرِّيَّةِ أَعْدَائِهِ.",
+  "أَقِفُ مَعَ صَاحِبِي وَأَحْمِيهِ كَمَا وَقَى زَيْدٌ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِنَفْسِهِ.",
+  "أَذْكُرُ جَمِيلَ مَنْ أَحْسَنَ إِلَيَّ وَلَا أَنْسَاهُ، فَالنَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حَفِظَ صَنِيعَ الْمُطْعِمِ بْنِ عَدِيٍّ."
+ ],
+ "tarbiyaEn": [
+  "I am patient with those who wrong me and do not answer bad with bad.",
+  "I pray for guidance for one who wronged me, for the Prophet, peace be upon him, hoped for good in the descendants of his enemies.",
+  "I stand with my friend and protect him as Zayd shielded the Prophet, peace be upon him, with himself.",
+  "I remember the kindness of those who were good to me and do not forget it, for the Prophet, peace be upon him, kept the kindness of al-Mut'im ibn Adi."
+ ],
+ "tarbiyaSrc": [
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٢٣١ — صَحِيحٌ||https://sunnah.com/bukhari:3231",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٢٣١ — صَحِيحٌ||https://sunnah.com/bukhari:3231",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٦||https://shamela.ws/book/9820/114"
+ ],
+ "questions": [
+  [
+   "إِلَى أَيْنَ خَرَجَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَعْدَ عَامِ الْحُزْنِ؟",
+   "إِلَى الطَّائِفِ.",
+   "Where did the Prophet, peace be upon him, go after the Year of Sorrow?",
+   "To Ta'if."
+  ],
+  [
+   "مَنْ كَانَ مَعَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي هَذِهِ الرِّحْلَةِ؟",
+   "زَيْدُ بْنُ حَارِثَةَ رَضِيَ اللهُ عَنْهُ.",
+   "Who was with the Prophet, peace be upon him, on this journey?",
+   "Zayd ibn Harithah, may Allah be pleased with him."
+  ],
+  [
+   "كَيْفَ سَارَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى الطَّائِفِ؟",
+   "مَاشِيًا عَلَى قَدَمَيْهِ ذَهَابًا وَعَوْدًا.",
+   "How did the Prophet, peace be upon him, travel to Ta'if?",
+   "On foot, going and returning."
+  ],
+  [
+   "مَاذَا قَالَ رُؤَسَاءُ ثَقِيفٍ لِلنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟",
+   "قَالَ أَحَدُهُمْ: أَمَا وَجَدَ اللهُ أَحَدًا غَيْرَكَ؟ وَقَالَ آخَرُ: لَا أُكَلِّمُكَ أَبَدًا.",
+   "What did the leaders of Thaqif say to the Prophet, peace be upon him?",
+   "One said: did Allah find no one but you? Another said: I will never speak to you."
+  ],
+  [
+   "مَاذَا فَعَلَ سُفَهَاءُ الطَّائِفِ بِالنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟",
+   "رَمَوْهُ بِالْحِجَارَةِ حَتَّى اخْتَضَبَ نَعْلَاهُ بِالدِّمَاءِ.",
+   "What did the foolish ones of Ta'if do to the Prophet, peace be upon him?",
+   "They threw stones at him until his sandals were dyed with blood."
+  ],
+  [
+   "مَنْ كَانَ يَقِي النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِنَفْسِهِ؟",
+   "زَيْدُ بْنُ حَارِثَةَ رَضِيَ اللهُ عَنْهُ.",
+   "Who shielded the Prophet, peace be upon him, with himself?",
+   "Zayd ibn Harithah, may Allah be pleased with him."
+  ],
+  [
+   "أَيْنَ جَلَسَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَدَعَا رَبَّهُ؟",
+   "فِي ظِلِّ حَبَلَةٍ مِنْ عِنَبٍ عِنْدَ حَائِطٍ لِعُتْبَةَ وَشَيْبَةَ.",
+   "Where did the Prophet, peace be upon him, sit and pray to his Lord?",
+   "In the shade of a vine of grapes by a garden of Utbah and Shaybah."
+  ],
+  [
+   "مَنْ أَحْضَرَ لِلنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْعِنَبَ، وَمَاذَا فَعَلَ؟",
+   "عَدَّاسٌ الْغُلَامُ النَّصْرَانِيُّ، فَلَمَّا سَمِعَهُ يَقُولُ «بِاسْمِ اللهِ» آمَنَ بِهِ وَقَبَّلَ رَأْسَهُ وَيَدَيْهِ.",
+   "Who brought the grapes to the Prophet, peace be upon him, and what did he do?",
+   "Addas the Christian servant; when he heard him say 'in the name of Allah' he believed in him and kissed his head and hands."
+  ],
+  [
+   "مَاذَا عُرِضَ عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عِنْدَ قَرْنِ الْمَنَازِلِ، وَمَاذَا اخْتَارَ؟",
+   "عُرِضَ عَلَيْهِ أَنْ يُطْبِقَ الْأَخْشَبَيْنِ عَلَى أَهْلِ مَكَّةَ، فَاخْتَارَ الرَّحْمَةَ وَرَجَا أَنْ يُخْرِجَ اللهُ مِنْ أَصْلَابِهِمْ مَنْ يَعْبُدُهُ.",
+   "What was offered to the Prophet, peace be upon him, at Qarn al-Manazil, and what did he choose?",
+   "He was offered to crush the people of Makkah between the two mountains, and he chose mercy and hoped Allah would bring out from their descendants those who worship Him."
+  ],
+  [
+   "فِي جِوَارِ مَنْ دَخَلَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مَكَّةَ؟",
+   "فِي جِوَارِ الْمُطْعِمِ بْنِ عَدِيٍّ.",
+   "Under whose protection did the Prophet, peace be upon him, enter Makkah?",
+   "Under the protection of al-Mut'im ibn Adi."
+  ]
+ ],
+ "apply": "أَصْبِرُ وَلَا أَرُدُّ السُّوءَ بِالسُّوءِ، وَأَدْعُو لِمَنْ أَسَاءَ إِلَيَّ، وَأَذْكُرُ جَمِيلَ مَنْ أَحْسَنَ إِلَيَّ.",
+ "applyEn": "I am patient and do not answer bad with bad, I pray for one who wrongs me, and I remember the kindness of those who were good to me.",
+ "homework": "اكْتُبْ ثَلَاثَةَ أَسْطُرٍ: إِلَى أَيْنَ ذَهَبَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَعْدَ عَامِ الْحُزْنِ؟ وَمَنْ كَانَ مَعَهُ؟ وَمَاذَا اخْتَارَ حِينَ عُرِضَ عَلَيْهِ هَلَاكُ قَوْمِهِ؟",
+ "homeworkEn": "Write three lines: where did the Prophet, peace be upon him, go after the Year of Sorrow, who was with him, and what did he choose when the destruction of his people was offered to him?",
+ "parentCard": "تَعَلَّمَ الطِّفْلُ رِحْلَةَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى الطَّائِفِ مَاشِيًا مَعَ زَيْدِ بْنِ حَارِثَةَ، وَرَدَّ أَهْلِهَا بِالسُّخْرِيَةِ وَالرَّمْيِ بِالْحِجَارَةِ، وَدُعَاءَهُ «اللَّهُمَّ إِلَيْكَ أَشْكُو ضَعْفَ قَوْتِي»، وَاخْتِيَارَهُ الرَّحْمَةَ حِينَ عُرِضَ عَلَيْهِ هَلَاكُ قَوْمِهِ، وَرُجُوعَهُ فِي جِوَارِ الْمُطْعِمِ بْنِ عَدِيٍّ.",
+ "parentCardEn": "The child learned about the Prophet's, peace be upon him, journey to Ta'if on foot with Zayd ibn Harithah, its people's mockery and stoning, his prayer 'O Allah, to You I complain of my weakness', his choice of mercy when the destruction of his people was offered, and his return under the protection of al-Mut'im ibn Adi.",
+ "refs": [
+  "سُورَةُ الْقَلَمِ، الْآيَةُ ٤||https://quran.com/68/4",
+  "سُورَةُ الْأَنْبِيَاءِ، الْآيَةُ ١٠٧||https://quran.com/21/107",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٢٣١||https://sunnah.com/bukhari:3231",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٦||https://shamela.ws/book/9820/114"
+ ],
+ "refsEn": [
+  "Al-Qalam, verse 4",
+  "Al-Anbiya, verse 107",
+  "Sahih al-Bukhari, hadith 3231",
+  "Ar-Rahiq al-Makhtum, page 113",
+  "Ar-Rahiq al-Makhtum, page 114",
+  "Ar-Rahiq al-Makhtum, page 116"
+ ],
+ "mindq": [
+  {
+   "q": "لِمَاذَا ذَهَبَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى الطَّائِفِ بَعْدَ أَنْ آذَاهُ أَهْلُ مَكَّةَ؟",
+   "qEn": "Why did the Prophet, peace be upon him, go to Ta'if after the people of Makkah harmed him?",
+   "a": "لِيَبْحَثَ عَنْ مَوْضِعٍ تُقْبَلُ فِيهِ الدَّعْوَةُ وَيُؤْوَى فِيهِ الْمُسْلِمُونَ، فَلَمْ يَيْأَسْ وَلَمْ يَقْعُدْ، بَلْ جَرَّبَ بَابًا آخَرَ. وَهَذَا يُعَلِّمُنَا أَنَّ صَاحِبَ الْهَدَفِ لَا يَتَوَقَّفُ عِنْدَ بَابٍ مُغْلَقٍ، وَأَنَّ الدَّعْوَةَ إِلَى اللهِ عَمَلٌ لَا يَنْتَظِرُ مُكَافَأَةً مِنَ النَّاسِ.",
+   "aEn": "To look for a place where the call would be accepted and the Muslims could be sheltered; he did not despair or sit still, but tried another door. This teaches us that one with a goal does not stop at a closed door, and that calling to Allah is work that does not wait for reward from people.",
+   "src": "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٣||https://shamela.ws/book/9820/111"
+  },
+  {
+   "q": "مَا الْفَرْقُ بَيْنَ أَنْ يَشْكُوَ الْمُسْلِمُ إِلَى النَّاسِ وَأَنْ يَشْكُوَ إِلَى اللهِ؟",
+   "qEn": "What is the difference between a Muslim complaining to people and complaining to Allah?",
+   "a": "شَكْوَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَتْ إِلَى اللهِ وَحْدَهُ: «إِلَيْكَ أَشْكُو ضَعْفَ قَوْتِي»، فِيهَا تَوْحِيدٌ وَتَوَكُّلٌ وَرَجَاءٌ، وَلَمْ يَشْكُ بِهَا لِيَسْتَعْطِفَ النَّاسَ. أَمَّا الشَّكْوَى لِلنَّاسِ عَلَى سَبِيلِ التَّسَخُّطِ فَتُورِثُ الضَّعْفَ، وَأَمَّا إِخْبَارُ مَنْ يَقْدِرُ عَلَى الْعَوْنِ فَلَيْسَ مِنْ بَابِ الشَّكْوَى الْمَذْمُومَةِ.",
+   "aEn": "The Prophet's, peace be upon him, complaint was to Allah alone: 'to You I complain of my weakness', in it is oneness, reliance and hope, and he did not complain to win people's pity. Complaining to people in discontent brings weakness, while telling someone who can help is not the blameworthy kind of complaint.",
+   "src": "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112"
+  },
+  {
+   "q": "لَوْ كَانَ بِيَدِكَ أَنْ تَنْتَقِمَ مِمَّنْ آذَاكَ، فَمَا الَّذِي فَعَلَهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَكَانَ أَفْضَلَ؟",
+   "qEn": "If you could take revenge on one who harmed you, what did the Prophet, peace be upon him, do that was better?",
+   "a": "قَدَرَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَلَى الْهَلَاكِ وَالْمَلَكُ بَيْنَ يَدَيْهِ، فَاخْتَارَ الْعَفْوَ وَالرَّحْمَةَ وَالدُّعَاءَ بِالْخَيْرِ، وَكَرِهَ أَنْ يَهْلِكَ قَوْمٌ قَدْ يَخْرُجُ مِنْ أَبْنَائِهِمْ مَنْ يُوَحِّدُ اللهَ. وَقَدْ حَقَّقَ اللهُ ذَلِكَ فَأَسْلَمَ أَهْلُ مَكَّةَ بَعْدَ سِنِينَ، وَمِنْهُمْ مَنْ كَانَ شَدِيدَ الْأَذَى لَهُ.",
+   "aEn": "The Prophet, peace be upon him, was able to destroy them with the angel before him, yet he chose forgiveness, mercy and praying for good, and disliked that a people should perish who might have descendants who declare Allah's oneness. Allah fulfilled that and the people of Makkah accepted Islam years later, including some who had been severe in harming him.",
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٢٣١ — صَحِيحٌ||https://sunnah.com/bukhari:3231"
+  },
+  {
+   "q": "مَاذَا نَتَعَلَّمُ مِنْ عَدَّاسٍ رَضِيَ اللهُ عَنْهُ؟",
+   "qEn": "What do we learn from Addas, may Allah be pleased with him?",
+   "a": "أَنَّ الْقُلُوبَ تَعْرِفُ الْحَقَّ وَلَوْ كَانَ صَاحِبُهَا مِنْ غَيْرِ أَهْلِ الْبَلَدِ، فَقَدْ فَهِمَ عَدَّاسٌ أَنَّ الْبَسْمَلَةَ لَيْسَتْ مِنْ كَلَامِ أَهْلِ الطَّائِفِ، ثُمَّ لَمَّا عَرَفَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَكْرَمَهُ وَقَبَّلَ رَأْسَهُ وَيَدَيْهِ. فَالصَّدْقُ فِي الْكَلِمَةِ يَفْتَحُ الْقُلُوبَ، وَالْخَادِمُ الصَّالِحُ قَدْ يَكُونُ أَسْبَقَ إِلَى الْخَيْرِ مِنْ سَيِّدِهِ.",
+   "aEn": "That hearts recognize the truth even if the person is from another land: Addas understood that the basmalah was not the speech of the people of Ta'if, and when he knew the Prophet, peace be upon him, he honoured him and kissed his head and hands. Truth in a word opens hearts, and a good servant may be quicker to good than his master.",
+   "src": "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١١٤||https://shamela.ws/book/9820/112"
+  }
+ ]
+}
