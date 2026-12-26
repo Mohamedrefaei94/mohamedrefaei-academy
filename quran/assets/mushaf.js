@@ -71,7 +71,7 @@
   }
   var audioCache = {};       // surah -> {reciterId: {url, v}}
   var player = new Audio();
-  player.preload = "metadata";
+  player.preload = "auto";   // ready before the tap, so the gesture is not wasted
   /* One file per surah, so an ayah begins with a seek. Seeking before the file
      is ready, or cutting hard between ayat, is heard as a click: wait for the
      metadata, then fade in. */
@@ -89,25 +89,30 @@
   var startedAt = 0;
   function seekThenPlay(at) {
     clearInterval(fadeTimer);
+    player.muted = false;
     player.volume = 0;
-    function go() {
+    function fail(e) { console.error("quran audio:", (e && e.name) || e); }
+    // play() inside the tap, before any waiting: mobile blocks it otherwise
+    var unlock = player.play();
+    if (unlock && unlock.then) unlock.then(function () { player.pause(); }).catch(fail);
+    function resume() {
       var pr = player.play();
-      if (pr && pr.then) pr.then(function () { startedAt = nowMs(); fadeTo(1, 70); }).catch(function () {});
+      if (pr && pr.then) pr.then(function () { startedAt = nowMs(); fadeTo(1, 70); }).catch(fail);
       else { startedAt = nowMs(); fadeTo(1, 70); }
     }
-    function seek() {
-      if (at == null || Math.abs(player.currentTime - at) < 0.3) { go(); return; }
+    function place() {
+      if (at == null || Math.abs(player.currentTime - at) < 0.3) { resume(); return; }
       if (!player.paused) player.pause();
       player.addEventListener("seeked", function once() {
         player.removeEventListener("seeked", once);
-        go();
+        resume();
       }, { once: true });
-      try { player.currentTime = at; } catch (e) { go(); }
+      try { player.currentTime = at; } catch (e) { resume(); }
     }
-    if (player.readyState >= 1) seek();
+    if (player.readyState >= 1) place();
     else player.addEventListener("loadedmetadata", function once() {
       player.removeEventListener("loadedmetadata", once);
-      seek();
+      place();
     }, { once: true });
   }
   player.preload = "none";

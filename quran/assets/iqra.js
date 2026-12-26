@@ -263,7 +263,7 @@
     if (!pack || !pack.url) return;
     if (!player) {
       player = new Audio();
-      player.preload = "metadata";
+      player.preload = "auto";
       player.addEventListener("timeupdate", onTime);
       player.addEventListener("ended", function () { stopPlayback(); });
     }
@@ -274,7 +274,11 @@
     if (player.src !== pack.url) player.src = pack.url;
     var start = (pack.mode === "surah" && times[key]) ? times[key][0] / 1000 : 0;
     player._end = (pack.mode === "surah" && times[key2]) ? times[key2][1] / 1000 : null;
+    player.muted = false;
     player.volume = 0;
+    // the tap is the gesture: start playback now, then place it
+    var unlock = player.play();
+    if (unlock && unlock.then) unlock.then(function () { player.pause(); }).catch(function (e) { console.error("quran audio:", (e && e.name) || e); });
     function go() {
       if (Math.abs(player.currentTime - start) > 0.02) {
         player.addEventListener("seeked", function once() {

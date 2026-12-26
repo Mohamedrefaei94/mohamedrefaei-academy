@@ -161,6 +161,7 @@
   var surahN = 0;
   var surahData = null;      // {translations, reciters, audio, verses}
   var audioEl = document.getElementById("player");
+  if (audioEl) audioEl.preload = "auto";   // the file must be ready before the tap
   var playingKey = null;
   var queue = null;          // array of verse keys for continuous play
   var wordAudio = null;
@@ -211,29 +212,48 @@
     }, 12);
   }
   var startedAt = 0;     // when the current ayah actually began; timeupdate ignores the first half second
+  /* Warm the surah file as soon as the surah's data is known, so a tap never
+     has to wait for the network before it can make a sound. */
+  function warmAudio() {
+    if (!audioEl || !surahData) return;
+    var pack = (surahData.audio || {})[String(settings.reciter)] || {};
+    if (!pack.url || audioEl.dataset.src === pack.url) return;
+    audioEl.dataset.src = pack.url;
+    audioEl.src = pack.url;
+    try { audioEl.load(); } catch (e) {}
+  }
   function seekThenPlay(at) {
     clearInterval(fadeTimer);
+    audioEl.muted = false;
     audioEl.volume = 0;
-    function go() {
+    function fail(e) {
+      console.error("quran audio:", (e && e.name) || e);
+      toast(t("tapPlay"));
+    }
+    // The tap that asked for this ayah is the gesture the browser wants:
+    // play() must be called inside it, before anything is awaited.
+    var unlock = audioEl.play();
+    if (unlock && unlock.then) unlock.then(function () { audioEl.pause(); }).catch(fail);
+    function resume() {
       var pr = audioEl.play();
-      if (pr && pr.then) pr.then(function () { startedAt = nowMs(); fadeTo(1, 70); }).catch(function () { toast(t("tapPlay")); });
+      if (pr && pr.then) pr.then(function () { startedAt = nowMs(); fadeTo(1, 70); }).catch(fail);
       else { startedAt = nowMs(); fadeTo(1, 70); }
     }
-    function seek() {
+    function place() {
       // already where the ayah starts: play, do not seek (a seek here would
       // replay the opening letters the listener just heard)
-      if (at == null || Math.abs(audioEl.currentTime - at) < 0.3) { go(); return; }
+      if (at == null || Math.abs(audioEl.currentTime - at) < 0.3) { resume(); return; }
       if (!audioEl.paused) audioEl.pause();     // nothing sounds while the seek lands
       audioEl.addEventListener("seeked", function once() {
         audioEl.removeEventListener("seeked", once);
-        go();
+        resume();
       }, { once: true });
-      try { audioEl.currentTime = at; } catch (e) { go(); }
+      try { audioEl.currentTime = at; } catch (e) { resume(); }
     }
-    if (audioEl.readyState >= 1) seek();
+    if (audioEl.readyState >= 1) place();
     else audioEl.addEventListener("loadedmetadata", function once() {
       audioEl.removeEventListener("loadedmetadata", once);
-      seek();
+      place();
     }, { once: true });
   }
 
@@ -782,6 +802,7 @@
     if (rsel) { rsel.innerHTML = reciterOptions(false); rsel.value = String(settings.reciter); }
 
     applySettings();
+    loadSurah().then(warmAudio).catch(function () {});
 
     $$(".ayah").forEach(function (ayah) {
       var panel = $(".ay-panel", ayah);
