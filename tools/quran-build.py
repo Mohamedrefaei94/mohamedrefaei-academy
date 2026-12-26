@@ -157,6 +157,11 @@ def resources():
     return translations, tafsirs, reciters
 
 
+def hafs(text):
+    """The mushaf's own sukun: head of ha (U+06E1), never the round U+0652."""
+    return (text or "").replace("\u0652", "\u06e1")
+
+
 def surah_data(n, translations):
     tr_ids = ",".join(str(i) for i in TRANSLATIONS)
     d = cached(f"verses6_{n}",
@@ -171,12 +176,12 @@ def surah_data(n, translations):
             if w.get("char_type_name") != "word":
                 continue
             words.append([
-                w.get("text_uthmani") or w.get("text") or "",
+                hafs(w.get("text_uthmani") or w.get("text") or ""),
                 (w.get("translation") or {}).get("text") or "",
                 w.get("audio_url") or "",
                 (w.get("transliteration") or {}).get("text") or "",
                 None,  # reserved for IndoPak word text
-                w.get("text_qpc_hafs") or w.get("text_uthmani") or w.get("text") or "",
+                hafs(w.get("text_qpc_hafs") or w.get("text_uthmani") or w.get("text") or ""),
             ])
         trs = {}
         for t in v.get("translations", []):
@@ -191,7 +196,7 @@ def surah_data(n, translations):
             "k": v["verse_key"],
             "ipt": ipt,
             "lit": lit,
-            "t": v.get("text_qpc_hafs") or v["text_uthmani"],
+            "t": hafs(v.get("text_qpc_hafs") or v["text_uthmani"]),
             "w": words,
             "tr": trs,
             "p": v.get("page_number"),
@@ -548,7 +553,7 @@ def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch, si
     body_verses = "\n".join(ayah_html(v, ch["ar"], similar, tajweed) for v in verses)
     bism = ""
     if ch["bismillah"]:
-        bism = ('<p class="bismillah" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>')
+        bism = ('<p class="bismillah" dir="rtl">' + hafs("بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ") + '</p>')
     juzs = sorted({v["j"] for v in verses if v["j"]})
     pages = sorted({v["p"] for v in verses if v["p"]})
     nav = []
@@ -685,7 +690,7 @@ def mushaf_lines(verses, tj, by_n, indopak=False):
                     txt = w.get("text_indopak") or ""
                     html = tj_word(c, txt, txt)
                 else:
-                    txt = w.get("text_qpc_hafs") or w.get("text_uthmani") or ""
+                    txt = hafs(w.get("text_qpc_hafs") or w.get("text_uthmani") or "")
                     html = tj_word(c, txt, txt)
                 byline.setdefault(ln, []).append({"t": html, "k": key})
             else:
@@ -1122,7 +1127,7 @@ def main():
              "verses": [{"k": v["k"], "tr": v["tr"], "w": v["w"]} for v in verses]},
             ensure_ascii=False, separators=(",", ":")))
         write(f"/quran/data/text/{n}.json", json.dumps(
-            {"n": n, "v": [{"n": int(v["k"].split(":")[1]), "w": [w[0] for w in v["w"]]} for v in verses]},
+            {"n": n, "v": [{"n": int(v["k"].split(":")[1]), "w": [hafs(w[5] if len(w) > 5 and w[5] else w[0]) for w in v["w"]]} for v in verses]},
             ensure_ascii=False, separators=(",", ":")))
         prev_ch = by_n.get(n - 1)
         next_ch = by_n.get(n + 1)
