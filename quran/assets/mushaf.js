@@ -10,7 +10,7 @@
     set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   };
   var settings = Object.assign({
-    night: false, tajweed: false, lang: "en", langChosen: false, reciter: 123, size: 0
+    night: false, tajweed: false, lang: "en", langChosen: false, reciter: 123, size: 0, sizeLevel: 0
   }, LS.get("quran-settings", {}));
   function save() { LS.set("quran-settings", settings); }
 
@@ -24,6 +24,9 @@
   }
   if (!settings.langChosen) settings.lang = detectLang();
 
+  var SZ_LV = [1, 1.16, 1.38, 1.62];
+  var SZ_NAME = { ar: ["عادي", "كبير", "أكبر", "كبار السن"], en: ["Normal", "Large", "Larger", "Seniors"], ur: ["عام", "بڑا", "بڑا تر", "بزرگوں کے لیے"] };
+  function sizeName() { var a = SZ_NAME[settings.lang] || SZ_NAME.en; return a[settings.sizeLevel || 0] || a[0]; }
   var T = {
     ar: { play: "تشغيل", stop: "إيقاف", page: "الصفحة", surah: "السورة من هنا", range: "نطاق التلاوة",
           tajweed: "التجويد", night: "ليلي", day: "نهاري", exit: "خروج", reciter: "القارئ",
@@ -78,6 +81,10 @@
       el.rangeSel.value = play.range;
     }
     if (el.tj) el.tj.querySelector(".lb").textContent = t("tajweed");
+    if (el.size) {
+      el.size.classList.toggle("on", (settings.sizeLevel || 0) > 0);
+      el.size.querySelector(".lb").textContent = sizeName();
+    }
     if (el.exit) el.exit.querySelector(".lb").textContent = t("exit");
     if (el.play && !play.on) el.play.querySelector(".lb").textContent = t("play");
     document.title = t("pageNo") + " " + page + " — " + "Quran";
@@ -139,7 +146,16 @@
       var w = body.children[i].scrollWidth;
       if (w > 0) ratio = Math.min(ratio, availW / w);
     }
+    var lv = settings.sizeLevel || 0;
     var fs = 100 * ratio * 0.985;
+    if (lv) {
+      // Bigger type for weak eyesight: the lines wrap and the page scrolls.
+      fs = Math.min(fs * SZ_LV[lv], 44);
+      body.classList.add("big");
+      body.style.setProperty("--msh-fs", fs + "px");
+      return;
+    }
+    body.classList.remove("big");
     body.style.setProperty("--msh-fs", fs + "px");
     var natural = body.scrollHeight;
     if (natural > availH + 1) {
@@ -260,6 +276,7 @@
     el.juz = $("#mshJuz"); el.surah = $("#mshSurah"); el.pageno = $("#mshPageNo");
     el.prev = $("#mshPrev"); el.next = $("#mshNext");
     el.play = $("#mshPlay"); el.night = $("#mshNight"); el.tj = $("#mshTj");
+    el.size = $("#mshSize");
     el.rec = $("#mshReciter"); el.rangeSel = $("#mshRange"); el.exit = $("#mshExit");
 
     var m = /[?&]p=(\d+)/.exec(location.search);
@@ -293,6 +310,10 @@
     el.rec.addEventListener("change", function () {
       settings.reciter = +el.rec.value; save();
       if (play.on) playVerse(play.key);
+    });
+    el.size.addEventListener("click", function () {
+      settings.sizeLevel = ((settings.sizeLevel || 0) + 1) % 4;
+      save(); applySettings(); fit();
     });
     el.tj.addEventListener("click", function () { settings.tajweed = !settings.tajweed; save(); applySettings(); });
     el.night.addEventListener("click", function () { settings.night = !settings.night; save(); applySettings(); fit(); });

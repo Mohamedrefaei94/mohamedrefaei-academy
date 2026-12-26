@@ -14,10 +14,18 @@
   };
 
   var settings = Object.assign({
-    size: 0, font: "kfgqpc", script: "uthmani", wbw: true, lit: true, night: false, tajweed: false, lang: "en", trans: 20, reciter: 123, tafsir: 169, langChosen: false, prevTrans: 20
+    size: 0, font: "kfgqpc", script: "uthmani", wbw: true, lit: true, night: false, tajweed: false, lang: "en", trans: 20, reciter: 123, tafsir: 169, langChosen: false, prevTrans: 20, sizeLevel: 0
   }, LS.get("quran-settings", {}));
 
   function saveSettings() { LS.set("quran-settings", settings); }
+
+  // Four text sizes for the mushaf text, the last one for weak eyesight.
+  var SIZES = [30, 38, 50, 66];
+  function sizeLabel(lv) {
+    var names = { ar: ["عادي", "كبير", "أكبر", "كبار السن"], en: ["Normal", "Large", "Larger", "Seniors"], ur: ["عام", "بڑا", "بڑا تر", "بزرگوں کے لیے"] };
+    var set = names[settings.lang] || names.en;
+    return set[lv] || set[0];
+  }
 
   // First visit: Arabic only if the browser's first language is Arabic, English otherwise.
   function detectLang() {
@@ -37,8 +45,17 @@
 
   function applySettings() {
     var root = document.documentElement;
-    if (settings.size) root.style.setProperty("--ar-size", settings.size + "px");
+    if (settings.sizeLevel) root.style.setProperty("--ar-size", SIZES[settings.sizeLevel] + "px");
+    else if (settings.size) root.style.setProperty("--ar-size", settings.size + "px");
     else root.style.removeProperty("--ar-size");
+    var szb = document.getElementById("sizeBtn");
+    if (szb) {
+      var lv = settings.sizeLevel || 0;
+      szb.setAttribute("aria-pressed", lv ? "true" : "false");
+      szb.classList.toggle("on", lv > 0);
+      var lbl = szb.querySelector(".sz-lb");
+      if (lbl) lbl.textContent = sizeLabel(lv);
+    }
     document.body.classList.toggle("no-wbw", !settings.wbw);
     document.body.classList.toggle("no-lit", !settings.lit);
     var fonts = { "kfgqpc": '"KFGQPC HAFS","Amiri","Scheherazade New",serif', "amiri": '"Amiri","Scheherazade New",serif', "amiri-quran": '"Amiri Quran","Scheherazade New",serif', "scheherazade": '"Scheherazade New",serif' };
@@ -782,7 +799,7 @@
     var sheet = document.getElementById("settings");
     if (sheet) sheet.addEventListener("click", function (e) { if (e.target === sheet) sheet.hidden = true; });
     var size = document.getElementById("setSize");
-    if (size) size.addEventListener("input", function () { settings.size = parseInt(size.value, 10); applySettings(); saveSettings(); });
+    if (size) size.addEventListener("input", function () { settings.size = parseInt(size.value, 10); settings.sizeLevel = 0; applySettings(); saveSettings(); });
     [["setWbw", "wbw"], ["setLit", "lit"], ["setNight", "night"], ["setTajweed", "tajweed"]].forEach(function (pair) {
       var el = document.getElementById(pair[0]);
       if (el) el.addEventListener("change", function () {
@@ -795,6 +812,13 @@
     var scr2 = document.getElementById("setScript");
     if (scr2) scr2.addEventListener("change", function () { settings.script = scr2.value; applySettings(); saveSettings(); });
     if (tsel) tsel.addEventListener("change", function () { settings.pickedTrans = true; settings.trans = parseInt(tsel.value, 10); saveSettings(); applySettings(); showTranslation(); });
+    var szBtn = document.getElementById("sizeBtn");
+    if (szBtn) szBtn.addEventListener("click", function () {
+      settings.sizeLevel = ((settings.sizeLevel || 0) + 1) % 4;
+      settings.size = 0;
+      saveSettings();
+      applySettings();
+    });
     var nbt = document.getElementById("nightToggle");
     if (nbt) nbt.addEventListener("click", function () {
       settings.night = !settings.night;

@@ -34,6 +34,9 @@ button,select{font-family:inherit}
   direction:rtl;overflow:hidden}
 body.msh-ip .msh-body{font-family:"Noto Naskh Arabic","KFGQPC HAFS",serif;line-height:2.05}
 .msh-line{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:baseline;white-space:nowrap}
+/* big type for weak eyesight: the lines wrap and the page scrolls */
+.msh-body.big{overflow-y:auto;justify-content:flex-start;gap:.42em;-webkit-overflow-scrolling:touch}
+.msh-body.big .msh-line{flex-wrap:wrap;justify-content:flex-start;white-space:normal;gap:0 .32em;line-height:1.75}
 .msh-line.last{justify-content:flex-start;gap:.3em}
 .msh-line .mw{cursor:pointer}
 .msh-line .mw.sel,.msh-pnum.sel{background:color-mix(in srgb,var(--msh-rule) 45%,transparent);border-radius:4px}
@@ -90,6 +93,7 @@ html[data-theme="dark"] body.tajweed .msh .tj-tafkhim{color:#d9a06a}
 .mshbar button:hover{border-color:#d8b169;color:#e6c98d}
 .mshbar button.on{background:#d8b169;border-color:#d8b169;color:#17130a}
 .mshbar button svg{width:17px;height:17px;fill:currentColor}
+.mshbar .sz-a{font-family:"Amiri",serif;font-size:16px;font-weight:700;line-height:1}
 .mshbar .sp{flex:1}
 .mshbar select{height:42px;border-radius:10px;border:1px solid rgba(255,255,255,.22);
   background:transparent;color:var(--msh-barink);font-size:12.5px;font-weight:700;

@@ -594,6 +594,7 @@ def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch, si
     </button>
     <div class="rcpanel" id="rcList" role="listbox" aria-label="قائمة القراء" hidden></div>
   </div>
+  <button type="button" class="tj-btn size-btn" id="sizeBtn" aria-pressed="false" aria-label="حجم النص"><span class="sz-a">أ</span><span class="sz-lb">عادي</span></button>
   <a class="tj-btn ms-open" href="/quran/mushaf/?p={pages[0]}" data-i18n="readerMode">وضع القارئ</a>
   <button type="button" class="tj-btn night-btn" id="nightToggle" aria-pressed="false" data-i18n="night">الوضع الليلي</button>
   <button type="button" class="tj-btn" id="tjToggle" aria-pressed="false" data-i18n="tajweed">ألوان التجويد</button>
@@ -782,6 +783,7 @@ def mushaf_shell():
   <select id="mshReciter" aria-label="reciter"></select>
   <select id="mshRange" aria-label="range"><option value="page">page</option><option value="surah">surah</option></select>
   <button type="button" id="mshPlay"><span class="lb">Play</span></button>
+  <button type="button" id="mshSize"><span class="sz-a">أ</span><span class="lb">Normal</span></button>
   <button type="button" id="mshTj" aria-pressed="false"><span class="lb">Tajweed</span></button>
   <button type="button" id="mshNight" aria-pressed="false"><span class="lb">Night</span></button>
   <button type="button" id="mshExit"><span class="lb">Exit</span></button>
