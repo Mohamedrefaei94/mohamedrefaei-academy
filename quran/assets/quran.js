@@ -43,7 +43,9 @@
     if (s) s.value = settings.size || 30;
     var fsel = document.getElementById("setFont"); if (fsel) fsel.value = settings.font || "kfgqpc";
     var scr = document.getElementById("setScript"); if (scr) scr.value = settings.script || "uthmani";
-    document.body.classList.toggle("ip", (settings.script || "uthmani") === "indopak");
+    // Urdu interface reads the IndoPak script; Arabic and English keep the Uthmani text.
+    var wantIp = settings.lang === "ur";   // IndoPak script is used in Urdu mode only
+    document.body.classList.toggle("ip", wantIp);
     var w = document.getElementById("setWbw"); if (w) w.checked = !!settings.wbw;
     var lt = document.getElementById("setLit"); if (lt) lt.checked = !!settings.lit;
     var n = document.getElementById("setNight"); if (n) n.checked = !!settings.night;
