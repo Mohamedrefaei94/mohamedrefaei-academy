@@ -868,7 +868,7 @@
     applySettings();
     loadSurah().then(warmAudio).catch(function () {});
 
-    $$(".ayah").forEach(function (ayah) {
+    function wireAyah(ayah) {
       var panel = $(".ay-panel", ayah);
       $$(".tab[data-t]", ayah).forEach(function (btn) {
         btn.addEventListener("click", function () {
@@ -917,7 +917,12 @@
           wordAudio.onended = function () { w.classList.remove("speaking"); };
         });
       });
-    });
+    }
+    $$(".ayah").forEach(wireAyah);
+    // the surah pages hand each new ayah back to the same wiring when the reader
+    // keeps going into the next surah
+    window.QuranWireAyah = function (a) { try { wireAyah(a); } catch (e) {} };
+    window.QuranApplySettings = applySettings;
 
     // toolbar
     var playSurah = document.getElementById("playSurah");
@@ -1157,12 +1162,78 @@
     }
   }
 
+  /* -------------------------------------------------- reading on into the next surah
+     The mushaf runs surah into surah with nothing in between, and the reader
+     asked for the same here: the last ayah of a surah is followed straight away
+     by the first ayah of the next one, basmala and all. */
+  function initContinue() {
+    var wrap = document.querySelector(".qwrap[data-surah]");
+    if (!wrap || document.body.dataset.page !== "surah") return;
+    var at = parseInt(wrap.dataset.surah, 10) || 0;
+    if (!at) return;
+    var sentinel = document.createElement("div");
+    sentinel.className = "qnext";
+    sentinel.setAttribute("aria-hidden", "true");
+    wrap.appendChild(sentinel);
+    var busy = false;
+    function loadNext() {
+      if (busy || at >= 114) return;
+      busy = true;
+      var next = at + 1;
+      fetch("/quran/surah/" + next + "/").then(function (r) {
+        if (!r.ok) throw new Error("http " + r.status);
+        return r.text();
+      }).then(function (html) {
+        var doc = new DOMParser().parseFromString(html, "text/html");
+        var src = doc.querySelector(".qwrap");
+        if (!src) return;
+        var added = [];
+        Array.prototype.forEach.call(src.children, function (el) {
+          if (el.classList.contains("pager")) return;      // no card, no stop
+          if (el.classList.contains("qnext")) return;
+          added.push(el.cloneNode(true));
+        });
+        added.forEach(function (n) { wrap.insertBefore(n, sentinel); });
+        Array.prototype.forEach.call(added, function (n) {
+          if (n.classList && n.classList.contains("ayah") && window.QuranWireAyah) window.QuranWireAyah(n);
+        });
+        if (window.QuranApplySettings) { try { window.QuranApplySettings(); } catch (e) {} }
+        at = next;
+        busy = false;
+        if (at < 114) observe();
+      }).catch(function () { busy = false; });
+    }
+    var io = null;
+    function observe() {
+      if (!("IntersectionObserver" in window)) return;
+      if (!io) {
+        io = new IntersectionObserver(function (es) {
+          es.forEach(function (e) { if (e.isIntersecting) loadNext(); });
+        }, { rootMargin: "1400px 0px" });
+      }
+      io.disconnect();
+      io.observe(sentinel);
+    }
+    function nearEnd() {
+      var r = sentinel.getBoundingClientRect();
+      return r.top < window.innerHeight + 1400;
+    }
+    var tick = false;
+    window.addEventListener("scroll", function () {
+      if (tick) return;
+      tick = true;
+      setTimeout(function () { tick = false; if (nearEnd()) loadNext(); }, 150);
+    }, { passive: true });
+    if ("IntersectionObserver" in window) observe();
+    setTimeout(function () { if (nearEnd()) loadNext(); }, 400);
+  }
+
   /* ---------------------------------------------------------------- boot */
   function boot() {
     // theme + interface language apply on every Quran page, including the lists
     try { applySettings(); applyLang(); } catch (e) {}
     var page = document.body.dataset.page;
-    if (page === "surah") initSurah();
+    if (page === "surah") { initSurah(); try { initContinue(); } catch (e) {} }
     else if (page === "index") initIndex();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
