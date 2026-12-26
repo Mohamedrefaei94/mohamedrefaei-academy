@@ -48,6 +48,7 @@ PAGE = """<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;background:#faf8f1;color:#092b24;font-family:Arial,Helvetica,sans-serif}
 body{padding:16px 14px 28px;text-align:center;overflow-x:hidden}
+p.kind{margin:0 0 6px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#0b6b52}
 h1{font-size:17px;line-height:1.5;font-weight:bold;margin:0 auto 12px;max-width:560px}
 .card{display:block;width:100%%;max-width:520px;height:auto;margin:0 auto;border-radius:12px;box-shadow:0 4px 18px rgba(9,43,36,.15)}
 .row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px auto 0;max-width:520px}
@@ -56,6 +57,7 @@ button,.btn{font:inherit;font-size:14px;line-height:1.2;padding:9px 16px;border-
 @media(min-width:520px){h1{font-size:20px}}
 </style>
 </head><body>
+<p class="kind">%(kind)s</p>
 <h1>%(heading)s</h1>
 <img class="card" src="%(img)s" alt="%(title)s" width="%(w)d" height="%(h)d">
 <div class="row">
@@ -100,7 +102,7 @@ def build(n):
         desc = "%s — %s. Seerah for children, with the lesson PDF and the English audio." % (heading, label)
         html = PAGE % dict(title=title, desc=desc, url=url,
                            img=img_url,
-                           w=w, h=h, nn=nn, file=filename, heading="%s · %s" % (heading, label))
+                           w=w, h=h, nn=nn, file=filename, heading=heading, kind=label)
         d = os.path.join(SIRA, "lesson-%s" % nn, slug)
         os.makedirs(d, exist_ok=True)
         io.open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(html)
