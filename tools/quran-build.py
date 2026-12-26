@@ -738,13 +738,16 @@ def group_pages(chs, kind, count):
                      if g > 1 else '<span class="pnav off"></span>')
         next_link = (f'<a class="pnav right" href="/quran/{kind}/{g+1}/"><span>{label} {g+1}</span>{ICON["right"]}</a>'
                      if g < count else '<span class="pnav off"></span>')
+        word_key = "juzWord" if kind == "juz" else "hizbWord"
+        word_ar = "الجزء" if kind == "juz" else "الحزب"
         page = HEAD.format(title=f"{label} {g} — Quran — ELREFAEI ACADEMY",
                            desc=f"Read {label} {g} of the Quran with word-by-word English, translations and tafsir.",
                            page="juz")
         page += (f'<div class="qbar"><a class="qbtn" href="/quran/" aria-label="All surahs">{ICON["list"]}</a>'
                  f'<div class="qhead"><div class="qh-en">{label} {g}</div>'
-                 f'<div class="qh-meta">{len(groups[g])} surahs</div></div></div>'
-                 f'<main class="qwrap"><section class="surahs"><h2>{label} {g}</h2>'
+                 f'<div class="qh-meta">{len(groups[g])} surahs</div></div>'
+                 f'<select class="qlang" id="qlang" aria-label="لغة الواجهة"><option value="ar">عربي</option><option value="en">English</option><option value="ur">اردو</option></select></div>'
+                 f'<main class="qwrap"><section class="surahs"><h2><span data-i18n="{word_key}">{word_ar}</span> {g}</h2>'
                  f'<div class="slist">{"".join(rows)}</div></section>'
                  f'<nav class="pager">{prev_link}<a class="pnav center" href="/quran/">All surahs</a>{next_link}</nav></main>'
                  f'<script src="/quran/assets/quran.js" defer></script></body></html>')
@@ -773,8 +776,9 @@ def pages_index(chs):
                        desc="All 604 pages of the mushaf, each linked to its first verse.",
                        page="juz")
     page += (f'<div class="qbar"><a class="qbtn" href="/quran/" aria-label="All surahs">{ICON["list"]}</a>'
-             f'<div class="qhead"><div class="qh-en"><span class="qh-ar-name" dir="rtl">صفحات المصحف</span><span class="qh-latn">Mushaf pages</span></div><div class="qh-meta">٦٠٤ صفحة</div></div></div>'
-             f'<main class="qwrap"><section class="surahs"><h2>صفحات المصحف</h2>'
+             f'<div class="qhead"><div class="qh-en"><span class="qh-ar-name" dir="rtl">صفحات المصحف</span><span class="qh-latn">Mushaf pages</span></div><div class="qh-meta">٦٠٤ صفحة</div></div>'
+             f'<span><select class="qlang" id="qlang" aria-label="لغة الواجهة"><option value="ar">عربي</option><option value="en">English</option><option value="ur">اردو</option></select></span></div>'
+             f'<main class="qwrap"><section class="surahs"><h2 data-i18n="pagesTitle">صفحات المصحف</h2>'
              f'<div class="slist">{"".join(rows)}</div></section></main>'
              f'<script src="/quran/assets/quran.js" defer></script></body></html>')
     write("/quran/pages/index.html", page)
@@ -794,36 +798,39 @@ def iqra_page(chs):
         desc="وضع «اقرأ القرآن»: اختر السورة، أخفِ النص، وسمّع لنفسك آية بآية.",
         page="iqra")
     page += """<main class="iqwrap">
-  <h1 class="iq-h1">اقرأ القرآن</h1>
-  <p class="iq-sub">اختر السورة، أخفِ النص، ثم سمّع لنفسك. اضغط أي كلمة لإظهارها.</p>
+  <div class="iq-top">
+    <h1 class="iq-h1" data-i18n="title">اقرأ القرآن</h1>
+    <select id="iqLang" class="iq-lang" aria-label="لغة الواجهة / Interface language"><option value="ar">عربي</option><option value="en">English</option></select>
+  </div>
+  <p class="iq-sub" data-i18n="sub">اختر السورة، أخفِ النص، ثم سمّع لنفسك. اضغط أي كلمة لإظهارها.</p>
   <div class="iq-pick">
     <button type="button" class="iq-sbtn" id="iqSurah" aria-haspopup="listbox" aria-expanded="false" aria-controls="iqList">
-      <span id="iqSurahName">اختر السورة</span>
+      <span id="iqSurahName" data-i18n="pickSurah">اختر السورة</span>
       <span class="iq-arrow" aria-hidden="true"></span>
     </button>
     <div class="rcpanel iq-list" id="iqList" role="listbox" aria-label="قائمة السور" hidden>
-      <input type="search" id="iqSearch" class="iq-search" placeholder="ابحث باسم السورة أو رقمها" aria-label="ابحث في السور">
+      <input type="search" id="iqSearch" class="iq-search" placeholder="ابحث باسم السورة أو رقمها" data-i18n-ph="searchPh" aria-label="ابحث في السور">
       <div id="iqItems"></div>
     </div>
   </div>
   <div class="iq-range">
-    <label>من <input type="number" id="iqFrom" min="1" inputmode="numeric" value="1"></label>
-    <label>إلى <input type="number" id="iqTo" min="1" inputmode="numeric" value="7"></label>
-    <button type="button" class="iq-go" id="iqGo">اعرض</button>
+    <label><span data-i18n="from">من</span> <input type="number" id="iqFrom" min="1" inputmode="numeric" value="1"></label>
+    <label><span data-i18n="to">إلى</span> <input type="number" id="iqTo" min="1" inputmode="numeric" value="7"></label>
+    <button type="button" class="iq-go" id="iqGo" data-i18n="show">اعرض</button>
   </div>
   <div class="iq-modes" role="group" aria-label="وضع الإخفاء">
-    <button type="button" class="iq-m on" data-m="show">إظهار</button>
-    <button type="button" class="iq-m" data-m="words">إخفاء الكلمات</button>
-    <button type="button" class="iq-m" data-m="verses">إخفاء الآيات</button>
+    <button type="button" class="iq-m on" data-m="show" data-i18n="mShow">إظهار</button>
+    <button type="button" class="iq-m" data-m="words" data-i18n="mWords">إخفاء الكلمات</button>
+    <button type="button" class="iq-m" data-m="verses" data-i18n="mVerses">إخفاء الآيات</button>
   </div>
   <div class="iq-rec">
-    <button type="button" class="iq-recbtn" id="iqRec">🎙 <span>سمّع بصوتك</span></button>
+    <button type="button" class="iq-recbtn" id="iqRec">🎙 <span data-i18n="rec">سمّع بصوتك</span></button>
     <span class="iq-recstate" id="iqRecState"></span>
   </div>
   <audio id="iqPlayback" controls hidden></audio>
   <div class="iq-body" id="iqBody"></div>
   <div class="iq-done">
-    <button type="button" class="iq-go" id="iqDone">تم الحفظ</button>
+    <button type="button" class="iq-go" id="iqDone" data-i18n="done">تم الحفظ</button>
     <span class="iq-prog" id="iqProg"></span>
   </div>
   <div class="iq-toast" id="iqToast" hidden></div>
