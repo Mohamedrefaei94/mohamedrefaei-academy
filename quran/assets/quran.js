@@ -394,9 +394,17 @@
       simNotYet: "اس سورت کے لیے ملتی جلتی آیات ابھی شائع نہیں ہوئیں۔"
     }
   };
+  /* The tajweed legend and the range labels are interface text, not scripture:
+     they follow the interface language like every other label. */
+  var TJ = {
+    ar: { tjGhunnah: "غنة", tjIkhafa: "إخفاء", tjIkhafaShafawi: "إخفاء شفوي", tjIdghamGhunnah: "إدغام بغنة", tjIdghamWoGhunnah: "إدغام بغير غنة", tjIqlab: "إقلاب", tjQalaqah: "قلقلة", tjMaddaNormal: "مد طبيعي", tjMaddaPermissible: "مد جائز", tjMaddaNecessary: "مد لازم", tjHamWasl: "همزة وصل", tjLaamShamsiyah: "لام شمسية", rFrom: "من", rTo: "إلى" },
+    en: { tjGhunnah: "Ghunnah", tjIkhafa: "Ikhfa", tjIkhafaShafawi: "Ikhfa shafawi", tjIdghamGhunnah: "Idgham with ghunnah", tjIdghamWoGhunnah: "Idgham without ghunnah", tjIqlab: "Iqlab", tjQalaqah: "Qalqalah", tjMaddaNormal: "Natural madd", tjMaddaPermissible: "Permissible madd", tjMaddaNecessary: "Necessary madd", tjHamWasl: "Hamzat wasl", tjLaamShamsiyah: "Sun-letter lam", rFrom: "From", rTo: "To" },
+    ur: { tjGhunnah: "غنہ", tjIkhafa: "اخفاء", tjIkhafaShafawi: "اخفاء شفوی", tjIdghamGhunnah: "ادغام بغنہ", tjIdghamWoGhunnah: "ادغام بغیر غنہ", tjIqlab: "اقلاب", tjQalaqah: "قلقلہ", tjMaddaNormal: "مد طبعی", tjMaddaPermissible: "مد جائز", tjMaddaNecessary: "مد لازم", tjHamWasl: "ہمزۃ وصل", tjLaamShamsiyah: "لام شمسیہ", rFrom: "سے", rTo: "تک" }
+  };
   function t(key) {
     var d = I18N[settings.lang || "ar"] || I18N.ar;
-    return d[key] || I18N.ar[key] || "";
+    var j = TJ[settings.lang || "ar"] || TJ.ar;
+    return d[key] || j[key] || I18N.ar[key] || "";
   }
   var AR_DIGITS = ["٠", "١", "٢", "٣", "٤", "٥", "٦", "٧", "٨", "٩"];
   function toAr(n) {
@@ -420,9 +428,11 @@
     document.documentElement.setAttribute("dir", "rtl");
     document.body.classList.toggle("lang-ur", lang === "ur");
     document.body.classList.toggle("lang-en", lang === "en");
+    var tjd = TJ[lang] || TJ.ar;
     $$("[data-i18n]").forEach(function (el) {
       var k = el.getAttribute("data-i18n");
-      if (dict[k]) el.textContent = dict[k];
+      var v = dict[k] || tjd[k];
+      if (v) el.textContent = v;
     });
     $$("[data-i18n-ph]").forEach(function (el) {
       var k = el.getAttribute("data-i18n-ph");

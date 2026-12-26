@@ -614,23 +614,23 @@ def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch, si
   </div>
   <div class="rr-in" id="rrIn" hidden>
     <label class="rr-f" id="rrOneWrap"><span data-i18n="rAyah">رقم الآية</span><input type="number" id="rrOne" min="1" inputmode="numeric"></label>
-    <label class="rr-f" id="rrFromWrap" hidden><span>من</span><input type="number" id="rrFrom" min="1" inputmode="numeric"></label>
-    <label class="rr-f" id="rrToWrap" hidden><span>إلى</span><input type="number" id="rrTo" min="1" inputmode="numeric"></label>
+    <label class="rr-f" id="rrFromWrap" hidden><span data-i18n="rFrom">من</span><input type="number" id="rrFrom" min="1" inputmode="numeric"></label>
+    <label class="rr-f" id="rrToWrap" hidden><span data-i18n="rTo">إلى</span><input type="number" id="rrTo" min="1" inputmode="numeric"></label>
   </div>
 </div>
 <div class="tjlegend" aria-label="مفتاح ألوان التجويد">
-  <span><i class="dot tj-ghunnah"></i>غنة</span>
-  <span><i class="dot tj-ikhafa"></i>إخفاء</span>
-  <span><i class="dot tj-ikhafa_shafawi"></i>إخفاء شفوي</span>
-  <span><i class="dot tj-idgham_ghunnah"></i>إدغام بغنة</span>
-  <span><i class="dot tj-idgham_wo_ghunnah"></i>إدغام بغير غنة</span>
-  <span><i class="dot tj-iqlab"></i>إقلاب</span>
-  <span><i class="dot tj-qalaqah"></i>قلقلة</span>
-  <span><i class="dot tj-madda_normal"></i>مد طبيعي</span>
-  <span><i class="dot tj-madda_permissible"></i>مد جائز</span>
-  <span><i class="dot tj-madda_necessary"></i>مد لازم</span>
-  <span><i class="dot tj-ham_wasl"></i>همزة وصل</span>
-  <span><i class="dot tj-laam_shamsiyah"></i>لام شمسية</span>
+  <span><i class="dot tj-ghunnah"></i><span data-i18n="tjGhunnah">غنة</span></span>
+  <span><i class="dot tj-ikhafa"></i><span data-i18n="tjIkhafa">إخفاء</span></span>
+  <span><i class="dot tj-ikhafa_shafawi"></i><span data-i18n="tjIkhafaShafawi">إخفاء شفوي</span></span>
+  <span><i class="dot tj-idgham_ghunnah"></i><span data-i18n="tjIdghamGhunnah">إدغام بغنة</span></span>
+  <span><i class="dot tj-idgham_wo_ghunnah"></i><span data-i18n="tjIdghamWoGhunnah">إدغام بغير غنة</span></span>
+  <span><i class="dot tj-iqlab"></i><span data-i18n="tjIqlab">إقلاب</span></span>
+  <span><i class="dot tj-qalaqah"></i><span data-i18n="tjQalaqah">قلقلة</span></span>
+  <span><i class="dot tj-madda_normal"></i><span data-i18n="tjMaddaNormal">مد طبيعي</span></span>
+  <span><i class="dot tj-madda_permissible"></i><span data-i18n="tjMaddaPermissible">مد جائز</span></span>
+  <span><i class="dot tj-madda_necessary"></i><span data-i18n="tjMaddaNecessary">مد لازم</span></span>
+  <span><i class="dot tj-ham_wasl"></i><span data-i18n="tjHamWasl">همزة وصل</span></span>
+  <span><i class="dot tj-laam_shamsiyah"></i><span data-i18n="tjLaamShamsiyah">لام شمسية</span></span>
 </div>
 
 <main class="qwrap" data-surah="{n}" data-translations="{tr_attr}" data-tafsirs="{tf_attr}" data-reciters="{rc_attr}">
