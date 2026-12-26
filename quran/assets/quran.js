@@ -14,7 +14,7 @@
   };
 
   var settings = Object.assign({
-    size: 0, font: "amiri", wbw: true, lit: true, night: false, trans: 20, reciter: 7, tafsir: 169
+    size: 0, font: "kfgqpc", wbw: true, lit: true, night: false, trans: 20, reciter: 7, tafsir: 169
   }, LS.get("quran-settings", {}));
 
   function saveSettings() { LS.set("quran-settings", settings); }
@@ -25,12 +25,12 @@
     else root.style.removeProperty("--ar-size");
     document.body.classList.toggle("no-wbw", !settings.wbw);
     document.body.classList.toggle("no-lit", !settings.lit);
-    var fonts = { "amiri": '"Amiri","Scheherazade New",serif', "amiri-quran": '"Amiri Quran","Scheherazade New",serif', "scheherazade": '"Scheherazade New",serif' };
-    root.style.setProperty("--ar-font", fonts[settings.font] || fonts["amiri"]);
+    var fonts = { "kfgqpc": '"KFGQPC HAFS","Amiri","Scheherazade New",serif', "amiri": '"Amiri","Scheherazade New",serif', "amiri-quran": '"Amiri Quran","Scheherazade New",serif', "scheherazade": '"Scheherazade New",serif' };
+    root.style.setProperty("--ar-font", fonts[settings.font] || fonts["kfgqpc"]);
     root.setAttribute("data-theme", settings.night ? "dark" : "light");
     var s = document.getElementById("setSize");
     if (s) s.value = settings.size || 30;
-    var fsel = document.getElementById("setFont"); if (fsel) fsel.value = settings.font || "amiri";
+    var fsel = document.getElementById("setFont"); if (fsel) fsel.value = settings.font || "kfgqpc";
     var w = document.getElementById("setWbw"); if (w) w.checked = !!settings.wbw;
     var lt = document.getElementById("setLit"); if (lt) lt.checked = !!settings.lit;
     var n = document.getElementById("setNight"); if (n) n.checked = !!settings.night;
