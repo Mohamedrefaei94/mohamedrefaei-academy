@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build the Quran reader pages for mohamedrefaei.com.
 
-Text, translations, word-by-word and recitation URLs come from the Quran.com
-API v4 (api.quran.com). Data is fetched once into a local cache and then written
+Text, translations, word-by-word and recitation URLs come from the open Quran
+text service. Data is fetched once into a local cache and then written
 into the site as static JSON + static HTML, so the reader works without the API
 except for tafsir, which is fetched per verse when the reader opens it.
 
@@ -244,7 +244,7 @@ def indopak_data(n):
 
 
 def tajweed_data(n, verses):
-    """Tajweed-tagged words from the Quran.com API, aligned to our word list."""
+    """Tajweed-tagged words from the text service, aligned to our word list."""
     try:
         d = cached(f"tajweed_{n}", f"/quran/verses/uthmani_tajweed?chapter_number={n}")
     except SystemExit:
@@ -605,7 +605,7 @@ def index_page(chs, built, translations, tafsirs, reciters):
     <div class="jgrid">{''.join(f'<a class="jtile" href="/quran/hizb/{j}/">الحزب {ar_num(j)}</a>' for j in range(1, 61))}</div>
     <p class="qnote"><a href="/quran/pages/">صفحات المصحف كاملة (٦٠٤) &rarr;</a></p>
   </section>
-  <p class="qnote">النص العثماني والترجمات والتفسير من واجهة Quran.com (نص مجمع الملك فهد، خط KFGQPC حفص). التلاوات (١٨ قارئًا، مرتل ومجود) وتوقيتات الآيات من mp3quran.net.</p>
+  <p class="qnote">النص العثماني: مصحف المدينة — مجمع الملك فهد، بخط KFGQPC حفص. التلاوات وتوقيتات الآيات من أرشيف التلاوات.</p>
 </main>
 <div class="sheet" id="settings" hidden>
   <div class="sheet-in">
