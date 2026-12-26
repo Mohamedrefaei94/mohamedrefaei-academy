@@ -376,6 +376,7 @@
     if (rsel2) { rsel2.innerHTML = reciterOptions(false); rsel2.value = String(settings.reciter); }
     syncReciters();
   }
+  var REFRESH_TR = null;   // set by initSurah: repaints every verse translation
   function wireLang(sel) {
     if (!sel) return;
     sel.value = settings.lang || "ar";
@@ -383,17 +384,21 @@
       var prev = settings.lang;
       settings.lang = sel.value;
       settings.langChosen = true;
-      // Urdu mode swaps the translation to Urdu; leaving Urdu puts the reader's
-      // own translation back, so one line shows and it matches the language.
-      if (settings.lang === "ur" && translationLang(settings.trans) !== "urdu") {
-        if (prev !== "ur") settings.prevTrans = settings.trans;
-        settings.trans = 234;
-      } else if (prev === "ur" && settings.lang !== "ur" && String(settings.trans) === "234") {
+      // The translation line follows the chosen interface language: Urdu shows an
+      // Urdu translation, any other language puts the reader's own translation back.
+      settings.pickedTrans = false;
+      if (settings.lang === "ur") {
+        if (translationLang(settings.trans) !== "urdu") {
+          if (prev !== "ur") settings.prevTrans = settings.trans;
+          settings.trans = 234;
+        }
+      } else if (translationLang(settings.trans) === "urdu") {
         settings.trans = settings.prevTrans || 20;
       }
       saveSettings();
       applySettings();
       applyLang();
+      if (REFRESH_TR) REFRESH_TR();
     });
   }
   function translationLang(id) {
@@ -836,15 +841,28 @@
 
     // translation switching
     function showTranslation() {
+      var want = String(settings.trans);
       loadSurah().then(function (d) {
         d.verses.forEach(function (v) {
-          var txt = v.tr[String(settings.trans)];
           var el = verseByKey(v.k);
-          if (el && txt) $(".ay-tr", el).textContent = txt;
+          if (!el) return;
+          var line = $(".ay-tr", el);
+          if (!line) return;
+          var txt = v.tr[want];
+          if (!txt || (settings.lang === "ar" && !settings.pickedTrans)) {
+            line.textContent = ""; line.hidden = true; return;
+          }
+          line.hidden = false;
+          line.textContent = txt;
+          var tl = translationLang(want);
+          var rtl = tl === "urdu" || tl === "arabic";
+          line.setAttribute("dir", rtl ? "rtl" : "ltr");
+          line.classList.toggle("tr-ur", tl === "urdu");
         });
       });
     }
-    if (settings.trans !== 20) showTranslation();
+    REFRESH_TR = showTranslation;
+    showTranslation();
 
     // deep link
     var hash = location.hash;
@@ -922,9 +940,9 @@
 
     // bookmarks
     var bm = bookmarks();
-    if (bm.length) {
-      var sec = document.getElementById("bookmarks");
-      var box = document.getElementById("bmkList");
+    var sec = document.getElementById("bookmarks");
+    var box = document.getElementById("bmkList");
+    if (bm.length && sec && box) {
       sec.hidden = false;
       box.className = "bmk-list";
       box.innerHTML = bm.slice().reverse().map(function (b) {

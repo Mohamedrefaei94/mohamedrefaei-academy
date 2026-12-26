@@ -139,7 +139,7 @@ def chapters():
             "count": c["verses_count"],
             "pages": c["pages"],
             "bismillah": c["bismillah_pre"],
-            "ar_full": ar.get(c["id"], {}).get("translated_name", {}).get("name") or c["name_arabic"],
+            "ar_full": "سورة " + c["name_arabic"],
             "ur": ur.get(c["id"], {}).get("translated_name", {}).get("name") or "",
         })
     return out
@@ -415,7 +415,8 @@ HEAD = """<!doctype html>
     <span class="logo-text"><span class="lg-academy">ELREFAEI ACADEMY</span><span class="lg-name">Imam Mohamed Refaei</span></span>
   </a>
   <nav>
-    <a href="/quran" class="is-here"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" style="vertical-align:-3px;margin-right:6px" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.6C10.4 5.2 8.2 4.7 5 4.9v12.4c3.2-.2 5.4.3 7 1.6 1.6-1.3 3.8-1.8 7-1.6V4.9c-3.2-.2-5.4.3-7 1.7Z"/><path d="M12 6.6v12.3"/></svg><span>Quran</span></a>
+    <a href="/quran" class="is-here"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" style="vertical-align:-3px;margin-right:6px" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.6C10.4 5.2 8.2 4.7 5 4.9v12.4c3.2-.2 5.4.3 7 1.6 1.6-1.3 3.8-1.8 7-1.6V4.9c-3.2-.2-5.4.3-7 1.7Z"/><path d="M12 6.6v12.3"/></svg><span>The Quran</span></a>
+    <a href="/quran/iqra/"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" style="vertical-align:-3px;margin-right:6px" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5V21"/><path d="M8.5 21h7"/></svg><span>Recite &amp; Check</span></a>
     <a href="/islamic">Islamic Studies</a>
     <a href="/arabic">Learn Arabic</a>
     <a href="/books">Library</a>
@@ -824,7 +825,14 @@ def index_page(chs, built, translations, tafsirs, reciters):
             f'<span class="sn">{ar_num(c["n"])}</span>'
             f'<span class="sm"><b dir="rtl"><span class="nm-ar">{esc(c["ar"])}</span>'
             f'<span class="nm-ur" dir="rtl">{esc(c.get("ur") or c["ar"])}</span>'
-            f'<span class="nm-en">{esc(c["en"])}</span></b><em>{esc(c["tr"])}</em></span>'
+            f'<span class="nm-en">{esc(c["en"])}</span></b><em>{esc(c["tr"])}</em>'
+            f'<span class="sm-meta"><span class="p-ar">{"مكية" if c["place"] == "makkah" else "مدنية"}</span>'
+            f'<span class="p-en">{"Meccan" if c["place"] == "makkah" else "Medinan"}</span>'
+            f'<span class="p-ur">{"مکی" if c["place"] == "makkah" else "مدنی"}</span>'
+            f'<span class="sep">·</span>'
+            f'<span class="c-ar">{ar_num(c["count"])} آية</span>'
+            f'<span class="c-en">{c["count"]} verses</span>'
+            f'<span class="c-ur">{ar_num(c["count"])} آیات</span></span></span>'
             f'<span class="sa" dir="rtl">{esc(c["ar"])}</span>{tag}</a>')
     tr_attr = esc(json.dumps(translations, ensure_ascii=False))
     tf_attr = esc(json.dumps(tafsirs, ensure_ascii=False))
@@ -838,16 +846,11 @@ def index_page(chs, built, translations, tafsirs, reciters):
   <button class="qbtn" id="openSettings" aria-label="إعدادات العرض">{ICON['gear']}</button>
 </div>
 <main class="qwrap" data-translations="{tr_attr}" data-tafsirs="{tf_attr}" data-reciters="{rc_attr}">
-  <a class="iqra-card" href="/quran/iqra/">
-    <span class="iqra-card-t" dir="rtl">اقرأ القرآن</span>
-    <span class="iqra-card-s" dir="rtl">وضع الحفظ: اختر السورة، أخفِ النص، وسمّع لنفسك</span>
-  </a>
   <div class="search-box">
     <span class="si">{ICON['search']}</span>
     <input id="q" type="search" placeholder="ابحث في القرآن — بالعربي أو بالإنجليزي" data-i18n-ph="search" autocomplete="off">
   </div>
   <div id="results" class="results" hidden></div>
-  <section id="bookmarks" class="bmk" hidden><h2 data-i18n="bookmarks">المحفوظات</h2><div id="bmkList"></div></section>
   <section class="surahs">
     <h2 data-i18n="surahs">السور</h2>
     <div class="slist" id="slist">{''.join(rows)}</div>
@@ -1048,16 +1051,18 @@ def write(path, text):
 
 
 def iqra_page(chs):
+    rc_attr = json.dumps([{"id": m["id"], "ar": m["ar"], "en": m["en"], "style": m["style"]} for m in MP3Q],
+                         ensure_ascii=False).replace("<", "\\u003c")
     page = HEAD.format(
-        title="اقرأ القرآن — ELREFAEI ACADEMY",
-        desc="وضع «اقرأ القرآن»: اختر السورة، أخفِ النص، وسمّع لنفسك آية بآية.",
+        title="اقرأ وسمّع — ELREFAEI ACADEMY",
+        desc="وضع «اقرأ وسمّع»: اختر السورة، اسمع التلاوة، ثم سمّع بصوتك ليصحّح لك كلمة بكلمة.",
         page="iqra")
-    page += """<main class="iqwrap">
+    page += f"""<main class="iqwrap">
   <div class="iq-top">
-    <h1 class="iq-h1" data-i18n="title">اقرأ القرآن</h1>
+    <h1 class="iq-h1" data-i18n="title">اقرأ وسمّع</h1>
     <select id="iqLang" class="iq-lang" aria-label="لغة الواجهة / Interface language"><option value="ar">عربي</option><option value="en">English</option></select>
   </div>
-  <p class="iq-sub" data-i18n="sub">اختر السورة، أخفِ النص، ثم سمّع لنفسك. اضغط أي كلمة لإظهارها.</p>
+  <p class="iq-sub" data-i18n="sub">اختر السورة، اسمع التلاوة، ثم سمّع بصوتك ليصحّح لك كلمة بكلمة.</p>
   <div class="iq-pick">
     <button type="button" class="iq-sbtn" id="iqSurah" aria-haspopup="listbox" aria-expanded="false" aria-controls="iqList">
       <span id="iqSurahName" data-i18n="pickSurah">اختر السورة</span>
@@ -1068,28 +1073,29 @@ def iqra_page(chs):
       <div id="iqItems"></div>
     </div>
   </div>
-  <div class="iq-range">
-    <label><span data-i18n="from">من</span> <input type="number" id="iqFrom" min="1" inputmode="numeric" value="1"></label>
-    <label><span data-i18n="to">إلى</span> <input type="number" id="iqTo" min="1" inputmode="numeric" value="7"></label>
-    <button type="button" class="iq-go" id="iqGo" data-i18n="show">اعرض</button>
+  <div class="iq-audio">
+    <select id="iqReciter" class="iq-reciter" aria-label="القارئ"></select>
+    <button type="button" class="iq-play" id="iqPlay">&#9654; <span data-i18n="listen">اسمع التلاوة</span></button>
   </div>
-  <div class="iq-modes" role="group" aria-label="وضع الإخفاء">
-    <button type="button" class="iq-m on" data-m="show" data-i18n="mShow">إظهار</button>
-    <button type="button" class="iq-m" data-m="words" data-i18n="mWords">إخفاء الكلمات</button>
-    <button type="button" class="iq-m" data-m="verses" data-i18n="mVerses">إخفاء الآيات</button>
+  <div class="iq-scopes" role="group" aria-label="نطاق التلاوة">
+    <button type="button" class="iq-sc on" data-scope="surah" data-i18n="scopeSurah">السورة كاملة</button>
+    <button type="button" class="iq-sc" data-scope="ayah" data-i18n="scopeAyah">آية واحدة</button>
+    <button type="button" class="iq-sc" data-scope="range" data-i18n="scopeRange">من آية لآية</button>
+  </div>
+  <div class="iq-range" id="iqRangeWrap" hidden>
+    <label><span data-i18n="from">من</span> <input type="number" id="iqFrom" min="1" inputmode="numeric" value="1"></label>
+    <label><span data-i18n="to">إلى</span> <input type="number" id="iqTo" min="1" inputmode="numeric" value="1"></label>
   </div>
   <div class="iq-rec">
-    <button type="button" class="iq-recbtn" id="iqRec">🎙 <span data-i18n="rec">سمّع بصوتك</span></button>
-    <span class="iq-recstate" id="iqRecState"></span>
+    <button type="button" class="iq-recbtn" id="iqRec"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5V21"/><path d="M8.5 21h7"/></svg> <span data-i18n="rec">سمّع بصوتك</span></button>
+    <button type="button" class="iq-mute" id="iqMute" aria-label="كتم صوت التنبيه"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13L7.5 14.5H4z"/><path d="M16 9a4 4 0 0 1 0 6"/><path d="M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg></button>
+    <button type="button" class="iq-reset" id="iqReset" data-i18n="again">إعادة</button>
+    <span class="iq-score" id="iqScore"></span>
   </div>
-  <audio id="iqPlayback" controls hidden></audio>
+  <p class="iq-state" id="iqState" data-i18n="ready">اضغط «سمّع بصوتك» وابدأ القراءة</p>
   <div class="iq-body" id="iqBody"></div>
-  <div class="iq-done">
-    <button type="button" class="iq-go" id="iqDone" data-i18n="done">تم الحفظ</button>
-    <span class="iq-prog" id="iqProg"></span>
-  </div>
-  <div class="iq-toast" id="iqToast" hidden></div>
 </main>
+<script>window.QURAN_RECITERS = {rc_attr};</script>
 <script src="/quran/assets/iqra.js" defer></script>
 </body>
 </html>
