@@ -230,30 +230,25 @@
       console.error("quran audio:", (e && e.name) || e);
       toast(t("tapPlay"));
     }
-    // The tap that asked for this ayah is the gesture the browser wants:
-    // play() must be called inside it, before anything is awaited.
-    var unlock = audioEl.play();
-    if (unlock && unlock.then) unlock.then(function () { audioEl.pause(); }).catch(fail);
-    function resume() {
-      var pr = audioEl.play();
-      if (pr && pr.then) pr.then(function () { startedAt = nowMs(); fadeTo(1, 70); }).catch(fail);
-      else { startedAt = nowMs(); fadeTo(1, 70); }
-    }
-    function place() {
-      // already where the ayah starts: play, do not seek (a seek here would
-      // replay the opening letters the listener just heard)
-      if (at == null || Math.abs(audioEl.currentTime - at) < 0.3) { resume(); return; }
-      if (!audioEl.paused) audioEl.pause();     // nothing sounds while the seek lands
+    // The tap is the gesture the browser needs, so play() runs right here,
+    // synchronously. Volume stays at 0 until the ayah is in place, so nothing
+    // from the wrong position is ever heard, and the play promise is never
+    // paused afterwards (that used to cancel the real playback).
+    var pr = audioEl.play();
+    if (pr && pr.catch) pr.catch(fail);
+    function fadeIn() { startedAt = nowMs(); fadeTo(1, 70); }
+    function position() {
+      if (at == null || Math.abs(audioEl.currentTime - at) < 0.3) { fadeIn(); return; }
       audioEl.addEventListener("seeked", function once() {
         audioEl.removeEventListener("seeked", once);
-        resume();
+        fadeIn();
       }, { once: true });
-      try { audioEl.currentTime = at; } catch (e) { resume(); }
+      try { audioEl.currentTime = at; } catch (e) { fadeIn(); }
     }
-    if (audioEl.readyState >= 1) place();
+    if (audioEl.readyState >= 1) position();
     else audioEl.addEventListener("loadedmetadata", function once() {
       audioEl.removeEventListener("loadedmetadata", once);
-      place();
+      position();
     }, { once: true });
   }
 

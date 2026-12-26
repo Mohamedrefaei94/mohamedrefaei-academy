@@ -92,27 +92,25 @@
     player.muted = false;
     player.volume = 0;
     function fail(e) { console.error("quran audio:", (e && e.name) || e); }
-    // play() inside the tap, before any waiting: mobile blocks it otherwise
-    var unlock = player.play();
-    if (unlock && unlock.then) unlock.then(function () { player.pause(); }).catch(fail);
-    function resume() {
-      var pr = player.play();
-      if (pr && pr.then) pr.then(function () { startedAt = nowMs(); fadeTo(1, 70); }).catch(fail);
-      else { startedAt = nowMs(); fadeTo(1, 70); }
-    }
-    function place() {
-      if (at == null || Math.abs(player.currentTime - at) < 0.3) { resume(); return; }
-      if (!player.paused) player.pause();
+    // The tap is the gesture the browser needs, so play() runs right here,
+    // synchronously. Volume stays at 0 until the ayah is in place, so nothing
+    // from the wrong position is ever heard, and the play promise is never
+    // paused afterwards (that used to cancel the real playback).
+    var pr = player.play();
+    if (pr && pr.catch) pr.catch(fail);
+    function fadeIn() { startedAt = nowMs(); fadeTo(1, 70); }
+    function position() {
+      if (at == null || Math.abs(player.currentTime - at) < 0.3) { fadeIn(); return; }
       player.addEventListener("seeked", function once() {
         player.removeEventListener("seeked", once);
-        resume();
+        fadeIn();
       }, { once: true });
-      try { player.currentTime = at; } catch (e) { resume(); }
+      try { player.currentTime = at; } catch (e) { fadeIn(); }
     }
-    if (player.readyState >= 1) place();
+    if (player.readyState >= 1) position();
     else player.addEventListener("loadedmetadata", function once() {
       player.removeEventListener("loadedmetadata", once);
-      place();
+      position();
     }, { once: true });
   }
   player.preload = "none";

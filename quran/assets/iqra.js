@@ -277,8 +277,8 @@
     player.muted = false;
     player.volume = 0;
     // the tap is the gesture: start playback now, then place it
-    var unlock = player.play();
-    if (unlock && unlock.then) unlock.then(function () { player.pause(); }).catch(function (e) { console.error("quran audio:", (e && e.name) || e); });
+    var pr0 = player.play();
+    if (pr0 && pr0.catch) pr0.catch(function (e) { console.error("quran audio:", (e && e.name) || e); });
     function go() {
       if (Math.abs(player.currentTime - start) > 0.02) {
         player.addEventListener("seeked", function once() {
