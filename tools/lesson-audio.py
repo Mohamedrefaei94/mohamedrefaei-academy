@@ -16,9 +16,10 @@ def put(n):
     found = (sorted(glob.glob("/downloads/sira-%02d-en*.mp3" % n))
              or sorted(glob.glob("/downloads/sira-lesson-%02d-audio*.mp3" % n))
              or sorted(glob.glob("/downloads/*lesson-%02d*audio*.mp3" % n)))
+    found = sorted(found, key=os.path.getmtime)
     if not found:
         return "lesson %d: no recording in /downloads" % n
-    shutil.copyfile(found[0], os.path.join(SIRA, "audio", "sira-%02d-en.mp3" % n))
+    shutil.copyfile(found[-1], os.path.join(SIRA, "audio", "sira-%02d-en.mp3" % n))
     p = os.path.join(SIRA, "lesson-%02d" % n, "index.html")
     s = io.open(p, encoding="utf-8").read()
     if "<audio" in s:
