@@ -88,12 +88,12 @@ def main():
             var k=new Set(); var e=a; while(e){k.add(e); e=e.parentElement;}
             if(b){var f=b; while(f){k.add(f); f=f.parentElement;}}
             document.querySelectorAll('body *').forEach(function(n){
-              var inKeep=k.has(n);
+              var inKeep=k.has(n)||(b?false:a.contains(n));
               var after=b && (b.compareDocumentPosition(n) & Node.DOCUMENT_POSITION_FOLLOWING) && !b.contains(n) && !n.contains(b);
               if(!inKeep && after){ n.style.display='none'; }
               else if(!inKeep && !b){ n.style.display='none'; }
             });
-            var hh=document.querySelector(%r); if(hh){hh.style.display='none';}
+            var hs=%r; if(hs){var st=document.createElement('style'); st.textContent=hs+'{display:none !important}'; document.head.appendChild(st);}
             window.scrollTo(0,0);
           } 'ok'""" % (sel, ("document.querySelector(%r)" % end_sel) if end_sel else "null", hide_sel or ".none-none")
         cmd("Runtime.evaluate", {"expression": hide_js})
