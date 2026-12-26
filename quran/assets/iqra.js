@@ -11,6 +11,53 @@
   function load(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function ar(n) { return String(n).split("").map(function (c) { return "٠١٢٣٤٥٦٧٨٩"[+c] || c; }).join(""); }
+  function num(n) { return lang() === "en" ? String(n) : ar(n); }
+
+  var I18N = {
+    ar: {
+      title: "اقرأ القرآن",
+      sub: "اختر السورة، أخفِ النص، ثم سمّع لنفسك. اضغط أي كلمة لإظهارها.",
+      pickSurah: "اختر السورة", searchPh: "ابحث باسم السورة أو رقمها",
+      from: "من", to: "إلى", show: "اعرض",
+      mShow: "إظهار", mWords: "إخفاء الكلمات", mVerses: "إخفاء الآيات",
+      rec: "سمّع بصوتك", stop: "إيقاف", done: "تم الحفظ",
+      ayah: "آية", loading: "جارٍ التحميل…", loadFail: "تعذّر تحميل السورة. جرّب مرة أخرى.",
+      noMatch: "لا توجد سورة بهذا الاسم", saved: "تم تسجيل الحفظ",
+      recOn: "جارٍ التسجيل…", recStop: "اسمع تسجيلك وقارنه بالنص",
+      recNo: "لم يتم السماح بالوصول للميكروفون", recUnsupported: "التسجيل غير متاح في هذا المتصفح",
+      prog: "محفوظ من هذه السورة: {d} من {t}"
+    },
+    en: {
+      title: "Read the Quran",
+      sub: "Pick a surah, hide the text, then recite it to yourself. Tap any word to reveal it.",
+      pickSurah: "Choose a surah", searchPh: "Search by surah name or number",
+      from: "From", to: "To", show: "Show",
+      mShow: "Show", mWords: "Hide words", mVerses: "Hide verses",
+      rec: "Recite aloud", stop: "Stop", done: "Mark as memorised",
+      ayah: "verses", loading: "Loading…", loadFail: "Could not load this surah. Please try again.",
+      noMatch: "No surah with that name", saved: "Marked as memorised",
+      recOn: "Recording…", recStop: "Listen back and compare with the text",
+      recNo: "Microphone access was not allowed", recUnsupported: "Recording is not available in this browser",
+      prog: "Memorised: {d} of {t}"
+    }
+  };
+  function qs() { return load("quran-settings", {}); }
+  function detectLang() {
+    var first = "";
+    try {
+      if (navigator.languages && navigator.languages.length) first = navigator.languages[0];
+      else first = navigator.language || "";
+    } catch (e) {}
+    return String(first).toLowerCase().indexOf("ar") === 0 ? "ar" : "en";
+  }
+  function lang() {
+    var s = qs();
+    if (s.langChosen) return s.lang === "ar" ? "ar" : "en";
+    return detectLang();
+  }
+  function setLang(l) { var s = qs(); s.lang = l; s.langChosen = true; save("quran-settings", s); }
+  function t(k) { var d = I18N[lang()]; return (d && d[k]) || I18N.ar[k] || ""; }
+  function surahName(c) { return lang() === "en" ? (c.en || c.ar) : c.ar; }
 
   function toast(msg) {
     var el = $("#iqToast");
@@ -32,9 +79,9 @@
     });
     box.innerHTML = list.map(function (c) {
       return '<button type="button" class="rc-item iq-item' + (c.n === state.surah ? " on" : "") +
-        '" role="option" data-n="' + c.n + '"><span class="iq-item-n">' + c.ar +
-        '</span><span class="iq-item-c">' + ar(c.count) + " آية</span></button>";
-    }).join("") || '<p class="iq-empty">لا توجد سورة بهذا الاسم</p>';
+        '" role="option" data-n="' + c.n + '"><span class="iq-item-n">' + surahName(c) +
+        '</span><span class="iq-item-c">' + ar(c.count) + " " + t("ayah") + "</span></button>";
+    }).join("") || '<p class="iq-empty">' + t("noMatch") + "</p>";
     $$(".iq-item", box).forEach(function (b) {
       b.addEventListener("click", function () { pickSurah(parseInt(b.getAttribute("data-n"), 10)); });
     });
@@ -71,12 +118,12 @@
     state.from = 1;
     state.to = ch.count;
     save(STORE, state);
-    $("#iqSurahName").textContent = ch.ar_full || ("سورة " + ch.ar);
+    $("#iqSurahName").textContent = lang() === "en" ? ("Surah " + (ch.en || ch.ar)) : (ch.ar_full || ("سورة " + ch.ar));
     $("#iqFrom").value = 1;
     $("#iqTo").value = ch.count;
     $("#iqFrom").max = ch.count;
     $("#iqTo").max = ch.count;
-    $("#iqBody").innerHTML = '<p class="iq-load">جارٍ التحميل…</p>';
+    $("#iqBody").innerHTML = '<p class="iq-load">' + t("loading") + "</p>";
     fetch("/quran/data/text/" + n + ".json")
       .then(function (r) { if (!r.ok) throw new Error("no"); return r.json(); })
       .then(function (d) {
@@ -85,7 +132,7 @@
         renderVerses();
         updateProgress();
       })
-      .catch(function () { $("#iqBody").innerHTML = '<p class="iq-load">تعذّر تحميل السورة. جرّب مرة أخرى.</p>'; });
+      .catch(function () { $("#iqBody").innerHTML = '<p class="iq-load">' + t("loadFail") + "</p>"; });
   }
 
   function renderVerses() {
@@ -120,7 +167,7 @@
     var btn = $("#iqRec"), stateEl = $("#iqRecState"), audio = $("#iqPlayback");
     if (!navigator.mediaDevices || !window.MediaRecorder) {
       btn.disabled = true;
-      stateEl.textContent = "التسجيل غير متاح في هذا المتصفح";
+      stateEl.textContent = t("recUnsupported");
       return;
     }
     btn.addEventListener("click", function () {
@@ -135,17 +182,17 @@
           audio.src = URL.createObjectURL(blob);
           audio.hidden = false;
           btn.classList.remove("rec");
-          btn.querySelector("span").textContent = "سمّع بصوتك";
-          stateEl.textContent = "اسمع تسجيلك وقارنه بالنص";
+          btn.querySelector("span").textContent = t("rec");
+          stateEl.textContent = t("recStop");
           if (stream) stream.getTracks().forEach(function (t) { t.stop(); });
           stream = null;
         };
         rec.start();
         btn.classList.add("rec");
-        btn.querySelector("span").textContent = "إيقاف";
-        stateEl.textContent = "جارٍ التسجيل…";
+        btn.querySelector("span").textContent = t("stop");
+        stateEl.textContent = t("recOn");
       }).catch(function () {
-        stateEl.textContent = "لم يتم السماح بالوصول للميكروفون";
+        stateEl.textContent = t("recNo");
       });
     });
   }
@@ -155,7 +202,7 @@
     var all = load(DONE, {});
     var done = all[state.surah] || [];
     var total = cur ? cur.count : 0;
-    $("#iqProg").textContent = "محفوظ من هذه السورة: " + ar(done.length) + " من " + ar(total);
+    $("#iqProg").textContent = t("prog").replace("{d}", num(done.length)).replace("{t}", num(total));
   }
 
   function wireDone() {
@@ -169,7 +216,39 @@
       all[state.surah] = list;
       save(DONE, all);
       updateProgress();
-      toast("تم تسجيل الحفظ");
+      toast(t("saved"));
+    });
+  }
+
+  /* ------------------------------------------------------------ language */
+  function applyLang() {
+    var dict = I18N[lang()];
+    $$("[data-i18n]").forEach(function (el) {
+      var k = el.getAttribute("data-i18n");
+      if (dict[k]) el.textContent = dict[k];
+    });
+    $$("[data-i18n-ph]").forEach(function (el) {
+      var k = el.getAttribute("data-i18n-ph");
+      if (dict[k]) el.setAttribute("placeholder", dict[k]);
+    });
+    document.documentElement.setAttribute("lang", lang() === "en" ? "en" : "ar");
+    document.body.classList.toggle("lang-en", lang() === "en");
+    var sel = $("#iqLang");
+    if (sel) sel.value = lang();
+    var btn = $("#iqRec");
+    if (btn && !(rec && rec.state === "recording")) btn.querySelector("span").textContent = t("rec");
+    if (cur) $("#iqSurahName").textContent = lang() === "en" ? ("Surah " + (cur.en || cur.ar)) : (cur.ar_full || ("سورة " + cur.ar));
+    if (cur) updateProgress();
+  }
+
+  function wireLang() {
+    var sel = $("#iqLang");
+    if (!sel) return;
+    sel.addEventListener("change", function () {
+      setLang(sel.value);
+      applyLang();
+      if (cur) renderVerses();
+      if (!$("#iqList").hidden) renderList($("#iqSearch").value);
     });
   }
 
@@ -182,6 +261,8 @@
       wirePicker();
       wireRec();
       wireDone();
+      wireLang();
+      applyLang();
       $$(".iq-m").forEach(function (b) {
         b.addEventListener("click", function () {
           state.mode = b.getAttribute("data-m");

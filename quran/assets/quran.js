@@ -14,10 +14,21 @@
   };
 
   var settings = Object.assign({
-    size: 0, font: "kfgqpc", script: "uthmani", wbw: true, lit: true, night: false, tajweed: false, lang: "ar", trans: 20, reciter: 7, tafsir: 169
+    size: 0, font: "kfgqpc", script: "uthmani", wbw: true, lit: true, night: false, tajweed: false, lang: "en", trans: 20, reciter: 123, tafsir: 169, langChosen: false
   }, LS.get("quran-settings", {}));
 
   function saveSettings() { LS.set("quran-settings", settings); }
+
+  // First visit: Arabic only if the browser's first language is Arabic, English otherwise.
+  function detectLang() {
+    var first = "";
+    try {
+      if (navigator.languages && navigator.languages.length) first = navigator.languages[0];
+      else first = navigator.language || "";
+    } catch (e) {}
+    return String(first).toLowerCase().indexOf("ar") === 0 ? "ar" : "en";
+  }
+  if (!settings.langChosen) settings.lang = detectLang();
 
   function applySettings() {
     var root = document.documentElement;
@@ -238,7 +249,7 @@
       siteTitle: "المصحف الشريف", tafsir: "تفسير", trans: "تراجم", wbw: "كلمة بكلمة",
       similar: "آيات متشابهة", hadith: "حديث", reciter: "القارئ", settings: "الإعدادات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "القراء",
-      playRange: "نطاق التلاوة", rAll: "السورة كاملة", rOne: "آية واحدة", rRange: "من آية … لآية …", rAyah: "رقم الآية",
+      playRange: "نطاق التلاوة", juzWord: "الجزء", hizbWord: "الحزب", pagesTitle: "صفحات المصحف", verses: "آية", rAll: "السورة كاملة", rOne: "آية واحدة", rRange: "من آية … لآية …", rAyah: "رقم الآية",
       arSize: "حجم الخط العربي", arFont: "الخط العربي", lit: "النقل الحرفي (لاتيني)",
       night: "الوضع الليلي", tajweed: "تلوين التجويد", translation: "الترجمة",
       surahs: "السور", juzs: "الأجزاء", hizbs: "الأحزاب", bookmarks: "المحفوظات",
@@ -258,7 +269,7 @@
       siteTitle: "The Quran", tafsir: "Tafsir", trans: "Translations", wbw: "Word by word",
       similar: "Similar verses", hadith: "Hadith", reciter: "Reciter", settings: "Settings",
       murattal: "Murattal", mujawwad: "Mujawwad", reciters: "Reciters",
-      playRange: "Recite range", rAll: "Whole surah", rOne: "One ayah", rRange: "Ayah … to ayah …", rAyah: "Ayah number",
+      playRange: "Recitation range", juzWord: "Juz", hizbWord: "Hizb", pagesTitle: "Mushaf pages", verses: "verses", rAll: "Whole surah", rOne: "Single ayah", rRange: "From ayah … to ayah", rAyah: "Ayah number",
       arSize: "Arabic size", arFont: "Arabic font", lit: "Transliteration",
       night: "Night mode", tajweed: "Tajweed colours", translation: "Translation",
       surahs: "Surahs", juzs: "Juz", hizbs: "Hizb", bookmarks: "Bookmarks",
@@ -278,7 +289,7 @@
       siteTitle: "قرآن کریم", tafsir: "تفسیر", trans: "تراجم", wbw: "لفظ بہ لفظ",
       similar: "ملتی جلتی آیات", hadith: "حدیث", reciter: "قاری", settings: "ترتیبات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "قاری",
-      playRange: "تلاوت کی حد", rAll: "پوری سورت", rOne: "ایک آیت", rRange: "آیت … سے آیت … تک", rAyah: "آیت نمبر",
+      playRange: "تلاوت کی حد", juzWord: "پارہ", hizbWord: "حزب", pagesTitle: "مصحف کے صفحات", verses: "آیات", rAll: "پوری سورت", rOne: "ایک آیت", rRange: "آیت … سے آیت … تک", rAyah: "آیت نمبر",
       arSize: "عربی متن کا سائز", arFont: "عربی فونٹ", lit: "ٹرانسلیٹریشن",
       night: "رات کا موڈ", tajweed: "تجوید کی رنگت", translation: "ترجمہ",
       surahs: "سورتیں", juzs: "پارے", hizbs: "احزاب", bookmarks: "محفوظات",
@@ -333,12 +344,16 @@
     var sel = document.getElementById("qlang");
     if (sel) sel.value = lang;
     if (document.getElementById("rcList")) buildReciterPanel();
+    var rsel2 = document.getElementById("setReciter");
+    if (rsel2) { rsel2.innerHTML = reciterOptions(false); rsel2.value = String(settings.reciter); }
+    syncReciters();
   }
   function wireLang(sel) {
     if (!sel) return;
     sel.value = settings.lang || "ar";
     sel.addEventListener("change", function () {
       settings.lang = sel.value;
+      settings.langChosen = true;
       if (settings.lang === "ur" && translationLang(settings.trans) !== "urdu") settings.trans = 234;
       if (settings.lang === "ar" && translationLang(settings.trans) === "urdu") settings.trans = 20;
       saveSettings();
@@ -384,7 +399,7 @@
       var items = list.filter(function (r) { return (r.group || "murattal") === g; });
       if (!items.length) return "";
       return '<optgroup label="' + reciterGroupLabel(g) + '">' + items.map(function (r) {
-        var label = withLatin ? reciterLabel(r) : (r.ar || r.name);
+        var label = withLatin ? reciterLabel(r) : reciterDisplay(r);
         return '<option value="' + r.id + '">' + label.replace(/</g, "&lt;") + "</option>";
       }).join("") + "</optgroup>";
     }).join("");
@@ -406,7 +421,7 @@
       html += '<div class="rc-grp">' + reciterGroupLabel(g) + "</div>";
       items.forEach(function (r) {
         html += '<button type="button" class="rc-item" role="option" data-id="' + r.id + '" aria-selected="false">' +
-          '<span class="rc-item-n">' + (r.ar || r.name).replace(/</g, "&lt;") + "</span></button>";
+          '<span class="rc-item-n">' + reciterDisplay(r).replace(/</g, "&lt;") + "</span></button>";
       });
     });
     panel.innerHTML = html;
@@ -452,9 +467,14 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeReciterPanel(); });
     buildReciterPanel();
   }
+  function enMode() { return (settings.lang || "ar") === "en"; }
+  function reciterDisplay(r) {
+    if (!r) return "";
+    return enMode() ? (r.name || r.ar) : (r.ar || r.name);
+  }
   function reciterName(id) {
     var list = window.QURAN_RECITERS || [];
-    for (var i = 0; i < list.length; i++) if (String(list[i].id) === String(id)) return list[i].ar || list[i].name;
+    for (var i = 0; i < list.length; i++) if (String(list[i].id) === String(id)) return reciterDisplay(list[i]);
     return "";
   }
   function syncReciters() {

@@ -364,3 +364,14 @@ html[data-theme="dark"] .iqra-card-t{color:var(--gold)}
   .rr-b{font-size:13px;padding:6px 11px}
 }
 .rr-in[hidden],.rr-f[hidden]{display:none}
+.iq-top{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.iq-lang{padding:8px 13px;border:1.5px solid var(--gold);border-radius:999px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}
+html[data-theme="dark"] .iq-lang{background:var(--soft);color:var(--gold)}
+body.lang-en .iqwrap{direction:ltr}
+body.lang-en .ivtext{direction:rtl;text-align:right}
+body.lang-en .iq-item{direction:ltr}
+body.lang-en .iq-range,body.lang-en .iq-modes,body.lang-en .iq-rec{direction:ltr}
+.iq-done .iq-go{white-space:nowrap}
+body.lang-en .iq-done{direction:ltr}
+body.lang-en .iq-prog{font-size:13px}
+@media(max-width:420px){.iq-prog{font-size:12.5px}}

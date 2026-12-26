@@ -31,36 +31,39 @@
   </nav>
 </header>
 <main class="iqwrap">
-  <h1 class="iq-h1">اقرأ القرآن</h1>
-  <p class="iq-sub">اختر السورة، أخفِ النص، ثم سمّع لنفسك. اضغط أي كلمة لإظهارها.</p>
+  <div class="iq-top">
+    <h1 class="iq-h1" data-i18n="title">اقرأ القرآن</h1>
+    <select id="iqLang" class="iq-lang" aria-label="لغة الواجهة / Interface language"><option value="ar">عربي</option><option value="en">English</option></select>
+  </div>
+  <p class="iq-sub" data-i18n="sub">اختر السورة، أخفِ النص، ثم سمّع لنفسك. اضغط أي كلمة لإظهارها.</p>
   <div class="iq-pick">
     <button type="button" class="iq-sbtn" id="iqSurah" aria-haspopup="listbox" aria-expanded="false" aria-controls="iqList">
-      <span id="iqSurahName">اختر السورة</span>
+      <span id="iqSurahName" data-i18n="pickSurah">اختر السورة</span>
       <span class="iq-arrow" aria-hidden="true"></span>
     </button>
     <div class="rcpanel iq-list" id="iqList" role="listbox" aria-label="قائمة السور" hidden>
-      <input type="search" id="iqSearch" class="iq-search" placeholder="ابحث باسم السورة أو رقمها" aria-label="ابحث في السور">
+      <input type="search" id="iqSearch" class="iq-search" placeholder="ابحث باسم السورة أو رقمها" data-i18n-ph="searchPh" aria-label="ابحث في السور">
       <div id="iqItems"></div>
     </div>
   </div>
   <div class="iq-range">
-    <label>من <input type="number" id="iqFrom" min="1" inputmode="numeric" value="1"></label>
-    <label>إلى <input type="number" id="iqTo" min="1" inputmode="numeric" value="7"></label>
-    <button type="button" class="iq-go" id="iqGo">اعرض</button>
+    <label><span data-i18n="from">من</span> <input type="number" id="iqFrom" min="1" inputmode="numeric" value="1"></label>
+    <label><span data-i18n="to">إلى</span> <input type="number" id="iqTo" min="1" inputmode="numeric" value="7"></label>
+    <button type="button" class="iq-go" id="iqGo" data-i18n="show">اعرض</button>
   </div>
   <div class="iq-modes" role="group" aria-label="وضع الإخفاء">
-    <button type="button" class="iq-m on" data-m="show">إظهار</button>
-    <button type="button" class="iq-m" data-m="words">إخفاء الكلمات</button>
-    <button type="button" class="iq-m" data-m="verses">إخفاء الآيات</button>
+    <button type="button" class="iq-m on" data-m="show" data-i18n="mShow">إظهار</button>
+    <button type="button" class="iq-m" data-m="words" data-i18n="mWords">إخفاء الكلمات</button>
+    <button type="button" class="iq-m" data-m="verses" data-i18n="mVerses">إخفاء الآيات</button>
   </div>
   <div class="iq-rec">
-    <button type="button" class="iq-recbtn" id="iqRec">🎙 <span>سمّع بصوتك</span></button>
+    <button type="button" class="iq-recbtn" id="iqRec">🎙 <span data-i18n="rec">سمّع بصوتك</span></button>
     <span class="iq-recstate" id="iqRecState"></span>
   </div>
   <audio id="iqPlayback" controls hidden></audio>
   <div class="iq-body" id="iqBody"></div>
   <div class="iq-done">
-    <button type="button" class="iq-go" id="iqDone">تم الحفظ</button>
+    <button type="button" class="iq-go" id="iqDone" data-i18n="done">تم الحفظ</button>
     <span class="iq-prog" id="iqProg"></span>
   </div>
   <div class="iq-toast" id="iqToast" hidden></div>
