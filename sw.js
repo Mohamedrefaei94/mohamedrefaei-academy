@@ -1,5 +1,5 @@
 /* ELREFAEI ACADEMY service worker — offline shell for the site */
-const CACHE = "ea-v130";
+const CACHE = "ea-v131";
 const PAGES = ["/", "/index.html", "/read/", "/games/", "/questions/", "/board/", "/arabic/", "/arabic/lesson/", "/arabic-lesson/", "/library/", "/faq.html", "/series/"];
 const SHELL = ["/", "/index.html", "/assets/pages.css", "/assets/pages.js", "/manifest.json", "/icons/ios-180.png", "/assets/icon-192.png", "/assets/icon-512-v2.png", "/assets/icon-512-maskable-v2.png", "/assets/apple-touch-180-v2.png"];
 
@@ -20,6 +20,12 @@ self.addEventListener("fetch", (e) => {
   // the quran reader's own code must never be served stale: a cached script is
   // how a fixed microphone or player stayed broken for the reader
   if (/^\/quran\/assets\/[^/]+\.(js|css)$/i.test(url.pathname)) {
+    e.respondWith(fetch(req, { cache: "no-store" }).catch(() => caches.match(req)));
+    return;
+  }
+  // the site chrome (header menu, nav, pwa) is edited on every publish; a cached
+  // copy is why a removed menu entry kept showing up for the reader
+  if (/^\/assets\/(header-nav|header-hide|pwa|share|install-app)\.js$/i.test(url.pathname)) {
     e.respondWith(fetch(req, { cache: "no-store" }).catch(() => caches.match(req)));
     return;
   }
