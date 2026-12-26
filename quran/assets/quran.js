@@ -195,6 +195,8 @@
 
   /* ---------------------------------------------------------------- audio */
   var segEnd = 0;        // seconds; end of the current ayah when the reciter serves a full-surah file
+  var continuous = false; // whole-surah play: one file, no seeking between ayat
+  var timings = null;     // verse key -> [startMs, endMs] for the current reciter
   var pendingSeek = null;
   /* The reciter serves one file per surah, so an ayah starts with a seek. A
      seek before the file is ready, or a hard cut between ayat, is heard as a
@@ -258,6 +260,7 @@
       var pack = (d.audio || {})[String(settings.reciter)] || {};
       var entry = pack.v && pack.v[key];
       if (!entry) { toast(t("noAudio")); return; }
+      if (!opts.keepContinuous) continuous = false;
       var el = verseByKey(key);
       $$(".ayah.playing").forEach(function (a) { a.classList.remove("playing"); });
       if (el) {
@@ -267,9 +270,11 @@
       playingKey = key;
       var bar = document.getElementById("playSurah");
       if (bar) bar.classList.add("on");
+      mediaSetup();
 
+      timings = pack.v || null;
       if (pack.mode === "surah") {
-        segEnd = entry[1] ? entry[1] / 1000 : 0;
+        segEnd = continuous ? 0 : (entry[1] ? entry[1] / 1000 : 0);
         if (audioEl.dataset.src !== pack.url) {
           audioEl.dataset.src = pack.url;
           audioEl.src = pack.url;
@@ -284,6 +289,45 @@
         seekThenPlay(0);
       }
     });
+  }
+
+  function keyAt(t) {
+    if (!timings) return null;
+    var best = null;
+    for (var k in timings) {
+      if (!timings.hasOwnProperty(k)) continue;
+      var a = timings[k][0] / 1000, b = timings[k][1] ? timings[k][1] / 1000 : a;
+      if (t >= a - 0.15 && t <= b + 0.15) { best = k; break; }
+      if (t >= a) best = k;
+    }
+    return best;
+  }
+  function mediaSetup() {
+    if (!("mediaSession" in navigator) || typeof MediaMetadata === "undefined") return;
+    try {
+      var name = (document.querySelector(".qh-latn") || {}).textContent || document.title;
+      var rec = (window.QURAN_RECITERS || []).filter(function (r) {
+        return String(r.id) === String(settings.reciter);
+      })[0];
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: name,
+        artist: rec ? (settings.lang === "en" ? rec.en : rec.ar) : "",
+        album: "The Quran"
+      });
+      var set = function (a, fn) { try { navigator.mediaSession.setActionHandler(a, fn); } catch (e) {} };
+      set("play", function () { var pr = audioEl.play(); if (pr && pr.catch) pr.catch(function () {}); });
+      set("pause", function () { audioEl.pause(); });
+      set("seekbackward", function () { audioEl.currentTime = Math.max(0, audioEl.currentTime - 10); });
+      set("seekforward", function () { audioEl.currentTime = Math.min(audioEl.duration || 1e9, audioEl.currentTime + 10); });
+      set("nexttrack", function () {
+        var a = document.querySelector(".pnav.next, a.pnav[rel=next], .pager a:last-child");
+        if (a && a.href) location.href = a.href;
+      });
+      set("previoustrack", function () {
+        var a = document.querySelector(".pnav.prev, a.pnav[rel=prev], .pager a:first-child");
+        if (a && a.href) location.href = a.href;
+      });
+    } catch (e) {}
   }
 
   function stopAudio() {
@@ -307,13 +351,25 @@
       }
     });
     audioEl.addEventListener("timeupdate", function () {
-      if (!segEnd || audioEl.paused) return;
+      if (audioEl.paused) return;
+      if (!segEnd) {
+        // one continuous file: keep the highlight on the ayah being recited
+        if (!continuous) return;
+        var k = keyAt(audioEl.currentTime);
+        if (k && k !== playingKey) {
+          playingKey = k;
+          $$(".ayah.playing").forEach(function (a) { a.classList.remove("playing"); });
+          var el = verseByKey(k);
+          if (el) el.classList.add("playing");
+        }
+        return;
+      }
       if (startedAt && nowMs() - startedAt < 500) return;   // let the ayah settle first
       if (audioEl.currentTime >= segEnd) {
         segEnd = 0;
         if (!queue || !queue.length) { stopAudio(); return; }
         audioEl.volume = 0;   // silent hand-off: no click between ayat
-        playVerse(queue.shift(), { scroll: true });
+        playVerse(queue.shift(), { scroll: true, keepContinuous: true });
       }
     });
     audioEl.addEventListener("ended", function () {
@@ -714,6 +770,9 @@
     var i = keys.indexOf(fromKey);
     if (i < 0) { keys = $$(".ayah").map(function (a) { return a.dataset.k; }); i = keys.indexOf(fromKey); }
     queue = keys.slice(i + 1);
+    // Whole surah: let the one file run end to end. Any JS between ayat stops
+    // when the phone locks, so nothing may depend on it to keep the sound going.
+    continuous = (playRange.mode === "all" && i === 0);
     playVerse(fromKey, { scroll: true });
   }
 
