@@ -58,20 +58,30 @@
         { href: "/quran/iqra/", cls: "nav-iqra", icon: ICON_R, en: "Read the Quran", ar: "\u0627\u0642\u0631\u0623 \u0627\u0644\u0642\u0631\u0622\u0646", ur: "\u0642\u0631\u0622\u0646 \u067e\u0691\u06be\u06cc\u06ba" }
       ];
       var home = nav.querySelector('a[href="#home"], a[href="/#home"], a[href="/"]');
-      var after = home || nav.firstChild;
-      var ref = after ? after.nextSibling : null;
-      for (var k = 0; k < ENTRIES.length; k++) {
-        var e = ENTRIES[k];
-        if (nav.querySelector('a.' + e.cls)) continue;
-        if (e.cls === "nav-quran" && nav.querySelector('a[href="/quran"], a[href="/quran/"]')) continue;
+      function makeEntry(e) {
         var el = document.createElement("a");
         el.href = e.href;
         el.className = e.cls;
         var lab = LANG.indexOf("ar") === 0 ? e.ar : LANG.indexOf("ur") === 0 ? e.ur : e.en;
         el.innerHTML = e.icon + '<span data-en="' + e.en + '" data-ar="' + e.ar + '" data-ur="' + e.ur + '">' + lab + "</span>";
-        if (ref && ref.parentNode === nav) nav.insertBefore(el, ref);
-        else if (after && after.parentNode === nav) nav.insertBefore(el, after.nextSibling);
-        else nav.appendChild(el);
+        return el;
+      }
+      function placeAfter(anchor, el) {
+        if (anchor && anchor.parentNode === nav) nav.insertBefore(el, anchor.nextSibling);
+        else nav.insertBefore(el, nav.firstChild);
+      }
+      var q = nav.querySelector('a.nav-quran') || nav.querySelector('a[href="/quran"], a[href="/quran/"]');
+      if (!q) {
+        q = makeEntry(ENTRIES[0]);
+        placeAfter(home, q);
+      } else {
+        q.className = q.className ? q.className + " nav-quran" : "nav-quran";
+        if (home && q.previousElementSibling !== home) placeAfter(home, q);
+      }
+      var r = nav.querySelector('a.nav-iqra');
+      if (!r) {
+        r = makeEntry(ENTRIES[1]);
+        placeAfter(q, r);
       }
       var wrap = document.createElement("span");
       wrap.className = "ndrop";
