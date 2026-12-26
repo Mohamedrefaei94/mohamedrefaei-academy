@@ -315,7 +315,9 @@ body.lang-ur .nm-ur{display:inline}
 body.lang-ur .nm-ur{font-family:"Noto Nastaliq Urdu","KFGQPC HAFS",serif}
 
 /* ---------- «اقرأ القرآن» (memorising mode) ---------- */
-.iqwrap{max-width:840px;margin:0 auto;padding:18px 14px 80px}
+/* The recite page shows ordinary uthmani text, not the mushaf page glyphs:
+   it needs a text font that joins its letters. */
+.iqwrap{max-width:840px;margin:0 auto;padding:18px 14px 80px;--ar-font:"Amiri","Scheherazade New",serif}
 .iq-h1{font-size:30px;color:var(--teal);text-align:center;margin:10px 0 6px;font-weight:800}
 html[data-theme="dark"] .iq-h1{color:var(--gold)}
 .iq-sub{text-align:center;color:var(--ink2);font-size:16px;margin:0 0 16px}

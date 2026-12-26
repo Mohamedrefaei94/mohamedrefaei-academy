@@ -231,9 +231,14 @@
   function fillReciters() {
     var sel = $("#iqReciter");
     if (!sel) return;
+    var L = lang();
+    // One script per option: a Latin name with an Arabic style word renders
+    // blank or jumbled inside <option> on Android.
+    sel.setAttribute("dir", L === "en" ? "ltr" : "rtl");
     sel.innerHTML = reciters.map(function (r) {
-      var name = lang() === "en" ? (r.en || r.ar) : r.ar;
-      return '<option value="' + r.id + '">' + name + (r.style ? " — " + r.style : "") + "</option>";
+      var name = L === "en" ? (r.en || r.ar) : (r.ar || r.en);
+      var label = L === "en" ? name : name + (r.style ? " — " + r.style : "");
+      return '<option value="' + r.id + '" dir="' + (L === "en" ? "ltr" : "rtl") + '">' + label + "</option>";
     }).join("");
     sel.value = String(state.reciter);
   }
