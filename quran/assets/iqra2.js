@@ -52,11 +52,30 @@
     $("#iqpSurah").textContent = names.join(" · ") || "";
     $("#iqpMeta").textContent = t("page") + " " + arNum(d.p) + " · " + t("juz") + " " + arNum(d.j) + " · " + t("hizb") + " " + arNum(d.h);
     body.classList.toggle("hidden-text", !!st.hide);
+    fit();
     document.body.classList.toggle("night", !!st.night);
     var total = 0;
     d.l.forEach(function (line) { if (line.w) line.w.forEach(function (w) { if (!w.n) total++; }); });
     var pw = $("#iqpPageWords");
     if (pw) pw.textContent = arNum(total);
+  }
+
+  /* A mushaf line is one line: shrink the type until the widest line fits the
+     screen instead of letting it wrap into a paragraph. */
+  function fit() {
+    var box = $("#iqpPage");
+    if (!box) return;
+    var lines = box.querySelectorAll(".iqp-line");
+    if (!lines.length) return;
+    var avail = box.clientWidth - 24;
+    var base = 26, ratio = 1;
+    lines.forEach(function (l) { l.style.fontSize = base + "px"; });
+    lines.forEach(function (l) {
+      var w = l.scrollWidth;
+      if (w > 0) ratio = Math.min(ratio, avail / w);
+    });
+    var fs = Math.max(11, Math.min(base, base * ratio * 0.99));
+    lines.forEach(function (l) { l.style.fontSize = fs.toFixed(2) + "px"; });
   }
 
   function go(p, push) {
@@ -116,6 +135,7 @@
       if (e.key === "ArrowLeft") go(st.page + 1);
       if (e.key === "ArrowRight") go(st.page - 1);
     });
+    window.addEventListener("resize", fit);
     window.addEventListener("popstate", function () {
       var p = new URLSearchParams(location.search).get("p");
       if (p) go(parseInt(p, 10), false);

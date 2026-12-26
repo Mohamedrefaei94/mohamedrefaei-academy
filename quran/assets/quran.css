@@ -462,7 +462,7 @@ body.lang-en .qh-ar-name{display:none}
 .iqp-tools{display:flex;gap:6px}
 .iqp-tools button{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;border:1px solid #2a2418;background:#1d1913;color:#d9d2c2}
 .iqp-page{flex:1;overflow:auto;padding:12px 12px 6px;display:flex;flex-direction:column;gap:2px;font-family:"KFGQPC HAFS","Amiri",serif;-webkit-overflow-scrolling:touch}
-.iqp-line{display:flex;flex-wrap:wrap;justify-content:center;gap:0 .16em;font-size:26px;line-height:1.95;text-align:center;color:#efe9da}
+.iqp-line{display:flex;flex-wrap:nowrap;justify-content:center;gap:0 .12em;font-size:26px;line-height:1.95;text-align:center;color:#efe9da;white-space:nowrap}
 .iqp-line > span{white-space:nowrap}
 .iqn{color:#d6ad58;font-size:.84em;margin:0 .1em}
 .iqp-band{display:flex;justify-content:center;margin:8px 0 4px}
