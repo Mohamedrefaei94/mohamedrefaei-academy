@@ -184,6 +184,7 @@
   }
 
   /* ------------------------------------------------------------ verses */
+  var loadToken = 0;
   function pickSurah(n) {
     var ch = chs.filter(function (c) { return c.n === n; })[0];
     if (!ch) return;
@@ -201,17 +202,25 @@
     $("#iqTo").max = ch.count;
     $("#iqBody").innerHTML = '<p class="iq-load">' + t("loading") + "</p>";
     cur = ch;
+    // A fast second pick must win: a slower earlier response would otherwise
+    // paint its verses under the new surah's name.
+    var token = ++loadToken;
     fetch("/quran/data/text/" + n + ".json")
       .then(function (r) { if (!r.ok) throw new Error("no"); return r.json(); })
       .then(function (d) {
+        if (token !== loadToken) return null;
         verses = d.v || [];
         return fetch("/quran/data/surahs/" + n + ".json").then(function (r) { return r.ok ? r.json() : {}; });
       })
       .then(function (sd) {
+        if (sd === null || token !== loadToken) return;
         audio = (sd && sd.audio) || {};
         renderVerses();
       })
-      .catch(function () { $("#iqBody").innerHTML = '<p class="iq-load">' + t("loadFail") + "</p>"; });
+      .catch(function () {
+        if (token !== loadToken) return;
+        $("#iqBody").innerHTML = '<p class="iq-load">' + t("loadFail") + "</p>";
+      });
   }
 
   function renderVerses() {
