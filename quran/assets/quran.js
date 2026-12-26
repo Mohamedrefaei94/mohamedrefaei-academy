@@ -825,7 +825,10 @@
           else if (t === "similar") openSimilar(ayah, panel, btn);
         });
       });
-      $(".tool.play", ayah).addEventListener("click", function () { playVerse(ayah.dataset.k, { scroll: false }); });
+      $(".tool.play", ayah).addEventListener("click", function () {
+        if (audioEl) { audioEl.muted = false; var u = audioEl.play(); if (u && u.catch) u.catch(function () {}); }
+        playVerse(ayah.dataset.k, { scroll: false });
+      });
       var bm = $(".tool.bm", ayah);
       bm.classList.toggle("on", isBookmarked(ayah.dataset.k));
       bm.addEventListener("click", function () { toggleBookmark(ayah, bm); });
@@ -860,6 +863,7 @@
     // toolbar
     var playSurah = document.getElementById("playSurah");
     if (playSurah) playSurah.addEventListener("click", function () {
+      if (audioEl) { audioEl.muted = false; var u = audioEl.play(); if (u && u.catch) u.catch(function () {}); }
       if (playingKey) { stopAudio(); return; }
       startRangeFromBeginning();
     });
