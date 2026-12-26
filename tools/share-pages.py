@@ -12,15 +12,15 @@ lesson page always previews the lesson cover. This writes, per lesson,
 each with its own og/twitter tags, an absolute https image URL, the image size, and
 a small visible page that shows the card and links back to the lesson.
 """
-import io, os, re, sys
+import io, os, re, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SIRA = os.path.join(ROOT, "islamic", "sira")
 BASE = "https://mohamedrefaei.com/islamic/sira"
 
 KINDS = [
-    ("card", "card.jpg", 1080, 1080, "Lesson card"),
-    ("card-parent", "parent-card.jpg", 1080, 1350, "Parent card"),
+    ("card", "lesson-card-v4.jpg", "card.jpg", 1080, 1080, "Lesson card"),
+    ("card-parent", "parent-card-v4.jpg", "parent-card.jpg", 1080, 1350, "Parent card"),
 ]
 
 PAGE = """<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
@@ -93,12 +93,17 @@ def build(n):
     nn = "%02d" % n
     title, heading = lesson_meta(nn)
     made = []
-    for slug, filename, w, h, label in KINDS:
-        img_path = os.path.join(SIRA, "lesson-%s" % nn, filename)
-        if not os.path.exists(img_path):
+    for slug, filename, src, w, h, label in KINDS:
+        src_path = os.path.join(SIRA, "lesson-%s" % nn, src)
+        if not os.path.exists(src_path):
             continue
+        img_path = os.path.join(SIRA, "lesson-%s" % nn, filename)
+        shutil.copyfile(src_path, img_path)
+        from PIL import Image as _I
+        with _I.open(img_path) as _im:
+            w, h = _im.size
         url = "%s/lesson-%s/%s/" % (BASE, nn, slug)
-        img_url = "%s/lesson-%s/%s?v=2" % (BASE, nn, filename)
+        img_url = "%s/lesson-%s/%s?v=4" % (BASE, nn, filename)
         desc = "%s — %s. Seerah for children, with the lesson PDF and the English audio." % (heading, label)
         html = PAGE % dict(title=title, desc=desc, url=url,
                            img=img_url,
