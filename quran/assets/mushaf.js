@@ -86,21 +86,29 @@
       if (k >= 1) { clearInterval(fadeTimer); if (done) done(); }
     }, 12);
   }
+  var startedAt = 0;
   function seekThenPlay(at) {
+    clearInterval(fadeTimer);
+    player.volume = 0;
     function go() {
-      player.volume = 0;
       var pr = player.play();
-      if (pr && pr.then) pr.then(function () { fadeTo(1, 70); }).catch(function () {});
-      else fadeTo(1, 70);
+      if (pr && pr.then) pr.then(function () { startedAt = nowMs(); fadeTo(1, 70); }).catch(function () {});
+      else { startedAt = nowMs(); fadeTo(1, 70); }
     }
-    if (at == null) { go(); return; }
-    function start() {
-      if (Math.abs(player.currentTime - at) < 0.02) { go(); return; }
-      player.addEventListener("seeked", go, { once: true });
+    function seek() {
+      if (at == null || Math.abs(player.currentTime - at) < 0.3) { go(); return; }
+      if (!player.paused) player.pause();
+      player.addEventListener("seeked", function once() {
+        player.removeEventListener("seeked", once);
+        go();
+      }, { once: true });
       try { player.currentTime = at; } catch (e) { go(); }
     }
-    if (player.readyState >= 1) start();
-    else player.addEventListener("loadedmetadata", start, { once: true });
+    if (player.readyState >= 1) seek();
+    else player.addEventListener("loadedmetadata", function once() {
+      player.removeEventListener("loadedmetadata", once);
+      seek();
+    }, { once: true });
   }
   player.preload = "none";
   var play = { on: false, queue: [], i: 0, key: null, range: "page", surah: 0 };
@@ -308,6 +316,7 @@
   }
   player.addEventListener("timeupdate", function () {
     if (!play.on) return;
+    if (startedAt && nowMs() - startedAt < 500) return;
     var end = +player.dataset.end || 0;
     if (end && player.currentTime * 1000 >= end - 120) {
       play.i++;

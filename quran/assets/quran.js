@@ -210,21 +210,31 @@
       if (k >= 1) { clearInterval(fadeTimer); if (done) done(); }
     }, 12);
   }
+  var startedAt = 0;     // when the current ayah actually began; timeupdate ignores the first half second
   function seekThenPlay(at) {
+    clearInterval(fadeTimer);
+    audioEl.volume = 0;
     function go() {
-      audioEl.volume = 0;
       var pr = audioEl.play();
-      if (pr && pr.then) pr.then(function () { fadeTo(1, 70); }).catch(function () { toast(t("tapPlay")); });
-      else fadeTo(1, 70);
+      if (pr && pr.then) pr.then(function () { startedAt = nowMs(); fadeTo(1, 70); }).catch(function () { toast(t("tapPlay")); });
+      else { startedAt = nowMs(); fadeTo(1, 70); }
     }
-    if (at == null) { go(); return; }
-    function start() {
-      if (Math.abs(audioEl.currentTime - at) < 0.02) { go(); return; }
-      audioEl.addEventListener("seeked", go, { once: true });
+    function seek() {
+      // already where the ayah starts: play, do not seek (a seek here would
+      // replay the opening letters the listener just heard)
+      if (at == null || Math.abs(audioEl.currentTime - at) < 0.3) { go(); return; }
+      if (!audioEl.paused) audioEl.pause();     // nothing sounds while the seek lands
+      audioEl.addEventListener("seeked", function once() {
+        audioEl.removeEventListener("seeked", once);
+        go();
+      }, { once: true });
       try { audioEl.currentTime = at; } catch (e) { go(); }
     }
-    if (audioEl.readyState >= 1) start();
-    else audioEl.addEventListener("loadedmetadata", start, { once: true });
+    if (audioEl.readyState >= 1) seek();
+    else audioEl.addEventListener("loadedmetadata", function once() {
+      audioEl.removeEventListener("loadedmetadata", once);
+      seek();
+    }, { once: true });
   }
 
   function playVerse(key, opts) {
@@ -283,6 +293,7 @@
     });
     audioEl.addEventListener("timeupdate", function () {
       if (!segEnd || audioEl.paused) return;
+      if (startedAt && nowMs() - startedAt < 500) return;   // let the ayah settle first
       if (audioEl.currentTime >= segEnd) {
         segEnd = 0;
         if (!queue || !queue.length) { stopAudio(); return; }
