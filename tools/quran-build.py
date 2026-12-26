@@ -486,6 +486,44 @@ def _bases(text):
     return out
 
 
+NOISE_BASES = {"\u0649", "\u0627"}
+
+
+def tj_word_aligned(classes, src, shown):
+    """Paint the tajweed classes onto the mushaf text of the same word.
+
+    The classes are one per base letter of the Uthmani word; the page shows the
+    QPC text, which differs in a few carrier letters. Align the two base-letter
+    sequences and accept only noise differences. Anything else leaves the word
+    plain, so a colour can never slide onto a neighbouring letter.
+    """
+    if not classes:
+        return esc(shown)
+    src_b = _bases(src or "")
+    shown_b = _bases(shown)
+    if len(src_b) == len(classes) and src_b == shown_b:
+        return tj_word(classes, shown, shown)
+    sm = difflib.SequenceMatcher(None, src_b, shown_b, autojunk=False)
+    mapping = [None] * len(shown_b)
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal":
+            for k in range(i2 - i1):
+                mapping[j1 + k] = i1 + k
+            continue
+        dropped, added = src_b[i1:i2], shown_b[j1:j2]
+        if tag == "replace" and all(c in NOISE_BASES for c in dropped + added):
+            for k in range(min(len(dropped), len(added))):
+                mapping[j1 + k] = i1 + k
+            continue
+        if all(c in NOISE_BASES for c in dropped + added) and len(added) <= 2 and len(dropped) <= 2:
+            continue
+        return esc(shown)
+    if any(m is None for m in mapping):
+        return esc(shown)
+    newc = [classes[mapping[i]] if mapping[i] < len(classes) else None for i in range(len(shown_b))]
+    return tj_word(newc, shown, shown)
+
+
 def tj_word(classes, plain, shown=None):
     """One word, coloured by tajweed rule, painted onto the mushaf (QPC) text.
 
@@ -498,7 +536,14 @@ def tj_word(classes, plain, shown=None):
         return esc(shown)
     idx = -1
     parts = []
-    for ch in shown:
+    skip_next = False
+    for i, ch in enumerate(shown):
+        if skip_next:
+            skip_next = False
+            continue
+        if ch == "\u0649" and i + 1 < len(shown) and shown[i + 1] == "\u0670":
+            skip_next = True
+            continue
         if not _is_mark(ch) and not ch.isspace():
             idx += 1
         cls = classes[idx] if 0 <= idx < len(classes) else None
@@ -694,7 +739,7 @@ def mushaf_lines(verses, tj, by_n, indopak=False):
                     html = tj_word(c, txt, txt)
                 else:
                     txt = hafs(w.get("text_qpc_hafs") or w.get("text_uthmani") or "")
-                    html = tj_word(c, txt, txt)
+                    html = tj_word_aligned(c, w.get("text") or txt, txt)
                 byline.setdefault(ln, []).append({"t": html, "k": key})
             else:
                 byline.setdefault(ln, []).append({"n": an, "k": key})

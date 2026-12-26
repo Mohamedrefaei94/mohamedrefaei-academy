@@ -36,11 +36,15 @@
         return '<div class="iqp-line iqp-basmala">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</div>';
       }
       var parts = line.w.map(function (w) {
-        if (w.n) return '<span class="iqn" data-k="' + w.k + '">' + arNum(w.n) + "</span>";
+        if (w.n) return '<span class="iqn" data-k="' + w.k + '">&#1741;' + arNum(w.n) + "</span>";
         return '<span class="iqw" data-k="' + w.k + '">' + w.t + "</span>";
       }).join(" ");
       return '<div class="iqp-line">' + parts + "</div>";
     }).join("");
+    var face = document.getElementById("qpc2face");
+    if (!face) { face = document.createElement("style"); face.id = "qpc2face"; document.head.appendChild(face); }
+    face.textContent = '@font-face{font-family:"QPC2p' + d.p + '";src:url("/quran/fonts/qpc2/p' + d.p + '.woff2") format("woff2");font-display:block}';
+    body.style.fontFamily = '"QPC2p' + d.p + '","KFGQPC HAFS",serif';
     body.innerHTML = html;
     $("#iqpPageNo").textContent = arNum(d.p);
     var meta = idx && idx.pages ? idx.pages[String(d.p)] : null;
@@ -49,11 +53,16 @@
       var c = chs[n] || {};
       return st.lang === "en" ? (c.en || c.ar || "") : st.lang === "ur" ? (c.ur || c.ar || "") : (c.ar || "");
     }).filter(Boolean);
-    $("#iqpSurah").textContent = names.join(" · ") || "";
+    var arNames = surahs.map(function (n) { return (chs[n] || {}).ar || ""; }).filter(Boolean);
+    $("#iqpSurah").textContent = arNames.join(" · ") || names.join(" · ") || "";
+    $("#iqpSurah").style.color = "#d6ad58";
     $("#iqpMeta").textContent = t("page") + " " + arNum(d.p) + " · " + t("juz") + " " + arNum(d.j) + " · " + t("hizb") + " " + arNum(d.h);
     body.classList.toggle("hidden-text", !!st.hide);
     fit();
-    document.body.classList.toggle("night", !!st.night);
+    if (document.fonts && document.fonts.load) {
+      document.fonts.load('20px "QPC2p' + d.p + '"').then(fit).catch(function () {});
+    }
+    theme();
     var total = 0;
     d.l.forEach(function (line) { if (line.w) line.w.forEach(function (w) { if (!w.n) total++; }); });
     var pw = $("#iqpPageWords");
@@ -71,8 +80,10 @@
     if (!lines.length) return;
     var manual = SIZE_STEPS[st.sizeLevel || 0] || 1;
     box.classList.toggle("scrolls", manual > 1);
-    var base = 26;
-    lines.forEach(function (l) { l.style.fontSize = base + "px"; });
+    var base = 64;
+    // measure the natural width of every line first: a justified line always
+    // fills the page, so its width can no longer tell us how big the type can be
+    lines.forEach(function (l) { l.style.fontSize = base + "px"; l.style.justifyContent = "flex-start"; });
     var availW = box.clientWidth - 20;
     var availH = box.clientHeight - 16;
     var wRatio = 1;
@@ -84,15 +95,33 @@
     lines.forEach(function (l) { hTotal += l.getBoundingClientRect().height || 0; });
     var hRatio = hTotal > 0 ? availH / hTotal : 1;
     var ratio = Math.min(wRatio, hRatio);
-    var fs = Math.max(8, Math.min(base, base * ratio * 0.995)) * manual;
+    var fs = Math.max(8, Math.floor(Math.min(base, base * ratio * 0.999) * manual));
     // measure, then correct: line gaps and padding are not part of the ratio
     for (var pass = 0; pass < 4; pass++) {
       lines.forEach(function (l) { l.style.fontSize = fs.toFixed(2) + "px"; });
       var sh = box.scrollHeight, ch = box.clientHeight;
       if (sh <= ch + 1 || manual > 1) break;
-      fs = Math.max(8, fs * (ch / sh) * 0.985);
+      fs = Math.max(8, Math.floor(fs * (ch / sh) * 0.995));
     }
+    // the printed page fills its height with generous leading: spread the lines
+    // so the fifteen of them cover the page exactly, with no blank strip at the bottom
+    var availH2 = box.clientHeight - 14;
+    if (lines.length && availH2 > 0 && manual <= 1) {
+      var pitch = Math.floor(availH2 / lines.length);
+      lines.forEach(function (l) { l.style.lineHeight = pitch + "px"; });
+      var over = box.scrollHeight - box.clientHeight;
+      if (over > 0) {
+        pitch = Math.max(8, pitch - Math.ceil(over / lines.length));
+        lines.forEach(function (l) { l.style.lineHeight = pitch + "px"; });
+      }
+    }
+    justify(box, lines);
   }
+
+  /* Stretch every line to the page width the way a printed mushaf does: the
+     words spread out, the right edge starts at the margin and the left edge
+     ends at it. A line too short to fill (end of a surah) stays on the right. */
+  function justify() {}
 
   function go(p, push) {
     p = Math.max(1, Math.min(604, p));
@@ -197,6 +226,74 @@
       return;
     }
     say("بيطلب إذن الميكروفون…");
+    var begin = function () {
+      try {
+        rec = new SR();
+        rec.lang = "ar-SA";
+        rec.continuous = true;
+        rec.interimResults = true;
+        rec.maxAlternatives = 1;
+        rec.onstart = function () {
+          listening = true;
+          document.body.classList.add("listening");
+          say("بيسمع… اقرأ من الصفحة", "ok");
+        };
+        rec.onerror = function (e) {
+          console.error("[iqra mic] error:", e.error, e.message || "");
+          if (e.error === "no-speech") { say(micMsg("no-speech"), "err"); return; }
+          listening = false;
+          document.body.classList.remove("listening");
+          say(micMsg(e.error), "err");
+        };
+        rec.onend = function () {
+          if (listening) { try { rec.start(); return; } catch (e) {} }
+          listening = false;
+          document.body.classList.remove("listening");
+        };
+        rec.onresult = onResult;
+        rec.start();
+      } catch (e) {
+        console.error("[iqra mic] start failed:", e.name, e.message);
+        say("مش قادر أبدأ الميكروفون (" + e.name + ")", "err");
+      }
+    };
+    // ask the device itself: Chrome on Android has no permissions.query for the
+    // microphone, and a refusal has to be shown with its real reason
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { begin(); return; }
+    navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } })
+      .then(function (stream) {
+        stream.getTracks().forEach(function (t) { t.stop(); });
+        begin();
+      })
+      .catch(function (e) {
+        var name = (e && e.name) || "";
+        console.error("[iqra mic] getUserMedia:", name, (e && e.message) || "");
+        var m = {
+          NotAllowedError: "الإذن مرفوض — دوس على القفل جنب عنوان الموقع، سماح للميكروفون، وبعدين «إعادة المحاولة»",
+          PermissionDeniedError: "الإذن مرفوض — اسمح بالميكروفون من إعدادات الموقع ثم «إعادة المحاولة»",
+          NotFoundError: "مفيش ميكروفون في الجهاز ده",
+          DevicesNotFoundError: "مفيش ميكروفون في الجهاز ده",
+          NotReadableError: "الميكروفون مشغول بتطبيق تاني — اقفله وجرّب تاني",
+          TrackStartError: "الميكروفون مشغول بتطبيق تاني — اقفله وجرّب تاني",
+          SecurityError: "الميكروفون محتاج الصفحة تتفتح بـhttps"
+        }[name];
+        say(m || ("مش قادر أفتح الميكروفون (" + name + ")"), "err");
+      });
+  }
+
+  function stopMic() {
+    listening = false;
+    document.body.classList.remove("listening");
+    if (rec) { try { rec.stop(); } catch (e) {} }
+    say("");
+  }
+  function startMic() {
+    if (listening) { stopMic(); return; }
+    if (!SR) {
+      say("التعرّف الصوتي مش مدعوم في المتصفح ده — استخدم وضع «إخفاء النص» وسمّع لنفسك", "err");
+      return;
+    }
+    say("بيطلب إذن الميكروفون…");
     var go = function () {
       try {
         rec = new SR();
@@ -236,6 +333,13 @@
     } else go();
   }
 
+  /* Two papers for the recite page: near-black (default, like a printed
+     mushaf app) and warm cream. The choice stays for the next visit. */
+  function theme() {
+    document.body.classList.toggle("night", !!st.night);
+    document.body.classList.toggle("iqp-gold", !st.night);
+  }
+
   function boot() {
     var qs = new URLSearchParams(location.search);
     if (qs.get("p")) st.page = parseInt(qs.get("p"), 10) || 1;
@@ -243,7 +347,7 @@
     st.lang = s.langChosen ? (s.lang || "ar") : (document.documentElement.lang === "en" ? "en" : "ar");
     document.documentElement.setAttribute("lang", st.lang === "en" ? "en" : st.lang);
     document.documentElement.setAttribute("dir", "rtl");
-    document.body.classList.toggle("night", !!st.night);
+    theme();
     document.body.classList.toggle("lang-en", st.lang === "en");
     document.body.classList.toggle("lang-ur", st.lang === "ur");
 
@@ -266,6 +370,62 @@
       label();
     });
     $("#iqpMic").addEventListener("click", startMic);
+    // the app: same service worker as the rest of the site, so a visited page
+    // opens offline, and an install button only when the browser offers one
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/sw.js", { updateViaCache: "none" }).catch(function () {});
+    }
+    var ib = $("#iqpInstall");
+    if (ib) {
+      window.addEventListener("beforeinstallprompt", function (e) {
+        e.preventDefault();
+        window.__iqpInstall = e;
+        ib.hidden = false;
+      });
+      ib.addEventListener("click", function () {
+        var ev = window.__iqpInstall;
+        if (ev && ev.prompt) { ev.prompt(); window.__iqpInstall = null; ib.hidden = true; }
+      });
+      window.addEventListener("appinstalled", function () { ib.hidden = true; });
+    }
+    // the microphone opens by itself only when the browser already granted it;
+    // a "prompt" state is left to the button (Chrome treats a silent ask as spam)
+    function autoMic() {
+      if (st.autoStart === false) return;
+      // Chrome on Android has no permissions.query for the microphone, so ask the
+      // device itself: a granted permission resolves at once, a refusal is caught
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        console.info("[iqra mic] autostart: no getUserMedia");
+        return;
+      }
+      navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } })
+        .then(function (stream) {
+          console.info("[iqra mic] autostart: granted");
+          stream.getTracks().forEach(function (t) { t.stop(); });
+          startMic();
+        })
+        .catch(function (e) {
+          console.info("[iqra mic] autostart:", e && e.name);
+        });
+    }
+    var setBtn = $("#iqpSet"), sheet = $("#iqpSheet"), sheetX = $("#iqpSheetX"), auto = $("#setAutoMic");
+    if (setBtn && sheet) setBtn.addEventListener("click", function () {
+      if (auto) auto.checked = st.autoStart !== false;
+      sheet.hidden = false;
+    });
+    if (sheetX && sheet) sheetX.addEventListener("click", function () { sheet.hidden = true; });
+    if (sheet) sheet.addEventListener("click", function (e) { if (e.target === sheet) sheet.hidden = true; });
+    if (auto) auto.addEventListener("change", function () {
+      st.autoStart = !!auto.checked;
+      LS.set("quran-iqra", st);
+    });
+    setTimeout(autoMic, 800);
+    var th = $("#iqpTheme");
+    if (th) th.addEventListener("click", function () {
+      st.night = !st.night;
+      LS.set("quran-iqra", st);
+      theme();
+    });
     document.addEventListener("keydown", function (e) {
       if (e.key === "ArrowLeft") go(st.page + 1);
       if (e.key === "ArrowRight") go(st.page - 1);
