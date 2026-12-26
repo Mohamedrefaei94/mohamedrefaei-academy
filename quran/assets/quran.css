@@ -451,3 +451,38 @@ body.lang-ur .size-btn .sz-lb{font-family:"Noto Nastaliq Urdu",serif;font-size:1
 
 /* English interface: the surah name shows once, in Latin letters */
 body.lang-en .qh-ar-name{display:none}
+
+/* ---------- recite page: a mushaf page you recite from ---------- */
+.iqp{position:fixed;inset:0;z-index:40;display:flex;flex-direction:column;background:#14110b;color:#efe9da}
+.iqp-top{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #2a2418;background:#171310}
+.iqp-back{width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;border-radius:10px;border:1px solid #2a2418;background:#1d1913;color:#d9d2c2;text-decoration:none;font-size:16px}
+.iqp-title{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;text-align:center}
+#iqpSurah{font-family:"Amiri",serif;font-size:18px;color:#efe9da;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.iqp-meta{font-size:12px;color:#b9b09a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.iqp-tools{display:flex;gap:6px}
+.iqp-tools button{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;border:1px solid #2a2418;background:#1d1913;color:#d9d2c2}
+.iqp-page{flex:1;overflow:auto;padding:12px 12px 6px;display:flex;flex-direction:column;gap:2px;font-family:"KFGQPC HAFS","Amiri",serif;-webkit-overflow-scrolling:touch}
+.iqp-line{display:flex;flex-wrap:wrap;justify-content:center;gap:0 .16em;font-size:26px;line-height:1.95;text-align:center;color:#efe9da}
+.iqp-line > span{white-space:nowrap}
+.iqn{color:#d6ad58;font-size:.84em;margin:0 .1em}
+.iqp-band{display:flex;justify-content:center;margin:8px 0 4px}
+.iqp-band span{font-family:"Amiri",serif;font-size:17px;color:#d6ad58;border:1px solid #3a3222;border-radius:10px;padding:3px 14px;background:#1a1610}
+.iqp-basmala{color:#d6ad58;font-size:22px;justify-content:center}
+.iqp-page.hidden-text .iqp-line{color:transparent;filter:blur(6px)}
+.iqp-page.hidden-text .iqn{color:transparent}
+.iqp-bar{display:flex;flex-direction:column;gap:8px;padding:8px 12px 12px;border-top:1px solid #2a2418;background:#171310}
+.iqp-row{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.iqp-chip{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;border:1px solid #2a2418;background:#1d1913;color:#d9d2c2;font-size:13px}
+.iqp-stat{font-size:13px;color:#b9b09a;border:1px solid #2a2418;border-radius:999px;padding:7px 12px;background:#1d1913;white-space:nowrap}
+.iqp-stat b{color:#efe9da}
+.iqp-mic{width:70px;height:70px;flex:0 0 70px;display:grid;place-items:center;border:0;border-radius:50%;color:#06210f;background:radial-gradient(circle at 50% 32%,#8bf7b4,#2ecf72 58%,#12a154);box-shadow:0 0 26px rgba(46,207,114,.45)}
+.iqp-mic:active{transform:scale(.97)}
+.iqp-row-nav{justify-content:center;gap:10px}
+.iqp-sq{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;border:1px solid #2a2418;background:#1d1913;color:#d9d2c2}
+.iqp-pageno{min-width:44px;text-align:center;font-size:13px;color:#b9b09a}
+body.listening .iqp-mic{box-shadow:0 0 0 6px rgba(46,207,114,.25),0 0 30px rgba(46,207,114,.6)}
+@media(max-width:420px){
+  .iqp-line{font-size:23px;line-height:1.9}
+  .iqp-mic{width:62px;height:62px;flex:0 0 62px}
+  .iqp-sq{width:40px;height:40px}
+}
