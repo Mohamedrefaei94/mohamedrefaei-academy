@@ -214,6 +214,10 @@
     }, 12);
   }
   var startedAt = 0;     // when the current ayah actually began; timeupdate ignores the first half second
+  var userTouchAt = 0;   // last time the reader scrolled by hand, so the page does not fight them
+  ["touchstart", "wheel", "keydown"].forEach(function (ev) {
+    window.addEventListener(ev, function () { userTouchAt = nowMs(); }, { passive: true });
+  });
   /* Warm the surah file as soon as the surah's data is known, so a tap never
      has to wait for the network before it can make a sound. */
   function warmAudio() {
@@ -260,7 +264,6 @@
       var pack = (d.audio || {})[String(settings.reciter)] || {};
       var entry = pack.v && pack.v[key];
       if (!entry) { toast(t("noAudio")); return; }
-      if (!opts.keepContinuous) continuous = false;
       var el = verseByKey(key);
       $$(".ayah.playing").forEach(function (a) { a.classList.remove("playing"); });
       if (el) {
@@ -274,13 +277,29 @@
 
       timings = pack.v || null;
       if (pack.mode === "surah") {
-        segEnd = continuous ? 0 : (entry[1] ? entry[1] / 1000 : 0);
-        if (audioEl.dataset.src !== pack.url) {
+        // One file per surah: the ayat are slices of it, one after another. Let
+        // the file run and move the playhead only when it is not already inside
+        // this ayah — that seek is the seam the reader hears as a tick.
+        continuous = true;
+        segEnd = 0;
+        var same = audioEl.dataset.src === pack.url;
+        if (!same) {
           audioEl.dataset.src = pack.url;
           audioEl.src = pack.url;
         }
-        seekThenPlay(entry[0] / 1000);
+        var at0 = (audioEl.currentTime || 0) * 1000;
+        var inside = same && !audioEl.paused && at0 >= (entry[0] || 0) - 300 && at0 < ((entry[1] || entry[0]) - 80);
+        if (inside) {
+          startedAt = nowMs();
+          audioEl.muted = false;
+          fadeTo(1, 60);
+          var pr2 = audioEl.play();
+          if (pr2 && pr2.catch) pr2.catch(function () {});
+        } else {
+          seekThenPlay(entry[0] / 1000);
+        }
       } else {
+        continuous = false;
         segEnd = 0;
         if (audioEl.dataset.src !== entry) {
           audioEl.dataset.src = entry;
@@ -289,6 +308,40 @@
         seekThenPlay(0);
       }
     });
+  }
+
+  /* The recitation does not stop at the end of a surah: it moves on to the
+     first ayah of the next one, in mushaf order, in the same page. */
+  function goNextSurahAudio() {
+    var lastKey = playingKey || ($$(".ayah")[0] || {}).dataset && ($$(".ayah")[0] || {}).dataset.k;
+    var sn = parseInt(String(lastKey || "").split(":")[0], 10);
+    if (!sn || sn >= 114) { stopAudio(); return; }
+    var next = sn + 1;
+    if (window.QuranContinueLoad) { try { window.QuranContinueLoad(); } catch (e) {} }
+    fetch(dataUrl(next)).then(function (r) { return r.json(); }).then(function (d) {
+      var pack = (d.audio || {})[String(settings.reciter)] || {};
+      if (!pack.url) { stopAudio(); return; }
+      surahN = next;
+      surahData = d;
+      timings = pack.v || null;
+      continuous = true;
+      segEnd = 0;
+      queue = null;
+      audioEl.dataset.src = pack.url;
+      audioEl.src = pack.url;
+      var first = "1";
+      playingKey = next + ":" + first;
+      var seg = pack.v && pack.v[playingKey];
+      seekThenPlay(seg ? seg[0] / 1000 : 0);
+      var el = verseByKey(playingKey);
+      $$(".ayah.playing").forEach(function (a) { a.classList.remove("playing"); });
+      if (el) {
+        el.classList.add("playing");
+        try { el.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) {}
+      }
+      var bar = document.getElementById("playSurah");
+      if (bar) bar.classList.add("on");
+    }).catch(function () { stopAudio(); });
   }
 
   function keyAt(t) {
@@ -338,6 +391,7 @@
     }
     playingKey = null;
     queue = null;
+    continuous = false;
     $$(".ayah.playing").forEach(function (a) { a.classList.remove("playing"); });
     var bar = document.getElementById("playSurah");
     if (bar) bar.classList.remove("on");
@@ -360,7 +414,13 @@
           playingKey = k;
           $$(".ayah.playing").forEach(function (a) { a.classList.remove("playing"); });
           var el = verseByKey(k);
-          if (el) el.classList.add("playing");
+          if (el) {
+            el.classList.add("playing");
+            // the page follows the reciter unless the reader has just scrolled
+            if (nowMs() - userTouchAt > 4000) {
+              try { el.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) { el.scrollIntoView(); }
+            }
+          }
         }
         return;
       }
@@ -374,6 +434,9 @@
     });
     audioEl.addEventListener("ended", function () {
       segEnd = 0;
+      // one file per surah: the end of the file is the end of the surah, so the
+      // recitation carries on with the first ayah of the next surah
+      if (continuous) { goNextSurahAudio(); return; }
       if (!queue || !queue.length) { stopAudio(); return; }
       var next = queue.shift();
       playVerse(next, { scroll: true });
@@ -1214,6 +1277,9 @@
       io.disconnect();
       io.observe(sentinel);
     }
+    // the audio player asks for this when it carries on into the next surah,
+    // so the ayat are on the page before the first one is highlighted
+    window.QuranContinueLoad = function () { try { loadNext(); } catch (e) {} };
     function nearEnd() {
       var r = sentinel.getBoundingClientRect();
       return r.top < window.innerHeight + 1400;
