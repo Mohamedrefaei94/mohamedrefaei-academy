@@ -58,7 +58,7 @@
       var ICON_R = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" style="vertical-align:-3px;margin-right:6px" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.2h6.2a2.3 2.3 0 0 1 2.3 2.3v11.3a3 3 0 0 0-3-3H3.5Z"/><path d="M20.5 5.2h-6.2a2.3 2.3 0 0 0-2.3 2.3v11.3a3 3 0 0 1 3-3h5.5Z"/><path d="M6.6 8.6h2.6M6.6 11.4h2.6M14.8 8.6h2.6M14.8 11.4h2.6"/></svg>';
       var ENTRIES = [
         { href: "/quran", cls: "nav-quran", icon: ICON_Q, label: LAB.q },
-        { href: "/quran", cls: "nav-iqra", icon: ICON_R, label: LAB.r }
+        { href: "/quran/iqra/", cls: "nav-iqra", icon: ICON_R, label: LAB.r }
       ];
       var anchor = nav.firstChild;
       for (var k = ENTRIES.length - 1; k >= 0; k--) {

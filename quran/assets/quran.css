@@ -296,3 +296,71 @@ body.lang-en .nm-ar,body.lang-ur .nm-ar{display:none}
 body.lang-en .nm-en{display:inline}
 body.lang-ur .nm-ur{display:inline}
 body.lang-ur .nm-ur{font-family:"Noto Nastaliq Urdu","KFGQPC HAFS",serif}
+
+/* ---------- «اقرأ القرآن» (memorising mode) ---------- */
+.iqwrap{max-width:840px;margin:0 auto;padding:18px 14px 80px}
+.iq-h1{font-size:30px;color:var(--teal);text-align:center;margin:10px 0 6px;font-weight:800}
+html[data-theme="dark"] .iq-h1{color:var(--gold)}
+.iq-sub{text-align:center;color:var(--ink2);font-size:16px;margin:0 0 16px}
+.iq-pick{position:relative;display:flex;justify-content:center;margin-bottom:12px}
+.iq-sbtn{position:relative;display:inline-flex;align-items:center;gap:10px;min-width:240px;justify-content:space-between;padding:11px 18px 11px 44px;border:2.5px solid var(--gold);border-radius:999px;background:var(--paper);color:var(--teal);font-family:inherit;font-size:21px;font-weight:800;cursor:pointer;box-shadow:0 3px 12px rgba(9,43,36,.13)}
+html[data-theme="dark"] .iq-sbtn{background:var(--soft);color:var(--gold)}
+.iq-arrow{position:absolute;left:17px;top:50%;width:0;height:0;border-left:8px solid transparent;border-right:8px solid transparent;border-top:10px solid var(--gold);transform:translateY(-35%);pointer-events:none}
+.iq-list{max-height:60vh;overflow:auto;padding:8px}
+.iq-search{width:100%;box-sizing:border-box;padding:11px 14px;margin-bottom:6px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:17px}
+.iq-item{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.iq-item-c{font-size:14px;font-weight:600;color:var(--ink2)}
+.iq-empty{padding:14px;text-align:center;color:var(--ink2)}
+.iq-range{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:4px 0 12px;color:var(--ink2);font-size:15px}
+.iq-range input{width:76px;padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:17px;text-align:center}
+.iq-go{padding:9px 18px;border:0;border-radius:999px;background:var(--teal);color:#fff;font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}
+html[data-theme="dark"] .iq-go{background:var(--gold);color:#0d1512}
+.iq-modes{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.iq-m{padding:9px 15px;border:1.5px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.iq-m.on{background:var(--gold);border-color:var(--gold);color:#0d1512}
+.iq-rec{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.iq-recbtn{display:inline-flex;align-items:center;gap:9px;padding:11px 20px;border:2px solid var(--gold);border-radius:999px;background:var(--paper);color:var(--teal);font-family:inherit;font-size:17px;font-weight:800;cursor:pointer}
+html[data-theme="dark"] .iq-recbtn{background:var(--soft);color:var(--gold)}
+.iq-recbtn.rec{background:#b3261e;border-color:#b3261e;color:#fff;animation:iqpulse 1.1s infinite}
+@keyframes iqpulse{50%{opacity:.62}}
+.iq-recstate{font-size:14px;color:var(--ink2)}
+.iq-body{direction:rtl}
+.iq-load{text-align:center;color:var(--ink2);padding:24px}
+.iq-bism{font-family:var(--ar-font);font-size:calc(var(--ar-size) * .8);text-align:center;color:var(--ink);margin:14px 0 10px}
+.iv{display:flex;align-items:flex-start;gap:10px;padding:12px 2px;border-bottom:1px solid var(--line)}
+.ivtext{flex:1;font-family:var(--ar-font);font-size:var(--ar-size);line-height:2.15;color:var(--ink)}
+.iw{border:0;background:none;font:inherit;color:inherit;padding:0 3px;cursor:pointer;border-radius:6px}
+.m-words .iw{color:transparent;background:var(--soft);box-shadow:inset 0 0 0 1px var(--line)}
+.m-words .iw.rv{color:inherit;background:transparent;box-shadow:none}
+.m-verses .ivtext{filter:blur(7px);transition:filter .18s}
+.m-verses .iv.open .ivtext{filter:none}
+.ivnum{flex:0 0 auto;align-self:center;min-width:1.7em;height:1.7em;padding:0 .2em;border:1.6px solid var(--gold);border-radius:999px;background:transparent;color:var(--gold);font-family:inherit;font-size:calc(var(--ar-size) * .48);line-height:1;cursor:pointer}
+.iq-done{position:fixed;bottom:12px;left:12px;right:12px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-radius:999px;background:color-mix(in srgb,var(--paper) 94%,transparent);box-shadow:0 8px 24px rgba(9,43,36,.22);backdrop-filter:blur(8px)}
+.iq-prog{font-size:14px;color:var(--ink2);white-space:nowrap}
+.iq-toast{position:fixed;bottom:78px;right:50%;transform:translateX(50%);padding:10px 18px;border-radius:12px;background:var(--teal);color:#fff;font-size:15px;z-index:60}
+@media(max-width:640px){
+  .iq-h1{font-size:25px}
+  .iq-sbtn{font-size:19px;min-width:210px}
+  .ivtext{font-size:calc(var(--ar-size) - 2px)}
+}
+#iqPlayback{width:100%;margin:0 auto 14px}
+#iqPlayback[hidden]{display:none}
+/* ---------- «اقرأ القرآن» card on the Quran index ---------- */
+.iqra-card{display:block;margin:4px 0 14px;padding:15px 18px;border:2.5px solid var(--gold);border-radius:18px;background:linear-gradient(180deg,var(--soft),var(--paper));text-decoration:none;box-shadow:0 3px 14px rgba(9,43,36,.12)}
+.iqra-card-t{display:block;font-size:23px;font-weight:800;color:var(--teal);line-height:1.5}
+.iqra-card-s{display:block;font-size:15px;color:var(--ink2);margin-top:2px}
+html[data-theme="dark"] .iqra-card-t{color:var(--gold)}
+/* ---------- recitation range ---------- */
+.rrange{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:9px 12px 10px;background:var(--paper);border-bottom:1px solid var(--line);direction:rtl}
+.rr-lab{font-size:14px;font-weight:700;color:var(--ink2)}
+.rr-opts{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.rr-b{padding:7px 13px;border:1.5px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.rr-b.on{background:var(--gold);border-color:var(--gold);color:#0d1512}
+.rr-in{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rr-f{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--ink2)}
+.rr-f input{width:66px;padding:6px 8px;border:1.5px solid var(--gold);border-radius:10px;background:var(--paper);color:var(--ink);font-family:inherit;font-size:16px;text-align:center}
+@media(max-width:640px){
+  .rrange{padding:8px 10px 9px;gap:7px}
+  .rr-b{font-size:13px;padding:6px 11px}
+}
+.rr-in[hidden],.rr-f[hidden]{display:none}

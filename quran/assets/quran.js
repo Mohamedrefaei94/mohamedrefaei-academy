@@ -238,6 +238,7 @@
       siteTitle: "المصحف الشريف", tafsir: "تفسير", trans: "تراجم", wbw: "كلمة بكلمة",
       similar: "آيات متشابهة", hadith: "حديث", reciter: "القارئ", settings: "الإعدادات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "القراء",
+      playRange: "نطاق التلاوة", rAll: "السورة كاملة", rOne: "آية واحدة", rRange: "من آية … لآية …", rAyah: "رقم الآية",
       arSize: "حجم الخط العربي", arFont: "الخط العربي", lit: "النقل الحرفي (لاتيني)",
       night: "الوضع الليلي", tajweed: "تلوين التجويد", translation: "الترجمة",
       surahs: "السور", juzs: "الأجزاء", hizbs: "الأحزاب", bookmarks: "المحفوظات",
@@ -257,6 +258,7 @@
       siteTitle: "The Quran", tafsir: "Tafsir", trans: "Translations", wbw: "Word by word",
       similar: "Similar verses", hadith: "Hadith", reciter: "Reciter", settings: "Settings",
       murattal: "Murattal", mujawwad: "Mujawwad", reciters: "Reciters",
+      playRange: "Recite range", rAll: "Whole surah", rOne: "One ayah", rRange: "Ayah … to ayah …", rAyah: "Ayah number",
       arSize: "Arabic size", arFont: "Arabic font", lit: "Transliteration",
       night: "Night mode", tajweed: "Tajweed colours", translation: "Translation",
       surahs: "Surahs", juzs: "Juz", hizbs: "Hizb", bookmarks: "Bookmarks",
@@ -276,6 +278,7 @@
       siteTitle: "قرآن کریم", tafsir: "تفسیر", trans: "تراجم", wbw: "لفظ بہ لفظ",
       similar: "ملتی جلتی آیات", hadith: "حدیث", reciter: "قاری", settings: "ترتیبات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "قاری",
+      playRange: "تلاوت کی حد", rAll: "پوری سورت", rOne: "ایک آیت", rRange: "آیت … سے آیت … تک", rAyah: "آیت نمبر",
       arSize: "عربی متن کا سائز", arFont: "عربی فونٹ", lit: "ٹرانسلیٹریشن",
       night: "رات کا موڈ", tajweed: "تجوید کی رنگت", translation: "ترجمہ",
       surahs: "سورتیں", juzs: "پارے", hizbs: "احزاب", bookmarks: "محفوظات",
@@ -558,11 +561,91 @@
     });
   }
 
-  function startQueue(fromKey) {
+  var playRange = LS.get("quran-playrange", { mode: "all", from: 1, to: 1 });
+
+  function ayahCount() { return $$(".ayah").length; }
+
+  function clampRange() {
+    var n = ayahCount() || 1;
+    playRange.from = Math.min(Math.max(1, parseInt(playRange.from, 10) || 1), n);
+    playRange.to = Math.min(Math.max(1, parseInt(playRange.to, 10) || playRange.from), n);
+    if (playRange.to < playRange.from) { var t = playRange.from; playRange.from = playRange.to; playRange.to = t; }
+    if (playRange.mode === "one") playRange.to = playRange.from;
+    return playRange;
+  }
+
+  function rangeKeys() {
     var keys = $$(".ayah").map(function (a) { return a.dataset.k; });
+    if (playRange.mode === "all") return keys;
+    clampRange();
+    return keys.filter(function (k) {
+      var n = parseInt(k.split(":")[1], 10);
+      return n >= playRange.from && n <= playRange.to;
+    });
+  }
+
+  function startQueue(fromKey) {
+    var keys = rangeKeys();
     var i = keys.indexOf(fromKey);
+    if (i < 0) { keys = $$(".ayah").map(function (a) { return a.dataset.k; }); i = keys.indexOf(fromKey); }
     queue = keys.slice(i + 1);
     playVerse(fromKey, { scroll: true });
+  }
+
+  function syncRangeUI() {
+    var box = document.getElementById("rrange");
+    if (!box) return;
+    clampRange();
+    $$(".rr-b", box).forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-r") === playRange.mode); });
+    var wrap = document.getElementById("rrIn");
+    if (wrap) wrap.hidden = playRange.mode === "all";
+    var oneWrap = document.getElementById("rrOneWrap");
+    var fromWrap = document.getElementById("rrFromWrap");
+    var toWrap = document.getElementById("rrToWrap");
+    if (oneWrap) oneWrap.hidden = playRange.mode !== "one";
+    if (fromWrap) fromWrap.hidden = playRange.mode !== "range";
+    if (toWrap) toWrap.hidden = playRange.mode !== "range";
+    var one = document.getElementById("rrOne");
+    var from = document.getElementById("rrFrom");
+    var to = document.getElementById("rrTo");
+    var n = ayahCount();
+    if (one) { one.max = n; one.value = playRange.from; }
+    if (from) { from.max = n; from.value = playRange.from; }
+    if (to) { to.max = n; to.value = playRange.to; }
+  }
+
+  function wireRange() {
+    var box = document.getElementById("rrange");
+    if (!box) return;
+    $$(".rr-b", box).forEach(function (b) {
+      b.addEventListener("click", function () {
+        playRange.mode = b.getAttribute("data-r");
+        if (playRange.mode === "one" && !playRange.from) playRange.from = 1;
+        if (playRange.mode === "range" && playRange.to < playRange.from) playRange.to = Math.min(playRange.from + 4, ayahCount());
+        LS.set("quran-playrange", playRange);
+        syncRangeUI();
+        if (playingKey) { stopAudio(); startRangeFromBeginning(); }
+      });
+    });
+    ["rrOne", "rrFrom", "rrTo"].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      el.addEventListener("change", function () {
+        var v = parseInt(el.value, 10) || 1;
+        if (id === "rrOne" || id === "rrFrom") playRange.from = v;
+        if (id === "rrTo") playRange.to = v;
+        if (playRange.mode === "one") playRange.to = playRange.from;
+        if (playRange.mode === "range" && playRange.to < playRange.from) playRange.to = playRange.from;
+        LS.set("quran-playrange", playRange);
+        syncRangeUI();
+      });
+    });
+    syncRangeUI();
+  }
+
+  function startRangeFromBeginning() {
+    var keys = rangeKeys();
+    if (keys.length) startQueue(keys[0]);
   }
 
   /* ---------------------------------------------------------------- bookmarks */
@@ -652,8 +735,7 @@
     var playSurah = document.getElementById("playSurah");
     if (playSurah) playSurah.addEventListener("click", function () {
       if (playingKey) { stopAudio(); return; }
-      var first = $(".ayah");
-      if (first) startQueue(first.dataset.k);
+      startRangeFromBeginning();
     });
     var openS = document.getElementById("openSettings");
     if (openS) openS.addEventListener("click", function () { document.getElementById("settings").hidden = false; });
@@ -675,7 +757,7 @@
     var scr2 = document.getElementById("setScript");
     if (scr2) scr2.addEventListener("change", function () { settings.script = scr2.value; applySettings(); saveSettings(); });
     if (tsel) tsel.addEventListener("change", function () { settings.trans = parseInt(tsel.value, 10); saveSettings(); applySettings(); showTranslation(); });
-    wireReciter(rsel, false); wireReciterPanel();
+    wireReciter(rsel, false); wireReciterPanel(); wireRange();
     wireLang(document.getElementById("qlang"));
 
     // translation switching

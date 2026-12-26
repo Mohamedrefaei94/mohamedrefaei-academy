@@ -499,6 +499,19 @@ def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch, si
     <div class="rcpanel" id="rcList" role="listbox" aria-label="قائمة القراء" hidden></div>
   </div>
 </div>
+<div class="rrange" id="rrange">
+  <span class="rr-lab" data-i18n="playRange">نطاق التلاوة</span>
+  <div class="rr-opts" role="group" aria-label="نطاق التلاوة">
+    <button type="button" class="rr-b on" data-r="all" data-i18n="rAll">السورة كاملة</button>
+    <button type="button" class="rr-b" data-r="one" data-i18n="rOne">آية واحدة</button>
+    <button type="button" class="rr-b" data-r="range" data-i18n="rRange">من آية … لآية …</button>
+  </div>
+  <div class="rr-in" id="rrIn" hidden>
+    <label class="rr-f" id="rrOneWrap"><span data-i18n="rAyah">رقم الآية</span><input type="number" id="rrOne" min="1" inputmode="numeric"></label>
+    <label class="rr-f" id="rrFromWrap" hidden><span>من</span><input type="number" id="rrFrom" min="1" inputmode="numeric"></label>
+    <label class="rr-f" id="rrToWrap" hidden><span>إلى</span><input type="number" id="rrTo" min="1" inputmode="numeric"></label>
+  </div>
+</div>
 <div class="tjlegend" aria-label="مفتاح ألوان التجويد">
   <span><i class="dot tj-ghunnah"></i>غنة</span>
   <span><i class="dot tj-ikhafa"></i>إخفاء</span>
@@ -569,6 +582,10 @@ def index_page(chs, built, translations, tafsirs, reciters):
   <button class="qbtn" id="openSettings" aria-label="إعدادات العرض">{ICON['gear']}</button>
 </div>
 <main class="qwrap" data-translations="{tr_attr}" data-tafsirs="{tf_attr}" data-reciters="{rc_attr}">
+  <a class="iqra-card" href="/quran/iqra/">
+    <span class="iqra-card-t" dir="rtl">اقرأ القرآن</span>
+    <span class="iqra-card-s" dir="rtl">وضع الحفظ: اختر السورة، أخفِ النص، وسمّع لنفسك</span>
+  </a>
   <div class="search-box">
     <span class="si">{ICON['search']}</span>
     <input id="q" type="search" placeholder="ابحث في القرآن — بالعربي أو بالإنجليزي" data-i18n-ph="search" autocomplete="off">
@@ -588,7 +605,7 @@ def index_page(chs, built, translations, tafsirs, reciters):
     <div class="jgrid">{''.join(f'<a class="jtile" href="/quran/hizb/{j}/">الحزب {ar_num(j)}</a>' for j in range(1, 61))}</div>
     <p class="qnote"><a href="/quran/pages/">صفحات المصحف كاملة (٦٠٤) &rarr;</a></p>
   </section>
-  <p class="qnote">النص العثماني والترجمات والتفسير والتلاوات من واجهة Quran.com (نص مجمع الملك فهد، خط KFGQPC حفص). تلاوات وديع اليمني وهيثم الدخين من mp3quran.net.</p>
+  <p class="qnote">النص العثماني والترجمات والتفسير من واجهة Quran.com (نص مجمع الملك فهد، خط KFGQPC حفص). التلاوات (١٨ قارئًا، مرتل ومجود) وتوقيتات الآيات من mp3quran.net.</p>
 </main>
 <div class="sheet" id="settings" hidden>
   <div class="sheet-in">
@@ -771,6 +788,53 @@ def write(path, text):
     print("wrote", path, len(text.encode()))
 
 
+def iqra_page(chs):
+    page = HEAD.format(
+        title="اقرأ القرآن — ELREFAEI ACADEMY",
+        desc="وضع «اقرأ القرآن»: اختر السورة، أخفِ النص، وسمّع لنفسك آية بآية.",
+        page="iqra")
+    page += """<main class="iqwrap">
+  <h1 class="iq-h1">اقرأ القرآن</h1>
+  <p class="iq-sub">اختر السورة، أخفِ النص، ثم سمّع لنفسك. اضغط أي كلمة لإظهارها.</p>
+  <div class="iq-pick">
+    <button type="button" class="iq-sbtn" id="iqSurah" aria-haspopup="listbox" aria-expanded="false" aria-controls="iqList">
+      <span id="iqSurahName">اختر السورة</span>
+      <span class="iq-arrow" aria-hidden="true"></span>
+    </button>
+    <div class="rcpanel iq-list" id="iqList" role="listbox" aria-label="قائمة السور" hidden>
+      <input type="search" id="iqSearch" class="iq-search" placeholder="ابحث باسم السورة أو رقمها" aria-label="ابحث في السور">
+      <div id="iqItems"></div>
+    </div>
+  </div>
+  <div class="iq-range">
+    <label>من <input type="number" id="iqFrom" min="1" inputmode="numeric" value="1"></label>
+    <label>إلى <input type="number" id="iqTo" min="1" inputmode="numeric" value="7"></label>
+    <button type="button" class="iq-go" id="iqGo">اعرض</button>
+  </div>
+  <div class="iq-modes" role="group" aria-label="وضع الإخفاء">
+    <button type="button" class="iq-m on" data-m="show">إظهار</button>
+    <button type="button" class="iq-m" data-m="words">إخفاء الكلمات</button>
+    <button type="button" class="iq-m" data-m="verses">إخفاء الآيات</button>
+  </div>
+  <div class="iq-rec">
+    <button type="button" class="iq-recbtn" id="iqRec">🎙 <span>سمّع بصوتك</span></button>
+    <span class="iq-recstate" id="iqRecState"></span>
+  </div>
+  <audio id="iqPlayback" controls hidden></audio>
+  <div class="iq-body" id="iqBody"></div>
+  <div class="iq-done">
+    <button type="button" class="iq-go" id="iqDone">تم الحفظ</button>
+    <span class="iq-prog" id="iqProg"></span>
+  </div>
+  <div class="iq-toast" id="iqToast" hidden></div>
+</main>
+<script src="/quran/assets/iqra.js" defer></script>
+</body>
+</html>
+"""
+    return page
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--chapters", default="1", help="'all' or a comma list like 1,2,112")
@@ -812,6 +876,9 @@ def main():
             {"n": n, "translations": translations, "reciters": reciters, "audio": aud,
              "verses": [{"k": v["k"], "tr": v["tr"], "w": v["w"]} for v in verses]},
             ensure_ascii=False, separators=(",", ":")))
+        write(f"/quran/data/text/{n}.json", json.dumps(
+            {"n": n, "v": [{"n": int(v["k"].split(":")[1]), "w": [w[0] for w in v["w"]]} for v in verses]},
+            ensure_ascii=False, separators=(",", ":")))
         prev_ch = by_n.get(n - 1)
         next_ch = by_n.get(n + 1)
         write(f"/quran/surah/{n}/index.html",
@@ -837,6 +904,7 @@ def main():
 
     # index lists every surah; the ones built so far link, the rest say soon
     write("/quran/index.html", index_page(chs, built, translations, tafsirs, reciters))
+    write("/quran/iqra/index.html", iqra_page(chs))
 
 
 if __name__ == "__main__":

@@ -50,6 +50,19 @@
     <div class="rcpanel" id="rcList" role="listbox" aria-label="قائمة القراء" hidden></div>
   </div>
 </div>
+<div class="rrange" id="rrange">
+  <span class="rr-lab" data-i18n="playRange">نطاق التلاوة</span>
+  <div class="rr-opts" role="group" aria-label="نطاق التلاوة">
+    <button type="button" class="rr-b on" data-r="all" data-i18n="rAll">السورة كاملة</button>
+    <button type="button" class="rr-b" data-r="one" data-i18n="rOne">آية واحدة</button>
+    <button type="button" class="rr-b" data-r="range" data-i18n="rRange">من آية … لآية …</button>
+  </div>
+  <div class="rr-in" id="rrIn" hidden>
+    <label class="rr-f" id="rrOneWrap"><span data-i18n="rAyah">رقم الآية</span><input type="number" id="rrOne" min="1" inputmode="numeric"></label>
+    <label class="rr-f" id="rrFromWrap" hidden><span>من</span><input type="number" id="rrFrom" min="1" inputmode="numeric"></label>
+    <label class="rr-f" id="rrToWrap" hidden><span>إلى</span><input type="number" id="rrTo" min="1" inputmode="numeric"></label>
+  </div>
+</div>
 <div class="tjlegend" aria-label="مفتاح ألوان التجويد">
   <span><i class="dot tj-ghunnah"></i>غنة</span>
   <span><i class="dot tj-ikhafa"></i>إخفاء</span>
