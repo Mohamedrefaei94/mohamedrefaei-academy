@@ -791,7 +791,19 @@ def mushaf_shell():
   <button type="button" id="mshSize"><span class="sz-a">أ</span><span class="lb">Normal</span></button>
   <button type="button" id="mshTj" aria-pressed="false"><span class="lb">Tajweed</span></button>
   <button type="button" id="mshNight" aria-pressed="false"><span class="lb">Night</span></button>
+  <button type="button" id="mshMark"><span class="lb">Mark here</span></button>
+  <button type="button" id="mshGo"><span class="lb">Resume</span></button>
+  <button type="button" id="mshMarksBtn"><span class="lb">Marks</span></button>
   <button type="button" id="mshExit"><span class="lb">Exit</span></button>
+</div>
+<div class="msh-sheet" id="mshSheet" hidden>
+  <div class="msh-sheet-in">
+    <div class="msh-sheet-h"><b id="mshSheetTitle">Marks</b><button type="button" id="mshSheetX">&#10005;</button></div>
+    <label class="msh-f"><span>الاسم</span><input type="text" id="mshMarkName" maxlength="40" placeholder="وردي"></label>
+    <div class="msh-colors" id="mshColors"></div>
+    <button type="button" class="msh-save" id="mshMarkSave">حفظ العلامة</button>
+    <div class="msh-list" id="mshList"></div>
+  </div>
 </div>
 <script src="/quran/assets/mushaf.js" defer></script>
 </body>
