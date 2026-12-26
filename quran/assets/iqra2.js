@@ -74,7 +74,8 @@
       var w = l.scrollWidth;
       if (w > 0) ratio = Math.min(ratio, avail / w);
     });
-    var fs = Math.max(11, Math.min(base, base * ratio * 0.99));
+    // never shrink below a readable size: past that the page scrolls instead
+    var fs = Math.max(17, Math.min(base, base * ratio * 0.99));
     lines.forEach(function (l) { l.style.fontSize = fs.toFixed(2) + "px"; });
   }
 
