@@ -14,7 +14,7 @@
   };
 
   var settings = Object.assign({
-    size: 0, font: "kfgqpc", wbw: true, lit: true, night: false, trans: 20, reciter: 7, tafsir: 169
+    size: 0, font: "kfgqpc", script: "uthmani", wbw: true, lit: true, night: false, tajweed: false, lang: "ar", trans: 20, reciter: 7, tafsir: 169
   }, LS.get("quran-settings", {}));
 
   function saveSettings() { LS.set("quran-settings", settings); }
@@ -31,11 +31,22 @@
     var s = document.getElementById("setSize");
     if (s) s.value = settings.size || 30;
     var fsel = document.getElementById("setFont"); if (fsel) fsel.value = settings.font || "kfgqpc";
+    var scr = document.getElementById("setScript"); if (scr) scr.value = settings.script || "uthmani";
+    document.body.classList.toggle("ip", (settings.script || "uthmani") === "indopak");
     var w = document.getElementById("setWbw"); if (w) w.checked = !!settings.wbw;
     var lt = document.getElementById("setLit"); if (lt) lt.checked = !!settings.lit;
     var n = document.getElementById("setNight"); if (n) n.checked = !!settings.night;
+    var tj = document.getElementById("setTajweed"); if (tj) tj.checked = !!settings.tajweed;
+    document.body.classList.toggle("tajweed", !!settings.tajweed);
+    document.body.classList.toggle("tr-urdu", translationLang(settings.trans) === "urdu");
+    if (typeof applyLang === "function") applyLang();
     var t = document.getElementById("setTrans"); if (t) t.value = String(settings.trans);
     var r = document.getElementById("setReciter"); if (r) r.value = String(settings.reciter);
+    var qr = document.getElementById("qreciter"); if (qr) qr.value = String(settings.reciter);
+    $$('.tab[data-t="wbw"]').forEach(function (b) {
+      b.classList.toggle("on", !!settings.wbw);
+      b.setAttribute("aria-pressed", settings.wbw ? "true" : "false");
+    });
   }
 
 
@@ -133,19 +144,25 @@
 
   function verseText(el) {
     return {
-      ar: $$(".w i", el).map(function (w) { return w.textContent; }).join(" "),
+      ar: $$(".w i", el).map(function (w) {
+        var s = w.querySelector(document.body.classList.contains("ip") ? ".p" : ".u");
+        return (s || w).textContent;
+      }).join(" "),
       tr: ($(".ay-tr", el) || {}).textContent || "",
       lit: ($(".ay-lit", el) || {}).textContent || ""
     };
   }
 
   /* ---------------------------------------------------------------- audio */
+  var segEnd = 0;        // seconds; end of the current ayah when the reciter serves a full-surah file
+  var pendingSeek = null;
+
   function playVerse(key, opts) {
     opts = opts || {};
     loadSurah().then(function (d) {
-      var urls = (d.audio || {})[String(settings.reciter)] || {};
-      var url = urls[key];
-      if (!url) { toast("No audio for this reciter"); return; }
+      var pack = (d.audio || {})[String(settings.reciter)] || {};
+      var entry = pack.v && pack.v[key];
+      if (!entry) { toast(t("noAudio")); return; }
       var el = verseByKey(key);
       $$(".ayah.playing").forEach(function (a) { a.classList.remove("playing"); });
       if (el) {
@@ -153,10 +170,31 @@
         if (opts.scroll) el.scrollIntoView({ block: "center", behavior: "smooth" });
       }
       playingKey = key;
-      audioEl.src = url;
-      audioEl.play().catch(function () { toast("Tap play again to start the audio"); });
       var bar = document.getElementById("playSurah");
       if (bar) bar.classList.add("on");
+
+      if (pack.mode === "surah") {
+        segEnd = entry[1] ? entry[1] / 1000 : 0;
+        if (audioEl.dataset.src !== pack.url) {
+          audioEl.dataset.src = pack.url;
+          audioEl.src = pack.url;
+          pendingSeek = entry[0] / 1000;
+          audioEl.load();
+        } else {
+          pendingSeek = null;
+          try { audioEl.currentTime = entry[0] / 1000; } catch (e) {}
+        }
+      } else {
+        segEnd = 0;
+        pendingSeek = null;
+        if (audioEl.dataset.src !== entry) {
+          audioEl.dataset.src = entry;
+          audioEl.src = entry;
+        } else {
+          try { audioEl.currentTime = 0; } catch (e) {}
+        }
+      }
+      audioEl.play().catch(function () { toast(t("tapPlay")); });
     });
   }
 
@@ -170,10 +208,269 @@
   }
 
   if (audioEl) {
+    audioEl.addEventListener("loadedmetadata", function () {
+      if (pendingSeek != null) {
+        try { audioEl.currentTime = pendingSeek; } catch (e) {}
+        pendingSeek = null;
+      }
+    });
+    audioEl.addEventListener("timeupdate", function () {
+      if (!segEnd || audioEl.paused) return;
+      if (audioEl.currentTime >= segEnd) {
+        segEnd = 0;
+        if (!queue || !queue.length) { stopAudio(); return; }
+        playVerse(queue.shift(), { scroll: true });
+      }
+    });
     audioEl.addEventListener("ended", function () {
+      segEnd = 0;
       if (!queue || !queue.length) { stopAudio(); return; }
       var next = queue.shift();
       playVerse(next, { scroll: true });
+    });
+  }
+
+  /* ---------------------------------------------------------------- reciters */
+
+  /* ---------------------------------------------------------------- interface languages */
+  var I18N = {
+    ar: {
+      siteTitle: "المصحف الشريف", tafsir: "تفسير", trans: "تراجم", wbw: "كلمة بكلمة",
+      similar: "آيات متشابهة", hadith: "حديث", reciter: "القارئ", settings: "الإعدادات",
+      murattal: "مرتل", mujawwad: "مجود", reciters: "القراء",
+      arSize: "حجم الخط العربي", arFont: "الخط العربي", lit: "النقل الحرفي (لاتيني)",
+      night: "الوضع الليلي", tajweed: "تلوين التجويد", translation: "الترجمة",
+      surahs: "السور", juzs: "الأجزاء", hizbs: "الأحزاب", bookmarks: "المحفوظات",
+      search: "ابحث في القرآن — بالعربي أو بالإنجليزي",
+      page: "صفحة", juz: "الجزء", hizb: "الحزب", ayah: "آية", meccan: "مكية", medinan: "مدنية",
+      playSurah: "تشغيل السورة", noAudio: "التلاوة غير متاحة لهذا القارئ",
+      tapPlay: "اضغط تشغيل مرة أخرى لبدء الصوت", saved: "تم الحفظ", removed: "تم حذف الحفظ",
+      copied: "تم النسخ", linkCopied: "تم نسخ الرابط", wbwOn: "الترجمة تحت كل كلمة: ظاهرة",
+      wbwOff: "الترجمة تحت كل كلمة: مخفية", reciterNow: "القارئ: ",
+      moreLink: "نسخ رابط الآية", moreCopy: "نسخ الآية مع الترجمة", morePlay: "تشغيل من هذه الآية",
+      allTrans: "كل التراجم", loading: "جارٍ التحميل…", noTafsir: "لا يوجد تفسير لهذه الآية في هذا المصدر.",
+      tafsirFail: "تعذّر تحميل التفسير الآن. جرّب مرة أخرى بعد قليل.",
+      simTitle: "آيات بتشابه في اللفظ", simNone: "لا توجد آيات متشابهة مسجّلة لهذه الآية.",
+      simNotYet: "الآيات المتشابهة غير منشورة لهذه السورة بعد."
+    },
+    en: {
+      siteTitle: "The Quran", tafsir: "Tafsir", trans: "Translations", wbw: "Word by word",
+      similar: "Similar verses", hadith: "Hadith", reciter: "Reciter", settings: "Settings",
+      murattal: "Murattal", mujawwad: "Mujawwad", reciters: "Reciters",
+      arSize: "Arabic size", arFont: "Arabic font", lit: "Transliteration",
+      night: "Night mode", tajweed: "Tajweed colours", translation: "Translation",
+      surahs: "Surahs", juzs: "Juz", hizbs: "Hizb", bookmarks: "Bookmarks",
+      search: "Search the Quran — Arabic or English",
+      page: "Page", juz: "Juz", hizb: "Hizb", ayah: "verses", meccan: "Meccan", medinan: "Medinan",
+      playSurah: "Play this surah", noAudio: "No recitation for this reciter",
+      tapPlay: "Tap play again to start the audio", saved: "Bookmarked", removed: "Bookmark removed",
+      copied: "Copied", linkCopied: "Link copied", wbwOn: "Word by word: on",
+      wbwOff: "Word by word: off", reciterNow: "Reciter: ",
+      moreLink: "Copy link to this verse", moreCopy: "Copy Arabic + translation", morePlay: "Play from this verse",
+      allTrans: "All translations", loading: "Loading…", noTafsir: "No tafsir for this verse in this source.",
+      tafsirFail: "Could not load the tafsir right now. Please try again.",
+      simTitle: "Verses with similar wording", simNone: "No similar-worded verses listed for this verse.",
+      simNotYet: "Similar verses are not published for this surah yet."
+    },
+    ur: {
+      siteTitle: "قرآن کریم", tafsir: "تفسیر", trans: "تراجم", wbw: "لفظ بہ لفظ",
+      similar: "ملتی جلتی آیات", hadith: "حدیث", reciter: "قاری", settings: "ترتیبات",
+      murattal: "مرتل", mujawwad: "مجود", reciters: "قاری",
+      arSize: "عربی متن کا سائز", arFont: "عربی فونٹ", lit: "ٹرانسلیٹریشن",
+      night: "رات کا موڈ", tajweed: "تجوید کی رنگت", translation: "ترجمہ",
+      surahs: "سورتیں", juzs: "پارے", hizbs: "احزاب", bookmarks: "محفوظات",
+      search: "قرآن میں تلاش کریں — عربی یا اردو",
+      page: "صفحہ", juz: "پارہ", hizb: "حزب", ayah: "آیات", meccan: "مکی", medinan: "مدنی",
+      playSurah: "سورت چلائیں", noAudio: "اس قاری کی تلاوت دستیاب نہیں",
+      tapPlay: "صوت شروع کرنے کے لیے دوبارہ پلے دبائیں", saved: "محفوظ ہو گیا", removed: "محفوظات سے ہٹا دیا",
+      copied: "کاپی ہو گیا", linkCopied: "لنک کاپی ہو گیا", wbwOn: "لفظ بہ لفظ: آن",
+      wbwOff: "لفظ بہ لفظ: آف", reciterNow: "قاری: ",
+      moreLink: "آیت کا لنک کاپی کریں", moreCopy: "آیت اور ترجمہ کاپی کریں", morePlay: "اسی آیت سے چلائیں",
+      allTrans: "تمام تراجم", loading: "لوڈ ہو رہا ہے…", noTafsir: "اس آیت کا ترجمہ/تفسیر دستیاب نہیں۔",
+      tafsirFail: "تفسیر ابھی لوڈ نہیں ہو سکی۔ دوبارہ کوشش کریں۔",
+      simTitle: "ملتی جلتی آیات", simNone: "اس آیت کے لیے کوئی ملتی جلتی آیت درج نہیں۔",
+      simNotYet: "اس سورت کے لیے ملتی جلتی آیات ابھی شائع نہیں ہوئیں۔"
+    }
+  };
+  function t(key) {
+    var d = I18N[settings.lang || "ar"] || I18N.ar;
+    return d[key] || I18N.ar[key] || "";
+  }
+  var AR_DIGITS = ["٠", "١", "٢", "٣", "٤", "٥", "٦", "٧", "٨", "٩"];
+  function toAr(n) {
+    return String(n).split("").map(function (c) { return AR_DIGITS[+c] || c; }).join("");
+  }
+  function num(n) { return (settings.lang || "ar") === "ar" ? toAr(n) : String(n); }
+  function metaText(el) {
+    var d = el.dataset;
+    var page = d.page === d.pagelast ? num(d.page) : num(d.page) + "–" + num(d.pagelast);
+    var parts = [t("page") + " " + page];
+    if (d.juz) parts.push(t("juz") + " " + d.juz.split(",").map(num).join("، "));
+    if (d.hizb) parts.push(t("hizb") + " " + d.hizb.split(",").map(num).join("، "));
+    parts.push(num(d.count) + " " + t("ayah"));
+    parts.push(d.place === "meccan" ? t("meccan") : t("medinan"));
+    return parts.join(" · ");
+  }
+  function applyLang() {
+    var lang = settings.lang || "ar";
+    var dict = I18N[lang] || I18N.ar;
+    document.documentElement.setAttribute("lang", lang === "en" ? "en" : (lang === "ur" ? "ur" : "ar"));
+    document.documentElement.setAttribute("dir", "rtl");
+    document.body.classList.toggle("lang-ur", lang === "ur");
+    document.body.classList.toggle("lang-en", lang === "en");
+    $$("[data-i18n]").forEach(function (el) {
+      var k = el.getAttribute("data-i18n");
+      if (dict[k]) el.textContent = dict[k];
+    });
+    $$("[data-i18n-ph]").forEach(function (el) {
+      var k = el.getAttribute("data-i18n-ph");
+      if (dict[k]) el.setAttribute("placeholder", dict[k]);
+    });
+    $$(".qh-meta[data-count]").forEach(function (m) { m.textContent = metaText(m); });
+    var sel = document.getElementById("qlang");
+    if (sel) sel.value = lang;
+    if (document.getElementById("rcList")) buildReciterPanel();
+  }
+  function wireLang(sel) {
+    if (!sel) return;
+    sel.value = settings.lang || "ar";
+    sel.addEventListener("change", function () {
+      settings.lang = sel.value;
+      if (settings.lang === "ur" && translationLang(settings.trans) !== "urdu") settings.trans = 234;
+      if (settings.lang === "ar" && translationLang(settings.trans) === "urdu") settings.trans = 20;
+      saveSettings();
+      applySettings();
+      applyLang();
+    });
+  }
+  function translationLang(id) {
+    var list = window.QURAN_TRANSLATIONS || [];
+    for (var i = 0; i < list.length; i++) if (String(list[i].id) === String(id)) return list[i].lang || "english";
+    return "english";
+  }
+  function translationOptions() {
+    var list = window.QURAN_TRANSLATIONS || [];
+    var groups = {}, order = [];
+    list.forEach(function (t) {
+      var l = t.lang || "english";
+      if (!groups[l]) { groups[l] = []; order.push(l); }
+      groups[l].push(t);
+    });
+    order.sort(function (a, b) {
+      var rank = { english: 0, urdu: 1 };
+      return (rank[a] === undefined ? 9 : rank[a]) - (rank[b] === undefined ? 9 : rank[b]);
+    });
+    return order.map(function (lang) {
+      var label = lang === "urdu" ? "اردو" : (lang === "english" ? "English" : lang);
+      return '<optgroup label="' + label + '">' + groups[lang].map(function (t) {
+        return '<option value="' + t.id + '">' + t.name.replace(/</g, "&lt;") + "</option>";
+      }).join("") + "</optgroup>";
+    }).join("");
+  }
+  function reciterLabel(r) {
+    var ar = r.ar || r.name;
+    var lat = r.ar ? r.name : "";
+    return ar + (lat ? "  ·  " + lat : "");
+  }
+  function reciterGroupLabel(g) {
+    return g === "mujawwad" ? t("mujawwad") : t("murattal");
+  }
+  function reciterOptions(withLatin) {
+    var list = window.QURAN_RECITERS || [];
+    return ["murattal", "mujawwad"].map(function (g) {
+      var items = list.filter(function (r) { return (r.group || "murattal") === g; });
+      if (!items.length) return "";
+      return '<optgroup label="' + reciterGroupLabel(g) + '">' + items.map(function (r) {
+        var label = withLatin ? reciterLabel(r) : (r.ar || r.name);
+        return '<option value="' + r.id + '">' + label.replace(/</g, "&lt;") + "</option>";
+      }).join("") + "</optgroup>";
+    }).join("");
+  }
+  function ensureReciter() {
+    var list = window.QURAN_RECITERS || [];
+    if (!list.length) return;
+    for (var i = 0; i < list.length; i++) if (String(list[i].id) === String(settings.reciter)) return;
+    settings.reciter = list[0].id;
+  }
+  function buildReciterPanel() {
+    var panel = document.getElementById("rcList");
+    if (!panel) return;
+    var list = window.QURAN_RECITERS || [];
+    var html = "";
+    ["murattal", "mujawwad"].forEach(function (g) {
+      var items = list.filter(function (r) { return (r.group || "murattal") === g; });
+      if (!items.length) return;
+      html += '<div class="rc-grp">' + reciterGroupLabel(g) + "</div>";
+      items.forEach(function (r) {
+        html += '<button type="button" class="rc-item" role="option" data-id="' + r.id + '" aria-selected="false">' +
+          '<span class="rc-item-n">' + (r.ar || r.name).replace(/</g, "&lt;") + "</span></button>";
+      });
+    });
+    panel.innerHTML = html;
+    $$(".rc-item", panel).forEach(function (b) {
+      b.addEventListener("click", function () {
+        closeReciterPanel();
+        pickReciter(parseInt(b.getAttribute("data-id"), 10));
+      });
+    });
+    syncReciters();
+  }
+  function closeReciterPanel() {
+    var panel = document.getElementById("rcList");
+    var btn = document.getElementById("rcPick");
+    if (panel) panel.hidden = true;
+    if (btn) btn.setAttribute("aria-expanded", "false");
+  }
+  function pickReciter(id) {
+    if (!id || id === settings.reciter) return;
+    settings.reciter = id;
+    saveSettings();
+    syncReciters();
+    if (playingKey) playVerse(playingKey, { scroll: false });
+    toast(t("reciterNow") + reciterName(id));
+  }
+  function wireReciterPanel() {
+    var btn = document.getElementById("rcPick");
+    var panel = document.getElementById("rcList");
+    if (!btn || !panel) return;
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var open = panel.hidden;
+      panel.hidden = !open;
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open) {
+        var on = panel.querySelector(".rc-item.on");
+        if (on && on.scrollIntoView) on.scrollIntoView({ block: "nearest" });
+      }
+    });
+    document.addEventListener("click", function (e) {
+      if (!panel.hidden && !panel.contains(e.target) && e.target !== btn && !btn.contains(e.target)) closeReciterPanel();
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeReciterPanel(); });
+    buildReciterPanel();
+  }
+  function reciterName(id) {
+    var list = window.QURAN_RECITERS || [];
+    for (var i = 0; i < list.length; i++) if (String(list[i].id) === String(id)) return list[i].ar || list[i].name;
+    return "";
+  }
+  function syncReciters() {
+    var el = document.getElementById("setReciter");
+    if (el) el.value = String(settings.reciter);
+    var nm = document.getElementById("rcName");
+    if (nm) nm.textContent = reciterName(settings.reciter) || "";
+    $$("#rcList .rc-item").forEach(function (b) {
+      var on = String(b.getAttribute("data-id")) === String(settings.reciter);
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-selected", on ? "true" : "false");
+    });
+  }
+  function wireReciter(sel, withLatin) {
+    if (!sel) return;
+    sel.innerHTML = reciterOptions(withLatin);
+    sel.value = String(settings.reciter);
+    sel.addEventListener("change", function () {
+      pickReciter(parseInt(sel.value, 10));   // switch reciter mid-playback, same ayah
     });
   }
 
@@ -209,12 +506,12 @@
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (d) {
         var t = d && d.tafsir && d.tafsir.text;
-        if (!t) { body.innerHTML = '<p class="muted">No tafsir text for this verse in this source.</p>'; return; }
+        if (!t) { body.innerHTML = '<p class="muted">' + t("noTafsir") + '</p>'; return; }
         var arabic = (d.tafsir.language_name === "arabic");
         body.innerHTML = '<div class="' + (arabic ? "ar" : "") + '">' + sanitize(t) + "</div>";
       })
       .catch(function () {
-        body.innerHTML = '<p class="muted">Could not load the tafsir right now. <a href="https://quran.com/' + key.replace(":", "/") + '" target="_blank" rel="noopener">Open this verse on Quran.com</a>.</p>';
+        body.innerHTML = '<p class="muted">' + t("tafsirFail") + '</p>';
       });
   }
 
@@ -231,9 +528,9 @@
       if (!v) { panel.innerHTML = '<p class="muted">Not available.</p>'; return; }
       var list = d.translations.filter(function (t) { return v.tr[String(t.id)]; });
       var html = list.map(function (t) {
-        return '<div class="tr-item"><b>' + t.name.replace(/</g, "&lt;") + '</b><div>' + v.tr[String(t.id)] + "</div></div>";
+        return '<div class="tr-item' + ((t.lang === "urdu") ? " urdu" : "") + '"><b>' + t.name.replace(/</g, "&lt;") + '</b><div>' + v.tr[String(t.id)] + "</div></div>";
       }).join("");
-      panel.innerHTML = '<h4>All translations</h4>' + (html || '<p class="muted">No translations for this verse.</p>');
+      panel.innerHTML = '<h4>' + t("allTrans") + '</h4>' + (html || '<p class="muted">' + t("noTafsir") + '</p>');
     });
   }
 
@@ -245,17 +542,17 @@
     var key = ayah.dataset.k;
     panel.innerHTML =
       '<div style="display:flex;flex-direction:column;gap:6px">' +
-      '<button class="tab" data-act="link">Copy link to this verse</button>' +
-      '<button class="tab" data-act="all">Copy Arabic + translation</button>' +
-      '<button class="tab" data-act="from">Play from this verse</button>' +
-      '<a class="tab" href="https://quran.com/' + key.replace(":", "/") + '" target="_blank" rel="noopener">Open on Quran.com &#8599;</a>' +
+      '<button class="tab" data-act="link">' + t("moreLink") + '</button>' +
+      '<button class="tab" data-act="all">' + t("moreCopy") + '</button>' +
+      '<button class="tab" data-act="from">' + t("morePlay") + '</button>' +
+
       "</div>";
     $$("[data-act]", panel).forEach(function (b) {
       b.addEventListener("click", function () {
         var act = b.dataset.act;
         var vt = verseText(ayah);
-        if (act === "link") copyText(verseLink(key)).then(function () { toast("Link copied"); });
-        if (act === "all") copyText(vt.ar + "\n\n" + vt.tr + "\n\n— Quran " + key + " (" + sourceName(settings.trans) + ")\n" + verseLink(key)).then(function () { toast("Copied"); });
+        if (act === "link") copyText(verseLink(key)).then(function () { toast(t("linkCopied")); });
+        if (act === "all") copyText(vt.ar + "\n\n" + vt.tr + "\n\n— Quran " + key + " (" + sourceName(settings.trans) + ")\n" + verseLink(key)).then(function () { toast(t("copied")); });
         if (act === "from") { startQueue(key); }
       });
     });
@@ -276,11 +573,11 @@
     var list = bookmarks();
     var idx = -1;
     for (var i = 0; i < list.length; i++) if (list[i].k === key) { idx = i; break; }
-    if (idx >= 0) { list.splice(idx, 1); toast("Bookmark removed"); }
+    if (idx >= 0) { list.splice(idx, 1); toast(t("removed")); }
     else {
       var vt = verseText(ayah);
       list.push({ k: key, ar: vt.ar, tr: vt.tr, at: Date.now() });
-      toast("Bookmarked");
+      toast(t("saved"));
     }
     LS.set("quran-bm", list);
     btn.classList.toggle("on", idx < 0);
@@ -296,13 +593,10 @@
 
     // fill the settings selects
     var tsel = document.getElementById("setTrans");
-    if (tsel) tsel.innerHTML = window.QURAN_TRANSLATIONS.map(function (t) {
-      return '<option value="' + t.id + '">' + t.name.replace(/</g, "&lt;") + "</option>";
-    }).join("");
+    if (tsel) { tsel.innerHTML = translationOptions(); tsel.value = String(settings.trans); }
+    ensureReciter();
     var rsel = document.getElementById("setReciter");
-    if (rsel) rsel.innerHTML = window.QURAN_RECITERS.map(function (r) {
-      return '<option value="' + r.id + '">' + r.name + (r.style ? " — " + r.style : "") + "</option>";
-    }).join("");
+    if (rsel) { rsel.innerHTML = reciterOptions(false); rsel.value = String(settings.reciter); }
 
     applySettings();
 
@@ -313,7 +607,12 @@
           var t = btn.dataset.t;
           if (t === "tafsir") openTafsir(ayah, panel, btn);
           else if (t === "trans") openTranslations(ayah, panel, btn);
-          else if (t === "wbw") { settings.wbw = !settings.wbw; saveSettings(); applySettings(); }
+          else if (t === "wbw") {
+            settings.wbw = !settings.wbw;
+            saveSettings();
+            applySettings();
+            toast(settings.wbw ? t("wbwOn") : t("wbwOff"));
+          }
           else if (t === "similar") openSimilar(ayah, panel, btn);
         });
       });
@@ -330,7 +629,7 @@
         var vt = verseText(ayah);
         var data = { title: "Quran " + ayah.dataset.k, text: vt.ar + "\n" + vt.tr, url: verseLink(ayah.dataset.k) };
         if (navigator.share) navigator.share(data).catch(function () {});
-        else copyText(data.text + "\n" + data.url).then(function () { toast("Link copied"); });
+        else copyText(data.text + "\n" + data.url).then(function () { toast(t("linkCopied")); });
       });
       $(".tool.more", ayah).addEventListener("click", function () { openMore(ayah, panel, $(".tool.more", ayah)); });
 
@@ -364,7 +663,7 @@
     if (sheet) sheet.addEventListener("click", function (e) { if (e.target === sheet) sheet.hidden = true; });
     var size = document.getElementById("setSize");
     if (size) size.addEventListener("input", function () { settings.size = parseInt(size.value, 10); applySettings(); saveSettings(); });
-    [["setWbw", "wbw"], ["setLit", "lit"], ["setNight", "night"]].forEach(function (pair) {
+    [["setWbw", "wbw"], ["setLit", "lit"], ["setNight", "night"], ["setTajweed", "tajweed"]].forEach(function (pair) {
       var el = document.getElementById(pair[0]);
       if (el) el.addEventListener("change", function () {
         settings[pair[1]] = el.checked;
@@ -373,8 +672,11 @@
     });
     var fsel = document.getElementById("setFont");
     if (fsel) fsel.addEventListener("change", function () { settings.font = fsel.value; applySettings(); saveSettings(); });
-    if (tsel) tsel.addEventListener("change", function () { settings.trans = parseInt(tsel.value, 10); saveSettings(); showTranslation(); });
-    if (rsel) rsel.addEventListener("change", function () { settings.reciter = parseInt(rsel.value, 10); saveSettings(); });
+    var scr2 = document.getElementById("setScript");
+    if (scr2) scr2.addEventListener("change", function () { settings.script = scr2.value; applySettings(); saveSettings(); });
+    if (tsel) tsel.addEventListener("change", function () { settings.trans = parseInt(tsel.value, 10); saveSettings(); applySettings(); showTranslation(); });
+    wireReciter(rsel, false); wireReciterPanel();
+    wireLang(document.getElementById("qlang"));
 
     // translation switching
     function showTranslation() {
@@ -418,17 +720,17 @@
     var key = ayah.dataset.k;
     function render(map) {
       var rows = map && map[key];
-      if (!rows || !rows.length) { panel.innerHTML = '<p class="muted">No similar-worded verses listed for this verse.</p>'; return; }
-      panel.innerHTML = "<h4>Verses with similar wording</h4>" + rows.map(function (s) {
+      if (!rows || !rows.length) { panel.innerHTML = '<p class="muted">' + t("simNone") + '</p>'; return; }
+      panel.innerHTML = "<h4>" + t("simTitle") + "</h4>" + rows.map(function (s) {
         return '<div class="tr-item"><a href="' + verseLink(s.k) + '">Quran ' + s.k + "</a><div class=\"ar\">" + s.t + "</div></div>";
       }).join("");
     }
     if (similarMap) { render(similarMap); return; }
-    panel.innerHTML = '<p class="muted">Loading similar verses…</p>';
+    panel.innerHTML = '<p class="muted">' + t("loading") + '</p>';
     fetch("/quran/data/similar/" + surahN + ".json")
       .then(function (r) { if (!r.ok) throw new Error("none"); return r.json(); })
       .then(function (d) { similarMap = d; render(d); })
-      .catch(function () { panel.innerHTML = '<p class="muted">Similar verses are not published for this surah yet.</p>'; });
+      .catch(function () { panel.innerHTML = '<p class="muted">' + t("simNotYet") + '</p>'; });
   }
 
   /* ---------------------------------------------------------------- index page */
@@ -438,13 +740,10 @@
     window.QURAN_RECITERS = JSON.parse(main.dataset.reciters || "[]");
     applySettings();
     var tsel = document.getElementById("setTrans");
-    if (tsel) tsel.innerHTML = window.QURAN_TRANSLATIONS.map(function (t) {
-      return '<option value="' + t.id + '">' + t.name.replace(/</g, "&lt;") + "</option>";
-    }).join("");
+    if (tsel) { tsel.innerHTML = translationOptions(); tsel.value = String(settings.trans); }
+    ensureReciter();
     var rsel = document.getElementById("setReciter");
-    if (rsel) rsel.innerHTML = window.QURAN_RECITERS.map(function (r) {
-      return '<option value="' + r.id + '">' + r.name + (r.style ? " — " + r.style : "") + "</option>";
-    }).join("");
+    if (rsel) { rsel.innerHTML = reciterOptions(false); rsel.value = String(settings.reciter); }
     var sheet = document.getElementById("settings");
     var openS = document.getElementById("openSettings");
     if (openS) openS.addEventListener("click", function () { sheet.hidden = false; });
@@ -453,14 +752,17 @@
     if (sheet) sheet.addEventListener("click", function (e) { if (e.target === sheet) sheet.hidden = true; });
     var size = document.getElementById("setSize");
     if (size) size.addEventListener("input", function () { settings.size = parseInt(size.value, 10); applySettings(); saveSettings(); });
-    [["setWbw", "wbw"], ["setLit", "lit"], ["setNight", "night"]].forEach(function (pair) {
+    [["setWbw", "wbw"], ["setLit", "lit"], ["setNight", "night"], ["setTajweed", "tajweed"]].forEach(function (pair) {
       var el = document.getElementById(pair[0]);
       if (el) el.addEventListener("change", function () { settings[pair[1]] = el.checked; applySettings(); saveSettings(); });
     });
     var fsel2 = document.getElementById("setFont");
     if (fsel2) fsel2.addEventListener("change", function () { settings.font = fsel2.value; applySettings(); saveSettings(); });
+    var scr3 = document.getElementById("setScript");
+    if (scr3) scr3.addEventListener("change", function () { settings.script = scr3.value; applySettings(); saveSettings(); });
     if (tsel) tsel.addEventListener("change", function () { settings.trans = parseInt(tsel.value, 10); saveSettings(); });
-    if (rsel) rsel.addEventListener("change", function () { settings.reciter = parseInt(rsel.value, 10); saveSettings(); });
+    wireReciter(rsel, false); wireReciterPanel();
+    wireLang(document.getElementById("qlang"));
 
     // bookmarks
     var bm = bookmarks();
@@ -554,6 +856,8 @@
 
   /* ---------------------------------------------------------------- boot */
   function boot() {
+    // theme + interface language apply on every Quran page, including the lists
+    try { applySettings(); applyLang(); } catch (e) {}
     var page = document.body.dataset.page;
     if (page === "surah") initSurah();
     else if (page === "index") initIndex();

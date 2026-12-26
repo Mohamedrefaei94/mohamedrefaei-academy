@@ -1,6 +1,7 @@
 /* Quran reader — ELREFAEI ACADEMY
    Shares the site's palette and header; the mushaf text uses Amiri Quran. */
 @font-face{font-family:"Amiri Quran";src:url("/assets/fonts/amiri-quran-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Noto Nastaliq Urdu";src:url("/quran/fonts/urdu-nastaliq.woff2") format("woff2");font-weight:400 600;font-display:swap}
 @font-face{font-family:"KFGQPC HAFS";src:url("/quran/fonts/kfgqpc-hafs.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Amiri";src:url("/islamic/fonts/amiri-400.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
@@ -159,3 +160,139 @@ html[data-theme="dark"] .jtile{color:var(--gold)}
   .srow .sa{font-size:17px}
   .srow .soon-tag{display:none}
 }
+
+/* ---------- Arabic interface + reciter bar ---------- */
+.qbar .qh-en{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-weight:400}
+.qh-ar-name{font-family:var(--ar-font);font-size:22px;line-height:1.3;color:var(--teal);font-weight:400}
+html[data-theme="dark"] .qh-ar-name{color:var(--gold)}
+.qh-latn{font-size:12.5px;color:var(--ink2);font-weight:600}
+.qh-meta{font-size:12.5px;color:var(--ink2);white-space:normal;line-height:1.45;overflow:visible;text-overflow:clip}
+.rcbar{display:flex;align-items:center;justify-content:center;gap:10px;padding:8px 14px;background:var(--soft);border-bottom:1px solid var(--line);direction:rtl}
+.rcbar label{font-size:15px;color:var(--ink2);font-weight:600}
+.rcbar select{font-family:inherit;font-size:18px;font-weight:700;padding:8px 12px;border-radius:11px;border:1px solid var(--line);background:var(--paper);color:var(--ink);max-width:78vw;direction:rtl}
+.sheet-in{direction:rtl}
+.sheet .row span{font-size:16px;font-weight:600}
+.sheet .row select{font-size:15px}
+.ay-tabs .tab{font-family:inherit;font-size:13.5px}
+@media(max-width:640px){
+  .qh-ar-name{font-size:20px}
+  .rcbar select{font-size:17px;padding:7px 10px}
+  .ay-tabs .tab{font-size:13px;padding:6px 8px}
+}
+.srow .sa{font-size:20px;font-weight:700}
+.srow .sm b{font-size:14px;color:var(--ink2)}
+.srow .sm em{font-size:12px}
+
+/* ---------- word-by-word gloss: bigger and clearer ---------- */
+.w{gap:5px}
+.w i{line-height:1.85}
+.w em{font-size:13.5px;line-height:1.32;max-width:16ch;color:#3c4a45;font-weight:500;letter-spacing:.1px;margin-top:1px}
+.w em.lit{font-size:10.5px;color:#9c8b5d;font-style:italic}
+html[data-theme="dark"] .w em{color:#c9d3cd}
+html[data-theme="dark"] .w em.lit{color:#bdaa7a}
+@media(max-width:640px){
+  .w em{font-size:12.5px;max-width:14ch}
+  .w em.lit{font-size:10px}
+  .ay-words{gap:4px 8px}
+}
+
+/* ---------- tajweed colouring (optional) ---------- */
+.w i .tj{color:inherit}
+.tjlegend{display:none;flex-wrap:wrap;gap:6px 14px;padding:10px 14px;background:var(--paper);border-bottom:1px solid var(--line);direction:rtl;font-size:13px;color:var(--ink2)}
+body.tajweed .tjlegend{display:flex}
+.tjlegend span{display:inline-flex;align-items:center;gap:6px}
+.tjlegend .dot{width:11px;height:11px;border-radius:50%;display:inline-block;background:currentColor}
+.tj-ghunnah{color:#FF7E1E}
+.tj-ikhafa,.tj-ikhafa_shafawi{color:#D500B7}
+.tj-idgham_ghunnah,.tj-idgham_shafawi{color:#58B800}
+.tj-idgham_wo_ghunnah{color:#169200}
+.tj-idgham_mutajanisayn,.tj-idgham_mutaqaribayn{color:#A1A1A1}
+.tj-iqlab{color:#26BFFD}
+.tj-qalaqah{color:#DD0008}
+.tj-madda_normal{color:#537FFF}
+.tj-madda_permissible{color:#4050FF}
+.tj-madda_necessary{color:#000EBC}
+.tj-ham_wasl,.tj-laam_shamsiyah,.tj-silent{color:#9aa0a6}
+.tj-tafkhim{color:#8B4513}
+body.tajweed .w i .tj-ghunnah{color:#FF7E1E}
+body.tajweed .w i .tj-ikhafa,body.tajweed .w i .tj-ikhafa_shafawi{color:#D500B7}
+body.tajweed .w i .tj-idgham_ghunnah,body.tajweed .w i .tj-idgham_shafawi{color:#58B800}
+body.tajweed .w i .tj-idgham_wo_ghunnah{color:#169200}
+body.tajweed .w i .tj-idgham_mutajanisayn,body.tajweed .w i .tj-idgham_mutaqaribayn{color:#A1A1A1}
+body.tajweed .w i .tj-iqlab{color:#26BFFD}
+body.tajweed .w i .tj-qalaqah{color:#DD0008}
+body.tajweed .w i .tj-madda_normal{color:#537FFF}
+body.tajweed .w i .tj-madda_permissible{color:#4050FF}
+body.tajweed .w i .tj-madda_necessary{color:#000EBC}
+body.tajweed .w i .tj-ham_wasl,body.tajweed .w i .tj-laam_shamsiyah,body.tajweed .w i .tj-silent{color:#9aa0a6}
+html[data-theme="dark"] body.tajweed .w i .tj-madda_necessary{color:#7f8cff}
+
+/* ---------- Urdu translations ---------- */
+body.tr-urdu .ay-tr{font-family:"Noto Nastaliq Urdu","KFGQPC HAFS",serif;direction:rtl;text-align:right;font-size:19px;line-height:2.3}
+.tr-item.urdu div{font-family:"Noto Nastaliq Urdu",serif;direction:rtl;text-align:right;font-size:18px;line-height:2.2}
+@media(max-width:640px){
+  body.tr-urdu .ay-tr{font-size:17.5px;line-height:2.2}
+}
+
+/* ---------- interface language selector ---------- */
+.qlang{font-family:inherit;font-size:13.5px;padding:8px 8px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);max-width:92px}
+body.lang-ur .qh-meta,body.lang-ur .tab,body.lang-ur .sheet .row span,body.lang-ur .sheet-h b,
+body.lang-ur .rcbar label,body.lang-ur h2,body.lang-ur .jtile,body.lang-ur .qnote,
+body.lang-ur .qbar .qh-latn{font-family:"Noto Nastaliq Urdu","KFGQPC HAFS",serif;line-height:2.1}
+body.lang-ur .tab{font-size:14px}
+body.lang-ur h2{font-size:19px}
+body.lang-ur .rcbar label{font-size:16px}
+@media(max-width:640px){
+  .qlang{max-width:78px;font-size:12.5px;padding:7px 6px}
+  body.lang-ur .tab{font-size:13px}
+}
+
+/* ---------- IndoPak script ---------- */
+@font-face{font-family:"Noto Naskh Arabic";src:url("/assets/fonts/noto-naskh-arabic-400.woff2") format("woff2");font-display:swap}
+.w i .p{display:none}
+body.ip .w i .u{display:none}
+body.ip .w i .p{display:inline}
+body.ip .w i{font-family:"Noto Naskh Arabic","KFGQPC HAFS",serif;line-height:1.9}
+body.ip .w i .p{unicode-bidi:isolate}
+.ay-ip{display:none;font-family:"Noto Naskh Arabic","KFGQPC HAFS",serif;font-size:calc(var(--ar-size) - 2px);line-height:2.1;text-align:right;justify-content:flex-start}
+body.ip .ay-words:not(.ay-ip){display:none}
+body.ip .ay-ip{display:block}
+
+/* ---------- reciter bar: prominent ---------- */
+.rcbar{display:flex;align-items:center;justify-content:center;padding:12px 12px 11px;background:linear-gradient(180deg,var(--soft),var(--paper));border-bottom:2px solid var(--gold);direction:rtl}
+.rcbar-pick{position:relative;display:inline-flex;flex-direction:column;align-items:stretch;max-width:94vw}
+.rcbar-btn{position:relative;display:inline-flex;align-items:center;gap:9px;padding:9px 16px 9px 44px;border:2.5px solid var(--gold);border-radius:999px;background:var(--paper);color:var(--teal);font-family:inherit;font-size:22px;font-weight:800;line-height:1.5;cursor:pointer;box-shadow:0 3px 12px rgba(9,43,36,.13),inset 0 0 0 3px color-mix(in srgb,var(--gold) 20%,transparent)}
+@supports not (color-mix(in srgb,red 50%,blue)){.rcbar-btn{box-shadow:0 3px 12px rgba(9,43,36,.13)}}
+.rcbar-btn:focus-visible{outline:none;box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 45%,transparent)}
+.rcbar-ico{display:inline-flex;align-items:center;justify-content:center;flex:none;width:27px;height:27px;color:var(--gold)}
+.rcbar-ico svg{width:100%;height:100%}
+.rcbar-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:62vw}
+.rcbar-arrow{position:absolute;left:17px;top:50%;width:0;height:0;border-left:8px solid transparent;border-right:8px solid transparent;border-top:10px solid var(--gold);transform:translateY(-35%);pointer-events:none}
+.rcpanel{position:absolute;top:calc(100% + 8px);right:0;left:auto;min-width:min(340px,90vw);z-index:45;max-height:62vh;overflow:auto;padding:6px;background:var(--paper);border:2px solid var(--gold);border-radius:18px;box-shadow:0 14px 38px rgba(9,43,36,.28)}
+.rc-grp{position:sticky;top:-6px;padding:8px 12px 6px;font-size:15px;font-weight:800;letter-spacing:.2px;color:var(--gold);background:var(--paper)}
+.rc-item{display:block;width:100%;padding:12px 14px;border:0;border-radius:12px;background:transparent;color:var(--ink);font-family:inherit;font-size:21px;font-weight:700;line-height:1.6;text-align:right;cursor:pointer}
+.rc-item:hover,.rc-item:focus-visible{background:var(--soft);outline:none}
+.rc-item.on{background:color-mix(in srgb,var(--gold) 22%,var(--paper));box-shadow:inset 3px 0 0 var(--gold)}
+@supports not (color-mix(in srgb,red 50%,blue)){.rc-item.on{background:var(--soft)}}
+html[data-theme="dark"] .rcbar-btn{background:var(--soft);color:var(--gold)}
+html[data-theme="dark"] .rcpanel{background:var(--soft)}
+html[data-theme="dark"] .rc-grp{background:var(--soft)}
+html[data-theme="dark"] .rc-item{color:var(--ink)}
+html[data-theme="dark"] .rc-item.on{background:rgba(224,187,107,.18)}
+body.lang-ur .rcbar-name{font-family:"Noto Nastaliq Urdu","KFGQPC HAFS",serif;line-height:2.3;font-size:20px}
+@media(max-width:640px){
+  .rcbar{padding:10px 10px 9px}
+  .rcbar-btn{padding:8px 14px 8px 38px;gap:7px;font-size:19px}
+  .rcbar-ico{width:23px;height:23px}
+  .rcbar-name{max-width:56vw}
+  .rcbar-arrow{left:14px;border-left-width:7px;border-right-width:7px;border-top-width:9px}
+  .rc-item{font-size:19px;padding:11px 12px}
+  .rcpanel{max-height:56vh}
+}
+
+/* ---------- surah names per interface language ---------- */
+.nm-ur,.nm-en{display:none}
+body.lang-en .nm-ar,body.lang-ur .nm-ar{display:none}
+body.lang-en .nm-en{display:inline}
+body.lang-ur .nm-ur{display:inline}
+body.lang-ur .nm-ur{font-family:"Noto Nastaliq Urdu","KFGQPC HAFS",serif}

@@ -16,8 +16,10 @@ import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from concurrent.futures import ThreadPoolExecutor
 
 API = "https://api.quran.com/api/v4"
@@ -25,8 +27,38 @@ AUDIO_BASE = "https://verses.quran.com/"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.environ.get("QURAN_CACHE", "/workspace/qcache")
 
-TRANSLATIONS = [20, 131, 19, 22, 85, 84, 149, 57]  # 57 = transliteration
-RECITERS = [7, 2, 9, 6, 4, 3]
+# English (20,131,19,22,85,84,149), Urdu (234,54,97,819), French 31, Spanish 83, Turkish 77,
+# Indonesian 33, Bengali 161, Russian 45, Portuguese 43, Persian 29, German 27, Malay 39, transliteration 57
+TRANSLATIONS = [20, 131, 19, 22, 85, 84, 149,
+                234, 54, 97, 819,
+                31, 83, 77, 33, 161, 45, 43, 29, 27, 39,
+                57]
+RTL_LANGS = {"arabic", "urdu", "persian", "pashto", "sindhi"}
+# Recitations: mp3quran.net, one full-surah file per surah plus the provider's
+# own ayah timings (used for per-ayah playback and highlighting).
+# Every mushaf below was verified 114/114 audio files + 114/114 timing sets.
+MP3Q = [
+    {"id": 123, "slug": "mishary-alafasy/r1", "ar": "مشاري راشد العفاسي", "en": "Mishary Rashid Alafasy", "style": "مرتل", "group": "murattal"},
+    {"id": 53, "slug": "abdulbasit-abdulsamad/r3", "ar": "عبد الباسط عبد الصمد", "en": "Abdul Basit Abdul Samad", "style": "مرتل", "group": "murattal"},
+    {"id": 112, "slug": "muhammad-minshawi/r1", "ar": "محمد صديق المنشاوي", "en": "Muhammad Siddiq Al-Minshawi", "style": "مرتل", "group": "murattal"},
+    {"id": 118, "slug": "mahmoud-husary/r1", "ar": "محمود خليل الحصري", "en": "Mahmoud Khalil Al-Husary", "style": "مرتل", "group": "murattal"},
+    {"id": 4, "slug": "abubakr-shatri/r1", "ar": "أبو بكر الشاطري", "en": "Abu Bakr Al-Shatri", "style": "مرتل", "group": "murattal"},
+    {"id": 54, "slug": "abdulrahman-sudais/r1", "ar": "عبد الرحمن السديس", "en": "Abdur-Rahman Al-Sudais", "style": "مرتل", "group": "murattal"},
+    {"id": 31, "slug": "saud-shuraim/r1", "ar": "سعود الشريم", "en": "Saud Al-Shuraim", "style": "مرتل", "group": "murattal"},
+    {"id": 102, "slug": "maher-muaiqly/r1", "ar": "ماهر المعيقلي", "en": "Maher Al-Muaiqly", "style": "مرتل", "group": "murattal"},
+    {"id": 5, "slug": "ahmad-ajmi/r1", "ar": "أحمد بن علي العجمي", "en": "Ahmad bin Ali Al-Ajmi", "style": "مرتل", "group": "murattal"},
+    {"id": 74, "slug": "ali-hudhaifi/r1", "ar": "علي الحذيفي", "en": "Ali Al-Hudhaify", "style": "مرتل", "group": "murattal"},
+    {"id": 92, "slug": "yasser-dosari/r1", "ar": "ياسر الدوسري", "en": "Yasser Al-Dosari", "style": "مرتل", "group": "murattal"},
+    {"id": 109, "slug": "muhammad-ayyub/r1", "ar": "محمد أيوب", "en": "Muhammad Ayyub", "style": "مرتل", "group": "murattal"},
+    {"id": 30, "slug": "saad-ghamdi/r1", "ar": "سعد الغامدي", "en": "Saad Al-Ghamdi", "style": "مرتل", "group": "murattal"},
+    {"id": 219, "slug": "wadee-yamani/r1", "ar": "وديع اليمني", "en": "Wadee Al-Yamani", "style": "مرتل", "group": "murattal"},
+    {"id": 273, "slug": "haitham-dukhain/r1", "ar": "هيثم الدخين", "en": "Haitham Al-Dukhain", "style": "تلاوة مميزة", "group": "murattal"},
+    {"id": 113, "slug": "muhammad-minshawi/r2", "ar": "محمد صديق المنشاوي", "en": "Muhammad Siddiq Al-Minshawi", "style": "مجود", "group": "mujawwad"},
+    {"id": 119, "slug": "mahmoud-husary/r2", "ar": "محمود خليل الحصري", "en": "Mahmoud Khalil Al-Husary", "style": "مجود", "group": "mujawwad"},
+    {"id": 51, "slug": "abdulbasit-abdulsamad/r1", "ar": "عبد الباسط عبد الصمد", "en": "Abdul Basit Abdul Samad", "style": "مجود", "group": "mujawwad"},
+]
+MP3_BY_ID = {m["id"]: m for m in MP3Q}
+TIMING_URL = "https://mp3quran.net/api/v3/ayat_timing?surah={n}&read={id}"
 TAFSIRS_EN = [169, 168, 817]
 TAFSIRS_AR = [91, 16, 14, 15, 90]
 SIMILAR = os.path.isdir(os.path.join(ROOT, "quran/data/similar"))
@@ -57,6 +89,20 @@ def cached(name, path):
     return data
 
 
+def cached_url(name, url):
+    os.makedirs(CACHE, exist_ok=True)
+    fp = os.path.join(CACHE, name + ".json")
+    if os.path.exists(fp) and os.path.getsize(fp) > 2:
+        with open(fp, encoding="utf-8") as f:
+            return json.load(f)
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (mohamedrefaei.com quran builder)"})
+    with urllib.request.urlopen(req, timeout=45) as r:
+        data = json.loads(r.read().decode("utf-8"))
+    with open(fp, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False)
+    return data
+
+
 def clean_translation(text):
     """Drop the <sup foot_note=...>N</sup> footnote markers quran.com embeds."""
     text = re.sub(r"<sup[^>]*>.*?</sup>", "", text or "")
@@ -75,6 +121,7 @@ def ar_num(n):
 def chapters():
     en = cached("chapters_en", "/chapters?language=en")["chapters"]
     ar = {c["id"]: c for c in cached("chapters_ar", "/chapters?language=ar")["chapters"]}
+    ur = {c["id"]: c for c in cached("chapters_ur", "/chapters?language=ur")["chapters"]}
     out = []
     for c in en:
         out.append({
@@ -88,6 +135,7 @@ def chapters():
             "pages": c["pages"],
             "bismillah": c["bismillah_pre"],
             "ar_full": ar.get(c["id"], {}).get("translated_name", {}).get("name") or c["name_arabic"],
+            "ur": ur.get(c["id"], {}).get("translated_name", {}).get("name") or "",
         })
     return out
 
@@ -95,22 +143,22 @@ def chapters():
 def resources():
     tr = cached("translations", "/resources/translations")["translations"]
     tf = cached("tafsirs", "/resources/tafsirs")["tafsirs"]
-    rc = cached("recitations", "/resources/recitations")["recitations"]
     translations = [{"id": t["id"], "name": t["name"], "lang": t["language_name"]}
                     for t in tr if t["id"] in TRANSLATIONS]
     tafsirs = [{"id": t["id"], "name": t["name"], "lang": t["language_name"]}
                for t in tf if t["id"] in TAFSIRS_EN + TAFSIRS_AR]
-    reciters = [{"id": r["id"], "name": r["translated_name"]["name"],
-                 "style": (r.get("style") or "")} for r in rc if r["id"] in RECITERS]
+    reciters = [{"id": m["id"], "name": m["en"], "ar": m["ar"], "style": m["style"],
+                 "group": m["group"], "mode": "surah"} for m in MP3Q]
     return translations, tafsirs, reciters
 
 
 def surah_data(n, translations):
     tr_ids = ",".join(str(i) for i in TRANSLATIONS)
-    d = cached(f"verses3_{n}",
+    d = cached(f"verses6_{n}",
                f"/verses/by_chapter/{n}?language=en&words=true"
-               f"&word_fields=text_uthmani,translation,transliteration"
-               f"&translations={tr_ids}&fields=text_uthmani&per_page=300")
+               f"&word_fields=text_uthmani,text_qpc_hafs,translation,transliteration"
+               f"&translations={tr_ids}&fields=text_uthmani,text_qpc_hafs&per_page=300")
+    ip = indopak_data(n)
     verses = []
     for v in d["verses"]:
         words = []
@@ -122,15 +170,23 @@ def surah_data(n, translations):
                 (w.get("translation") or {}).get("text") or "",
                 w.get("audio_url") or "",
                 (w.get("transliteration") or {}).get("text") or "",
+                None,  # reserved for IndoPak word text
+                w.get("text_qpc_hafs") or w.get("text_uthmani") or w.get("text") or "",
             ])
         trs = {}
         for t in v.get("translations", []):
             trs[str(t["resource_id"])] = clean_translation(t.get("text"))
         lit = " ".join(w[3] for w in words if len(w) > 3 and w[3]).strip()
+        ipt = ip.get(v["verse_key"], "")
+        parts = [x for x in ipt.split() if x]
+        if len(parts) == len(words):
+            for i, w in enumerate(words):
+                w.append(parts[i])
         verses.append({
             "k": v["verse_key"],
+            "ipt": ipt,
             "lit": lit,
-            "t": v["text_uthmani"],
+            "t": v.get("text_qpc_hafs") or v["text_uthmani"],
             "w": words,
             "tr": trs,
             "p": v.get("page_number"),
@@ -142,12 +198,101 @@ def surah_data(n, translations):
     return verses
 
 
+TJ_RX = re.compile(r"<tajweed class=([a-z_0-9]+)>(.*?)</tajweed>|<span class=end>.*?</span>", re.S)
+
+
+def _tj_runs(t):
+    runs, i = [], 0
+    for m in TJ_RX.finditer(t):
+        if m.start() > i:
+            runs.append((t[i:m.start()], None))
+        if m.group(1):
+            runs.append((m.group(2), m.group(1)))
+        i = m.end()
+    if i < len(t):
+        runs.append((t[i:], None))
+    return runs
+
+
+def _tj_words(t):
+    words, cur = [], []
+    for txt, cls in _tj_runs(t):
+        for ch in txt:
+            if ch.isspace():
+                if cur:
+                    words.append(cur)
+                    cur = []
+            elif cur and cur[-1][1] == cls:
+                cur[-1] = (cur[-1][0] + ch, cls)
+            else:
+                cur.append((ch, cls))
+    if cur:
+        words.append(cur)
+    return words
+
+
+def indopak_data(n):
+    try:
+        d = cached(f"indopak_{n}", f"/quran/verses/indopak?chapter_number={n}")
+    except SystemExit:
+        return {}
+    out = {}
+    for v in d.get("verses", []):
+        t = (v.get("text_indopak") or "").replace("\u200f", " ").replace("\u200e", " ").replace("\u200b", "")
+        out[v["verse_key"]] = t
+    return out
+
+
+def tajweed_data(n, verses):
+    """Tajweed-tagged words from the Quran.com API, aligned to our word list."""
+    try:
+        d = cached(f"tajweed_{n}", f"/quran/verses/uthmani_tajweed?chapter_number={n}")
+    except SystemExit:
+        return {}
+    tagged = {v["verse_key"]: v.get("text_uthmani_tajweed", "") for v in d.get("verses", [])}
+    out = {}
+    for v in verses:
+        t = tagged.get(v["k"])
+        if not t:
+            continue
+        tw = _tj_words(t)
+        if len(tw) != len(v["w"]):
+            continue
+        plain_ok = all("".join(c for c, _ in w) == v["w"][i][0] for i, w in enumerate(tw))
+        if not plain_ok:
+            continue
+        out[v["k"]] = [[[seg, cls] for seg, cls in w] for w in tw]
+    return out
+
+
+def prefetch_timings(n):
+    """Fetch this surah's ayah timings for every reciter in parallel."""
+    def one(m):
+        try:
+            cached_url(f"mp3q_{m['id']}_{n}", TIMING_URL.format(n=n, id=m["id"]))
+        except Exception as e:  # noqa: BLE001
+            print("timing failed", m["id"], n, e)
+    with ThreadPoolExecutor(max_workers=10) as ex:
+        list(ex.map(one, MP3Q))
+
+
 def audio_data(n, reciters):
+    prefetch_timings(n)
     out = {}
     for r in reciters:
-        d = cached(f"audio_{r['id']}_{n}", f"/recitations/{r['id']}/by_chapter/{n}?per_page=300")
-        urls = {f["verse_key"]: AUDIO_BASE + f["url"] for f in d.get("audio_files", [])}
-        out[str(r["id"])] = urls
+        m = MP3_BY_ID[r["id"]]
+        url = f"https://cdn.mp3quran.net/audio/{m['slug']}/{n:03d}.mp3"
+        seg = {}
+        try:
+            t = cached_url(f"mp3q_{r['id']}_{n}", TIMING_URL.format(n=n, id=r["id"]))
+            for a in t:
+                if a.get("start_time") is None:
+                    continue
+                seg[f"{n}:{a['ayah']}"] = [int(a["start_time"]), int(a.get("end_time") or 0)]
+        except Exception as e:  # noqa: BLE001
+            print("timing failed", r["id"], n, e)
+        if seg:
+            out[str(r["id"])] = {"mode": "surah", "url": url, "v": seg}
     return out
 
 
@@ -171,6 +316,7 @@ ICON = {
     "gear": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"3.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"/><path d=\"M12 3.2v2.4M12 18.4v2.4M4.6 12H2.2M21.8 12h-2.4M6.7 6.7 5 5M19 19l-1.7-1.7M17.3 6.7 19 5M5 19l1.7-1.7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg>",
     "list": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 6.5h16M4 12h16M4 17.5h16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>",
     "search": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"m15 15 4.5 4.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>",
+    "speaker": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 9.5h3.4L12 5.6v12.8L7.4 14.5H4z\" fill=\"currentColor\"/><path d=\"M15.6 8.6a4.6 4.6 0 0 1 0 6.8M18.2 6.1a8.2 8.2 0 0 1 0 11.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>",
     "left": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M14.5 5 8 12l6.5 7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
     "right": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9.5 5 16 12l-6.5 7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
 }
@@ -233,40 +379,77 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 """
 
 
-def ayah_html(v, surah_ar, similar=False):
+def _is_mark(ch):
+    return unicodedata.category(ch) in ("Mn", "Cf")
+
+
+def tj_word(segs, plain, shown=None):
+    """One word, coloured by tajweed rule, painted onto the mushaf (QPC) text.
+
+    The tajweed markup comes with the Uthmani text; we map its classes onto the
+    displayed word by base-letter index so the two scripts stay in sync.
+    """
+    shown = shown or plain
+    if not segs:
+        return esc(shown)
+    flags = []
+    for text, cls in segs:
+        for ch in text:
+            if _is_mark(ch):
+                continue
+            flags.append(cls)
+    bases = [ch for ch in shown if not _is_mark(ch)]
+    if len(bases) != len(flags):
+        return esc(shown)
+    parts, idx = [], -1
+    for ch in shown:
+        if not _is_mark(ch):
+            idx += 1
+        cls = flags[idx] if 0 <= idx < len(flags) else None
+        if parts and parts[-1][1] == cls:
+            parts[-1] = (parts[-1][0] + ch, cls)
+        else:
+            parts.append((ch, cls))
+    return "".join(f'<span class="tj tj-{cls}">{esc(text)}</span>' if cls else esc(text)
+                   for text, cls in parts)
+
+
+def ayah_html(v, surah_ar, similar=False, tj=None):
     num = v["k"].split(":")[1]
+    segs = (tj or {}).get(v["k"])
     words = "".join(
-        f'<span class="w" data-a="{esc(w[2])}"><i>{esc(w[0])}</i>'
+        f'<span class="w" data-a="{esc(w[2])}"><i><span class="u">{tj_word(segs[i] if segs and i < len(segs) else None, w[0], w[5] if len(w) > 5 else w[0])}</span>'
+        f'<span class="p">{esc(w[4] if len(w) > 4 else w[0])}</span></i>'
         f'<em class="lit">{esc(w[3] if len(w) > 3 else "")}</em><em class="gl">{esc(w[1])}</em></span>'
-        for w in v["w"])
+        for i, w in enumerate(v["w"]))
     default_tr = v["tr"].get("20") or next(iter(v["tr"].values()), "")
-    similar_tab = ('        <button type="button" class="tab" data-t="similar">Similar verses</button>\n'
+    similar_tab = ('        <button type="button" class="tab" data-t="similar" data-i18n="similar">آيات متشابهة</button>\n'
                    if similar else "")
     q = urllib.parse.quote(v["t"][:40])
     return f"""    <article class="ayah" id="a{v['k'].replace(':','-')}" data-k="{v['k']}" data-p="{v['p']}" data-j="{v['j']}" data-h="{v['h']}">
       <div class="ay-words" dir="rtl">{words}{ayah_marker(num)}</div>
+      <div class="ay-words ay-ip" dir="rtl">{esc(v.get("ipt") or "")} {ayah_marker(num)}</div>
       <p class="ay-lit">{esc(v.get("lit") or v["tr"].get("57", ""))}</p>
       <p class="ay-tr">{esc(default_tr)}</p>
       <div class="ay-tabs">
-        <button type="button" class="tab" data-t="tafsir">Tafsir</button>
-        <button type="button" class="tab" data-t="trans">Translations</button>
-        <button type="button" class="tab" data-t="wbw">Word by word</button>
-{similar_tab}        <a class="tab" href="https://sunnah.com/search?q={q}" target="_blank" rel="noopener">Hadith &#8599;</a>
-      </div>
+        <button type="button" class="tab" data-t="tafsir" data-i18n="tafsir">تفسير</button>
+        <button type="button" class="tab" data-t="trans" data-i18n="trans">تراجم</button>
+        <button type="button" class="tab" data-t="wbw" aria-pressed="true" data-i18n="wbw">كلمة بكلمة</button>
+{similar_tab}      </div>
       <div class="ay-panel" hidden></div>
       <div class="ay-tools">
-        <button type="button" class="tool play" aria-label="Play this verse">{ICON['play']}</button>
-        <button type="button" class="tool bm" aria-label="Bookmark this verse">{ICON['bookmark']}</button>
-        <button type="button" class="tool copy" aria-label="Copy this verse">{ICON['copy']}</button>
-        <button type="button" class="tool share" aria-label="Share this verse">{ICON['share']}</button>
-        <button type="button" class="tool more" aria-label="More">{ICON['more']}</button>
+        <button type="button" class="tool play" aria-label="تشغيل الآية">{ICON['play']}</button>
+        <button type="button" class="tool bm" aria-label="حفظ الآية">{ICON['bookmark']}</button>
+        <button type="button" class="tool copy" aria-label="نسخ الآية">{ICON['copy']}</button>
+        <button type="button" class="tool share" aria-label="مشاركة الآية">{ICON['share']}</button>
+        <button type="button" class="tool more" aria-label="المزيد">{ICON['more']}</button>
       </div>
     </article>"""
 
 
-def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch, similar=False):
+def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch, similar=False, tajweed=None):
     n = ch["n"]
-    body_verses = "\n".join(ayah_html(v, ch["ar"], similar) for v in verses)
+    body_verses = "\n".join(ayah_html(v, ch["ar"], similar, tajweed) for v in verses)
     bism = ""
     if ch["bismillah"]:
         bism = ('<p class="bismillah" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p>')
@@ -282,8 +465,13 @@ def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch, si
         nav.append(f'<a class="pnav right" href="/quran/surah/{next_ch["n"]}/"><span>{esc(next_ch["en"])}</span>{ICON["right"]}</a>')
     else:
         nav.append('<span class="pnav off"></span>')
-    meta = f'Page {pages[0]}' + (f'&ndash;{pages[-1]}' if len(pages) > 1 else "")
-    meta += f' &middot; Juz {", ".join(str(j) for j in juzs)} &middot; {ch["count"]} verses &middot; {ch["place"].title()}'
+    hizbs = sorted({v["h"] for v in verses if v["h"]})
+    place_ar = "مكية" if str(ch["place"]).lower().startswith("mecc") else "مدنية"
+    meta = f'صفحة {ar_num(pages[0])}' + (f'–{ar_num(pages[-1])}' if len(pages) > 1 else "")
+    meta += f' &middot; الجزء {"، ".join(ar_num(j) for j in juzs)}'
+    if hizbs:
+        meta += f' &middot; الحزب {"، ".join(ar_num(h) for h in hizbs)}'
+    meta += f' &middot; {ar_num(ch["count"])} آية &middot; {place_ar}'
     tr_attr = esc(json.dumps(translations, ensure_ascii=False))
     tf_attr = esc(json.dumps(tafsirs, ensure_ascii=False))
     rc_attr = esc(json.dumps(reciters, ensure_ascii=False))
@@ -292,14 +480,40 @@ def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch, si
         desc=f'Read Surah {ch["en"]} ({ch["ar"]}) with word-by-word English, translations, tafsir and recitation.',
         page="surah")
     page += f"""<div class="qbar" id="qbar">
-  <a class="qbtn" href="/quran/" aria-label="All surahs">{ICON['list']}</a>
+  <a class="qbtn" href="/quran/" aria-label="كل السور">{ICON['list']}</a>
   <div class="qhead">
-    <div class="qh-en">{esc(ch['en'])}</div>
-    <div class="qh-meta"><span dir="rtl" class="qh-ar">{esc(ch['ar'])}</span> &middot; {meta}</div>
+    <div class="qh-en"><span class="qh-ar-name" dir="rtl">{esc(ch['ar'])}</span><span class="qh-latn">{esc(ch['en'])}</span></div>
+    <div class="qh-meta" data-page="{pages[0]}" data-pagelast="{pages[-1]}" data-juz="{','.join(str(j) for j in juzs)}" data-hizb="{','.join(str(h) for h in hizbs)}" data-count="{ch['count']}" data-place="{'meccan' if str(ch['place']).lower().startswith('mecc') else 'medinan'}">{meta}</div>
   </div>
-  <button class="qbtn" id="playSurah" aria-label="Play this surah">{ICON['play']}</button>
-  <button class="qbtn" id="openSettings" aria-label="Display settings">{ICON['gear']}</button>
+  <button class="qbtn" id="playSurah" aria-label="تشغيل السورة">{ICON['play']}</button>
+  <select class="qlang" id="qlang" aria-label="لغة الواجهة"><option value="ar">عربي</option><option value="en">English</option><option value="ur">اردو</option></select>
+  <button class="qbtn" id="openSettings" aria-label="إعدادات العرض">{ICON['gear']}</button>
 </div>
+<div class="rcbar">
+  <div class="rcbar-pick">
+    <button type="button" class="rcbar-btn" id="rcPick" aria-haspopup="listbox" aria-expanded="false" aria-controls="rcList">
+      <span class="rcbar-ico" aria-hidden="true">{ICON['speaker']}</span>
+      <span class="rcbar-name" id="rcName"></span>
+      <span class="rcbar-arrow" aria-hidden="true"></span>
+    </button>
+    <div class="rcpanel" id="rcList" role="listbox" aria-label="قائمة القراء" hidden></div>
+  </div>
+</div>
+<div class="tjlegend" aria-label="مفتاح ألوان التجويد">
+  <span><i class="dot tj-ghunnah"></i>غنة</span>
+  <span><i class="dot tj-ikhafa"></i>إخفاء</span>
+  <span><i class="dot tj-ikhafa_shafawi"></i>إخفاء شفوي</span>
+  <span><i class="dot tj-idgham_ghunnah"></i>إدغام بغنة</span>
+  <span><i class="dot tj-idgham_wo_ghunnah"></i>إدغام بغير غنة</span>
+  <span><i class="dot tj-iqlab"></i>إقلاب</span>
+  <span><i class="dot tj-qalaqah"></i>قلقلة</span>
+  <span><i class="dot tj-madda_normal"></i>مد طبيعي</span>
+  <span><i class="dot tj-madda_permissible"></i>مد جائز</span>
+  <span><i class="dot tj-madda_necessary"></i>مد لازم</span>
+  <span><i class="dot tj-ham_wasl"></i>همزة وصل</span>
+  <span><i class="dot tj-laam_shamsiyah"></i>لام شمسية</span>
+</div>
+
 <main class="qwrap" data-surah="{n}" data-translations="{tr_attr}" data-tafsirs="{tf_attr}" data-reciters="{rc_attr}">
   <h1 class="sr-only">{esc(ch['en'])} — {esc(ch['ar'])}</h1>
 {bism}
@@ -309,14 +523,16 @@ def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch, si
 <audio id="player" preload="none"></audio>
 <div class="sheet" id="settings" hidden>
   <div class="sheet-in">
-    <div class="sheet-h"><b>Display</b><button class="qbtn" id="closeSettings" aria-label="Close">&#10005;</button></div>
-    <label class="row"><span>Arabic size</span><input type="range" id="setSize" min="22" max="52" step="1"></label>
-    <label class="row"><span>Arabic font</span><select id="setFont"><option value="kfgqpc">KFGQPC HAFS — the lessons Quran font</option><option value="amiri">Amiri</option><option value="amiri-quran">Amiri Quran</option><option value="scheherazade">Scheherazade New</option></select></label>
-    <label class="row"><span>Word by word</span><input type="checkbox" id="setWbw"></label>
-    <label class="row"><span>Transliteration</span><input type="checkbox" id="setLit"></label>
-    <label class="row"><span>Night mode</span><input type="checkbox" id="setNight"></label>
-    <label class="row"><span>Translation</span><select id="setTrans"></select></label>
-    <label class="row"><span>Reciter</span><select id="setReciter"></select></label>
+    <div class="sheet-h"><b data-i18n="settings">الإعدادات</b><button class="qbtn" id="closeSettings" aria-label="إغلاق">&#10005;</button></div>
+    <label class="row"><span data-i18n="arSize">حجم الخط العربي</span><input type="range" id="setSize" min="22" max="52" step="1"></label>
+    <label class="row"><span data-i18n="script">رسم النص</span><select id="setScript"><option value="uthmani">عثماني</option><option value="indopak">الأردو / إندوباك</option></select></label>
+    <label class="row"><span data-i18n="arFont">الخط العربي</span><select id="setFont"><option value="kfgqpc">خط المجمع (KFGQPC)</option><option value="amiri">أميري</option><option value="amiri-quran">أميري قرآن</option><option value="scheherazade">شهرزاد</option></select></label>
+    <label class="row"><span data-i18n="wbw">كلمة بكلمة</span><input type="checkbox" id="setWbw"></label>
+    <label class="row"><span data-i18n="lit">النقل الحرفي (لاتيني)</span><input type="checkbox" id="setLit"></label>
+    <label class="row"><span data-i18n="night">الوضع الليلي</span><input type="checkbox" id="setNight"></label>
+    <label class="row"><span data-i18n="tajweed">تلوين التجويد</span><input type="checkbox" id="setTajweed"></label>
+    <label class="row"><span data-i18n="translation">الترجمة</span><select id="setTrans"></select></label>
+    <label class="row"><span data-i18n="reciter">القارئ</span><select id="setReciter"></select></label>
   </div>
 </div>
 <div class="toast" id="toast" hidden></div>
@@ -336,8 +552,10 @@ def index_page(chs, built, translations, tafsirs, reciters):
         tag = f'<span class="soon-tag">soon</span>' if not live else ""
         rows.append(
             f'<a class="{cls}" href="{href}" data-n="{c["n"]}" data-ar="{esc(c["ar"])}" data-en="{esc(c["en"])}" data-tr="{esc(c["tr"])}">'
-            f'<span class="sn">{c["n"]}</span>'
-            f'<span class="sm"><b>{esc(c["en"])}</b><em>{esc(c["tr"])}</em></span>'
+            f'<span class="sn">{ar_num(c["n"])}</span>'
+            f'<span class="sm"><b dir="rtl"><span class="nm-ar">{esc(c["ar"])}</span>'
+            f'<span class="nm-ur" dir="rtl">{esc(c.get("ur") or c["ar"])}</span>'
+            f'<span class="nm-en">{esc(c["en"])}</span></b><em>{esc(c["tr"])}</em></span>'
             f'<span class="sa" dir="rtl">{esc(c["ar"])}</span>{tag}</a>')
     tr_attr = esc(json.dumps(translations, ensure_ascii=False))
     tf_attr = esc(json.dumps(tafsirs, ensure_ascii=False))
@@ -346,41 +564,44 @@ def index_page(chs, built, translations, tafsirs, reciters):
                        desc="Read the whole Quran: Uthmani text, word-by-word English, translations, tafsir and recitation.",
                        page="index")
     page += f"""<div class="qbar">
-  <div class="qhead"><div class="qh-en">The Quran</div><div class="qh-meta">114 surahs &middot; Uthmani text &middot; word by word</div></div>
-  <button class="qbtn" id="openSettings" aria-label="Display settings">{ICON['gear']}</button>
+  <div class="qhead"><div class="qh-en"><span class="qh-ar-name" dir="rtl">المصحف الشريف</span><span class="qh-latn">The Quran</span></div><div class="qh-meta">١١٤ سورة &middot; النص العثماني &middot; كلمة بكلمة &middot; تفسير &middot; تلاوات</div></div>
+  <select class="qlang" id="qlang" aria-label="لغة الواجهة"><option value="ar">عربي</option><option value="en">English</option><option value="ur">اردو</option></select>
+  <button class="qbtn" id="openSettings" aria-label="إعدادات العرض">{ICON['gear']}</button>
 </div>
 <main class="qwrap" data-translations="{tr_attr}" data-tafsirs="{tf_attr}" data-reciters="{rc_attr}">
   <div class="search-box">
     <span class="si">{ICON['search']}</span>
-    <input id="q" type="search" placeholder="Search the Quran — Arabic or English" autocomplete="off">
+    <input id="q" type="search" placeholder="ابحث في القرآن — بالعربي أو بالإنجليزي" data-i18n-ph="search" autocomplete="off">
   </div>
   <div id="results" class="results" hidden></div>
-  <section id="bookmarks" class="bmk" hidden><h2>Bookmarks</h2><div id="bmkList"></div></section>
+  <section id="bookmarks" class="bmk" hidden><h2 data-i18n="bookmarks">المحفوظات</h2><div id="bmkList"></div></section>
   <section class="surahs">
-    <h2>Surahs</h2>
+    <h2 data-i18n="surahs">السور</h2>
     <div class="slist" id="slist">{''.join(rows)}</div>
   </section>
   <section class="surahs">
-    <h2>Juz</h2>
-    <div class="jgrid">{''.join(f'<a class="jtile" href="/quran/juz/{j}/">Juz {j}</a>' for j in range(1, 31))}</div>
+    <h2 data-i18n="juzs">الأجزاء</h2>
+    <div class="jgrid">{''.join(f'<a class="jtile" href="/quran/juz/{j}/">الجزء {ar_num(j)}</a>' for j in range(1, 31))}</div>
   </section>
   <section class="surahs">
-    <h2>Hizb</h2>
-    <div class="jgrid">{''.join(f'<a class="jtile" href="/quran/hizb/{j}/">Hizb {j}</a>' for j in range(1, 61))}</div>
-    <p class="qnote"><a href="/quran/pages/">All 604 mushaf pages &rarr;</a></p>
+    <h2 data-i18n="hizbs">الأحزاب</h2>
+    <div class="jgrid">{''.join(f'<a class="jtile" href="/quran/hizb/{j}/">الحزب {ar_num(j)}</a>' for j in range(1, 61))}</div>
+    <p class="qnote"><a href="/quran/pages/">صفحات المصحف كاملة (٦٠٤) &rarr;</a></p>
   </section>
-  <p class="qnote">Text, translations, word-by-word and recitations come from the Quran.com API (King Fahd Complex Uthmani text, KFGQPC Hafs).</p>
+  <p class="qnote">النص العثماني والترجمات والتفسير والتلاوات من واجهة Quran.com (نص مجمع الملك فهد، خط KFGQPC حفص). تلاوات وديع اليمني وهيثم الدخين من mp3quran.net.</p>
 </main>
 <div class="sheet" id="settings" hidden>
   <div class="sheet-in">
-    <div class="sheet-h"><b>Display</b><button class="qbtn" id="closeSettings" aria-label="Close">&#10005;</button></div>
-    <label class="row"><span>Arabic size</span><input type="range" id="setSize" min="22" max="52" step="1"></label>
-    <label class="row"><span>Arabic font</span><select id="setFont"><option value="kfgqpc">KFGQPC HAFS — the lessons Quran font</option><option value="amiri">Amiri</option><option value="amiri-quran">Amiri Quran</option><option value="scheherazade">Scheherazade New</option></select></label>
-    <label class="row"><span>Word by word</span><input type="checkbox" id="setWbw"></label>
-    <label class="row"><span>Transliteration</span><input type="checkbox" id="setLit"></label>
-    <label class="row"><span>Night mode</span><input type="checkbox" id="setNight"></label>
-    <label class="row"><span>Translation</span><select id="setTrans"></select></label>
-    <label class="row"><span>Reciter</span><select id="setReciter"></select></label>
+    <div class="sheet-h"><b data-i18n="settings">الإعدادات</b><button class="qbtn" id="closeSettings" aria-label="إغلاق">&#10005;</button></div>
+    <label class="row"><span data-i18n="arSize">حجم الخط العربي</span><input type="range" id="setSize" min="22" max="52" step="1"></label>
+    <label class="row"><span data-i18n="script">رسم النص</span><select id="setScript"><option value="uthmani">عثماني</option><option value="indopak">الأردو / إندوباك</option></select></label>
+    <label class="row"><span data-i18n="arFont">الخط العربي</span><select id="setFont"><option value="kfgqpc">خط المجمع (KFGQPC)</option><option value="amiri">أميري</option><option value="amiri-quran">أميري قرآن</option><option value="scheherazade">شهرزاد</option></select></label>
+    <label class="row"><span data-i18n="wbw">كلمة بكلمة</span><input type="checkbox" id="setWbw"></label>
+    <label class="row"><span data-i18n="lit">النقل الحرفي (لاتيني)</span><input type="checkbox" id="setLit"></label>
+    <label class="row"><span data-i18n="night">الوضع الليلي</span><input type="checkbox" id="setNight"></label>
+    <label class="row"><span data-i18n="tajweed">تلوين التجويد</span><input type="checkbox" id="setTajweed"></label>
+    <label class="row"><span data-i18n="translation">الترجمة</span><select id="setTrans"></select></label>
+    <label class="row"><span data-i18n="reciter">القارئ</span><select id="setReciter"></select></label>
   </div>
 </div>
 <div class="toast" id="toast" hidden></div>
@@ -525,15 +746,18 @@ def pages_index(chs):
         surah, ayah, juz, hizb = first[page]
         ch = by_n[surah]
         rows.append(f'<a class="srow" href="/quran/surah/{surah}/#a{surah}-{ayah}">'
-                    f'<span class="sn">{page}</span>'
-                    f'<span class="sm"><b>{esc(ch["en"])} {surah}:{ayah}</b><em>Juz {juz} · Hizb {hizb}</em></span>'
-                    f'<span class="sa" dir="rtl">{esc(ch["ar"])}</span></a>')
-    page = HEAD.format(title="Quran pages — ELREFAEI ACADEMY",
+                    f'<span class="sn">{ar_num(page)}</span>'
+                    f'<span class="sm"><b dir="rtl"><span class="nm-ar">{esc(ch["ar"])}</span>'
+                    f'<span class="nm-ur" dir="rtl">{esc(ch.get("ur") or ch["ar"])}</span>'
+                    f'<span class="nm-en">{esc(ch["en"])}</span></b>'
+                    f'<em>آية {ar_num(ayah)} · الجزء {ar_num(juz)} · الحزب {ar_num(hizb)}</em></span>'
+                    f'<span class="sa" dir="rtl">{ar_num(surah)}</span></a>')
+    page = HEAD.format(title="صفحات المصحف — ELREFAEI ACADEMY",
                        desc="All 604 pages of the mushaf, each linked to its first verse.",
                        page="juz")
     page += (f'<div class="qbar"><a class="qbtn" href="/quran/" aria-label="All surahs">{ICON["list"]}</a>'
-             f'<div class="qhead"><div class="qh-en">Pages</div><div class="qh-meta">604 mushaf pages</div></div></div>'
-             f'<main class="qwrap"><section class="surahs"><h2>Mushaf pages</h2>'
+             f'<div class="qhead"><div class="qh-en"><span class="qh-ar-name" dir="rtl">صفحات المصحف</span><span class="qh-latn">Mushaf pages</span></div><div class="qh-meta">٦٠٤ صفحة</div></div></div>'
+             f'<main class="qwrap"><section class="surahs"><h2>صفحات المصحف</h2>'
              f'<div class="slist">{"".join(rows)}</div></section></main>'
              f'<script src="/quran/assets/quran.js" defer></script></body></html>')
     write("/quran/pages/index.html", page)
@@ -592,7 +816,8 @@ def main():
         next_ch = by_n.get(n + 1)
         write(f"/quran/surah/{n}/index.html",
               surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch,
-                         similar=os.path.exists(os.path.join(ROOT, f"quran/data/similar/{n}.json"))))
+                         similar=os.path.exists(os.path.join(ROOT, f"quran/data/similar/{n}.json")),
+                         tajweed=tajweed_data(n, verses)))
 
     built = {n for n in range(1, 115)
              if os.path.exists(os.path.join(ROOT, f"quran/data/surahs/{n}.json"))}
