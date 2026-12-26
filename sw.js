@@ -1,5 +1,5 @@
 /* ELREFAEI ACADEMY service worker — offline shell for the site */
-const CACHE = "ea-v127";
+const CACHE = "ea-v128";
 const PAGES = ["/", "/index.html", "/read/", "/games/", "/questions/", "/board/", "/arabic/", "/arabic/lesson/", "/arabic-lesson/", "/library/", "/faq.html", "/series/"];
 const SHELL = ["/", "/index.html", "/assets/pages.css", "/assets/pages.js", "/manifest.json", "/icons/ios-180.png", "/assets/icon-192.png", "/assets/icon-512-v2.png", "/assets/icon-512-maskable-v2.png", "/assets/apple-touch-180-v2.png"];
 
@@ -17,6 +17,12 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
   if (url.pathname.startsWith("/api/")) return;
+  // the quran reader's own code must never be served stale: a cached script is
+  // how a fixed microphone or player stayed broken for the reader
+  if (/^\/quran\/assets\/[^/]+\.js$/i.test(url.pathname)) {
+    e.respondWith(fetch(req, { cache: "no-store" }).catch(() => caches.match(req)));
+    return;
+  }
   // pages and data: always try the network first so updates show immediately
   if (/\.(mp3|m4a|wav|ogg)$/i.test(url.pathname)) return; // audio stays on the network
   // data that changes with every publish: network first, cache only as an offline fallback.
