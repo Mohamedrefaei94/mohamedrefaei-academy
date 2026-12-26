@@ -1064,6 +1064,7 @@ def iqra_page(chs):
     <div class="iqp-tools">
       <button type="button" id="iqpMark" aria-label="Bookmark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M7 4h10v16l-5-4-5 4z"/></svg></button>
       <button type="button" id="iqpSearch" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg></button>
+      <button type="button" id="iqpSize" aria-label="Text size"><span class="iqp-sz">أ</span></button>
       <button type="button" id="iqpSet" aria-label="Settings"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3.2"/><path d="M12 3.5v2.2M12 18.3v2.2M3.5 12h2.2M18.3 12h2.2M6 6l1.6 1.6M16.4 16.4L18 18M18 6l-1.6 1.6M7.6 16.4L6 18"/></svg></button>
     </div>
   </header>

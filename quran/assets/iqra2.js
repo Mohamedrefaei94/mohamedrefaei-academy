@@ -60,22 +60,31 @@
     if (pw) pw.textContent = arNum(total);
   }
 
-  /* A mushaf line is one line: shrink the type until the widest line fits the
-     screen instead of letting it wrap into a paragraph. */
+  /* The whole page has to sit above the bar, like a printed mushaf: fit the
+     type to the width of the longest line and to the height of the page, then
+     take the smaller of the two. */
+  var SIZE_STEPS = [1, 1.15, 1.32, 1.5];
   function fit() {
     var box = $("#iqpPage");
     if (!box) return;
     var lines = box.querySelectorAll(".iqp-line");
     if (!lines.length) return;
-    var avail = box.clientWidth - 24;
-    var base = 26, ratio = 1;
+    var manual = SIZE_STEPS[st.sizeLevel || 0] || 1;
+    box.classList.toggle("scrolls", manual > 1);
+    var base = 26;
     lines.forEach(function (l) { l.style.fontSize = base + "px"; });
+    var availW = box.clientWidth - 20;
+    var availH = box.clientHeight - 16;
+    var wRatio = 1;
     lines.forEach(function (l) {
       var w = l.scrollWidth;
-      if (w > 0) ratio = Math.min(ratio, avail / w);
+      if (w > 0) wRatio = Math.min(wRatio, availW / w);
     });
-    // never shrink below a readable size: past that the page scrolls instead
-    var fs = Math.max(17, Math.min(base, base * ratio * 0.99));
+    var hTotal = 0;
+    lines.forEach(function (l) { hTotal += l.getBoundingClientRect().height || 0; });
+    var hRatio = hTotal > 0 ? availH / hTotal : 1;
+    var ratio = Math.min(wRatio, hRatio);
+    var fs = Math.max(8, Math.min(base, base * ratio * 0.995)) * manual;
     lines.forEach(function (l) { l.style.fontSize = fs.toFixed(2) + "px"; });
   }
 
@@ -205,7 +214,7 @@
     var qs = new URLSearchParams(location.search);
     if (qs.get("p")) st.page = parseInt(qs.get("p"), 10) || 1;
     var s = LS.get("quran-settings", {});
-    st.lang = s.lang || st.lang;
+    st.lang = s.langChosen ? (s.lang || "ar") : (document.documentElement.lang === "en" ? "en" : "ar");
     document.documentElement.setAttribute("lang", st.lang === "en" ? "en" : st.lang);
     document.documentElement.setAttribute("dir", "rtl");
     document.body.classList.toggle("night", !!st.night);
@@ -236,6 +245,14 @@
       if (e.key === "ArrowRight") go(st.page - 1);
     });
     window.addEventListener("resize", fit);
+    window.addEventListener("orientationchange", fit);
+    var sz = $("#iqpSize");
+    if (sz) sz.addEventListener("click", function () {
+      st.sizeLevel = ((st.sizeLevel || 0) + 1) % 4;
+      LS.set("quran-iqra", st);
+      sz.classList.toggle("on", st.sizeLevel > 0);
+      fit();
+    });
     window.addEventListener("popstate", function () {
       var p = new URLSearchParams(location.search).get("p");
       if (p) go(parseInt(p, 10), false);

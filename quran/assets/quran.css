@@ -461,7 +461,7 @@ body.lang-en .qh-ar-name{display:none}
 .iqp-meta{font-size:12px;color:#b9b09a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .iqp-tools{display:flex;gap:6px}
 .iqp-tools button{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;border:1px solid #2a2418;background:#1d1913;color:#d9d2c2}
-.iqp-page{flex:1;overflow:auto;padding:12px 12px 6px;display:flex;flex-direction:column;gap:2px;font-family:"KFGQPC HAFS","Amiri",serif;-webkit-overflow-scrolling:touch}
+.iqp-page{flex:1;overflow:hidden;padding:10px 10px 4px;display:flex;flex-direction:column;gap:2px;font-family:"KFGQPC HAFS","Amiri",serif;-webkit-overflow-scrolling:touch}
 .iqp-line{display:flex;flex-wrap:nowrap;justify-content:center;gap:0 .12em;font-size:26px;line-height:1.95;text-align:center;color:#efe9da;white-space:nowrap}
 .iqp-line > span{white-space:nowrap}
 .iqn{color:#d6ad58;font-size:.84em;margin:0 .1em}
@@ -493,3 +493,25 @@ body.listening .iqp-mic{box-shadow:0 0 0 6px rgba(46,207,114,.25),0 0 30px rgba(
 .iqw.ok{color:#7ef2a8}
 .iqw.bad{color:#ff9b8a}
 .iqp-page.hidden-text .iqw.ok,.iqp-page.hidden-text .iqw.bad{color:transparent}
+
+.iqp-page.scrolls{overflow:auto}
+.iqp-sz{font-family:"Amiri",serif;font-size:17px;font-weight:700;line-height:1}
+.iqp-tools button.on{background:#2a3a2f;border-color:#3d5a46;color:#7ef2a8}
+
+/* ---------- our own identity: the site's green and gold, not an app's ---------- */
+.iqp{background:#092b24;color:#f3ecdc}
+.iqp-top{background:#0b332b;border-bottom:1px solid #14503f}
+.iqp-page{background:#092b24}
+.iqp-line{color:#f3ecdc}
+.iqn{color:#d6ad58}
+.iqp-band span{color:#d6ad58;background:#0b332b;border-color:#14503f}
+.iqp-basmala{color:#d6ad58}
+.iqp-bar{background:#0b332b;border-top:1px solid #14503f}
+.iqp-mic{position:relative;width:auto;min-width:96px;height:60px;padding:0 22px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;background:#d6ad58;color:#092b24;border:0;box-shadow:none;flex:0 0 auto}
+.iqp-mic svg{width:26px;height:26px;stroke:#092b24}
+.iqp-mic:active{transform:translateY(1px)}
+body.listening .iqp-mic{box-shadow:none;background:#e6c374}
+body.listening .iqp-mic::after{content:"";position:absolute;inset:-6px;border-radius:999px;border:2px solid rgba(214,173,88,.6);animation:iqPulse 1.6s ease-out infinite}
+@keyframes iqPulse{0%{transform:scale(.96);opacity:.9}70%{transform:scale(1.12);opacity:0}100%{opacity:0}}
+.iqp-chip,.iqp-stat,.iqp-sq,.iqp-tools button{background:#0e3a30;border-color:#14503f;color:#d9d2c2}
+.iqp-stat b{color:#f3ecdc}
