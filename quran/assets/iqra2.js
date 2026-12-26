@@ -99,6 +99,108 @@
     if (cur) render(cur);
   }
 
+  /* ------------------------------------------------------------- microphone */
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  var rec = null, listening = false, retry = null;
+
+  function say(msg, kind) {
+    var el = $("#iqpState");
+    if (el) { el.textContent = msg || ""; el.className = "iqp-state " + (kind || ""); }
+    if (kind === "err") console.error("[iqra mic]", msg);
+  }
+  function micMsg(code) {
+    var m = {
+      "not-allowed": "الإذن مرفوض — اسمح بالميكروفون من إعدادات الموقع ثم اضغط إعادة المحاولة",
+      "service-not-allowed": "المتصفح مش سامح باستخدام الميكروفون",
+      "no-speech": "مسمعتش صوت — قرّب الميكروفون واضغط تاني",
+      "audio-capture": "مفيش ميكروفون متاح على الجهاز",
+      "network": "مشكلة شبكة في خدمة التعرّف",
+      "aborted": "اتوقف التسجيل",
+      "language-not-supported": "لغة التعرّف مش مدعومة"
+    };
+    return m[code] || ("خطأ في الميكروفون: " + code);
+  }
+  function norm(s) {
+    return (s || "").replace(/[\u064B-\u0652\u0670\u06D6-\u06ED\u0640]/g, "")
+      .replace(/[\u0623\u0625\u0622\u0671]/g, "\u0627").replace(/\u0649/g, "\u064A")
+      .replace(/\u0629/g, "\u0647").replace(/\s+/g, " ").trim();
+  }
+  function onResult(ev) {
+    var txt = "";
+    for (var i = ev.resultIndex; i < ev.results.length; i++) txt += ev.results[i][0].transcript + " ";
+    var heard = norm(txt).split(" ").filter(Boolean);
+    var words = $$("#iqpPage .iqw");
+    var at = 0, matched = 0;
+    words.forEach(function (w) { w.classList.remove("ok", "bad"); });
+    heard.forEach(function (h) {
+      for (var k = at; k < words.length; k++) {
+        var w = norm(words[k].textContent);
+        if (w === h || (w.length > 2 && w.indexOf(h) === 0)) {
+          words[k].classList.add("ok");
+          at = k + 1;
+          matched++;
+          return;
+        }
+      }
+    });
+    if (heard.length && words[at]) words[at].classList.add("bad");
+    st.words = (st.words || 0) + matched;
+    LS.set("quran-iqra", st);
+    $("#iqpCount").textContent = arNum(st.words || 0);
+    if (heard.length) say(matched ? "تم — " + matched + " كلمة في المرة دي" : "مطابقش — جرّب تاني", matched ? "ok" : "err");
+  }
+  function stopMic() {
+    listening = false;
+    document.body.classList.remove("listening");
+    if (rec) { try { rec.stop(); } catch (e) {} }
+    say("");
+  }
+  function startMic() {
+    if (listening) { stopMic(); return; }
+    if (!SR) {
+      say("التعرّف الصوتي مش مدعوم في المتصفح ده — استخدم وضع «إخفاء النص» وسمّع لنفسك", "err");
+      return;
+    }
+    say("بيطلب إذن الميكروفون…");
+    var go = function () {
+      try {
+        rec = new SR();
+        rec.lang = "ar-SA";
+        rec.continuous = true;
+        rec.interimResults = true;
+        rec.maxAlternatives = 1;
+        rec.onstart = function () {
+          listening = true;
+          document.body.classList.add("listening");
+          say("بيسمع… اقرأ من الصفحة", "ok");
+        };
+        rec.onerror = function (e) {
+          console.error("[iqra mic] error:", e.error, e.message || "");
+          if (e.error === "no-speech") { say(micMsg("no-speech"), "err"); return; }
+          listening = false;
+          document.body.classList.remove("listening");
+          say(micMsg(e.error), "err");
+        };
+        rec.onend = function () {
+          if (listening) { try { rec.start(); return; } catch (e) {} }
+          listening = false;
+          document.body.classList.remove("listening");
+        };
+        rec.onresult = onResult;
+        rec.start();
+      } catch (e) {
+        console.error("[iqra mic] start failed:", e.name, e.message);
+        say("مش قادر أبدأ الميكروفون (" + e.name + ")", "err");
+      }
+    };
+    if (navigator.permissions && navigator.permissions.query) {
+      navigator.permissions.query({ name: "microphone" }).then(function (stt) {
+        if (stt.state === "denied") { say(micMsg("not-allowed"), "err"); return; }
+        go();
+      }).catch(go);
+    } else go();
+  }
+
   function boot() {
     var qs = new URLSearchParams(location.search);
     if (qs.get("p")) st.page = parseInt(qs.get("p"), 10) || 1;
@@ -128,10 +230,7 @@
       $("#iqpPage").classList.toggle("hidden-text", st.hide);
       label();
     });
-    $("#iqpMic").addEventListener("click", function () {
-      // stage 2 wires the microphone; for now the button only reports it is ready
-      document.body.classList.toggle("listening");
-    });
+    $("#iqpMic").addEventListener("click", startMic);
     document.addEventListener("keydown", function (e) {
       if (e.key === "ArrowLeft") go(st.page + 1);
       if (e.key === "ArrowRight") go(st.page - 1);
