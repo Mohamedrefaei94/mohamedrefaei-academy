@@ -46,13 +46,23 @@
       if (navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
         return navigator.share({ files: [file], title: title, text: text }).catch(function (err) {
           if (err && err.name === "AbortError") return;
-          downloadImage(blob, file.name);
+          shareLink(btn, title, text);
         });
       }
-      downloadImage(blob, file.name);
+      shareLink(btn, title, text);
     }).catch(function () {
       toast("The image is not ready yet. Use Copy link for now.");
     });
+  }
+  function shareLink(btn, title, text) {
+    var url = (btn && btn.getAttribute("data-share-url")) || pageUrl();
+    if (navigator.share) {
+      return navigator.share({ title: title, text: text, url: url }).catch(function (err) {
+        if (err && err.name === "AbortError") return;
+        openWhatsApp(url, title);
+      });
+    }
+    openWhatsApp(url, title);
   }
   function downloadImage(blob, name) {
     var a = document.createElement("a");
@@ -100,7 +110,8 @@
     e.preventDefault();
     var mode = btn.getAttribute("data-share");
     if (mode === "copy") {
-      if (!copyLink(pageUrl())) toast(pageUrl());
+      var cu = btn.getAttribute("data-share-url") || pageUrl();
+      if (!copyLink(cu)) toast(cu);
       return;
     }
     share(btn);
