@@ -55,7 +55,6 @@
       var ICON_R = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" style="vertical-align:-3px;margin-right:6px" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.2h6.2a2.3 2.3 0 0 1 2.3 2.3v11.3a3 3 0 0 0-3-3H3.5Z"/><path d="M20.5 5.2h-6.2a2.3 2.3 0 0 0-2.3 2.3v11.3a3 3 0 0 1 3-3h5.5Z"/><path d="M6.6 8.6h2.6M6.6 11.4h2.6M14.8 8.6h2.6M14.8 11.4h2.6"/></svg>';
       var ENTRIES = [
         { href: "/quran", cls: "nav-quran", icon: ICON_Q, en: "The Quran", ar: "\u0627\u0644\u0642\u0631\u0622\u0646", ur: "\u0642\u0631\u0622\u0646" },
-        { href: "/quran/iqra/", cls: "nav-iqra", icon: ICON_R, en: "Recite & Check", ar: "\u0627\u0642\u0631\u0623 \u0648\u0633\u0645\u0651\u0639", ur: "\u0642\u0631\u0622\u0646 \u067e\u0691\u06be\u06cc\u06ba" }
       ];
       var home = nav.querySelector('a[href="#home"], a[href="/#home"], a[href="/"]');
       function makeEntry(e) {
@@ -77,14 +76,6 @@
       } else {
         q.className = q.className ? q.className + " nav-quran" : "nav-quran";
         if (home && q.previousElementSibling !== home) placeAfter(home, q);
-      }
-      var r = nav.querySelector('a.nav-iqra') || nav.querySelector('a[href="/quran/iqra/"], a[href="/quran/iqra"]');
-      if (!r) {
-        r = makeEntry(ENTRIES[1]);
-        placeAfter(q, r);
-      } else {
-        r.className = r.className ? r.className + " nav-iqra" : "nav-iqra";
-        if (q && r.previousElementSibling !== q) placeAfter(q, r);
       }
       var wrap = document.createElement("span");
       wrap.className = "ndrop";
