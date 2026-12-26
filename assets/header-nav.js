@@ -78,10 +78,13 @@
         q.className = q.className ? q.className + " nav-quran" : "nav-quran";
         if (home && q.previousElementSibling !== home) placeAfter(home, q);
       }
-      var r = nav.querySelector('a.nav-iqra');
+      var r = nav.querySelector('a.nav-iqra') || nav.querySelector('a[href="/quran/iqra/"], a[href="/quran/iqra"]');
       if (!r) {
         r = makeEntry(ENTRIES[1]);
         placeAfter(q, r);
+      } else {
+        r.className = r.className ? r.className + " nav-iqra" : "nav-iqra";
+        if (q && r.previousElementSibling !== q) placeAfter(q, r);
       }
       var wrap = document.createElement("span");
       wrap.className = "ndrop";
