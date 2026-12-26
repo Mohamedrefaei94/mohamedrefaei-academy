@@ -60,6 +60,10 @@ MP3Q = [
 ]
 MP3_BY_ID = {m["id"]: m for m in MP3Q}
 TIMING_URL = "https://mp3quran.net/api/v3/ayat_timing?surah={n}&read={id}"
+PAGE_URL = ("/verses/by_page/{p}?language=en&words=true&"
+            "word_fields=text_qpc_hafs,line_number,char_type_name&fields=text_qpc_hafs&per_page=50")
+PAGE_URL_IP = ("/verses/by_page/{p}?language=en&words=true&"
+               "word_fields=text_indopak,line_number,char_type_name&mushaf=2&per_page=50")
 TAFSIRS_EN = [169, 168, 817]
 TAFSIRS_AR = [91, 16, 14, 15, 90]
 SIMILAR = os.path.isdir(os.path.join(ROOT, "quran/data/similar"))
@@ -513,10 +517,14 @@ def ayah_html(v, surah_ar, similar=False, tj=None):
     default_tr = v["tr"].get("20") or next(iter(v["tr"].values()), "")
     similar_tab = ('        <button type="button" class="tab" data-t="similar" data-i18n="similar">آيات متشابهة</button>\n'
                    if similar else "")
+    ip_words = " ".join(
+        tj_word(segs[i] if segs and i < len(segs) else None, w[0], w[4])
+        for i, w in enumerate(v["w"]) if len(w) > 4 and w[4])
+    ip_line = ip_words or esc(v.get("ipt") or "")
     q = urllib.parse.quote(v["t"][:40])
     return f"""    <article class="ayah" id="a{v['k'].replace(':','-')}" data-k="{v['k']}" data-p="{v['p']}" data-j="{v['j']}" data-h="{v['h']}">
       <div class="ay-words" dir="rtl">{words}{ayah_marker(num)}</div>
-      <div class="ay-words ay-ip" dir="rtl">{esc(v.get("ipt") or "")} {ayah_marker(num)}</div>
+      <div class="ay-words ay-ip" dir="rtl">{ip_line} {ayah_marker(num)}</div>
       <p class="ay-lit">{esc(v.get("lit") or v["tr"].get("57", ""))}</p>
       <p class="ay-tr">{esc(default_tr)}</p>
       <div class="ay-tabs">
@@ -586,6 +594,8 @@ def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch, si
     </button>
     <div class="rcpanel" id="rcList" role="listbox" aria-label="قائمة القراء" hidden></div>
   </div>
+  <a class="tj-btn ms-open" href="/quran/mushaf/?p={pages[0]}" data-i18n="readerMode">وضع القارئ</a>
+  <button type="button" class="tj-btn night-btn" id="nightToggle" aria-pressed="false" data-i18n="night">الوضع الليلي</button>
   <button type="button" class="tj-btn" id="tjToggle" aria-pressed="false" data-i18n="tajweed">ألوان التجويد</button>
 </div>
 <div class="rrange" id="rrange">
@@ -642,6 +652,145 @@ def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch, si
 </html>
 """
     return page
+
+
+# ---------------------------------------------------------------- mushaf pages
+MUSHAF_TOTAL = 604
+
+
+def page_verses(p, indopak=False):
+    name = f"page_ip_{p}" if indopak else f"page_m_{p}"
+    url = PAGE_URL_IP if indopak else PAGE_URL
+    return cached(name, url.format(p=p))["verses"]
+
+
+def mushaf_lines(verses, tj, by_n, indopak=False):
+    """One mushaf page: word tokens per printed line, with surah bands and basmalas."""
+    byline, bands = {}, []
+    juz = hizb = None
+    for v in verses:
+        key = v["verse_key"]
+        sn, an = (int(x) for x in key.split(":"))
+        juz = juz or v.get("juz_number")
+        hizb = hizb or v.get("hizb_number")
+        cls = tj.get(key) or []
+        wi = -1
+        for w in v["words"]:
+            ln = w.get("line_number") or 1
+            if w.get("char_type_name") == "word":
+                wi += 1
+                c = cls[wi] if wi < len(cls) else None
+                if indopak:
+                    txt = w.get("text_indopak") or ""
+                    html = tj_word(c, txt, txt)
+                else:
+                    txt = w.get("text_qpc_hafs") or w.get("text_uthmani") or ""
+                    html = tj_word(c, txt, txt)
+                byline.setdefault(ln, []).append({"t": html, "k": key})
+            else:
+                byline.setdefault(ln, []).append({"n": an, "k": key})
+        if an == 1 and v["words"]:
+            first = min((w.get("line_number") or 1) for w in v["words"])
+            ch = by_n.get(sn) or {}
+            bas = bool(ch.get("bismillah")) and sn not in (1,)
+            bands.append((max(1, first - (2 if bas else 1)), sn, ch.get("ar", ""), bas))
+    out = []
+    bmap = {b[0]: b for b in bands}
+    for ln in range(1, (max(byline) if byline else 1) + 1):
+        if ln in bmap:
+            _, sn, ar, bas = bmap[ln]
+            out.append({"k": "band", "n": sn, "ar": ar})
+            if bas:
+                out.append({"k": "basmala"})
+        if ln in byline:
+            out.append({"k": "line", "w": byline[ln]})
+    return out, juz, hizb
+
+
+def mushaf_pages(chs, translations):
+    """Build the 604-page mushaf: QPC Hafs pages plus IndoPak pages for Urdu."""
+    by_n = {c["n"]: c for c in chs}
+    tj = {}
+    for n in range(1, 115):
+        tj[n] = tajweed_data(n, surah_data(n, translations))
+
+    def one(p):
+        try:
+            return p, page_verses(p, False), page_verses(p, True)
+        except Exception as e:  # noqa: BLE001
+            print("page failed", p, e)
+            return p, [], []
+
+    pages = {}
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for p, mad, ip in pool.map(one, range(1, MUSHAF_TOTAL + 1)):
+            pages[p] = (mad, ip)
+
+    idx = {"total": MUSHAF_TOTAL, "pages": {}, "surahs": {}}
+    for p in range(1, MUSHAF_TOTAL + 1):
+        mad, ip = pages[p]
+        for tag, verses, indopak in (("m1", mad, False), ("m2", ip, True)):
+            if not verses:
+                continue
+            lines, juz, hizb = mushaf_lines(verses, tj, by_n, indopak)
+            write(f"/quran/data/mushaf/{tag}/{p}.json",
+                  json.dumps({"p": p, "j": juz, "h": hizb, "l": lines},
+                             ensure_ascii=False, separators=(",", ":")))
+        if not mad:
+            continue
+        keys = [v["verse_key"] for v in mad]
+        surahs = sorted({int(k.split(":")[0]) for k in keys})
+        idx["pages"][p] = {"j": mad[0].get("juz_number"), "h": mad[0].get("hizb_number"),
+                           "s": surahs, "f": keys[0], "t": keys[-1]}
+        for sn in surahs:
+            if sn not in idx["surahs"]:
+                c = by_n.get(sn) or {}
+                idx["surahs"][sn] = {"p": p, "ar": c.get("ar", ""), "en": c.get("en", ""),
+                                     "c": c.get("count", 0)}
+    write("/quran/data/mushaf/index.json",
+          json.dumps(idx, ensure_ascii=False, separators=(",", ":")))
+
+
+def reciters_json(reciters):
+    write("/quran/data/reciters.json", json.dumps(reciters, ensure_ascii=False, separators=(",", ":")))
+
+
+def mushaf_shell():
+    page = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mushaf — ELREFAEI ACADEMY</title>
+<meta name="description" content="The 604-page mushaf, page by page, with recitation.">
+<meta name="theme-color" content="#0f2c25">
+<link rel="stylesheet" href="/quran/assets/mushaf.css">
+</head>
+<body>
+<main class="msh">
+  <div class="msh-page" id="mshPage">
+    <div class="msh-top"><span id="mshSurah"></span><span id="mshJuz"></span></div>
+    <div class="msh-body" id="mshBody" dir="rtl"></div>
+    <div class="msh-foot">
+      <button type="button" class="msh-nav" id="mshPrev" aria-label="previous page">&#8249;</button>
+      <span class="msh-pageno" id="mshPageNo"></span>
+      <button type="button" class="msh-nav" id="mshNext" aria-label="next page">&#8250;</button>
+    </div>
+  </div>
+</main>
+<div class="mshbar">
+  <select id="mshReciter" aria-label="reciter"></select>
+  <select id="mshRange" aria-label="range"><option value="page">page</option><option value="surah">surah</option></select>
+  <button type="button" id="mshPlay"><span class="lb">Play</span></button>
+  <button type="button" id="mshTj" aria-pressed="false"><span class="lb">Tajweed</span></button>
+  <button type="button" id="mshNight" aria-pressed="false"><span class="lb">Night</span></button>
+  <button type="button" id="mshExit"><span class="lb">Exit</span></button>
+</div>
+<script src="/quran/assets/mushaf.js" defer></script>
+</body>
+</html>
+"""
+    write("/quran/mushaf/index.html", page)
 
 
 def index_page(chs, built, translations, tafsirs, reciters):
@@ -991,6 +1140,10 @@ def main():
             index.append({"k": v["k"], "s": ch["en"], "t": v["t"],
                           "a": norm_ar(v["t"]), "e": v["tr"].get("20", "")})
     write("/quran/data/search.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
+
+    reciters_json(reciters)
+    mushaf_pages(chs, translations)
+    mushaf_shell()
 
     group_pages(chs, "juz", 30)
     group_pages(chs, "hizb", 60)

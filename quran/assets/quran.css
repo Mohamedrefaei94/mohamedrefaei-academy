@@ -15,7 +15,7 @@ body{overflow-x:hidden}
   --teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddcd;--soft:#eef3ee;
   --ar-size:30px;--ar-font:"KFGQPC HAFS","Amiri","Scheherazade New",serif;
 }
-html[data-theme="dark"]{--paper:#0d1512;--ink:#efeadd;--ink2:#a8b3ac;--line:#243430;--soft:#152220;--teal:#0f3a30;--gold:#e0bb6b}
+html[data-theme="dark"]{--paper:#14110b;--ink:#f2e9d6;--ink2:#bcb09a;--line:#352d21;--soft:#1e1913;--teal:#0f3a30;--gold:#d8b169}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif;-webkit-text-size-adjust:100%}
 a{color:var(--teal)}
@@ -265,7 +265,7 @@ body.ip .ay-words:not(.ay-ip){display:none}
 body.ip .ay-ip{display:block}
 
 /* ---------- reciter bar: prominent ---------- */
-.rcbar{display:flex;align-items:center;justify-content:center;padding:12px 12px 11px;background:linear-gradient(180deg,var(--soft),var(--paper));border-bottom:2px solid var(--gold);direction:rtl}
+.rcbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;padding:12px 12px 11px;background:linear-gradient(180deg,var(--soft),var(--paper));border-bottom:2px solid var(--gold);direction:rtl}
 .rcbar-pick{position:relative;display:inline-flex;flex-direction:column;align-items:stretch;max-width:94vw}
 .rcbar-btn{position:relative;display:inline-flex;align-items:center;gap:9px;padding:9px 16px 9px 44px;border:2.5px solid var(--gold);border-radius:999px;background:var(--paper);color:var(--teal);font-family:inherit;font-size:22px;font-weight:800;line-height:1.5;cursor:pointer;box-shadow:0 3px 12px rgba(9,43,36,.13),inset 0 0 0 3px color-mix(in srgb,var(--gold) 20%,transparent)}
 @supports not (color-mix(in srgb,red 50%,blue)){.rcbar-btn{box-shadow:0 3px 12px rgba(9,43,36,.13)}}
@@ -383,8 +383,27 @@ body.lang-en .iq-prog{font-size:13px}
 @media(max-width:420px){.iq-prog{font-size:12.5px}}
 /* ---------- tajweed toggle next to the reciter bar ---------- */
 .rcbar{gap:10px;flex-wrap:wrap}
-.tj-btn{padding:8px 14px;border:2px solid var(--gold);border-radius:999px;background:var(--paper);color:var(--teal);font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;white-space:nowrap}
+.tj-btn,.ms-open{text-decoration:none;display:inline-flex;align-items:center;padding:8px 14px;border:2px solid var(--gold);border-radius:999px;background:var(--paper);color:var(--teal);font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;white-space:nowrap}
 .tj-btn.on{background:var(--gold);border-color:var(--gold);color:#0d1512}
 html[data-theme="dark"] .tj-btn{background:var(--soft);color:var(--gold)}
 html[data-theme="dark"] .tj-btn.on{background:var(--gold);color:#0d1512}
 @media(max-width:640px){.tj-btn{font-size:13.5px;padding:7px 12px}}
+
+/* dark-mode tuning: decoration dims, tajweed colours lift for a warm dark page */
+html[data-theme="dark"] .tj-btn{background:var(--soft)}
+html[data-theme="dark"] .tjlegend{background:var(--soft);color:#c8bda6}
+html[data-theme="dark"] body.tajweed .w i .tj-ghunnah{color:#ffa24d}
+html[data-theme="dark"] body.tajweed .w i .tj-ikhafa,html[data-theme="dark"] body.tajweed .w i .tj-ikhafa_shafawi{color:#ff7ae0}
+html[data-theme="dark"] body.tajweed .w i .tj-idgham_ghunnah,html[data-theme="dark"] body.tajweed .w i .tj-idgham_shafawi{color:#8fdc4a}
+html[data-theme="dark"] body.tajweed .w i .tj-idgham_wo_ghunnah{color:#67c94f}
+html[data-theme="dark"] body.tajweed .w i .tj-idgham_mutajanisayn,html[data-theme="dark"] body.tajweed .w i .tj-idgham_mutaqaribayn{color:#b9b9b9}
+html[data-theme="dark"] body.tajweed .w i .tj-iqlab{color:#63d6ff}
+html[data-theme="dark"] body.tajweed .w i .tj-qalaqah{color:#ff6b6b}
+html[data-theme="dark"] body.tajweed .w i .tj-madda_normal{color:#8aa8ff}
+html[data-theme="dark"] body.tajweed .w i .tj-madda_permissible{color:#9aa4ff}
+html[data-theme="dark"] body.tajweed .w i .tj-madda_necessary{color:#a9b3ff}
+html[data-theme="dark"] body.tajweed .w i .tj-ham_wasl,html[data-theme="dark"] body.tajweed .w i .tj-laam_shamsiyah,html[data-theme="dark"] body.tajweed .w i .tj-silent{color:#a8a8a8}
+html[data-theme="dark"] body.tajweed .w i .tj-tafkhim{color:#d9a06a}
+html[data-theme="dark"] .ay-num{border-color:#a98b4c;color:#c8a55f}
+html[data-theme="dark"] .bismillah{color:#f2e9d6}
+html[data-theme="dark"] .ayah{border-bottom-color:#2a2318}

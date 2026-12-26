@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mushaf — ELREFAEI ACADEMY</title>
+<meta name="description" content="The 604-page mushaf, page by page, with recitation.">
+<meta name="theme-color" content="#0f2c25">
+<link rel="stylesheet" href="/quran/assets/mushaf.css">
+</head>
+<body>
+<main class="msh">
+  <div class="msh-page" id="mshPage">
+    <div class="msh-top"><span id="mshSurah"></span><span id="mshJuz"></span></div>
+    <div class="msh-body" id="mshBody" dir="rtl"></div>
+    <div class="msh-foot">
+      <button type="button" class="msh-nav" id="mshPrev" aria-label="previous page">&#8249;</button>
+      <span class="msh-pageno" id="mshPageNo"></span>
+      <button type="button" class="msh-nav" id="mshNext" aria-label="next page">&#8250;</button>
+    </div>
+  </div>
+</main>
+<div class="mshbar">
+  <select id="mshReciter" aria-label="reciter"></select>
+  <select id="mshRange" aria-label="range"><option value="page">page</option><option value="surah">surah</option></select>
+  <button type="button" id="mshPlay"><span class="lb">Play</span></button>
+  <button type="button" id="mshTj" aria-pressed="false"><span class="lb">Tajweed</span></button>
+  <button type="button" id="mshNight" aria-pressed="false"><span class="lb">Night</span></button>
+  <button type="button" id="mshExit"><span class="lb">Exit</span></button>
+</div>
+<script src="/quran/assets/mushaf.js" defer></script>
+</body>
+</html>
