@@ -229,8 +229,8 @@
       var words = v.w.map(function (w, wi) {
         return '<span class="iw" data-v="' + vi + '" data-w="' + wi + '">' + w + "</span>";
       }).join(" ");
-      return '<div class="iv" data-n="' + v.n + '"><span class="ivtext">' + words + "</span>" +
-        '<span class="ivnum" aria-hidden="true">' + ar(v.n) + "</span></div>";
+      return '<div class="iv" data-n="' + v.n + '"><span class="ivtext">' + words +
+        ' <span class="ivnum" aria-hidden="true">' + ar(v.n) + "</span></span></div>";
     }).join("");
     $("#iqBody").innerHTML = bism + html;
     resetCheck();
