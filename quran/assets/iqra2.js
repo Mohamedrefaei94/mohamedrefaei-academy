@@ -45,14 +45,18 @@
     $("#iqpPageNo").textContent = arNum(d.p);
     var meta = idx && idx.pages ? idx.pages[String(d.p)] : null;
     var surahs = meta && meta.s ? meta.s : [];
-    var names = surahs.map(function (n) { return (chs[n] || {}).ar || ""; }).filter(Boolean);
+    var names = surahs.map(function (n) {
+      var c = chs[n] || {};
+      return st.lang === "en" ? (c.en || c.ar || "") : st.lang === "ur" ? (c.ur || c.ar || "") : (c.ar || "");
+    }).filter(Boolean);
     $("#iqpSurah").textContent = names.join(" · ") || "";
     $("#iqpMeta").textContent = t("page") + " " + arNum(d.p) + " · " + t("juz") + " " + arNum(d.j) + " · " + t("hizb") + " " + arNum(d.h);
     body.classList.toggle("hidden-text", !!st.hide);
     document.body.classList.toggle("night", !!st.night);
     var total = 0;
     d.l.forEach(function (line) { if (line.w) line.w.forEach(function (w) { if (!w.n) total++; }); });
-    $("#iqpPageWords").textContent = arNum(total);
+    var pw = $("#iqpPageWords");
+    if (pw) pw.textContent = arNum(total);
   }
 
   function go(p, push) {
@@ -68,7 +72,9 @@
       ["#iqpMic", "mic"], ["#iqpMark", "mark"], ["#iqpSearch", "search"], ["#iqpSet", "settings"], ["#iqpPen", "pen"]];
     map.forEach(function (m) { var el = $(m[0]); if (el) el.setAttribute("aria-label", t(m[1])); });
     $("#iqpTotal").textContent = arNum(TOTAL_WORDS);
-    $("#iqpWords").textContent = t("words");
+    $("#iqpCount").textContent = arNum(st.words || 0);
+    var stat = $("#iqpStat");
+    if (stat) stat.setAttribute("title", t("words"));
     $("#iqpSessLabel").textContent = t("session");
     if (cur) render(cur);
   }

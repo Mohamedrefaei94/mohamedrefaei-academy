@@ -1070,9 +1070,9 @@ def iqra_page(chs):
   <section class="iqp-page" id="iqpPage" dir="rtl"></section>
   <footer class="iqp-bar">
     <div class="iqp-row">
-      <button type="button" class="iqp-chip" id="iqpSess"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c0-3.6 3.1-5.5 7-5.5s7 1.9 7 5.5"/></svg><b id="iqpSessN">0</b><span id="iqpSessLabel"></span></button>
-      <div class="iqp-stat"><b id="iqpCount">0</b> / <span id="iqpTotal">0</span> <span id="iqpWords"></span></div>
       <button type="button" class="iqp-mic" id="iqpMic" aria-label="Recite"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5V21"/><path d="M8.5 21h7"/></svg></button>
+      <div class="iqp-stat" id="iqpStat" dir="rtl"><b id="iqpCount">&#1632;</b> / <span id="iqpTotal">&#1639;&#1639;&#1636;&#1635;&#1632;</span></div>
+      <button type="button" class="iqp-chip" id="iqpSess"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c0-3.6 3.1-5.5 7-5.5s7 1.9 7 5.5"/></svg><b id="iqpSessN">0</b><span id="iqpSessLabel"></span></button>
     </div>
     <div class="iqp-row iqp-row-nav">
       <button type="button" class="iqp-sq" id="iqpBook" aria-label="Mushaf"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 6.6C10.4 5.2 8.2 4.7 5 4.9v12.4c3.2-.2 5.4.3 7 1.6 1.6-1.3 3.8-1.8 7-1.6V4.9c-3.2-.2-5.4.3-7 1.7Z"/><path d="M12 6.6v12.3"/></svg></button>
