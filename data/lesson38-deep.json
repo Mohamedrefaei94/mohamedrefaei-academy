@@ -1,0 +1,432 @@
+{
+ "n": 38,
+ "title": "تَعْذِيبُ الْمُسْتَضْعَفِينَ: بِلَالٌ وَعَمَّارٌ وَسُمَيَّة",
+ "titleEn": "The Torture of the Weak: Bilal, Ammar and Sumayyah",
+ "subtitle": "الدَّرْسُ الثَّامِنُ وَالثَّلَاثُونَ · الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitAr": "الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitEn": "Unit 2: The Beginning of the Call and the Pledges",
+ "intro": "كَانَ أَشَدُّ النَّاسِ بَلَاءً فِي أَوَّلِ الْإِسْلَامِ الْمُسْتَضْعَفُونَ: الْعَبِيدُ وَالْمَوَالِي وَالْفُقَرَاءُ، فَعَذَّبَهُمُ الْمُشْرِكُونَ بِأَنْوَاعِ الْعَذَابِ. فَمِنْهُمْ بِلَالٌ الَّذِي اشْتَرَاهُ أَبُو بَكْرٍ فَأَعْتَقَهُ، وَعَمَّارٌ وَأَبُوهُ يَاسِرٌ وَأُمُّهُ سُمَيَّةُ أَوَّلُ شَهِيدَةٍ فِي الْإِسْلَامِ.",
+ "introEn": "The most severely tried people in early Islam were the weak: slaves, freed clients and the poor. The idolaters tortured them in many ways. Among them was Bilal, whom Abu Bakr bought and freed, and Ammar with his father Yasir and his mother Sumayyah, the first martyr in Islam.",
+ "vocab": [
+  [
+   "مُسْتَضْعَف",
+   "مَنْ يُسْتَضْعَفُ فَلَا يَجِدُ نَاصِرًا",
+   "someone people treat as powerless, with no one to stand up for him",
+   "the weak"
+  ],
+  [
+   "مَوْلًى",
+   "مَنْ كَانَ عَبْدًا ثُمَّ عُتِقَ",
+   "a person who was a slave and then was set free",
+   "freed client"
+  ],
+  [
+   "أَعْتَقَ",
+   "أَطْلَقَ مِنَ الرِّقِّ",
+   "set him free from slavery",
+   "freed"
+  ],
+  [
+   "رَمْضَاء",
+   "الْأَرْضُ الشَّدِيدَةُ الْحَرَارَةِ",
+   "ground so hot from the sun that it burns the feet",
+   "scorching ground"
+  ],
+  [
+   "عَذَاب",
+   "الْأَلَمُ الشَّدِيدُ",
+   "severe pain inflicted on someone",
+   "torture"
+  ],
+  [
+   "شَهِيد",
+   "مَنْ يَمُوتُ فِي سَبِيلِ اللهِ",
+   "one who dies fighting for the religion of Allah",
+   "martyr"
+  ],
+  [
+   "صَبْر",
+   "حَبْسُ النَّفْسِ عَلَى الْمَكْرُوهِ",
+   "holding oneself back when something painful comes",
+   "patience"
+  ],
+  [
+   "أَجْر",
+   "الثَّوَابُ مِنَ اللهِ",
+   "the recompense Allah gives for good done",
+   "reward"
+  ],
+  [
+   "دَفّ",
+   "صَوْتُ وَقْعِ الْقَدَمِ",
+   "the sound a foot makes as it strikes the ground",
+   "footfall"
+  ],
+  [
+   "عِتْق",
+   "تَحْرِيرُ الْعَبْدِ",
+   "setting a slave free",
+   "manumission"
+  ]
+ ],
+ "elements": [
+  {
+   "t": "١. مَنْ هُمُ الْمُسْتَضْعَفُونَ؟",
+   "tEn": "1. Who were the weak?",
+   "p": [
+    "لَمَّا أَسْلَمَ النَّاسُ فِي مَكَّةَ كَانَ فِيهِمُ الشَّرِيفُ وَالضَّعِيفُ، فَأَمَّا مَنْ لَهُ قَبِيلَةٌ تَمْنَعُهُ فَكَانَ يُحْمَى،",
+    "وَأَمَّا الْعَبِيدُ وَالْمَوَالِي وَالْفُقَرَاءُ فَلَمْ يَكُنْ لَهُمْ مَنْ يَحْمِيهِمْ.",
+    "فَكَانَ أَشَدُّ الْبَلَاءِ عَلَيْهِمْ، وَلِهَذَا قَامَتْ كُلُّ قَبِيلَةٍ تُعَذِّبُ مَنْ دَانَ مِنْهَا بِالْإِسْلَامِ،",
+    "وَمَنْ لَمْ يَكُنْ لَهُ قَبِيلَةٌ أَجْرَى عَلَيْهِ الْأَوْبَاشُ وَالسَّادَةُ أَلْوَانًا مِنَ الْإِضْطِهَادِ."
+   ],
+   "pEn": [
+    "When people accepted Islam in Mecca there were among them the noble and the weak; whoever had a clan to protect him was protected,",
+    "but slaves, freed clients and the poor had no one to protect them.",
+    "So the trial was harshest upon them; each tribe tortured those of its own who had entered Islam,",
+    "and against those with no tribe the rabble and the chiefs carried out many kinds of persecution."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76"
+   ]
+  },
+  {
+   "t": "٢. بِلَالٌ وَالْحَبْلُ وَالْجِبَالُ",
+   "tEn": "2. Bilal, the rope and the mountains",
+   "p": [
+    "كَانَ بِلَالٌ رَضِيَ اللهُ عَنْهُ مَوْلًى لِأُمَيَّةَ بْنِ خَلَفٍ الْجُمَحِيِّ،",
+    "فَكَانَ أُمَيَّةُ يَضَعُ فِي عُنُقِهِ حَبْلًا ثُمَّ يُسْلِمُهُ إِلَى الصِّبْيَانِ،",
+    "فَيَطُوفُونَ بِهِ فِي جِبَالِ مَكَّةَ حَتَّى يَظْهَرَ أَثَرُ الْحَبْلِ فِي عُنُقِهِ.",
+    "وَكَانَ بِلَالٌ يَقُولُ فِي ذَلِكَ: أَحَدٌ، أَحَدٌ. يُرِيدُ أَنَّ اللهَ وَاحِدٌ لَا شَرِيكَ لَهُ، فَلَمْ يُبْطِلِ الْعَذَابُ تَوْحِيدَهُ."
+   ],
+   "pEn": [
+    "Bilal, may Allah be pleased with him, was a freed client of Umayyah ibn Khalaf al-Jumahi;",
+    "Umayyah would put a rope around his neck and hand him to the boys,",
+    "who dragged him around the mountains of Mecca until the mark of the rope showed on his neck.",
+    "Bilal would say during that: One, One, meaning that Allah is one with no partner, and the torture did not cancel his belief in His oneness."
+   ],
+   "pSrc": [
+    "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340",
+    "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340",
+    "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340",
+    "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340"
+   ]
+  },
+  {
+   "t": "٣. أَبُو بَكْرٍ يَشْتَرِيهِ وَيُعْتِقُهُ",
+   "tEn": "3. Abu Bakr buys and frees him",
+   "p": [
+    "لَمَّا رَأَى أَبُو بَكْرٍ الصِّدِّيقُ رَضِيَ اللهُ عَنْهُ عَذَابَ بِلَالٍ اشْتَرَاهُ مِنْ أُمَيَّةَ بِغُلَامٍ أَسْوَدَ،",
+    "وَقِيلَ بِسَبْعِ أَوَاقٍ، ثُمَّ أَعْتَقَهُ فِي اللهِ.",
+    "فَكَانَ ذَلِكَ أَوَّلَ فَرَجٍ لِبِلَالٍ،",
+    "وَكَانَ مِنْ ذَلِكَ الْيَوْمِ خَادِمَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَأَوَّلَ مَنْ أَذَّنَ لِلْمُسْلِمِينَ."
+   ],
+   "pEn": [
+    "When Abu Bakr al-Siddiq, may Allah be pleased with him, saw Bilal's torture, he bought him from Umayyah for a black slave,",
+    "or it was said for seven ounces, and then freed him for the sake of Allah.",
+    "That was the first relief for Bilal;",
+    "from that day he was the servant of the Messenger of Allah, peace be upon him, and the first to call the Muslims to prayer."
+   ],
+   "pSrc": [
+    "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340",
+    "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٩||https://shamela.ws/book/9820/77",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٩||https://shamela.ws/book/9820/77"
+   ]
+  },
+  {
+   "t": "٤. عَمَّارٌ وَأَهْلُهُ فِي الرَّمْضَاءِ",
+   "tEn": "4. Ammar and his family in the scorching ground",
+   "p": [
+    "وَكَانَ عَمَّارُ بْنُ يَاسِرٍ رَضِيَ اللهُ عَنْهُ مَوْلًى لِبَنِي مَخْزُومٍ، أَسْلَمَ هُوَ وَأَبُوهُ يَاسِرٌ وَأُمُّهُ سُمَيَّةُ.",
+    "فَكَانَ الْمُشْرِكُونَ، وَعَلَى رَأْسِهِمْ أَبُو جَهْلٍ، يُخْرِجُونَهُمْ إِلَى الْأَبْطَحِ إِذَا حَمِيَتِ الرَّمْضَاءُ، فَيُعَذِّبُونَهُمْ بِحَرِّهَا،",
+    "وَمَرَّ بِهِمُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: صَبْرًا آلَ يَاسِرٍ، فَإِنَّ مَوْعِدَكُمُ الْجَنَّةُ."
+   ],
+   "pEn": [
+    "Ammar ibn Yasir, may Allah be pleased with him, was a freed client of Banu Makhzum; he, his father Yasir and his mother Sumayyah accepted Islam.",
+    "The idolaters, headed by Abu Jahl, would bring them out to the valley when the ground grew hot and torture them with its heat,",
+    "and the Prophet, peace be upon him, passed by them and said: be patient, family of Yasir, for your appointment is Paradise."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٩||https://shamela.ws/book/9820/77",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٩||https://shamela.ws/book/9820/77",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٩||https://shamela.ws/book/9820/77"
+   ]
+  },
+  {
+   "t": "٥. سُمَيَّةُ أَوَّلُ شَهِيدَةٍ",
+   "tEn": "5. Sumayyah, the first martyr",
+   "p": [
+    "مَاتَ يَاسِرٌ رَضِيَ اللهُ عَنْهُ فِي الْعَذَابِ،",
+    "وَطَعَنَ أَبُو جَهْلٍ سُمَيَّةَ رَضِيَ اللهُ عَنْهَا بِحَرْبَةٍ فَمَاتَتْ، وَهِيَ أَوَّلُ شَهِيدَةٍ فِي الْإِسْلَامِ.",
+    "فَكَانَتْ هَذِهِ الْأُسْرَةُ الْكَرِيمَةُ أَوَّلَ أُسْرَةٍ قُتِلَ أَبُوهَا وَأُمُّهَا وَابْنُهَا فِي سَبِيلِ اللهِ،",
+    "وَقَدْ ثَبَتَ عَمَّارٌ بَعْدَهُمَا عَلَى الْإِسْلَامِ حَتَّى قُتِلَ فِي صِفِّينَ."
+   ],
+   "pEn": [
+    "Yasir, may Allah be pleased with him, died under the torture,",
+    "and Abu Jahl struck Sumayyah, may Allah be pleased with her, with a spear and she died; she was the first martyr in Islam.",
+    "This noble family was the first whose father, mother and son were killed in the way of Allah,",
+    "and Ammar remained firm on Islam after them until he was killed at Siffin."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٩||https://shamela.ws/book/9820/77",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٩||https://shamela.ws/book/9820/77",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٩||https://shamela.ws/book/9820/77",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٩||https://shamela.ws/book/9820/77"
+   ]
+  },
+  {
+   "t": "٦. خَبَّابٌ وَغَيْرُهُ",
+   "tEn": "6. Khabbab and others",
+   "p": [
+    "وَكَانَ خَبَّابُ بْنُ الْأَرَتِّ رَضِيَ اللهُ عَنْهُ مَوْلًى لِأُمِّ أَنْمَارٍ،",
+    "فَكَانَ الْمُشْرِكُونَ يَأْخُذُونَ بِشَعْرِ رَأْسِهِ فَيَجْذِبُونَهُ، وَيَضْطَجِعُونَهُ عَلَى فَحْمٍ مُلْتَهِبٍ ثُمَّ يَضَعُونَ عَلَيْهِ حَجَرًا حَتَّى لَا يَسْتَطِيعَ الْقِيَامَ.",
+    "وَكَانَ أَبُو فَكِيهَةَ يُشَدُّ فِي رِجْلِهِ الْحَبْلُ ثُمَّ يُجَرُّ عَلَى الْأَرْضِ،",
+    "وَكَانَتْ زَنِيرَةُ وَالنَّهْدِيَّةُ وَابْنَتُهَا وَأُمُّ عَبِيسٍ إِمَاءً أَسْلَمْنَ فَعُذِّبْنَ، فَأَعْتَقَهُنَّ أَبُو بَكْرٍ رَضِيَ اللهُ عَنْهُ."
+   ],
+   "pEn": [
+    "Khabbab ibn al-Aratt, may Allah be pleased with him, was a freed client of Umm Anmar;",
+    "the idolaters would take him by the hair and pull him, lay him on burning coals and put a stone on him so that he could not rise.",
+    "Abu Fakihah had a rope tied to his leg and was dragged on the ground, and Zanirah,",
+    "al-Nahdiyyah and her daughter and Umm Ubays were slave women who accepted Islam and were tortured, so Abu Bakr, may Allah be pleased with him, freed them."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٩||https://shamela.ws/book/9820/77",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٩||https://shamela.ws/book/9820/77",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٠||https://shamela.ws/book/9820/78",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٠||https://shamela.ws/book/9820/78"
+   ]
+  },
+  {
+   "t": "٧. مَنْزِلَةُ بِلَالٍ",
+   "tEn": "7. The rank of Bilal",
+   "p": [
+    "رَفَعَ اللهُ بِلَالًا بَعْدَ الْعَذَابِ، فَكَانَ مُؤَذِّنَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ،",
+    "وَقَالَ لَهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: إِنِّي سَمِعْتُ دَفَّ نَعْلَيْكَ بَيْنَ يَدَيَّ فِي الْجَنَّةِ.",
+    "فَكَانَ صَبْرُهُ عَلَى الْعَذَابِ سَبَبًا لِرِفْعَتِهِ،",
+    "وَهَذَا وَعْدُ اللهِ لِلصَّابِرِينَ: ﴿أَحَسِبَ النَّاسُ أَنْ يُتْرَكُوا أَنْ يَقُولُوا آمَنَّا وَهُمْ لَا يُفْتَنُونَ﴾."
+   ],
+   "pEn": [
+    "Allah raised Bilal after the torture: he became the caller to prayer of the Messenger of Allah, peace be upon him,",
+    "and the Prophet, peace be upon him, said to him: I heard the sound of your sandals before me in Paradise.",
+    "His patience under torture was a cause of his elevation,",
+    "and this is Allah's promise to the patient: Do people think they will be left to say we believe and not be tried?"
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ١١٤٩ — صَحِيحٌ||https://sunnah.com/bukhari:1149",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ١١٤٩ — صَحِيحٌ||https://sunnah.com/bukhari:1149",
+    "سُورَةُ الْعَنْكَبُوتِ، الْآيَةُ ٢||https://quran.com/29/2",
+    "سُورَةُ الْعَنْكَبُوتِ، الْآيَةُ ٢||https://quran.com/29/2"
+   ]
+  },
+  {
+   "t": "٨. مَاذَا نَتَعَلَّمُ؟",
+   "tEn": "8. What we learn",
+   "p": [
+    "تَعَلَّمْنَا أَنَّ الْإِيمَانَ لَا يُقَاسُ بِالْقُوَّةِ وَلَا بِالْمَالِ، فَالْمُسْتَضْعَفُونَ كَانُوا أَسْبَقَ النَّاسِ إِلَى الْإِسْلَامِ وَأَثْبَتَهُمْ عَلَيْهِ.",
+    "وَتَعَلَّمْنَا مِنْ أَبِي بَكْرٍ رَضِيَ اللهُ عَنْهُ أَنَّ الْمَالَ يُسْتَعْمَلُ فِي تَخْلِيصِ الْمُسْتَضْعَفِينَ،",
+    "وَأَنَّ الرَّحْمَةَ بِهِمْ مِنْ أَعْظَمِ الْقُرَبِ إِلَى اللهِ."
+   ],
+   "pEn": [
+    "We learn that faith is not measured by strength or wealth: the weak were the first to accept Islam and the firmest in it.",
+    "And we learn from Abu Bakr, may Allah be pleased with him, that wealth is used to free the weak,",
+    "and that mercy to them is among the greatest acts of drawing near to Allah."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340",
+    "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340"
+   ]
+  }
+ ],
+ "ayahs": [
+  {
+   "key": "29:2",
+   "matnEn": "Do people think that they will be left to say, 'We believe,' and they will not be tried?",
+   "tafsir": "الْإِيمَانُ يُخْتَبَرُ بِالْبَلَاءِ، فَلَا يُتْرَكُ النَّاسُ بِمُجَرَّدِ الدَّعْوَى، وَقَدِ ابْتُلِيَ الْمُسْتَضْعَفُونَ فَثَبَتُوا.",
+   "tafsirEn": "Faith is tested by trial; people are not left with a mere claim, and the weak were tried and stood firm."
+  }
+ ],
+ "hadiths": [
+  {
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ١١٤٩",
+   "grade": "الدَّرَجَةُ: صَحِيحٌ — أَخْرَجَهُ الْبُخَارِيُّ",
+   "matn": "عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ: أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ لِبِلَالٍ عِنْدَ صَلَاةِ الْفَجْرِ: يَا بِلَالُ، حَدِّثْنِي بِأَرْجَى عَمَلٍ عَمِلْتَهُ فِي الْإِسْلَامِ، فَإِنِّي سَمِعْتُ دَفَّ نَعْلَيْكَ بَيْنَ يَدَيَّ فِي الْجَنَّةِ. فَقَالَ: مَا عَمِلْتُ عَمَلًا أَرْجَى عِنْدِي مِنْ أَنِّي لَمْ أَتَطَهَّرْ طَهُورًا فِي سَاعَةٍ مِنْ لَيْلٍ وَلَا نَهَارٍ إِلَّا صَلَّيْتُ بِذَلِكَ الطُّهُورِ مَا كُتِبَ لِي أَنْ أُصَلِّيَ.",
+   "matnEn": "Abu Hurayrah, may Allah be pleased with him, reported that at the Fajr prayer the Prophet, peace be upon him, said to Bilal: O Bilal, tell me of the deed you hope for most in Islam, for I heard the sound of your sandals before me in Paradise. He said: I have done no deed more hopeful to me than that whenever I purified myself in any hour of night or day I prayed with that purification as much as was written for me.",
+   "sharh": "فِيهِ مَنْزِلَةُ بِلَالٍ بَعْدَ بَلَائِهِ، وَفِيهِ فَضْلُ الْمُحَافَظَةِ عَلَى الطَّهَارَةِ وَالصَّلَاةِ، وَفِيهِ أَنَّ اللهَ يُعَوِّضُ الصَّابِرِينَ خَيْرًا فِي الدُّنْيَا وَالْآخِرَةِ.",
+   "sharhEn": "In it is the rank of Bilal after his trial, the merit of keeping purity and prayer, and that Allah compensates the patient with good in this world and the next."
+  }
+ ],
+ "sharh": [
+  "هَذَا الدَّرْسُ يُبَيِّنُ تَعْذِيبَ الْمُشْرِكِينَ لِلْمُسْتَضْعَفِينَ، وَهُمُ الْعَبِيدُ وَالْمَوَالِي وَالْفُقَرَاءُ الَّذِينَ لَا قَبِيلَةَ لَهُمْ تَحْمِيهِمْ.",
+  "فَبِلَالٌ رَضِيَ اللهُ عَنْهُ كَانَ أُمَيَّةُ بْنُ خَلَفٍ يَضَعُ الْحَبْلَ فِي عُنُقِهِ وَيُسْلِمُهُ لِلصِّبْيَانِ يُطَوِّفُونَ بِهِ جِبَالَ مَكَّةَ، وَهُوَ يَقُولُ: أَحَدٌ، أَحَدٌ. حَتَّى اشْتَرَاهُ أَبُو بَكْرٍ وَأَعْتَقَهُ.",
+  "وَعَمَّارٌ وَأَبُوهُ وَأُمُّهُ عُذِّبُوا فِي حَرِّ الرَّمْضَاءِ، فَقَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: صَبْرًا آلَ يَاسِرٍ، فَإِنَّ مَوْعِدَكُمُ الْجَنَّةُ. وَمَاتَ يَاسِرٌ فِي الْعَذَابِ، وَقُتِلَتْ سُمَيَّةُ فَكَانَتْ أَوَّلَ شَهِيدَةٍ فِي الْإِسْلَامِ.",
+  "وَكَذَلِكَ عُذِّبَ خَبَّابٌ وَأَبُو فَكِيهَةَ وَزَنِيرَةُ وَغَيْرُهُمْ، ثُمَّ أَعْتَقَ أَبُو بَكْرٍ مَنْ أَعْتَقَ، وَرَفَعَ اللهُ بِلَالًا حَتَّى سَمِعَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ دَفَّ نَعْلَيْهِ فِي الْجَنَّةِ."
+ ],
+ "sharhEn": [
+  "This lesson shows the idolaters' torture of the weak: slaves, freed clients and the poor who had no clan to protect them.",
+  "Bilal, may Allah be pleased with him, had a rope put around his neck by Umayyah ibn Khalaf and was handed to the boys who dragged him around the mountains of Mecca while he said: One, One, until Abu Bakr bought him and freed him.",
+  "Ammar with his father and mother were tortured in the heat of the scorching ground, and the Prophet, peace be upon him, said: be patient, family of Yasir, for your appointment is Paradise. Yasir died under the torture and Sumayyah was killed, becoming the first martyr in Islam.",
+  "Khabbab, Abu Fakihah, Zanirah and others were tortured too; then Abu Bakr freed whom he freed, and Allah raised Bilal until the Prophet, peace be upon him, heard the sound of his sandals in Paradise."
+ ],
+ "sharhSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+  "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٩||https://shamela.ws/book/9820/77",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ١١٤٩ — صَحِيحٌ||https://sunnah.com/bukhari:1149"
+ ],
+ "benefits": [
+  "أَشَدُّ النَّاسِ بَلَاءً كَانُوا الْمُسْتَضْعَفِينَ، وَهُمْ أَسْبَقُ النَّاسِ إِلَى الْإِسْلَامِ.",
+  "بِلَالٌ ثَبَتَ عَلَى التَّوْحِيدِ وَهُوَ يُعَذَّبُ وَيَقُولُ: أَحَدٌ، أَحَدٌ.",
+  "أَبُو بَكْرٍ اشْتَرَى بِلَالًا وَأَعْتَقَهُ، وَأَعْتَقَ غَيْرَهُ مِنَ الْمُسْتَضْعَفِينَ.",
+  "سُمَيَّةُ رَضِيَ اللهُ عَنْهَا أَوَّلُ شَهِيدَةٍ فِي الْإِسْلَامِ.",
+  "النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَشَّرَ آلَ يَاسِرٍ بِالْجَنَّةِ.",
+  "اللهُ رَفَعَ بِلَالًا حَتَّى سَمِعَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ دَفَّ نَعْلَيْهِ فِي الْجَنَّةِ."
+ ],
+ "benefitsEn": [
+  "The most severely tried were the weak, and they were the first to accept Islam.",
+  "Bilal stood firm on the oneness of Allah while tortured, saying: One, One.",
+  "Abu Bakr bought Bilal and freed him, and freed others of the weak.",
+  "Sumayyah, may Allah be pleased with her, was the first martyr in Islam.",
+  "The Prophet, peace be upon him, gave the family of Yasir the good news of Paradise.",
+  "Allah raised Bilal until the Prophet, peace be upon him, heard the sound of his sandals in Paradise."
+ ],
+ "benefitsSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+  "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340",
+  "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٩||https://shamela.ws/book/9820/77",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٩||https://shamela.ws/book/9820/77",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ١١٤٩ — صَحِيحٌ||https://sunnah.com/bukhari:1149"
+ ],
+ "tarbiya": [
+  "أُثْبِتُ عَلَى دِينِي وَلَوْ سَخِرَ مِنِّي النَّاسُ، كَمَا ثَبَتَ بِلَالٌ وَهُوَ يُعَذَّبُ.",
+  "أَرْحَمُ الْفُقَرَاءَ وَالضُّعَفَاءَ، وَأُعِينُهُمْ بِمَا أَقْدِرُ عَلَيْهِ.",
+  "أَشْكُرُ اللهَ عَلَى نِعْمَةِ الْحُرِّيَّةِ وَالْأَمْنِ، وَأَدْعُو لِمَنْ يُعَانِي الظُّلْمَ.",
+  "أَعْلَمُ أَنَّ الْأَجْرَ عِنْدَ اللهِ لِلصَّابِرِينَ، وَأَنَّ الشِّدَّةَ تَنْتَهِي وَالثَّوَابَ يَبْقَى."
+ ],
+ "tarbiyaEn": [
+  "I stand firm on my religion even if people mock me, as Bilal stood firm while being tortured.",
+  "I show mercy to the poor and the weak and help them as much as I can.",
+  "I thank Allah for the blessing of freedom and safety, and I pray for those who suffer oppression.",
+  "I know that the reward with Allah is for the patient, and that hardship ends while the reward remains."
+ ],
+ "tarbiyaSrc": [
+  "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340",
+  "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+  "سُورَةُ الْعَنْكَبُوتِ، الْآيَةُ ٢||https://quran.com/29/2"
+ ],
+ "questions": [
+  [
+   "مَنْ كَانَ أَشَدَّ النَّاسِ بَلَاءً فِي أَوَّلِ الْإِسْلَامِ؟",
+   "الْمُسْتَضْعَفُونَ: الْعَبِيدُ وَالْمَوَالِي وَالْفُقَرَاءُ.",
+   "Who were the most severely tried in early Islam?",
+   "The weak: slaves, freed clients and the poor."
+  ],
+  [
+   "لِمَنْ كَانَ بِلَالٌ مَوْلًى؟",
+   "لِأُمَيَّةَ بْنِ خَلَفٍ الْجُمَحِيِّ.",
+   "To whom was Bilal a freed client?",
+   "To Umayyah ibn Khalaf al-Jumahi."
+  ],
+  [
+   "كَيْفَ كَانُوا يُعَذِّبُونَ بِلَالًا؟",
+   "يَضَعُونَ الْحَبْلَ فِي عُنُقِهِ وَيُطَوِّفُونَ بِهِ فِي جِبَالِ مَكَّةَ.",
+   "How did they torture Bilal?",
+   "They put a rope around his neck and dragged him around the mountains of Mecca."
+  ],
+  [
+   "مَاذَا كَانَ يَقُولُ بِلَالٌ فِي الْعَذَابِ؟",
+   "أَحَدٌ، أَحَدٌ.",
+   "What did Bilal say under torture?",
+   "One, One."
+  ],
+  [
+   "مَنْ اشْتَرَى بِلَالًا وَأَعْتَقَهُ؟",
+   "أَبُو بَكْرٍ الصِّدِّيقُ رَضِيَ اللهُ عَنْهُ.",
+   "Who bought Bilal and freed him?",
+   "Abu Bakr al-Siddiq, may Allah be pleased with him."
+  ],
+  [
+   "أَيْنَ عُذِّبَ عَمَّارٌ وَأَهْلُهُ؟",
+   "فِي الْأَبْطَحِ فِي حَرِّ الرَّمْضَاءِ.",
+   "Where were Ammar and his family tortured?",
+   "In the valley in the heat of the scorching ground."
+  ],
+  [
+   "مَاذَا قَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لِآلِ يَاسِرٍ؟",
+   "قَالَ: صَبْرًا آلَ يَاسِرٍ، فَإِنَّ مَوْعِدَكُمُ الْجَنَّةُ.",
+   "What did the Prophet, peace be upon him, say to the family of Yasir?",
+   "He said: be patient, family of Yasir, for your appointment is Paradise."
+  ],
+  [
+   "مَنْ أَوَّلُ شَهِيدَةٍ فِي الْإِسْلَامِ؟",
+   "سُمَيَّةُ رَضِيَ اللهُ عَنْهَا.",
+   "Who was the first martyr in Islam?",
+   "Sumayyah, may Allah be pleased with her."
+  ],
+  [
+   "كَيْفَ كَانَ عَذَابُ خَبَّابٍ؟",
+   "يَجْذِبُونَهُ مِنْ شَعْرِهِ وَيَضْطَجِعُ عَلَى فَحْمٍ مُلْتَهِبٍ وَيُوضَعُ عَلَيْهِ حَجَرٌ.",
+   "How was Khabbab tortured?",
+   "They pulled him by his hair, laid him on burning coals and put a stone on him."
+  ],
+  [
+   "مَاذَا قَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لِبِلَالٍ عَنْ نَعْلَيْهِ؟",
+   "قَالَ: إِنِّي سَمِعْتُ دَفَّ نَعْلَيْكَ بَيْنَ يَدَيَّ فِي الْجَنَّةِ.",
+   "What did the Prophet, peace be upon him, say to Bilal about his sandals?",
+   "He said: I heard the sound of your sandals before me in Paradise."
+  ]
+ ],
+ "apply": "أُثْبِتُ عَلَى دِينِي، وَأَرْحَمُ الضُّعَفَاءَ وَأُعِينُهُمْ، وَأَشْكُرُ اللهَ عَلَى نِعْمَةِ الْحُرِّيَّةِ وَالْأَمْنِ.",
+ "applyEn": "I stand firm on my religion, I show mercy to the weak and help them, and I thank Allah for the blessing of freedom and safety.",
+ "homework": "اكْتُبْ ثَلَاثَةَ أَسْطُرٍ: كَيْفَ عُذِّبَ بِلَالٌ؟ وَمَنْ أَعْتَقَهُ؟ وَمَنْ أَوَّلُ شَهِيدَةٍ فِي الْإِسْلَامِ؟",
+ "homeworkEn": "Write three lines: how was Bilal tortured, who freed him, and who was the first martyr in Islam?",
+ "parentCard": "تَعَلَّمَ الطِّفْلُ أَنَّ الْمُسْتَضْعَفِينَ عُذِّبُوا فِي أَوَّلِ الْإِسْلَامِ، وَأَنَّ بِلَالًا ثَبَتَ وَأَعْتَقَهُ أَبُو بَكْرٍ، وَأَنَّ سُمَيَّةَ أَوَّلُ شَهِيدَةٍ فِي الْإِسْلَامِ.",
+ "parentCardEn": "The child learned that the weak were tortured in early Islam, that Bilal stood firm and Abu Bakr freed him, and that Sumayyah was the first martyr in Islam.",
+ "refs": [
+  "سُورَةُ الْعَنْكَبُوتِ، الْآيَةُ ٢||https://quran.com/29/2",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ١١٤٩||https://sunnah.com/bukhari:1149",
+  "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٩||https://shamela.ws/book/9820/77"
+ ],
+ "refsEn": [
+  "Al-Ankabut, verse 2",
+  "Sahih al-Bukhari, hadith 1149",
+  "Ibn Hisham's Sira, 1/317",
+  "Ar-Rahiq al-Makhtum, page 79"
+ ],
+ "mindq": [
+  {
+   "q": "لِمَاذَا كَانَ الْعَذَابُ أَشَدَّ عَلَى الْمُسْتَضْعَفِينَ، وَمَا دَرْسُنَا مِنْ ذَلِكَ؟",
+   "qEn": "Why was the torture harsher on the weak, and what do we learn from that?",
+   "a": "لِأَنَّهُمْ لَا يَجِدُونَ مَنْ يَحْمِيهِمْ، فَكَانُوا أَقْرَبَ إِلَى الْقَتْلِ وَالتَّعْذِيبِ. وَدَرْسُنَا: أَنَّ الْإِيمَانَ لَيْسَ لِأَصْحَابِ الْقُوَّةِ وَحْدَهُمْ، وَأَنَّ أَعْظَمَ الْأَجْرِ لِمَنْ أَشَدَّ بَلَاءً، وَأَنَّ عَلَيْنَا أَنْ نَحْمِيَ الضَّعِيفَ.",
+   "aEn": "Because they found no one to protect them, so they were closest to killing and torture. Our lesson: faith is not only for the strong, the greatest reward is for the most severely tried, and we must protect the weak.",
+   "src": "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76"
+  },
+  {
+   "q": "مَا دَلَالَةُ قَوْلِ بِلَالٍ «أَحَدٌ أَحَدٌ» وَهُوَ يُعَذَّبُ؟",
+   "qEn": "What does Bilal's saying 'One, One' while being tortured show?",
+   "a": "يَدُلُّ عَلَى أَنَّ التَّوْحِيدَ كَانَ قَدْ وَصَلَ إِلَى قَلْبِهِ فَلَمْ يَقْدِرْ عَذَابٌ أَنْ يُخْرِجَهُ مِنْهُ، وَأَنَّ الْأَلَمَ لَا يُغَيِّرُ مَا فِي الْقَلْبِ إِذَا كَانَ يَقِينًا، وَأَنَّ ذِكْرَ اللهِ سَبَبُ الثَّبَاتِ عِنْدَ الشِّدَّةِ.",
+   "aEn": "It shows that the oneness of Allah had reached his heart so that no torture could remove it, that pain does not change what is in the heart when it is certainty, and that remembering Allah is a cause of steadfastness in hardship.",
+   "src": "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340"
+  },
+  {
+   "q": "كَيْفَ يَكُونُ الْمَالُ سَبِيلًا لِنُصْرَةِ الْمُسْتَضْعَفِينَ كَمَا فَعَلَ أَبُو بَكْرٍ؟",
+   "qEn": "How is wealth a way to support the weak as Abu Bakr did?",
+   "a": "بِأَنْ يُصْرَفَ فِي تَحْرِيرِ الْمَظْلُومِينَ وَإِعَانَةِ الْمُحْتَاجِينَ، فَالْمَالُ نِعْمَةٌ يُسْأَلُ عَنْهَا صَاحِبُهُ. وَقَدِ اشْتَرَى أَبُو بَكْرٍ بِلَالًا وَغَيْرَهُ فَأَعْتَقَهُمْ، فَكَانَ مَالُهُ فِدَاءً لِلْمُسْتَضْعَفِينَ.",
+   "aEn": "By spending it to free the oppressed and help the needy, for wealth is a blessing its owner is asked about. Abu Bakr bought Bilal and others and freed them, so his wealth was a ransom for the weak.",
+   "src": "سِيرَةُ ابْنِ هِشَامٍ، ١/٣١٧||https://shamela.ws/book/23833/340"
+  },
+  {
+   "q": "كَيْفَ نُعَلِّمُ أَطْفَالَنَا الشُّكْرَ عَلَى نِعْمَةِ الْأَمْنِ وَالْحُرِّيَّةِ؟",
+   "qEn": "How do we teach our children gratitude for the blessing of safety and freedom?",
+   "a": "بِأَنْ نُخْبِرَهُمْ كَيْفَ كَانَ الْمُسْلِمُونَ يُعَذَّبُونَ فِي مَكَّةَ وَهُمْ لَا يَشْكُونَ، وَنُقَارِنَ بَيْنَ حَالِهِمْ وَحَالِنَا، فَيَعْلَمُ الطِّفْلُ أَنَّ هَذِهِ النِّعْمَةَ مِنَ اللهِ، وَيَدْعُو لِمَنْ يَظْلِمُهُ النَّاسُ فِي بِلَادِهِ.",
+   "aEn": "By telling them how the Muslims were tortured in Mecca and complained not, comparing their state with ours, so the child knows this blessing is from Allah and prays for those whom people oppress in his land.",
+   "src": "اسْتِنْبَاطًا مِنَ السِّيرَةِ||"
+  }
+ ]
+}

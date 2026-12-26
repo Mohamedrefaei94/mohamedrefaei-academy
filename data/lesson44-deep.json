@@ -1,0 +1,411 @@
+{
+ "n": 44,
+ "title": "ابْتِدَاءُ فَرْضِ الصَّلَاة",
+ "titleEn": "The Beginning of the Obligation of Prayer",
+ "subtitle": "الدَّرْسُ الرَّابِعُ وَالْأَرْبَعُونَ · الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitAr": "الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitEn": "Unit 2: The Beginning of the Call and the Pledges",
+ "intro": "كَانَ فِي أَوَائِلِ مَا نَزَلَ الْأَمْرُ بِالصَّلَاةِ، فَفَرَضَ اللهُ فِي أَوَّلِ الْإِسْلَامِ صَلَاةَ رَكْعَتَيْنِ بِالْغَدَاةِ وَرَكْعَتَيْنِ بِالْعَشِيِّ، وَعَلَّمَ جِبْرِيلُ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْوُضُوءَ وَالصَّلَاةَ، وَكَانَ الْمُسْلِمُونَ يُصَلُّونَ فِي الشِّعَابِ سِرًّا مِنْ قُرَيْشٍ.",
+ "introEn": "Among the first things revealed was the command to pray. Allah made obligatory at the beginning of Islam two rak'ahs in the morning and two in the evening, Gabriel taught the Prophet, peace be upon him, ablution and prayer, and the Muslims prayed in the mountain paths in secret from Quraysh.",
+ "vocab": [
+  [
+   "فَرْض",
+   "مَا أَوْجَبَهُ اللهُ",
+   "a duty Allah has made binding",
+   "obligation"
+  ],
+  [
+   "رَكْعَة",
+   "مَا يَشْتَمِلُ عَلَى قِيَامٍ وَرُكُوعٍ وَسُجُودٍ",
+   "one standing, bowing and prostrating in the prayer",
+   "rakah"
+  ],
+  [
+   "غَدَاة",
+   "أَوَّلُ النَّهَارِ",
+   "the first part of the day",
+   "morning"
+  ],
+  [
+   "عَشِيّ",
+   "آخِرُ النَّهَارِ",
+   "the last part of the day",
+   "evening"
+  ],
+  [
+   "وُضُوء",
+   "الطَّهَارَةُ بِالْمَاءِ قَبْلَ الصَّلَاةِ",
+   "washing with water to be clean before prayer",
+   "ablution"
+  ],
+  [
+   "شِعَاب",
+   "الطُّرُقُ بَيْنَ الْجِبَالِ",
+   "narrow ways running between mountains",
+   "mountain paths"
+  ],
+  [
+   "إِسْرَاء",
+   "الْمَسِيرُ بِالنَّبِيِّ لَيْلًا إِلَى الْمَسْجِدِ الْأَقْصَى",
+   "the night carrying of the Prophet to the Farthest Mosque",
+   "night journey"
+  ],
+  [
+   "صِلَة",
+   "الرَّابِطَةُ بَيْنَ الْعَبْدِ وَرَبِّهِ",
+   "the tie that joins a servant to his Lord",
+   "connection"
+  ],
+  [
+   "حَضَر",
+   "الْإِقَامَةُ فِي الْبَلَدِ",
+   "staying and living in a place",
+   "residence"
+  ],
+  [
+   "تَسْبِيح",
+   "تَنْزِيهُ اللهِ وَالثَّنَاءُ عَلَيْهِ",
+   "declaring Allah free of every fault and praising Him",
+   "glorification"
+  ]
+ ],
+ "elements": [
+  {
+   "t": "١. أَوَّلُ مَا فُرِضَ مِنَ الصَّلَاةِ",
+   "tEn": "1. The first prayer made obligatory",
+   "p": [
+    "كَانَ فِي أَوَائِلِ مَا نَزَلَ الْأَمْرُ بِالصَّلَاةِ، فَفَرَضَ اللهُ فِي أَوَّلِ الْإِسْلَامِ الصَّلَاةَ رَكْعَتَيْنِ بِالْغَدَاةِ وَرَكْعَتَيْنِ بِالْعَشِيِّ.",
+    "فَكَانَ الْمُسْلِمُونَ يُصَلُّونَ فِي أَوَّلِ النَّهَارِ وَفِي آخِرِهِ،",
+    "وَهَذَا هُوَ مَعْنَى قَوْلِهِ تَعَالَى: ﴿وَسَبِّحْ بِحَمْدِ رَبِّكَ بِالْعَشِيِّ وَالْإِبْكَارِ﴾."
+   ],
+   "pEn": [
+    "Among the first things revealed was the command to pray; Allah made obligatory at the beginning of Islam two rak'ahs in the morning and two in the evening.",
+    "So the Muslims prayed at the start of the day and at its end,",
+    "and this is the meaning of His saying: and glorify the praise of your Lord in the evening and the morning."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٦||https://shamela.ws/book/9820/64",
+    "سُورَةُ غَافِرٍ، الْآيَةُ ٥٥||https://quran.com/40/55",
+    "سُورَةُ غَافِرٍ، الْآيَةُ ٥٥||https://quran.com/40/55"
+   ]
+  },
+  {
+   "t": "٢. جِبْرِيلُ يُعَلِّمُ الْوُضُوءَ وَالصَّلَاةَ",
+   "tEn": "2. Gabriel teaches ablution and prayer",
+   "p": [
+    "رَوَى الْعُلَمَاءُ عَنْ زَيْدِ بْنِ حَارِثَةَ رَضِيَ اللهُ عَنْهُ:",
+    "أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي أَوَّلِ مَا أُوحِيَ إِلَيْهِ أَتَاهُ جِبْرِيلُ فَعَلَّمَهُ الْوُضُوءَ.",
+    "فَلَمَّا فَرَغَ مِنَ الْوُضُوءِ أَخَذَ غَرْفَةً مِنْ مَاءٍ فَنَضَحَ بِهَا فَرْجَهُ،",
+    "فَكَانَ ذَلِكَ مِنْ أَوَّلِ مَا عُلِّمَ مِنْ طَهَارَةِ الصَّلَاةِ."
+   ],
+   "pEn": [
+    "The scholars reported from Zayd ibn Harithah, may Allah be pleased with him,",
+    "that at the beginning of what was revealed to the Messenger of Allah, peace be upon him, Gabriel came to him and taught him ablution.",
+    "When he finished the ablution he took a handful of water and sprinkled it on his private part,",
+    "and that was among the first of what was taught of the purification for prayer."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٧||https://shamela.ws/book/9820/65",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٧||https://shamela.ws/book/9820/65",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٧||https://shamela.ws/book/9820/65",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٧||https://shamela.ws/book/9820/65"
+   ]
+  },
+  {
+   "t": "٣. كَانُوا يُصَلُّونَ قَبْلَ الْإِسْرَاءِ",
+   "tEn": "3. They prayed before the night journey",
+   "p": [
+    "قَالَ الْحَافِظُ ابْنُ حَجَرٍ: كَانَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَبْلَ الْإِسْرَاءِ يُصَلِّي قَطْعًا، وَكَذَلِكَ أَصْحَابُهُ.",
+    "وَقَدِ اخْتَلَفَ الْعُلَمَاءُ: هَلْ فُرِضَ قَبْلَ الصَّلَوَاتِ الْخَمْسِ صَلَاةٌ أُخْرَى أَمْ لَا؟ وَالَّذِي عَلَيْهِ الْأَكْثَرُ أَنَّ الصَّلَاةَ كَانَتْ رَكْعَتَيْنِ بِالْغَدَاةِ وَرَكْعَتَيْنِ بِالْعَشِيِّ."
+   ],
+   "pEn": [
+    "Al-Hafiz Ibn Hajar said: the Prophet, peace be upon him, certainly used to pray before the night journey, and so did his companions.",
+    "The scholars differed whether another prayer was made obligatory before the five; what most hold is that the prayer was two rak'ahs in the morning and two in the evening."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٦||https://shamela.ws/book/9820/64",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٦||https://shamela.ws/book/9820/64"
+   ]
+  },
+  {
+   "t": "٤. الصَّلَاةُ فِي الشِّعَابِ سِرًّا",
+   "tEn": "4. Prayer in the mountain paths in secret",
+   "p": [
+    "كَانَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَأَصْحَابُهُ إِذَا حَضَرَتِ الصَّلَاةُ ذَهَبُوا فِي الشِّعَابِ، فَاسْتَخْفَوْا بِصَلَاتِهِمْ مِنْ قَوْمِهِمْ.",
+    "وَقَدْ رَأَى أَبُو طَالِبٍ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَعَلِيًّا يُصَلِّيَانِ مَرَّةً،",
+    "فَكَلَّمَهُمَا فِي ذَلِكَ، فَلَمَّا عَرَفَ جَلِيَّةَ الْأَمْرِ أَمَرَهُمَا بِالثَّبَاتِ."
+   ],
+   "pEn": [
+    "When the time of prayer came, the Prophet, peace be upon him, and his companions went into the mountain paths and hid their prayer from their people.",
+    "Abu Talib once saw the Prophet, peace be upon him, and Ali praying and spoke to them about it;",
+    "when he understood the matter clearly he told them to stand firm."
+   ],
+   "pSrc": [
+    "سِيرَةُ ابْنِ هِشَامٍ، ١/٢٤٦||https://shamela.ws/book/23833/269",
+    "سِيرَةُ ابْنِ هِشَامٍ، ١/٢٤٦||https://shamela.ws/book/23833/269",
+    "سِيرَةُ ابْنِ هِشَامٍ، ١/٢٤٦||https://shamela.ws/book/23833/269"
+   ]
+  },
+  {
+   "t": "٥. كَمْ كَانَتِ الصَّلَاةُ أَوَّلًا؟",
+   "tEn": "5. How many rak'ahs was the prayer at first?",
+   "p": [
+    "قَالَتْ عَائِشَةُ رَضِيَ اللهُ عَنْهَا: فُرِضَتِ الصَّلَاةُ حِينَ فُرِضَتْ رَكْعَتَيْنِ رَكْعَتَيْنِ، فِي الْحَضَرِ وَفِي السَّفَرِ.",
+    "ثُمَّ بَقِيَتْ صَلَاةُ السَّفَرِ رَكْعَتَيْنِ، وَزِيدَ فِي صَلَاةِ الْحَضَرِ، فَصَارَتْ أَرْبَعًا فِي الظُّهْرِ وَالْعَصْرِ وَالْعِشَاءِ."
+   ],
+   "pEn": [
+    "Aisha, may Allah be pleased with her, said: the prayer was made obligatory as two rak'ahs, both when in residence and on journey.",
+    "Then the journey prayer remained two rak'ahs and the resident prayer was increased, becoming four in the noon, afternoon and night prayers."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٠ — صَحِيحٌ||https://sunnah.com/bukhari:350",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٠ — صَحِيحٌ||https://sunnah.com/bukhari:350"
+   ]
+  },
+  {
+   "t": "٦. الصَّلَاةُ صِلَةٌ بَيْنَ الْعَبْدِ وَرَبِّهِ",
+   "tEn": "6. Prayer is a connection with Allah",
+   "p": [
+    "الصَّلَاةُ هِيَ الصِّلَةُ بَيْنَ الْعَبْدِ وَرَبِّهِ، يَقِفُ فِيهَا بَيْنَ يَدَيْهِ، يُنَاجِيهِ وَيَسْأَلُهُ وَيَشْكُرُهُ.",
+    "وَلِهَذَا كَانَتْ أَوَّلَ مَا فُرِضَ مِنَ الْعِبَادَاتِ بَعْدَ التَّوْحِيدِ،",
+    "وَكَانَتْ أَوَّلَ مَا يُحَاسَبُ عَلَيْهِ الْعَبْدُ يَوْمَ الْقِيَامَةِ."
+   ],
+   "pEn": [
+    "Prayer is the connection between the servant and his Lord: he stands before Him, speaks to Him in private, asks Him and thanks Him.",
+    "That is why it was the first act of worship made obligatory after the oneness of Allah,",
+    "and it is the first thing the servant is questioned about on the Day of Judgement."
+   ],
+   "pSrc": [
+    "اسْتِنْبَاطًا مِنَ السِّيرَةِ||",
+    "اسْتِنْبَاطًا مِنَ السِّيرَةِ||",
+    "اسْتِنْبَاطًا مِنَ السِّيرَةِ||"
+   ]
+  },
+  {
+   "t": "٧. ثَمَرَةُ الصَّلَاةِ فِي حَيَاةِ الْمُسْلِمِينَ",
+   "tEn": "7. The fruit of prayer in the Muslims' life",
+   "p": [
+    "بِالصَّلَاةِ ثَبَتَ الْمُسْلِمُونَ فِي أَشَدِّ الْأَيَّامِ، فَكَانُوا يَذْهَبُونَ إِلَى الشِّعَابِ لِيُصَلُّوا وَلَا يَتْرُكُونَهَا لِخَوْفِ قُرَيْشٍ.",
+    "فَالصَّلَاةُ تُعَلِّمُ الصَّبْرَ وَالنِّظَامَ، وَتُقَوِّي قَلْبَ الْمُسْلِمِ، وَتَجْعَلُهُ يَشْعُرُ أَنَّهُ لَيْسَ وَحْدَهُ فِي الدُّنْيَا."
+   ],
+   "pEn": [
+    "Through prayer the Muslims stood firm in the hardest days: they went to the mountain paths to pray and did not leave it for fear of Quraysh.",
+    "Prayer teaches patience and order, strengthens the Muslim's heart, and makes him feel that he is not alone in the world."
+   ],
+   "pSrc": [
+    "سِيرَةُ ابْنِ هِشَامٍ، ١/٢٤٦||https://shamela.ws/book/23833/269",
+    "اسْتِنْبَاطًا مِنَ السِّيرَةِ||"
+   ]
+  },
+  {
+   "t": "٨. مَاذَا نَتَعَلَّمُ؟",
+   "tEn": "8. What we learn",
+   "p": [
+    "تَعَلَّمْنَا أَنَّ الصَّلَاةَ أَوَّلُ الْعِبَادَاتِ الْمَفْرُوضَةِ بَعْدَ التَّوْحِيدِ،",
+    "وَأَنَّهَا كَانَتْ رَكْعَتَيْنِ بِالْغَدَاةِ وَرَكْعَتَيْنِ بِالْعَشِيِّ.",
+    "وَتَعَلَّمْنَا أَنَّ الْمُسْلِمِينَ لَمْ يَتْرُكُوهَا مَعَ الْخَوْفِ،",
+    "فَلَا نَتْرُكُهَا مَعَ الْكَسَلِ، وَأَنَّ الْمَرْءَ يَتَقَرَّبُ إِلَى رَبِّهِ فِي كُلِّ يَوْمٍ خَمْسَ مَرَّاتٍ."
+   ],
+   "pEn": [
+    "We learn that prayer was the first act of worship made obligatory after the oneness of Allah,",
+    "and that it was two rak'ahs in the morning and two in the evening.",
+    "And we learn that the Muslims did not leave it despite fear,",
+    "so we do not leave it out of laziness, and that a person draws near to his Lord five times every day."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٦||https://shamela.ws/book/9820/64",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٦||https://shamela.ws/book/9820/64",
+    "اسْتِنْبَاطًا مِنَ السِّيرَةِ||",
+    "اسْتِنْبَاطًا مِنَ السِّيرَةِ||"
+   ]
+  }
+ ],
+ "ayahs": [
+  {
+   "key": "40:55",
+   "matnEn": "So be patient; indeed, the promise of Allah is truth. And ask forgiveness for your sin and exalt your Lord with praise in the evening and the morning.",
+   "tafsir": "فِيهَا الْأَمْرُ بِالتَّسْبِيحِ بِالْعَشِيِّ وَالْإِبْكَارِ، وَقَدْ كَانَتْ هَذِهِ الصَّلَاةُ فِي أَوَّلِ الْإِسْلَامِ رَكْعَتَيْنِ بِالْغَدَاةِ وَرَكْعَتَيْنِ بِالْعَشِيِّ.",
+   "tafsirEn": "In it is the command to glorify Allah in the evening and the morning, and this prayer at the beginning of Islam was two rak'ahs in the morning and two in the evening."
+  }
+ ],
+ "hadiths": [
+  {
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٠",
+   "grade": "الدَّرَجَةُ: صَحِيحٌ — أَخْرَجَهُ الْبُخَارِيُّ",
+   "matn": "عَنْ عَائِشَةَ رَضِيَ اللهُ عَنْهَا أَنَّهَا قَالَتْ: فُرِضَتِ الصَّلَاةُ حِينَ فُرِضَتْ رَكْعَتَيْنِ رَكْعَتَيْنِ، فِي الْحَضَرِ وَفِي السَّفَرِ، فَأُقِرَّتْ صَلَاةُ السَّفَرِ وَزِيدَ فِي صَلَاةِ الْحَضَرِ.",
+   "matnEn": "Aisha, may Allah be pleased with her, said: the prayer was made obligatory as two rak'ahs, both when in residence and on journey; then the journey prayer was confirmed and the resident prayer was increased.",
+   "sharh": "فِيهِ بَيَانُ أَنَّ الصَّلَاةَ بُدِئَتْ رَكْعَتَيْنِ، وَأَنَّ الزِّيَادَةَ جَاءَتْ بَعْدَ ذَلِكَ، وَفِيهِ أَنَّ صَلَاةَ السَّفَرِ بَقِيَتْ رَكْعَتَيْنِ تَخْفِيفًا مِنَ اللهِ عَلَى عِبَادِهِ.",
+   "sharhEn": "In it is that the prayer began as two rak'ahs and the increase came afterwards, and that the journey prayer remained two rak'ahs as a lightening from Allah upon His servants."
+  }
+ ],
+ "sharh": [
+  "هَذَا الدَّرْسُ يُبَيِّنُ ابْتِدَاءَ فَرْضِ الصَّلَاةِ: فَرَضَ اللهُ فِي أَوَّلِ الْإِسْلَامِ صَلَاةَ رَكْعَتَيْنِ بِالْغَدَاةِ وَرَكْعَتَيْنِ بِالْعَشِيِّ.",
+  "وَعَلَّمَ جِبْرِيلُ عَلَيْهِ السَّلَامُ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْوُضُوءَ، وَكَانَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَأَصْحَابُهُ يُصَلُّونَ قَبْلَ الْإِسْرَاءِ.",
+  "وَلَمَّا اشْتَدَّ أَذَى قُرَيْشٍ كَانُوا يَذْهَبُونَ إِلَى الشِّعَابِ فَيُصَلُّونَ فِيهَا سِرًّا، وَرَأَى أَبُو طَالِبٍ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَعَلِيًّا يُصَلِّيَانِ فَلَمْ يَمْنَعْهُمَا بَلْ أَمَرَهُمَا بِالثَّبَاتِ.",
+  "وَقَدْ كَانَتِ الصَّلَاةُ رَكْعَتَيْنِ ثُمَّ زِيدَ فِي صَلَاةِ الْحَضَرِ، وَبَقِيَتْ صَلَاةُ السَّفَرِ رَكْعَتَيْنِ، وَالصَّلَاةُ صِلَةٌ بَيْنَ الْعَبْدِ وَرَبِّهِ لَا يَتْرُكُهَا فِي خَوْفٍ وَلَا كَسَلٍ."
+ ],
+ "sharhEn": [
+  "This lesson shows the beginning of the obligation of prayer: Allah made obligatory at the start of Islam two rak'ahs in the morning and two in the evening.",
+  "Gabriel, peace be upon him, taught the Prophet, peace be upon him, ablution, and the Prophet, peace be upon him, and his companions prayed before the night journey.",
+  "When Quraysh's harm grew severe they went into the mountain paths and prayed there in secret; Abu Talib saw the Prophet, peace be upon him, and Ali praying and did not stop them but told them to stand firm.",
+  "The prayer was two rak'ahs, then the resident prayer was increased and the journey prayer remained two rak'ahs; prayer is a connection between the servant and his Lord, not left in fear or laziness."
+ ],
+ "sharhSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٦||https://shamela.ws/book/9820/64",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٧||https://shamela.ws/book/9820/65",
+  "سِيرَةُ ابْنِ هِشَامٍ، ١/٢٤٦||https://shamela.ws/book/23833/269",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٠ — صَحِيحٌ||https://sunnah.com/bukhari:350"
+ ],
+ "benefits": [
+  "الصَّلَاةُ أَوَّلُ الْعِبَادَاتِ الْمَفْرُوضَةِ بَعْدَ التَّوْحِيدِ.",
+  "فُرِضَتْ فِي أَوَّلِ الْإِسْلَامِ رَكْعَتَيْنِ بِالْغَدَاةِ وَرَكْعَتَيْنِ بِالْعَشِيِّ.",
+  "جِبْرِيلُ عَلَيْهِ السَّلَامُ عَلَّمَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْوُضُوءَ.",
+  "الْمُسْلِمُونَ صَلَّوْا فِي الشِّعَابِ سِرًّا وَلَمْ يَتْرُكُوهَا.",
+  "أَبُو طَالِبٍ أَمَرَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَعَلِيًّا بِالثَّبَاتِ عَلَى الصَّلَاةِ.",
+  "صَلَاةُ السَّفَرِ رَكْعَتَانِ تَخْفِيفًا مِنَ اللهِ، وَصَلَاةُ الْحَضَرِ زِيدَ فِيهَا."
+ ],
+ "benefitsEn": [
+  "Prayer is the first act of worship made obligatory after the oneness of Allah.",
+  "At the start of Islam it was two rak'ahs in the morning and two in the evening.",
+  "Gabriel, peace be upon him, taught the Prophet, peace be upon him, ablution.",
+  "The Muslims prayed in the mountain paths in secret and did not leave it.",
+  "Abu Talib told the Prophet, peace be upon him, and Ali to stand firm on prayer.",
+  "The journey prayer is two rak'ahs as a lightening from Allah, and the resident prayer was increased."
+ ],
+ "benefitsSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٦||https://shamela.ws/book/9820/64",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٦||https://shamela.ws/book/9820/64",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٧||https://shamela.ws/book/9820/65",
+  "سِيرَةُ ابْنِ هِشَامٍ، ١/٢٤٦||https://shamela.ws/book/23833/269",
+  "سِيرَةُ ابْنِ هِشَامٍ، ١/٢٤٦||https://shamela.ws/book/23833/269",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٠ — صَحِيحٌ||https://sunnah.com/bukhari:350"
+ ],
+ "tarbiya": [
+  "أُحَافِظُ عَلَى صَلَاتِي وَلَا أَتْرُكُهَا فِي كَسَلٍ وَلَا لَعِبٍ.",
+  "أَتَطَهَّرُ لِلصَّلَاةِ كَمَا عَلَّمَ جِبْرِيلُ نَبِيَّنَا صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ.",
+  "أُصَلِّي وَلَوْ كُنْتُ بَيْنَ النَّاسِ وَلَا أَسْتَحِي، فَالصَّلَاةُ شَرَفٌ لَا عَيْبٌ.",
+  "أَذْكُرُ أَنَّ أَوَّلَ مَا يُحَاسَبُ عَلَيْهِ الْعَبْدُ الصَّلَاةُ، فَأُحْسِنُهَا."
+ ],
+ "tarbiyaEn": [
+  "I keep my prayer and do not leave it out of laziness or play.",
+  "I purify myself for prayer as Gabriel taught our prophet, peace be upon him.",
+  "I pray even among people and am not ashamed, for prayer is an honour not a shame.",
+  "I remember that the first thing the servant is questioned about is prayer, so I perform it well."
+ ],
+ "tarbiyaSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٦||https://shamela.ws/book/9820/64",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٧||https://shamela.ws/book/9820/65",
+  "سِيرَةُ ابْنِ هِشَامٍ، ١/٢٤٦||https://shamela.ws/book/23833/269",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٠ — صَحِيحٌ||https://sunnah.com/bukhari:350"
+ ],
+ "questions": [
+  [
+   "مَا أَوَّلُ مَا فُرِضَ مِنَ الصَّلَاةِ؟",
+   "رَكْعَتَانِ بِالْغَدَاةِ وَرَكْعَتَانِ بِالْعَشِيِّ.",
+   "What was the first prayer made obligatory?",
+   "Two rak'ahs in the morning and two in the evening."
+  ],
+  [
+   "مَا الْآيَةُ الَّتِي اسْتَدَلَّ بِهَا الْعُلَمَاءُ عَلَى ذَلِكَ؟",
+   "﴿وَسَبِّحْ بِحَمْدِ رَبِّكَ بِالْعَشِيِّ وَالْإِبْكَارِ﴾.",
+   "Which verse did the scholars use as evidence for that?",
+   "And glorify the praise of your Lord in the evening and the morning."
+  ],
+  [
+   "مَنْ عَلَّمَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْوُضُوءَ؟",
+   "جِبْرِيلُ عَلَيْهِ السَّلَامُ.",
+   "Who taught the Prophet, peace be upon him, ablution?",
+   "Gabriel, peace be upon him."
+  ],
+  [
+   "هَلْ كَانَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي قَبْلَ الْإِسْرَاءِ؟",
+   "نَعَمْ، وَكَذَلِكَ أَصْحَابُهُ.",
+   "Did the Prophet, peace be upon him, pray before the night journey?",
+   "Yes, and so did his companions."
+  ],
+  [
+   "أَيْنَ كَانَ الْمُسْلِمُونَ يُصَلُّونَ فِي أَوَّلِ الْإِسْلَامِ؟",
+   "فِي الشِّعَابِ سِرًّا مِنْ قُرَيْشٍ.",
+   "Where did the Muslims pray at the start of Islam?",
+   "In the mountain paths in secret from Quraysh."
+  ],
+  [
+   "مَاذَا قَالَ أَبُو طَالِبٍ حِينَ رَأَى النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَعَلِيًّا يُصَلِّيَانِ؟",
+   "أَمَرَهُمَا بِالثَّبَاتِ.",
+   "What did Abu Talib say when he saw the Prophet, peace be upon him, and Ali praying?",
+   "He told them to stand firm."
+  ],
+  [
+   "كَمْ كَانَتِ الصَّلَاةُ حِينَ فُرِضَتْ؟",
+   "رَكْعَتَيْنِ رَكْعَتَيْنِ فِي الْحَضَرِ وَالسَّفَرِ.",
+   "How many rak'ahs was the prayer when made obligatory?",
+   "Two rak'ahs, both in residence and on journey."
+  ],
+  [
+   "مَا الَّذِي بَقِيَ رَكْعَتَيْنِ وَمَا الَّذِي زِيدَ؟",
+   "بَقِيَتْ صَلَاةُ السَّفَرِ رَكْعَتَيْنِ، وَزِيدَ فِي صَلَاةِ الْحَضَرِ.",
+   "What remained two rak'ahs and what was increased?",
+   "The journey prayer remained two and the resident prayer was increased."
+  ],
+  [
+   "مَاذَا نَتَعَلَّمُ مِنْ صَلَاةِ الْمُسْلِمِينَ فِي الشِّعَابِ؟",
+   "أَنَّ الصَّلَاةَ لَا تُتْرَكُ مَعَ الْخَوْفِ، فَلَا تُتْرَكُ مَعَ الْكَسَلِ.",
+   "What do we learn from the Muslims praying in the mountain paths?",
+   "That prayer is not left in fear, so it is not left in laziness."
+  ],
+  [
+   "مَا مَنْزِلَةُ الصَّلَاةِ بَيْنَ الْعِبَادَاتِ؟",
+   "هِيَ أَوَّلُ مَا فُرِضَ بَعْدَ التَّوْحِيدِ، وَأَوَّلُ مَا يُحَاسَبُ عَلَيْهِ الْعَبْدُ.",
+   "What is the place of prayer among acts of worship?",
+   "It is the first made obligatory after the oneness of Allah and the first thing the servant is questioned about."
+  ]
+ ],
+ "apply": "أُحَافِظُ عَلَى صَلَاتِي فِي وَقْتِهَا، وَأَتَطَهَّرُ لَهَا، وَلَا أَتْرُكُهَا فِي كَسَلٍ.",
+ "applyEn": "I keep my prayer in its time, I purify myself for it, and I do not leave it out of laziness.",
+ "homework": "اكْتُبْ ثَلَاثَةَ أَسْطُرٍ: كَمْ كَانَتِ الصَّلَاةُ فِي أَوَّلِ الْإِسْلَامِ؟ وَمَنْ عَلَّمَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْوُضُوءَ؟",
+ "homeworkEn": "Write three lines: how many rak'ahs was the prayer at the start of Islam, and who taught the Prophet, peace be upon him, ablution?",
+ "parentCard": "تَعَلَّمَ الطِّفْلُ أَنَّ الصَّلَاةَ فُرِضَتْ فِي أَوَّلِ الْإِسْلَامِ رَكْعَتَيْنِ بِالْغَدَاةِ وَرَكْعَتَيْنِ بِالْعَشِيِّ، وَأَنَّ جِبْرِيلَ عَلَّمَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْوُضُوءَ، وَأَنَّ الْمُسْلِمِينَ صَلَّوْا سِرًّا فِي الشِّعَابِ.",
+ "parentCardEn": "The child learned that prayer was made obligatory at the start of Islam as two rak'ahs in the morning and two in the evening, that Gabriel taught the Prophet, peace be upon him, ablution, and that the Muslims prayed in secret in the mountain paths.",
+ "refs": [
+  "سُورَةُ غَافِرٍ، الْآيَةُ ٥٥||https://quran.com/40/55",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٠||https://sunnah.com/bukhari:350",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٦||https://shamela.ws/book/9820/64",
+  "سِيرَةُ ابْنِ هِشَامٍ، ١/٢٤٦||https://shamela.ws/book/23833/269"
+ ],
+ "refsEn": [
+  "Ghafir, verse 55",
+  "Sahih al-Bukhari, hadith 350",
+  "Ar-Rahiq al-Makhtum, page 66",
+  "Ibn Hisham's Sira, 1/246"
+ ],
+ "mindq": [
+  {
+   "q": "لِمَاذَا كَانَتِ الصَّلَاةُ أَوَّلَ مَا فُرِضَ بَعْدَ التَّوْحِيدِ؟",
+   "qEn": "Why was prayer the first thing made obligatory after the oneness of Allah?",
+   "a": "لِأَنَّهَا صِلَةٌ مُبَاشِرَةٌ بَيْنَ الْعَبْدِ وَرَبِّهِ، يَتَذَكَّرُ بِهَا مَنْ خَلَقَهُ فَيَسْتَقِيمُ قَلْبُهُ وَعَمَلُهُ. وَهِيَ أَيْضًا أَوَّلُ مَا يُحَاسَبُ عَلَيْهِ الْعَبْدُ، فَكَانَتْ أَوْلَى الْعِبَادَاتِ بِالتَّقْدِيمِ.",
+   "aEn": "Because it is a direct connection between the servant and his Lord: through it he remembers who created him, so his heart and deeds straighten. It is also the first thing the servant is questioned about, so it was the most deserving of worship to be placed first.",
+   "src": "اسْتِنْبَاطًا مِنَ السِّيرَةِ||"
+  },
+  {
+   "q": "كَيْفَ يُصَلِّي الْمُسْلِمُ فِي بَلَدٍ يُعَادِيهِ النَّاسُ فِيهِ عَلَى الصَّلَاةِ؟",
+   "qEn": "How does a Muslim pray in a land where people oppose prayer?",
+   "a": "يُصَلِّي وَلَا يَتْرُكُ الصَّلَاةَ، وَيَخْتَارُ الْمَكَانَ الْهَادِئَ أَوِ الْوَقْتَ الْمُنَاسِبَ إِنْ خَافَ، كَمَا كَانَ الصَّحَابَةُ يَذْهَبُونَ إِلَى الشِّعَابِ. فَالْمَشَقَّةُ لَا تُسْقِطُ الْفَرِيضَةَ، لَكِنَّ الشَّرْعَ يَرَاعِي الْمَصْلَحَةَ.",
+   "aEn": "He prays and does not leave the prayer, and chooses a quiet place or a suitable time if he fears, as the companions went to the mountain paths. Hardship does not drop the obligation, but the law considers the interest.",
+   "src": "سِيرَةُ ابْنِ هِشَامٍ، ١/٢٤٦||https://shamela.ws/book/23833/269"
+  },
+  {
+   "q": "مَا الْفَرْقُ بَيْنَ صَلَاةِ أَوَّلِ الْإِسْلَامِ وَصَلَاتِنَا الْيَوْمَ؟",
+   "qEn": "What is the difference between the prayer at the start of Islam and our prayer today?",
+   "a": "صَلَاةُ أَوَّلِ الْإِسْلَامِ كَانَتْ رَكْعَتَيْنِ بِالْغَدَاةِ وَرَكْعَتَيْنِ بِالْعَشِيِّ، ثُمَّ زِيدَ فِي صَلَاةِ الْحَضَرِ بَعْدَ الْإِسْرَاءِ فَصَارَتْ خَمْسًا. فَالْأَصْلُ وَاحِدٌ: عِبَادَةٌ لِلَّهِ فِي أَوْقَاتِهَا، وَالزِّيَادَةُ رَحْمَةٌ وَتَكْلِيفٌ مِنَ اللهِ.",
+   "aEn": "The prayer at the start of Islam was two rak'ahs in the morning and two in the evening, then the resident prayer was increased after the night journey and became five. The origin is one: worship of Allah in its times, and the increase is mercy and duty from Allah.",
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٠ — صَحِيحٌ||https://sunnah.com/bukhari:350"
+  },
+  {
+   "q": "كَيْفَ نُعَلِّمُ أَطْفَالَنَا حُبَّ الصَّلَاةِ لَا الْخَوْفَ مِنْهَا؟",
+   "qEn": "How do we teach our children love of prayer rather than fear of it?",
+   "a": "بِأَنْ نُخْبِرَهُمْ أَنَّ الصَّلَاةَ صِلَةٌ بَيْنَ الْعَبْدِ وَرَبِّهِ، وَأَنَّهَا كَانَتْ أَوَّلَ مَا فُرِضَ، وَأَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَأَصْحَابَهُ صَلَّوْا فِي الشِّعَابِ وَلَمْ يَتْرُكُوهَا، وَنُشَارِكَهُمْ فِي التَّطَهُّرِ وَالْوُضُوءِ وَالذِّكْرِ بَعْدَ الصَّلَاةِ بِلِينٍ وَحُبٍّ.",
+   "aEn": "By telling them that prayer is a connection between the servant and his Lord, that it was the first thing made obligatory, and that the Prophet, peace be upon him, and his companions prayed in the mountain paths and did not leave it; and by sharing with them purification, ablution and remembrance after prayer with gentleness and love.",
+   "src": "اسْتِنْبَاطًا مِنَ السِّيرَةِ||"
+  }
+ ]
+}

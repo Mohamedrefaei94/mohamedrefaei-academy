@@ -1,0 +1,453 @@
+{
+ "n": 39,
+ "title": "إِسْلَامُ حَمْزَةَ وَعُمَر",
+ "titleEn": "Hamza and Umar Embrace Islam",
+ "subtitle": "الدَّرْسُ التَّاسِعُ وَالثَّلَاثُونَ · الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitAr": "الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitEn": "Unit 2: The Beginning of the Call and the Pledges",
+ "intro": "فِي أَشَدِّ أَيَّامِ الْأَذَى أَعَزَّ اللهُ الْإِسْلَامَ بِرَجُلَيْنِ: حَمْزَةَ بْنِ عَبْدِ الْمُطَّلِبِ عَمِّ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَعُمَرَ بْنِ الْخَطَّابِ. فَأَمَّا حَمْزَةُ فَأَسْلَمَ غَضَبًا لِعِرْضِ ابْنِ أَخِيهِ، وَأَمَّا عُمَرُ فَسَمِعَ الْقُرْآنَ فَوَقَعَ فِي قَلْبِهِ وَأَسْلَمَ.",
+ "introEn": "In the hardest days of harm Allah gave Islam honour through two men: Hamza ibn Abd al-Muttalib, the uncle of the Prophet, peace be upon him, and Umar ibn al-Khattab. Hamza accepted Islam in anger for his nephew's honour, and Umar heard the Qur'an, it fell into his heart, and he accepted Islam.",
+ "vocab": [
+  [
+   "قَنْص",
+   "صَيْدُ الْوَحْشِ",
+   "the chasing and taking of wild animals",
+   "hunting"
+  ],
+  [
+   "قَوْس",
+   "آلَةُ الرَّمْيِ",
+   "the tool a hunter uses to shoot arrows",
+   "bow"
+  ],
+  [
+   "شَجَّة",
+   "جُرْحٌ فِي الرَّأْسِ",
+   "a cut on the head that breaks the skin",
+   "wound"
+  ],
+  [
+   "نَادِي",
+   "مَجْلِسُ الْقَوْمِ",
+   "the place where a people gather to sit and talk",
+   "assembly"
+  ],
+  [
+   "صَحِيفَة",
+   "وَرَقَةٌ مَكْتُوبَةٌ",
+   "a sheet of writing that records an agreement",
+   "page"
+  ],
+  [
+   "هَيْنَمَة",
+   "صَوْتٌ خَفِيٌّ",
+   "a quiet sound too low to make out the words",
+   "faint murmuring"
+  ],
+  [
+   "اغْتَسَلَ",
+   "تَطَهَّرَ بِالْمَاءِ",
+   "poured water over his body to become clean",
+   "washed"
+  ],
+  [
+   "فَارُوق",
+   "الَّذِي يُفَرِّقُ بَيْنَ الْحَقِّ وَالْبَاطِلِ",
+   "one who separates truth from falsehood",
+   "distinguisher"
+  ],
+  [
+   "صَفَّانِ",
+   "صَفَّيْنِ مُتَقَابِلَيْنِ",
+   "two lines of people facing one another",
+   "two rows"
+  ],
+  [
+   "شَكِيمَة",
+   "قُوَّةُ النَّفْسِ وَالْعَزِيمَةُ",
+   "strength of heart that keeps a person standing firm",
+   "firmness"
+  ]
+ ],
+ "elements": [
+  {
+   "t": "١. حَمْزَةُ يَرْجِعُ مِنَ الْقَنْصِ",
+   "tEn": "1. Hamza returns from hunting",
+   "p": [
+    "مَرَّ أَبُو جَهْلٍ بِرَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَوْمًا عِنْدَ الصَّفَا فَآذَاهُ وَنَالَ مِنْهُ،",
+    "وَرَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ سَاكِتٌ لَا يُكَلِّمُهُ،",
+    "ثُمَّ ضَرَبَهُ أَبُو جَهْلٍ بِحَجَرٍ فِي رَأْسِهِ فَشَجَّهُ حَتَّى نَزَفَ الدَّمُ.",
+    "وَكَانَتْ مَوْلَاةٌ لِعَبْدِ اللهِ بْنِ جَدْعَانَ فِي مَسْكَنٍ لَهَا عَلَى الصَّفَا تَرَى ذَلِكَ،",
+    "وَأَقْبَلَ حَمْزَةُ مِنَ الْقَنْصِ مُتَوَشِّحًا قَوْسَهُ، فَأَخْبَرَتْهُ الْمَوْلَاةُ بِمَا رَأَتْ."
+   ],
+   "pEn": [
+    "Abu Jahl passed by the Messenger of Allah, peace be upon him, one day at al-Safa and harmed and insulted him, while the Messenger of Allah,",
+    "peace be upon him, stayed silent and did not speak to him;",
+    "then Abu Jahl struck him with a stone on his head and wounded him until blood flowed.",
+    "A freed woman of Abdullah ibn Jud'an in a house of hers at al-Safa saw that,",
+    "and Hamza came back from hunting with his bow slung over him, and she told him what she had seen."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87"
+   ]
+  },
+  {
+   "t": "٢. حَمْزَةُ يَضْرِبُ أَبَا جَهْلٍ",
+   "tEn": "2. Hamza strikes Abu Jahl",
+   "p": [
+    "فَغَضِبَ حَمْزَةُ، وَكَانَ أَعَزَّ فَتًى فِي قُرَيْشٍ وَأَشَدَّهُمْ شَكِيمَةً،",
+    "فَخَرَجَ يَسْعَى لَا يَقِفُ لِأَحَدٍ، فَلَمَّا دَخَلَ الْمَسْجِدَ قَامَ عَلَى رَأْسِ أَبِي جَهْلٍ فَقَالَ:",
+    "يَا مُصَفِّرَ اسْتِهِ، تَشْتُمُ ابْنَ أَخِي وَأَنَا عَلَى دِينِهِ؟",
+    "ثُمَّ ضَرَبَهُ بِالْقَوْسِ فَشَجَّهُ شَجَّةً مُنْكَرَةً، فَثَارَ رِجَالٌ مِنْ بَنِي مَخْزُومٍ وَثَارَ بَنُو هَاشِمٍ، فَقَالَ أَبُو جَهْلٍ:",
+    "دَعُوا أَبَا عُمَارَةَ، فَإِنِّي سَبَبْتُ ابْنَ أَخِيهِ سَبًّا قَبِيحًا."
+   ],
+   "pEn": [
+    "Hamza grew angry; he was the strongest young man of Quraysh and the firmest of them,",
+    "and he went out running, stopping for no one, until he entered the mosque and stood over Abu Jahl's head and said:",
+    "O you with the yellowed face, do you insult my nephew while I follow his religion?",
+    "Then he struck him with the bow and gave him an ugly wound; men of Banu Makhzum rose and Banu Hashim rose, and Abu Jahl said:",
+    "leave Abu Umarah, for I insulted his nephew with an ugly insult."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87"
+   ]
+  },
+  {
+   "t": "٣. إِسْلَامُ حَمْزَةَ عِزٌّ لِلْمُسْلِمِينَ",
+   "tEn": "3. Hamza's Islam, an honour for the Muslims",
+   "p": [
+    "كَانَ إِسْلَامُ حَمْزَةَ فِي أَوَّلِ الْأَمْرِ أَنَفَةَ رَجُلٍ أَبَى أَنْ يُهَانَ ابْنُ أَخِيهِ،",
+    "ثُمَّ شَرَحَ اللهُ صَدْرَهُ فَاسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقَى.",
+    "وَاعْتَزَّ بِهِ الْمُسْلِمُونَ اعْتِزَازًا كَبِيرًا، فَصَارَ لَهُمْ سَنَدًا بَعْدَ أَنْ كَانُوا مُسْتَضْعَفِينَ، وَكَانَ إِسْلَامُهُ فِي آخِرِ السَّنَةِ السَّادِسَةِ مِنَ النُّبُوَّةِ."
+   ],
+   "pEn": [
+    "Hamza's Islam was at first the pride of a man who refused to let his nephew be humiliated,",
+    "then Allah opened his breast and he held fast to the firmest handhold.",
+    "The Muslims took great honour in him and he became their support after they had been weak; his Islam was in the last part of the sixth year of prophethood."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87"
+   ]
+  },
+  {
+   "t": "٤. عُمَرُ يَخْرُجُ بِسَيْفِهِ",
+   "tEn": "4. Umar goes out with his sword",
+   "p": [
+    "كَانَ عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللهُ عَنْهُ شَدِيدَ الْعَدَاوَةِ لِلْإِسْلَامِ،",
+    "فَخَرَجَ يَوْمًا مُتَوَشِّحًا سَيْفَهُ يُرِيدُ أَنْ يَقْتُلَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ.",
+    "فَلَقِيَهُ نُعَيْمُ بْنُ عَبْدِ اللهِ فَقَالَ: أَيْنَ تَعْمِدُ يَا عُمَرُ؟",
+    "قَالَ: أُرِيدُ أَنْ أَقْتُلَ مُحَمَّدًا. قَالَ: وَكَيْفَ تَأْمَنُ بَنِي هَاشِمٍ وَبَنِي زُهْرَةَ وَقَدْ قَتَلْتَ مُحَمَّدًا؟",
+    "ثُمَّ قَالَ: أَفَلَا أَدُلُّكَ عَلَى الْعَجَبِ؟ إِنَّ أُخْتَكَ وَخَتَنَكَ قَدْ صَبَوْا وَتَرَكَا دِينَكَ."
+   ],
+   "pEn": [
+    "Umar ibn al-Khattab, may Allah be pleased with him, was severe in enmity to Islam,",
+    "and he went out one day with his sword slung on him intending to kill the Prophet, peace be upon him.",
+    "Nu'aym ibn Abdullah met him and said: where are you heading, Umar? He said:",
+    "I want to kill Muhammad. He said: how will you be safe from Banu Hashim and Banu Zuhrah when you have killed Muhammad?",
+    "Then he said: shall I not show you something amazing? Your sister and her husband have turned away from your religion."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89"
+   ]
+  },
+  {
+   "t": "٥. عُمَرُ فِي بَيْتِ أُخْتِهِ",
+   "tEn": "5. Umar in his sister's house",
+   "p": [
+    "مَشَى عُمَرُ حَتَّى أَتَاهُمَا، وَعِنْدَهُمَا خَبَّابُ بْنُ الْأَرَتِّ مَعَهُ صَحِيفَةٌ فِيهَا «طٰهٰ» يَقْرَؤُهَا عَلَيْهِمَا،",
+    "فَلَمَّا سَمِعَ خَبَّابٌ حِسَّ عُمَرَ تَوَارَى، وَسَتَرَتْ فَاطِمَةُ أُخْتُ عُمَرَ الصَّحِيفَةَ.",
+    "فَلَمَّا دَخَلَ قَالَ: مَا هَذِهِ الْهَيْنَمَةُ الَّتِي سَمِعْتُهَا عِنْدَكُمْ؟ فَلَعَلَّكُمَا قَدْ صَبَوْتُمَا.",
+    "فَوَثَبَ عَلَى خَتَنِهِ فَوَطِئَهُ، فَجَاءَتْ أُخْتُهُ تَرْفَعُهُ عَنْ زَوْجِهَا فَنَفَحَهَا بِيَدِهِ فَدَمَى وَجْهُهَا، فَقَالَتْ وَهِيَ غَضْبَى:",
+    "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللهِ."
+   ],
+   "pEn": [
+    "Umar walked until he came to them, and with them was Khabbab ibn al-Aratt holding a page containing Ta-Ha which he was reading to them;",
+    "when Khabbab heard Umar's voice he hid, and Fatimah, Umar's sister, covered the page.",
+    "When he entered he said: what is this faint murmuring I heard with you? Perhaps you two have turned away from your religion.",
+    "He leapt at his sister's husband and struck him, and his sister came to pull him off her husband, so he struck her with his hand and her face bled,",
+    "and she said in anger: I bear witness that there is no god but Allah and that Muhammad is the Messenger of Allah."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89"
+   ]
+  },
+  {
+   "t": "٦. عُمَرُ يَقْرَأُ وَيُسْلِمُ",
+   "tEn": "6. Umar reads and accepts Islam",
+   "p": [
+    "نَدِمَ عُمَرُ وَاسْتَحَى حِينَ رَأَى دَمَ أُخْتِهِ، فَقَالَ: أَعْطُونِي هَذَا الْكِتَابَ أَقْرَؤُهُ. فَقَالَتْ:",
+    "إِنَّكَ رِجْسٌ، وَلَا يَمَسُّهُ إِلَّا الْمُطَهَّرُونَ، فَقُمْ فَاغْتَسِلْ. فَقَامَ فَاغْتَسَلَ ثُمَّ أَخَذَ الصَّحِيفَةَ فَقَرَأَ.",
+    "فَقَرَأَ: ﴿إِنَّنِي أَنَا اللَّهُ لَا إِلَهَ إِلَّا أَنَا فَاعْبُدْنِي وَأَقِمِ الصَّلَاةَ لِذِكْرِي﴾، فَقَالَ:",
+    "مَا أَحْسَنَ هَذَا الْكَلَامَ وَأَكْرَمَهُ! دُلُّونِي عَلَى مُحَمَّدٍ."
+   ],
+   "pEn": [
+    "Umar regretted and was ashamed when he saw his sister's blood, and said: give me this book that I may read it.",
+    "She said: you are impure, and none touches it but the purified; rise and wash. So he rose, washed, then took the page and read.",
+    "He read: Indeed I am Allah, there is no god but Me, so worship Me and establish prayer for My remembrance;",
+    "and he said: how fine and noble these words are! Show me Muhammad."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89",
+    "سُورَةُ طٰهٰ، الْآيَةُ ١٤||https://quran.com/20/14",
+    "سُورَةُ طٰهٰ، الْآيَةُ ١٤||https://quran.com/20/14"
+   ]
+  },
+  {
+   "t": "٧. خُرُوجُهُمْ فِي صَفَّيْنِ",
+   "tEn": "7. Going out in two rows",
+   "p": [
+    "أَخَذَ عُمَرُ سَيْفَهُ وَانْطَلَقَ إِلَى الدَّارِ الَّتِي فِيهَا النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ،",
+    "فَأَخَذَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِمَجَامِعِ ثَوْبِهِ وَقَالَ:",
+    "اللَّهُمَّ هَذَا عُمَرُ بْنُ الْخَطَّابِ، اللَّهُمَّ أَعِزَّ الْإِسْلَامَ بِعُمَرَ.",
+    "فَقَالَ عُمَرُ: أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَنَّكَ رَسُولُ اللهِ.",
+    "ثُمَّ قَالَ عُمَرُ: يَا رَسُولَ اللهِ، أَلَسْنَا عَلَى الْحَقِّ؟ قَالَ: بَلَى. قَالَ: فَفِيمَ الِاخْتِفَاءُ؟ فَخَرَجُوا فِي صَفَّيْنِ،",
+    "حَمْزَةُ فِي أَحَدِهِمَا وَعُمَرُ فِي الْآخَرِ، فَنَظَرَتْ إِلَيْهِمْ قُرَيْشٌ فَأَصَابَتْهَا كَآبَةٌ، وَسُمِّيَ عُمَرُ يَوْمَئِذٍ الْفَارُوقَ."
+   ],
+   "pEn": [
+    "Umar took his sword and went to the house where the Prophet, peace be upon him, was; the Prophet,",
+    "peace be upon him, took him by the collar of his garment and said: O Allah,",
+    "this is Umar ibn al-Khattab; O Allah, give Islam honour through Umar. And Umar said:",
+    "I bear witness that there is no god but Allah and that you are the Messenger of Allah.",
+    "Then Umar said: O Messenger of Allah, are we not on the truth? He said: yes. He said: then why the hiding? So they went out in two rows,",
+    "Hamza in one and Umar in the other, and Quraysh looked at them and gloom fell upon them, and Umar was named al-Faruq that day."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٦٤ — صَحِيحٌ||https://sunnah.com/bukhari:3864",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٦٤ — صَحِيحٌ||https://sunnah.com/bukhari:3864",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٦٤ — صَحِيحٌ||https://sunnah.com/bukhari:3864",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٦٤ — صَحِيحٌ||https://sunnah.com/bukhari:3864",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩٣||https://shamela.ws/book/9820/91",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩٣||https://shamela.ws/book/9820/91"
+   ]
+  },
+  {
+   "t": "٨. مَاذَا نَتَعَلَّمُ؟",
+   "tEn": "8. What we learn",
+   "p": [
+    "تَعَلَّمْنَا أَنَّ اللهَ يُعِزُّ دِينَهُ بِمَنْ يَشَاءُ،",
+    "وَأَنَّ حَمْزَةَ وَعُمَرَ كَانَا مِنْ أَشَدِّ النَّاسِ عَدَاوَةً ثُمَّ صَارَا مِنْ أَعْظَمِ أَنْصَارِ الْإِسْلَامِ.",
+    "وَتَعَلَّمْنَا أَنَّ الْقُرْآنَ يُغَيِّرُ الْقُلُوبَ، فَعُمَرُ خَرَجَ لِيَقْتُلَ فَرَجَعَ مُسْلِمًا،",
+    "وَأَنَّ الْغَضَبَ لِلْحَقِّ وَعِرْضِ الْمُسْلِمِينَ مِنْ خُلُقِ الرِّجَالِ."
+   ],
+   "pEn": [
+    "We learn that Allah gives His religion honour through whom He wills,",
+    "and that Hamza and Umar were among the harshest in enmity and became among the greatest supporters of Islam.",
+    "And we learn that the Qur'an changes hearts: Umar went out to kill and returned a Muslim,",
+    "and that anger for the truth and the honour of Muslims is the character of men."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+    "سُورَةُ طٰهٰ، الْآيَةُ ١٤||https://quran.com/20/14",
+    "سُورَةُ طٰهٰ، الْآيَةُ ١٤||https://quran.com/20/14"
+   ]
+  }
+ ],
+ "ayahs": [
+  {
+   "key": "20:14",
+   "matnEn": "Indeed, I am Allah. There is no deity except Me, so worship Me and establish prayer for My remembrance.",
+   "tafsir": "هَذِهِ الْآيَةُ قَرَأَهَا عُمَرُ بْنُ الْخَطَّابِ فِي صَحِيفَةِ أُخْتِهِ فَوَقَعَ الْإِسْلَامُ فِي قَلْبِهِ، وَفِيهَا تَوْحِيدُ اللهِ وَالْأَمْرُ بِعِبَادَتِهِ وَإِقَامِ الصَّلَاةِ.",
+   "tafsirEn": "This is the verse Umar ibn al-Khattab read on his sister's page, and Islam fell into his heart; in it is the oneness of Allah and the command to worship Him and establish prayer."
+  }
+ ],
+ "hadiths": [
+  {
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٦٤",
+   "grade": "الدَّرَجَةُ: صَحِيحٌ — أَخْرَجَهُ الْبُخَارِيُّ",
+   "matn": "عَنْ عَبْدِ اللهِ بْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا قَالَ: بَيْنَمَا هُوَ فِي الدَّارِ خَائِفًا إِذْ جَاءَهُ الْعَاصِ بْنُ وَائِلٍ السَّهْمِيُّ فَقَالَ لَهُ: مَالَكَ؟ قَالَ: زَعَمَ قَوْمِي أَنَّهُمْ سَيَقْتُلُونِي إِنْ أَسْلَمْتُ. قَالَ: لَا سَبِيلَ إِلَيْكَ، فَخَرَجَ الْعَاصِ فَلَقِيَ النَّاسَ قَدْ سَالَ بِهِمُ الْوَادِي، فَقَالَ: أَيْنَ تُرِيدُونَ؟ قَالُوا: هَذَا ابْنُ الْخَطَّابِ الَّذِي قَدْ صَبَأَ. قَالَ: لَا سَبِيلَ إِلَيْهِ. فَكَرَّ النَّاسُ.",
+   "matnEn": "Abdullah ibn Umar, may Allah be pleased with them, said: While Umar was in the house in a state of fear, al-As ibn Wa'il al-Sahmi came to him and said: what is wrong with you? He said: my people claim they will kill me if I accept Islam. He said: no one will reach you. Al-As went out and met the people streaming in the valley and said: where are you going? They said: this is Ibn al-Khattab who has turned away from our religion. He said: no one will reach him. So the people turned back.",
+   "sharh": "فِيهِ أَنَّ عُمَرَ كَانَ خَائِفًا بَعْدَ إِسْلَامِهِ مِنْ قَوْمِهِ، وَأَنَّ اللهَ سَلَّطَ لَهُ مَنْ حَمَاهُ، وَفِيهِ أَنَّ اللهَ يَنْصُرُ مَنْ نَصَرَ دِينَهُ.",
+   "sharhEn": "In it is that Umar was afraid of his people after accepting Islam, that Allah set someone to protect him, and that Allah supports whoever supports His religion."
+  }
+ ],
+ "sharh": [
+  "هَذَا الدَّرْسُ يُبَيِّنُ كَيْفَ أَعَزَّ اللهُ الْإِسْلَامَ بِحَمْزَةَ وَعُمَرَ فِي أَشَدِّ أَيَّامِ الْأَذَى.",
+  "فَحَمْزَةُ رَضِيَ اللهُ عَنْهُ رَجَعَ مِنَ الْقَنْصِ فَأَخْبَرَتْهُ مَوْلَاةٌ أَنَّ أَبَا جَهْلٍ آذَى النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَشَجَّهُ بِحَجَرٍ، فَغَضِبَ وَضَرَبَ أَبَا جَهْلٍ بِقَوْسِهِ، ثُمَّ شَرَحَ اللهُ صَدْرَهُ لِلْإِسْلَامِ.",
+  "وَعُمَرُ رَضِيَ اللهُ عَنْهُ خَرَجَ بِسَيْفِهِ لِيَقْتُلَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَدَلَّهُ نُعَيْمُ بْنُ عَبْدِ اللهِ عَلَى أَنَّ أُخْتَهُ وَخَتَنَهُ أَسْلَمَا، فَجَاءَ إِلَيْهِمَا فَوَجَدَ عِنْدَهُمَا صَحِيفَةً فِيهَا «طٰهٰ»، فَقَرَأَ ﴿إِنَّنِي أَنَا اللَّهُ لَا إِلَهَ إِلَّا أَنَا فَاعْبُدْنِي﴾ فَقَالَ: مَا أَحْسَنَ هَذَا الْكَلَامَ! دُلُّونِي عَلَى مُحَمَّدٍ.",
+  "فَأَسْلَمَ، وَدَعَا لَهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، ثُمَّ قَالَ: أَلَسْنَا عَلَى الْحَقِّ؟ فَفِيمَ الِاخْتِفَاءُ؟ فَخَرَجُوا فِي صَفَّيْنِ، حَمْزَةُ فِي أَحَدِهِمَا وَعُمَرُ فِي الْآخَرِ، فَسُمِّيَ عُمَرُ الْفَارُوقَ."
+ ],
+ "sharhEn": [
+  "This lesson shows how Allah gave Islam honour through Hamza and Umar in the hardest days of harm.",
+  "Hamza, may Allah be pleased with him, came back from hunting and a freed woman told him that Abu Jahl had harmed the Prophet, peace be upon him, and wounded him with a stone; he grew angry and struck Abu Jahl with his bow, then Allah opened his breast to Islam.",
+  "Umar, may Allah be pleased with him, went out with his sword to kill the Prophet, peace be upon him; Nu'aym ibn Abdullah showed him that his sister and her husband had accepted Islam, so he came to them and found a page with Ta-Ha, and he read: Indeed I am Allah, there is no god but Me, so worship Me, and said: how fine these words are! Show me Muhammad.",
+  "So he accepted Islam, the Prophet, peace be upon him, prayed for him, then Umar said: are we not on the truth? Then why the hiding? So they went out in two rows, Hamza in one and Umar in the other, and Umar was named al-Faruq."
+ ],
+ "sharhSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩٣||https://shamela.ws/book/9820/91"
+ ],
+ "benefits": [
+  "حَمْزَةُ أَسْلَمَ غَضَبًا لِعِرْضِ ابْنِ أَخِيهِ، ثُمَّ شَرَحَ اللهُ صَدْرَهُ لِلْإِسْلَامِ.",
+  "إِسْلَامُ حَمْزَةَ كَانَ عِزًّا لِلْمُسْلِمِينَ بَعْدَ اسْتِضْعَافٍ.",
+  "عُمَرُ خَرَجَ لِيَقْتُلَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَهَدَاهُ اللهُ إِلَى الْإِسْلَامِ.",
+  "الْقُرْآنُ وَقَعَ فِي قَلْبِ عُمَرَ حِينَ سَمِعَ ﴿إِنَّنِي أَنَا اللَّهُ لَا إِلَهَ إِلَّا أَنَا﴾.",
+  "الْمُسْلِمُونَ خَرَجُوا فِي صَفَّيْنِ بَعْدَ إِسْلَامِ عُمَرَ، وَسُمِّيَ الْفَارُوقَ.",
+  "اللهُ يُعِزُّ دِينَهُ بِمَنْ يَشَاءُ مِنْ عِبَادِهِ."
+ ],
+ "benefitsEn": [
+  "Hamza accepted Islam in anger for his nephew's honour, then Allah opened his breast to Islam.",
+  "Hamza's Islam was an honour for the Muslims after they had been weakened.",
+  "Umar went out to kill the Prophet, peace be upon him, and Allah guided him to Islam.",
+  "The Qur'an fell into Umar's heart when he heard: Indeed I am Allah, there is no god but Me.",
+  "The Muslims went out in two rows after Umar's Islam, and he was named al-Faruq.",
+  "Allah gives His religion honour through whom He wills of His servants."
+ ],
+ "benefitsSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89",
+  "سُورَةُ طٰهٰ، الْآيَةُ ١٤||https://quran.com/20/14",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩٣||https://shamela.ws/book/9820/91",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87"
+ ],
+ "tarbiya": [
+  "أَغْضَبُ لِلْحَقِّ وَلِعِرْضِ الْمُسْلِمِينَ، وَلَا أَسْكُتُ عَلَى الظُّلْمِ.",
+  "أُحِبُّ الْقُرْآنَ وَأَسْمَعُهُ بِقَلْبِي، فَهُوَ يُغَيِّرُ الْقُلُوبَ.",
+  "لَا أَيْأَسُ مِنْ هِدَايَةِ أَحَدٍ، فَعُمَرُ كَانَ أَشَدَّ النَّاسِ عَدَاوَةً فَصَارَ مِنْ أَعْظَمِهِمْ.",
+  "أَقُولُ الْحَقَّ جِهَارًا وَلَا أَخْتَفِي بِهِ، فَالْحَقُّ لَا يَخْتَفِي."
+ ],
+ "tarbiyaEn": [
+  "I become angry for the truth and the honour of Muslims, and I do not stay silent about oppression.",
+  "I love the Qur'an and hear it with my heart, for it changes hearts.",
+  "I do not despair of anyone's guidance: Umar was the harshest of people in enmity and became among the greatest.",
+  "I speak the truth openly and do not hide it, for the truth is not hidden."
+ ],
+ "tarbiyaSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+  "سُورَةُ طٰهٰ، الْآيَةُ ١٤||https://quran.com/20/14",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩٣||https://shamela.ws/book/9820/91"
+ ],
+ "questions": [
+  [
+   "مَاذَا فَعَلَ أَبُو جَهْلٍ بِالنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عِنْدَ الصَّفَا؟",
+   "آذَاهُ وَضَرَبَهُ بِحَجَرٍ فَشَجَّهُ حَتَّى نَزَفَ الدَّمُ.",
+   "What did Abu Jahl do to the Prophet, peace be upon him, at al-Safa?",
+   "He harmed him and struck him with a stone, wounding him until blood flowed."
+  ],
+  [
+   "مِنْ أَيْنَ جَاءَ حَمْزَةُ حِينَ سَمِعَ الْخَبَرَ؟",
+   "مِنَ الْقَنْصِ، مُتَوَشِّحًا قَوْسَهُ.",
+   "Where was Hamza coming from when he heard the news?",
+   "From hunting, with his bow slung over him."
+  ],
+  [
+   "مَاذَا فَعَلَ حَمْزَةُ بِأَبِي جَهْلٍ؟",
+   "ضَرَبَهُ بِالْقَوْسِ فَشَجَّهُ شَجَّةً مُنْكَرَةً.",
+   "What did Hamza do to Abu Jahl?",
+   "He struck him with the bow and gave him an ugly wound."
+  ],
+  [
+   "مَاذَا كَانَ أَثَرُ إِسْلَامِ حَمْزَةَ عَلَى الْمُسْلِمِينَ؟",
+   "اعْتَزُّوا بِهِ اعْتِزَازًا كَبِيرًا، فَصَارَ لَهُمْ سَنَدًا.",
+   "What was the effect of Hamza's Islam on the Muslims?",
+   "They took great honour in him and he became their support."
+  ],
+  [
+   "مَاذَا أَرَادَ عُمَرُ حِينَ خَرَجَ بِسَيْفِهِ؟",
+   "أَرَادَ أَنْ يَقْتُلَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ.",
+   "What did Umar intend when he went out with his sword?",
+   "He intended to kill the Prophet, peace be upon him."
+  ],
+  [
+   "مَاذَا وَجَدَ عُمَرُ فِي بَيْتِ أُخْتِهِ؟",
+   "خَبَّابًا يَقْرَأُ صَحِيفَةً فِيهَا «طٰهٰ».",
+   "What did Umar find in his sister's house?",
+   "Khabbab reading a page containing Ta-Ha."
+  ],
+  [
+   "مَاذَا قَرَأَ عُمَرُ مِنَ الصَّحِيفَةِ؟",
+   "﴿إِنَّنِي أَنَا اللَّهُ لَا إِلَهَ إِلَّا أَنَا فَاعْبُدْنِي وَأَقِمِ الصَّلَاةَ لِذِكْرِي﴾.",
+   "What did Umar read from the page?",
+   "Indeed I am Allah, there is no god but Me, so worship Me and establish prayer for My remembrance."
+  ],
+  [
+   "مَاذَا قَالَ عُمَرُ بَعْدَ أَنْ قَرَأَ؟",
+   "قَالَ: مَا أَحْسَنَ هَذَا الْكَلَامَ وَأَكْرَمَهُ! دُلُّونِي عَلَى مُحَمَّدٍ.",
+   "What did Umar say after reading?",
+   "He said: how fine and noble these words are! Show me Muhammad."
+  ],
+  [
+   "مَاذَا قَالَ عُمَرُ بَعْدَ إِسْلَامِهِ عَنِ الِاخْتِفَاءِ؟",
+   "قَالَ: أَلَسْنَا عَلَى الْحَقِّ؟ فَفِيمَ الِاخْتِفَاءُ؟",
+   "What did Umar say after his Islam about hiding?",
+   "He said: are we not on the truth? Then why the hiding?"
+  ],
+  [
+   "بِمَ سُمِّيَ عُمَرُ يَوْمَئِذٍ؟",
+   "سُمِّيَ الْفَارُوقَ.",
+   "What was Umar named that day?",
+   "He was named al-Faruq."
+  ]
+ ],
+ "apply": "أَغْضَبُ لِلْحَقِّ، وَأَسْمَعُ الْقُرْآنَ بِقَلْبِي، وَلَا أَيْأَسُ مِنْ هِدَايَةِ أَحَدٍ.",
+ "applyEn": "I become angry for the truth, I hear the Qur'an with my heart, and I do not despair of anyone's guidance.",
+ "homework": "اكْتُبْ ثَلَاثَةَ أَسْطُرٍ: كَيْفَ أَسْلَمَ حَمْزَةُ؟ وَمَاذَا قَرَأَ عُمَرُ فِي بَيْتِ أُخْتِهِ؟",
+ "homeworkEn": "Write three lines: how did Hamza accept Islam, and what did Umar read in his sister's house?",
+ "parentCard": "تَعَلَّمَ الطِّفْلُ أَنَّ حَمْزَةَ أَسْلَمَ غَضَبًا لِعِرْضِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَأَنَّ عُمَرَ خَرَجَ لِيَقْتُلَهُ فَسَمِعَ الْقُرْآنَ فَأَسْلَمَ، وَأَنَّ إِسْلَامَهُمَا كَانَ عِزًّا لِلْمُسْلِمِينَ.",
+ "parentCardEn": "The child learned that Hamza accepted Islam in anger for the Prophet's honour, that Umar went out to kill him and heard the Qur'an and accepted Islam, and that their Islam was an honour for the Muslims.",
+ "refs": [
+  "سُورَةُ طٰهٰ، الْآيَةُ ١٤||https://quran.com/20/14",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٦٤||https://sunnah.com/bukhari:3864",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٩١||https://shamela.ws/book/9820/89"
+ ],
+ "refsEn": [
+  "Ta-Ha, verse 14",
+  "Sahih al-Bukhari, hadith 3864",
+  "Ar-Rahiq al-Makhtum, page 89",
+  "Ar-Rahiq al-Makhtum, page 91"
+ ],
+ "mindq": [
+  {
+   "q": "لِمَاذَا كَانَ إِسْلَامُ حَمْزَةَ وَعُمَرَ نُصْرَةً لِلْإِسْلَامِ أَكْثَرَ مِنْ إِسْلَامِ غَيْرِهِمَا فِي ذَلِكَ الْوَقْتِ؟",
+   "qEn": "Why was the Islam of Hamza and Umar a greater support to Islam than others' Islam at that time?",
+   "a": "لِأَنَّهُمَا كَانَا مِنْ أَعَزِّ فِتْيَانِ قُرَيْشٍ وَأَشَدِّهِمْ شَكِيمَةً، فَإِسْلَامُهُمَا مَنَعَ الْمُشْرِكِينَ مِنَ التَّمَادِي فِي الْأَذَى، وَأَعْطَى الْمُسْلِمِينَ قُوَّةً يَسْتَطِيعُونَ بِهَا أَنْ يُصَلُّوا عَلَنًا. فَاللهُ يُعِزُّ دِينَهُ بِأَهْلِ الْقُوَّةِ إِذَا اسْتَعْمَلُوهَا فِي الْحَقِّ.",
+   "aEn": "Because they were among the mightiest young men of Quraysh and the firmest, so their Islam stopped the idolaters from continuing the harm and gave the Muslims strength to pray openly. Allah gives His religion honour through people of strength when they use it for the truth.",
+   "src": "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87"
+  },
+  {
+   "q": "كَيْفَ يُغَيِّرُ الْقُرْآنُ قَلْبَ الْإِنْسَانِ كَمَا غَيَّرَ قَلْبَ عُمَرَ؟",
+   "qEn": "How does the Qur'an change a person's heart as it changed Umar's heart?",
+   "a": "الْقُرْآنُ كَلَامُ اللهِ، وَفِيهِ مِنَ الْبَيَانِ وَالْحُجَّةِ مَا يُوقِظُ الْقَلْبَ، فَإِذَا سَمِعَهُ الْإِنْسَانُ بِإِنْصَافٍ أَدْرَكَ أَنَّهُ لَيْسَ مِنْ كَلَامِ الْبَشَرِ. وَعُمَرُ سَمِعَ ﴿إِنَّنِي أَنَا اللَّهُ لَا إِلَهَ إِلَّا أَنَا﴾ فَقَالَ: مَا أَحْسَنَ هَذَا الْكَلَامَ! فَانْفَتَحَ قَلْبُهُ لِلْحَقِّ.",
+   "aEn": "The Qur'an is the word of Allah, and in it is of clarity and proof what awakens the heart; when a person hears it fairly he realises it is not the speech of men. Umar heard 'Indeed I am Allah, there is no god but Me' and said: how fine these words are! and his heart opened to the truth.",
+   "src": "سُورَةُ طٰهٰ، الْآيَةُ ١٤||https://quran.com/20/14"
+  },
+  {
+   "q": "مَا الْفَرْقُ بَيْنَ غَضَبِ حَمْزَةَ لِعِرْضِ ابْنِ أَخِيهِ وَبَيْنَ الْغَضَبِ لِلَّهِ؟",
+   "qEn": "What is the difference between Hamza's anger for his nephew's honour and anger for the sake of Allah?",
+   "a": "غَضَبُ حَمْزَةَ فِي أَوَّلِهِ كَانَ أَنَفَةً لِلْقَرَابَةِ، وَهُوَ غَضَبٌ مَحْمُودٌ لَكِنَّهُ مَحْدُودٌ، ثُمَّ شَرَحَ اللهُ صَدْرَهُ فَصَارَ غَضَبُهُ لِلدِّينِ نَفْسِهِ، فَأَسْلَمَ وَثَبَتَ. وَالْمُؤْمِنُ يَرْتَقِي مِنَ الْغَضَبِ لِلْقَرِيبِ إِلَى الْغَضَبِ لِلْحَقِّ.",
+   "aEn": "Hamza's anger at first was pride for kinship, a praiseworthy but limited anger; then Allah opened his breast and his anger became for the religion itself, so he accepted Islam and stood firm. The believer rises from anger for a relative to anger for the truth.",
+   "src": "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٩||https://shamela.ws/book/9820/87"
+  },
+  {
+   "q": "كَيْفَ نُعَلِّمُ أَطْفَالَنَا أَنْ لَا يَيْأَسُوا مِنْ أَحَدٍ حَتَّى أَشَدِّ الْمُعَارِضِينَ؟",
+   "qEn": "How do we teach our children not to despair of anyone, even the harshest opponent?",
+   "a": "بِأَنْ نُخْبِرَهُمْ أَنَّ عُمَرَ بْنَ الْخَطَّابِ خَرَجَ بِسَيْفِهِ لِيَقْتُلَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَأَسْلَمَ فِي ذَلِكَ الْيَوْمِ وَصَارَ فَارُوقَ الْأُمَّةِ. وَنُعَلِّمُهُمْ أَنْ يَدْعُوا لِمَنْ يُخَالِفُهُمْ بِالْهِدَايَةِ لَا بِالشَّرِّ.",
+   "aEn": "By telling them that Umar ibn al-Khattab went out with his sword to kill the Prophet, peace be upon him, accepted Islam that same day and became the distinguisher of the nation. And we teach them to pray for guidance for those who oppose them, not for harm.",
+   "src": "اسْتِنْبَاطًا مِنَ السِّيرَةِ||"
+  }
+ ]
+}

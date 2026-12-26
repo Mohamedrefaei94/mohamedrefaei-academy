@@ -1,0 +1,456 @@
+{
+ "n": 36,
+ "title": "أَوَّلُ مَنْ جَهَرَ بِالْقُرْآنِ بِمَكَّةَ",
+ "titleEn": "The First to Recite the Qur'an Aloud in Mecca",
+ "subtitle": "الدَّرْسُ السَّادِسُ وَالثَّلَاثُونَ · الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitAr": "الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitEn": "Unit 2: The Beginning of the Call and the Pledges",
+ "intro": "كَانَ أَوَّلُ مَنْ جَهَرَ بِالْقُرْآنِ بِمَكَّةَ بَعْدَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَبْدَ اللهِ بْنَ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ. تَشَاوَرَ أَصْحَابُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِيمَنْ يُسْمِعُ قُرَيْشًا الْقُرْآنَ، فَتَقَدَّمَ ابْنُ مَسْعُودٍ، فَقَامَ عِنْدَ الْمَقَامِ فِي الضُّحَى وَقَرَأَ سُورَةَ الرَّحْمَنِ بِصَوْتٍ عَالٍ، فَضَرَبُوهُ فِي وَجْهِهِ وَهُوَ يَقْرَأُ، فَلَمْ يَتْرُكِ الْقِرَاءَةَ حَتَّى بَلَغَ مَا شَاءَ اللهُ، ثُمَّ رَجَعَ إِلَى أَصْحَابِهِ وَقَالَ: مَا كَانَ أَعْدَاءُ اللهِ قَطُّ أَهْوَنَ عَلَيَّ مِنْهُمُ الْآنَ.",
+ "introEn": "The first to recite the Qur'an aloud in Mecca after the Messenger of Allah, peace be upon him, was Abdullah ibn Mas'ud, may Allah be pleased with him. The Companions of the Prophet, peace be upon him, consulted about who would let Quraysh hear the Qur'an, and Ibn Mas'ud came forward. He stood at the Maqam in the forenoon and recited Surah ar-Rahman in a loud voice. They struck his face while he was reciting, and he did not stop until he reached what Allah willed. Then he returned to his companions and said: The enemies of Allah have never been lighter in my eyes than they are now.",
+ "vocab": [
+  [
+   "جَهَرَ",
+   "أَعْلَنَ وَرَفَعَ صَوْتَهُ حَتَّى يُسْمِعَ غَيْرَهُ",
+   "to raise one's voice so that others hear",
+   "To recite aloud"
+  ],
+  [
+   "نَادٍ",
+   "مَجْلِسُ الْقَوْمِ يَجْتَمِعُونَ فِيهِ",
+   "the place where a people sit together",
+   "Assembly place"
+  ],
+  [
+   "عَشِيرَة",
+   "الْأَقَارِبُ الَّذِينَ يَحْمُونَ صَاحِبَهُمْ",
+   "the relatives who defend a person",
+   "Clan"
+  ],
+  [
+   "مَقَام",
+   "مَقَامُ إِبْرَاهِيمَ عِنْدَ الْكَعْبَةِ",
+   "the standing place of Ibrahim by the Kaaba",
+   "The Station"
+  ],
+  [
+   "ضُحًى",
+   "وَقْتٌ بَعْدَ طُلُوعِ الشَّمْسِ",
+   "the morning hours after sunrise",
+   "Forenoon"
+  ],
+  [
+   "أَثَّرَ",
+   "تَرَكَ عَلَامَةً ظَاهِرَةً",
+   "to leave a visible mark",
+   "To leave a mark"
+  ],
+  [
+   "انْصَرَفَ",
+   "رَجَعَ وَذَهَبَ إِلَى حَيْثُ كَانَ",
+   "to turn back and go away",
+   "To leave"
+  ],
+  [
+   "اسْتَقْرَأَ",
+   "طَلَبَ مِنْ غَيْرِهِ أَنْ يَقْرَأَ عَلَيْهِ",
+   "to ask someone to recite to him",
+   "To learn recitation from"
+  ],
+  [
+   "عَذَّبَ",
+   "أَوْقَعَ بِهِ الْأَلَمَ",
+   "to make a person suffer pain",
+   "To torment"
+  ],
+  [
+   "أَفْشَى",
+   "أَظْهَرَ الشَّيْءَ وَنَشَرَهُ بَيْنَ النَّاسِ",
+   "to make something widely known",
+   "To spread"
+  ]
+ ],
+ "elements": [
+  {
+   "t": "١. تَشَاوُرُ أَصْحَابِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+   "tEn": "1. The Companions consult",
+   "p": [
+    "اجْتَمَعَ يَوْمًا أَصْحَابُ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَالُوا:",
+    "وَاللهِ مَا سَمِعَتْ قُرَيْشٌ هَذَا الْقُرْآنَ يُجْهَرُ لَهَا بِهِ قَطُّ، فَمَنْ رَجُلٌ يُسْمِعُهُمْ؟",
+    "فَقَالَ عَبْدُ اللهِ بْنُ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ: أَنَا.",
+    "فَقَالُوا: إِنَّا نَخْشَاهُمْ عَلَيْكَ، إِنَّمَا نُرِيدُ رَجُلًا لَهُ عَشِيرَةٌ تَمْنَعُهُ مِنَ الْقَوْمِ إِنْ آذَوْهُ. فَقَالَ:",
+    "دَعُونِي فَإِنَّ اللهَ سَيَمْنَعُنِي."
+   ],
+   "pEn": [
+    "The companions of the Messenger of Allah, peace be upon him, gathered one day and said:",
+    "Quraysh have never heard this Qur'an recited aloud to them; so who is the man who will let them hear it?",
+    "Abdullah ibn Mas'ud, may Allah be pleased with him, said: I am. They said:",
+    "We fear them for you; we want a man who has a clan to protect him from the people if they harm him. He said:",
+    "Leave me, for Allah will protect me."
+   ],
+   "pSrc": [
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178"
+   ]
+  },
+  {
+   "t": "٢. قِيَامُهُ عِنْدَ الْمَقَامِ",
+   "tEn": "2. Standing at the Maqam",
+   "p": [
+    "غَدَا عَبْدُ اللهِ بْنُ مَسْعُودٍ حَتَّى أَتَى الْمَقَامَ فِي الضُّحَى،",
+    "وَقُرَيْشٌ فِي أَنْدِيَتِهَا حَوْلَ الْكَعْبَةِ، فَقَامَ عِنْدَ الْمَقَامِ.",
+    "ثُمَّ رَفَعَ صَوْتَهُ فَقَالَ:",
+    "بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ ﴿الرَّحْمَنُ * عَلَّمَ الْقُرْآنَ﴾، فَاسْتَقْبَلَهَا يَقْرَأُهَا بِصَوْتٍ عَالٍ."
+   ],
+   "pEn": [
+    "Abdullah ibn Mas'ud went out early until he came to the Maqam in the forenoon,",
+    "while Quraysh were in their assembly places around the Ka'bah, and he stood at the Maqam.",
+    "Then he raised his voice and said:",
+    "In the name of Allah, the Most Merciful, the Most Compassionate: The Most Merciful, He taught the Qur'an, and he went on reciting it aloud."
+   ],
+   "pSrc": [
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سُورَةُ الرَّحْمَنِ، الْآيَةُ ١||https://quran.com/55/1",
+    "سُورَةُ الرَّحْمَنِ، الْآيَةُ ١||https://quran.com/55/1"
+   ]
+  },
+  {
+   "t": "٣. قُرَيْشٌ تَسْمَعُ وَتَعْجَبُ",
+   "tEn": "3. Quraysh hears and is amazed",
+   "p": [
+    "فَتَأَمَّلُوا وَجَعَلُوا يَقُولُونَ: مَاذَا يَقُولُ ابْنُ أُمِّ عَبْدٍ؟",
+    "ثُمَّ قَالُوا: إِنَّهُ يَتْلُو بَعْضَ مَا جَاءَ بِهِ مُحَمَّدٌ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَقَامُوا إِلَيْهِ."
+   ],
+   "pEn": [
+    "They listened closely and began saying: What is Ibn Umm Abd saying?",
+    "Then they said: He is reciting some of what Muhammad, peace be upon him, has brought, and they rose against him."
+   ],
+   "pSrc": [
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178"
+   ]
+  },
+  {
+   "t": "٤. ضَرْبُهُمْ لَهُ وَهُوَ يَقْرَأُ",
+   "tEn": "4. They strike him while he recites",
+   "p": [
+    "فَجَعَلُوا يَضْرِبُونَ فِي وَجْهِهِ، وَجَعَلَ يَقْرَأُ حَتَّى بَلَغَ مِنْهَا مَا شَاءَ اللهُ أَنْ يَبْلُغَ.",
+    "ثُمَّ انْصَرَفَ إِلَى أَصْحَابِهِ وَقَدْ أَثَّرُوا فِي وَجْهِهِ، فَقَالُوا: هَذَا الَّذِي خَشِينَا عَلَيْكَ."
+   ],
+   "pEn": [
+    "They began striking his face, and he kept reciting until he reached of it what Allah willed him to reach.",
+    "Then he returned to his companions with the marks of their blows on his face, and they said: This is what we feared for you."
+   ],
+   "pSrc": [
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178"
+   ]
+  },
+  {
+   "t": "٥. كَلِمَتُهُ بَعْدَ الضَّرْبِ",
+   "tEn": "5. His words after the beating",
+   "p": [
+    "فَقَالَ عَبْدُ اللهِ بْنُ مَسْعُودٍ: مَا كَانَ أَعْدَاءُ اللهِ قَطُّ أَهْوَنَ عَلَيَّ مِنْهُمُ الْآنَ،",
+    "وَلَئِنْ شِئْتُمْ لَأُغَادِيَنَّهُمْ بِمِثْلِهَا غَدًا.",
+    "قَالُوا: حَسْبُكَ، قَدْ أَسْمَعْتَهُمْ مَا يَكْرَهُونَ."
+   ],
+   "pEn": [
+    "Abdullah ibn Mas'ud said: The enemies of Allah have never been lighter in my eyes than they are now,",
+    "and if you wish I will go to them again tomorrow with the like of it.",
+    "They said: It is enough for you; you have made them hear what they hate."
+   ],
+   "pSrc": [
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178"
+   ]
+  },
+  {
+   "t": "٦. مَنْزِلَتُهُ عِنْدَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+   "tEn": "6. His standing with the Prophet, peace be upon him",
+   "p": [
+    "وَكَانَ عَبْدُ اللهِ بْنُ مَسْعُودٍ مِنْ أَعْلَمِ النَّاسِ بِالْقُرْآنِ وَأَقْرَئِهِمْ،",
+    "وَقَدْ أَمَرَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنْ يُقْرَأَ الْقُرْآنُ عَنْهُ.",
+    "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: اسْتَقْرِئُوا الْقُرْآنَ مِنْ أَرْبَعَةٍ:",
+    "مِنْ عَبْدِ اللهِ بْنِ مَسْعُودٍ، فَبَدَأَ بِهِ، وَسَالِمٍ مَوْلَى أَبِي حُذَيْفَةَ، وَأُبَيِّ بْنِ كَعْبٍ، وَمُعَاذِ بْنِ جَبَلٍ."
+   ],
+   "pEn": [
+    "Abdullah ibn Mas'ud was among the most knowledgeable of people in the Qur'an and the best of them in reciting it,",
+    "and the Prophet, peace be upon him, commanded that the Qur'an be learned from him.",
+    "The Messenger of Allah, peace be upon him, said: Learn the recitation of the Qur'an from four:",
+    "from Abdullah ibn Mas'ud, and he began with him, and Salim the freed slave of Abu Hudhayfah, and Ubayy ibn Ka'b, and Mu'adh ibn Jabal."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٧٥٨ — صَحِيحٌ||https://sunnah.com/bukhari:3758",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٧٥٨ — صَحِيحٌ||https://sunnah.com/bukhari:3758",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٧٥٨ — صَحِيحٌ||https://sunnah.com/bukhari:3758",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٧٥٨ — صَحِيحٌ||https://sunnah.com/bukhari:3758"
+   ]
+  },
+  {
+   "t": "٧. أَثَرُ الْجَهْرِ بِالْقُرْآنِ",
+   "tEn": "7. The effect of reciting aloud",
+   "p": [
+    "كَانَ فِي هَذَا الْجَهْرِ بَلَاغٌ لِقُرَيْشٍ لَمْ يَكُنْ قَبْلَهُ:",
+    "سَمِعَتْ كَلَامَ اللهِ مُرَتَّلًا فِي وَجْهِهَا، وَعَرَفَتْ أَنَّ مَا يَقُولُهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَيْسَ شِعْرًا وَلَا كَهَانَةً.",
+    "وَفِيهِ أَنَّ الْقُرْآنَ يُؤَثِّرُ بِنَفْسِهِ حَتَّى عِنْدَ مَنْ يَبْغَضُهُ، فَقَالُوا:",
+    "إِنَّهُ يَتْلُو بَعْضَ مَا جَاءَ بِهِ مُحَمَّدٌ، وَلَمْ يَقْدِرُوا عَلَى إِنْكَارِ مَا سَمِعُوا."
+   ],
+   "pEn": [
+    "In this recitation there was a delivery to Quraysh that had not happened before:",
+    "they heard the words of Allah recited in their very presence, and they knew that what the Prophet, peace be upon him, said was neither poetry nor soothsaying.",
+    "In it is that the Qur'an has its own effect even on one who hates it:",
+    "they said he was reciting some of what Muhammad had brought, and they could not deny what they heard."
+   ],
+   "pSrc": [
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178"
+   ]
+  },
+  {
+   "t": "٨. مَنْ هُوَ عَبْدُ اللهِ بْنُ مَسْعُودٍ؟",
+   "tEn": "8. Who was Abdullah ibn Mas'ud",
+   "p": [
+    "هُوَ عَبْدُ اللهِ بْنُ مَسْعُودٍ الْهُذَلِيُّ، مِنَ السَّابِقِينَ الْأَوَّلِينَ إِلَى الْإِسْلَامِ، وَكَانَ مِنْ أَهْلِ الصُّفَّةِ،",
+    "وَلَمْ يَكُنْ لَهُ عَشِيرَةٌ تَمْنَعُهُ، وَلِذَلِكَ عَجِبَ أَصْحَابُهُ مِنْ تَقَدُّمِهِ لِهَذَا الْأَمْرِ.",
+    "وَهُوَ مِمَّنْ قَالَ فِيهِمُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: اسْتَقْرِئُوا الْقُرْآنَ مِنْ أَرْبَعَةٍ،",
+    "فَبَدَأَ بِهِ، فَجَمَعَ اللهُ لَهُ بَيْنَ الْقُوَّةِ فِي الْجَهْرِ وَالْعِلْمِ بِالْقُرْآنِ."
+   ],
+   "pEn": [
+    "He was Abdullah ibn Mas'ud al-Hudhali, one of the first forerunners to Islam, and he was among the people of as-Suffah.",
+    "He had no clan to protect him, and that is why his companions were surprised that he came forward for this task.",
+    "He is one of those about whom the Prophet, peace be upon him, said: Learn the recitation of the Qur'an from four,",
+    "and he began with him, so Allah joined for him strength in speaking aloud with knowledge of the Qur'an."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٦||https://shamela.ws/book/9820/64",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٦||https://shamela.ws/book/9820/64",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٧٥٨ — صَحِيحٌ||https://sunnah.com/bukhari:3758",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٧٥٨ — صَحِيحٌ||https://sunnah.com/bukhari:3758"
+   ]
+  },
+  {
+   "t": "٩. مَاذَا نَتَعَلَّمُ؟",
+   "tEn": "9. What we learn",
+   "p": [
+    "تَعَلَّمْنَا أَنَّ الْجَهْرَ بِالْقُرْآنِ مِنْ أَعْظَمِ أَنْوَاعِ الْبَلَاغِ،",
+    "وَأَنَّ الصَّحَابَةَ كَانُوا يَتَشَاوَرُونَ فِي أَمْرِ الدَّعْوَةِ وَلَا يَتَقَدَّمُونَ إِلَّا بَعْدَ عِلْمٍ.",
+    "وَتَعَلَّمْنَا الثِّقَةَ بِاللهِ: قَالَ ابْنُ مَسْعُودٍ وَهُوَ بِلَا عَشِيرَةٍ: دَعُونِي فَإِنَّ اللهَ سَيَمْنَعُنِي، وَكَانَ كَمَا قَالَ،",
+    "فَلَمْ يَمْتَنِعْ عَنِ الْقِرَاءَةِ وَلَمْ يَخَفْ، وَنَسْأَلُ اللهَ أَنْ يَرْزُقَنَا مِثْلَ يَقِينِهِ."
+   ],
+   "pEn": [
+    "We learn that reciting the Qur'an aloud is one of the greatest forms of delivery,",
+    "and that the Companions used to consult about the matter of the call and would not step forward except after knowledge.",
+    "We learn trust in Allah: Ibn Mas'ud said while having no clan, leave me for Allah will protect me, and it was as he said,",
+    "for he did not hold back from reciting and did not fear. We ask Allah to grant us a certainty like his."
+   ],
+   "pSrc": [
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+    "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178"
+   ]
+  }
+ ],
+ "ayahs": [
+  {
+   "key": "55:1",
+   "matnEn": "The Most Merciful.",
+   "tafsir": "بِهَذِهِ الْكَلِمَةِ بَدَأَ عَبْدُ اللهِ بْنُ مَسْعُودٍ جَهْرَهُ بِالْقُرْآنِ عِنْدَ الْمَقَامِ، وَهِيَ أَوَّلُ سُورَةِ الرَّحْمَنِ.",
+   "tafsirEn": "With this word Abdullah ibn Mas'ud began his recitation aloud at the Maqam, and it is the first word of Surah ar-Rahman."
+  },
+  {
+   "key": "55:2",
+   "matnEn": "He taught the Qur'an.",
+   "tafsir": "أَوَّلُ نِعْمَةٍ ذَكَرَهَا اللهُ فِي السُّورَةِ تَعْلِيمُ الْقُرْآنِ، وَهُوَ مَا سَمِعَتْهُ قُرَيْشٌ ذَلِكَ الْيَوْمَ.",
+   "tafsirEn": "The first blessing Allah mentions in the surah is the teaching of the Qur'an, and it is what Quraysh heard that day."
+  }
+ ],
+ "hadiths": [
+  {
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٧٥٨ — صَحِيحٌ||https://sunnah.com/bukhari:3758",
+   "grade": "الدَّرَجَةُ: صَحِيحٌ — أَخْرَجَهُ الْبُخَارِيُّ",
+   "matn": "عَنْ مَسْرُوقٍ قَالَ: ذُكِرَ عَبْدُ اللهِ عِنْدَ عَبْدِ اللهِ بْنِ عَمْرٍو، فَقَالَ: ذَاكَ رَجُلٌ لَا أَزَالُ أُحِبُّهُ بَعْدَ مَا سَمِعْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: اسْتَقْرِئُوا الْقُرْآنَ مِنْ أَرْبَعَةٍ: مِنْ عَبْدِ اللهِ بْنِ مَسْعُودٍ، فَبَدَأَ بِهِ، وَسَالِمٍ مَوْلَى أَبِي حُذَيْفَةَ، وَأُبَيِّ بْنِ كَعْبٍ، وَمُعَاذِ بْنِ جَبَلٍ. قَالَ: لَا أَدْرِي بَدَأَ بِأُبَيٍّ أَوْ بِمُعَاذٍ.",
+   "matnEn": "Masruq said: Abdullah was mentioned before Abdullah ibn Amr, and he said: That is a man I will always love, after I heard the Messenger of Allah, peace be upon him, say: Learn the recitation of the Qur'an from four: from Abdullah ibn Mas'ud, and he began with him, and Salim the freed slave of Abu Hudhayfah, and Ubayy ibn Ka'b, and Mu'adh ibn Jabal. He said: I do not know whether he began with Ubayy or with Mu'adh.",
+   "sharh": "فِيهِ فَضْلُ ابْنِ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ فِي الْقِرَاءَةِ وَالْعِلْمِ، وَفِيهِ أَنَّ التَّعَلُّمَ يُؤْخَذُ عَنْ أَهْلِهِ الْمُتْقِنِينَ، وَقَدْ بَدَأَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِهِ فِي هَذَا الْحَدِيثِ.",
+   "sharhEn": "In it is the merit of Ibn Mas'ud, may Allah be pleased with him, in recitation and knowledge, and that learning is taken from those who have mastered it; the Prophet, peace be upon him, began with him in this hadith."
+  }
+ ],
+ "sharh": [
+  "هَذَا الدَّرْسُ يُبَيِّنُ أَوَّلَ جَهْرٍ بِالْقُرْآنِ بِمَكَّةَ بَعْدَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَكَانَ ذَلِكَ بِتَشَاوُرِ الصَّحَابَةِ وَتَقَدُّمِ ابْنِ مَسْعُودٍ.",
+  "قَامَ عِنْدَ الْمَقَامِ فِي الضُّحَى وَقُرَيْشٌ حَوْلَ الْكَعْبَةِ، وَرَفَعَ صَوْتَهُ بِسُورَةِ الرَّحْمَنِ، فَسَمِعُوهُ وَتَعَجَّبُوا وَقَالُوا: إِنَّهُ يَتْلُو بَعْضَ مَا جَاءَ بِهِ مُحَمَّدٌ.",
+  "فَضَرَبُوهُ فِي وَجْهِهِ وَهُوَ يَقْرَأُ، فَلَمْ يَتْرُكِ الْقِرَاءَةَ حَتَّى بَلَغَ مَا شَاءَ اللهُ، ثُمَّ رَجَعَ إِلَى أَصْحَابِهِ وَقَدْ أَثَّرُوا فِي وَجْهِهِ.",
+  "فَقَالَ كَلِمَتَهُ الْمَشْهُورَةَ: مَا كَانَ أَعْدَاءُ اللهِ قَطُّ أَهْوَنَ عَلَيَّ مِنْهُمُ الْآنَ، وَلَئِنْ شِئْتُمْ لَأُغَادِيَنَّهُمْ بِمِثْلِهَا غَدًا، فَقَالُوا: حَسْبُكَ قَدْ أَسْمَعْتَهُمْ مَا يَكْرَهُونَ."
+ ],
+ "sharhEn": [
+  "This lesson shows the first recitation of the Qur'an aloud in Mecca after the Messenger of Allah, peace be upon him, and it came about through the consultation of the Companions and Ibn Mas'ud coming forward.",
+  "He stood at the Maqam in the forenoon with Quraysh around the Kaaba, and raised his voice with Surah ar-Rahman, so they heard him, were amazed, and said: He is reciting some of what Muhammad has brought.",
+  "They struck his face while he was reciting, and he did not leave the recitation until he reached what Allah willed, then he returned to his companions with the marks of their blows on his face.",
+  "He said his famous words: The enemies of Allah have never been lighter in my eyes than they are now, and if you wish I will go to them again tomorrow with the like of it. They said: It is enough; you have made them hear what they hate."
+ ],
+ "sharhSrc": [
+  "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+  "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+  "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+  "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178"
+ ],
+ "benefits": [
+  "أَوَّلُ مَنْ جَهَرَ بِالْقُرْآنِ بِمَكَّةَ بَعْدَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَبْدُ اللهِ بْنُ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ.",
+  "تَشَاوَرَ الصَّحَابَةُ فِي أَمْرِ الْجَهْرِ، وَطَلَبُوا رَجُلًا لَهُ عَشِيرَةٌ تَمْنَعُهُ، فَتَقَدَّمَ ابْنُ مَسْعُودٍ وَقَالَ: دَعُونِي فَإِنَّ اللهَ سَيَمْنَعُنِي.",
+  "قَرَأَ سُورَةَ الرَّحْمَنِ عِنْدَ الْمَقَامِ بِصَوْتٍ عَالٍ، فَسَمِعَتْهُ قُرَيْشٌ وَعَرَفَتْ أَنَّهُ مِنْ كَلَامِ اللهِ.",
+  "ضَرَبُوهُ فِي وَجْهِهِ وَلَمْ يَتْرُكِ الْقِرَاءَةَ، فَثَبَتَ فِي أَشَدِّ الْأَذَى.",
+  "قَالَ بَعْدَ الضَّرْبِ: مَا كَانَ أَعْدَاءُ اللهِ قَطُّ أَهْوَنَ عَلَيَّ مِنْهُمُ الْآنَ، فَكَانَ الْأَذَى زَادَهُ قُوَّةً.",
+  "أَمَرَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِأَخْذِ الْقِرَاءَةِ عَنْهُ، فَقَالَ: اسْتَقْرِئُوا الْقُرْآنَ مِنْ أَرْبَعَةٍ، وَبَدَأَ بِهِ."
+ ],
+ "benefitsEn": [
+  "The first to recite the Qur'an aloud in Mecca after the Prophet, peace be upon him, was Abdullah ibn Mas'ud, may Allah be pleased with him.",
+  "The Companions consulted about reciting aloud and asked for a man with a clan to protect him, and Ibn Mas'ud came forward saying: leave me, for Allah will protect me.",
+  "He recited Surah ar-Rahman at the Maqam in a loud voice, and Quraysh heard it and knew it was from the words of Allah.",
+  "They struck his face and he did not leave the recitation, standing firm under the harshest harm.",
+  "After the beating he said: the enemies of Allah have never been lighter in my eyes than now, so the harm only made him stronger.",
+  "The Prophet, peace be upon him, commanded that recitation be learned from him, saying: learn the recitation of the Qur'an from four, and he began with him."
+ ],
+ "benefitsSrc": [
+  "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+  "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+  "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+  "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+  "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٧٥٨ — صَحِيحٌ||https://sunnah.com/bukhari:3758"
+ ],
+ "tarbiya": [
+  "أَجْهَرُ بِالْقُرْآنِ فِي بَيْتِي وَبَيْنَ أَهْلِي، فَإِنَّ الْجَهْرَ بَلَاغٌ وَتَعْلِيمٌ.",
+  "أَتَشَاوَرُ مَعَ إِخْوَانِي فِي أَمْرِ الْخَيْرِ، وَلَا أَتَقَدَّمُ فِيهِ بِرَأْيٍ عَجُولٍ.",
+  "أَثِقُ بِاللهِ إِذَا كُنْتُ عَلَى حَقٍّ، وَلَا يَمْنَعُنِي ضَعْفِي أَنْ أَقُولَ الْحَقَّ.",
+  "أَصْبِرُ عَلَى الْأَذَى فِي سَبِيلِ اللهِ، وَلَا يَزِيدُنِي الْأَذَى إِلَّا ثَبَاتًا كَمَا كَانَ ابْنُ مَسْعُودٍ."
+ ],
+ "tarbiyaEn": [
+  "I recite the Qur'an aloud in my home and among my family, for reciting aloud is delivery and teaching.",
+  "I consult my brothers in matters of good and do not step forward in them with a hasty opinion.",
+  "I trust Allah when I am on the truth, and my weakness does not stop me from saying what is right.",
+  "I am patient under harm in the way of Allah, and harm only increases me in firmness as it did with Ibn Mas'ud."
+ ],
+ "tarbiyaSrc": [
+  "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+  "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+  "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+  "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178"
+ ],
+ "questions": [
+  [
+   "مَنْ أَوَّلُ مَنْ جَهَرَ بِالْقُرْآنِ بِمَكَّةَ بَعْدَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟",
+   "عَبْدُ اللهِ بْنُ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ.",
+   "Who was the first to recite the Qur'an aloud in Mecca after the Prophet, peace be upon him?",
+   "Abdullah ibn Mas'ud, may Allah be pleased with him."
+  ],
+  [
+   "مَاذَا قَالَ الصَّحَابَةُ حِينَ تَشَاوَرُوا؟",
+   "قَالُوا: وَاللهِ مَا سَمِعَتْ قُرَيْشٌ هَذَا الْقُرْآنَ يُجْهَرُ لَهَا بِهِ قَطُّ، فَمَنْ رَجُلٌ يُسْمِعُهُمْ؟",
+   "What did the Companions say when they consulted?",
+   "They said: Quraysh have never heard this Qur'an recited aloud to them; who is the man who will let them hear it?"
+  ],
+  [
+   "لِمَاذَا أَرَادُوا رَجُلًا لَهُ عَشِيرَةٌ؟",
+   "لِتَمْنَعَهُ مِنْ قُرَيْشٍ إِنْ آذَوْهُ.",
+   "Why did they want a man with a clan?",
+   "So that it would protect him from Quraysh if they harmed him."
+  ],
+  [
+   "مَاذَا قَالَ ابْنُ مَسْعُودٍ حِينَ خَافُوا عَلَيْهِ؟",
+   "قَالَ: دَعُونِي فَإِنَّ اللهَ سَيَمْنَعُنِي.",
+   "What did Ibn Mas'ud say when they feared for him?",
+   "He said: leave me, for Allah will protect me."
+  ],
+  [
+   "أَيَّ سُورَةٍ قَرَأَ عِنْدَ الْمَقَامِ؟",
+   "سُورَةَ الرَّحْمَنِ، وَبَدَأَ بِهَا: ﴿الرَّحْمَنُ * عَلَّمَ الْقُرْآنَ﴾.",
+   "Which surah did he recite at the Maqam?",
+   "Surah ar-Rahman, beginning with: The Most Merciful, He taught the Qur'an."
+  ],
+  [
+   "مَاذَا فَعَلَتْ قُرَيْشٌ بِهِ؟",
+   "ضَرَبُوهُ فِي وَجْهِهِ، وَهُوَ يَقْرَأُ وَلَمْ يَتْرُكِ الْقِرَاءَةَ حَتَّى بَلَغَ مَا شَاءَ اللهُ.",
+   "What did Quraysh do to him?",
+   "They struck his face while he recited, and he did not leave the recitation until he reached what Allah willed."
+  ],
+  [
+   "مَاذَا قَالَ بَعْدَ الضَّرْبِ؟",
+   "قَالَ: مَا كَانَ أَعْدَاءُ اللهِ قَطُّ أَهْوَنَ عَلَيَّ مِنْهُمُ الْآنَ، وَلَئِنْ شِئْتُمْ لَأُغَادِيَنَّهُمْ بِمِثْلِهَا غَدًا.",
+   "What did he say after the beating?",
+   "He said: the enemies of Allah have never been lighter in my eyes than now, and if you wish I will go to them again tomorrow with the like of it."
+  ],
+  [
+   "مَاذَا أَجَابَهُ أَصْحَابُهُ؟",
+   "قَالُوا: حَسْبُكَ، قَدْ أَسْمَعْتَهُمْ مَا يَكْرَهُونَ.",
+   "What did his companions answer?",
+   "They said: it is enough for you; you have made them hear what they hate."
+  ],
+  [
+   "مَاذَا قَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي ابْنِ مَسْعُودٍ وَثَلَاثَةٍ مَعَهُ؟",
+   "قَالَ: اسْتَقْرِئُوا الْقُرْآنَ مِنْ أَرْبَعَةٍ: مِنْ عَبْدِ اللهِ بْنِ مَسْعُودٍ، وَبَدَأَ بِهِ، وَسَالِمٍ مَوْلَى أَبِي حُذَيْفَةَ، وَأُبَيِّ بْنِ كَعْبٍ، وَمُعَاذِ بْنِ جَبَلٍ.",
+   "What did the Prophet, peace be upon him, say about Ibn Mas'ud and three others?",
+   "He said: learn the recitation of the Qur'an from four: from Abdullah ibn Mas'ud, and he began with him, and Salim the freed slave of Abu Hudhayfah, and Ubayy ibn Ka'b, and Mu'adh ibn Jabal."
+  ],
+  [
+   "مَا الَّذِي نَتَعَلَّمُهُ مِنْ ثِقَةِ ابْنِ مَسْعُودٍ بِاللهِ؟",
+   "أَنَّ الْإِنْسَانَ إِذَا كَانَ عَلَى حَقٍّ فَإِنَّ اللهَ يَحْفَظُهُ، وَأَنَّ الْأَذَى لَا يَنْبَغِي أَنْ يَمْنَعَهُ مِنَ الْبَلَاغِ.",
+   "What do we learn from Ibn Mas'ud's trust in Allah?",
+   "That when a person is on the truth Allah protects him, and that harm should not stop him from delivering the message."
+  ]
+ ],
+ "apply": "أَقْرَأُ الْقُرْآنَ بِصَوْتٍ مُرْتَفِعٍ فِي بَيْتِي، وَأَتَشَاوَرُ مَعَ إِخْوَانِي فِي الْخَيْرِ، وَأَثِقُ بِاللهِ وَلَا يَمْنَعُنِي الْأَذَى مِنْ قَوْلِ الْحَقِّ.",
+ "applyEn": "I recite the Qur'an in a raised voice in my home, consult my brothers in good, trust Allah, and harm does not stop me from saying the truth.",
+ "homework": "اكْتُبْ ثَلَاثَةَ أَسْطُرٍ: مَنْ أَوَّلُ مَنْ جَهَرَ بِالْقُرْآنِ؟ وَأَيَّ سُورَةٍ قَرَأَ؟ وَمَاذَا قَالَ بَعْدَ الضَّرْبِ؟",
+ "homeworkEn": "Write three lines: who was the first to recite the Qur'an aloud? Which surah did he recite? And what did he say after the beating?",
+ "parentCard": "تَعَلَّمَ الطِّفْلُ أَنَّ أَوَّلَ مَنْ جَهَرَ بِالْقُرْآنِ بِمَكَّةَ بَعْدَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَبْدُ اللهِ بْنُ مَسْعُودٍ، قَرَأَ سُورَةَ الرَّحْمَنِ عِنْدَ الْمَقَامِ فَضَرَبُوهُ وَلَمْ يَتْرُكِ الْقِرَاءَةَ، وَقَالَ: مَا كَانَ أَعْدَاءُ اللهِ أَهْوَنَ عَلَيَّ مِنْهُمُ الْآنَ.",
+ "parentCardEn": "The child learned that the first to recite the Qur'an aloud in Mecca after the Prophet, peace be upon him, was Abdullah ibn Mas'ud, that he recited Surah ar-Rahman at the Maqam and they beat him but he did not stop, and that he said the enemies of Allah had never been lighter in his eyes than then.",
+ "refs": [
+  "سُورَةُ الرَّحْمَنِ، الْآيَةُ ١||https://quran.com/55/1",
+  "سُورَةُ الرَّحْمَنِ، الْآيَةُ ٢||https://quran.com/55/2",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٧٥٨||https://sunnah.com/bukhari:3758",
+  "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٦٦||https://shamela.ws/book/9820/64"
+ ],
+ "refsEn": [
+  "Ar-Rahman, verse 1",
+  "Ar-Rahman, verse 2",
+  "Sahih al-Bukhari, hadith 3758",
+  "Ibn Ishaq's Sirah, page 186",
+  "Ar-Rahiq al-Makhtum, page 66"
+ ],
+ "mindq": [
+  {
+   "q": "لِمَاذَا اخْتَارَ الصَّحَابَةُ رَجُلًا لَهُ عَشِيرَةٌ، وَقَدْ كَانَ ابْنُ مَسْعُودٍ بِلَا عَشِيرَةٍ؟",
+   "qEn": "Why did the Companions prefer a man with a clan when Ibn Mas'ud had none?",
+   "a": "لِأَنَّهُمْ نَظَرُوا إِلَى الْأَسْبَابِ الظَّاهِرَةِ: مَنْ لَهُ عَشِيرَةٌ يَمْنَعُهُ، وَابْنُ مَسْعُودٍ كَانَ مِنْ أَهْلِ الصُّفَّةِ لَا يَحْمِيهِ أَحَدٌ، وَلَكِنَّهُ نَظَرَ إِلَى مَعْنًى أَعْلَى: أَنَّ اللهَ يَمْنَعُهُ، فَكَانَ تَوَكُّلُهُ أَرْجَحَ مِنْ حِسَابِهِمْ.",
+   "aEn": "Because they looked at outward means: whoever has a clan is protected, and Ibn Mas'ud was among the people of as-Suffah with no one to defend him. But he looked at a higher meaning, that Allah would protect him, and his trust outweighed their calculation.",
+   "src": "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178"
+  },
+  {
+   "q": "مَا الْفَرْقُ بَيْنَ أَنْ يُقْرَأَ الْقُرْآنُ فِي مَجْلِسٍ خَاصٍّ وَأَنْ يُجْهَرَ بِهِ فِي وَجْهِ الْمُشْرِكِينَ؟",
+   "qEn": "What is the difference between reciting the Qur'an in a private gathering and reciting it aloud before the idolaters?",
+   "a": "الْجَهْرُ بَلَاغٌ وَحُجَّةٌ، فَقَدْ سَمِعَتْ قُرَيْشٌ كَلَامَ اللهِ وَعَرَفَتْ أَنَّهُ لَيْسَ شِعْرًا وَلَا كَهَانَةً، فَقَامَتِ الْحُجَّةُ عَلَيْهِمْ، وَلِهَذَا قَالَ الصَّحَابَةُ: مَا سَمِعَتْ قُرَيْشٌ هَذَا الْقُرْآنَ يُجْهَرُ لَهَا بِهِ قَطُّ.",
+   "aEn": "Reciting aloud is delivery and proof: Quraysh heard the words of Allah and knew it was neither poetry nor soothsaying, so the proof was established against them. That is why the Companions said Quraysh had never heard it recited aloud to them.",
+   "src": "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178"
+  },
+  {
+   "q": "كَيْفَ صَارَ الْأَذَى زِيَادَةً فِي ثَبَاتِ ابْنِ مَسْعُودٍ؟",
+   "qEn": "How did the harm become an increase in Ibn Mas'ud's firmness?",
+   "a": "لِأَنَّهُ كَانَ يَنْتَظِرُ أَذَاهُمْ وَيَخَافُهُ قَبْلَ الْجَهْرِ، فَلَمَّا وَقَعَ وَجَدَ نَفْسَهُ ثَابِتًا، فَعَلِمَ أَنَّهُ أَقْوَى مِمَّا كَانَ يَظُنُّ، فَقَالَ: مَا كَانَ أَعْدَاءُ اللهِ قَطُّ أَهْوَنَ عَلَيَّ مِنْهُمُ الْآنَ.",
+   "aEn": "Because he expected their harm and feared it before reciting; when it came he found himself firm and knew he was stronger than he had thought, so he said: the enemies of Allah have never been lighter in my eyes than now.",
+   "src": "سِيرَةُ ابْنِ إِسْحَاقَ، صَفْحَةُ ١٨٦||https://shamela.ws/book/9862/178"
+  },
+  {
+   "q": "مَاذَا يُعَلِّمُنَا اخْتِيَارُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لِابْنِ مَسْعُودٍ فِي تَعَلُّمِ الْقُرْآنِ؟",
+   "qEn": "What does the Prophet's choosing of Ibn Mas'ud for learning the Qur'an teach us?",
+   "a": "أَنَّ الْقُرْآنَ يُؤْخَذُ مِنْ أَهْلِ الْإِتْقَانِ وَالْعِلْمِ، وَأَنَّ الْقُوَّةَ فِي الْجَهْرِ وَحْدَهَا لَا تَكْفِي، بَلْ مَعَهَا الْعِلْمُ بِالْقُرْآنِ وَالْأَمَانَةُ فِي نَقْلِهِ.",
+   "aEn": "That the Qur'an is taken from people of mastery and knowledge, and that strength in reciting aloud alone is not enough; with it must come knowledge of the Qur'an and trustworthiness in conveying it.",
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٧٥٨ — صَحِيحٌ||https://sunnah.com/bukhari:3758"
+  }
+ ]
+}

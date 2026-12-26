@@ -1,0 +1,549 @@
+{
+ "n": 37,
+ "title": "صَبْرُ الْمُسْلِمِينَ عَلَى الْأَذَى",
+ "titleEn": "The Muslims Bear Harm with Patience",
+ "subtitle": "الدَّرْسُ السَّابِعُ وَالثَّلَاثُونَ · الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعْوَةِ وَالْبَيْعَاتِ",
+ "unitAr": "الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعْوَةِ وَالْبَيْعَاتِ",
+ "unitEn": "Unit 2: The Beginning of the Call and the Pledges",
+ "intro": "لَمَّا لَمْ تَنْفَعْ مَعَ قُرَيْشٍ أَسَالِيبُ السُّخْرِيَةِ وَتَشْوِيهِ التَّعَالِيمِ وَالْمُسَاوَمَاتِ، انْتَقَلُوا إِلَى الْإِضْطِهَادِ وَالْأَذَى. فَأَخَذُوا يُؤْذُونَ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي نَفْسِهِ وَفِي بَيْتِهِ، وَيُعَذِّبُونَ الْمُسْلِمِينَ الضُّعَفَاءَ لِيَرُدُّوهُمْ عَنْ دِينِهِمْ. فَصَبَرَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَصَبَرَ أَصْحَابُهُ، وَلَمْ يَزِدْهُمُ الْأَذَى إِلَّا ثَبَاتًا، وَكَانَتْ تِلْكَ الْفِتْنَةُ تُظْهِرُ الصَّادِقَ مِنَ الْكَاذِبِ، وَوَعَدَ اللهُ الصَّابِرِينَ أَجْرًا بِغَيْرِ حِسَابٍ.",
+ "introEn": "When mockery, the distorting of the teachings and the offers of compromise had failed with Quraysh, they moved on to persecution and harm. They set about hurting the Messenger of Allah, peace be upon him, in his own person and in his own house, and they tortured the weak among the Muslims to turn them back from their religion. The Prophet, peace be upon him, bore it with patience and so did his Companions; the harm only increased their firmness. That trial showed the truthful from the liar, and Allah promised the patient a reward without measure.",
+ "vocab": [
+  [
+   "صَبَرَ",
+   "حَبَسَ نَفْسَهُ عَنِ الْجَزَعِ وَالشَّكْوَى",
+   "to hold oneself back from panic and complaint",
+   "Patience"
+  ],
+  [
+   "أَذًى",
+   "كُلُّ مَا يُؤْلِمُ الْجِسْمَ أَوِ النَّفْسَ مِنْ قَوْلٍ أَوْ فِعْلٍ",
+   "anything that hurts the body or the feelings",
+   "Harm"
+  ],
+  [
+   "إِضْطِهَادٌ",
+   "تَعْذِيبُ الضَّعِيفِ لِيُتْرَكَ دِينُهُ",
+   "torturing the weak to force them off their faith",
+   "Persecution"
+  ],
+  [
+   "مُسْتَضْعَفٌ",
+   "مَنْ لَا يَجِدُ مَنْ يَمْنَعُهُ مِنَ الظُّلْمِ",
+   "someone with no one to protect him from injustice",
+   "The oppressed"
+  ],
+  [
+   "عَشِيرَةٌ",
+   "أَقَارِبُ الرَّجُلِ الَّذِينَ يَنْصُرُونَهُ وَيَدْفَعُونَ عَنْهُ",
+   "a man's relatives who defend him",
+   "Clan"
+  ],
+  [
+   "خَنَقَ",
+   "ضَغَطَ الْعُنُقَ حَتَّى يَضِيقَ النَّفَسُ",
+   "to squeeze the neck until breathing is cut off",
+   "To throttle"
+  ],
+  [
+   "جِوَارٌ",
+   "حِمَايَةُ الْجَارِ لِجَارِهِ وَدِفَاعُهُ عَنْهُ",
+   "a neighbour's protection of the one living beside him",
+   "Neighbourly protection"
+  ],
+  [
+   "ثَبَاتٌ",
+   "بَقَاءٌ عَلَى الْحَقِّ وَلَا تَزَحْزُحَ عَنْهُ",
+   "staying firm on the truth without slipping from it",
+   "Steadfastness"
+  ],
+  [
+   "فِتْنَةٌ",
+   "اِخْتِبَارٌ يُبْتَلَى بِهِ النَّاسُ لِيَظْهَرَ صَادِقُهُمْ",
+   "a test people pass through that shows who is true",
+   "Trial"
+  ],
+  [
+   "أَجْرٌ",
+   "مَا يُعْطِيهِ اللهُ الصَّابِرِينَ فِي الْآخِرَةِ",
+   "what Allah gives the patient in the Hereafter",
+   "Reward"
+  ]
+ ],
+ "elements": [
+  {
+   "t": "١. عَدَاوَةُ أَبِي لَهَبٍ لِرَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+   "tEn": "1. Abu Lahab's enmity",
+   "p": [
+    "كَانَ أَبُو لَهَبٍ عَمَّ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَجَارَهُ،",
+    "وَقَدِ اتَّخَذَ مَوْقِفَهُ الْعَدَائِيَّ مِنْ أَوَّلِ يَوْمٍ قَبْلَ أَنْ تَهِمَّ قُرَيْشٌ بِذَلِكَ،",
+    "وَفِي بَعْضِ الرِّوَايَاتِ أَنَّهُ حِينَ كَانَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَلَى الصَّفَا أَخَذَ حَجَرًا لِيَضْرِبَهُ بِهِ.",
+    "وَكَانَ قَدْ زَوَّجَ وَلَدَيْهِ عُتْبَةَ وَعُتَيْبَةَ بِنْتَيْ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رُقَيَّةَ وَأُمَّ كُلْثُومٍ قَبْلَ الْبَعْثَةِ،",
+    "فَلَمَّا كَانَتِ الْبَعْثَةُ أَمَرَهُمَا بِتَطْلِيقِهِمَا بِعُنْفٍ وَشِدَّةٍ حَتَّى طَلَّقَاهُمَا.",
+    "وَلَمَّا مَاتَ عَبْدُ اللهِ ابْنُ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ اسْتَبْشَرَ أَبُو لَهَبٍ،",
+    "وَهَرْوَلَ إِلَى رُفَقَائِهِ يُبَشِّرُهُمْ بِأَنَّ مُحَمَّدًا صَارَ أَبْتَرَ.",
+    "وَكَانَ يَجُولُ خَلْفَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي مَوْسِمِ الْحَجِّ وَفِي الْأَسْوَاقِ يُكَذِّبُهُ،",
+    "وَلَا يَقْتَصِرُ عَلَى التَّكْذِيبِ، بَلْ كَانَ يَضْرِبُهُ بِالْحَجَرِ حَتَّى يَدْمَى عَقِبَاهُ."
+   ],
+   "pEn": [
+    "Abu Lahab was the uncle of the Prophet, peace be upon him, and his neighbour,",
+    "and he took his hostile stand from the very first day, before Quraysh had even decided on it.",
+    "Some reports say that when the Prophet, peace be upon him, was on as-Safa, he took a stone to strike him with it.",
+    "He had married his two sons Utba and Utayba to the two daughters of the Messenger of Allah, peace be upon him, Ruqayya and Umm Kulthum, before the prophethood.",
+    "When the prophethood came he ordered them to divorce the two women harshly, and they did.",
+    "When Abdullah, the son of the Messenger of Allah, peace be upon him, died,",
+    "Abu Lahab rejoiced and hurried to his friends to tell them the good news that Muhammad had become cut off with no sons.",
+    "He used to follow the Prophet, peace be upon him, at the Hajj season and in the markets, calling him a liar.",
+    "He did not stop at denying him; he used to strike him with stones until his heels bled."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73"
+   ]
+  },
+  {
+   "t": "٢. أُمُّ جَمِيلٍ تَضَعُ الشَّوْكَ فِي طَرِيقِهِ",
+   "tEn": "2. Umm Jamil puts thorns in his path",
+   "p": [
+    "وَكَانَتِ امْرَأَتُهُ أُمُّ جَمِيلٍ أَرْوَى بِنْتُ حَرْبٍ أُخْتُ أَبِي سُفْيَانَ لَا تَقِلُّ عَنْ زَوْجِهَا فِي عَدَاوَةِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ،",
+    "فَكَانَتْ تَحْمِلُ الشَّوْكَ فَتَضَعُهُ فِي طَرِيقِهِ وَعَلَى بَابِهِ لَيْلًا،",
+    "وَكَانَتِ امْرَأَةً سَلِيطَةً تَبْسُطُ فِيهِ لِسَانَهَا وَتُطِيلُ عَلَيْهِ الِافْتِرَاءَ وَالدَّسَّ، وَلِذَلِكَ وَصَفَهَا الْقُرْآنُ بِحَمَّالَةِ الْحَطَبِ.",
+    "وَلَمَّا سَمِعَتْ مَا نَزَلَ فِيهَا وَفِي زَوْجِهَا مِنَ الْقُرْآنِ أَتَتْ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَهُوَ جَالِسٌ فِي الْمَسْجِدِ عِنْدَ الْكَعْبَةِ وَمَعَهُ أَبُو بَكْرٍ الصِّدِّيقُ،",
+    "وَفِي يَدِهَا فِهْرٌ مِنْ حِجَارَةٍ،",
+    "فَلَمَّا وَقَفَتْ عَلَيْهِمَا أَخَذَ اللهُ بِبَصَرِهَا عَنْ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ،",
+    "فَلَا تَرَى إِلَّا أَبَا بَكْرٍ، فَقَالَتْ:",
+    "يَا أَبَا بَكْرٍ! أَيْنَ صَاحِبُكَ؟ قَدْ بَلَغَنِي أَنَّهُ يَهْجُونِي، وَاللهِ لَوْ وَجَدْتُهُ لَضَرَبْتُ بِهَذَا الْفِهْرِ فَاهُ.",
+    "ثُمَّ قَالَتْ: مُذَمَّمًا عَصَيْنَا... وَأَمْرَهُ أَبَيْنَا... وَدِينَهُ قَلَيْنَا. ثُمَّ انْصَرَفَتْ،",
+    "فَقَالَ أَبُو بَكْرٍ رَضِيَ اللهُ عَنْهُ: يَا رَسُولَ اللهِ،",
+    "أَمَا تَرَاهَا رَأَتْكَ؟ فَقَالَ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: مَا رَأَتْنِي، لَقَدْ أَخَذَ اللهُ بِبَصَرِهَا عَنِّي."
+   ],
+   "pEn": [
+    "His wife Umm Jamil, Arwa bint Harb, the sister of Abu Sufyan, was no less hostile to the Prophet, peace be upon him, than her husband.",
+    "She used to carry thorns and put them in his path and on his door at night.",
+    "She was a sharp-tongued woman who spoke against him and piled up lies and whispers, and that is why the Qur'an described her as the carrier of firewood.",
+    "When she heard what had been revealed about her and her husband, she came to the Messenger of Allah, peace be upon him, while he was sitting in the mosque by the Ka'ba with Abu Bakr as-Siddiq,",
+    "and in her hand was a handful of stones.",
+    "When she stood before them, Allah took her sight away from the Messenger of Allah, peace be upon him,",
+    "so that she saw only Abu Bakr, and she said: Abu Bakr!",
+    "Where is your companion? It has reached me that he mocks me. By Allah, if I found him I would strike his mouth with these stones.",
+    "Then she recited: We disobeyed the one who is blamed, we refused his command, and we hated his religion.",
+    "Then she left, and Abu Bakr, may Allah be pleased with him, said: Messenger of Allah,",
+    "do you not see that she saw you? He said, peace be upon him: She did not see me; Allah took her sight away from me."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74"
+   ]
+  },
+  {
+   "t": "٣. جِيرَانُهُ يُؤْذُونَهُ فِي بَيْتِهِ",
+   "tEn": "3. His neighbours harm him in his own house",
+   "p": [
+    "قَالَ ابْنُ إِسْحَاقَ: كَانَ النَّفَرُ الَّذِينَ يُؤْذُونَ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي بَيْتِهِ:",
+    "أَبُو لَهَبٍ، وَالْحَكَمُ بْنُ أَبِي الْعَاصِ بْنِ أُمَيَّةَ، وَعُقْبَةُ بْنُ أَبِي مُعَيْطٍ،",
+    "وَعَدِيُّ بْنُ حَمْرَاءَ الثَّقَفِيُّ، وَابْنُ الْأَصْدَاءِ الْهُذَلِيُّ، وَكَانُوا جِيرَانَهُ، لَمْ يُسْلِمْ مِنْهُمْ أَحَدٌ إِلَّا الْحَكَمَ بْنَ أَبِي الْعَاصِ.",
+    "فَكَانَ أَحَدُهُمْ يَطْرَحُ عَلَيْهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَحِمَ الشَّاةِ وَهُوَ يُصَلِّي،",
+    "وَكَانَ آخَرُ يَطْرَحُهَا فِي بُرْمَتِهِ إِذَا نُصِبَتْ لَهُ،",
+    "حَتَّى اتَّخَذَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حَجَرًا لِيَسْتَتِرَ بِهِ مِنْهُمْ إِذَا صَلَّى.",
+    "فَكَانَ إِذَا طَرَحُوا عَلَيْهِ ذَلِكَ الْأَذَى خَرَجَ بِهِ عَلَى الْعُودِ،",
+    "فَوَقَفَ بِهِ عَلَى بَابِهِ، ثُمَّ قَالَ: يَا بَنِي عَبْدِ مَنَافٍ! أَيُّ جِوَارٍ هَذَا؟ ثُمَّ يُلْقِيهِ فِي الطَّرِيقِ."
+   ],
+   "pEn": [
+    "Ibn Ishaq said: the group who used to harm the Messenger of Allah, peace be upon him,",
+    "in his own house were Abu Lahab, al-Hakam ibn Abi al-As ibn Umayya, Uqba ibn Abi Mu'ayt,",
+    "Adi ibn Hamra' ath-Thaqafi and Ibn al-Asda' al-Hudhali. They were his neighbours, and none of them became Muslim except al-Hakam ibn Abi al-As.",
+    "One of them would throw the afterbirth of a sheep on him, peace be upon him, while he was praying,",
+    "and another would throw it into his cooking pot when it was set for him,",
+    "until the Messenger of Allah, peace be upon him, took a stone to screen himself from them when he prayed.",
+    "When they threw that filth on him, he would carry it out on a stick,",
+    "stand with it at their door and say: O Banu Abd Manaf! What kind of neighbourliness is this? Then he would throw it into the road."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74"
+   ]
+  },
+  {
+   "t": "٤. السِّلَا عَلَى ظَهْرِهِ وَهُوَ سَاجِدٌ",
+   "tEn": "4. The afterbirth on his back while he prostrates",
+   "p": [
+    "وَرَوَى الْبُخَارِيُّ عَنْ عَبْدِ اللهِ بْنِ مَسْعُودٍ رَضِيَ اللهُ عَنْهُ أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ يُصَلِّي عِنْدَ الْبَيْتِ،",
+    "وَأَبُو جَهْلٍ وَأَصْحَابٌ لَهُ جُلُوسٌ،",
+    "إِذْ قَالَ بَعْضُهُمْ لِبَعْضٍ: أَيُّكُمْ يَجِيءُ بِسِلَا جَزُورِ بَنِي فُلَانٍ فَيَضَعُهُ عَلَى ظَهْرِ مُحَمَّدٍ إِذَا سَجَدَ؟",
+    "فَانْبَعَثَ أَشْقَى الْقَوْمِ وَهُوَ عُقْبَةُ بْنُ أَبِي مُعَيْطٍ فَجَاءَ بِهِ،",
+    "فَنَظَرَ حَتَّى إِذَا سَجَدَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لِلَّهِ وَضَعَهُ عَلَى ظَهْرِهِ بَيْنَ كَتِفَيْهِ،",
+    "وَابْنُ مَسْعُودٍ يَنْظُرُ وَلَا يُغْنِي شَيْئًا،",
+    "وَقَالَ: لَوْ كَانَتْ لِي مَنَعَةٌ. فَجَعَلُوا يَضْحَكُونَ، وَرَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ سَاجِدٌ لَا يَرْفَعُ رَأْسَهُ.",
+    "حَتَّى جَاءَتْهُ فَاطِمَةُ رَضِيَ اللهُ عَنْهَا فَطَرَحَتْهُ عَنْ ظَهْرِهِ،",
+    "فَرَفَعَ رَأْسَهُ، ثُمَّ قَالَ: اللَّهُمَّ عَلَيْكَ بِقُرَيْشٍ، ثَلَاثَ مَرَّاتٍ،",
+    "ثُمَّ سَمَّى: اللَّهُمَّ عَلَيْكَ بِأَبِي جَهْلٍ، وَعَلَيْكَ بِعُتْبَةَ بْنِ رَبِيعَةَ،",
+    "وَشَيْبَةَ بْنِ رَبِيعَةَ، وَالْوَلِيدِ بْنِ عُتْبَةَ، وَأُمَيَّةَ بْنِ خَلَفٍ، وَعُقْبَةَ بْنِ أَبِي مُعَيْطٍ، وَعَدَّ السَّابِعَ فَلَمْ يَحْفَظْهُ.",
+    "فَوَالَّذِي نَفْسِي بِيَدِهِ لَقَدْ رَأَيْتُ الَّذِينَ عَدَّ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ صَرْعَى فِي الْقَلِيبِ، قَلِيبِ بَدْرٍ."
+   ],
+   "pEn": [
+    "Al-Bukhari reported from Abdullah ibn Mas'ud, may Allah be pleased with him, that the Prophet, peace be upon him, was praying at the House while Abu Jahl and his companions sat nearby,",
+    "and one of them said to another:",
+    "Which of you will bring the afterbirth of the camel of Banu so-and-so and put it on Muhammad's back when he prostrates?",
+    "The most wretched of them, Uqba ibn Abi Mu'ayt, went and brought it,",
+    "and waited until the Prophet, peace be upon him, prostrated before Allah, then put it on his back between his shoulders,",
+    "while Ibn Mas'ud looked on and could do nothing; he said:",
+    "If only I had someone to defend me. They began to laugh, and the Messenger of Allah, peace be upon him, stayed prostrate and did not raise his head.",
+    "Then Fatima, may Allah be pleased with her, came and threw it off his back,",
+    "and he raised his head and said: O Allah, upon You I place Quraysh,",
+    "three times. Then he named them: O Allah, upon You I place Abu Jahl, Utba ibn Rabi'a,",
+    "Shayba ibn Rabi'a, al-Walid ibn Utba, Umayya ibn Khalaf and Uqba ibn Abi Mu'ayt, and he counted the seventh but Ibn Mas'ud did not remember him.",
+    "By the One in whose hand my soul is, I saw those whom the Messenger of Allah, peace be upon him, counted lying dead in the well, the well of Badr."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٧||https://shamela.ws/book/9820/75",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٧||https://shamela.ws/book/9820/75",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٧||https://shamela.ws/book/9820/75",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٧||https://shamela.ws/book/9820/75",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٧||https://shamela.ws/book/9820/75",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٧||https://shamela.ws/book/9820/75",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٧||https://shamela.ws/book/9820/75",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٧||https://shamela.ws/book/9820/75",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٧||https://shamela.ws/book/9820/75"
+   ]
+  },
+  {
+   "t": "٥. خَنَقُ عُقْبَةَ بْنِ أَبِي مُعَيْطٍ وَدِفَاعُ أَبِي بَكْرٍ",
+   "tEn": "5. Uqba throttles him and Abu Bakr defends him",
+   "p": [
+    "سُئِلَ عَمْرُو بْنُ الْعَاصِ رَضِيَ اللهُ عَنْهُ: أَخْبِرْنِي بِأَشَدِّ شَيْءٍ صَنَعَهُ الْمُشْرِكُونَ بِالنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟ فَقَالَ:",
+    "بَيْنَا النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي فِي حِجْرِ الْكَعْبَةِ إِذْ أَقْبَلَ عُقْبَةُ بْنُ أَبِي مُعَيْطٍ،",
+    "فَوَضَعَ ثَوْبَهُ فِي عُنُقِهِ فَخَنَقَهُ خَنْقًا شَدِيدًا.",
+    "فَأَقْبَلَ أَبُو بَكْرٍ رَضِيَ اللهُ عَنْهُ حَتَّى أَخَذَ بِمَنْكِبِهِ وَدَفَعَهُ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ،",
+    "وَقَالَ: أَتَقْتُلُونَ رَجُلًا أَنْ يَقُولَ رَبِّيَ اللهُ؟"
+   ],
+   "pEn": [
+    "Amr ibn al-As, may Allah be pleased with him, was asked: Tell me of the harshest thing the pagans did to the Prophet, peace be upon him.",
+    "He said: While the Prophet, peace be upon him, was praying in the Hijr of the Ka'ba,",
+    "Uqba ibn Abi Mu'ayt came and put his garment round his neck and throttled him violently.",
+    "Abu Bakr, may Allah be pleased with him, came, took him by the shoulder and pushed him away from the Prophet, peace be upon him, and said:",
+    "Would you kill a man just because he says, My Lord is Allah?"
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٦||https://sunnah.com/bukhari:3856",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٦||https://sunnah.com/bukhari:3856",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٦||https://sunnah.com/bukhari:3856",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٦||https://sunnah.com/bukhari:3856",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٦||https://sunnah.com/bukhari:3856"
+   ]
+  },
+  {
+   "t": "٦. تَهْدِيدُ أَبِي جَهْلٍ فِي الْمَسْجِدِ",
+   "tEn": "6. Abu Jahl threatens him at the mosque",
+   "p": [
+    "ذُكِرَ عِنْدَ أَبِي جَهْلٍ أَنَّ مُحَمَّدًا صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يُعَفِّرُ وَجْهَهُ فِي الصَّلَاةِ بَيْنَ أَظْهُرِ قُرَيْشٍ،",
+    "فَقَالَ: وَاللَّاتِ وَالْعُزَّى، لَئِنْ رَأَيْتُهُ لَأَطَأَنَّ عَلَى رَقَبَتِهِ وَلَأُعَفِّرَنَّ وَجْهَهُ.",
+    "فَأَتَى رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَهُوَ يُصَلِّي، يَزْعُمُ لِيَطَأَ رَقَبَتَهُ،",
+    "فَمَا فَجَأَهُمْ إِلَّا وَهُوَ يَنْكُصُ عَلَى عَقِبَيْهِ وَيَتَّقِي بِيَدَيْهِ،",
+    "فَقَالُوا: مَا لَكَ يَا أَبَا الْحَكَمِ؟ فَقَالَ: إِنَّ بَيْنِي وَبَيْنَهُ لَخَنْدَقًا مِنْ نَارٍ وَهَوْلًا وَأَجْنِحَةً.",
+    "فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: لَوْ دَنَا مِنِّي لَاخْتَطَفَتْهُ الْمَلَائِكَةُ عُضْوًا عُضْوًا.",
+    "وَكَانَ أُمَيَّةُ بْنُ خَلَفٍ إِذَا رَأَى رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ هَمَزَهُ وَلَمَزَهُ، وَفِيهِ نَزَلَ:",
+    "وَيْلٌ لِكُلِّ هُمَزَةٍ لُمَزَةٍ. قَالَ ابْنُ هِشَامٍ:",
+    "الْهُمَزَةُ الَّذِي يَشْتِمُ الرَّجُلَ عَلَانِيَةً وَيَكْسِرُ عَيْنَيْهِ وَيَغْمِزُ بِهِ، وَاللُّمَزَةُ الَّذِي يَعِيبُ النَّاسَ سِرًّا وَيُؤْذِيهِمْ."
+   ],
+   "pEn": [
+    "It was mentioned to Abu Jahl that Muhammad, peace be upon him, rubs his face in the dust in prayer in front of Quraysh, and he said: By al-Lat and al-Uzza,",
+    "if I see him I will trample on his neck and rub his face in the dust.",
+    "So he came to the Messenger of Allah, peace be upon him, while he was praying, intending to trample his neck,",
+    "and suddenly he was backing away on his heels and shielding himself with his hands.",
+    "They said: What is wrong with you, Abu al-Hakam? He said: Between me and him there is a trench of fire, and terror, and wings.",
+    "The Messenger of Allah, peace be upon him, said: If he had come near me, the angels would have snatched him limb by limb.",
+    "Umayya ibn Khalaf, whenever he saw the Messenger of Allah, peace be upon him, would mock him and backbite him, and about him was revealed:",
+    "Woe to every slanderer and backbiter. Ibn Hisham said: the slanderer is the one who insults a man openly,",
+    "and the backbiter is the one who finds fault with people in secret and harms them."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٧||https://shamela.ws/book/9820/75",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٧||https://shamela.ws/book/9820/75",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٧||https://shamela.ws/book/9820/75"
+   ]
+  },
+  {
+   "t": "٧. الْأَذَى عَلَى الْمُسْلِمِينَ الضُّعَفَاءِ",
+   "tEn": "7. The harm done to the weak Muslims",
+   "p": [
+    "كَانَتْ هَذِهِ الِاعْتِدَاءَاتُ عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مَعَ مَا لَهُ مِنْ مَنَعَةِ أَبِي طَالِبٍ،",
+    "أَمَّا الْمُسْلِمُونَ وَلَا سِيَّمَا الضُّعَفَاءُ مِنْهُمْ فَكَانَتِ الْإِجْرَاءَاتُ ضِدَّهُمْ أَقْسَى وَأَمَرَّ،",
+    "فَقَامَتْ كُلُّ قَبِيلَةٍ تُعَذِّبُ مَنْ دَانَ لَهَا بِالْإِسْلَامِ، وَمَنْ لَمْ تَكُنْ لَهُ قَبِيلَةٌ أَجْرَتْ عَلَيْهِ الْأَوْبَاشُ وَالسَّادَاتُ أَلْوَانًا مِنَ الْإِضْطِهَادِ،",
+    "يَفْزَعُ مِنْ ذِكْرِهَا الْقَلْبُ الْحَلِيمُ.",
+    "وَكَانَ أَبُو جَهْلٍ إِذَا سَمِعَ بِرَجُلٍ قَدْ أَسْلَمَ لَهُ شَرَفٌ وَمَنَعَةٌ أَنْبَهُ وَأَخْزَاهُ،",
+    "وَأَوْعَدَهُ بِإِبْلَاغِ الْخَسَارَةِ الْفَادِحَةِ فِي الْمَالِ وَالْجَاهِ، وَإِنْ كَانَ ضَعِيفًا ضَرَبَهُ وَأَغْرَى بِهِ.",
+    "وَكَانُوا يَلُفُّونَ بَعْضَ الصَّحَابَةِ فِي إِهَابِ الْإِبِلِ وَالْبَقَرِ ثُمَّ يُلْقُونَهُ فِي حَرِّ الرَّمْضَاءِ،",
+    "وَيُلْبِسُونَ بَعْضًا آخَرَ دِرْعًا مِنَ الْحَدِيدِ ثُمَّ يُلْقُونَهُ عَلَى صَخْرَةٍ مُلْتَهِبَةٍ.",
+    "وَقَائِمَةُ الْمُعَذَّبِينَ فِي اللهِ طَوِيلَةٌ مُؤْلِمَةٌ جِدًّا، فَمَا مِنْ أَحَدٍ عَلِمُوا بِإِسْلَامِهِ إِلَّا تَصَدَّوْا لَهُ وَآذَوْهُ.",
+    "وَصَبَرَ هَؤُلَاءِ الْمُسْتَضْعَفُونَ وَلَمْ يَرْجِعُوا عَنْ دِينِهِمْ، وَلِتَفْصِيلِ أَخْبَارِ بِلَالٍ وَعَمَّارٍ وَسُمَيَّةَ دَرْسٌ آخَرُ بَعْدَ هَذَا."
+   ],
+   "pEn": [
+    "These attacks on the Prophet, peace be upon him, came with the protection of Abu Talib. As for the Muslims,",
+    "and especially the weak among them, the measures against them were harsher and more bitter:",
+    "every clan tortured those under it who had embraced Islam, and those who had no clan were made to taste every kind of persecution by the rabble and the chiefs,",
+    "the mention of which frightens a gentle heart.",
+    "Abu Jahl, when he heard of a man who had become Muslim and had honour and protection,",
+    "would rebuke him and shame him and threaten him with ruin in wealth and standing; and if the man was weak he would beat him and set others on him.",
+    "They used to wrap some of the Companions in the hide of a camel or a cow and throw them into the heat of the scorching ground,",
+    "and dress others in an iron coat of mail and throw them onto a heated rock.",
+    "The list of those tortured for Allah is long and very painful; there was no one whose Islam they learned of but they turned on him and harmed him.",
+    "These weak ones bore it with patience and did not turn back from their religion, and the details of Bilal, Ammar and Sumayya come in the next lesson."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٠||https://shamela.ws/book/9820/78",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٠||https://shamela.ws/book/9820/78",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٠||https://shamela.ws/book/9820/78",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٠||https://shamela.ws/book/9820/78"
+   ]
+  },
+  {
+   "t": "٨. الصَّبْرُ وَأَجْرُ الصَّابِرِينَ",
+   "tEn": "8. Patience and the reward of the patient",
+   "p": [
+    "أَرَادَ اللهُ بِهَذِهِ الشِّدَّةِ أَنْ يُمَيِّزَ الصَّادِقَ مِنَ الْكَاذِبِ،",
+    "فَقَالَ: أَحَسِبَ النَّاسُ أَنْ يُتْرَكُوا أَنْ يَقُولُوا آمَنَّا وَهُمْ لَا يُفْتَنُونَ؟ فَالْإِيمَانُ دَعْوَى تُخْتَبَرُ بِالْأَذَى حَتَّى يَظْهَرَ حَقُّهُ.",
+    "وَبَشَّرَ اللهُ الْمُسْتَضْعَفِينَ الَّذِينَ صَبَرُوا ثُمَّ هَاجَرُوا وَجَاهَدُوا بِالْمَغْفِرَةِ وَالرَّحْمَةِ، وَقَالَ:",
+    "إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُمْ بِغَيْرِ حِسَابٍ، فَجَعَلَ أَجْرَهُمْ بِلَا عَدَدٍ وَلَا حَدٍّ.",
+    "وَلَمَّا اشْتَدَّ الْإِضْطِهَادُ كَانَتْ رَحْمَةُ اللهِ قَرِيبَةً: فَنَزَلَتْ سُورَةُ الْكَهْفِ وَسُورَةُ الزُّمَرِ تُشِيرَانِ إِلَى الْهِجْرَةِ،",
+    "وَعَلِمَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنَّ النَّجَاشِيَّ مَلِكُ الْحَبَشَةِ مَلِكٌ عَادِلٌ لَا يَظْلِمُ عِنْدَهُ أَحَدٌ،",
+    "فَأَمَرَ أَصْحَابَهُ أَنْ يُهَاجِرُوا إِلَى الْحَبَشَةِ فِرَارًا بِدِينِهِمْ."
+   ],
+   "pEn": [
+    "Allah willed by this hardship to separate the truthful from the liar, and He said:",
+    "Do people think that they will be left alone on saying, We believe, and not be tested? Faith is a claim that is tested with harm until its truth appears.",
+    "Allah gave good news to the weak who were patient and then emigrated and struggled, of forgiveness and mercy,",
+    "and He said: The patient will be given their reward without account, making their reward without number or limit.",
+    "When the persecution grew severe, the mercy of Allah was near: Surah al-Kahf and Surah az-Zumar were revealed pointing to emigration, and the Prophet,",
+    "peace be upon him, knew that an-Najashi, the king of Abyssinia, was a just king with whom no one was wronged,",
+    "so he ordered his Companions to emigrate to Abyssinia to keep their religion safe."
+   ],
+   "pSrc": [
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨١||https://shamela.ws/book/9820/79",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨١||https://shamela.ws/book/9820/79",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨١||https://shamela.ws/book/9820/79",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨١||https://shamela.ws/book/9820/79",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨١||https://shamela.ws/book/9820/79",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨١||https://shamela.ws/book/9820/79",
+    "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨١||https://shamela.ws/book/9820/79"
+   ]
+  }
+ ],
+ "ayahs": [
+  {
+   "key": "29:2",
+   "matnEn": "Do people think that they will be left alone on saying, We believe, and not be tested?",
+   "tafsir": "سُؤَالٌ يُوقِظُ الْقَلْبَ: أَتُرِيدُونَ أَنْ تُقْبَلَ دَعْوَى الْإِيمَانِ بِمُجَرَّدِهَا بِلَا اخْتِبَارٍ؟ وَهَذِهِ الْآيَةُ نَزَلَتْ فِي أَصْحَابِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِمَكَّةَ وَهُمْ يُؤْذَوْنَ فِي اللهِ.",
+   "tafsirEn": "A question that wakes the heart: do you want the claim of faith to be accepted as it stands, with no test? This verse came down about the Companions of the Prophet, peace be upon him, in Mecca while they were being harmed for the sake of Allah."
+  },
+  {
+   "key": "16:110",
+   "matnEn": "Then, indeed your Lord, to those who emigrated after they had been compelled to renounce their religion, and thereafter fought and were patient, indeed your Lord, after that, is Forgiving and Merciful.",
+   "tafsir": "فِيهِ فَرَجٌ لِلْمُسْتَضْعَفِينَ الَّذِينَ أُكْرِهُوا ثُمَّ صَبَرُوا: الْمَغْفِرَةُ وَالرَّحْمَةُ بَعْدَ الشِّدَّةِ، وَالْعِبْرَةُ بِمَا يَكُونُ فِي الْآخِرَةِ لَا بِمَا يُقَاسِيهِ الْإِنْسَانُ فِي سَاعَةٍ مِنْ سَاعَاتِ الدُّنْيَا.",
+   "tafsirEn": "In it is relief for the weak who were forced and then were patient: forgiveness and mercy after hardship. What counts is how one ends, not the pain of one hour in this world."
+  },
+  {
+   "key": "39:10",
+   "matnEn": "Say: O My servants who have believed, fear your Lord. For those who do good in this world is good, and the earth of Allah is spacious. Indeed, the patient will be given their reward without account.",
+   "tafsir": "خَتَمَ اللهُ الْآيَةَ بِأَنَّ أَجْرَ الصَّابِرِينَ بِغَيْرِ حِسَابٍ، وَهَذِهِ هِيَ الْبِشَارَةُ الَّتِي قَرَأَهَا الْمُسْلِمُونَ وَهُمْ يُعَذَّبُونَ فِي مَكَّةَ، وَفِيهَا الْإِشَارَةُ إِلَى أَنَّ أَرْضَ اللهِ وَاسِعَةٌ لِمَنْ ضَاقَتْ عَلَيْهِ مَكَّةُ.",
+   "tafsirEn": "Allah closed the verse by saying that the reward of the patient is without account. This is the good news the Muslims read while they were being tortured in Mecca, and in it is the sign that the earth of Allah is wide for those Mecca became narrow for."
+  }
+ ],
+ "hadiths": [
+  {
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٦ — صَحِيحٌ||https://sunnah.com/bukhari:3856",
+   "grade": "الدَّرَجَةُ: صَحِيحٌ — أَخْرَجَهُ الْبُخَارِيُّ",
+   "matn": "عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ قَالَ: سَأَلْتُ ابْنَ عَمْرِو بْنِ الْعَاصِ: أَخْبِرْنِي بِأَشَدِّ شَيْءٍ صَنَعَهُ الْمُشْرِكُونَ بِالنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟ قَالَ: بَيْنَا النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي فِي حِجْرِ الْكَعْبَةِ إِذْ أَقْبَلَ عُقْبَةُ بْنُ أَبِي مُعَيْطٍ، فَوَضَعَ ثَوْبَهُ فِي عُنُقِهِ فَخَنَقَهُ خَنْقًا شَدِيدًا، فَأَقْبَلَ أَبُو بَكْرٍ حَتَّى أَخَذَ بِمَنْكِبِهِ وَدَفَعَهُ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، قَالَ: أَتَقْتُلُونَ رَجُلًا أَنْ يَقُولَ رَبِّيَ اللهُ؟",
+   "matnEn": "Urwa ibn az-Zubayr said: I asked Ibn Amr ibn al-As, Tell me of the worst thing which the pagans did to the Prophet, peace be upon him. He said: While the Prophet, peace be upon him, was praying in the Hijr of the Ka'ba, Uqba ibn Abi Mu'ayt came and put his garment around the Prophet's neck and throttled him violently. Abu Bakr came, caught him by the shoulder and pushed him away from the Prophet, peace be upon him, and said: Would you kill a man just because he says, My Lord is Allah?",
+   "sharh": "سَأَلَ عُرْوَةُ عَنْ أَشَدِّ مَا صَنَعَهُ الْمُشْرِكُونَ، فَكَانَ الْجَوَابُ: الْخَنْقُ فِي الْحِجْرِ، وَهُوَ يَدُلُّ عَلَى أَنَّهُمْ بَلَغُوا فِي الْأَذَى إِلَى تَهْدِيدِ النَّفْسِ. وَفِيهِ مَنْقَبَةٌ عَظِيمَةٌ لِأَبِي بَكْرٍ رَضِيَ اللهُ عَنْهُ، إِذْ دَافَعَ بِنَفْسِهِ وَقَالَ الْكَلِمَةَ الَّتِي فِيهَا الْحَقُّ، وَفِيهِ أَنَّ الصَّبْرَ لَا يَعْنِي السُّكُوتَ عَنِ الْحَقِّ عِنْدَ الْقُدْرَةِ عَلَى الدَّفْعِ.",
+   "sharhEn": "Urwa asked about the harshest thing the pagans did, and the answer was the throttling in the Hijr, which shows they reached the point of threatening his life. In it is a great merit for Abu Bakr, may Allah be pleased with him, who defended with himself and spoke the word of truth, and it shows that patience does not mean silence about the truth when one is able to defend."
+  }
+ ],
+ "sharh": [
+  "هَذَا الدَّرْسُ يُبَيِّنُ انْتِقَالَ قُرَيْشٍ مِنَ السُّخْرِيَةِ وَالْمُسَاوَمَةِ إِلَى الْإِضْطِهَادِ وَالْأَذَى، فَهُوَ مَرْحَلَةٌ جَدِيدَةٌ فِي الطَّرِيقِ.",
+  "وَقَعَ الْأَذَى عَلَى نَوْعَيْنِ: أَذًى لِلنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي نَفْسِهِ وَبَيْتِهِ وَجِيرَانِهِ، وَأَذًى لِلْمُسْلِمِينَ الضُّعَفَاءِ بِالضَّرْبِ وَالْعَذَابِ لِيُتْرَكَ دِينُهُمْ، وَكَانَ الْأَذَى عَلَى الضُّعَفَاءِ أَشَدَّ.",
+  "وَكَانَ الصَّبْرُ سِلَاحَ الْمُسْلِمِينَ: صَبَرَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَلَمْ يَتْرُكِ الدَّعْوَةَ وَلَمْ يَسُبَّ وَلَمْ يَشْتُمْ، وَإِنَّمَا دَعَا رَبَّهُ وَقَالَ كَلِمَةَ حَقٍّ عِنْدَ الْحَاجَةِ، وَصَبَرَ أَصْحَابُهُ فَلَمْ يَرْجِعُوا عَنْ دِينِهِمْ.",
+  "وَكَانَ فِي ذَلِكَ حِكْمَةٌ: فِتْنَةٌ تُخْتَبَرُ بِهَا الْقُلُوبُ، وَتَمْيِيزٌ بَيْنَ الصَّادِقِ وَالْكَاذِبِ، وَوَعْدٌ مِنَ اللهِ بِالْأَجْرِ الْعَظِيمِ لِمَنْ ثَبَتَ."
+ ],
+ "sharhEn": [
+  "This lesson shows Quraysh moving from mockery and bargaining to persecution and harm; it is a new stage on the road.",
+  "The harm came in two kinds: harm to the Prophet, peace be upon him, in himself, in his house and from his neighbours, and harm to the weak Muslims by beating and torture to make them leave their religion. The harm to the weak was the harder.",
+  "Patience was the weapon of the Muslims: the Prophet, peace be upon him, was patient and did not leave the call, did not curse and did not insult; he called on his Lord and spoke a word of truth when it was needed. His Companions were patient and did not go back from their religion.",
+  "In that was wisdom: a trial by which hearts are tested, a separating of the truthful from the liar, and a promise from Allah of a great reward for whoever stands firm."
+ ],
+ "sharhSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨١||https://shamela.ws/book/9820/79"
+ ],
+ "benefits": [
+  "انْتَقَلَتْ قُرَيْشٌ مِنَ السُّخْرِيَةِ وَالْمُسَاوَمَةِ إِلَى الْإِضْطِهَادِ وَالْأَذَى لَمَّا فَشِلَتْ أَسَالِيبُهَا الْأُولَى.",
+  "كَانَ أَبُو لَهَبٍ أَشَدَّ النَّاسِ عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَهُوَ عَمُّهُ وَجَارُهُ، يَضْرِبُهُ بِالْحَجَرِ وَيُكَذِّبُهُ فِي الْأَسْوَاقِ.",
+  "حَفِظَ اللهُ نَبِيَّهُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي مَوَاضِعَ كَثِيرَةٍ، مِنْهَا أَنَّهُ أَخَذَ بَصَرَ أُمِّ جَمِيلٍ عَنْهُ وَهِيَ تَحْمِلُ الْحِجَارَةَ لِتَضْرِبَهُ.",
+  "أَذَى الْجِيرَانِ فِي الْبَيْتِ أَشَدُّ مِنْ أَذَى الْأَعْدَاءِ فِي الطَّرِيقِ، وَقَدْ صَبَرَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حَتَّى قَالَ لَهُمْ: أَيُّ جِوَارٍ هَذَا؟",
+  "كَانَ أَشَدُّ مَا فَعَلَهُ الْمُشْرِكُونَ بِالنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ خَنْقَ عُقْبَةَ بْنِ أَبِي مُعَيْطٍ لَهُ فِي حِجْرِ الْكَعْبَةِ، فَدَافَعَ عَنْهُ أَبُو بَكْرٍ رَضِيَ اللهُ عَنْهُ.",
+  "الصَّبْرُ لَيْسَ ضَعْفًا: صَبَرَ الْمُسْلِمُونَ وَلَمْ يَرْجِعُوا، وَدَافَعَ أَبُو بَكْرٍ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِنَفْسِهِ وَقَالَ كَلِمَةَ الْحَقِّ."
+ ],
+ "benefitsEn": [
+  "Quraysh moved from mockery and bargaining to persecution and harm when their earlier methods failed.",
+  "Abu Lahab was the hardest of people on the Prophet, peace be upon him, though he was his uncle and his neighbour, striking him with stones and calling him a liar in the markets.",
+  "Allah protected His Prophet, peace be upon him, in many places, among them that He took the sight of Umm Jamil away from him while she carried stones to strike him.",
+  "Harm from neighbours in one's own house is harder than harm from enemies in the road, and the Prophet, peace be upon him, bore it until he said to them: What kind of neighbourliness is this?",
+  "The harshest thing the pagans did to the Prophet, peace be upon him, was Uqba ibn Abi Mu'ayt throttling him in the Hijr of the Ka'ba, and Abu Bakr, may Allah be pleased with him, defended him.",
+  "Patience is not weakness: the Muslims were patient and did not turn back, and Abu Bakr defended the Prophet, peace be upon him, with himself and spoke the word of truth."
+ ],
+ "benefitsSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٦||https://sunnah.com/bukhari:3856",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٦||https://sunnah.com/bukhari:3856"
+ ],
+ "tarbiya": [
+  "أَصْبِرُ عَلَى مَنْ يُؤْذِينِي فِي كَلَامِهِ وَلَا أُقَابِلُ الْإِسَاءَةَ بِالْإِسَاءَةِ.",
+  "أُحْسِنُ إِلَى جِيرَانِي، فَإِنَّ الْجَارَ الْحَسَنَ مِنْ كَمَالِ دِينِي، وَالْجَارَ الْمُؤْذِيَ أَمْرٌ يُنْكِرُهُ الْإِسْلَامُ.",
+  "أَقُولُ الْحَقَّ عِنْدَ الظُّلْمِ وَلَا أَسْكُتُ، فَالصَّبْرُ لَيْسَ خَوْفًا وَلَا جُبْنًا.",
+  "أَذْكُرُ أَنَّ اللهَ يُبْتَلِي مَنْ يُحِبُّ لِيُظْهِرَ صِدْقَهُ، فَلَا أَظُنُّ الْبَلَاءَ عُقُوبَةً فِي كُلِّ حَالٍ."
+ ],
+ "tarbiyaEn": [
+  "I bear patiently with the one who harms me in his words, and I do not answer a bad deed with a bad deed.",
+  "I treat my neighbours well, for a good neighbour is part of my religion, and a harmful neighbour is something Islam rejects.",
+  "I speak the truth when there is injustice and I do not stay silent, for patience is not fear and not cowardice.",
+  "I remember that Allah tests those He loves to show their truthfulness, so I do not think every hardship is a punishment."
+ ],
+ "tarbiyaSrc": [
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٦||https://sunnah.com/bukhari:3856",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨١||https://shamela.ws/book/9820/79"
+ ],
+ "questions": [
+  [
+   "مَنْ كَانَ أَشَدَّ النَّاسِ عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَهُوَ عَمُّهُ وَجَارُهُ؟",
+   "أَبُو لَهَبٍ.",
+   "Who was the hardest of people on the Prophet, peace be upon him, though he was his uncle and his neighbour?",
+   "Abu Lahab."
+  ],
+  [
+   "مَاذَا كَانَتْ أُمُّ جَمِيلٍ تَضَعُ فِي طَرِيقِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟",
+   "كَانَتْ تَضَعُ الشَّوْكَ فِي طَرِيقِهِ وَعَلَى بَابِهِ لَيْلًا.",
+   "What did Umm Jamil put in the path of the Prophet, peace be upon him?",
+   "She put thorns in his path and on his door at night."
+  ],
+  [
+   "مَاذَا فَعَلَ الْمُشْرِكُونَ بِالنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَهُوَ سَاجِدٌ؟",
+   "وَضَعُوا السِّلَا عَلَى ظَهْرِهِ بَيْنَ كَتِفَيْهِ، فَطَرَحَتْهُ فَاطِمَةُ عَنْهُ.",
+   "What did the pagans do to the Prophet, peace be upon him, while he was prostrating?",
+   "They put the afterbirth on his back between his shoulders, and Fatima threw it off him."
+  ],
+  [
+   "مَنْ دَافَعَ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حِينَ خَنَقَهُ عُقْبَةُ بْنُ أَبِي مُعَيْطٍ؟",
+   "أَبُو بَكْرٍ الصِّدِّيقُ رَضِيَ اللهُ عَنْهُ، وَقَالَ: أَتَقْتُلُونَ رَجُلًا أَنْ يَقُولَ رَبِّيَ اللهُ؟",
+   "Who defended the Prophet, peace be upon him, when Uqba ibn Abi Mu'ayt throttled him?",
+   "Abu Bakr as-Siddiq, may Allah be pleased with him, and he said: Would you kill a man just because he says, My Lord is Allah?"
+  ],
+  [
+   "مَا جَزَاءُ الصَّابِرِينَ عِنْدَ اللهِ؟",
+   "يُوَفَّى الصَّابِرُونَ أَجْرَهُمْ بِغَيْرِ حِسَابٍ.",
+   "What is the reward of the patient with Allah?",
+   "The patient will be given their reward without account."
+  ]
+ ],
+ "apply": "أَصْبِرُ عَلَى الْأَذَى وَلَا أُقَابِلُ الْإِسَاءَةَ بِالْإِسَاءَةِ، وَأُحْسِنُ إِلَى جِيرَانِي، وَأَقُولُ الْحَقَّ حِينَ يَظْلِمُنِي أَحَدٌ، وَأَذْكُرُ أَنَّ اللهَ مَعَ الصَّابِرِينَ.",
+ "applyEn": "I bear harm patiently and do not answer a bad deed with a bad deed, I treat my neighbours well, I speak the truth when someone wrongs me, and I remember that Allah is with the patient.",
+ "homework": "اكْتُبْ ثَلَاثَةَ أَسْطُرٍ: مَنْ كَانَ يُؤْذِي النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي بَيْتِهِ؟ وَمَاذَا فَعَلَ أَبُو بَكْرٍ عِنْدَ الْخَنْقِ؟ وَمَا وَعْدُ اللهِ لِلصَّابِرِينَ؟",
+ "homeworkEn": "Write three lines: who used to harm the Prophet, peace be upon him, in his house? What did Abu Bakr do at the throttling? And what is Allah's promise to the patient?",
+ "parentCard": "تَعَلَّمَ الطِّفْلُ أَنَّ قُرَيْشًا انْتَقَلَتْ إِلَى الْإِضْطِهَادِ وَالْأَذَى، فَأَوْذَى أَبُو لَهَبٍ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَوَضَعَ الْمُشْرِكُونَ السِّلَا عَلَى ظَهْرِهِ وَهُوَ سَاجِدٌ، وَخَنَقَهُ عُقْبَةُ بْنُ أَبِي مُعَيْطٍ فَدَافَعَ عَنْهُ أَبُو بَكْرٍ، وَأَذَى الْمُشْرِكُونَ الْمُسْلِمِينَ الضُّعَفَاءَ، فَصَبَرَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَأَصْحَابُهُ، وَوَعَدَ اللهُ الصَّابِرِينَ أَجْرًا بِغَيْرِ حِسَابٍ.",
+ "parentCardEn": "The child learned that Quraysh moved on to persecution and harm: Abu Lahab harmed the Prophet, peace be upon him, the pagans put the afterbirth on his back while he prostrated, Uqba ibn Abi Mu'ayt throttled him and Abu Bakr defended him, and the pagans harmed the weak Muslims. The Prophet, peace be upon him, and his Companions were patient, and Allah promised the patient a reward without account.",
+ "refs": [
+  "سُورَةُ الْعَنْكَبُوتِ، الْآيَةُ ٢||https://quran.com/29/2",
+  "سُورَةُ النَّحْلِ، الْآيَةُ ١١٠||https://quran.com/16/110",
+  "سُورَةُ الزُّمَرِ، الْآيَةُ ١٠||https://quran.com/39/10",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٦||https://sunnah.com/bukhari:3856",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٥||https://shamela.ws/book/9820/73",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٧||https://shamela.ws/book/9820/75",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨٠||https://shamela.ws/book/9820/78",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٨١||https://shamela.ws/book/9820/79"
+ ],
+ "refsEn": [
+  "Al-Ankabut, verse 2",
+  "An-Nahl, verse 110",
+  "Az-Zumar, verse 10",
+  "Sahih al-Bukhari, hadith 3856",
+  "Ar-Rahiq al-Makhtum, page 75",
+  "Ar-Rahiq al-Makhtum, page 76",
+  "Ar-Rahiq al-Makhtum, page 77",
+  "Ar-Rahiq al-Makhtum, page 78",
+  "Ar-Rahiq al-Makhtum, page 80",
+  "Ar-Rahiq al-Makhtum, page 81"
+ ],
+ "mindq": [
+  {
+   "q": "لِمَاذَا أَخَذَ اللهُ بِبَصَرِ أُمِّ جَمِيلٍ عَنْ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَهِيَ تَحْمِلُ الْحِجَارَةَ؟",
+   "qEn": "Why did Allah take Umm Jamil's sight away from the Messenger of Allah, peace be upon him, while she carried the stones?",
+   "a": "لِأَنَّ اللهَ يَحْفَظُ نَبِيَّهُ وَلَا يَتْرُكُهُ لِأَعْدَائِهِ، وَلِيُرِيَ النَّاسَ أَنَّ الْحِفْظَ مِنْ عِنْدِهِ لَا بِقُوَّةِ النَّاسِ، وَفِيهِ أَنَّ الْأَذَى قَدْ يَرْجِعُ عَلَى صَاحِبِهِ فَلَا يَنَالُ مَنْ أَرَادَ أَذَاهُ.",
+   "aEn": "Because Allah guards His Prophet and does not leave him to his enemies, and to show people that protection comes from Him, not from human strength. In it too is that harm may turn back on the one who intends it, and he does not reach the one he wanted to hurt.",
+   "src": "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٦||https://shamela.ws/book/9820/74"
+  },
+  {
+   "q": "لِمَاذَا كَانَ أَذَى الضُّعَفَاءِ أَشَدَّ مِنْ أَذَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي ظَاهِرِ الْأَمْرِ؟",
+   "qEn": "Why was the harm done to the weak harsher than the harm done to the Prophet, peace be upon him, outwardly?",
+   "a": "لِأَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ فِي مَنَعَةِ أَبِي طَالِبٍ، وَأَبُو طَالِبٍ مِنْ رِجَالِ مَكَّةَ الْمَعْدُودِينَ، فَمَا يَجْسُرُ أَحَدٌ عَلَى إِخْفَارِ ذِمَّتِهِ، أَمَّا الضَّعِيفُ الَّذِي لَا قَبِيلَةَ لَهُ فَلَا يَجِدُ مَنْ يَدْفَعُ عَنْهُ.",
+   "aEn": "Because the Prophet, peace be upon him, was under the protection of Abu Talib, and Abu Talib was one of the notable men of Mecca, so no one dared break his pledge. But the weak man with no clan found no one to defend him.",
+   "src": "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ٧٨||https://shamela.ws/book/9820/76"
+  },
+  {
+   "q": "أَيْنَ الصَّبْرُ فِي مَوْقِفِ أَبِي بَكْرٍ رَضِيَ اللهُ عَنْهُ، وَهُوَ يَرُدُّ عَلَى عُقْبَةَ؟",
+   "qEn": "Where is patience in the stand of Abu Bakr, may Allah be pleased with him, when he answered Uqba?",
+   "a": "الصَّبْرُ لَيْسَ تَرْكَ الْحَقِّ، فَأَبُو بَكْرٍ صَبَرَ عَلَى الْأَذَى وَلَمْ يَشْتُمْ وَلَمْ يَضْرِبْ، وَلَكِنَّهُ دَافَعَ بِنَفْسِهِ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَقَالَ كَلِمَةَ الْحَقِّ، فَجَمَعَ بَيْنَ الصَّبْرِ وَالْغَيْرَةِ عَلَى الدِّينِ.",
+   "aEn": "Patience is not leaving the truth. Abu Bakr bore harm without cursing or striking, but he defended the Prophet, peace be upon him, with himself and spoke the word of truth, joining patience with zeal for the religion.",
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٨٥٦||https://sunnah.com/bukhari:3856"
+  },
+  {
+   "q": "مَا الْفَرْقُ بَيْنَ مَنْ يُؤْذَى فَيَصْبِرُ وَمَنْ يُؤْذَى فَيَرْجِعُ عَنْ دِينِهِ؟",
+   "qEn": "What is the difference between one who is harmed and stays patient and one who is harmed and turns back from his religion?",
+   "a": "الْفَرْقُ مَا فِي الْقَلْبِ: فَالصَّابِرُ يَعْلَمُ أَنَّ الْأَذَى ابْتِلَاءٌ وَأَنَّ الْأَجْرَ عِنْدَ اللهِ، فَيَثْبُتُ، وَمَنْ رَجَعَ فَإِنَّمَا رَجَعَ لِضَعْفِ يَقِينِهِ، وَلِذَلِكَ كَانَتِ الْفِتْنَةُ تُمَيِّزُ الصَّادِقَ مِنَ الْكَاذِبِ.",
+   "aEn": "The difference is in the heart: the patient one knows the harm is a test and the reward is with Allah, so he stands firm; the one who turns back does so because his certainty was weak. That is why the trial separates the truthful from the liar.",
+   "src": "سُورَةُ الْعَنْكَبُوتِ، الْآيَةُ ٢||https://quran.com/29/2"
+  }
+ ]
+}

@@ -1,0 +1,424 @@
+{
+ "n": 41,
+ "title": "إِسْلَامُ أَبِي ذَرٍّ الْغِفَارِيّ",
+ "titleEn": "The Islam of Abu Dharr al-Ghifari",
+ "subtitle": "الدَّرْسُ الْحَادِي وَالْأَرْبَعُونَ · الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitAr": "الْوَحْدَةُ الثَّانِيَةُ: بِدَايَةُ الدَّعَوَةِ وَالْبَيْعَاتِ",
+ "unitEn": "Unit 2: The Beginning of the Call and the Pledges",
+ "intro": "بَلَغَ خَبَرُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى غِفَارٍ، فَأَرْسَلَ أَبُو ذَرٍّ أَخَاهُ يَتَحَرَّى الْخَبَرَ، ثُمَّ رَحَلَ بِنَفْسِهِ إِلَى مَكَّةَ، فَدَلَّهُ عَلِيٌّ رَضِيَ اللهُ عَنْهُ عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَأَسْلَمَ مَكَانَهُ، ثُمَّ أَعْلَنَ إِسْلَامَهُ فِي الْمَسْجِدِ فَضَرَبُوهُ، فَأَنْقَذَهُ الْعَبَّاسُ.",
+ "introEn": "The news of the Prophet, peace be upon him, reached Ghifar, so Abu Dharr sent his brother to investigate, then travelled himself to Mecca. Ali, may Allah be pleased with him, guided him to the Prophet, peace be upon him, and he accepted Islam on the spot, then declared it in the mosque, so they struck him and al-Abbas rescued him.",
+ "vocab": [
+  [
+   "غِفَار",
+   "قَبِيلَةٌ مِنَ الْعَرَبِ",
+   "a tribe of the Arabs",
+   "Ghifar"
+  ],
+  [
+   "جِرَاب",
+   "وِعَاءٌ مِنْ جِلْدٍ لِلْمَاءِ وَالزَّادِ",
+   "a leather container carried for water and food",
+   "water-skin"
+  ],
+  [
+   "زَمْزَم",
+   "بِئْرٌ فِي الْمَسْجِدِ الْحَرَامِ",
+   "the well inside the Sacred Mosque in Makkah",
+   "Zamzam"
+  ],
+  [
+   "صَابِئ",
+   "لَقَبٌ كَانَ الْمُشْرِكُونَ يُلْقُونَهُ عَلَى الْمُسْلِمِ",
+   "a name the idolaters threw at a Muslim to push him away",
+   "deviant"
+  ],
+  [
+   "أَشْهَدُ",
+   "أُقِرُّ وَأَعْتَرِفُ",
+   "I declare and acknowledge",
+   "I bear witness"
+  ],
+  [
+   "كَتَمَ",
+   "أَخْفَى",
+   "kept it back and did not let it be known",
+   "concealed"
+  ],
+  [
+   "صَرَخَ",
+   "رَفَعَ صَوْتَهُ",
+   "raised his voice loudly",
+   "shouted"
+  ],
+  [
+   "جِوَار",
+   "الْأَمَانُ وَالْحِمَايَةُ",
+   "safety given to someone so no harm reaches him",
+   "protection"
+  ],
+  [
+   "تَحَرَّى",
+   "طَلَبَ الْخَبَرَ بِدِقَّةٍ",
+   "sought the news carefully and checked it",
+   "investigated"
+  ],
+  [
+   "أَبْطَح",
+   "مَكَانٌ وَاسِعٌ فِي مَكَّةَ",
+   "a wide open stretch of ground in Makkah",
+   "valley floor"
+  ]
+ ],
+ "elements": [
+  {
+   "t": "١. خَبَرُ النَّبِيِّ يَبْلُغُ غِفَارَ",
+   "tEn": "1. The news reaches Ghifar",
+   "p": [
+    "كَانَ أَبُو ذَرٍّ رَضِيَ اللهُ عَنْهُ رَجُلًا مِنْ غِفَارٍ، وَكَانَ مِنْ سُكَّانِ نَوَاحِي يَثْرِبَ،",
+    "فَبَلَغَهُمْ أَنَّ رَجُلًا قَدْ خَرَجَ بِمَكَّةَ يَزْعُمُ أَنَّهُ نَبِيٌّ.",
+    "فَقَالَ أَبُو ذَرٍّ لِأَخِيهِ: انْطَلِقْ إِلَى هَذَا الرَّجُلِ وَكَلِّمْهُ، وَآتِنِي بِخَبَرِهِ. فَانْطَلَقَ أَخُوهُ فَلَقِيَهُ،",
+    "ثُمَّ رَجَعَ فَقَالَ: وَاللهِ لَقَدْ رَأَيْتُ رَجُلًا يَأْمُرُ بِالْخَيْرِ وَيَنْهَى عَنِ الشَّرِّ."
+   ],
+   "pEn": [
+    "Abu Dharr, may Allah be pleased with him, was a man of Ghifar and one of the people of the outskirts of Yathrib,",
+    "and news reached them that a man had appeared in Mecca claiming to be a prophet.",
+    "Abu Dharr said to his brother: go to this man and speak to him and bring me his news. His brother went,",
+    "met him, then returned and said: by Allah, I saw a man who commands good and forbids evil."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522"
+   ]
+  },
+  {
+   "t": "٢. أَبُو ذَرٍّ يَرْحَلُ بِنَفْسِهِ",
+   "tEn": "2. Abu Dharr travels himself",
+   "p": [
+    "قَالَ أَبُو ذَرٍّ: فَقُلْتُ لَهُ: لَمْ تَشْفِنِي مِنَ الْخَبَرِ. فَأَخَذْتُ جِرَابًا وَعَصًا، ثُمَّ أَقْبَلْتُ إِلَى مَكَّةَ.",
+    "فَجَعَلْتُ لَا أَعْرِفُهُ، وَأَكْرَهُ أَنْ أَسْأَلَ عَنْهُ، وَأَشْرَبُ مِنْ مَاءِ زَمْزَمَ وَأَكُونُ فِي الْمَسْجِدِ،",
+    "حَتَّى مَرَّ بِي عَلِيٌّ رَضِيَ اللهُ عَنْهُ فَقَالَ: كَأَنَّ الرَّجُلَ غَرِيبٌ؟"
+   ],
+   "pEn": [
+    "Abu Dharr said: I said to him: you have not satisfied me with the news. So I took a water-skin and a stick and set out for Mecca.",
+    "I did not know him, and I disliked to ask about him, so I drank from the water of Zamzam and stayed in the mosque,",
+    "until Ali, may Allah be pleased with him, passed by me and said: it seems the man is a stranger?"
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522"
+   ]
+  },
+  {
+   "t": "٣. عَلِيٌّ يَأْخُذُهُ إِلَى بَيْتِهِ",
+   "tEn": "3. Ali takes him to his house",
+   "p": [
+    "قُلْتُ: نَعَمْ. فَانْطَلَقَ إِلَى الْمَنْزِلِ فَانْطَلَقْتُ مَعَهُ، لَا يَسْأَلُنِي عَنْ شَيْءٍ وَلَا أُخْبِرُهُ، حَتَّى أَصْبَحْتُ.",
+    "ثُمَّ غَدَوْتُ إِلَى الْمَسْجِدِ لِأَسْأَلَ عَنْهُ، فَلَيْسَ أَحَدٌ يُخْبِرُنِي عَنْهُ،",
+    "فَمَرَّ بِي عَلِيٌّ فَقَالَ: أَمَا زَالَ لِلرَّجُلِ يَعْرِفُ مَنْزِلَهُ بَعْدُ؟ فَانْطَلَقَ بِي إِلَى بَيْتِهِ."
+   ],
+   "pEn": [
+    "I said: yes. He went to his house and I went with him; he asked me nothing and I told him nothing, until morning came.",
+    "Then I went to the mosque to ask about him, but no one told me about him,",
+    "and Ali passed by me and said: has the man still not found where he belongs? And he took me to his house."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522"
+   ]
+  },
+  {
+   "t": "٤. عَلِيٌّ يَدُلُّهُ وَيَحْمِيهِ",
+   "tEn": "4. Ali guides and protects him",
+   "p": [
+    "قَالَ لِي عَلِيٌّ: مَا أَمْرُكَ؟ وَمَا أَقْدَمَكَ هَذِهِ الْبَلْدَةَ؟ فَقُلْتُ: إِنْ كَتَمْتَ عَلَيَّ أَخْبَرْتُكَ. قَالَ: فَإِنِّي أَفْعَلُ.",
+    "فَأَخْبَرْتُهُ أَنَّهُ بَلَغَنَا أَنَّ رَجُلًا خَرَجَ يَزْعُمُ أَنَّهُ نَبِيُّ اللهِ، فَأَرْسَلْتُ أَخِي فَلَمْ يَشْفِنِي، فَأَرَدْتُ أَنْ أَلْقَاهُ.",
+    "فَقَالَ عَلِيٌّ: أَمَا إِنَّكَ قَدْ رُشِدْتَ، هَذَا وَجْهِي إِلَيْهِ، ادْخُلْ حَيْثُ أَدْخُلُ،",
+    "فَإِنْ رَأَيْتَ أَحَدًا أَخَافُهُ عَلَيْكَ قُمْتُ إِلَى الْحَائِطِ كَأَنِّي أُصْلِحُ نَعْلِي."
+   ],
+   "pEn": [
+    "Ali said to me: what is your business, and what brought you to this town? I said: if you keep my secret I will tell you. He said: I will.",
+    "So I told him that news had reached us that a man had appeared claiming to be the prophet of Allah, and I sent my brother and was not satisfied,",
+    "so I wanted to meet him. Ali said: you have reached your goal; this is my way to him, enter where I enter,",
+    "and if you see anyone I fear for you, I will stand by the wall as if mending my sandal."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522"
+   ]
+  },
+  {
+   "t": "٥. أَبُو ذَرٍّ يُسْلِمُ",
+   "tEn": "5. Abu Dharr accepts Islam",
+   "p": [
+    "فَمَضَى عَلِيٌّ وَمَضَيْتُ مَعَهُ حَتَّى دَخَلَ عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَقُلْتُ:",
+    "اعْرِضْ عَلَيَّ الْإِسْلَامَ. فَعَرَضَهُ فَأَسْلَمْتُ مَكَانِي.",
+    "فَقَالَ لِي النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: يَا أَبَا ذَرٍّ، اكْتُمْ هَذَا الْأَمْرَ، وَارْجِعْ إِلَى بَلَدِكَ، فَإِذَا بَلَغَكَ ظُهُورُنَا فَأَقْبِلْ."
+   ],
+   "pEn": [
+    "Ali went on and I went with him until he entered upon the Prophet, peace be upon him, and I said: present Islam to me.",
+    "He presented it and I accepted Islam on the spot.",
+    "The Prophet, peace be upon him, said to me: O Abu Dharr, conceal this matter and return to your land, and when you hear of our appearance, come."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522"
+   ]
+  },
+  {
+   "t": "٦. إِعْلَانُهُ فِي الْمَسْجِدِ",
+   "tEn": "6. His declaration in the mosque",
+   "p": [
+    "فَقُلْتُ: وَالَّذِي بَعَثَكَ بِالْحَقِّ لَأَصْرُخَنَّ بِهَا بَيْنَ أَظْهُرِهِمْ. فَجِئْتُ إِلَى الْمَسْجِدِ وَقُرَيْشٌ فِيهِ، فَقُلْتُ: يَا مَعْشَرَ قُرَيْشٍ،",
+    "إِنِّي أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.",
+    "فَقَالُوا: قُومُوا إِلَى هَذَا الصَّابِئِ. فَقَامُوا فَضُرِبْتُ حَتَّى ظَنَنْتُ أَنِّي مَيْتٌ،",
+    "فَأَدْرَكَنِي الْعَبَّاسُ رَضِيَ اللهُ عَنْهُ فَأَكَبَّ عَلَيَّ وَدَافَعَ عَنِّي."
+   ],
+   "pEn": [
+    "I said: by the One who sent you with the truth, I will shout it among them. So I came to the mosque with Quraysh in it and said:",
+    "O assembly of Quraysh, I bear witness that there is no god but Allah, and that Muhammad is His servant and Messenger.",
+    "They said: rise against this deviant. They rose and struck me until I thought I was dead, and al-Abbas,",
+    "may Allah be pleased with him, reached me and threw himself over me and defended me."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522"
+   ]
+  },
+  {
+   "t": "٧. حِمَايَةُ الْعَبَّاسِ لَهُ",
+   "tEn": "7. Al-Abbas protects him",
+   "p": [
+    "قَالَ الْعَبَّاسُ لِقُرَيْشٍ: وَيْلَكُمْ، تَقْتُلُونَ رَجُلًا مِنْ غِفَارٍ؟ وَمَتْجَرُكُمْ وَمَمَرُّكُمْ عَلَى غِفَارٍ! فَأَقْلَعُوا عَنِّي.",
+    "فَلَمَّا أَصْبَحْتُ الْغَدَ رَجَعْتُ فَقُلْتُ مِثْلَ مَا قُلْتُ بِالْأَمْسِ، فَصَنَعُوا بِي مِثْلَ مَا صَنَعُوا،",
+    "فَأَدْرَكَنِي الْعَبَّاسُ فَأَكَبَّ عَلَيَّ وَقَالَ مِثْلَ مَقَالَتِهِ."
+   ],
+   "pEn": [
+    "Al-Abbas said to Quraysh: woe to you, will you kill a man of Ghifar while your trade and your road pass through Ghifar? So they stopped.",
+    "When morning came I returned and said the like of what I had said the day before, and they did to me the like of what they had done,",
+    "and al-Abbas reached me and threw himself over me and said the like of his words."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522"
+   ]
+  },
+  {
+   "t": "٨. مَاذَا نَتَعَلَّمُ؟",
+   "tEn": "8. What we learn",
+   "p": [
+    "تَعَلَّمْنَا أَنَّ أَبَا ذَرٍّ طَلَبَ الْحَقَّ بِنَفْسِهِ وَلَمْ يَكْتَفِ بِخَبَرِ غَيْرِهِ،",
+    "حَتَّى رَحَلَ إِلَى مَكَّةَ وَشَرِبَ مِنْ زَمْزَمَ وَصَبَرَ عَلَى الْغُرْبَةِ.",
+    "وَتَعَلَّمْنَا أَنَّ اللهَ يُهَيِّئُ لِطَالِبِ الْحَقِّ مَنْ يَدُلُّهُ، كَمَا هَيَّأَ لِأَبِي ذَرٍّ عَلِيًّا، وَأَنَّ الْإِعْلَانَ بِالْحَقِّ شَجَاعَةٌ،",
+    "وَأَنَّ نُصْرَةَ الْمَظْلُومِ وَاجِبٌ كَمَا فَعَلَ الْعَبَّاسُ."
+   ],
+   "pEn": [
+    "We learn that Abu Dharr sought the truth himself and was not satisfied with another's report,",
+    "until he travelled to Mecca, drank from Zamzam and was patient in being a stranger.",
+    "And we learn that Allah prepares for the seeker of truth someone to guide him, as He prepared Ali for Abu Dharr; that declaring the truth is courage;",
+    "and that supporting the oppressed is a duty, as al-Abbas did."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+    "سُورَةُ الْعَنْكَبُوتِ، الْآيَةُ ٦٩||https://quran.com/29/69",
+    "سُورَةُ الْعَنْكَبُوتِ، الْآيَةُ ٦٩||https://quran.com/29/69"
+   ]
+  }
+ ],
+ "ayahs": [
+  {
+   "key": "29:69",
+   "matnEn": "And those who strive for Us, We will surely guide them to Our ways. And indeed, Allah is with the doers of good.",
+   "tafsir": "مَنْ جَاهَدَ فِي طَلَبِ الْحَقِّ هَدَاهُ اللهُ، وَكَذَلِكَ كَانَ أَبُو ذَرٍّ يَطْلُبُ الْحَقَّ حَتَّى دَلَّهُ اللهُ عَلَى نَبِيِّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ.",
+   "tafsirEn": "Whoever strives in seeking the truth, Allah guides him; such was Abu Dharr seeking the truth until Allah guided him to His prophet, peace be upon him."
+  }
+ ],
+ "hadiths": [
+  {
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢",
+   "grade": "الدَّرَجَةُ: صَحِيحٌ — أَخْرَجَهُ الْبُخَارِيُّ",
+   "matn": "عَنْ عَبْدِ اللهِ بْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا قَالَ: قَالَ أَبُو ذَرٍّ: كُنْتُ رَجُلًا مِنْ غِفَارٍ، فَبَلَغَنَا أَنَّ رَجُلًا قَدْ خَرَجَ بِمَكَّةَ يَزْعُمُ أَنَّهُ نَبِيٌّ، فَقُلْتُ لِأَخِي: انْطَلِقْ إِلَى هَذَا الرَّجُلِ وَكَلِّمْهُ وَآتِنِي بِخَبَرِهِ. فَانْطَلَقَ فَلَقِيَهُ ثُمَّ رَجَعَ، فَقُلْتُ: مَا عِنْدَكَ؟ فَقَالَ: وَاللهِ لَقَدْ رَأَيْتُ رَجُلًا يَأْمُرُ بِالْخَيْرِ وَيَنْهَى عَنِ الشَّرِّ. فَقُلْتُ: لَمْ تَشْفِنِي مِنَ الْخَبَرِ. فَأَخَذْتُ جِرَابًا وَعَصًا ثُمَّ أَقْبَلْتُ إِلَى مَكَّةَ.",
+   "matnEn": "Abdullah ibn Abbas, may Allah be pleased with them, said: Abu Dharr said: I was a man of Ghifar, and news reached us that a man had appeared in Mecca claiming to be a prophet. I said to my brother: go to this man, speak to him and bring me his news. He went, met him and returned, and I said: what do you have? He said: by Allah, I saw a man who commands good and forbids evil. I said: you have not satisfied me. So I took a water-skin and a stick and set out for Mecca.",
+   "sharh": "فِيهِ حِرْصُ أَبِي ذَرٍّ عَلَى مَعْرِفَةِ الْحَقِّ، وَفِيهِ أَنَّ الْخَبَرَ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَلَغَ الْقَبَائِلَ، وَفِيهِ أَنَّ طَلَبَ الْحَقِّ بِنَفْسِهِ أَتَمُّ مِنَ الِاكْتِفَاءِ بِخَبَرِ غَيْرِهِ.",
+   "sharhEn": "In it is Abu Dharr's eagerness to know the truth, that the news of the Prophet, peace be upon him, reached the tribes, and that seeking the truth oneself is more complete than being satisfied with another's report."
+  }
+ ],
+ "sharh": [
+  "هَذَا الدَّرْسُ يُبَيِّنُ كَيْفَ وَصَلَ الْخَبَرُ إِلَى غِفَارٍ، وَكَيْفَ تَحَرَّاهُ أَبُو ذَرٍّ رَضِيَ اللهُ عَنْهُ بِنَفْسِهِ بَعْدَ أَنْ أَرْسَلَ أَخَاهُ.",
+  "فَرَحَلَ إِلَى مَكَّةَ بِجِرَابٍ وَعَصَا، وَلَمْ يَكُنْ يَعْرِفُ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَكَانَ يَشْرَبُ مِنْ زَمْزَمَ وَيَكُونُ فِي الْمَسْجِدِ، حَتَّى دَلَّهُ عَلِيٌّ رَضِيَ اللهُ عَنْهُ.",
+  "فَأَخَذَهُ عَلِيٌّ إِلَى بَيْتِهِ، ثُمَّ دَلَّهُ عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَقَالَ: ادْخُلْ حَيْثُ أَدْخُلُ، فَإِنْ رَأَيْتَ أَحَدًا أَخَافُهُ عَلَيْكَ قُمْتُ إِلَى الْحَائِطِ كَأَنِّي أُصْلِحُ نَعْلِي.",
+  "فَأَسْلَمَ أَبُو ذَرٍّ مَكَانَهُ، ثُمَّ أَعْلَنَ إِسْلَامَهُ فِي الْمَسْجِدِ فَضَرَبُوهُ، فَأَنْقَذَهُ الْعَبَّاسُ رَضِيَ اللهُ عَنْهُ بِحُجَّةِ أَنَّ طَرِيقَ تِجَارَتِهِمْ عَلَى غِفَارٍ."
+ ],
+ "sharhEn": [
+  "This lesson shows how the news reached Ghifar and how Abu Dharr, may Allah be pleased with him, investigated it himself after sending his brother.",
+  "He travelled to Mecca with a water-skin and a stick, not knowing the Prophet, peace be upon him, so he drank from Zamzam and stayed in the mosque until Ali, may Allah be pleased with him, guided him.",
+  "Ali took him to his house, then guided him to the Prophet, peace be upon him, and said: enter where I enter, and if you see anyone I fear for you, I will stand by the wall as if mending my sandal.",
+  "Abu Dharr accepted Islam on the spot, then declared it in the mosque and they struck him, and al-Abbas, may Allah be pleased with him, rescued him on the ground that their trade route passed through Ghifar."
+ ],
+ "sharhSrc": [
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522"
+ ],
+ "benefits": [
+  "أَبُو ذَرٍّ لَمْ يَكْتَفِ بِخَبَرِ أَخِيهِ، بَلْ رَحَلَ بِنَفْسِهِ لِيَتَحَرَّى الْحَقَّ.",
+  "الْخَبَرُ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَلَغَ الْقَبَائِلَ، فَكَانَ النَّاسُ يَقْصِدُونَهُ مِنْ بِلَادٍ بَعِيدَةٍ.",
+  "عَلِيٌّ رَضِيَ اللهُ عَنْهُ أَخَذَهُ إِلَى بَيْتِهِ وَدَلَّهُ وَحَمَاهُ.",
+  "أَبُو ذَرٍّ أَعْلَنَ إِسْلَامَهُ فِي الْمَسْجِدِ وَلَمْ يَخَفْ.",
+  "الْعَبَّاسُ رَضِيَ اللهُ عَنْهُ دَافَعَ عَنْهُ وَأَنْقَذَهُ.",
+  "اللهُ يَهْدِي مَنْ جَاهَدَ فِي طَلَبِ الْحَقِّ."
+ ],
+ "benefitsEn": [
+  "Abu Dharr was not satisfied with his brother's report but travelled himself to investigate the truth.",
+  "The news of the Prophet, peace be upon him, reached the tribes, and people came to him from distant lands.",
+  "Ali, may Allah be pleased with him, took him to his house, guided him and protected him.",
+  "Abu Dharr declared his Islam in the mosque and was not afraid.",
+  "Al-Abbas, may Allah be pleased with him, defended him and rescued him.",
+  "Allah guides whoever strives in seeking the truth."
+ ],
+ "benefitsSrc": [
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١٢٠||https://shamela.ws/book/9820/118",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+  "سُورَةُ الْعَنْكَبُوتِ، الْآيَةُ ٦٩||https://quran.com/29/69"
+ ],
+ "tarbiya": [
+  "أَبْحَثُ عَنِ الْحَقِّ بِنَفْسِي وَلَا أَكْتَفِي بِكَلَامِ النَّاسِ.",
+  "أَدْعُو اللهَ أَنْ يَدُلَّنِي عَلَى الْحَقِّ، فَهُوَ يَهْدِي مَنْ يَطْلُبُهُ.",
+  "أَنْصُرُ الْمَظْلُومَ وَلَوْ كَانَ غَرِيبًا، كَمَا نَصَرَ الْعَبَّاسُ أَبَا ذَرٍّ.",
+  "أَقُولُ الْحَقَّ وَلَوْ كُنْتُ وَحْدِي فِي بَلَدٍ غَرِيبٍ."
+ ],
+ "tarbiyaEn": [
+  "I search for the truth myself and do not rely on what people say.",
+  "I ask Allah to guide me to the truth, for He guides whoever seeks it.",
+  "I support the oppressed even if he is a stranger, as al-Abbas supported Abu Dharr.",
+  "I speak the truth even if I am alone in a strange land."
+ ],
+ "tarbiyaSrc": [
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+  "سُورَةُ الْعَنْكَبُوتِ، الْآيَةُ ٦٩||https://quran.com/29/69",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522"
+ ],
+ "questions": [
+  [
+   "مِمَّنْ كَانَ أَبُو ذَرٍّ؟",
+   "مِنْ قَبِيلَةِ غِفَارٍ، وَكَانَ مِنْ سُكَّانِ نَوَاحِي يَثْرِبَ.",
+   "Of whom was Abu Dharr?",
+   "Of the tribe of Ghifar, and he was among the people of the outskirts of Yathrib."
+  ],
+  [
+   "إِلَى مَنْ أَرْسَلَ أَبُو ذَرٍّ أَوَّلًا؟",
+   "أَرْسَلَ أَخَاهُ لِيَتَحَرَّى الْخَبَرَ.",
+   "Whom did Abu Dharr send first?",
+   "He sent his brother to investigate the news."
+  ],
+  [
+   "مَاذَا أَخَذَ أَبُو ذَرٍّ فِي رِحْلَتِهِ؟",
+   "جِرَابًا وَعَصًا.",
+   "What did Abu Dharr take on his journey?",
+   "A water-skin and a stick."
+  ],
+  [
+   "مَاذَا كَانَ يَشْرَبُ وَأَيْنَ كَانَ يَكُونُ فِي مَكَّةَ؟",
+   "يَشْرَبُ مِنْ زَمْزَمَ وَيَكُونُ فِي الْمَسْجِدِ.",
+   "What did he drink and where did he stay in Mecca?",
+   "He drank from Zamzam and stayed in the mosque."
+  ],
+  [
+   "مَنْ دَلَّهُ عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟",
+   "عَلِيُّ بْنُ أَبِي طَالِبٍ رَضِيَ اللهُ عَنْهُ.",
+   "Who guided him to the Prophet, peace be upon him?",
+   "Ali ibn Abi Talib, may Allah be pleased with him."
+  ],
+  [
+   "كَيْفَ حَمَاهُ عَلِيٌّ فِي الطَّرِيقِ؟",
+   "قَالَ: ادْخُلْ حَيْثُ أَدْخُلُ، فَإِنْ رَأَيْتُ أَحَدًا أَخَافُهُ عَلَيْكَ قُمْتُ إِلَى الْحَائِطِ كَأَنِّي أُصْلِحُ نَعْلِي.",
+   "How did Ali protect him on the way?",
+   "He said: enter where I enter, and if I see anyone I fear for you, I will stand by the wall as if mending my sandal."
+  ],
+  [
+   "مَاذَا قَالَ لَهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَعْدَ إِسْلَامِهِ؟",
+   "قَالَ: اكْتُمْ هَذَا الْأَمْرَ، وَارْجِعْ إِلَى بَلَدِكَ.",
+   "What did the Prophet, peace be upon him, say to him after his Islam?",
+   "He said: conceal this matter and return to your land."
+  ],
+  [
+   "مَاذَا قَالَ أَبُو ذَرٍّ رَدًّا عَلَى ذَلِكَ؟",
+   "قَالَ: وَالَّذِي بَعَثَكَ بِالْحَقِّ لَأَصْرُخَنَّ بِهَا بَيْنَ أَظْهُرِهِمْ.",
+   "What did Abu Dharr say in reply?",
+   "He said: by the One who sent you with the truth, I will shout it among them."
+  ],
+  [
+   "مَاذَا فَعَلَتْ قُرَيْشٌ بِهِ فِي الْمَسْجِدِ؟",
+   "قَامُوا إِلَيْهِ فَضَرَبُوهُ حَتَّى ظَنَّ أَنَّهُ مَيْتٌ.",
+   "What did Quraysh do to him in the mosque?",
+   "They rose against him and struck him until he thought he was dead."
+  ],
+  [
+   "مَنْ أَنْقَذَهُ وَبِمَاذَا؟",
+   "الْعَبَّاسُ رَضِيَ اللهُ عَنْهُ، وَقَالَ لَهُمْ: مَتْجَرُكُمْ وَمَمَرُّكُمْ عَلَى غِفَارٍ.",
+   "Who rescued him and with what argument?",
+   "Al-Abbas, may Allah be pleased with him, saying: your trade and your road pass through Ghifar."
+  ]
+ ],
+ "apply": "أَبْحَثُ عَنِ الْحَقِّ بِنَفْسِي، وَأَنْصُرُ الْمَظْلُومَ وَلَوْ كَانَ غَرِيبًا، وَأَقُولُ الْحَقَّ وَلَا أَخَافُ.",
+ "applyEn": "I search for the truth myself, I support the oppressed even if he is a stranger, and I speak the truth without fear.",
+ "homework": "اكْتُبْ ثَلَاثَةَ أَسْطُرٍ: كَيْفَ وَصَلَ أَبُو ذَرٍّ إِلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟ وَمَنْ سَاعَدَهُ؟",
+ "homeworkEn": "Write three lines: how did Abu Dharr reach the Prophet, peace be upon him, and who helped him?",
+ "parentCard": "تَعَلَّمَ الطِّفْلُ أَنَّ أَبَا ذَرٍّ الْغِفَارِيَّ رَحَلَ بِنَفْسِهِ يَطْلُبُ الْحَقَّ، فَدَلَّهُ عَلِيٌّ عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَأَسْلَمَ، وَأَنَّ الْعَبَّاسَ أَنْقَذَهُ حِينَ ضَرَبُوهُ.",
+ "parentCardEn": "The child learned that Abu Dharr al-Ghifari travelled himself seeking the truth, that Ali guided him to the Prophet, peace be upon him, and he accepted Islam, and that al-Abbas rescued him when they struck him.",
+ "refs": [
+  "سُورَةُ الْعَنْكَبُوتِ، الْآيَةُ ٦٩||https://quran.com/29/69",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢||https://sunnah.com/bukhari:3522",
+  "الرَّحِيقُ الْمَخْتُومُ، صَفْحَةُ ١٢٠||https://shamela.ws/book/9820/118"
+ ],
+ "refsEn": [
+  "Al-Ankabut, verse 69",
+  "Sahih al-Bukhari, hadith 3522",
+  "Ar-Rahiq al-Makhtum, page 120"
+ ],
+ "mindq": [
+  {
+   "q": "لِمَاذَا لَمْ يَكْتَفِ أَبُو ذَرٍّ بِخَبَرِ أَخِيهِ؟",
+   "qEn": "Why was Abu Dharr not satisfied with his brother's report?",
+   "a": "لِأَنَّ الْخَبَرَ الْعَامَّ لَا يُغْنِي عَنِ التَّحَقُّقِ، فَأَخُوهُ قَالَ: رَأَيْتُ رَجُلًا يَأْمُرُ بِالْخَيْرِ، وَلَمْ يُخْبِرْهُ بِتَفْصِيلٍ. فَأَرَادَ أَنْ يَسْمَعَ بِنَفْسِهِ وَيَرَى بِنَفْسِهِ، وَهَذَا أَدَبُ طَالِبِ الْحَقِّ.",
+   "aEn": "Because general news does not replace verification: his brother said he saw a man commanding good without detail. He wanted to hear and see for himself, and this is the manner of a seeker of truth.",
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522"
+  },
+  {
+   "q": "مَا دَلَالَةُ أَنْ قَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لِأَبِي ذَرٍّ: اكْتُمْ هَذَا الْأَمْرَ؟",
+   "qEn": "What does the Prophet's saying to Abu Dharr, 'conceal this matter', show?",
+   "a": "يَدُلُّ عَلَى أَنَّ الْمُسْلِمَ يَرَاعِي الْمَصْلَحَةَ فِي إِعْلَانِ الْحَقِّ، فَقَدْ يَكُونُ الْإِعْلَانُ فِي وَقْتٍ سَبَبًا لِأَذًى لَا يُحْتَمَلُ، وَقَدْ يَكُونُ وَاجِبًا إِذَا كَانَ الْأَذَى يُحْتَمَلُ وَفِيهِ بَلَاغٌ. وَأَبُو ذَرٍّ رَأَى فِي نَفْسِهِ قُوَّةً فَأَعْلَنَ.",
+   "aEn": "It shows that a Muslim considers the interest in declaring the truth: declaration at one time may bring unbearable harm, and may be obligatory when the harm is bearable and it delivers the message. Abu Dharr saw strength in himself and declared it.",
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522"
+  },
+  {
+   "q": "كَيْفَ يَكُونُ نَصْرُ الْمَظْلُومِ بِالْكَلِمَةِ كَمَا فَعَلَ الْعَبَّاسُ؟",
+   "qEn": "How can supporting the oppressed be done with a word, as al-Abbas did?",
+   "a": "الْعَبَّاسُ لَمْ يَحْمِلْ سَيْفًا، بَلْ قَالَ كَلِمَةً عَقْلِيَّةً: مَتْجَرُكُمْ وَمَمَرُّكُمْ عَلَى غِفَارٍ. فَذَكَّرَهُمْ بِمَصْلَحَتِهِمْ، فَكَفُّوا. فَالْكَلِمَةُ الْحَكِيمَةُ قَدْ تَحْمِي نَفْسًا أَكْثَرَ مِنَ الْقُوَّةِ.",
+   "aEn": "Al-Abbas did not carry a sword; he said a rational word: your trade and your road pass through Ghifar. He reminded them of their interest and they stopped. A wise word may protect a life more than force.",
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٢٢ — صَحِيحٌ||https://sunnah.com/bukhari:3522"
+  },
+  {
+   "q": "كَيْفَ نُعَلِّمُ أَطْفَالَنَا التَّحَقُّقَ مِنَ الْأَخْبَارِ؟",
+   "qEn": "How do we teach our children to verify news?",
+   "a": "بِأَنْ نُخْبِرَهُمْ أَنَّ أَبَا ذَرٍّ لَمْ يَقْبَلْ خَبَرَ أَخِيهِ حَتَّى رَحَلَ وَسَمِعَ بِنَفْسِهِ، وَنُعَوِّدَهُمْ أَنْ يَسْأَلُوا: مَنْ قَالَ هَذَا؟ وَمَا دَلِيلُهُ؟ وَلَا يَنْقُلُوا خَبَرًا لَمْ يَتَأَكَّدُوا مِنْهُ.",
+   "aEn": "By telling them that Abu Dharr did not accept his brother's report until he travelled and heard for himself, and by accustoming them to ask: who said this, and what is the proof? and not to pass on news they have not verified.",
+   "src": "اسْتِنْبَاطًا مِنَ السِّيرَةِ||"
+  }
+ ]
+}
