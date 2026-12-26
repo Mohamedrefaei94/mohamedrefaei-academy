@@ -51,6 +51,8 @@
     var n = document.getElementById("setNight"); if (n) n.checked = !!settings.night;
     var tj = document.getElementById("setTajweed"); if (tj) tj.checked = !!settings.tajweed;
     document.body.classList.toggle("tajweed", !!settings.tajweed);
+    var tjb = document.getElementById("tjToggle");
+    if (tjb) { tjb.classList.toggle("on", !!settings.tajweed); tjb.setAttribute("aria-pressed", settings.tajweed ? "true" : "false"); }
     document.body.classList.toggle("tr-urdu", translationLang(settings.trans) === "urdu");
     if (typeof applyLang === "function") applyLang();
     var t = document.getElementById("setTrans"); if (t) t.value = String(settings.trans);
@@ -253,7 +255,7 @@
       murattal: "مرتل", mujawwad: "مجود", reciters: "القراء",
       playRange: "نطاق التلاوة", juzWord: "الجزء", hizbWord: "الحزب", pagesTitle: "صفحات المصحف", verses: "آية", rAll: "السورة كاملة", rOne: "آية واحدة", rRange: "من آية … لآية …", rAyah: "رقم الآية",
       arSize: "حجم الخط العربي", arFont: "الخط العربي", lit: "النقل الحرفي (لاتيني)",
-      night: "الوضع الليلي", tajweed: "تلوين التجويد", translation: "الترجمة",
+      night: "الوضع الليلي", tajweed: "ألوان التجويد", translation: "الترجمة",
       surahs: "السور", juzs: "الأجزاء", hizbs: "الأحزاب", bookmarks: "المحفوظات",
       search: "ابحث في القرآن — بالعربي أو بالإنجليزي",
       page: "صفحة", juz: "الجزء", hizb: "الحزب", ayah: "آية", meccan: "مكية", medinan: "مدنية",
@@ -779,6 +781,12 @@
     var scr2 = document.getElementById("setScript");
     if (scr2) scr2.addEventListener("change", function () { settings.script = scr2.value; applySettings(); saveSettings(); });
     if (tsel) tsel.addEventListener("change", function () { settings.trans = parseInt(tsel.value, 10); saveSettings(); applySettings(); showTranslation(); });
+    var tjb = document.getElementById("tjToggle");
+    if (tjb) tjb.addEventListener("click", function () {
+      settings.tajweed = !settings.tajweed;
+      saveSettings();
+      applySettings();
+    });
     wireReciter(rsel, false); wireReciterPanel(); wireRange();
     wireLang(document.getElementById("qlang"));
 

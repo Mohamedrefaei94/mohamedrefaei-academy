@@ -11,6 +11,7 @@ Usage:
   python3 tools/quran-build.py --chapters all      # the whole mushaf
 """
 import argparse
+import difflib
 import json
 import os
 import re
@@ -202,6 +203,9 @@ TJ_RX = re.compile(r"<tajweed class=([a-z_0-9]+)>(.*?)</tajweed>|<span class=end
 
 
 def _tj_runs(t):
+    # Some verses carry a bare <tajweed class=...> wrapper; drop the tags so the
+    # letters inside stay in the sequence (they simply get no colour).
+    t = re.sub(r"</?tajweedclass[^>]*>", "", t or "")
     runs, i = [], 0
     for m in TJ_RX.finditer(t):
         if m.start() > i:
@@ -211,7 +215,9 @@ def _tj_runs(t):
         i = m.end()
     if i < len(t):
         runs.append((t[i:], None))
-    return runs
+    # Any leftover tag-like fragment (the source has a few malformed wrappers)
+    # is markup, not text: drop it so it never enters the letter sequence.
+    return [(re.sub(r"<[^>]*>", "", txt).replace("<", "").replace(">", ""), cls) for txt, cls in runs]
 
 
 def _tj_words(t):
@@ -243,25 +249,81 @@ def indopak_data(n):
     return out
 
 
+def _tj_align_ok(tj_words, words):
+    """True when every tajweed word has the same base letters as our word.
+
+    Base letters only: the two texts carry different marks (U+0652 vs U+06E1),
+    but the consonants must line up one-for-one, word for word, or the colours
+    would land on the wrong letters and the verse is left uncoloured.
+    """
+    if len(tj_words) != len(words):
+        return False
+    for tw, w in zip(tj_words, words):
+        bases = []
+        for text, _cls in tw:
+            for ch in text:
+                if not _is_mark(ch):
+                    bases.append(ch)
+        if "".join(bases) != "".join(ch for ch in w[0] if not _is_mark(ch)):
+            return False
+    return True
+
+
 def tajweed_data(n, verses):
-    """Tajweed-tagged words from the text service, aligned to our word list."""
+    """Per-word tajweed classes for a surah, aligned to the QPC text.
+
+    The source markup is written on the Uthmani text, so the two base-letter
+    sequences are aligned; only harmless script differences (the long-a carrier
+    ى and the bare alef) may be inserted or dropped. Anything else rejects the
+    verse, which then stays uncoloured instead of being coloured wrongly.
+    """
     try:
         d = cached(f"tajweed_{n}", f"/quran/verses/uthmani_tajweed?chapter_number={n}")
     except SystemExit:
         return {}
     tagged = {v["verse_key"]: v.get("text_uthmani_tajweed", "") for v in d.get("verses", [])}
+    noise = {"\u0649", "\u0627"}
     out = {}
     for v in verses:
         t = tagged.get(v["k"])
         if not t:
             continue
-        tw = _tj_words(t)
-        if len(tw) != len(v["w"]):
+        src_bases, src_cls = [], []
+        for text, cls in _tj_runs(t):
+            for ch in text:
+                if _is_mark(ch) or ch.isspace():
+                    continue
+                b = _norm_base(ch)
+                if not b:
+                    continue
+                src_bases.append(b)
+                src_cls.append(cls)
+        ours, spans = [], []
+        for w in v["w"]:
+            bs = _bases(w[0])
+            spans.append((len(ours), len(ours) + len(bs)))
+            ours.extend(bs)
+        sm = difflib.SequenceMatcher(None, src_bases, ours, autojunk=False)
+        mapping = [None] * len(ours)
+        ok = True
+        for tag, i1, i2, j1, j2 in sm.get_opcodes():
+            if tag == "equal":
+                for k in range(i2 - i1):
+                    mapping[j1 + k] = i1 + k
+                continue
+            dropped = src_bases[i1:i2]
+            added = ours[j1:j2]
+            if tag == "replace" and all(c in noise for c in dropped + added):
+                for k in range(min(len(dropped), len(added))):
+                    mapping[j1 + k] = i1 + k
+                continue
+            if any(c not in noise for c in dropped) or any(c not in noise for c in added) or len(added) > 2:
+                ok = False
+                break
+        if not ok or any(m is None for m in mapping):
             continue
-        plain_ok = all("".join(c for c, _ in w) == v["w"][i][0] for i, w in enumerate(tw))
-        if not plain_ok:
-            continue
-        out[v["k"]] = [[[seg, cls] for seg, cls in w] for w in tw]
+        out[v["k"]] = [[src_cls[mapping[i]] if mapping[i] is not None else None
+                        for i in range(a, b)] for a, b in spans]
     return out
 
 
@@ -379,37 +441,63 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 """
 
 
+# Marks that Unicode classes as letters but the mushaf uses as signs over a letter.
+_TJ_EXTRA_MARKS = set("ٰٲٳٕٖٓٔٗ٘"
+                      "ۡۢۥۦ۪ۭۧۨ۫۬")
+
+
 def _is_mark(ch):
-    return unicodedata.category(ch) in ("Mn", "Cf")
+    return ch in _TJ_EXTRA_MARKS or unicodedata.category(ch) in ("Mn", "Cf")
 
 
-def tj_word(segs, plain, shown=None):
+def _norm_base(ch):
+    """Fold script variants that carry the same letter, and drop the stretch mark."""
+    if ch == "\u0640":            # tatweel: a stretch, not a letter
+        return ""
+    if ch in "\u0622\u0623\u0625\u0671":
+        return "\u0627"
+    if ch in "\u0649\u064a\u06cc\u066e\u0626":
+        return "\u0649"
+    if ch in "\u0624":
+        return "\u0648"
+    return ch
+
+
+def _bases(text):
+    out = []
+    for i, ch in enumerate(text):
+        if _is_mark(ch) or ch.isspace():
+            continue
+        if ch == "\u0649" and i + 1 < len(text) and text[i + 1] == "\u0670":
+            continue          # ىٰ is the long a, written as a stretch in the other text
+        b = _norm_base(ch)
+        if b:
+            out.append(b)
+    return out
+
+
+def tj_word(classes, plain, shown=None):
     """One word, coloured by tajweed rule, painted onto the mushaf (QPC) text.
 
-    The tajweed markup comes with the Uthmani text; we map its classes onto the
-    displayed word by base-letter index so the two scripts stay in sync.
+    `classes` holds one rule per base letter of this word (or None). Colours are
+    painted by base-letter index; if the counts disagree the word stays plain,
+    so a colour can never slide onto a neighbouring letter.
     """
     shown = shown or plain
-    if not segs:
+    if not classes:
         return esc(shown)
-    flags = []
-    for text, cls in segs:
-        for ch in text:
-            if _is_mark(ch):
-                continue
-            flags.append(cls)
-    bases = [ch for ch in shown if not _is_mark(ch)]
-    if len(bases) != len(flags):
-        return esc(shown)
-    parts, idx = [], -1
+    idx = -1
+    parts = []
     for ch in shown:
-        if not _is_mark(ch):
+        if not _is_mark(ch) and not ch.isspace():
             idx += 1
-        cls = flags[idx] if 0 <= idx < len(flags) else None
+        cls = classes[idx] if 0 <= idx < len(classes) else None
         if parts and parts[-1][1] == cls:
             parts[-1] = (parts[-1][0] + ch, cls)
         else:
             parts.append((ch, cls))
+    if idx + 1 != len(classes):
+        return esc(shown)
     return "".join(f'<span class="tj tj-{cls}">{esc(text)}</span>' if cls else esc(text)
                    for text, cls in parts)
 
@@ -419,7 +507,7 @@ def ayah_html(v, surah_ar, similar=False, tj=None):
     segs = (tj or {}).get(v["k"])
     words = "".join(
         f'<span class="w" data-a="{esc(w[2])}"><i><span class="u">{tj_word(segs[i] if segs and i < len(segs) else None, w[0], w[5] if len(w) > 5 else w[0])}</span>'
-        f'<span class="p">{esc(w[4] if len(w) > 4 else w[0])}</span></i>'
+        f'<span class="p">{tj_word(segs[i] if segs and i < len(segs) else None, w[0], w[4] if len(w) > 4 else w[0])}</span></i>'
         f'<em class="lit">{esc(w[3] if len(w) > 3 else "")}</em><em class="gl">{esc(w[1])}</em></span>'
         for i, w in enumerate(v["w"]))
     default_tr = v["tr"].get("20") or next(iter(v["tr"].values()), "")
@@ -498,6 +586,7 @@ def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch, si
     </button>
     <div class="rcpanel" id="rcList" role="listbox" aria-label="قائمة القراء" hidden></div>
   </div>
+  <button type="button" class="tj-btn" id="tjToggle" aria-pressed="false" data-i18n="tajweed">ألوان التجويد</button>
 </div>
 <div class="rrange" id="rrange">
   <span class="rr-lab" data-i18n="playRange">نطاق التلاوة</span>
