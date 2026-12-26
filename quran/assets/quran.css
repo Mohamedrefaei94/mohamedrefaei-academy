@@ -575,3 +575,12 @@ body.iqp-gold .iqp-diag{color:#7a6a4c}
 .iqw.done{background:rgba(126,242,168,.12);border-radius:4px}
 body.iqp-gold .iqw.cur{background:rgba(168,132,47,.2)}
 body.iqp-gold .iqw.done{background:rgba(26,122,66,.12)}
+
+/* the printed page itself */
+.iqp-page.img-mode{position:relative;padding:0;background:#0d0d0d;display:flex;align-items:center;justify-content:center}
+.iqp-img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;user-select:none;-webkit-user-drag:none}
+.iqp-words{position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
+body:not(.iqp-gold) .iqp-img{filter:invert(1) hue-rotate(180deg) contrast(.92) brightness(1.02)}
+body.iqp-gold .iqp-page.img-mode{background:#f7efdc}
+.iqp-page.img-mode.hidden-text .iqp-img{filter:blur(11px)}
+body:not(.iqp-gold) .iqp-page.img-mode.hidden-text .iqp-img{filter:invert(1) hue-rotate(180deg) contrast(.92) brightness(1.02) blur(11px)}

@@ -21,6 +21,7 @@
   function t(k) { return (T[st.lang] || T.ar)[k] || T.ar[k]; }
   var AR = "٠١٢٣٤٥٦٧٨٩";
   function arNum(n) { return String(n).split("").map(function (d) { return AR[+d] || d; }).join(""); }
+  function pad3(n) { n = String(n); while (n.length < 3) n = "0" + n; return n; }
   function $(s) { return document.querySelector(s); }
   function $$(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
 
@@ -42,11 +43,12 @@
       }).join(" ");
       return '<div class="iqp-line">' + parts + "</div>";
     }).join("");
-    var face = document.getElementById("qpc2face");
-    if (!face) { face = document.createElement("style"); face.id = "qpc2face"; document.head.appendChild(face); }
-    face.textContent = '@font-face{font-family:"QPC2p' + d.p + '";src:url("/quran/fonts/qpc2/p' + d.p + '.woff2") format("woff2");font-display:block}';
-    body.style.fontFamily = '"QPC2p' + d.p + '","KFGQPC HAFS",serif';
-    body.innerHTML = html;
+    // the printed Madinah page itself, with the same words kept underneath for
+    // the microphone: the reader sees the mushaf, the matcher sees plain text
+    body.classList.add("img-mode");
+    body.innerHTML = '<img class="iqp-img" src="/quran/pages/hafs/' + pad3(d.p) + '.webp" ' +
+      'alt="" width="654" height="960" decoding="async" fetchpriority="high">' +
+      '<div class="iqp-words" aria-hidden="true">' + html + '</div>';
     $("#iqpPageNo").textContent = arNum(d.p);
     var meta = idx && idx.pages ? idx.pages[String(d.p)] : null;
     var surahs = meta && meta.s ? meta.s : [];
@@ -61,9 +63,6 @@
     body.classList.toggle("hidden-text", !!st.hide);
     fit();
     indexPage();
-    if (document.fonts && document.fonts.load) {
-      document.fonts.load('20px "QPC2p' + d.p + '"').then(fit).catch(function () {});
-    }
     theme();
     var total = 0;
     d.l.forEach(function (line) { if (line.w) line.w.forEach(function (w) { if (!w.n) total++; }); });
@@ -78,6 +77,7 @@
   function fit() {
     var box = $("#iqpPage");
     if (!box) return;
+    if (box.querySelector(".iqp-img")) return;   // a page image needs no typesetting
     var lines = box.querySelectorAll(".iqp-line");
     if (!lines.length) return;
     var manual = SIZE_STEPS[st.sizeLevel || 0] || 1;
