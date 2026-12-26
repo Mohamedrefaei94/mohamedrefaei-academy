@@ -195,6 +195,37 @@
   /* ---------------------------------------------------------------- audio */
   var segEnd = 0;        // seconds; end of the current ayah when the reciter serves a full-surah file
   var pendingSeek = null;
+  /* The reciter serves one file per surah, so an ayah starts with a seek. A
+     seek before the file is ready, or a hard cut between ayat, is heard as a
+     click: wait for the metadata, then fade in over ~70 ms. */
+  var fadeTimer = null;
+  function nowMs() { return (window.performance && performance.now) ? performance.now() : Date.now(); }
+  function fadeTo(target, ms, done) {
+    if (!audioEl) return;
+    clearInterval(fadeTimer);
+    var from = audioEl.volume, t0 = nowMs();
+    fadeTimer = setInterval(function () {
+      var k = Math.min(1, (nowMs() - t0) / ms);
+      audioEl.volume = Math.max(0, Math.min(1, from + (target - from) * k));
+      if (k >= 1) { clearInterval(fadeTimer); if (done) done(); }
+    }, 12);
+  }
+  function seekThenPlay(at) {
+    function go() {
+      audioEl.volume = 0;
+      var pr = audioEl.play();
+      if (pr && pr.then) pr.then(function () { fadeTo(1, 70); }).catch(function () { toast(t("tapPlay")); });
+      else fadeTo(1, 70);
+    }
+    if (at == null) { go(); return; }
+    function start() {
+      if (Math.abs(audioEl.currentTime - at) < 0.02) { go(); return; }
+      audioEl.addEventListener("seeked", go, { once: true });
+      try { audioEl.currentTime = at; } catch (e) { go(); }
+    }
+    if (audioEl.readyState >= 1) start();
+    else audioEl.addEventListener("loadedmetadata", start, { once: true });
+  }
 
   function playVerse(key, opts) {
     opts = opts || {};
@@ -217,28 +248,25 @@
         if (audioEl.dataset.src !== pack.url) {
           audioEl.dataset.src = pack.url;
           audioEl.src = pack.url;
-          pendingSeek = entry[0] / 1000;
-          audioEl.load();
-        } else {
-          pendingSeek = null;
-          try { audioEl.currentTime = entry[0] / 1000; } catch (e) {}
         }
+        seekThenPlay(entry[0] / 1000);
       } else {
         segEnd = 0;
-        pendingSeek = null;
         if (audioEl.dataset.src !== entry) {
           audioEl.dataset.src = entry;
           audioEl.src = entry;
-        } else {
-          try { audioEl.currentTime = 0; } catch (e) {}
         }
+        seekThenPlay(0);
       }
-      audioEl.play().catch(function () { toast(t("tapPlay")); });
     });
   }
 
   function stopAudio() {
-    audioEl.pause();
+    if (audioEl) {
+      audioEl.volume = 0;
+      audioEl.pause();
+      setTimeout(function () { if (audioEl.paused) audioEl.volume = 1; }, 90);
+    }
     playingKey = null;
     queue = null;
     $$(".ayah.playing").forEach(function (a) { a.classList.remove("playing"); });
@@ -258,6 +286,7 @@
       if (audioEl.currentTime >= segEnd) {
         segEnd = 0;
         if (!queue || !queue.length) { stopAudio(); return; }
+        audioEl.volume = 0;   // silent hand-off: no click between ayat
         playVerse(queue.shift(), { scroll: true });
       }
     });

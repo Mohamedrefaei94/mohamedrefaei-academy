@@ -260,8 +260,27 @@
     if (player.src !== pack.url) player.src = pack.url;
     var start = (pack.mode === "surah" && times[key]) ? times[key][0] / 1000 : 0;
     player._end = (pack.mode === "surah" && times[key2]) ? times[key2][1] / 1000 : null;
-    player.currentTime = start;
-    player.play();
+    player.volume = 0;
+    function go() {
+      if (Math.abs(player.currentTime - start) > 0.02) {
+        player.addEventListener("seeked", function once() {
+          player.removeEventListener("seeked", once);
+          var pr = player.play();
+          if (pr && pr.then) pr.then(function () { player.volume = 1; }).catch(function () {});
+          else player.volume = 1;
+        }, { once: true });
+        try { player.currentTime = start; } catch (e) { player.play(); player.volume = 1; }
+      } else {
+        var pr2 = player.play();
+        if (pr2 && pr2.then) pr2.then(function () { player.volume = 1; }).catch(function () {});
+        else player.volume = 1;
+      }
+    }
+    if (player.readyState >= 1) go();
+    else player.addEventListener("loadedmetadata", function once() {
+      player.removeEventListener("loadedmetadata", once);
+      go();
+    }, { once: true });
     playing = true;
     var b = $("#iqPlay");
     b.classList.add("on");

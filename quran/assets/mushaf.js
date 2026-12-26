@@ -71,6 +71,37 @@
   }
   var audioCache = {};       // surah -> {reciterId: {url, v}}
   var player = new Audio();
+  player.preload = "metadata";
+  /* One file per surah, so an ayah begins with a seek. Seeking before the file
+     is ready, or cutting hard between ayat, is heard as a click: wait for the
+     metadata, then fade in. */
+  var fadeTimer = null;
+  function nowMs() { return (window.performance && performance.now) ? performance.now() : Date.now(); }
+  function fadeTo(target, ms, done) {
+    clearInterval(fadeTimer);
+    var from = player.volume, t0 = nowMs();
+    fadeTimer = setInterval(function () {
+      var k = Math.min(1, (nowMs() - t0) / ms);
+      player.volume = Math.max(0, Math.min(1, from + (target - from) * k));
+      if (k >= 1) { clearInterval(fadeTimer); if (done) done(); }
+    }, 12);
+  }
+  function seekThenPlay(at) {
+    function go() {
+      player.volume = 0;
+      var pr = player.play();
+      if (pr && pr.then) pr.then(function () { fadeTo(1, 70); }).catch(function () {});
+      else fadeTo(1, 70);
+    }
+    if (at == null) { go(); return; }
+    function start() {
+      if (Math.abs(player.currentTime - at) < 0.02) { go(); return; }
+      player.addEventListener("seeked", go, { once: true });
+      try { player.currentTime = at; } catch (e) { go(); }
+    }
+    if (player.readyState >= 1) start();
+    else player.addEventListener("loadedmetadata", start, { once: true });
+  }
   player.preload = "none";
   var play = { on: false, queue: [], i: 0, key: null, range: "page", surah: 0 };
 
@@ -270,16 +301,8 @@
       if (player.getAttribute("src") !== a.url) {
         player.src = a.url;
         player.dataset.seg = JSON.stringify(seg);
-        player.load();
-        player.addEventListener("loadedmetadata", function once() {
-          player.removeEventListener("loadedmetadata", once);
-          player.currentTime = (seg[0] || 0) / 1000;
-          player.play().catch(function () {});
-        });
-      } else {
-        player.currentTime = (seg[0] || 0) / 1000;
-        player.play().catch(function () {});
       }
+      seekThenPlay((seg[0] || 0) / 1000);
       player.dataset.end = String(seg[1] || 0);
     });
   }
