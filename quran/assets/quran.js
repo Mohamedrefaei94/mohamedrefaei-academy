@@ -14,7 +14,7 @@
   };
 
   var settings = Object.assign({
-    size: 0, font: "kfgqpc", script: "uthmani", wbw: true, lit: true, night: false, tajweed: false, lang: "en", trans: 20, reciter: 123, tafsir: 169, langChosen: false
+    size: 0, font: "kfgqpc", script: "uthmani", wbw: true, lit: true, night: false, tajweed: false, lang: "en", trans: 20, reciter: 123, tafsir: 169, langChosen: false, prevTrans: 20
   }, LS.get("quran-settings", {}));
 
   function saveSettings() { LS.set("quran-settings", settings); }
@@ -29,6 +29,11 @@
     return String(first).toLowerCase().indexOf("ar") === 0 ? "ar" : "en";
   }
   if (!settings.langChosen) settings.lang = detectLang();
+  // A reader who left Urdu mode keeps the translation Urdu in storage; put their
+  // own translation back unless they picked Urdu themselves.
+  if (!settings.pickedTrans && settings.lang !== "ur" && String(settings.trans) === "234") {
+    settings.trans = settings.prevTrans || 20;
+  }
 
   function applySettings() {
     var root = document.documentElement;
@@ -53,6 +58,8 @@
     document.body.classList.toggle("tajweed", !!settings.tajweed);
     var tjb = document.getElementById("tjToggle");
     if (tjb) { tjb.classList.toggle("on", !!settings.tajweed); tjb.setAttribute("aria-pressed", settings.tajweed ? "true" : "false"); }
+    var nb = document.getElementById("nightToggle");
+    if (nb) { nb.classList.toggle("on", !!settings.night); nb.setAttribute("aria-pressed", settings.night ? "true" : "false"); }
     document.body.classList.toggle("tr-urdu", translationLang(settings.trans) === "urdu");
     if (typeof applyLang === "function") applyLang();
     var t = document.getElementById("setTrans"); if (t) t.value = String(settings.trans);
@@ -255,7 +262,7 @@
       murattal: "مرتل", mujawwad: "مجود", reciters: "القراء",
       playRange: "نطاق التلاوة", juzWord: "الجزء", hizbWord: "الحزب", pagesTitle: "صفحات المصحف", verses: "آية", rAll: "السورة كاملة", rOne: "آية واحدة", rRange: "من آية … لآية …", rAyah: "رقم الآية",
       arSize: "حجم الخط العربي", arFont: "الخط العربي", lit: "النقل الحرفي (لاتيني)",
-      night: "الوضع الليلي", tajweed: "ألوان التجويد", translation: "الترجمة",
+      night: "الوضع الليلي", tajweed: "ألوان التجويد", readerMode: "وضع القارئ", translation: "الترجمة",
       surahs: "السور", juzs: "الأجزاء", hizbs: "الأحزاب", bookmarks: "المحفوظات",
       search: "ابحث في القرآن — بالعربي أو بالإنجليزي",
       page: "صفحة", juz: "الجزء", hizb: "الحزب", ayah: "آية", meccan: "مكية", medinan: "مدنية",
@@ -275,7 +282,7 @@
       murattal: "Murattal", mujawwad: "Mujawwad", reciters: "Reciters",
       playRange: "Recitation range", juzWord: "Juz", hizbWord: "Hizb", pagesTitle: "Mushaf pages", verses: "verses", rAll: "Whole surah", rOne: "Single ayah", rRange: "From ayah … to ayah", rAyah: "Ayah number",
       arSize: "Arabic size", arFont: "Arabic font", lit: "Transliteration",
-      night: "Night mode", tajweed: "Tajweed colours", translation: "Translation",
+      night: "Night mode", tajweed: "Tajweed colours", readerMode: "Reader mode", translation: "Translation",
       surahs: "Surahs", juzs: "Juz", hizbs: "Hizb", bookmarks: "Bookmarks",
       search: "Search the Quran — Arabic or English",
       page: "Page", juz: "Juz", hizb: "Hizb", ayah: "verses", meccan: "Meccan", medinan: "Medinan",
@@ -295,7 +302,7 @@
       murattal: "مرتل", mujawwad: "مجود", reciters: "قاری",
       playRange: "تلاوت کی حد", juzWord: "پارہ", hizbWord: "حزب", pagesTitle: "مصحف کے صفحات", verses: "آیات", rAll: "پوری سورت", rOne: "ایک آیت", rRange: "آیت … سے آیت … تک", rAyah: "آیت نمبر",
       arSize: "عربی متن کا سائز", arFont: "عربی فونٹ", lit: "ٹرانسلیٹریشن",
-      night: "رات کا موڈ", tajweed: "تجوید کی رنگت", translation: "ترجمہ",
+      night: "رات کا موڈ", tajweed: "تجوید کی رنگت", readerMode: "ریڈر موڈ", translation: "ترجمہ",
       surahs: "سورتیں", juzs: "پارے", hizbs: "احزاب", bookmarks: "محفوظات",
       search: "قرآن میں تلاش کریں — عربی یا اردو",
       page: "صفحہ", juz: "پارہ", hizb: "حزب", ayah: "آیات", meccan: "مکی", medinan: "مدنی",
@@ -356,10 +363,17 @@
     if (!sel) return;
     sel.value = settings.lang || "ar";
     sel.addEventListener("change", function () {
+      var prev = settings.lang;
       settings.lang = sel.value;
       settings.langChosen = true;
-      if (settings.lang === "ur" && translationLang(settings.trans) !== "urdu") settings.trans = 234;
-      if (settings.lang === "ar" && translationLang(settings.trans) === "urdu") settings.trans = 20;
+      // Urdu mode swaps the translation to Urdu; leaving Urdu puts the reader's
+      // own translation back, so one line shows and it matches the language.
+      if (settings.lang === "ur" && translationLang(settings.trans) !== "urdu") {
+        if (prev !== "ur") settings.prevTrans = settings.trans;
+        settings.trans = 234;
+      } else if (prev === "ur" && settings.lang !== "ur" && String(settings.trans) === "234") {
+        settings.trans = settings.prevTrans || 20;
+      }
       saveSettings();
       applySettings();
       applyLang();
@@ -780,7 +794,13 @@
     if (fsel) fsel.addEventListener("change", function () { settings.font = fsel.value; applySettings(); saveSettings(); });
     var scr2 = document.getElementById("setScript");
     if (scr2) scr2.addEventListener("change", function () { settings.script = scr2.value; applySettings(); saveSettings(); });
-    if (tsel) tsel.addEventListener("change", function () { settings.trans = parseInt(tsel.value, 10); saveSettings(); applySettings(); showTranslation(); });
+    if (tsel) tsel.addEventListener("change", function () { settings.pickedTrans = true; settings.trans = parseInt(tsel.value, 10); saveSettings(); applySettings(); showTranslation(); });
+    var nbt = document.getElementById("nightToggle");
+    if (nbt) nbt.addEventListener("click", function () {
+      settings.night = !settings.night;
+      saveSettings();
+      applySettings();
+    });
     var tjb = document.getElementById("tjToggle");
     if (tjb) tjb.addEventListener("click", function () {
       settings.tajweed = !settings.tajweed;
