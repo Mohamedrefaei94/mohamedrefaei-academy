@@ -65,7 +65,12 @@
   var socRow=document.createElement("div");socRow.className="mh-soc";
   if(socials){socials.querySelectorAll("a").forEach(function(a){socRow.appendChild(a.cloneNode(true));});}
   var links=document.createElement("div");links.className="mh-links";
-  if(nav){nav.querySelectorAll("a").forEach(function(a){links.appendChild(a.cloneNode(true));});}
+  function fillLinks(){
+    links.innerHTML="";
+    if(!nav)return;
+    nav.querySelectorAll("a").forEach(function(a){links.appendChild(a.cloneNode(true));});
+  }
+  fillLinks();
   panel.appendChild(socRow);panel.appendChild(links);
 
   /* ---- install (add to home screen) ---- */
@@ -137,7 +142,7 @@
     document.body.classList.toggle("mh-open",v);
     btn.setAttribute("aria-expanded",v?"true":"false");
   }
-  btn.addEventListener("click",function(e){e.stopPropagation();setOpen(!document.body.classList.contains("mh-open"));});
+  btn.addEventListener("click",function(e){e.stopPropagation();fillLinks();setOpen(!document.body.classList.contains("mh-open"));});
   panel.addEventListener("click",function(e){if(e.target.closest("a")){setOpen(false);}});
   document.addEventListener("click",function(e){if(document.body.classList.contains("mh-open")&&!hd.contains(e.target)){setOpen(false);}});
   document.addEventListener("keydown",function(e){if(e.key==="Escape")setOpen(false);});
