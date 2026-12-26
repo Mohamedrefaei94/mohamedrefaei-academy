@@ -1,3 +1,9 @@
+html{overflow-x:hidden;background:#092b24;scrollbar-width:thin;scrollbar-color:#d6ad58 #092b24}
+body{overflow-x:hidden}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:#092b24}
+::-webkit-scrollbar-thumb{background:#d6ad58;border-radius:8px}
+::-webkit-scrollbar-corner{background:#092b24}
 /* Quran reader — ELREFAEI ACADEMY
    Shares the site's palette and header; the mushaf text uses Amiri Quran. */
 @font-face{font-family:"Amiri Quran";src:url("/assets/fonts/amiri-quran-400.woff2") format("woff2");font-weight:400;font-display:swap}
