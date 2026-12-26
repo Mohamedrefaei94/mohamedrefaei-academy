@@ -120,7 +120,27 @@
 
   function say(msg, kind) {
     var el = $("#iqpState");
-    if (el) { el.textContent = msg || ""; el.className = "iqp-state " + (kind || ""); }
+    if (el) {
+      el.className = "iqp-state " + (kind || "");
+      el.textContent = msg || "";
+      if (kind === "err") {
+        // never leave the reader stuck: offer the retry and the quiet mode
+        var b1 = document.createElement("button");
+        b1.type = "button"; b1.className = "iqp-fix"; b1.textContent = "إعادة المحاولة";
+        b1.addEventListener("click", function () { say(""); startMic(); });
+        var b2 = document.createElement("button");
+        b2.type = "button"; b2.className = "iqp-fix"; b2.textContent = "سمّع لنفسك";
+        b2.addEventListener("click", function () {
+          st.hide = !st.hide; LS.set("quran-iqra", st);
+          $("#iqpPage").classList.toggle("hidden-text", st.hide);
+          say(st.hide ? "النص متخفي — سمّع من حفظك، واضغط تاني لإظهاره" : "");
+        });
+        el.appendChild(document.createTextNode(" "));
+        el.appendChild(b1);
+        el.appendChild(document.createTextNode(" "));
+        el.appendChild(b2);
+      }
+    }
     if (kind === "err") console.error("[iqra mic]", msg);
   }
   function micMsg(code) {

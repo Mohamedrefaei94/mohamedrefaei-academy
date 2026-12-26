@@ -515,3 +515,5 @@ body.listening .iqp-mic::after{content:"";position:absolute;inset:-6px;border-ra
 @keyframes iqPulse{0%{transform:scale(.96);opacity:.9}70%{transform:scale(1.12);opacity:0}100%{opacity:0}}
 .iqp-chip,.iqp-stat,.iqp-sq,.iqp-tools button{background:#0e3a30;border-color:#14503f;color:#d9d2c2}
 .iqp-stat b{color:#f3ecdc}
+
+.iqp-fix{margin:0 4px;padding:3px 10px;border-radius:999px;border:1px solid #d6ad58;background:transparent;color:#d6ad58;font-size:12px}
