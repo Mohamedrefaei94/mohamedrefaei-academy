@@ -114,7 +114,7 @@ def build_htmls(n, data_path=None, outdir="/tmp/cardhtml"):
                                 tsize=tsize, esize=esize, art=art)
     css2 = CSS.replace("%(fonts)s", FONTS).replace("%(root)s", ROOT).replace("%(w)d", "1080").replace("%(h)d", "1350")
     bullets = "".join('<div><div class="p">• %s</div></div>' % t for t in (d.get("tarbiya") or [])[:3])
-    qs = "".join('<div><div class="p">؟ %s</div><div class="pe">%s</div></div>' % (q.get("q", ""), q.get("qEn", ""))
+    qs = "".join('<div><div class="p">• %s</div><div class="pe">%s</div></div>' % (q.get("q", ""), q.get("qEn", ""))
                  for q in (d.get("mindq") or [])[:2])
     parent_html = PARENT % dict(css=css2, title=title, titleEn=titleEn, subtitle=d.get("subtitle", ""),
                                 parentCard=d.get("parentCard", ""), parentCardEn=d.get("parentCardEn", ""),
@@ -157,7 +157,7 @@ def main():
     render(lesson_html, 1080, 1080, out1)
 
     bullets = "".join('<div><div class="p">• %s</div></div>' % t for t in (d.get("tarbiya") or [])[:3])
-    qs = "".join('<div><div class="p">؟ %s</div><div class="pe">%s</div></div>' % (q.get("q", ""), q.get("qEn", ""))
+    qs = "".join('<div><div class="p">• %s</div><div class="pe">%s</div></div>' % (q.get("q", ""), q.get("qEn", ""))
                  for q in (d.get("mindq") or [])[:2])
     css2 = CSS.replace("%(fonts)s",FONTS).replace("%(root)s",ROOT).replace("%(w)d","1080").replace("%(h)d","1350")
     parent_html = PARENT % dict(css=css2, title=title, titleEn=titleEn, subtitle=d.get("subtitle", ""),
