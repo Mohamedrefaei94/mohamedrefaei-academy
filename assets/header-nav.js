@@ -4,7 +4,7 @@
   var SECTIONS = [
     { label: "Seerah", href: "/islamic/sira" },
     { label: "Creed", href: "/islamic/aqeedah" },
-    { label: "Quran", href: "/islamic/quran" },
+    { label: "How to Read the Quran", href: "/islamic/quran" },
     { label: "Tafsir", href: "/islamic/tafsir" },
     { label: "Stories of the Prophets", href: "/islamic/prophets" },
     { label: "Stories of the Followers", href: "/islamic/followers" },
@@ -50,6 +50,14 @@
       }
       if (!link) continue;
       nav.dataset.ndropDone = "1";
+      if (!nav.querySelector('a[href="/quran"]')) {
+        var q = document.createElement("a");
+        q.href = "/quran";
+        q.className = "nav-quran";
+        q.innerHTML = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false" style="vertical-align:-2px;margin-right:5px"><path fill="currentColor" d="M4.5 3.4h6.2a2 2 0 0 1 1.3.5 2 2 0 0 1 1.3-.5h6.2a1 1 0 0 1 1 1v13.3a1 1 0 0 1-1 1h-6.2a1.3 1.3 0 0 0-1.3 1.3 1.3 1.3 0 0 0-1.3-1.3H4.5a1 1 0 0 1-1-1V4.4a1 1 0 0 1 1-1Zm1.2 2v11.1h4.5c.5 0 .9.1 1.3.3V5.4Zm11.6 11.1V5.4h-4.5c-.5 0-.9.1-1.3.3v10.8c.4-.2.8-.3 1.3-.3Z"/></svg><span>Quran</span>';
+        var first = nav.firstChild;
+        if (first) nav.insertBefore(q, first); else nav.appendChild(q);
+      }
       var wrap = document.createElement("span");
       wrap.className = "ndrop";
       link.parentNode.insertBefore(wrap, link);
