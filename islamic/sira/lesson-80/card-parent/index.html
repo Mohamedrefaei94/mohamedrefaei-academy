@@ -19,14 +19,33 @@
 <meta name="twitter:title" content="سَرِيَّةُ نَخْلَةَ — The Expedition of Nakhlah">
 <meta name="twitter:description" content="٨٠. سَرِيَّةُ نَخْلَةَ — Parent card. Seerah for children, with the lesson PDF and the English audio.">
 <meta name="twitter:image" content="https://mohamedrefaei.com/islamic/sira/lesson-80/parent-card.jpg">
-<style>body{margin:0;background:#faf8f1;color:#092b24;font-family:Arial,Helvetica,sans-serif;text-align:center;padding:24px}
-img{max-width:100%;height:auto;border-radius:14px;box-shadow:0 6px 24px rgba(9,43,36,.18)}
-p{margin:18px auto;max-width:640px;line-height:1.7;font-size:17px}
-a.btn{display:inline-block;margin-top:10px;background:#092b24;color:#d6ad58;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:bold}
-.en{direction:ltr}</style>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#faf8f1;color:#092b24;font-family:Arial,Helvetica,sans-serif}
+body{padding:16px 14px 28px;text-align:center;overflow-x:hidden}
+h1{font-size:17px;line-height:1.5;font-weight:bold;margin:0 auto 12px;max-width:560px}
+.card{display:block;width:100%;max-width:520px;height:auto;margin:0 auto;border-radius:12px;box-shadow:0 4px 18px rgba(9,43,36,.15)}
+.row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px auto 0;max-width:520px}
+button,.btn{font:inherit;font-size:14px;line-height:1.2;padding:9px 16px;border-radius:999px;border:1px solid #092b24;background:#092b24;color:#d6ad58;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:#092b24}
+@media(min-width:520px){h1{font-size:20px}}
+</style>
 </head><body>
-<p><strong>٨٠. سَرِيَّةُ نَخْلَةَ · Parent card</strong></p>
-<img src="/islamic/sira/lesson-80/parent-card.jpg" alt="سَرِيَّةُ نَخْلَةَ — The Expedition of Nakhlah" width="1080" height="1350">
-<p class="en">٨٠. سَرِيَّةُ نَخْلَةَ — Parent card. Seerah for children, with the lesson PDF and the English audio.</p>
-<a class="btn" href="/islamic/sira/lesson-80/">افتح الدرس · Open the lesson</a>
+<h1>٨٠. سَرِيَّةُ نَخْلَةَ · Parent card</h1>
+<img class="card" src="https://mohamedrefaei.com/islamic/sira/lesson-80/parent-card.jpg" alt="سَرِيَّةُ نَخْلَةَ — The Expedition of Nakhlah" width="1080" height="1350">
+<div class="row">
+<button id="share">مشاركة · Share</button>
+<button class="btn ghost" id="copy">نسخ اللينك · Copy link</button>
+<a class="btn ghost" href="/islamic/sira/lesson-80/">الدرس · Lesson</a>
+</div>
+<script>
+var u=location.href;
+document.getElementById('share').onclick=function(){
+ if(navigator.share){navigator.share({title:document.title,url:u});}else{navigator.clipboard&&navigator.clipboard.writeText(u);}
+};
+document.getElementById('copy').onclick=function(){
+ navigator.clipboard&&navigator.clipboard.writeText(u);
+ this.textContent='اتنسخ · Copied';
+};
+</script>
 </body></html>
