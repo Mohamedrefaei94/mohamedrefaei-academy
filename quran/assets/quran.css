@@ -567,3 +567,11 @@ body.iqp-gold .iqp-sheet-in{background:#f7efdc;color:#241f16;border-top-color:rg
 .iqp-sethint{margin:2px 0 0;font-size:12.5px;opacity:.7}
 #iqpInstall[hidden]{display:none}
 .iqp-setbtn{width:100%;margin-top:12px;padding:12px;border:0;border-radius:12px;background:#d6ad58;color:#241f16;font:700 15px Arial;cursor:pointer}
+/* what the microphone heard, in one small line, so a problem can be seen */
+.iqp-diag{min-height:1.2em;margin:2px 0 0;text-align:center;font-size:11.5px;line-height:1.4;color:#8d8577;direction:rtl;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.iqp-gold .iqp-diag{color:#7a6a4c}
+/* the word we expect next, and the words of a finished ayah */
+.iqw.cur{background:rgba(214,173,88,.18);border-radius:4px}
+.iqw.done{background:rgba(126,242,168,.12);border-radius:4px}
+body.iqp-gold .iqw.cur{background:rgba(168,132,47,.2)}
+body.iqp-gold .iqw.done{background:rgba(26,122,66,.12)}
