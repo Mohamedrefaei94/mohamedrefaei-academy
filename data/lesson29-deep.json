@@ -1,0 +1,437 @@
+{
+ "n": 29,
+ "title": "أَسْمَاؤُهُ وَكُنْيَتُهُ",
+ "titleEn": "His Names and His Kunya",
+ "subtitle": "الدَّرْسُ التَّاسِعُ وَالْعِشْرُونَ · الْوَحْدَةُ الْأُولَى: قَبْلُ النُّبُوَّةِ",
+ "unitAr": "الْوَحْدَةُ الْأُولَى: قَبْلُ النُّبُوَّةِ",
+ "unitEn": "Unit 1: Before Prophethood",
+ "intro": "لِلنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَسْمَاءٌ كَرِيمَةٌ، مِنْهَا: مُحَمَّدٌ وَأَحْمَدُ وَالْمَاحِي وَالْحَاشِرُ وَالْعَاقِبُ، وَكُنْيَتُهُ أَبُو الْقَاسِمِ. وَكُلُّ اسْمٍ مِنْ أَسْمَائِهِ فِيهِ مَعْنًى يَدُلُّ عَلَى فَضْلِهِ.",
+ "introEn": "The Prophet, peace be upon him, has noble names, among them Muhammad, Ahmad, al-Mahi, al-Hashir and al-Aqib, and his kunya is Abu al-Qasim. Each of his names carries a meaning that points to his virtue.",
+ "vocab": [
+  [
+   "اسْم",
+   "مَا يُعْرَفُ بِهِ الشَّيْءُ",
+   "what a thing is known by",
+   "Name"
+  ],
+  [
+   "كُنْيَة",
+   "مَا يُبْدَأُ بِهِ بِأَبٍ أَوْ أُمٍّ",
+   "a title that begins with a father or a mother",
+   "Kunya"
+  ],
+  [
+   "الْمَاحِي",
+   "الَّذِي يَمْحُو اللهُ بِهِ الْكُفْرَ",
+   "the one through whom Allah erases disbelief",
+   "Al-Mahi"
+  ],
+  [
+   "الْحَاشِر",
+   "الَّذِي يُحْشَرُ النَّاسُ عَلَى قَدَمِهِ",
+   "the one on whose account people are gathered",
+   "Al-Hashir"
+  ],
+  [
+   "الْعَاقِب",
+   "الَّذِي لَا نَبِيَّ بَعْدَهُ",
+   "the one after whom there is no prophet",
+   "Al-Aqib"
+  ],
+  [
+   "خَاتَم",
+   "الَّذِي يُخْتَمُ بِهِ الشَّيْءُ",
+   "that with which a thing is sealed",
+   "Seal"
+  ],
+  [
+   "أَحْمَد",
+   "اسْمٌ بِمَعْنَى أَكْثَرِ حَمْدًا لِلَّهِ",
+   "a name meaning the one who praises Allah most",
+   "Ahmad"
+  ],
+  [
+   "يُحْشَرُ",
+   "يُجْمَعُونَ",
+   "they are brought together in one place",
+   "to be gathered"
+  ],
+  [
+   "تَكْتَنُوا",
+   "تَجْعَلُوا كُنْيَةً",
+   "to take a kunya for yourselves",
+   "To take a kunya"
+  ],
+  [
+   "يَمْحُو",
+   "يُزِيلُ",
+   "he removes it completely so no trace is left",
+   "to erase"
+  ]
+ ],
+ "elements": [
+  {
+   "t": "١. مُحَمَّدٌ وَأَحْمَدُ",
+   "tEn": "1. Muhammad and Ahmad",
+   "p": [
+    "اسْمُهُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مُحَمَّدٌ، وَبِهِ سُمِّيَ فِي الْقُرْآنِ: ﴿مَّا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِّن رِّجَالِكُمْ﴾.",
+    "وَسُمِّيَ أَحْمَدَ، وَمَعْنَاهُ أَكْثَرُ النَّاسِ حَمْدًا لِلَّهِ، وَقَدْ ذُكِرَ بِهِ فِي الْقُرْآنِ عَلَى لِسَانِ عِيسَى عَلَيْهِ السَّلَامُ."
+   ],
+   "pEn": [
+    "His name, peace be upon him, is Muhammad, and by it he is named in the Quran: Muhammad is not the father of any of your men.",
+    "He was also called Ahmad, meaning the one who praises Allah most, and he is mentioned by it in the Quran on the tongue of Isa, peace be upon him."
+   ],
+   "pSrc": [
+    "سُورَةُ الْأَحْزَابِ، الْآيَةُ ٤٠||https://quran.com/33/40",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532"
+   ]
+  },
+  {
+   "t": "٢. خَمْسَةُ أَسْمَاءٍ",
+   "tEn": "2. Five names",
+   "p": [
+    "قَالَ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لِي خَمْسَةُ أَسْمَاءٍ: أَنَا مُحَمَّدٌ، وَأَحْمَدُ، وَالْمَاحِي الَّذِي يَمْحُو اللهُ بِيَ الْكُفْرَ».",
+    "«وَالْحَاشِرُ الَّذِي يُحْشَرُ النَّاسُ عَلَى قَدَمِي، وَالْعَاقِبُ»، وَفِي رِوَايَةٍ: «الَّذِي لَا نَبِيَّ بَعْدَهُ»."
+   ],
+   "pEn": [
+    "He, peace be upon him, said: I have five names: I am Muhammad and Ahmad, and al-Mahi through whom Allah erases disbelief.",
+    "And al-Hashir, upon whose foot people will be gathered, and al-Aqib, and in another report: the one after whom there is no prophet."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532"
+   ]
+  },
+  {
+   "t": "٣. مَعْنَى الْمَاحِي",
+   "tEn": "3. The meaning of al-Mahi",
+   "p": [
+    "الْمَاحِي هُوَ الَّذِي يَمْحُو اللهُ بِهِ الْكُفْرَ، فَبِبَعْثَتِهِ مُحِيَ الشِّرْكُ مِنْ جَزِيرَةِ الْعَرَبِ، وَظَهَرَ التَّوْحِيدُ.",
+    "وَهَذَا يَدُلُّ عَلَى أَنَّ رِسَالَتَهُ أَعْظَمُ الرِّسَالَاتِ، لِأَنَّهَا مَحَتْ مَا قَبْلَهَا مِنْ عِبَادَةِ الْأَوْثَانِ."
+   ],
+   "pEn": [
+    "Al-Mahi is the one through whom Allah erases disbelief; by his mission polytheism was erased from the Arabian peninsula and monotheism appeared.",
+    "This shows his message is the greatest of messages, for it erased what came before of idol worship."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532"
+   ]
+  },
+  {
+   "t": "٤. مَعْنَى الْحَاشِرِ وَالْعَاقِبِ",
+   "tEn": "4. Al-Hashir and al-Aqib",
+   "p": [
+    "الْحَاشِرُ هُوَ الَّذِي يُحْشَرُ النَّاسُ عَلَى قَدَمِهِ، أَيْ يُبْعَثُونَ بَعْدَ بَعْثَتِهِ وَعَلَى مِلَّتِهِ.",
+    "وَالْعَاقِبُ هُوَ الَّذِي لَا نَبِيَّ بَعْدَهُ،",
+    "وَقَدْ أَخْبَرَ اللهُ أَنَّهُ خَاتَمُ النَّبِيِّينَ: ﴿وَلَٰكِن رَّسُولَ اللَّهِ وَخَاتَمَ النَّبِيِّينَ﴾."
+   ],
+   "pEn": [
+    "Al-Hashir is the one upon whose foot people will be gathered, meaning they will be raised after his mission and upon his way.",
+    "Al-Aqib is the one after whom there is no prophet,",
+    "and Allah told that he is the seal of the prophets: but the Messenger of Allah and the seal of the prophets."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+    "سُورَةُ الْأَحْزَابِ، الْآيَةُ ٤٠||https://quran.com/33/40"
+   ]
+  },
+  {
+   "t": "٥. كُنْيَتُهُ أَبُو الْقَاسِمِ",
+   "tEn": "5. His kunya, Abu al-Qasim",
+   "p": [
+    "كُنْيَتُهُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَبُو الْقَاسِمِ، وَكَانَ أَصْحَابُهُ يَقُولُونَ: قَالَ أَبُو الْقَاسِمِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ.",
+    "وَالْكُنْيَةُ مِمَّا يُكْرَمُ بِهِ الرَّجُلُ، وَقَدْ كُنِّيَ بِهَا لِأَنَّهُ أَبُو الْقَاسِمِ ابْنِهِ الْقَاسِمِ بْنِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ."
+   ],
+   "pEn": [
+    "His kunya, peace be upon him, is Abu al-Qasim, and his companions would say: Abu al-Qasim, peace be upon him, said.",
+    "A kunya is a way of honouring a man, and he was given it because he was the father of his son al-Qasim ibn Rasul Allah, peace be upon him."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532"
+   ]
+  },
+  {
+   "t": "٦. سَمُّوا بِاسْمِي وَلَا تَكْتَنُوا بِكُنْيَتِي",
+   "tEn": "6. Name yourselves by my name, not by my kunya",
+   "p": [
+    "قَالَ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «سَمُّوا بِاسْمِي، وَلَا تَكْتَنُوا بِكُنْيَتِي».",
+    "فَيُسَمَّى الْإِنْسَانُ مُحَمَّدًا وَأَحْمَدَ، وَلَا يُكَنَّى أَبَا الْقَاسِمِ، وَفِي ذَلِكَ حِفْظُ مَكَانَتِهِ وَتَمْيِيزُهُ."
+   ],
+   "pEn": [
+    "He, peace be upon him, said: Name yourselves by my name, but do not take my kunya.",
+    "So a person may be named Muhammad or Ahmad, but not given the kunya Abu al-Qasim, and in that is preserving his station and distinguishing him."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532"
+   ]
+  },
+  {
+   "t": "٧. أَدَبُنَا مَعَ أَسْمَائِهِ",
+   "tEn": "7. Our manners with his names",
+   "p": [
+    "نُصَلِّي عَلَيْهِ إِذَا ذُكِرَ، وَلَا نُنَادِيهِ بِاسْمِهِ مُجَرَّدًا كَمَا يُنَادَى النَّاسُ بَعْضُهُمْ،",
+    "بَلْ نَقُولُ: رَسُولُ اللهِ.",
+    "وَنُسَمِّي أَوْلَادَنَا بِاسْمِهِ تَبَرُّكًا، وَنَذْكُرُ أَسْمَاءَهُ بِاحْتِرَامٍ، فَإِنَّ ذَلِكَ مِنْ تَعْظِيمِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ."
+   ],
+   "pEn": [
+    "We send blessings on him when he is mentioned, and we do not call him by his bare name as people call one another,",
+    "but we say: the Messenger of Allah.",
+    "We name our children with his name seeking blessing, and mention his names with respect, for that is honouring the Prophet, peace be upon him."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532"
+   ]
+  },
+  {
+   "t": "٨. اخْتِيَارُ اسْمِهِ",
+   "tEn": "8. The choosing of his name",
+   "p": [
+    "وَلَمَّا وُلِدَ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَرْسَلَتْ أُمُّهُ إِلَى جَدِّهِ عَبْدِ الْمُطَّلِبِ تُبَشِّرُهُ بِحَفِيدِهِ، فَجَاءَ مُسْتَبْشِرًا،",
+    "وَدَخَلَ بِهِ الْكَعْبَةَ، وَدَعَا اللهَ وَشَكَرَ لَهُ،",
+    "وَاخْتَارَ لَهُ اسْمَ مُحَمَّدٍ، وَهَذَا الِاسْمُ لَمْ يَكُنْ مَعْرُوفًا فِي الْعَرَبِ، وَخَتَنَهُ يَوْمَ سَابِعِهِ كَمَا كَانَ الْعَرَبُ يَفْعَلُونَ.",
+    "فَسُمِّيَ مُحَمَّدًا لِيُحْمَدَ، وَكَانَ هَذَا الِاسْمُ جَدِيدًا فِي الْعَرَبِ،",
+    "فَصَارَ عَلَمًا عَلَيْهِ فِي الْأَرْضِ إِلَى يَوْمِ الدِّينِ."
+   ],
+   "pEn": [
+    "When he, peace be upon him, was born, his mother sent to his grandfather Abd al-Muttalib to give him the good news of his grandson. He came rejoicing,",
+    "brought him into the Kaaba, called on Allah and thanked Him,",
+    "and chose for him the name Muhammad. This name was not known among the Arabs, and he circumcised him on his seventh day as the Arabs used to do.",
+    "So he was named Muhammad so that he would be praised, and this name was new among the Arabs,",
+    "and it became his mark on earth to the Day of Judgement."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532"
+   ]
+  },
+  {
+   "t": "٩. دُرُوسٌ",
+   "tEn": "9. Lessons",
+   "p": [
+    "نَتَعَلَّمُ أَنَّ أَسْمَاءَهُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كُلَّهَا حَسَنَةٌ، وَأَنَّ كُلَّ اسْمٍ فِيهِ مَعْنًى يَدُلُّ عَلَى فَضْلِهِ.",
+    "وَنَتَعَلَّمُ أَنَّهُ خَاتَمُ النَّبِيِّينَ لَا نَبِيَّ بَعْدَهُ، وَأَنَّنَا نُعَظِّمُهُ وَنُصَلِّي عَلَيْهِ وَنَتَّبِعُهُ."
+   ],
+   "pEn": [
+    "We learn that his names, peace be upon him, are all beautiful, and that each name carries a meaning pointing to his virtue.",
+    "And we learn that he is the seal of the prophets, with no prophet after him, and that we honour him, send blessings on him and follow him."
+   ],
+   "pSrc": [
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+    "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532"
+   ]
+  }
+ ],
+ "ayahs": [
+  {
+   "key": "33:40",
+   "matnEn": "Muhammad is not the father of any of your men, but he is the Messenger of Allah and the seal of the prophets; and Allah is knowing of all things.",
+   "tafsir": "فِيهِ اسْمُهُ مُحَمَّدٌ، وَأَنَّهُ رَسُولُ اللهِ، وَأَنَّهُ خَاتَمُ النَّبِيِّينَ لَا نَبِيَّ بَعْدَهُ.",
+   "tafsirEn": "In it is his name Muhammad, that he is the Messenger of Allah, and that he is the seal of the prophets with no prophet after him."
+  }
+ ],
+ "hadiths": [
+  {
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢||https://sunnah.com/bukhari:3532",
+   "grade": "الدَّرَجَةُ: صَحِيحٌ — أَخْرَجَهُ الْبُخَارِيُّ",
+   "matn": "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لِي خَمْسَةُ أَسْمَاءٍ: أَنَا مُحَمَّدٌ، وَأَحْمَدُ، وَأَنَا الْمَاحِي الَّذِي يَمْحُو اللهُ بِيَ الْكُفْرَ، وَأَنَا الْحَاشِرُ الَّذِي يُحْشَرُ النَّاسُ عَلَى قَدَمِي، وَأَنَا الْعَاقِبُ».",
+   "matnEn": "The Messenger of Allah, peace be upon him, said: I have five names: I am Muhammad and Ahmad; I am al-Mahi through whom Allah erases disbelief; I am al-Hashir upon whose foot people are gathered; and I am al-Aqib.",
+   "sharh": "فِيهِ بَيَانُ أَسْمَائِهِ الْخَمْسَةِ وَمَعَانِيهَا، وَكُلُّهَا تَدُلُّ عَلَى فَضْلِهِ: مَحْوُ الْكُفْرِ بِهِ، وَحَشْرُ النَّاسِ عَلَى قَدَمِهِ، وَأَنَّهُ لَا نَبِيَّ بَعْدَهُ.",
+   "sharhEn": "In it is the statement of his five names and their meanings, all pointing to his virtue: the erasing of disbelief through him, the gathering of people upon his foot, and that there is no prophet after him."
+  }
+ ],
+ "sharh": [
+  "هَذَا الدَّرْسُ يُبَيِّنُ أَسْمَاءَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: مُحَمَّدٌ وَأَحْمَدُ وَالْمَاحِي وَالْحَاشِرُ وَالْعَاقِبُ، وَكُلُّهَا أَسْمَاءُ شَرَفٍ.",
+  "وَفِيهِ أَنَّهُ الْمَاحِي الَّذِي يَمْحُو اللهُ بِهِ الْكُفْرَ، وَالْحَاشِرُ الَّذِي يُحْشَرُ النَّاسُ عَلَى قَدَمِهِ، وَالْعَاقِبُ الَّذِي لَا نَبِيَّ بَعْدَهُ، وَقَدْ قَالَ اللهُ: ﴿وَخَاتَمَ النَّبِيِّينَ﴾.",
+  "وَفِيهِ أَنَّ كُنْيَتَهُ أَبُو الْقَاسِمِ، وَأَنَّهُ نَهَى أَنْ يُكْتَنَى بِكُنْيَتِهِ، وَأَذِنَ أَنْ يُسَمَّى بِاسْمِهِ، وَفِي ذَلِكَ حِفْظُ مَكَانَتِهِ.",
+  "وَفِيهِ أَدَبُنَا مَعَهُ: نُصَلِّي عَلَيْهِ إِذَا ذُكِرَ، وَنُعَظِّمُ أَسْمَاءَهُ، وَنُسَمِّي أَوْلَادَنَا بِاسْمِهِ، وَنَتَّبِعُهُ فِي كُلِّ شَيْءٍ.",
+  "وَسَمَّاهُ جَدُّهُ عَبْدُ الْمُطَّلِبِ مُحَمَّدًا، وَكَانَ اسْمًا جَدِيدًا فِي الْعَرَبِ، وَقَدْ دَخَلَ بِهِ الْكَعْبَةَ وَدَعَا لَهُ وَشَكَرَ اللهَ عَلَيْهِ."
+ ],
+ "sharhEn": [
+  "This lesson shows the names of the Prophet, peace be upon him: Muhammad, Ahmad, al-Mahi, al-Hashir and al-Aqib, all names of honour.",
+  "In it is that he is al-Mahi through whom Allah erases disbelief, al-Hashir upon whose foot people are gathered, and al-Aqib after whom there is no prophet, as Allah said: and the seal of the prophets.",
+  "In it is that his kunya is Abu al-Qasim, that he forbade taking his kunya, and permitted naming with his name, and in that is preserving his station.",
+  "And in it are our manners with him: we send blessings when he is mentioned, honour his names, name our children with his name, and follow him in everything.",
+  "His grandfather Abd al-Muttalib named him Muhammad, and it was a new name among the Arabs, and he brought him into the Kaaba, prayed for him and thanked Allah for him."
+ ],
+ "sharhSrc": [
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+  "سُورَةُ الْأَحْزَابِ، الْآيَةُ ٤٠||https://quran.com/33/40",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٩ — صَحِيحٌ||https://sunnah.com/bukhari:3539",
+  "اسْتِنْبَاطًا مِنَ السِّيرَةِ||",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532"
+ ],
+ "benefits": [
+  "أَسْمَاءُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كُلُّهَا حَسَنَةٌ وَفِيهَا مَعَانٍ عَظِيمَةٌ.",
+  "هُوَ خَاتَمُ النَّبِيِّينَ لَا نَبِيَّ بَعْدَهُ، وَدِينُهُ بَاقٍ إِلَى يَوْمِ الْقِيَامَةِ.",
+  "بِبَعْثَتِهِ مُحِيَ الشِّرْكُ وَظَهَرَ التَّوْحِيدُ، وَهُوَ الْمَاحِي.",
+  "النَّاسُ يُحْشَرُونَ عَلَى قَدَمِهِ، فَمَرْتَبَتُهُ أَعْلَى الْمَرَاتِبِ.",
+  "كُنْيَتُهُ أَبُو الْقَاسِمِ، وَنُهِينَا عَنِ التَّكَنِّي بِهَا حِفْظًا لِمَكَانَتِهِ.",
+  "مِنْ تَعْظِيمِهِ: الصَّلَاةُ عَلَيْهِ عِنْدَ ذِكْرِهِ، وَاحْتِرَامُ أَسْمَائِهِ، وَالتَّسْمِيَةُ بِاسْمِهِ.",
+  "اخْتَارَ لَهُ جَدُّهُ اسْمَ مُحَمَّدٍ، وَكَانَ اسْمًا جَدِيدًا فِي الْعَرَبِ، فَصَارَ أَشْهَرَ اسْمٍ فِي الْأَرْضِ."
+ ],
+ "benefitsEn": [
+  "The names of the Prophet, peace be upon him, are all beautiful and carry great meanings.",
+  "He is the seal of the prophets, no prophet after him, and his religion remains to the Day of Judgement.",
+  "By his mission polytheism was erased and monotheism appeared, and he is al-Mahi.",
+  "People are gathered upon his foot, so his rank is the highest of ranks.",
+  "His kunya is Abu al-Qasim, and we were forbidden to take it, preserving his station.",
+  "Of honouring him: sending blessings when he is mentioned, respecting his names, and naming with his name.",
+  "His grandfather chose for him the name Muhammad, and it was a new name among the Arabs, and it became the most famous name on earth."
+ ],
+ "benefitsSrc": [
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+  "سُورَةُ الْأَحْزَابِ، الْآيَةُ ٤٠||https://quran.com/33/40",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٩ — صَحِيحٌ||https://sunnah.com/bukhari:3539",
+  "اسْتِنْبَاطًا مِنَ السِّيرَةِ||",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532"
+ ],
+ "tarbiya": [
+  "أُصَلِّي عَلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كُلَّمَا ذُكِرَ، وَلَا أُنَادِيهِ بِاسْمِهِ مُجَرَّدًا.",
+  "أَحْتَرِمُ أَسْمَاءَهُ وَلَا أَهْزَأُ بِهَا وَلَا أُغَيِّرُهَا.",
+  "أَعْلَمُ أَنَّهُ خَاتَمُ النَّبِيِّينَ، فَلَا أَنْتَظِرُ نَبِيًّا بَعْدَهُ وَلَا أُصَدِّقُ مَنْ يَدَّعِي النُّبُوَّةَ.",
+  "أَتَشَبَّهُ بِهِ فِي الْحَمْدِ وَالشُّكْرِ، فَإِنَّهُ أَكْثَرُ النَّاسِ حَمْدًا لِلَّهِ."
+ ],
+ "tarbiyaEn": [
+  "I send blessings on the Prophet, peace be upon him, whenever he is mentioned, and I do not call him by his bare name.",
+  "I respect his names, do not mock them and do not change them.",
+  "I know he is the seal of the prophets, so I await no prophet after him and do not believe anyone claiming prophethood.",
+  "I imitate him in praise and gratitude, for he praised Allah more than anyone."
+ ],
+ "tarbiyaSrc": [
+  "اسْتِنْبَاطًا مِنَ السِّيرَةِ||",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532",
+  "سُورَةُ الْأَحْزَابِ، الْآيَةُ ٤٠||https://quran.com/33/40",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532"
+ ],
+ "questions": [
+  [
+   "مَا اسْمُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟",
+   "مُحَمَّدٌ وَأَحْمَدُ.",
+   "What is the name of the Prophet, peace be upon him?",
+   "Muhammad and Ahmad."
+  ],
+  [
+   "مَا مَعْنَى أَحْمَدَ؟",
+   "أَكْثَرُ النَّاسِ حَمْدًا لِلَّهِ.",
+   "What does Ahmad mean?",
+   "The one who praises Allah most."
+  ],
+  [
+   "كَمْ اسْمًا ذَكَرَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي الْحَدِيثِ؟",
+   "خَمْسَةً: مُحَمَّدٌ وَأَحْمَدُ وَالْمَاحِي وَالْحَاشِرُ وَالْعَاقِبُ.",
+   "How many names did the Prophet, peace be upon him, mention in the hadith?",
+   "Five: Muhammad, Ahmad, al-Mahi, al-Hashir and al-Aqib."
+  ],
+  [
+   "مَا مَعْنَى الْمَاحِي؟",
+   "الَّذِي يَمْحُو اللهُ بِهِ الْكُفْرَ.",
+   "What does al-Mahi mean?",
+   "The one through whom Allah erases disbelief."
+  ],
+  [
+   "مَا مَعْنَى الْحَاشِرِ؟",
+   "الَّذِي يُحْشَرُ النَّاسُ عَلَى قَدَمِهِ.",
+   "What does al-Hashir mean?",
+   "The one upon whose foot people are gathered."
+  ],
+  [
+   "مَا مَعْنَى الْعَاقِبِ؟",
+   "الَّذِي لَا نَبِيَّ بَعْدَهُ.",
+   "What does al-Aqib mean?",
+   "The one after whom there is no prophet."
+  ],
+  [
+   "مَا كُنْيَةُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟",
+   "أَبُو الْقَاسِمِ.",
+   "What is the kunya of the Prophet, peace be upon him?",
+   "Abu al-Qasim."
+  ],
+  [
+   "مَاذَا قَالَ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَنِ الِاسْمِ وَالْكُنْيَةِ؟",
+   "قَالَ: سَمُّوا بِاسْمِي، وَلَا تَكْتَنُوا بِكُنْيَتِي.",
+   "What did he say about the name and the kunya, peace be upon him?",
+   "He said: name yourselves by my name, but do not take my kunya."
+  ],
+  [
+   "مَا مَعْنَى خَاتَمِ النَّبِيِّينَ؟",
+   "آخِرُ الْأَنْبِيَاءِ، لَا نَبِيَّ بَعْدَهُ.",
+   "What does the seal of the prophets mean?",
+   "The last of the prophets, with no prophet after him."
+  ],
+  [
+   "كَيْفَ نُعَظِّمُ أَسْمَاءَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟",
+   "نُصَلِّي عَلَيْهِ عِنْدَ ذِكْرِهِ، وَنَحْتَرِمُ أَسْمَاءَهُ، وَنُسَمِّي أَوْلَادَنَا بِاسْمِهِ.",
+   "How do we honour the names of the Prophet, peace be upon him?",
+   "We send blessings when he is mentioned, respect his names, and name our children with his name."
+  ],
+  [
+   "مَنْ سَمَّى النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مُحَمَّدًا؟",
+   "جَدُّهُ عَبْدُ الْمُطَّلِبِ، حِينَ جَاءَ مُسْتَبْشِرًا بِهِ وَدَخَلَ بِهِ الْكَعْبَةَ.",
+   "Who named the Prophet, peace be upon him, Muhammad?",
+   "His grandfather Abd al-Muttalib, when he came rejoicing with him and brought him into the Kaaba."
+  ],
+  [
+   "هَلْ كَانَ اسْمُ مُحَمَّدٍ مَعْرُوفًا فِي الْعَرَبِ قَبْلَهُ؟",
+   "لَا، كَانَ اسْمًا جَدِيدًا لَمْ يَكُنْ مَعْرُوفًا فِي الْعَرَبِ.",
+   "Was the name Muhammad known among the Arabs before him?",
+   "No, it was a new name not known among the Arabs."
+  ]
+ ],
+ "apply": "أَقُولُ كُلَّمَا سَمِعْتُ اسْمَهُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ.",
+ "applyEn": "Whenever I hear his name, peace be upon him, I say: peace and blessings of Allah be upon him.",
+ "homework": "اكْتُبْ ثَلَاثَةَ أَسْطُرٍ: مَا أَسْمَاءُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْخَمْسَةُ؟ وَمَا كُنْيَتُهُ؟",
+ "homeworkEn": "Write three lines: what are the five names of the Prophet, peace be upon him, and what is his kunya?",
+ "parentCard": "تَعَلَّمَ الطِّفْلُ أَسْمَاءَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْخَمْسَةَ وَمَعَانِيَهَا، وَأَنَّ كُنْيَتَهُ أَبُو الْقَاسِمِ، وَأَنَّهُ خَاتَمُ النَّبِيِّينَ.",
+ "parentCardEn": "The child learned the five names of the Prophet, peace be upon him, and their meanings, that his kunya is Abu al-Qasim, and that he is the seal of the prophets.",
+ "refs": [
+  "سُورَةُ الْأَحْزَابِ، الْآيَةُ ٤٠||https://quran.com/33/40",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢||https://sunnah.com/bukhari:3532",
+  "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٩||https://sunnah.com/bukhari:3539"
+ ],
+ "refsEn": [
+  "Al-Ahzab, verse 40",
+  "Sahih al-Bukhari, hadith 3532",
+  "Sahih al-Bukhari, hadith 3539"
+ ],
+ "mindq": [
+  {
+   "q": "لِمَاذَا لِلنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَكْثَرُ مِنِ اسْمٍ؟",
+   "qEn": "Why does the Prophet, peace be upon him, have more than one name?",
+   "a": "لِأَنَّ كُلَّ اسْمٍ يَدُلُّ عَلَى صِفَةٍ فِيهِ: فَهُوَ مُحَمَّدٌ لِكَثْرَةِ حَمْدِهِ، وَأَحْمَدُ لِأَنَّهُ أَحْمَدُ الْحَامِدِينَ، وَالْمَاحِي لِأَنَّ اللهَ مَحَا بِهِ الْكُفْرَ، وَالْحَاشِرُ وَالْعَاقِبُ. فَأَسْمَاؤُهُ صِفَاتُ مَدْحٍ لَا مُجَرَّدُ أَعْلَامٍ.",
+   "aEn": "Because each name points to a quality in him: he is Muhammad for his abundant praise, Ahmad because he praises Allah most, al-Mahi because Allah erased disbelief through him, al-Hashir and al-Aqib. His names are descriptions of praise, not mere labels.",
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٢ — صَحِيحٌ||https://sunnah.com/bukhari:3532"
+  },
+  {
+   "q": "مَا الَّذِي يَعْنِيهِ أَنَّهُ خَاتَمُ النَّبِيِّينَ لِزَمَانِنَا؟",
+   "qEn": "What does his being the seal of the prophets mean for our time?",
+   "a": "يَعْنِي أَنَّهُ لَا نَبِيَّ بَعْدَهُ، فَلَا نَنْتَظِرُ نَبِيًّا وَلَا نُصَدِّقُ مَنْ يَدَّعِي النُّبُوَّةَ، وَأَنَّ دِينَهُ بَاقٍ إِلَى يَوْمِ الْقِيَامَةِ، فَنَحْتَاجُ إِلَى اتِّبَاعِهِ لَا إِلَى انْتِظَارِ غَيْرِهِ.",
+   "aEn": "It means there is no prophet after him, so we await no prophet and do not believe anyone claiming prophethood, and his religion remains to the Day of Judgement, so we need to follow him, not await another.",
+   "src": "سُورَةُ الْأَحْزَابِ، الْآيَةُ ٤٠||https://quran.com/33/40"
+  },
+  {
+   "q": "لِمَاذَا نُهِينَا عَنِ التَّكَنِّي بِكُنْيَتِهِ مَعَ أَنَّهُ أَذِنَ فِي التَّسْمِيَةِ بِاسْمِهِ؟",
+   "qEn": "Why were we forbidden to take his kunya although naming with his name is allowed?",
+   "a": "لِأَنَّ الْكُنْيَةَ تَكُونُ عَلَمًا يَخْتَصُّ بِهِ صَاحِبُهَا فِي النِّدَاءِ، فَلَوْ كُنِّيَ النَّاسُ بِهَا لَالْتَبَسَ الْأَمْرُ، وَلِحِفْظِ مَكَانَتِهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَتَمْيِيزِهِ. أَمَّا الِاسْمُ فَيَشْتَرِكُ فِيهِ كَثِيرٌ وَلَا يَلْتَبِسُ.",
+   "aEn": "Because the kunya is a mark special to its owner in being called by it; if people took it the matter would be confused, and to preserve his station and distinguish him. As for the name, many share it and no confusion follows.",
+   "src": "صَحِيحُ الْبُخَارِيِّ، حَدِيثُ ٣٥٣٩ — صَحِيحٌ||https://sunnah.com/bukhari:3539"
+  },
+  {
+   "q": "كَيْفَ نُعَلِّمُ أَطْفَالَنَا مَحَبَّةَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَتَعْظِيمَهُ؟",
+   "qEn": "How do we teach our children love and honour of the Prophet, peace be upon him?",
+   "a": "بِأَنْ نَحْكِيَ لَهُمْ سِيرَتَهُ، وَنُعَلِّمَهُمُ الصَّلَاةَ عَلَيْهِ عِنْدَ ذِكْرِهِ، وَنُسَمِّيَهُمْ بِاسْمِهِ، وَنُعَلِّمَهُمْ أَنَّهُ خَاتَمُ النَّبِيِّينَ، وَنُحِبَّهُ بِالِاتِّبَاعِ لَا بِالْكَلَامِ فَقَطْ.",
+   "aEn": "By telling them his life, teaching them to send blessings when he is mentioned, naming them with his name, teaching them he is the seal of the prophets, and loving him through following, not words alone.",
+   "src": "اسْتِنْبَاطًا مِنَ السِّيرَةِ||"
+  }
+ ]
+}
