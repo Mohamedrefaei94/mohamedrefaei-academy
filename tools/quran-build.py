@@ -680,7 +680,9 @@ def mushaf_lines(verses, tj, by_n, indopak=False):
         sn, an = (int(x) for x in key.split(":"))
         juz = juz or v.get("juz_number")
         hizb = hizb or v.get("hizb_number")
-        cls = tj.get(key) or []
+        # tj is keyed by surah; the classes for this verse live under its surah
+        tjd = tj.get(sn) if isinstance(tj, dict) and sn in tj else tj
+        cls = (tjd or {}).get(key) or []
         wi = -1
         for w in v["words"]:
             ln = w.get("line_number") or 1
