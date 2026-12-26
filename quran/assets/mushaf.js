@@ -237,7 +237,11 @@
       var firstKey = firstVerseKey();
       lastStop = { page: p, key: play.key && pageOf(play.key) === p ? play.key : firstKey, ts: Date.now() };
       LS.set(LAST_KEY, lastStop);
-      if (play.on && play.range === "page") buildQueue();
+      if (play.on && play.range === "page") {
+        var q2 = buildQueue();
+        var j = play.key ? q2.indexOf(play.key) : -1;
+        if (j >= 0) play.i = j;
+      }
     }).catch(function () {
       el.body.textContent = t("loading");
     });
@@ -308,36 +312,66 @@
     verseAudio(sn).then(function (all) {
       var a = all[String(settings.reciter)];
       if (!a || !a.v || !a.v[key]) { stop(); return; }
+      play.segs = a.v;
       var seg = a.v[key];
       if (player.getAttribute("src") !== a.url) {
         player.src = a.url;
         player.dataset.seg = JSON.stringify(seg);
       }
-      seekThenPlay((seg[0] || 0) / 1000);
+      // One file per surah: the ayat are slices of it, one after another. Let it
+      // play straight through and only seek when the playhead is somewhere else,
+      // because that seek is the seam the reader hears as a tick.
+      var t = player.currentTime * 1000;
+      var inside = player.getAttribute("src") === a.url && t >= (seg[0] || 0) - 300 && t < (seg[1] || 0) - 80;
+      if (inside && !player.paused) { startedAt = nowMs(); fadeTo(1, 60); }
+      else seekThenPlay((seg[0] || 0) / 1000);
       player.dataset.end = String(seg[1] || 0);
     });
+  }
+  function nextSurah() {
+    if (!play.queue.length) return stop();
+    var lastKey = play.queue[play.queue.length - 1];
+    var sn = +String(lastKey).split(":")[0];
+    if (sn < 114 && index && index.surahs[sn + 1]) {
+      var next = sn + 1, total = index.surahs[next].c || 0, q = [];
+      for (var a = 1; a <= total; a++) q.push(next + ":" + a);
+      play.queue = q;
+      play.i = 0;
+      if (index.surahs[next].p) go(index.surahs[next].p);
+      playVerse(play.queue[0]);
+      return;
+    }
+    stop();
   }
   player.addEventListener("timeupdate", function () {
     if (!play.on) return;
     if (startedAt && nowMs() - startedAt < 500) return;
-    var end = +player.dataset.end || 0;
-    if (end && player.currentTime * 1000 >= end - 120) {
-      play.i++;
-      if (play.i < play.queue.length) playVerse(play.queue[play.i]);
-      else if (play.queue.length) {
-        // carry on into the next surah without asking
-        var lastKey = play.queue[play.queue.length - 1];
-        var sn = +lastKey.split(":")[0];
-        if (sn < 114 && index && index.surahs[sn + 1]) {
-          var next = sn + 1, total = index.surahs[next].c || 0, q = [];
-          for (var a = 1; a <= total; a++) q.push(next + ":" + a);
-          play.queue = q;
-          play.i = 0;
-          if (index.surahs[next].p) go(index.surahs[next].p);
-          playVerse(play.queue[0]);
-        } else stop();
-      } else stop();
+    var segs = play.segs;
+    if (!segs) {
+      // no timings yet: fall back to the plain end-of-ayah rule
+      var end = +player.dataset.end || 0;
+      if (end && player.currentTime * 1000 >= end - 120) {
+        play.i++;
+        if (play.i < play.queue.length) playVerse(play.queue[play.i]);
+        else nextSurah();
+      }
+      return;
     }
+    // follow the file's own clock: an ayah begins where its slice begins, so
+    // the reader never waits for a seek and nothing is cut between two ayat
+    var t = player.currentTime * 1000, moved = false;
+    while (play.i + 1 < play.queue.length) {
+      var nk = play.queue[play.i + 1], ns = segs[nk];
+      if (!ns || t < ns[0] - 20) break;
+      play.i++;
+      play.key = nk;
+      moved = true;
+      var want = pageOf(nk);
+      if (want && want !== page) go(want);
+    }
+    if (moved) markPlaying();
+    var lastKey = play.queue[play.queue.length - 1], ls = lastKey ? segs[lastKey] : null;
+    if (ls && play.i >= play.queue.length - 1 && t > ls[1] + 250) nextSurah();
   });
   player.addEventListener("error", function () { if (play.on) stop(); });
 
