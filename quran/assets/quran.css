@@ -96,6 +96,15 @@ html[data-theme="dark"] .ay-panel h1,html[data-theme="dark"] .ay-panel h2{color:
 .ay-panel .tr-item:first-of-type{border-top:0}
 .ay-panel .tr-src{display:block;font-size:12px;color:var(--ink2);margin-top:4px}
 .ay-panel .muted{color:var(--ink2)}
+.gh h4{margin:0 0 6px;font-size:14px;color:var(--teal)}
+.gh-i{font-size:12.5px;unicode-bidi:plaintext;color:var(--ink2);margin-bottom:8px;line-height:1.6}
+.gh-x{font-family:"Amiri Quran","Amiri","KFGQPC HAFS",serif;font-size:15px;line-height:2.1;color:var(--ink);direction:rtl}
+.gh-x p{margin:0 0 8px}
+.gh-en{margin-top:10px;direction:ltr;text-align:left;border-top:1px dashed var(--line);padding-top:8px}
+.gh-t{font-size:12px;unicode-bidi:plaintext;font-weight:800;color:var(--ink2);margin-bottom:5px}
+.gh-r{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:3px 0;border-bottom:1px solid var(--soft)}
+.gh-w{font-family:"KFGQPC HAFS","Amiri",serif;color:var(--teal)}
+.gh-g{color:var(--ink2)}
 .ay-more{display:flex;flex-wrap:wrap;gap:4px 2px;justify-content:center;margin:2px 0 4px;padding:6px 8px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}
 .ay-more[hidden]{display:none}
 .ay-more .tab{gap:5px;padding:7px 10px;border:1px solid var(--line);background:var(--paper);border-radius:9px;font-size:13px}

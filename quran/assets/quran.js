@@ -490,7 +490,7 @@
   /* ---------------------------------------------------------------- interface languages */
   var I18N = {
     ar: {
-      siteTitle: "المصحف الشريف", tafsir: "تفسير", trans: "تراجم", wbw: "كلمة بكلمة", tadabbur: "تدبر الآية", study: "النحو والبلاغة", more: "خانات تانية",
+      siteTitle: "المصحف الشريف", tafsir: "تفسير", trans: "تراجم", wbw: "كلمة بكلمة", tadabbur: "تدبر الآية", study: "النحو والبلاغة", gharib: "معاني الغريب", more: "خانات تانية",
       similar: "آيات متشابهة", hadith: "حديث", reciter: "القارئ", settings: "الإعدادات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "القراء",
       playRange: "نطاق التلاوة", juzWord: "الجزء", hizbWord: "الحزب", pagesTitle: "صفحات المصحف", verses: "آية", rAll: "السورة كاملة", rOne: "آية واحدة", rRange: "من آية … لآية …", rAyah: "رقم الآية",
@@ -511,7 +511,7 @@
       simNotYet: "الآيات المتشابهة غير منشورة لهذه السورة بعد."
     },
     en: {
-      siteTitle: "The Quran", tafsir: "Tafsir", trans: "Translations", wbw: "Word by word", tadabbur: "Tadabbur", study: "Grammar & rhetoric", more: "More",
+      siteTitle: "The Quran", tafsir: "Tafsir", trans: "Translations", wbw: "Word by word", tadabbur: "Tadabbur", study: "Grammar & rhetoric", gharib: "Difficult words", more: "More",
       similar: "Similar verses", hadith: "Hadith", reciter: "Reciter", settings: "Settings",
       murattal: "Murattal", mujawwad: "Mujawwad", reciters: "Reciters",
       playRange: "Recitation range", juzWord: "Juz", hizbWord: "Hizb", pagesTitle: "Mushaf pages", verses: "verses", rAll: "Whole surah", rOne: "Single ayah", rRange: "From ayah … to ayah", rAyah: "Ayah number",
@@ -532,7 +532,7 @@
       simNotYet: "Similar verses are not published for this surah yet."
     },
     ur: {
-      siteTitle: "قرآن کریم", tafsir: "تفسیر", trans: "تراجم", wbw: "لفظ بہ لفظ", tadabbur: "تدبرِ آیت", study: "نحو و بلاغت", more: "مزید",
+      siteTitle: "قرآن کریم", tafsir: "تفسیر", trans: "تراجم", wbw: "لفظ بہ لفظ", tadabbur: "تدبرِ آیت", study: "نحو و بلاغت", gharib: "مشکل الفاظ", more: "مزید",
       similar: "ملتی جلتی آیات", hadith: "حدیث", reciter: "قاری", settings: "ترتیبات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "قاری",
       playRange: "تلاوت کی حد", juzWord: "پارہ", hizbWord: "حزب", pagesTitle: "مصحف کے صفحات", verses: "آیات", rAll: "پوری سورت", rOne: "ایک آیت", rRange: "آیت … سے آیت … تک", rAyah: "آیت نمبر",
@@ -945,6 +945,69 @@
       return "<p>" + p.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/\n/g, "<br>") + "</p>";
     }).join("");
   }
+  /* Difficult words: the verse's rare words with their meaning, quoted from
+     al-Muyassar fi Gharib al-Quran (King Fahd Complex). The English line for
+     each word is the site's own word-by-word gloss, so nothing is invented. */
+  var gharibCache = {};
+  function stripDiac(x) {
+    return String(x).replace(/[\u064b-\u0652\u0670\u06e1-\u06ed]/g, "")
+      .replace(/[\u0623\u0625\u0622]/g, "\u0627").replace(/\u0649/g, "\u064a");
+  }
+  function openGharib(ayah, panel, btn) {
+    if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
+    closePanels(ayah, btn);
+    btn.classList.add("on");
+    panel.hidden = false;
+    var ar = (settings.lang || "ar") !== "en";
+    var q = String(ayah.dataset.k).split(":");
+    var s = ("00" + (+q[0])).slice(-3);
+    panel.innerHTML = '<div class="gh"><h4>' + t("gharib") + " · " + ayah.dataset.k + "</h4>" +
+      '<div class="gh-i">' + (ar ? "معاني الكلمات الغريبة في هذه الآية، منقولة من المصدر المذكور تحت." :
+        "The difficult words of this verse, quoted from the source named below.") + "</div>" +
+      '<div class="gh-b"><p class="muted">' + t("loading") + "</p></div></div>";
+    var body = $(".gh-b", panel);
+    function paint(d) {
+      var txt = d && d.ayahs && d.ayahs[q[1]];
+      if (!txt) {
+        body.innerHTML = '<p class="muted">' + (ar ? "مفيش معاني غريب مسجلة للآية دي." : "No entry for this verse.") + "</p>";
+        return;
+      }
+      var html = '<div class="gh-x">' + studyBody(txt) + "</div>";
+      // English gloss per quoted word, from the verse's own word-by-word data
+      var words = [];
+      var re = /\uFD3F([^\uFD3E]+)\uFD3E/g, m;
+      while ((m = re.exec(txt))) words.push(stripDiac(m[1]).trim());
+      loadSurah().then(function (sd) {
+        var v = null;
+        for (var i = 0; i < sd.verses.length; i++) if (sd.verses[i].k === ayah.dataset.k) { v = sd.verses[i]; break; }
+        var map = {};
+        if (v && v.w) v.w.forEach(function (w) { if (w && w[0]) map[stripDiac(w[0]).trim()] = w[1] || ""; });
+        var rows = [];
+        words.forEach(function (w) {
+          var g = map[w];
+          if (!g) {
+            var k2 = Object.keys(map).filter(function (k) { return k.indexOf(w) >= 0 || w.indexOf(k) >= 0; })[0];
+            if (k2) g = map[k2];
+          }
+          if (g && rows.indexOf(w) < 0) rows.push(w);
+          if (g && rows.indexOf(w) >= 0) map["#" + w] = g;
+        });
+        if (rows.length) {
+          html += '<div class="gh-en"><div class="gh-t">' + (ar ? "وبالإنجليزي (من كلمة بكلمة)" : "In English (word by word)") + "</div>" +
+            rows.map(function (w) { return '<div class="gh-r"><span class="gh-w">' + w + "</span><span class=\"gh-g\">" + map["#" + w] + "</span></div>"; }).join("") + "</div>";
+        }
+        html += '<div class="st-src">' + (ar ? "المصدر: " : "Source: ") + "الميسر في غريب القرآن — مجمع الملك فهد لطباعة المصحف الشريف" + "</div>";
+        body.innerHTML = html;
+      });
+    }
+    if (gharibCache[s]) { paint(gharibCache[s]); return; }
+    fetch("/quran/data/gharib/" + s + ".json")
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { gharibCache[s] = d; paint(d); })
+      .catch(function () {
+        body.innerHTML = '<p class="muted">' + (ar ? "تعذّر تحميل معاني الغريب." : "Could not load the word meanings.") + "</p>";
+      });
+  }
   function openStudy(ayah, panel, btn) {
     if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
     closePanels(ayah, btn);
@@ -1030,6 +1093,14 @@
           if (ayah) openStudy(ayah, ayah.querySelector(".ay-panel"), g);
         });
         tabs.appendChild(g);
+      }
+      if (!tabs.querySelector('[data-t="gharib"]')) {
+        var gh = addTab(tabs, "gharib");
+        gh.addEventListener("click", function () {
+          var ayah = gh.closest(".ayah");
+          if (ayah) openGharib(ayah, ayah.querySelector(".ay-panel"), gh);
+        });
+        tabs.appendChild(gh);
       }
       var more = document.createElement("div");
       more.className = "ay-more"; more.hidden = true;
