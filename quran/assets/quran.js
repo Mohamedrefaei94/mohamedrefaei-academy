@@ -396,6 +396,25 @@
     }
     return best;
   }
+  /* iOS Safari only lets a sound start from a real tap. The first tap anywhere
+     plays a silent tick, which unlocks the element for the plays that follow a
+     network fetch (the ayah data). */
+  var audioUnlocked = false;
+  function unlockAudio() {
+    if (audioUnlocked || !audioEl) return;
+    audioUnlocked = true;
+    try {
+      var keep = audioEl.src;
+      audioEl.muted = true;
+      var pr = audioEl.play();
+      if (pr && pr.then) pr.then(function () { audioEl.pause(); audioEl.muted = false; if (keep) audioEl.src = keep; },
+                                 function () { audioEl.muted = false; if (keep) audioEl.src = keep; });
+      else { audioEl.pause(); audioEl.muted = false; if (keep) audioEl.src = keep; }
+    } catch (e) {}
+  }
+  document.addEventListener("touchend", unlockAudio, { once: true, passive: true });
+  document.addEventListener("click", unlockAudio, { once: true });
+
   function mediaSetup() {
     if (!("mediaSession" in navigator) || typeof MediaMetadata === "undefined") return;
     try {
@@ -1287,7 +1306,12 @@
   }
   function repInd() {
     var el = document.getElementById("repInd");
-    if (!el) { el = document.createElement("div"); el.id = "repInd"; el.className = "rep-ind"; document.body.appendChild(el); }
+    if (!el) {
+      el = document.createElement("div");
+      el.id = "repInd"; el.className = "rep-ind";
+      var host = document.getElementById("rrange") || document.querySelector(".rcbar");
+      (host || document.body).appendChild(el);
+    }
     return el;
   }
   function showRepInd(key) {
@@ -1386,7 +1410,10 @@
     document.getElementById("rpFrom").addEventListener("change", function () { localizeInput(this); repCfg.from = Math.min(Math.max(1, parseNum(this) || 1), ayahCount()); });
     document.getElementById("rpTo").addEventListener("change", function () { localizeInput(this); repCfg.to = Math.min(Math.max(repCfg.from || 1, parseNum(this) || 1), ayahCount()); });
     document.getElementById("rpCount").addEventListener("change", function () { localizeInput(this); repCfg.count = Math.max(2, Math.min(50, parseNum(this) || 3)); });
-    document.getElementById("rpCancel").addEventListener("click", function () { p.hidden = true; b.classList.remove("on"); document.body.classList.remove("rep-open"); });
+    document.getElementById("rpCancel").addEventListener("click", function () {
+      p.hidden = true; b.classList.remove("on"); document.body.classList.remove("rep-open");
+      if (repeatState) { repeatState = null; hideRepInd(); }
+    });
     document.getElementById("rpStart").addEventListener("click", function () { p.hidden = true; b.classList.remove("on"); document.body.classList.remove("rep-open"); startRepeat(); });
     document.getElementById("rpNums").hidden = repCfg.mode === "all";
   }
