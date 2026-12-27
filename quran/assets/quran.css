@@ -115,7 +115,9 @@ html[data-theme="dark"] .pnav{color:var(--gold)}
 .search-box{display:flex;align-items:center;gap:10px;margin:18px 0 8px;padding:11px 14px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
 .search-box .si{color:var(--ink2);display:inline-grid;place-items:center}
 .search-box .si svg{width:18px;height:18px}
-.search-box input{flex:1;border:0;background:none;font:16px Arial,Helvetica,sans-serif;color:var(--ink);outline:none;min-width:0}
+.search-box input{flex:1;border:0;background:none;font:15px Arial,Helvetica,sans-serif;color:var(--ink);outline:none;min-width:0}
+.search-box input::placeholder{font-size:13.5px;letter-spacing:0}
+html[lang="ar"] .search-box input::placeholder{font-size:14px}
 .surahs h2,.bmk h2{font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin:22px 0 10px}
 .slist{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--paper)}
 .srow{display:grid;grid-template-columns:44px 1fr auto auto;gap:12px;align-items:center;padding:12px 14px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line)}

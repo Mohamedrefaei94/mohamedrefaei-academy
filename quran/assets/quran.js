@@ -533,7 +533,7 @@
      digits in Arabic, Latin digits in English and Urdu. The ayah numbers,
      page numbers and list numbering are baked into the page as Arabic-Indic,
      so they are rewritten in place whenever the language changes. */
-  var NUM_SEL = ".ay-num, .qh-meta, .srow .sa, .srow .sm, .iqp-meta, .iqp-stat, .pgnum, .ivnum";
+  var NUM_SEL = ".ay-num, .qh-meta, .srow .sn, .srow .sa, .srow .sm, .iqp-meta, .iqp-stat, .pgnum, .ivnum";
   function numLocaleIn(el, latin) {
     var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), n;
     while ((n = w.nextNode())) {
@@ -581,6 +581,8 @@
     });
     $$(".qh-meta[data-count]").forEach(function (m) { m.textContent = metaText(m); });
     applyNumLocale();
+    var qi = document.getElementById("q");
+    if (qi) { var rtl = lang === "ar" || lang === "ur"; qi.setAttribute("dir", rtl ? "rtl" : "ltr"); }
     var sel = document.getElementById("qlang");
     if (sel) sel.value = lang;
     if (document.getElementById("rcList")) buildReciterPanel();
