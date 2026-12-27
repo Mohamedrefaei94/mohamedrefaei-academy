@@ -1418,24 +1418,46 @@
     4: "Abu_Bakr_Ash-Shaatree_128kbps",
     54: "Abdurrahmaan_As-Sudais_192kbps"
   };
+  /* The teaching mushaf (al-Husary al-Mu'allim) is a reciter of its own: it has
+     a file per ayah and nothing else, so it is offered through the children's
+     repeat and never silently swapped in for another reciter. */
+  var KIDS_FOLDER = "Husary_Muallim_128kbps";
+  var kidsMode = false;
   function ayahAudioUrl(key) {
-    var folder = AYAH_AUDIO[settings.reciter];
+    var folder = kidsMode ? KIDS_FOLDER : AYAH_AUDIO[settings.reciter];
     if (!folder) return null;
     var q = String(key).split(":");
     if (!q[0] || !q[1]) return null;
     return "https://everyayah.com/data/" + folder + "/" +
       ("00" + q[0]).slice(-3) + ("00" + q[1]).slice(-3) + ".mp3";
   }
+  function kidsAudioUrl(key) {
+    var q = String(key).split(":");
+    if (!q[0] || !q[1]) return null;
+    return "https://everyayah.com/data/" + KIDS_FOLDER + "/" +
+      ("00" + q[0]).slice(-3) + ("00" + q[1]).slice(-3) + ".mp3";
+  }
+  /* A cross-origin audio element reports a missing file through its error
+     event, which a plain fetch cannot do without CORS headers. */
+  function probeAudio(url, ok, fail) {
+    var a = new Audio(), done = false;
+    a.preload = "metadata";
+    a.addEventListener("loadedmetadata", function () { if (!done) { done = true; ok(); } });
+    a.addEventListener("error", function () { if (!done) { done = true; fail(); } });
+    a.src = url;
+    setTimeout(function () { if (!done) { done = true; ok(); } }, 5000);
+  }
   /* ------------------------------------------------------------- repeat --- */
   var repCfg = LS.get("quran-repeat", { mode: "one", from: 1, to: 1, count: 3 });
   var repeatState = null;
-  function repKeys() {
+  function repKeys(cfg) {
+    cfg = cfg || repCfg;
     var n = ayahCount();
-    var f = Math.min(Math.max(1, +repCfg.from || 1), n);
-    var t = Math.min(Math.max(f, +repCfg.to || f), n);
+    var f = Math.min(Math.max(1, +cfg.from || 1), n);
+    var t = Math.min(Math.max(f, +cfg.to || f), n);
     var keys = $$(".ayah").map(function (a) { return a.dataset.k; });
-    if (repCfg.mode === "all") return keys;
-    if (repCfg.mode === "one") return keys.slice(f - 1, f);
+    if (cfg.mode === "all") return keys;
+    if (cfg.mode === "one") return keys.slice(f - 1, f);
     return keys.slice(f - 1, t);
   }
   function repInd() {
@@ -1559,11 +1581,13 @@
     repLockUntil = nowMs() + 300;
     playRepeatAyah();
   }
-  function startRepeat() {
-    var keys = repKeys();
+  function startRepeat(cfgIn, kids) {
+    var cfg = cfgIn || repCfg;
+    kidsMode = !!kids;
+    var keys = repKeys(cfg);
     if (!keys.length) return;
-    LS.set("quran-repeat", repCfg);
-    var total = Math.max(2, Math.min(50, +repCfg.count || 3));
+    if (!cfgIn) LS.set("quran-repeat", repCfg);
+    var total = Math.max(2, Math.min(50, +cfg.count || 3));
     repeatState = { keys: keys, total: total, left: total - 1, pass: 1, idx: 0,
                     perAyah: !!ayahAudioUrl(keys[0]) };
     // a pending resume from the last visit would drag the playhead back to the
@@ -1640,6 +1664,83 @@
     });
     document.getElementById("rpStart").addEventListener("click", function () { p.hidden = true; b.classList.remove("is-open"); document.body.classList.remove("rep-open"); startRepeat(); });
     document.getElementById("rpNums").hidden = repCfg.mode === "all";
+
+    /* Children's repeat: the teaching mushaf only, its own range and count. */
+    var kidsCfg = LS.get("quran-kids-repeat", { mode: "range", from: 1, to: 1, count: 3 });
+    var kb = document.createElement("button");
+    kb.type = "button"; kb.className = "rr-b rr-kids"; kb.id = "repKidsBtn";
+    kb.textContent = ar ? "التكرار للأطفال" : "Kids' repeat";
+    box.appendChild(kb);
+    var kp = document.createElement("div");
+    kp.id = "repKidsPanel"; kp.className = "rep-panel"; kp.hidden = true;
+    function kchip(v, t, cur) { return '<button type="button" class="kp-b' + (cur === v ? " on" : "") + '" data-v="' + v + '">' + t + "</button>"; }
+    kp.innerHTML =
+      '<div class="rp-row"><span class="rp-l">' + (ar ? "الآيات" : "Verses") + "</span>" +
+        kchip("one", ar ? "آية واحدة" : "One verse", kidsCfg.mode) +
+        kchip("range", ar ? "نطاق الآيات" : "Verse range", kidsCfg.mode) + "</div>" +
+      '<div class="rp-row" id="kpNums"><span class="rp-l">' + (ar ? "من" : "From") + '</span><input id="kpFrom" type="text" inputmode="numeric" value="' + num(kidsCfg.from || 1) + '">' +
+        '<span class="rp-l">' + (ar ? "إلى" : "to") + '</span><input id="kpTo" type="text" inputmode="numeric" value="' + num(kidsCfg.to || 1) + '"></div>' +
+      '<div class="rp-row"><span class="rp-l">' + (ar ? "عدد المرات" : "Times") + "</span>" +
+        kchip("2", num(2), String(kidsCfg.count)) + kchip("3", num(3), String(kidsCfg.count)) +
+        kchip("5", num(5), String(kidsCfg.count)) + kchip("10", num(10), String(kidsCfg.count)) +
+        '<input id="kpCount" type="text" inputmode="numeric" value="' + num(kidsCfg.count || 3) + '"></div>' +
+      '<div class="rp-row rp-note">' + (ar ? "التلاوة المعلّمة — الحصري المعلم" : "The teaching recitation — al-Husary al-Mu'allim") + "</div>" +
+      '<div class="rp-row rp-actions"><button type="button" class="rp-go" id="kpStart">' + (ar ? "ابدأ التكرار" : "Start repeating") + "</button>" +
+        '<button type="button" class="rp-x" id="kpCancel">' + (ar ? "إلغاء" : "Cancel") + "</button></div>";
+    box.appendChild(kp);
+    kb.addEventListener("click", function () {
+      kp.hidden = !kp.hidden; kb.classList.toggle("is-open", !kp.hidden);
+      if (!kp.hidden) { p.hidden = true; b.classList.remove("is-open"); }
+      document.body.classList.toggle("rep-open", !kp.hidden);
+    });
+    Array.prototype.forEach.call(kp.querySelectorAll(".kp-b"), function (c) {
+      c.addEventListener("click", function () {
+        var v = c.getAttribute("data-v");
+        if (v === "one" || v === "range") {
+          kidsCfg.mode = v; LS.set("quran-kids-repeat", kidsCfg);
+          Array.prototype.forEach.call(kp.querySelectorAll(".kp-b"), function (x) {
+            if (["one", "range"].indexOf(x.getAttribute("data-v")) >= 0) x.classList.toggle("on", x === c);
+          });
+          document.getElementById("kpNums").hidden = (v === "one");
+        } else {
+          kidsCfg.count = +v; LS.set("quran-kids-repeat", kidsCfg);
+          Array.prototype.forEach.call(kp.querySelectorAll(".kp-b"), function (x) {
+            if (["2", "3", "5", "10"].indexOf(x.getAttribute("data-v")) >= 0) x.classList.toggle("on", x === c);
+          });
+          document.getElementById("kpCount").value = num(v);
+        }
+      });
+    });
+    ["kpFrom", "kpTo", "kpCount"].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.addEventListener("input", function () { localizeInput(this); });
+    });
+    document.getElementById("kpFrom").addEventListener("change", function () { localizeInput(this); kidsCfg.from = Math.min(Math.max(1, parseNum(this) || 1), ayahCount()); LS.set("quran-kids-repeat", kidsCfg); });
+    document.getElementById("kpTo").addEventListener("change", function () { localizeInput(this); kidsCfg.to = Math.min(Math.max(kidsCfg.from || 1, parseNum(this) || 1), ayahCount()); LS.set("quran-kids-repeat", kidsCfg); });
+    document.getElementById("kpCount").addEventListener("change", function () { localizeInput(this); kidsCfg.count = Math.max(2, Math.min(50, parseNum(this) || 3)); LS.set("quran-kids-repeat", kidsCfg); });
+    document.getElementById("kpCancel").addEventListener("click", function () {
+      kp.hidden = true; kb.classList.remove("is-open"); document.body.classList.remove("rep-open");
+      if (repeatState) { repeatState = null; hideRepInd(); }
+    });
+    document.getElementById("kpStart").addEventListener("click", function () {
+      kp.hidden = true; kb.classList.remove("is-open"); document.body.classList.remove("rep-open");
+      var keys = repKeys(kidsCfg);
+      if (!keys.length) return;
+      var first = keys[0];
+      probeAudio(kidsAudioUrl(first), function () { startRepeat(kidsCfg, true); }, function () {
+        toast(ar ? "التلاوة المعلّمة مش متاحة للسورة دي" : "The teaching recitation is not available for this surah");
+      });
+    });
+    document.getElementById("kpNums").hidden = kidsCfg.mode === "one";
+    /* if the file disappears mid-run, say so instead of falling back to another reciter */
+    if (audioEl && !audioEl.dataset.kidsErr) {
+      audioEl.dataset.kidsErr = "1";
+      audioEl.addEventListener("error", function () {
+        if (!kidsMode || !repeatState) return;
+        repeatState = null; hideRepInd(); stopRepTimer();
+        toast((settings.lang || "ar") !== "en" ? "التلاوة المعلّمة مش متاحة للسورة دي" : "The teaching recitation is not available for this surah");
+      });
+    }
   }
 
   function syncRangeUI() {
