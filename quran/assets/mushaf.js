@@ -222,13 +222,17 @@
       var ln = document.createElement("div");
       ln.className = "msh-line" + (i === d.l.length - 1 ? " last" : "");
       if (glyph && line.q) {
-        line.q.forEach(function (run, j) {
-          if (j) ln.appendChild(document.createTextNode(" "));
-          var sp = document.createElement("span");
-          sp.className = "mw";
-          sp.setAttribute("data-k", run[0] || "");
-          sp.textContent = run[1];
-          ln.appendChild(sp);
+        /* one span per printed word, so the line can be spread to the frame
+           exactly as the printed page spreads it */
+        line.q.forEach(function (run) {
+          run[1].split(" ").forEach(function (word) {
+            if (!word) return;
+            var sp = document.createElement("span");
+            sp.className = "mw";
+            sp.setAttribute("data-k", run[0] || "");
+            sp.textContent = word;
+            ln.appendChild(sp);
+          });
         });
       } else {
         ln.innerHTML = line.w.map(function (tok) {

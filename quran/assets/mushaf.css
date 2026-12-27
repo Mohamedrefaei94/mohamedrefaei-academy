@@ -32,21 +32,25 @@ body{overflow:hidden}
    a page taller than the screen can be read to its last line */
 .msh{position:fixed;top:0;left:0;right:0;bottom:var(--mshbar-h,56px);display:block;
   overflow:auto;-webkit-overflow-scrolling:touch;
-  padding:10px 12px 0;background:var(--msh-paper)}
+  padding:14px 20px 0;background:var(--msh-paper)}
 .msh-page{position:relative;width:100%;max-width:820px;min-height:100%;margin:0 auto;
   display:flex;flex-direction:column;justify-content:center}
 .msh-top{display:flex;justify-content:space-between;align-items:center;gap:10px;
-  padding:0 3px;margin-bottom:8px;font-family:"Amiri",serif;font-size:13px;
-  line-height:1.7;color:var(--msh-ink2)}
+  padding:0 2px;margin-bottom:10px;font-family:"Amiri",serif;font-size:13.5px;
+  line-height:1.6;color:var(--msh-ink2)}
 .msh-top span{white-space:nowrap}
 .msh-body{flex:1 0 auto;min-height:0;display:flex;flex-direction:column;justify-content:space-between;
   font-family:"KFGQPC HAFS","Amiri",serif;font-size:var(--msh-fs);line-height:var(--msh-lh);
   direction:rtl;overflow:visible}
 body.msh-ip .msh-body{font-family:"Noto Naskh Arabic","KFGQPC HAFS",serif;line-height:2.05}
 .msh-line{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:baseline;white-space:nowrap}
-/* the printed page: one unbroken line of the mushaf's own glyphs, never stretched */
-.msh-body.glyph .msh-line{display:block;text-align:right;white-space:nowrap}
-.msh-body.glyph .msh-line.last{text-align:right}
+/* the printed page: one unbroken line of the mushaf's own glyphs. The words are
+   spread to the frame edges exactly as the printed page spreads them, so every
+   line starts at the right frame and ends at the left frame. */
+.msh-body.glyph .msh-line{display:flex;flex-wrap:nowrap;justify-content:space-between;
+  align-items:baseline;white-space:nowrap}
+.msh-body.glyph .msh-line.last{justify-content:flex-start;gap:.32em}
+.msh-body.glyph .msh-line .mw{flex:0 0 auto}
 /* big type for weak eyesight: the whole page is enlarged as one piece, so every
    printed line stays one line. The page keeps its printed layout and grows past
    the screen; the reader scrolls it (both ways) instead of the text re-wrapping. */
