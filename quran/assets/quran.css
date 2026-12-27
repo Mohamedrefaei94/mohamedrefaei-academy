@@ -601,10 +601,13 @@ body:not(.iqp-gold) .iqp-page.img-mode.hidden-text .iqp-img{filter:invert(1) hue
 .pl-row:last-child{border-bottom:0}
 .pl-open{flex:1;text-align:start;border:0;background:none;font:inherit;font-size:15px;color:var(--ink);padding:8px 2px;cursor:pointer}
 .pl-del{border:1px solid var(--line);background:none;border-radius:8px;width:32px;height:32px;color:var(--ink2);cursor:pointer;font-size:15px}
-.jump{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;width:56px;height:56px;border-radius:50%;
-  border:2px solid var(--gold);background:var(--paper);color:var(--teal);font-size:22px;line-height:1;
+.jump{position:fixed;right:12px;left:auto;bottom:88px;width:52px;height:52px;border-radius:50%;
+  border:2px solid var(--gold);background:var(--paper);color:var(--teal);font-size:21px;line-height:1;
   box-shadow:0 8px 22px rgba(9,43,36,.22);z-index:60;cursor:pointer}
+body.lang-en .jump{left:12px;right:auto}
 .jump[hidden]{display:none}
 body.has-jump{padding-bottom:104px}
+body.has-jump .qwrap{padding-right:62px}
+body.lang-en.has-jump .qwrap{padding-right:0;padding-left:62px}
 .mk-flash{background:color-mix(in srgb,var(--gold) 24%,transparent);transition:background .5s ease}
 html[data-theme="dark"] .jump{background:#1b1913;color:#efe9da}
