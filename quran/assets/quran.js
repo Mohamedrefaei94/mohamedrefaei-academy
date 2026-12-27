@@ -928,6 +928,121 @@
   /* ---------------------------------------------------------------- bookmarks */
   function bookmarks() { return LS.get("quran-bm", []); }
   function isBookmarked(key) { return bookmarks().some(function (b) { return b.k === key; }); }
+
+  /* ------------------------------------------------------ saved places --- */
+  function placeLast() { return LS.get("quran-last", null); }
+  function surahTitle() {
+    var ar = document.querySelector(".qh-ar-name");
+    var la = document.querySelector(".qh-latn");
+    var arabic = (settings.lang || "ar") === "ar";
+    var a = ar ? ar.textContent.trim() : "";
+    var l = la ? la.textContent.trim() : "";
+    return arabic ? (a || l) : (l || a);
+  }
+  function setLast(key) {
+    var q = String(key).split(":");
+    LS.set("quran-last", { s: +q[0], a: +q[1], name: surahTitle(), at: Date.now() });
+  }
+  /* The bookmark is a place, not an icon: it remembers the ayah the reader
+     stopped at, shows a bar to carry on from there, keeps every mark by name
+     with the date, and puts a floating arrow at the foot of the page that goes
+     to the top of the surah and then back to the last place. */
+  function initPlaces() {
+    var main = document.querySelector(".qwrap");
+    var first = document.querySelector(".ayah");
+    if (!main || !first) return;
+    var surah = +(main.dataset.surah || 0);
+    function L(ar, en) { return (settings.lang || "ar") === "en" ? en : ar; }
+    var bar = document.createElement("div");
+    bar.className = "places";
+    bar.id = "placesBar";
+    main.insertBefore(bar, first);
+    var jump = document.createElement("button");
+    jump.type = "button";
+    jump.className = "jump";
+    jump.id = "jumpBtn";
+    document.body.appendChild(jump);
+    var dir = "last";
+    function lastHere() { var p = placeLast(); return p && p.s === surah ? p : null; }
+    function goAyah(n) {
+      var el = document.getElementById("a" + surah + "-" + n);
+      if (!el) return;
+      el.scrollIntoView({ block: "center", behavior: "smooth" });
+      el.classList.add("mk-flash");
+      setTimeout(function () { el.classList.remove("mk-flash"); }, 1800);
+    }
+    function render() {
+      var p = lastHere(), marks = bookmarks(), html = "";
+      if (p) html += '<button type="button" class="pl-go" id="plGo"><span class="pl-k">' +
+        L("كمّل من حيث وقفت", "Continue where you left off") + '</span><span class="pl-v">' +
+        (p.name || "") + " · " + L("آية ", "ayah ") + num(p.a) + "</span></button>";
+      if (marks.length) {
+        html += '<button type="button" class="pl-tog" id="plTog">' + L("علاماتي", "My marks") +
+          " (" + num(marks.length) + ')</button><div class="pl-list" id="plList" hidden>' +
+          marks.map(function (m, i) {
+            var q = String(m.k).split(":");
+            return '<div class="pl-row"><button type="button" class="pl-open" data-i="' + i + '">' +
+              (m.sn || "") + " · " + L("آية ", "ayah ") + num(q[1]) +
+              '</button><button type="button" class="pl-del" data-i="' + i + '" aria-label="' +
+              L("حذف العلامة", "Remove mark") + '">✕</button></div>';
+          }).join("") + "</div>";
+      }
+      bar.innerHTML = html;
+      bar.hidden = !html;
+      var g = document.getElementById("plGo");
+      if (g && p) g.addEventListener("click", function () { goAyah(p.a); });
+      var tg = document.getElementById("plTog");
+      if (tg) tg.addEventListener("click", function () {
+        var l = document.getElementById("plList");
+        if (l) l.hidden = !l.hidden;
+      });
+      Array.prototype.forEach.call(bar.querySelectorAll(".pl-open"), function (b) {
+        b.addEventListener("click", function () {
+          var m = bookmarks()[+b.dataset.i];
+          if (!m) return;
+          var q = String(m.k).split(":");
+          if (+q[0] === surah) goAyah(+q[1]);
+          else location.href = "/quran/surah/" + q[0] + "/#a" + q[0] + "-" + q[1];
+        });
+      });
+      Array.prototype.forEach.call(bar.querySelectorAll(".pl-del"), function (b) {
+        b.addEventListener("click", function () {
+          var list = bookmarks(), m = list[+b.dataset.i];
+          if (!m) return;
+          list.splice(+b.dataset.i, 1);
+          LS.set("quran-bm", list);
+          var old = document.getElementById("a" + String(m.k).replace(":", "-"));
+          if (old) { var bb = old.querySelector(".tool.bm"); if (bb) bb.classList.remove("on"); }
+          render();
+        });
+      });
+      var back = dir === "last" && p;
+      jump.textContent = back ? "▼" : "▲";
+      jump.setAttribute("aria-label", back ? L("آخر مكان وقفت عنده", "Back to where you stopped") : L("أول السورة", "Top of the surah"));
+      jump.hidden = false;
+    }
+    jump.addEventListener("click", function () {
+      var p = lastHere();
+      if (dir === "last" && p) { goAyah(p.a); dir = "top"; }
+      else { window.scrollTo({ top: 0, behavior: "smooth" }); dir = "last"; }
+      render();
+    });
+    Array.prototype.forEach.call(document.querySelectorAll(".tool.bm"), function (b) {
+      b.addEventListener("click", function () {
+        var ay = b.closest(".ayah");
+        if (!ay) return;
+        var k = ay.dataset.k;
+        var list = bookmarks();
+        list.forEach(function (m) { if (m.k === k) m.sn = surahTitle(); });
+        LS.set("quran-bm", list);
+        setLast(k);
+        dir = "last";
+        render();
+      });
+    });
+    render();
+  }
+
   function toggleBookmark(ayah, btn) {
     var key = ayah.dataset.k;
     var list = bookmarks();
@@ -1329,7 +1444,7 @@
     // theme + interface language apply on every Quran page, including the lists
     try { applySettings(); applyLang(); } catch (e) {}
     var page = document.body.dataset.page;
-    if (page === "surah") { initSurah(); try { initContinue(); } catch (e) {} }
+    if (page === "surah") { initSurah(); try { initContinue(); } catch (e) {} try { initPlaces(); } catch (e) {} }
     else if (page === "index") initIndex();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
