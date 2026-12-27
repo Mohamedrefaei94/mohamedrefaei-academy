@@ -469,7 +469,7 @@
       if (startedAt && nowMs() - startedAt < 500) return;   // let the ayah settle first
       if (audioEl.currentTime >= segEnd) {
         segEnd = 0;
-        if (!queue || !queue.length) { stopAudio(); return; }
+        if (!queue || !queue.length) { if (tryRepeat()) return; stopAudio(); return; }
         audioEl.volume = 0;   // silent hand-off: no click between ayat
         playVerse(queue.shift(), { scroll: true, keepContinuous: true });
       }
@@ -479,7 +479,7 @@
       // one file per surah: the end of the file is the end of the surah, so the
       // recitation carries on with the first ayah of the next surah
       if (continuous) { goNextSurahAudio(); return; }
-      if (!queue || !queue.length) { stopAudio(); return; }
+      if (!queue || !queue.length) { if (tryRepeat()) return; stopAudio(); return; }
       var next = queue.shift();
       playVerse(next, { scroll: true });
     });
@@ -914,6 +914,107 @@
     // when the phone locks, so nothing may depend on it to keep the sound going.
     continuous = (playRange.mode === "all" && i === 0);
     playVerse(fromKey, { scroll: true });
+  }
+
+  /* ------------------------------------------------------------- repeat --- */
+  var repCfg = LS.get("quran-repeat", { mode: "one", from: 1, to: 1, count: 3 });
+  var repeatState = null;
+  function repKeys() {
+    var n = ayahCount();
+    var f = Math.min(Math.max(1, +repCfg.from || 1), n);
+    var t = Math.min(Math.max(f, +repCfg.to || f), n);
+    var keys = $$(".ayah").map(function (a) { return a.dataset.k; });
+    if (repCfg.mode === "all") return keys;
+    if (repCfg.mode === "one") return keys.slice(f - 1, f);
+    return keys.slice(f - 1, t);
+  }
+  function repInd() {
+    var el = document.getElementById("repInd");
+    if (!el) { el = document.createElement("div"); el.id = "repInd"; el.className = "rep-ind"; document.body.appendChild(el); }
+    return el;
+  }
+  function showRepInd(key) {
+    if (!repeatState) return;
+    var ar = (settings.lang || "ar") !== "en";
+    var done = repeatState.total - repeatState.left;
+    var el = repInd();
+    el.textContent = (ar ? "تكرار " : "Repeat ") + num(done) + (ar ? " من " : " of ") + num(repeatState.total) +
+      (key ? (ar ? " · آية " : " · ayah ") + num(String(key).split(":")[1]) : "");
+    el.hidden = false;
+  }
+  function hideRepInd() { var el = document.getElementById("repInd"); if (el) el.hidden = true; }
+  function tryRepeat() {
+    if (!repeatState) return false;
+    if (repeatState.left <= 0) { hideRepInd(); repeatState = null; return false; }
+    repeatState.left--;
+    var first = repeatState.keys[0];
+    queue = repeatState.keys.slice(1);
+    continuous = false;
+    showRepInd(first);
+    playVerse(first, { scroll: true });
+    return true;
+  }
+  function startRepeat() {
+    var keys = repKeys();
+    if (!keys.length) return;
+    LS.set("quran-repeat", repCfg);
+    var total = Math.max(2, Math.min(50, +repCfg.count || 3));
+    repeatState = { keys: keys, total: total, left: total - 1 };
+    queue = keys.slice(1);
+    continuous = false;
+    showRepInd(keys[0]);
+    playVerse(keys[0], { scroll: true });
+  }
+  function initRepeat() {
+    var box = document.getElementById("rrange");
+    if (!box || document.getElementById("repBtn")) return;
+    var ar = (settings.lang || "ar") !== "en";
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "rr-b rr-rep"; b.id = "repBtn";
+    b.textContent = ar ? "التكرار" : "Repeat";
+    box.appendChild(b);
+    var p = document.createElement("div");
+    p.id = "repPanel"; p.className = "rep-panel"; p.hidden = true;
+    function chip(v, t, cur) { return '<button type="button" class="rp-b' + (cur === v ? " on" : "") + '" data-v="' + v + '">' + t + "</button>"; }
+    p.innerHTML =
+      '<div class="rp-row"><span class="rp-l">' + (ar ? "الآيات" : "Verses") + "</span>" +
+        chip("one", ar ? "آية واحدة" : "One verse", repCfg.mode) +
+        chip("range", ar ? "من … إلى …" : "From … to …", repCfg.mode) +
+        chip("all", ar ? "السورة كاملة" : "Whole surah", repCfg.mode) + "</div>" +
+      '<div class="rp-row" id="rpNums"><span class="rp-l">' + (ar ? "من" : "From") + '</span><input id="rpFrom" type="number" min="1" inputmode="numeric" value="' + (repCfg.from || 1) + '">' +
+        '<span class="rp-l">' + (ar ? "إلى" : "to") + '</span><input id="rpTo" type="number" min="1" inputmode="numeric" value="' + (repCfg.to || 1) + '"></div>' +
+      '<div class="rp-row"><span class="rp-l">' + (ar ? "عدد المرات" : "Times") + "</span>" +
+        chip("2", "٢", String(repCfg.count)) + chip("3", "٣", String(repCfg.count)) +
+        chip("5", "٥", String(repCfg.count)) + chip("10", "١٠", String(repCfg.count)) +
+        '<input id="rpCount" type="number" min="2" max="50" inputmode="numeric" value="' + (repCfg.count || 3) + '"></div>' +
+      '<div class="rp-row rp-actions"><button type="button" class="rp-go" id="rpStart">' + (ar ? "ابدأ التكرار" : "Start repeating") + "</button>" +
+        '<button type="button" class="rp-x" id="rpCancel">' + (ar ? "إلغاء" : "Cancel") + "</button></div>";
+    box.appendChild(p);
+    b.addEventListener("click", function () { p.hidden = !p.hidden; b.classList.toggle("on", !p.hidden); document.body.classList.toggle("rep-open", !p.hidden); });
+    Array.prototype.forEach.call(p.querySelectorAll(".rp-b"), function (c) {
+      c.addEventListener("click", function () {
+        var v = c.getAttribute("data-v");
+        if (v === "one" || v === "range" || v === "all") {
+          repCfg.mode = v;
+          Array.prototype.forEach.call(p.querySelectorAll(".rp-b"), function (x) {
+            if (["one", "range", "all"].indexOf(x.getAttribute("data-v")) >= 0) x.classList.toggle("on", x === c);
+          });
+          document.getElementById("rpNums").hidden = (v === "all");
+        } else {
+          repCfg.count = +v;
+          Array.prototype.forEach.call(p.querySelectorAll(".rp-b"), function (x) {
+            if (["2", "3", "5", "10"].indexOf(x.getAttribute("data-v")) >= 0) x.classList.toggle("on", x === c);
+          });
+          document.getElementById("rpCount").value = v;
+        }
+      });
+    });
+    document.getElementById("rpFrom").addEventListener("change", function () { repCfg.from = +this.value || 1; });
+    document.getElementById("rpTo").addEventListener("change", function () { repCfg.to = +this.value || 1; });
+    document.getElementById("rpCount").addEventListener("change", function () { repCfg.count = Math.max(2, Math.min(50, +this.value || 3)); });
+    document.getElementById("rpCancel").addEventListener("click", function () { p.hidden = true; b.classList.remove("on"); document.body.classList.remove("rep-open"); });
+    document.getElementById("rpStart").addEventListener("click", function () { p.hidden = true; b.classList.remove("on"); document.body.classList.remove("rep-open"); startRepeat(); });
+    document.getElementById("rpNums").hidden = repCfg.mode === "all";
   }
 
   function syncRangeUI() {
@@ -1492,7 +1593,7 @@
     // theme + interface language apply on every Quran page, including the lists
     try { applySettings(); applyLang(); } catch (e) {}
     var page = document.body.dataset.page;
-    if (page === "surah") { initSurah(); try { initContinue(); } catch (e) {} try { initPlaces(); } catch (e) {} try { resumeAudio(); } catch (e) {} }
+    if (page === "surah") { initSurah(); try { initContinue(); } catch (e) {} try { initPlaces(); } catch (e) {} try { resumeAudio(); } catch (e) {} try { initRepeat(); } catch (e) {} }
     else if (page === "index") initIndex();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
