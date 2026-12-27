@@ -980,10 +980,10 @@
      "more" list behind a single button. A tab shows in the visible row only if
      its key is listed in VISIBLE_TABS; every other tab, including any added
      later, falls into the "more" list by default. */
-  var VISIBLE_TABS = ["tafsir", "tadabbur", "wbw"];
+  var VISIBLE_TABS = ["tafsir", "trans", "wbw"];
   /* Order of the "more" list. Every section is listed here in the order the
      sheikh set; a section only appears once it is actually built. */
-  var MORE_ORDER = ["study", "asbab", "ahkam", "waqf", "gharib", "similar", "card", "plan", "trans"];
+  var MORE_ORDER = ["tadabbur", "study", "asbab", "ahkam", "waqf", "gharib", "similar", "card", "plan"];
   var TAB_ICON = {
     study: '<path d="M4 5h6.2v14H4z"/><path d="M13.8 5H20v14h-6.2z"/>',
     asbab: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4.5l3 1.8"/>',
