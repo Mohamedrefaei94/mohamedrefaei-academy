@@ -40,6 +40,7 @@ body{overflow:hidden}
   line-height:1.6;color:var(--msh-ink2)}
 .msh-top span{white-space:nowrap}
 .msh-body{flex:1 0 auto;min-height:0;display:flex;flex-direction:column;justify-content:space-between;
+  border:1px solid var(--msh-rule);border-radius:3px;padding:6px 8px;
   font-family:"KFGQPC HAFS","Amiri",serif;font-size:var(--msh-fs);line-height:var(--msh-lh);
   direction:rtl;overflow:visible}
 body.msh-ip .msh-body{font-family:"Noto Naskh Arabic","KFGQPC HAFS",serif;line-height:2.05}
@@ -48,7 +49,8 @@ body.msh-ip .msh-body{font-family:"Noto Naskh Arabic","KFGQPC HAFS",serif;line-h
    spread to the frame edges exactly as the printed page spreads them, so every
    line starts at the right frame and ends at the left frame. */
 .msh-body.glyph .msh-line{display:flex;flex-wrap:nowrap;justify-content:space-between;
-  align-items:baseline;white-space:nowrap}
+  align-items:center;white-space:nowrap;height:calc(var(--msh-fs) * var(--msh-lh))}
+.msh-body.glyph .msh-line .mw{line-height:1}
 .msh-body.glyph .msh-line.last{justify-content:flex-start;gap:.32em}
 .msh-body.glyph .msh-line .mw{flex:0 0 auto}
 /* big type for weak eyesight: the whole page is enlarged as one piece, so every
@@ -65,6 +67,7 @@ body.msh-ip .msh-body{font-family:"Noto Naskh Arabic","KFGQPC HAFS",serif;line-h
 .msh-line .mw.sel,.msh-pnum.sel{background:color-mix(in srgb,var(--msh-rule) 45%,transparent);border-radius:4px}
 .msh-basmala{text-align:center;font-size:calc(var(--msh-fs) * .9)}
 .msh-band{display:flex;align-items:center;justify-content:center;gap:10px;
+  border:1px solid var(--msh-rule);border-radius:3px;padding:0 10px;margin:2px auto;
   font-family:"Amiri",serif;color:var(--msh-ink2);
   font-size:calc(var(--msh-fs) * .58);line-height:1.7}
 .msh-band b{font-weight:400;white-space:nowrap}
@@ -72,8 +75,9 @@ body.msh-ip .msh-body{font-family:"Noto Naskh Arabic","KFGQPC HAFS",serif;line-h
 .msh-pnum{font-family:"KFGQPC HAFS","Amiri",serif;font-size:.92em;color:#a8842f;
   padding:0 .02em;cursor:pointer}
 html[data-theme="dark"] .msh-pnum{color:#c2a05a}
-.msh-foot{flex:0 0 auto;display:flex;direction:ltr;justify-content:flex-start;padding:6px 2px 0}
-.msh-pageno{font-family:"KFGQPC HAFS","Amiri",serif;font-size:15px;color:#a8842f;line-height:1}
+.msh-foot{flex:0 0 auto;display:flex;direction:ltr;justify-content:center;align-items:center;gap:6px;padding:6px 2px 0}
+.msh-pageno{font-family:"KFGQPC HAFS","Amiri",serif;font-size:15px;color:#a8842f;line-height:1;
+  border:1px solid var(--msh-rule);border-radius:11px;padding:2px 9px}
 .msh-nav{background:none;border:0;color:var(--msh-ink2);font-size:17px;line-height:1;padding:0 6px;cursor:pointer;opacity:.8}
 .msh-nav:hover{opacity:1}
 .msh-nav:disabled{opacity:.2;cursor:default}
