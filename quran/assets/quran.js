@@ -551,15 +551,20 @@
     var latin = (settings.lang || "ar") !== "ar";
     $$(NUM_SEL).forEach(function (el) { numLocaleIn(el, latin); });
   }
+  /* One short line: juz, hizb, verse count, where it was revealed, and the
+     pages last. A range of numbers is kept in one piece so the page order is
+     never read backwards in the Arabic line. */
+  function range(a, b) {
+    return a === b ? String(num(a)) : '<bdi dir="ltr">' + num(a) + "–" + num(b) + "</bdi>";
+  }
   function metaText(el) {
     var d = el.dataset;
-    var page = d.page === d.pagelast ? num(d.page) : num(d.page) + "–" + num(d.pagelast);
-    var parts = [t("page") + " " + page];
-    var sep = (settings.lang || "ar") === "ar" ? "، " : ", ";
-    if (d.juz) parts.push(t("juz") + " " + d.juz.split(",").map(num).join(sep));
-    if (d.hizb) parts.push(t("hizb") + " " + d.hizb.split(",").map(num).join(sep));
+    var parts = [];
+    if (d.juz) parts.push(t("juz") + " " + range(d.juz.split(",")[0], d.juz.split(",").slice(-1)[0]));
+    if (d.hizb) parts.push(t("hizb") + " " + range(d.hizb.split(",")[0], d.hizb.split(",").slice(-1)[0]));
     parts.push(num(d.count) + " " + t("ayah"));
     parts.push(d.place === "meccan" ? t("meccan") : t("medinan"));
+    if (d.page) parts.push(t("page") + " " + range(d.page, d.pagelast || d.page));
     return parts.join(" · ");
   }
   function applyLang() {
@@ -579,7 +584,7 @@
       var k = el.getAttribute("data-i18n-ph");
       if (dict[k]) el.setAttribute("placeholder", dict[k]);
     });
-    $$(".qh-meta[data-count]").forEach(function (m) { m.textContent = metaText(m); });
+    $$(".qh-meta[data-count]").forEach(function (m) { m.innerHTML = metaText(m); });
     applyNumLocale();
     var qi = document.getElementById("q");
     if (qi) { var rtl = lang === "ar" || lang === "ur"; qi.setAttribute("dir", rtl ? "rtl" : "ltr"); }
