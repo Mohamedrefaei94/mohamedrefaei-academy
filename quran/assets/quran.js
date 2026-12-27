@@ -433,6 +433,7 @@
     playingKey = null;
     queue = null;
     continuous = false;
+    if (repeatState) { repeatState = null; hideRepInd(); }
     saveAudioState(null, false);
     $$(".ayah.playing").forEach(function (a) { a.classList.remove("playing"); });
     var bar = document.getElementById("playSurah");
@@ -452,6 +453,21 @@
         // one continuous file: keep the highlight on the ayah being recited
         if (!continuous) return;
         var k = keyAt(audioEl.currentTime);
+        if (repeatState && k) {
+          if (repeatState.keys.indexOf(k) < 0) {
+            if (repeatState.left > 0) {
+              repeatState.left--;
+              var fk = repeatState.keys[0];
+              showRepInd(fk);
+              seekToKey(fk);
+              return;
+            }
+            hideRepInd();
+            repeatState = null;
+            stopAudio();
+            return;
+          }
+        }
         if (k && k !== playingKey) {
           playingKey = k;
           $$(".ayah.playing").forEach(function (a) { a.classList.remove("playing"); });
@@ -490,7 +506,7 @@
   /* ---------------------------------------------------------------- interface languages */
   var I18N = {
     ar: {
-      siteTitle: "المصحف الشريف", tafsir: "تفسير", trans: "تراجم", wbw: "كلمة بكلمة", tadabbur: "تدبر الآية", study: "النحو والبلاغة", gharib: "معاني الغريب", more: "خانات تانية",
+      siteTitle: "المصحف الشريف", tafsir: "تفسير", trans: "تراجم", wbw: "كلمة بكلمة", tadabbur: "تدبر الآية", study: "النحو والبلاغة", gharib: "معاني الغريب", asbab: "أسباب النزول", more: "خانات تانية",
       similar: "آيات متشابهة", hadith: "حديث", reciter: "القارئ", settings: "الإعدادات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "القراء",
       playRange: "نطاق التلاوة", juzWord: "الجزء", hizbWord: "الحزب", pagesTitle: "صفحات المصحف", verses: "آية", rAll: "السورة كاملة", rOne: "آية واحدة", rRange: "من آية … لآية …", rAyah: "رقم الآية",
@@ -511,7 +527,7 @@
       simNotYet: "الآيات المتشابهة غير منشورة لهذه السورة بعد."
     },
     en: {
-      siteTitle: "The Quran", tafsir: "Tafsir", trans: "Translations", wbw: "Word by word", tadabbur: "Tadabbur", study: "Grammar & rhetoric", gharib: "Difficult words", more: "More",
+      siteTitle: "The Quran", tafsir: "Tafsir", trans: "Translations", wbw: "Word by word", tadabbur: "Tadabbur", study: "Grammar & rhetoric", gharib: "Difficult words", asbab: "Occasion of revelation", more: "More",
       similar: "Similar verses", hadith: "Hadith", reciter: "Reciter", settings: "Settings",
       murattal: "Murattal", mujawwad: "Mujawwad", reciters: "Reciters",
       playRange: "Recitation range", juzWord: "Juz", hizbWord: "Hizb", pagesTitle: "Mushaf pages", verses: "verses", rAll: "Whole surah", rOne: "Single ayah", rRange: "From ayah … to ayah", rAyah: "Ayah number",
@@ -532,7 +548,7 @@
       simNotYet: "Similar verses are not published for this surah yet."
     },
     ur: {
-      siteTitle: "قرآن کریم", tafsir: "تفسیر", trans: "تراجم", wbw: "لفظ بہ لفظ", tadabbur: "تدبرِ آیت", study: "نحو و بلاغت", gharib: "مشکل الفاظ", more: "مزید",
+      siteTitle: "قرآن کریم", tafsir: "تفسیر", trans: "تراجم", wbw: "لفظ بہ لفظ", tadabbur: "تدبرِ آیت", study: "نحو و بلاغت", gharib: "مشکل الفاظ", asbab: "نزول کا سبب", more: "مزید",
       similar: "ملتی جلتی آیات", hadith: "حدیث", reciter: "قاری", settings: "ترتیبات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "قاری",
       playRange: "تلاوت کی حد", juzWord: "پارہ", hizbWord: "حزب", pagesTitle: "مصحف کے صفحات", verses: "آیات", rAll: "پوری سورت", rOne: "ایک آیت", rRange: "آیت … سے آیت … تک", rAyah: "آیت نمبر",
@@ -953,6 +969,39 @@
     return String(x).replace(/[\u064b-\u0652\u0670\u06e1-\u06ed]/g, "")
       .replace(/[\u0623\u0625\u0622]/g, "\u0627").replace(/\u0649/g, "\u064a");
   }
+  /* Occasion of revelation: the report as al-Wahidi recorded it, quoted as it
+     stands, with a short plain-Arabic and English line around it. */
+  var asbabCache = {};
+  function openAsbab(ayah, panel, btn) {
+    if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
+    closePanels(ayah, btn);
+    btn.classList.add("on");
+    panel.hidden = false;
+    var ar = (settings.lang || "ar") !== "en";
+    var q = String(ayah.dataset.k).split(":");
+    var s = ("00" + (+q[0])).slice(-3);
+    panel.innerHTML = '<div class="gh"><h4>' + t("asbab") + " · " + ayah.dataset.k + "</h4>" +
+      '<div class="gh-i">' + (ar ? "السبب اللي نزلت فيه الآية، منقول من المصدر المذكور تحت." :
+        "Why this verse was revealed, quoted from the source named below.") + "</div>" +
+      '<div class="gh-b"><p class="muted">' + t("loading") + "</p></div></div>";
+    var body = $(".gh-b", panel);
+    function paint(d) {
+      var txt = d && d.ayahs && (d.ayahs[q[1]] || d.ayahs[String(+q[1])]);
+      if (!txt) {
+        body.innerHTML = '<p class="muted">' + (ar ? "مفيش سبب نزول مسجل للآية دي." : "No occasion recorded for this verse.") + "</p>";
+        return;
+      }
+      body.innerHTML = '<div class="gh-x">' + studyBody(txt) + "</div>" +
+        '<div class="st-src">' + (ar ? "المصدر: " : "Source: ") + "أسباب نزول القرآن — الواحدي" + "</div>";
+    }
+    if (asbabCache[s]) { paint(asbabCache[s]); return; }
+    fetch("/quran/data/asbab/" + s + ".json")
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { asbabCache[s] = d; paint(d); })
+      .catch(function () {
+        body.innerHTML = '<p class="muted">' + (ar ? "مفيش سبب نزول مسجل للآية دي." : "No occasion recorded for this verse.") + "</p>";
+      });
+  }
   function openGharib(ayah, panel, btn) {
     if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
     closePanels(ayah, btn);
@@ -1102,6 +1151,14 @@
         });
         tabs.appendChild(gh);
       }
+      if (!tabs.querySelector('[data-t="asbab"]')) {
+        var ab = addTab(tabs, "asbab");
+        ab.addEventListener("click", function () {
+          var ayah = ab.closest(".ayah");
+          if (ayah) openAsbab(ayah, ayah.querySelector(".ay-panel"), ab);
+        });
+        tabs.appendChild(ab);
+      }
       var more = document.createElement("div");
       more.className = "ay-more"; more.hidden = true;
       tabs.parentNode.insertBefore(more, tabs.nextSibling);
@@ -1243,6 +1300,19 @@
     el.hidden = false;
   }
   function hideRepInd() { var el = document.getElementById("repInd"); if (el) el.hidden = true; }
+  function seekToKey(k) {
+    var entry = timings && timings[k];
+    if (!entry) return;
+    try { audioEl.currentTime = (entry[0] || 0) / 1000; } catch (e) {}
+    startedAt = nowMs();
+    playingKey = k;
+    $$(".ayah.playing").forEach(function (a) { a.classList.remove("playing"); });
+    var el = verseByKey(k);
+    if (el) {
+      el.classList.add("playing");
+      try { el.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) {}
+    }
+  }
   function tryRepeat() {
     if (!repeatState) return false;
     if (repeatState.left <= 0) { hideRepInd(); repeatState = null; return false; }
