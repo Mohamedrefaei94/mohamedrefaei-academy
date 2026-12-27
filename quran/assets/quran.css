@@ -106,6 +106,8 @@ html[data-theme="dark"] .ay-panel h1,html[data-theme="dark"] .ay-panel h2{color:
 .gh-w{font-family:"KFGQPC HAFS","Amiri",serif;color:var(--teal)}
 .gh-g{color:var(--ink2)}
 .ay-more{display:flex;flex-wrap:wrap;gap:4px 2px;justify-content:center;margin:2px 0 4px;padding:6px 8px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}
+body.lang-en .ay-more{direction:ltr}
+body.lang-en .ay-more .tab{flex-direction:row}
 .ay-more[hidden]{display:none}
 .ay-more .tab{gap:5px;padding:7px 10px;border:1px solid var(--line);background:var(--paper);border-radius:9px;font-size:13px}
 .ay-more .tab svg{flex:0 0 auto;opacity:.85}
