@@ -668,4 +668,7 @@ body.rep-open .jump{display:none}
 .st-t{font-size:15.5px;font-weight:800;color:var(--teal);margin-bottom:4px}
 .st-x{font-size:16.5px;line-height:1.95}
 .st-x p{margin:0 0 10px}
+.gh-bks{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.gh-bk{font:inherit;font-size:12.5px;padding:4px 11px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink2);cursor:pointer;line-height:1.5}
+.gh-bk.on{background:var(--teal);border-color:var(--teal);color:#fff}
 .st-src{margin-top:6px;font-size:13.5px;color:var(--ink2);border-top:1px solid var(--line);padding-top:6px}

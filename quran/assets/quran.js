@@ -528,7 +528,7 @@
   /* ---------------------------------------------------------------- interface languages */
   var I18N = {
     ar: {
-      siteTitle: "المصحف الشريف", tafsir: "تفسير", trans: "تراجم", wbw: "كلمة بكلمة", tadabbur: "تدبر الآية", study: "النحو والبلاغة", gharib: "معاني الغريب", asbab: "أسباب النزول", more: "لوحات الآية",
+      siteTitle: "المصحف الشريف", tafsir: "تفسير", trans: "تراجم", wbw: "كلمة بكلمة", tadabbur: "تدبر الآية", study: "النحو والبلاغة", gharib: "معاني الغريب", asbab: "أسباب النزول", ahkam: "أحكام الآية", more: "لوحات الآية",
       similar: "آيات متشابهة", hadith: "حديث", reciter: "القارئ", settings: "الإعدادات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "القراء",
       playRange: "نطاق التلاوة", juzWord: "الجزء", hizbWord: "الحزب", pagesTitle: "صفحات المصحف", verses: "آية", rAll: "السورة كاملة", rOne: "آية واحدة", rRange: "من آية … لآية …", rAyah: "رقم الآية",
@@ -549,7 +549,7 @@
       simNotYet: "الآيات المتشابهة غير منشورة لهذه السورة بعد."
     },
     en: {
-      siteTitle: "The Quran", tafsir: "Tafsir", trans: "Translations", wbw: "Word by word", tadabbur: "Tadabbur", study: "Grammar & rhetoric", gharib: "Difficult words", asbab: "Occasion of revelation", more: "Verse panels",
+      siteTitle: "The Quran", tafsir: "Tafsir", trans: "Translations", wbw: "Word by word", tadabbur: "Tadabbur", study: "Grammar & rhetoric", gharib: "Difficult words", asbab: "Occasion of revelation", ahkam: "Rulings of the verse", more: "Verse panels",
       similar: "Similar verses", hadith: "Hadith", reciter: "Reciter", settings: "Settings",
       murattal: "Murattal", mujawwad: "Mujawwad", reciters: "Reciters",
       playRange: "Recitation range", juzWord: "Juz", hizbWord: "Hizb", pagesTitle: "Mushaf pages", verses: "verses", rAll: "Whole surah", rOne: "Single ayah", rRange: "From ayah … to ayah", rAyah: "Ayah number",
@@ -570,7 +570,7 @@
       simNotYet: "Similar verses are not published for this surah yet."
     },
     ur: {
-      siteTitle: "قرآن کریم", tafsir: "تفسیر", trans: "تراجم", wbw: "لفظ بہ لفظ", tadabbur: "تدبرِ آیت", study: "نحو و بلاغت", gharib: "مشکل الفاظ", asbab: "نزول کا سبب", more: "آیت کے پینل",
+      siteTitle: "قرآن کریم", tafsir: "تفسیر", trans: "تراجم", wbw: "لفظ بہ لفظ", tadabbur: "تدبرِ آیت", study: "نحو و بلاغت", gharib: "مشکل الفاظ", asbab: "نزول کا سبب", ahkam: "آیت کے احکام", more: "آیت کے پینل",
       similar: "ملتی جلتی آیات", hadith: "حدیث", reciter: "قاری", settings: "ترتیبات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "قاری",
       playRange: "تلاوت کی حد", juzWord: "پارہ", hizbWord: "حزب", pagesTitle: "مصحف کے صفحات", verses: "آیات", rAll: "پوری سورت", rOne: "ایک آیت", rRange: "آیت … سے آیت … تک", rAyah: "آیت نمبر",
@@ -1002,7 +1002,7 @@
     var ar = (settings.lang || "ar") !== "en";
     var q = String(ayah.dataset.k).split(":");
     var s = ("00" + (+q[0])).slice(-3);
-    panel.innerHTML = '<div class="gh"><h4>' + t("asbab") + " · " + ayah.dataset.k + "</h4>" +
+    panel.innerHTML = '<div class="gh"><h4>' + t("asbab") + " · " + kLabel(ayah) + "</h4>" +
       '<div class="gh-i">' + (ar ? "السبب اللي نزلت فيه الآية، منقول من المصدر المذكور تحت." :
         "Why this verse was revealed, quoted from the source named below.") + "</div>" +
       '<div class="gh-b"><p class="muted">' + t("loading") + "</p></div></div>";
@@ -1024,6 +1024,70 @@
         body.innerHTML = '<p class="muted">' + (ar ? "مفيش سبب نزول مسجل للآية دي." : "No occasion recorded for this verse.") + "</p>";
       });
   }
+  /* Legal rulings of the verse: three books of ahkam al-Quran, each quoted as
+     it stands, each verse-keyed in its own source. The reader picks the book;
+     the source line under the text names it. */
+  /* A verse key shown in the interface's own digits. */
+  function kLabel(ayah) {
+    var q = String(ayah.dataset.k).split(":");
+    return num(q[0]) + ":" + num(q[1]);
+  }
+  var AHKAM_BOOKS = [
+    { id: "ibn-al-arabi", ar: "ابن العربي", en: "Ibn al-Arabi", src: "أحكام القرآن — ابن العربي" },
+    { id: "al-jassas", ar: "الجصاص", en: "al-Jassas", src: "أحكام القرآن — الجصاص" },
+    { id: "ibn-al-faras", ar: "ابن الفرس", en: "Ibn al-Faras", src: "أحكام القرآن — ابن الفرس" }
+  ];
+  var ahkamPick = "ibn-al-arabi";
+  var ahkamCache = {};
+  function openAhkam(ayah, panel, btn) {
+    if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
+    closePanels(ayah, btn);
+    btn.classList.add("on");
+    panel.hidden = false;
+    var ar = (settings.lang || "ar") !== "en";
+    var q = String(ayah.dataset.k).split(":");
+    var s = ("00" + (+q[0])).slice(-3);
+    panel.innerHTML = '<div class="gh"><h4>' + t("ahkam") + " · " + kLabel(ayah) + "</h4>" +
+      '<div class="gh-i">' + (ar ? "أحكام الآية الفقهية، منقولة من المصادر المذكورة تحت." :
+        "The legal rulings of this verse, quoted from the sources named below.") + "</div>" +
+      '<div class="gh-bks"></div><div class="gh-b"><p class="muted">' + t("loading") + "</p></div></div>";
+    var body = $(".gh-b", panel);
+    $(".gh-bks", panel).setAttribute("dir", ar ? "rtl" : "ltr");
+    var chips = [];
+    AHKAM_BOOKS.forEach(function (bk) {
+      var c = document.createElement("button");
+      c.type = "button"; c.className = "gh-bk"; c.setAttribute("data-b", bk.id);
+      c.textContent = ar ? bk.ar : bk.en;
+      c.addEventListener("click", function () { show(bk.id); });
+      $(".gh-bks", panel).appendChild(c);
+      chips.push(c);
+    });
+    function show(id) {
+      ahkamPick = id;
+      chips.forEach(function (c) { c.classList.toggle("on", c.getAttribute("data-b") === id); });
+      var bk = AHKAM_BOOKS.filter(function (b) { return b.id === id; })[0] || AHKAM_BOOKS[0];
+      var ck = id + s;
+      body.innerHTML = '<p class="muted">' + t("loading") + "</p>";
+      function paint(d) {
+        var txt = d && d.ayahs && (d.ayahs[q[1]] || d.ayahs[String(+q[1])]);
+        if (!txt) {
+          body.innerHTML = '<p class="muted">' + (ar ? "مفيش حكم مسجل للآية دي في المصدر ده." :
+            "No ruling for this verse in this source.") + "</p>";
+          return;
+        }
+        body.innerHTML = '<div class="gh-x">' + studyBody(txt) + "</div>" +
+          '<div class="st-src">' + (ar ? "المصدر: " : "Source: ") + bk.src + "</div>";
+      }
+      if (ahkamCache[ck]) { paint(ahkamCache[ck]); return; }
+      fetch("/quran/data/ahkam/" + id + "/" + s + ".json")
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (d) { ahkamCache[ck] = d; paint(d); })
+        .catch(function () {
+          body.innerHTML = '<p class="muted">' + (ar ? "تعذّر تحميل الأحكام." : "Could not load the rulings.") + "</p>";
+        });
+    }
+    show(ahkamPick);
+  }
   function openGharib(ayah, panel, btn) {
     if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
     closePanels(ayah, btn);
@@ -1032,7 +1096,7 @@
     var ar = (settings.lang || "ar") !== "en";
     var q = String(ayah.dataset.k).split(":");
     var s = ("00" + (+q[0])).slice(-3);
-    panel.innerHTML = '<div class="gh"><h4>' + t("gharib") + " · " + ayah.dataset.k + "</h4>" +
+    panel.innerHTML = '<div class="gh"><h4>' + t("gharib") + " · " + kLabel(ayah) + "</h4>" +
       '<div class="gh-i">' + (ar ? "معاني الكلمات الغريبة في هذه الآية، منقولة من المصدر المذكور تحت." :
         "The difficult words of this verse, quoted from the source named below.") + "</div>" +
       '<div class="gh-b"><p class="muted">' + t("loading") + "</p></div></div>";
@@ -1180,6 +1244,14 @@
           if (ayah) openAsbab(ayah, ayah.querySelector(".ay-panel"), ab);
         });
         tabs.appendChild(ab);
+      }
+      if (!tabs.querySelector('[data-t="ahkam"]')) {
+        var hk = addTab(tabs, "ahkam");
+        hk.addEventListener("click", function () {
+          var ayah = hk.closest(".ayah");
+          if (ayah) openAhkam(ayah, ayah.querySelector(".ay-panel"), hk);
+        });
+        tabs.appendChild(hk);
       }
       var more = document.createElement("div");
       more.className = "ay-more"; more.hidden = true;
