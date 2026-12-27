@@ -20,33 +20,54 @@
   }
   function sheet(){
     var old=document.getElementById("mhInstallSheet");if(old)old.remove();
-    var ar=document.documentElement.lang==="ar";
+    var ar=(document.documentElement.lang||"").indexOf("ar")===0;
     var wrap=document.createElement("div");
     wrap.id="mhInstallSheet";
     wrap.style.cssText="position:fixed;inset:0;background:#00000080;z-index:1200;display:flex;align-items:flex-end;justify-content:center";
     var box=document.createElement("div");
-    box.style.cssText="background:#faf8f1;color:#092b24;width:100%;max-width:520px;border-radius:16px 16px 0 0;padding:18px 18px 84px;box-shadow:0 -10px 40px #0006;font:15px/1.7 Arial;direction:"+(ar?"rtl":"ltr");
+    box.style.cssText="background:#faf8f1;color:#092b24;width:100%;max-width:520px;max-height:88vh;overflow:auto;border-radius:18px 18px 0 0;padding:20px 18px 26px;box-shadow:0 -10px 40px #0006;font:16.5px/1.75 Arial,Helvetica,sans-serif;direction:"+(ar?"rtl":"ltr")+";text-align:"+(ar?"right":"left");
+    function row(icon,txt){
+      return '<div style="display:flex;align-items:flex-start;gap:12px;background:#efe9d8;border-radius:12px;padding:12px 14px;margin-bottom:10px">'+
+        '<span style="flex:0 0 auto;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center">'+icon+'</span>'+
+        '<span style="font-size:16.5px;line-height:1.6">'+txt+'</span></div>';
+    }
+    var icoShare='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#092b24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M8 7l4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
+    var icoAdd='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#092b24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7"/><path d="M8.5 12h7"/></svg>';
+    var icoOk='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#092b24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
     box.innerHTML=
-      '<div style="display:flex;align-items:center;gap:10px;margin-bottom:10px">'+
-      '<span style="width:34px;height:34px;border-radius:9px;background:#092b24;display:inline-flex;align-items:center;justify-content:center">'+
-      '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#d6ad58" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M8 8l4-4 4 4"/><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span>'+
-      '<b style="font-size:17px">'+(ar?"ثبّت التطبيق على شاشتك":"Add the app to your home screen")+'</b></div>'+
-      '<div style="margin-bottom:12px">'+(ar?"على الآيفون والآيباد، التثبيت بيتم من متصفح سفاري:":"On iPhone and iPad you install it from Safari:")+'</div>'+
-      '<div style="display:flex;align-items:center;gap:10px;background:#efe9d8;border-radius:10px;padding:10px 12px;margin-bottom:8px">'+
-      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#092b24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>'+
-      '<span>'+(ar?"١. دوس زرار المشاركة في شريط سفاري.":"1. Tap the Share button in Safari.")+'</span></div>'+
-      '<div style="display:flex;align-items:center;gap:10px;background:#efe9d8;border-radius:10px;padding:10px 12px;margin-bottom:8px">'+
-      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#092b24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>'+
-      '<span>'+(ar?"٢. اختار «إضافة إلى الشاشة الرئيسية».":"2. Choose \\u201cAdd to Home Screen\\u201d.")+'</span></div>'+
-      '<div style="display:flex;align-items:center;gap:10px;background:#efe9d8;border-radius:10px;padding:10px 12px;margin-bottom:14px">'+
-      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#092b24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>'+
-      '<span>'+(ar?"٣. دوس «إضافة»، والأيقونة هتظهر على شاشتك وتفتح من غير شريط المتصفح.":"3. Tap \\u201cAdd\\u201d and the icon opens without the browser bar.")+'</span></div>'+
-      '<button id="mhInstallClose" style="width:100%;border:0;border-radius:10px;background:#092b24;color:#faf8f1;font:bold 16px Arial;padding:13px;cursor:pointer">'+(ar?"تمام":"Got it")+'</button>';
+      '<div style="display:flex;align-items:center;gap:10px;margin-bottom:6px">'+
+        '<span style="width:38px;height:38px;border-radius:10px;background:#092b24;display:inline-flex;align-items:center;justify-content:center">'+
+        '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#d6ad58" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M8 8l4-4 4 4"/><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span>'+
+        '<b style="font-size:21px">'+(ar?"ثبّت التطبيق":"Install the app")+'</b></div>'+
+      '<div style="margin:4px 0 14px;font-size:16px;color:#4a5a54">'+(ar?"ضيف الموقع على شاشتك، وهيفتح زي أي تطبيق.":"Add the site to your home screen: it opens like an app.")+'</div>'+
+      row(icoShare, ar?"١. افتح <b>mohamedrefaei.com</b> في <b>سفاري</b> (مش كروم).":"1. Open <b>mohamedrefaei.com</b> in <b>Safari</b> (not Chrome).")+
+      row(icoShare, ar?"٢. دوس زرار <b>المشاركة</b> — المربع اللي فيه سهم، فوق أو تحت في سفاري.":"2. Tap the <b>Share</b> button — the square with the arrow, top or bottom of Safari.")+
+      row(icoAdd, ar?"٣. انزل لتحت ودوس <b>«إضافة إلى الشاشة الرئيسية»</b>.":"3. Scroll down and tap <b>&ldquo;Add to Home Screen&rdquo;</b>.")+
+      row(icoOk, ar?"٤. دوس <b>«إضافة»</b> فوق يمين — الأيقونة هتظهر على شاشتك.":"4. Tap <b>&ldquo;Add&rdquo;</b> in the top-right corner — the icon appears on your home screen.")+
+      '<div style="margin:6px 0 10px;font-size:15.5px;color:#4a5a54">'+(ar?"مش تحميل من App Store: مفيش حساب ولا دفع.":"It is not an App Store download: no account and no payment.")+'</div>'+
+      '<div style="margin:0 0 12px;font-size:15.5px;color:#4a5a54">'+(ar?"على أندرويد: كروم ← القائمة ← «تثبيت التطبيق».":"On Android: Chrome &rarr; &#8942; &rarr; &ldquo;Install app&rdquo;.")+'</div>'+
+      '<button id="mhInstallClose" style="width:100%;border:0;border-radius:12px;background:#092b24;color:#faf8f1;font:bold 17px Arial;padding:15px;cursor:pointer">'+(ar?"تمام":"Got it")+'</button>';
     wrap.appendChild(box);
     document.body.appendChild(wrap);
     wrap.addEventListener("click",function(e){if(e.target===wrap)wrap.remove();});
     document.getElementById("mhInstallClose").onclick=function(){wrap.remove();};
   }
+  function footerButton(){
+    if(document.querySelector("[data-ea-install]"))return;
+    if(standalone())return;
+    var f=document.querySelector("footer");
+    var host=f||document.querySelector("main")||document.body;
+    var ar=(document.documentElement.lang||"").indexOf("ar")===0;
+    var b=document.createElement("button");
+    b.type="button";b.setAttribute("data-ea-install","");
+    b.style.cssText="margin:14px auto 0;display:flex;align-items:center;gap:9px;border:2px solid #d6ad58;border-radius:999px;background:transparent;color:#faf8f1;font:bold 16px Arial,Helvetica,sans-serif;padding:11px 20px;cursor:pointer";
+    b.innerHTML='<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#d6ad58" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M8 8l4-4 4 4"/><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg><span>'+(ar?"ثبّت التطبيق":"Install the app")+'</span>';
+    b.addEventListener("click",function(){ if(deferred&&deferred.prompt){deferred.prompt();deferred=null;return;} sheet(); });
+    host.appendChild(b);
+  }
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",footerButton);
+  else footerButton();
+
   window.EAInstall={
     standalone:standalone,
     sheet:sheet,
