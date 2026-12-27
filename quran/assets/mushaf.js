@@ -233,13 +233,6 @@
     }
     var lv = settings.sizeLevel || 0;
     var fs = 100 * ratio * 0.985;
-    if (lv) {
-      // Bigger type for weak eyesight: the lines wrap and the page scrolls.
-      fs = Math.min(fs * SZ_LV[lv], 44);
-      body.classList.add("big");
-      body.style.setProperty("--msh-fs", fs + "px");
-      return;
-    }
     body.classList.remove("big");
     body.style.setProperty("--msh-fs", fs + "px");
     var natural = body.scrollHeight;
@@ -253,6 +246,20 @@
         fs = Math.max(15, fs * 0.985);
         body.style.setProperty("--msh-fs", fs + "px");
       }
+    }
+    /* Bigger type: the page is enlarged as one piece, never re-flowed. Every
+       printed line stays one line; the page grows past the screen and the
+       reader scrolls it, sideways as well as down. */
+    var scroller = frame.parentNode;
+    if (scroller) scroller.classList.toggle("zoomed", !!lv);
+    if (lv) {
+      var k = SZ_LV[lv] || 1;
+      frame.classList.add("zoomed");
+      document.documentElement.style.setProperty("--msh-zoom", k);
+      body.style.setProperty("--msh-fs", (fs * k) + "px");
+    } else {
+      frame.classList.remove("zoomed");
+      document.documentElement.style.setProperty("--msh-zoom", 1);
     }
   }
 
@@ -537,7 +544,10 @@
       if (x0 === null) return;
       var t = e.changedTouches[0];
       var dx = t.clientX - x0, dy = t.clientY - y0;
-      if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.3) step(dx < 0 ? 1 : -1);
+      // zoomed in, a sideways drag is the reader moving across the page
+      if (!(settings.sizeLevel || 0) && Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.3) {
+        step(dx < 0 ? 1 : -1);
+      }
       x0 = null; y0 = null;
     }, { passive: true });
     // the bar wraps on a narrow phone, so its height is measured rather than
