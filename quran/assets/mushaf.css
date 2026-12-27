@@ -21,7 +21,10 @@ body{margin:0;background:var(--msh-paper);color:var(--msh-ink);
 button,select{font-family:inherit}
 
 /* ---------- the page ---------- */
-.msh{position:fixed;inset:0 0 56px 0;display:flex;justify-content:center;
+/* the page and the bar are one column inside the visible viewport: the bar is
+   part of the flow, so no line can ever sit under it on a phone */
+body{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden}
+.msh{position:relative;flex:1 1 auto;min-height:0;display:flex;justify-content:center;
   padding:10px 12px 2px;background:var(--msh-paper)}
 .msh-page{position:relative;width:100%;max-width:820px;height:100%;display:flex;flex-direction:column}
 .msh-top{display:flex;justify-content:space-between;align-items:center;gap:10px;
@@ -84,8 +87,8 @@ html[data-theme="dark"] body.tajweed .msh .tj-ham_wasl,html[data-theme="dark"] b
 html[data-theme="dark"] body.tajweed .msh .tj-tafkhim{color:#d9a06a}
 
 /* ---------- the bottom bar ---------- */
-.mshbar{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;gap:6px;
-  padding:6px 8px;background:var(--msh-bar);color:var(--msh-barink);
+.mshbar{position:relative;flex:0 0 auto;min-height:56px;display:flex;align-items:center;gap:6px;
+  padding:6px 8px calc(6px + env(safe-area-inset-bottom));background:var(--msh-bar);color:var(--msh-barink);
   box-shadow:0 -2px 10px rgba(0,0,0,.18);z-index:5;direction:ltr}
 .mshbar button{background:transparent;border:1px solid rgba(255,255,255,.22);color:var(--msh-barink);
   border-radius:10px;height:42px;padding:0 10px;font-size:13px;font-weight:700;cursor:pointer;

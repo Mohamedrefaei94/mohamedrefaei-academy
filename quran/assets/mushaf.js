@@ -477,13 +477,18 @@
       else if (ev.key === " ") { ev.preventDefault(); el.play.click(); }
       else if (ev.key === "Escape") el.exit.click();
     });
-    var x0 = null;
-    el.frame.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    // sideways swipe turns the page; a drag that is mostly vertical is the
+    // reader trying to scroll, so it is left alone
+    var x0 = null, y0 = null;
+    el.frame.addEventListener("touchstart", function (e) {
+      x0 = e.touches[0].clientX; y0 = e.touches[0].clientY;
+    }, { passive: true });
     el.frame.addEventListener("touchend", function (e) {
       if (x0 === null) return;
-      var dx = e.changedTouches[0].clientX - x0;
-      if (Math.abs(dx) > 60) step(dx < 0 ? 1 : -1);
-      x0 = null;
+      var t = e.changedTouches[0];
+      var dx = t.clientX - x0, dy = t.clientY - y0;
+      if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.3) step(dx < 0 ? 1 : -1);
+      x0 = null; y0 = null;
     }, { passive: true });
     window.addEventListener("resize", fit);
     window.addEventListener("popstate", function (e) {
