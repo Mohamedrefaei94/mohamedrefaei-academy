@@ -497,6 +497,7 @@
       arSize: "حجم الخط العربي", arFont: "الخط العربي", lit: "النقل الحرفي (لاتيني)",
       night: "الوضع الليلي", tajweed: "ألوان التجويد", readerMode: "وضع القارئ", translation: "الترجمة",
       surahs: "السور", juzs: "الأجزاء", hizbs: "الأحزاب", bookmarks: "المحفوظات",
+      allPages: "صفحات المصحف كاملة (٦٠٤)", srcNote: "النص العثماني: مصحف المدينة — مجمع الملك فهد، بخط KFGQPC حفص. التلاوات وتوقيتات الآيات من أرشيف التلاوات.",
       search: "ابحث في القرآن — بالعربي أو بالإنجليزي",
       page: "صفحة", juz: "الجزء", hizb: "الحزب", ayah: "آية", meccan: "مكية", medinan: "مدنية",
       playSurah: "تشغيل السورة", noAudio: "التلاوة غير متاحة لهذا القارئ",
@@ -517,6 +518,7 @@
       arSize: "Arabic size", arFont: "Arabic font", lit: "Transliteration",
       night: "Night mode", tajweed: "Tajweed colours", readerMode: "Reader mode", translation: "Translation",
       surahs: "Surahs", juzs: "Juz", hizbs: "Hizb", bookmarks: "Bookmarks",
+      allPages: "All 604 mushaf pages", srcNote: "Uthmani text: Madinah Mushaf — King Fahd Complex, KFGQPC Hafs font. Recitations and ayah timings from the Recitations Archive.",
       search: "Search the Quran — Arabic or English",
       page: "Page", juz: "Juz", hizb: "Hizb", ayah: "verses", meccan: "Meccan", medinan: "Medinan",
       playSurah: "Play this surah", noAudio: "No recitation for this reciter",
@@ -537,6 +539,7 @@
       arSize: "عربی متن کا سائز", arFont: "عربی فونٹ", lit: "ٹرانسلیٹریشن",
       night: "رات کا موڈ", tajweed: "تجوید کی رنگت", readerMode: "ریڈر موڈ", translation: "ترجمہ",
       surahs: "سورتیں", juzs: "پارے", hizbs: "احزاب", bookmarks: "محفوظات",
+      allPages: "مصحف کے تمام 604 صفحات", srcNote: "عثمانی متن: مدینہ مصحف — مجمع الملک فہد، KFGQPC حفص خط۔ تلاوتیں اور آیات کے اوقات تلاوت آرکائیو سے۔",
       search: "قرآن میں تلاش کریں — عربی یا اردو",
       page: "صفحہ", juz: "پارہ", hizb: "حزب", ayah: "آیات", meccan: "مکی", medinan: "مدنی",
       playSurah: "سورت چلائیں", noAudio: "اس قاری کی تلاوت دستیاب نہیں",
@@ -575,7 +578,9 @@
      digits in Arabic, Latin digits in English and Urdu. The ayah numbers,
      page numbers and list numbering are baked into the page as Arabic-Indic,
      so they are rewritten in place whenever the language changes. */
-  var NUM_SEL = ".ay-num, .qh-meta, .srow .sn, .srow .sa, .srow .sm, .iqp-meta, .iqp-stat, .pgnum, .ivnum";
+  var SKIP_TAGS = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, INPUT: 1 };
+  var AR_WORD = { Juz: "\u0627\u0644\u062c\u0632\u0621 ", Hizb: "\u0627\u0644\u062d\u0632\u0628 ", Surah: "\u0633\u0648\u0631\u0629 " };
+  var HAS_DIGIT = /[0-9\u0660-\u0669]/;
   function numLocaleIn(el, latin) {
     var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), n;
     while ((n = w.nextNode())) {
@@ -591,8 +596,32 @@
   }
   function applyNumLocale() {
     var latin = (settings.lang || "ar") !== "ar";
-    $$(NUM_SEL).forEach(function (el) { numLocaleIn(el, latin); });
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), n, batch = [];
+    while ((n = w.nextNode())) {
+      var el = n.parentElement;
+      if (!el || SKIP_TAGS[el.tagName]) continue;
+      var t = n.nodeValue;
+      if (!HAS_DIGIT.test(t)) continue;
+      var u;
+      if (latin) {
+        u = toLatinDigits(t);
+      } else {
+        u = t.replace(/[0-9]/g, function (c) { return AR_DIGITS[+c]; });
+        u = u.replace(/\b(Juz|Hizb|Surah)\s+([\u0660-\u0669]+)/g, function (m, wd, nn) {
+          return (AR_WORD[wd] || wd) + nn;
+        });
+      }
+      if (u !== t) batch.push([n, u]);
+    }
+    for (var i = 0; i < batch.length; i++) batch[i][0].nodeValue = batch[i][1];
+    $$("[aria-label]").forEach(function (el) {
+      var lab = el.getAttribute("aria-label");
+      if (!lab || !HAS_DIGIT.test(lab)) return;
+      var nl = latin ? toLatinDigits(lab) : lab.replace(/[0-9]/g, function (c) { return AR_DIGITS[+c]; });
+      if (nl !== lab) el.setAttribute("aria-label", nl);
+    });
   }
+
   /* One short line: juz, hizb, verse count, where it was revealed, and the
      pages last. A range of numbers is kept in one piece so the page order is
      never read backwards in the Arabic line. */
@@ -608,6 +637,22 @@
     parts.push(d.place === "meccan" ? t("meccan") : t("medinan"));
     if (d.page) parts.push(t("page") + " " + range(d.page, d.pagelast || d.page));
     return parts.join(" · ");
+  }
+  /* Static blocks that were written into the page in Arabic only: the juz and
+     hizb tiles, the mushaf-pages link and the source note. They follow the
+     interface language too, numbers included. */
+  var TILE_WORD = { ar: { juz: "\u0627\u0644\u062c\u0632\u0621 ", hizb: "\u0627\u0644\u062d\u0632\u0628 " },
+                    en: { juz: "Juz ", hizb: "Hizb " },
+                    ur: { juz: "\u067e\u0627\u0631\u06c1 ", hizb: "\u062d\u0632\u0628 " } };
+  function localizeStatic() {
+    var lang = settings.lang || "ar";
+    var w = TILE_WORD[lang] || TILE_WORD.ar;
+    $$(".jtile").forEach(function (el) {
+      var m = /\/quran\/(juz|hizb)\/(\d+)\//.exec(el.getAttribute("href") || "");
+      if (!m) return;
+      var kind = m[1], n = +m[2];
+      el.textContent = (kind === "juz" ? w.juz : w.hizb) + (lang === "ar" ? toAr(n) : String(n));
+    });
   }
   function applyLang() {
     var lang = settings.lang || "ar";
@@ -627,6 +672,7 @@
       if (dict[k]) el.setAttribute("placeholder", dict[k]);
     });
     $$(".qh-meta[data-count]").forEach(function (m) { m.innerHTML = metaText(m); });
+    localizeStatic();
     applyNumLocale();
     var qi = document.getElementById("q");
     if (qi) { var rtl = lang === "ar" || lang === "ur"; qi.setAttribute("dir", rtl ? "rtl" : "ltr"); }
@@ -861,11 +907,13 @@
     irab: { ar: "النحو", en: "Grammar", src: "إعراب الميسر" }
   };
   var studyCache = {};
-  function studyLoad(s, cb) {
-    if (studyCache[s]) return cb(studyCache[s]);
-    fetch("/quran/data/study/" + s + ".json")
+  function studyLoad(s, a, cb) {
+    var chunk = Math.floor(((+a || 1) - 1) / 10) + 1;
+    var key = s + "-" + chunk;
+    if (studyCache[key]) return cb(studyCache[key]);
+    fetch("/quran/data/study/" + s + "-" + ("00" + chunk).slice(-3) + ".json")
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (d) { studyCache[s] = d; cb(d); })
+      .then(function (d) { studyCache[key] = d; cb(d); })
       .catch(function () { cb(null); });
   }
   function studyBody(txt) {
@@ -883,18 +931,22 @@
     panel.innerHTML = '<div class="st"><h4>' + (ar ? "النحو والبلاغة" : "Grammar and rhetoric") + " · " + ayah.dataset.k +
       '</h4><div class="st-body"><p class="muted">' + t("loading") + "</p></div></div>";
     var body = $(".st-body", panel);
-    studyLoad(+q[0], function (d) {
+    studyLoad(+q[0], +q[1], function (d) {
       var rec = d && d.ayahs && d.ayahs[q[1]];
       if (!rec) {
         body.innerHTML = '<p class="muted">' + (ar ? "مفيش نص لهذه الآية في المصدر." : "No entry for this verse in the source.") + "</p>";
         return;
       }
       var html = "";
-      Object.keys(STUDY_META).forEach(function (k) {
+      var meta = (d && d.sections) || {};
+      var order = Object.keys(STUDY_META).concat(Object.keys(meta).filter(function (k) { return !STUDY_META[k]; }));
+      order.forEach(function (k) {
         if (!rec[k]) return;
-        var m = STUDY_META[k];
-        html += '<div class="st-sec"><div class="st-t">' + (ar ? m.ar : m.en) + '</div><div class="st-x">' +
-          studyBody(rec[k]) + '</div><div class="st-src">' + (ar ? "المصدر: " : "Source: ") + m.src + "</div></div>";
+        var m = meta[k] || STUDY_META[k] || {};
+        var title = ar ? (m.ar || m.en || k) : (m.en || m.ar || k);
+        var src = m.src || "";
+        html += '<div class="st-sec"><div class="st-t">' + title + '</div><div class="st-x">' +
+          studyBody(rec[k]) + '</div>' + (src ? '<div class="st-src">' + (ar ? "المصدر: " : "Source: ") + src + "</div>" : "") + '</div>';
       });
       body.innerHTML = html || '<p class="muted">' + (ar ? "مفيش نص لهذه الآية." : "No entry for this verse.") + "</p>";
     });
@@ -1072,8 +1124,8 @@
       '<div class="rp-row" id="rpNums"><span class="rp-l">' + (ar ? "من" : "From") + '</span><input id="rpFrom" type="number" min="1" inputmode="numeric" value="' + (repCfg.from || 1) + '">' +
         '<span class="rp-l">' + (ar ? "إلى" : "to") + '</span><input id="rpTo" type="number" min="1" inputmode="numeric" value="' + (repCfg.to || 1) + '"></div>' +
       '<div class="rp-row"><span class="rp-l">' + (ar ? "عدد المرات" : "Times") + "</span>" +
-        chip("2", "٢", String(repCfg.count)) + chip("3", "٣", String(repCfg.count)) +
-        chip("5", "٥", String(repCfg.count)) + chip("10", "١٠", String(repCfg.count)) +
+        chip("2", num(2), String(repCfg.count)) + chip("3", num(3), String(repCfg.count)) +
+        chip("5", num(5), String(repCfg.count)) + chip("10", num(10), String(repCfg.count)) +
         '<input id="rpCount" type="number" min="2" max="50" inputmode="numeric" value="' + (repCfg.count || 3) + '"></div>' +
       '<div class="rp-row rp-actions"><button type="button" class="rp-go" id="rpStart">' + (ar ? "ابدأ التكرار" : "Start repeating") + "</button>" +
         '<button type="button" class="rp-x" id="rpCancel">' + (ar ? "إلغاء" : "Cancel") + "</button></div>";
