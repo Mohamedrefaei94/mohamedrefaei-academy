@@ -45,6 +45,8 @@
     "الحادي عشر","الثاني عشر","الثالث عشر","الرابع عشر","الخامس عشر","السادس عشر","السابع عشر","الثامن عشر","التاسع عشر","العشرون",
     "الحادي والعشرون","الثاني والعشرون","الثالث والعشرون","الرابع والعشرون","الخامس والعشرون","السادس والعشرون","السابع والعشرون","الثامن والعشرون","التاسع والعشرون","الثلاثون"];
   function arNum(n) { return String(n).split("").map(function (d) { return AR_NUM[+d] || d; }).join(""); }
+  /* the page numbers follow the interface language, like every other number */
+  function num(n) { return settings.lang === "ar" ? arNum(n) : String(n); }
 
   var el = {};
   var index = null;          // page index
@@ -236,18 +238,18 @@
         });
       } else {
         ln.innerHTML = line.w.map(function (tok) {
-          if (tok.n) return '<span class="msh-pnum" data-k="' + tok.k + '">' + ROSETTE + arNum(tok.n) + "</span>";
+          if (tok.n) return '<span class="msh-pnum" data-k="' + tok.k + '">' + ROSETTE + num(tok.n) + "</span>";
           return '<span class="mw" data-k="' + (tok.k || "") + '">' + tok.t + "</span>";
         }).join(" ");
       }
       frag.appendChild(ln);
     });
     body.appendChild(frag);
-    el.juz.textContent = d.j ? "الجزء " + (JUZ_AR[d.j - 1] || arNum(d.j)) : "";
+    el.juz.textContent = d.j ? (settings.lang === "ar" ? "الجزء " + (JUZ_AR[d.j - 1] || arNum(d.j)) : t("juz") + " " + num(d.j)) : "";
     var sn = firstSurah();
     var meta = index && index.surahs && index.surahs[sn];
     el.surah.textContent = meta ? (meta.ar || "") : "";
-    el.pageno.textContent = ROSETTE + arNum(d.p);
+    el.pageno.textContent = ROSETTE + num(d.p);
     el.prev.disabled = d.p <= 1;
     el.next.disabled = d.p >= (index ? index.total : 604);
     fit();
@@ -256,7 +258,7 @@
     preloadFont(d.p - 1);
     markPlaying();
     drawRibbons();
-    document.title = t("pageNo") + " " + arNum(d.p) + " — Quran";
+    document.title = t("pageNo") + " " + num(d.p) + " — Quran";
   }
 
   // The page fills the frame: the type is as large as the longest line allows,
@@ -650,7 +652,7 @@
     el.list.innerHTML = marks.map(function (m) {
       return '<div class="msh-item" data-id="' + m.id + '">' +
         '<span class="dot" style="background:' + m.color + '"></span>' +
-        '<span class="nm">' + m.name + " — ص " + arNum(m.page) + "</span>" +
+        '<span class="nm">' + m.name + " — ص " + num(m.page) + "</span>" +
         '<button data-act="go">اذهب</button><button data-act="del" class="del">مسح</button></div>';
     }).join("");
   }

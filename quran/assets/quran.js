@@ -525,12 +525,39 @@
     return String(n).split("").map(function (c) { return AR_DIGITS[+c] || c; }).join("");
   }
   function num(n) { return (settings.lang || "ar") === "ar" ? toAr(n) : String(n); }
+  var LAT_DIGITS = "0123456789";
+  function toLatinDigits(s) {
+    return s.replace(/[\u0660-\u0669]/g, function (c) { return LAT_DIGITS.charAt(c.charCodeAt(0) - 0x0660); });
+  }
+  /* Every number on the page follows the interface language: Arabic-Indic
+     digits in Arabic, Latin digits in English and Urdu. The ayah numbers,
+     page numbers and list numbering are baked into the page as Arabic-Indic,
+     so they are rewritten in place whenever the language changes. */
+  var NUM_SEL = ".ay-num, .qh-meta, .srow .sa, .srow .sm, .iqp-meta, .iqp-stat, .pgnum, .ivnum";
+  function numLocaleIn(el, latin) {
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), n;
+    while ((n = w.nextNode())) {
+      var t = n.nodeValue, u = latin ? toLatinDigits(t)
+        : t.replace(/[0-9]/g, function (c) { return AR_DIGITS[+c]; });
+      if (u !== t) n.nodeValue = u;
+    }
+    var lab = el.getAttribute && el.getAttribute("aria-label");
+    if (lab) {
+      var nl = latin ? toLatinDigits(lab) : lab.replace(/[0-9]/g, function (c) { return AR_DIGITS[+c]; });
+      if (nl !== lab) el.setAttribute("aria-label", nl);
+    }
+  }
+  function applyNumLocale() {
+    var latin = (settings.lang || "ar") !== "ar";
+    $$(NUM_SEL).forEach(function (el) { numLocaleIn(el, latin); });
+  }
   function metaText(el) {
     var d = el.dataset;
     var page = d.page === d.pagelast ? num(d.page) : num(d.page) + "–" + num(d.pagelast);
     var parts = [t("page") + " " + page];
-    if (d.juz) parts.push(t("juz") + " " + d.juz.split(",").map(num).join("، "));
-    if (d.hizb) parts.push(t("hizb") + " " + d.hizb.split(",").map(num).join("، "));
+    var sep = (settings.lang || "ar") === "ar" ? "، " : ", ";
+    if (d.juz) parts.push(t("juz") + " " + d.juz.split(",").map(num).join(sep));
+    if (d.hizb) parts.push(t("hizb") + " " + d.hizb.split(",").map(num).join(sep));
     parts.push(num(d.count) + " " + t("ayah"));
     parts.push(d.place === "meccan" ? t("meccan") : t("medinan"));
     return parts.join(" · ");
@@ -553,6 +580,7 @@
       if (dict[k]) el.setAttribute("placeholder", dict[k]);
     });
     $$(".qh-meta[data-count]").forEach(function (m) { m.textContent = metaText(m); });
+    applyNumLocale();
     var sel = document.getElementById("qlang");
     if (sel) sel.value = lang;
     if (document.getElementById("rcList")) buildReciterPanel();
