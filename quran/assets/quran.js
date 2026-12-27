@@ -855,6 +855,51 @@
     loadTafsir(ayah.dataset.k, $(".tdb-b", panel));
     settings.tafsir = keep;
   }
+  /* Study sections: one panel, one list. A new section is a line in
+     STUDY_META and its key in the data file; the panel builds itself. */
+  var STUDY_META = {
+    irab: { ar: "النحو", en: "Grammar", src: "إعراب الميسر" }
+  };
+  var studyCache = {};
+  function studyLoad(s, cb) {
+    if (studyCache[s]) return cb(studyCache[s]);
+    fetch("/quran/data/study/" + s + ".json")
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { studyCache[s] = d; cb(d); })
+      .catch(function () { cb(null); });
+  }
+  function studyBody(txt) {
+    return String(txt).split(/\n{2,}/).map(function (p) {
+      return "<p>" + p.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/\n/g, "<br>") + "</p>";
+    }).join("");
+  }
+  function openStudy(ayah, panel, btn) {
+    if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
+    closePanels(ayah, btn);
+    btn.classList.add("on");
+    panel.hidden = false;
+    var ar = (settings.lang || "ar") !== "en";
+    var q = String(ayah.dataset.k).split(":");
+    panel.innerHTML = '<div class="st"><h4>' + (ar ? "النحو والبلاغة" : "Grammar and rhetoric") + " · " + ayah.dataset.k +
+      '</h4><div class="st-body"><p class="muted">' + t("loading") + "</p></div></div>";
+    var body = $(".st-body", panel);
+    studyLoad(+q[0], function (d) {
+      var rec = d && d.ayahs && d.ayahs[q[1]];
+      if (!rec) {
+        body.innerHTML = '<p class="muted">' + (ar ? "مفيش نص لهذه الآية في المصدر." : "No entry for this verse in the source.") + "</p>";
+        return;
+      }
+      var html = "";
+      Object.keys(STUDY_META).forEach(function (k) {
+        if (!rec[k]) return;
+        var m = STUDY_META[k];
+        html += '<div class="st-sec"><div class="st-t">' + (ar ? m.ar : m.en) + '</div><div class="st-x">' +
+          studyBody(rec[k]) + '</div><div class="st-src">' + (ar ? "المصدر: " : "Source: ") + m.src + "</div></div>";
+      });
+      body.innerHTML = html || '<p class="muted">' + (ar ? "مفيش نص لهذه الآية." : "No entry for this verse.") + "</p>";
+    });
+  }
+
   function initTadabbur() {
     var ar = (settings.lang || "ar") !== "en";
     Array.prototype.forEach.call(document.querySelectorAll(".ay-tabs"), function (tabs) {
@@ -868,6 +913,16 @@
         var ayah = b.closest(".ayah");
         if (!ayah) return;
         openTadabbur(ayah, ayah.querySelector(".ay-panel"), b);
+      });
+      if (tabs.querySelector('[data-t="study"]')) return;
+      var g = document.createElement("button");
+      g.type = "button"; g.className = "tab"; g.setAttribute("data-t", "study");
+      g.textContent = ar ? "النحو والبلاغة" : "Grammar";
+      if (b.nextSibling) tabs.insertBefore(g, b.nextSibling); else tabs.appendChild(g);
+      g.addEventListener("click", function () {
+        var ayah = g.closest(".ayah");
+        if (!ayah) return;
+        openStudy(ayah, ayah.querySelector(".ay-panel"), g);
       });
     });
   }
