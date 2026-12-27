@@ -38,7 +38,7 @@
   window.addEventListener("beforeinstallprompt",function(e){ e.preventDefault(); deferred=e; show(); });
   window.addEventListener("appinstalled",function(){ hide(); });
   function boot(){
-    if("serviceWorker" in navigator){ navigator.serviceWorker.register("/sw.js?v=37404745").catch(function(){}); }
+    if("serviceWorker" in navigator){ navigator.serviceWorker.register("/sw-136.js").catch(function(){}); }
     if(standalone()) return;
     var ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
     if(ios) show();            /* iOS has no install prompt of its own */

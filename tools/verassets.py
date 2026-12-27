@@ -21,7 +21,7 @@ VERS = {
 }
 print("versions:", VERS)
 
-SW = '<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js",{updateViaCache:"none"}).catch(function(){})}</script>'
+SW = '<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw-136.js",{updateViaCache:"none"}).catch(function(){})}</script>'
 changed = 0
 touched = []
 for dirpath, dirnames, filenames in os.walk(os.path.join(ROOT, "quran")):
@@ -53,7 +53,7 @@ for t in touched[:5]:
 # the service worker itself: its registration carries the file's hash, so a
 # changed worker is always a new URL and no device or edge can keep the old one
 SWFILES = ["index.html", "assets/pages.js", "assets/pwa.js", "assets/install-app.js"]
-swver = hashlib.md5(open(os.path.join(ROOT, "sw.js"), "rb").read()).hexdigest()[:8]
+swver = hashlib.md5(open(os.path.join(ROOT, "sw-136.js"), "rb").read()).hexdigest()[:8]
 swc = 0
 for f in SWFILES:
     fp = os.path.join(ROOT, f)
@@ -61,7 +61,7 @@ for f in SWFILES:
         continue
     t = io.open(fp, encoding="utf-8").read()
     o = t
-    t = re.sub(r"/sw\.js(\?v=[0-9a-zA-Z]+)?", "/sw.js?v=" + swver, t)
+    t = re.sub(r"/sw-136\.js(\?v=[0-9a-zA-Z]+)?", "/sw-136.js?v=" + swver, t)
     if t != o:
         io.open(fp, "w", encoding="utf-8").write(t)
         swc += 1
