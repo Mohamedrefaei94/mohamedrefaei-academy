@@ -150,6 +150,29 @@
     document.title = t("pageNo") + " " + page + " — " + "Quran";
   }
 
+  /* The KFGQPC Hafs face is self-hosted with the site. Wait for it (never more
+     than a moment) before the first page is measured, and keep the reader on it:
+     if the browser has not got it, ask for it by name from the same file. */
+  function fontReady() {
+    var done = false;
+    var p = new Promise(function (resolve) {
+      function finish() { if (!done) { done = true; resolve(); } }
+      setTimeout(finish, 1200);
+      try {
+        if (!document.fonts || !document.fonts.load) { finish(); return; }
+        document.fonts.load('16px "KFGQPC HAFS"').then(finish).catch(finish);
+      } catch (e) { finish(); }
+    });
+    return p.then(function () {
+      try {
+        if (document.fonts && document.fonts.check && !document.fonts.check('16px "KFGQPC HAFS"')) {
+          var ff = new FontFace("KFGQPC HAFS", 'url("/quran/fonts/kfgqpc-hafs.woff2") format("woff2")');
+          ff.load().then(function (f) { document.fonts.add(f); fit(); }).catch(function () {});
+        }
+      } catch (e) {}
+    });
+  }
+
   /* --------------------------------------------------------------- render */
   function render(d) {
     cur = d;
@@ -199,8 +222,9 @@
   function fit() {
     var frame = el.frame, body = el.body;
     if (!body.firstChild) return;
-    var availH = body.clientHeight;
-    var availW = body.clientWidth;
+    var box = frameArea();
+    var availH = box.h;
+    var availW = box.w;
     body.style.setProperty("--msh-fs", "100px");
     var ratio = 1;
     for (var i = 0; i < body.children.length; i++) {
@@ -220,9 +244,29 @@
     body.style.setProperty("--msh-fs", fs + "px");
     var natural = body.scrollHeight;
     if (natural > availH + 1) {
-      fs = Math.max(12, fs * (availH / natural) * 0.995);
+      /* shrink to fit, but never below a size a phone can read: below that the
+         page keeps its type and the reader scrolls to the rest of it */
+      fs = Math.max(15, fs * (availH / natural) * 0.995);
       body.style.setProperty("--msh-fs", fs + "px");
+      /* rounded line heights can still leave a few pixels over */
+      for (var k = 0; k < 4 && body.scrollHeight > availH; k++) {
+        fs = Math.max(15, fs * 0.985);
+        body.style.setProperty("--msh-fs", fs + "px");
+      }
     }
+  }
+
+  /* the room the page really has: the scroller above the bar, less the surah
+     and juz line at the top and the page number at the foot */
+  function frameArea() {
+    var scroller = el.frame.parentNode;
+    var cs = window.getComputedStyle(scroller);
+    var w = scroller.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    var h = scroller.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    var top = el.frame.querySelector(".msh-top"), foot = el.frame.querySelector(".msh-foot");
+    if (top) h -= top.offsetHeight + (parseFloat(window.getComputedStyle(top).marginBottom) || 0);
+    if (foot) h -= foot.offsetHeight;
+    return { w: Math.min(w, 820), h: Math.max(120, h) };
   }
 
   /* ------------------------------------------------------------ navigation */
@@ -232,6 +276,8 @@
     if (push !== false) {
       try { history.pushState({ p: p }, "", "?p=" + p); } catch (e) {}
     }
+    var sc = el.frame && el.frame.parentNode;
+    if (sc && sc.scrollTop) sc.scrollTop = 0;
     fetch(url(p)).then(function (r) { return r.json(); }).then(function (d) {
       render(d);
       var firstKey = firstVerseKey();
@@ -401,8 +447,12 @@
         return '<option value="' + r.id + '">' + nm + "</option>";
       }).join("");
       applySettings();
-      go(page, false);
-      if (/[?&]marks=1/.test(location.search)) setTimeout(function () { openSheet("list"); }, 600);
+      /* the page is typeset from the mushaf's own font: measure it after the
+         font is really there, or the first page is sized against a fallback */
+      fontReady().then(function () {
+        go(page, false);
+        if (/[?&]marks=1/.test(location.search)) setTimeout(function () { openSheet("list"); }, 600);
+      });
     });
 
     el.prev.addEventListener("click", function () { step(-1); });
@@ -490,6 +540,19 @@
       if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.3) step(dx < 0 ? 1 : -1);
       x0 = null; y0 = null;
     }, { passive: true });
+    // the bar wraps on a narrow phone, so its height is measured rather than
+    // assumed: the page then gets exactly the rest of the screen
+    function measureBar() {
+      var bar = document.querySelector(".mshbar");
+      if (!bar) return;
+      var h = Math.round(bar.getBoundingClientRect().height);
+      if (h > 0) document.documentElement.style.setProperty("--mshbar-h", h + "px");
+    }
+    measureBar();
+    window.addEventListener("resize", measureBar);
+    window.addEventListener("orientationchange", measureBar);
+    setTimeout(measureBar, 300);
+    setTimeout(measureBar, 1200);
     window.addEventListener("resize", fit);
     window.addEventListener("popstate", function (e) {
       if (e.state && e.state.p) go(e.state.p, false);
