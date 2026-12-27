@@ -639,6 +639,9 @@ body.lang-en .resume-audio{left:72px;right:10px}
 /* repeat: the button sits with the recitation range buttons, the panel opens
    under them, and a small pill says where the repeat has got to */
 .rr-rep{font-weight:800}
+.rr-rep{background:var(--teal);color:#fff;border-color:var(--teal);font-weight:800;letter-spacing:.2px}
+.rr-rep.is-open{box-shadow:0 0 0 3px rgba(214,173,88,.4)}
+
 .rep-panel{flex:1 0 100%;margin-top:8px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
 .rp-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
 .rp-l{font-size:15px;font-weight:700;color:var(--ink2)}

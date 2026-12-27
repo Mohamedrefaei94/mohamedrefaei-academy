@@ -1355,15 +1355,28 @@
      watches the playhead on its own clock as well. */
   var repTimer = null;
   function stopRepTimer() { if (repTimer) { clearInterval(repTimer); repTimer = null; } }
-  function startRepTimer() { stopRepTimer(); repTimer = setInterval(repTick, 250); }
+  function startRepTimer() { stopRepTimer(); repTimer = setInterval(repTick, 120); }
+  var repLockUntil = 0;
   function repTick(force) {
     if (!repeatState || !audioEl) { stopRepTimer(); return; }
+    if (nowMs() < repLockUntil) return;
     if (!force && (audioEl.paused || !audioEl.duration)) return;
     var k = keyAt(audioEl.currentTime);
-    // force = the file has ended or it is about to move to the next surah, so
-    // this is the end of the range whatever keyAt says at that instant
-    if (!force && k && repeatState.keys.indexOf(k) >= 0) return;
+    // the last ayah of the range has a known end in the file: stop there, not
+    // where the next ayah happens to begin, so nothing spills past the choice
+    var first = repeatState.keys[0];
+    var last = repeatState.keys[repeatState.keys.length - 1];
+    var firstMs = timings && timings[first] ? timings[first][0] : 0;
+    var endMs = timings && timings[last] ? timings[last][1] : 0;
+    // only trust the end mark once the playhead is at or past the start of the
+    // range; before the seek lands it can still sit anywhere in the file
+    var afterStart = !firstMs || audioEl.currentTime >= (firstMs / 1000) - 0.35;
+    var atEnd = endMs && afterStart ? (audioEl.currentTime >= (endMs / 1000) - 0.12) : false;
+    var inside = k && repeatState.keys.indexOf(k) >= 0;
+    // force = the file has ended or it is about to move to the next surah
+    if (!force && inside && !atEnd) return;
     if (repeatState.left > 0) {
+      repLockUntil = nowMs() + 900;
       repeatState.left--;
       showRepInd(repeatState.keys[0]);
       seekToKey(repeatState.keys[0]);
@@ -1391,6 +1404,10 @@
     LS.set("quran-repeat", repCfg);
     var total = Math.max(2, Math.min(50, +repCfg.count || 3));
     repeatState = { keys: keys, total: total, left: total - 1 };
+    // a pending resume from the last visit would drag the playhead back to the
+    // old place the moment the file loads, so drop it here
+    pendingSeek = null;
+    try { LS.set("quran-audio", { playing: false, at: Date.now() }); } catch (e) {}
     startRepTimer();
     // the tap itself is the gesture iOS needs: start the element here, before
     // any network wait, so the later play calls are allowed
@@ -1425,7 +1442,7 @@
       '<div class="rp-row rp-actions"><button type="button" class="rp-go" id="rpStart">' + (ar ? "ابدأ التكرار" : "Start repeating") + "</button>" +
         '<button type="button" class="rp-x" id="rpCancel">' + (ar ? "إلغاء" : "Cancel") + "</button></div>";
     box.appendChild(p);
-    b.addEventListener("click", function () { p.hidden = !p.hidden; b.classList.toggle("on", !p.hidden); document.body.classList.toggle("rep-open", !p.hidden); });
+    b.addEventListener("click", function () { p.hidden = !p.hidden; b.classList.toggle("is-open", !p.hidden); document.body.classList.toggle("rep-open", !p.hidden); });
     Array.prototype.forEach.call(p.querySelectorAll(".rp-b"), function (c) {
       c.addEventListener("click", function () {
         var v = c.getAttribute("data-v");
@@ -1454,10 +1471,10 @@
     document.getElementById("rpTo").addEventListener("change", function () { localizeInput(this); repCfg.to = Math.min(Math.max(repCfg.from || 1, parseNum(this) || 1), ayahCount()); LS.set("quran-repeat", repCfg); });
     document.getElementById("rpCount").addEventListener("change", function () { localizeInput(this); repCfg.count = Math.max(2, Math.min(50, parseNum(this) || 3)); LS.set("quran-repeat", repCfg); });
     document.getElementById("rpCancel").addEventListener("click", function () {
-      p.hidden = true; b.classList.remove("on"); document.body.classList.remove("rep-open");
+      p.hidden = true; b.classList.remove("is-open"); document.body.classList.remove("rep-open");
       if (repeatState) { repeatState = null; hideRepInd(); }
     });
-    document.getElementById("rpStart").addEventListener("click", function () { p.hidden = true; b.classList.remove("on"); document.body.classList.remove("rep-open"); startRepeat(); });
+    document.getElementById("rpStart").addEventListener("click", function () { p.hidden = true; b.classList.remove("is-open"); document.body.classList.remove("rep-open"); startRepeat(); });
     document.getElementById("rpNums").hidden = repCfg.mode === "all";
   }
 
