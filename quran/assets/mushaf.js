@@ -261,6 +261,9 @@
 
   // The page fills the frame: the type is as large as the longest line allows,
   // then the lines are spread evenly from the top rule to the bottom one.
+  /* widest printed line of any page at 100px: the size that every page uses */
+  var WREF = 2140;
+
   function fit() {
     var frame = el.frame, body = el.body;
     if (!body.firstChild) return;
@@ -274,9 +277,17 @@
       if (w > 0) ratio = Math.min(ratio, availW / w);
     }
     var lv = settings.sizeLevel || 0;
-    var fs = 100 * ratio * 0.985;
+    /* one type size for the whole mushaf: the printed page uses the same size
+       on every page, and the rows share the frame equally. Page 1 (al-Fatiha)
+       is printed larger, so it keeps its own fit. */
+    var rows = body.children.length || 1;
+    var fsW = 100 * ratio * 0.985;
+    var fsU = 100 * 0.985 * availW / WREF;
+    var fs = (cur && cur.p === 1) ? fsW : Math.min(fsU, fsW);
+    var lh = Math.max(1.25, Math.min(2.8, (availH / rows) / fs));
     body.classList.remove("big");
     body.style.setProperty("--msh-fs", fs + "px");
+    body.style.setProperty("--msh-lh", lh);
     var natural = body.scrollHeight;
     if (natural > availH + 1) {
       /* shrink to fit, but never below a size a phone can read: below that the

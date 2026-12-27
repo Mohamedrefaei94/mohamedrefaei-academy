@@ -71,6 +71,13 @@ body.msh-ip .msh-body{font-family:"Noto Naskh Arabic","KFGQPC HAFS",serif;line-h
   font-family:"Amiri",serif;color:var(--msh-ink2);
   font-size:calc(var(--msh-fs) * .58);line-height:1.7}
 .msh-band b{font-weight:400;white-space:nowrap}
+/* a printed page is 15 rows: the band strips and the basmala take a row each,
+   the same height as a line of text */
+.msh-body.glyph .msh-band,.msh-body.glyph .msh-basmala{height:calc(var(--msh-fs) * var(--msh-lh));
+  margin:0 auto;box-sizing:border-box;display:flex;align-items:center;justify-content:center}
+.msh-body.glyph .msh-band{border:0;padding:0}
+.msh-body.glyph .msh-band b{border:1px solid var(--msh-rule);border-radius:3px;padding:0 14px;
+  line-height:1.9;font-size:calc(var(--msh-fs) * .58)}
 /* ayah numbers: the mushaf's own rosette glyph, painted by the KFGQPC font */
 .msh-pnum{font-family:"KFGQPC HAFS","Amiri",serif;font-size:.92em;color:#a8842f;
   padding:0 .02em;cursor:pointer}
