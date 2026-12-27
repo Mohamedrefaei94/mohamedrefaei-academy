@@ -528,7 +528,7 @@
   /* ---------------------------------------------------------------- interface languages */
   var I18N = {
     ar: {
-      siteTitle: "المصحف الشريف", tafsir: "تفسير", trans: "تراجم", wbw: "كلمة بكلمة", tadabbur: "تدبر الآية", study: "النحو والبلاغة", gharib: "معاني الغريب", asbab: "أسباب النزول", ahkam: "أحكام الآية", more: "لوحات الآية",
+      siteTitle: "المصحف الشريف", tafsir: "تفسير", trans: "تراجم", wbw: "كلمة بكلمة", tadabbur: "تدبر الآية", study: "النحو والبلاغة", gharib: "معاني الغريب", asbab: "أسباب النزول", ahkam: "أحكام الآية", nasikh: "الناسخ والمنسوخ", more: "لوحات الآية",
       similar: "آيات متشابهة", hadith: "حديث", reciter: "القارئ", settings: "الإعدادات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "القراء",
       playRange: "نطاق التلاوة", juzWord: "الجزء", hizbWord: "الحزب", pagesTitle: "صفحات المصحف", verses: "آية", rAll: "السورة كاملة", rOne: "آية واحدة", rRange: "من آية … لآية …", rAyah: "رقم الآية",
@@ -549,7 +549,7 @@
       simNotYet: "الآيات المتشابهة غير منشورة لهذه السورة بعد."
     },
     en: {
-      siteTitle: "The Quran", tafsir: "Tafsir", trans: "Translations", wbw: "Word by word", tadabbur: "Tadabbur", study: "Grammar & rhetoric", gharib: "Difficult words", asbab: "Occasion of revelation", ahkam: "Rulings of the verse", more: "Verse panels",
+      siteTitle: "The Quran", tafsir: "Tafsir", trans: "Translations", wbw: "Word by word", tadabbur: "Tadabbur", study: "Grammar & rhetoric", gharib: "Difficult words", asbab: "Occasion of revelation", ahkam: "Rulings of the verse", nasikh: "Abrogation", more: "Verse panels",
       similar: "Similar verses", hadith: "Hadith", reciter: "Reciter", settings: "Settings",
       murattal: "Murattal", mujawwad: "Mujawwad", reciters: "Reciters",
       playRange: "Recitation range", juzWord: "Juz", hizbWord: "Hizb", pagesTitle: "Mushaf pages", verses: "verses", rAll: "Whole surah", rOne: "Single ayah", rRange: "From ayah … to ayah", rAyah: "Ayah number",
@@ -570,7 +570,7 @@
       simNotYet: "Similar verses are not published for this surah yet."
     },
     ur: {
-      siteTitle: "قرآن کریم", tafsir: "تفسیر", trans: "تراجم", wbw: "لفظ بہ لفظ", tadabbur: "تدبرِ آیت", study: "نحو و بلاغت", gharib: "مشکل الفاظ", asbab: "نزول کا سبب", ahkam: "آیت کے احکام", more: "آیت کے پینل",
+      siteTitle: "قرآن کریم", tafsir: "تفسیر", trans: "تراجم", wbw: "لفظ بہ لفظ", tadabbur: "تدبرِ آیت", study: "نحو و بلاغت", gharib: "مشکل الفاظ", asbab: "نزول کا سبب", ahkam: "آیت کے احکام", nasikh: "ناسخ و منسوخ", more: "آیت کے پینل",
       similar: "ملتی جلتی آیات", hadith: "حدیث", reciter: "قاری", settings: "ترتیبات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "قاری",
       playRange: "تلاوت کی حد", juzWord: "پارہ", hizbWord: "حزب", pagesTitle: "مصحف کے صفحات", verses: "آیات", rAll: "پوری سورت", rOne: "ایک آیت", rRange: "آیت … سے آیت … تک", rAyah: "آیت نمبر",
@@ -1088,6 +1088,39 @@
     }
     show(ahkamPick);
   }
+  /* Abrogation: what Makki ibn Abi Talib recorded in al-Idah about this verse
+     being abrogating or abrogated, quoted as it stands. */
+  var nasikhCache = {};
+  function openNasikh(ayah, panel, btn) {
+    if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
+    closePanels(ayah, btn);
+    btn.classList.add("on");
+    panel.hidden = false;
+    var ar = (settings.lang || "ar") !== "en";
+    var q = String(ayah.dataset.k).split(":");
+    var s = ("00" + (+q[0])).slice(-3);
+    panel.innerHTML = '<div class="gh"><h4>' + t("nasikh") + " · " + kLabel(ayah) + "</h4>" +
+      '<div class="gh-i">' + (ar ? "ما قيل في نسخ هذه الآية أو نسخها بغيرها، منقولًا من المصدر المذكور تحت." :
+        "What the source named below records about this verse abrogating or being abrogated.") + "</div>" +
+      '<div class="gh-b"><p class="muted">' + t("loading") + "</p></div></div>";
+    var body = $(".gh-b", panel);
+    function paint(d) {
+      var txt = d && d.ayahs && (d.ayahs[q[1]] || d.ayahs[String(+q[1])]);
+      if (!txt) {
+        body.innerHTML = '<p class="muted">' + (ar ? "مفيش كلام في الناسخ والمنسوخ للآية دي." : "No abrogation entry for this verse.") + "</p>";
+        return;
+      }
+      body.innerHTML = '<div class="gh-x">' + studyBody(txt) + "</div>" +
+        '<div class="st-src">' + (ar ? "المصدر: " : "Source: ") + "الإيضاح لناسخ القرآن ومنسوخه — مكي بن أبي طالب" + "</div>";
+    }
+    if (nasikhCache[s]) { paint(nasikhCache[s]); return; }
+    fetch("/quran/data/nasikh/" + s + ".json")
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { nasikhCache[s] = d; paint(d); })
+      .catch(function () {
+        body.innerHTML = '<p class="muted">' + (ar ? "تعذّر تحميل الناسخ والمنسوخ." : "Could not load the abrogation entry.") + "</p>";
+      });
+  }
   function openGharib(ayah, panel, btn) {
     if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
     closePanels(ayah, btn);
@@ -1181,11 +1214,12 @@
   var VISIBLE_TABS = ["tafsir", "trans", "wbw"];
   /* Order of the "more" list. Every section is listed here in the order the
      sheikh set; a section only appears once it is actually built. */
-  var MORE_ORDER = ["tadabbur", "study", "asbab", "ahkam", "waqf", "gharib", "similar", "card", "plan"];
+  var MORE_ORDER = ["tadabbur", "study", "asbab", "ahkam", "nasikh", "waqf", "gharib", "similar", "card", "plan"];
   var TAB_ICON = {
     study: '<path d="M4 5h6.2v14H4z"/><path d="M13.8 5H20v14h-6.2z"/>',
     asbab: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4.5l3 1.8"/>',
     ahkam: '<path d="M12 4v16M6 8h12M8 8l-3 6h6zM16 8l-3 6h6z"/>',
+    nasikh: '<path d="M6 9h11M14 6l3 3-3 3"/><path d="M18 15H7M10 12l-3 3 3 3"/>',
     waqf: '<path d="M9 5v14M15 5v14"/>',
     gharib: '<circle cx="12" cy="12" r="8"/><path d="M9.8 9.6a2.3 2.3 0 1 1 3.2 2.1c-.7.3-1 .9-1 1.6v.4"/><circle cx="12" cy="17" r=".9" fill="currentColor" stroke="none"/>',
     similar: '<rect x="4" y="6" width="11" height="12" rx="2"/><path d="M9 6V4h11v12h-2"/>',
@@ -1252,6 +1286,14 @@
           if (ayah) openAhkam(ayah, ayah.querySelector(".ay-panel"), hk);
         });
         tabs.appendChild(hk);
+      }
+      if (!tabs.querySelector('[data-t="nasikh"]')) {
+        var ns = addTab(tabs, "nasikh");
+        ns.addEventListener("click", function () {
+          var ayah = ns.closest(".ayah");
+          if (ayah) openNasikh(ayah, ayah.querySelector(".ay-panel"), ns);
+        });
+        tabs.appendChild(ns);
       }
       var more = document.createElement("div");
       more.className = "ay-more"; more.hidden = true;
