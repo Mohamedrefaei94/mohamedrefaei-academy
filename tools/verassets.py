@@ -48,3 +48,21 @@ for dirpath, dirnames, filenames in os.walk(os.path.join(ROOT, "quran")):
 print("files changed:", changed)
 for t in touched[:5]:
     print("  ", t)
+
+
+# the service worker itself: its registration carries the file's hash, so a
+# changed worker is always a new URL and no device or edge can keep the old one
+SWFILES = ["index.html", "assets/pages.js", "assets/pwa.js", "assets/install-app.js"]
+swver = hashlib.md5(open(os.path.join(ROOT, "sw.js"), "rb").read()).hexdigest()[:8]
+swc = 0
+for f in SWFILES:
+    fp = os.path.join(ROOT, f)
+    if not os.path.exists(fp):
+        continue
+    t = io.open(fp, encoding="utf-8").read()
+    o = t
+    t = re.sub(r"/sw\.js(\?v=[0-9a-zA-Z]+)?", "/sw.js?v=" + swver, t)
+    if t != o:
+        io.open(fp, "w", encoding="utf-8").write(t)
+        swc += 1
+print("sw.js version:", swver, "registrations updated:", swc)
