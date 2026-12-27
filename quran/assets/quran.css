@@ -642,7 +642,10 @@ body.lang-en .resume-audio{left:72px;right:10px}
 .rp-l{font-size:15px;font-weight:700;color:var(--ink2)}
 .rp-b{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:8px 14px;font-family:inherit;font-size:15px;cursor:pointer}
 .rp-b.on{background:var(--gold);border-color:var(--gold);color:#092b24;font-weight:800}
-.rep-panel input[type=number]{width:74px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;font:16px Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink)}
+body.lang-en .rep-panel,body.lang-en .rep-panel .rp-row{direction:ltr}
+body.lang-en .rep-panel .rp-l{unicode-bidi:plaintext}
+.rep-panel input{width:78px;height:40px;padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;font:700 16px Arial,Helvetica,sans-serif;background:var(--paper);color:var(--teal);text-align:center;appearance:none;-webkit-appearance:none}
+.rep-panel input:focus{outline:none;border-color:var(--gold)}
 .rp-actions{gap:10px;margin-bottom:0}
 .rp-go{flex:1;border:0;border-radius:999px;background:var(--teal);color:var(--paper);font:bold 16px Arial,Helvetica,sans-serif;padding:12px 18px;cursor:pointer}
 .rp-x{border:1px solid var(--line);background:transparent;border-radius:999px;color:var(--ink);font:bold 15px Arial,Helvetica,sans-serif;padding:11px 18px;cursor:pointer}

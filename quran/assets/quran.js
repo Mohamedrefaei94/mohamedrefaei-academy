@@ -1349,7 +1349,7 @@
     p.innerHTML =
       '<div class="rp-row"><span class="rp-l">' + (ar ? "الآيات" : "Verses") + "</span>" +
         chip("one", ar ? "آية واحدة" : "One verse", repCfg.mode) +
-        chip("range", ar ? "من … إلى …" : "From … to …", repCfg.mode) +
+        chip("range", ar ? "نطاق الآيات" : "Verse range", repCfg.mode) +
         chip("all", ar ? "السورة كاملة" : "Whole surah", repCfg.mode) + "</div>" +
       '<div class="rp-row" id="rpNums"><span class="rp-l">' + (ar ? "من" : "From") + '</span><input id="rpFrom" type="text" inputmode="numeric" value="' + num(repCfg.from || 1) + '">' +
         '<span class="rp-l">' + (ar ? "إلى" : "to") + '</span><input id="rpTo" type="text" inputmode="numeric" value="' + num(repCfg.to || 1) + '"></div>' +
@@ -1383,8 +1383,8 @@
       var el = document.getElementById(id);
       if (el) el.addEventListener("input", function () { localizeInput(this); });
     });
-    document.getElementById("rpFrom").addEventListener("change", function () { localizeInput(this); repCfg.from = parseNum(this) || 1; });
-    document.getElementById("rpTo").addEventListener("change", function () { localizeInput(this); repCfg.to = parseNum(this) || 1; });
+    document.getElementById("rpFrom").addEventListener("change", function () { localizeInput(this); repCfg.from = Math.min(Math.max(1, parseNum(this) || 1), ayahCount()); });
+    document.getElementById("rpTo").addEventListener("change", function () { localizeInput(this); repCfg.to = Math.min(Math.max(repCfg.from || 1, parseNum(this) || 1), ayahCount()); });
     document.getElementById("rpCount").addEventListener("change", function () { localizeInput(this); repCfg.count = Math.max(2, Math.min(50, parseNum(this) || 3)); });
     document.getElementById("rpCancel").addEventListener("click", function () { p.hidden = true; b.classList.remove("on"); document.body.classList.remove("rep-open"); });
     document.getElementById("rpStart").addEventListener("click", function () { p.hidden = true; b.classList.remove("on"); document.body.classList.remove("rep-open"); startRepeat(); });
