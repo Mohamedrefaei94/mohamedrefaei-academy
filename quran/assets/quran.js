@@ -490,7 +490,7 @@
   /* ---------------------------------------------------------------- interface languages */
   var I18N = {
     ar: {
-      siteTitle: "المصحف الشريف", tafsir: "تفسير", trans: "تراجم", wbw: "كلمة بكلمة",
+      siteTitle: "المصحف الشريف", tafsir: "تفسير", trans: "تراجم", wbw: "كلمة بكلمة", tadabbur: "تدبر الآية", study: "النحو والبلاغة", more: "خانات تانية",
       similar: "آيات متشابهة", hadith: "حديث", reciter: "القارئ", settings: "الإعدادات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "القراء",
       playRange: "نطاق التلاوة", juzWord: "الجزء", hizbWord: "الحزب", pagesTitle: "صفحات المصحف", verses: "آية", rAll: "السورة كاملة", rOne: "آية واحدة", rRange: "من آية … لآية …", rAyah: "رقم الآية",
@@ -511,7 +511,7 @@
       simNotYet: "الآيات المتشابهة غير منشورة لهذه السورة بعد."
     },
     en: {
-      siteTitle: "The Quran", tafsir: "Tafsir", trans: "Translations", wbw: "Word by word",
+      siteTitle: "The Quran", tafsir: "Tafsir", trans: "Translations", wbw: "Word by word", tadabbur: "Tadabbur", study: "Grammar & rhetoric", more: "More",
       similar: "Similar verses", hadith: "Hadith", reciter: "Reciter", settings: "Settings",
       murattal: "Murattal", mujawwad: "Mujawwad", reciters: "Reciters",
       playRange: "Recitation range", juzWord: "Juz", hizbWord: "Hizb", pagesTitle: "Mushaf pages", verses: "verses", rAll: "Whole surah", rOne: "Single ayah", rRange: "From ayah … to ayah", rAyah: "Ayah number",
@@ -532,7 +532,7 @@
       simNotYet: "Similar verses are not published for this surah yet."
     },
     ur: {
-      siteTitle: "قرآن کریم", tafsir: "تفسیر", trans: "تراجم", wbw: "لفظ بہ لفظ",
+      siteTitle: "قرآن کریم", tafsir: "تفسیر", trans: "تراجم", wbw: "لفظ بہ لفظ", tadabbur: "تدبرِ آیت", study: "نحو و بلاغت", more: "مزید",
       similar: "ملتی جلتی آیات", hadith: "حدیث", reciter: "قاری", settings: "ترتیبات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "قاری",
       playRange: "تلاوت کی حد", juzWord: "پارہ", hizbWord: "حزب", pagesTitle: "مصحف کے صفحات", verses: "آیات", rAll: "پوری سورت", rOne: "ایک آیت", rRange: "آیت … سے آیت … تک", rAyah: "آیت نمبر",
@@ -682,6 +682,14 @@
       var k = el.getAttribute("data-i18n");
       var v = dict[k] || tjd[k];
       if (v) el.textContent = v;
+    });
+    $$("[data-i18n-tab]").forEach(function (el) {
+      var k = el.getAttribute("data-i18n-tab");
+      if (dict[k]) el.innerHTML = tabFace(k, dict[k]);
+    });
+    $$("[data-i18n-aria]").forEach(function (el) {
+      var k = el.getAttribute("data-i18n-aria");
+      if (dict[k]) el.setAttribute("aria-label", dict[k]);
     });
     $$("[data-i18n-ph]").forEach(function (el) {
       var k = el.getAttribute("data-i18n-ph");
@@ -968,32 +976,97 @@
     });
   }
 
+  /* The verse actions bar is two rows: one row that is always on screen and a
+     "more" list behind a single button. A tab shows in the visible row only if
+     its key is listed in VISIBLE_TABS; every other tab, including any added
+     later, falls into the "more" list by default. */
+  var VISIBLE_TABS = ["tafsir", "tadabbur", "wbw"];
+  /* Order of the "more" list. Every section is listed here in the order the
+     sheikh set; a section only appears once it is actually built. */
+  var MORE_ORDER = ["study", "asbab", "ahkam", "waqf", "gharib", "similar", "card", "plan", "trans"];
+  var TAB_ICON = {
+    study: '<path d="M4 5h6.2v14H4z"/><path d="M13.8 5H20v14h-6.2z"/>',
+    asbab: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4.5l3 1.8"/>',
+    ahkam: '<path d="M12 4v16M6 8h12M8 8l-3 6h6zM16 8l-3 6h6z"/>',
+    waqf: '<path d="M9 5v14M15 5v14"/>',
+    gharib: '<circle cx="12" cy="12" r="8"/><path d="M9.8 9.6a2.3 2.3 0 1 1 3.2 2.1c-.7.3-1 .9-1 1.6v.4"/><circle cx="12" cy="17" r=".9" fill="currentColor" stroke="none"/>',
+    similar: '<rect x="4" y="6" width="11" height="12" rx="2"/><path d="M9 6V4h11v12h-2"/>',
+    card: '<rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="M7 10.5h5M7 14h3"/>',
+    plan: '<path d="M4.5 7l2 2 3.5-3.5M4.5 15l2 2 3.5-3.5M13 8h6M13 16h6"/>',
+    trans: '<circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.2 2.4 2.2 13.6 0 16M12 4c-2.2 2.4-2.2 13.6 0 16"/>'
+  };
+  function tabIcon(key) {
+    var d = TAB_ICON[key];
+    if (!d) return "";
+    return '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + d + "</svg>";
+  }
+  function tabFace(key, label) {
+    return tabIcon(key) + '<span class="tab-t">' + label + "</span>";
+  }
+  function addTab(tabs, key) {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "tab";
+    b.setAttribute("data-t", key); b.setAttribute("data-i18n-tab", key);
+    b.innerHTML = tabFace(key, t(key));
+    return b;
+  }
   function initTadabbur() {
-    var ar = (settings.lang || "ar") !== "en";
     Array.prototype.forEach.call(document.querySelectorAll(".ay-tabs"), function (tabs) {
-      if (tabs.querySelector('[data-t="tadabbur"]')) return;
-      var b = document.createElement("button");
-      b.type = "button"; b.className = "tab"; b.setAttribute("data-t", "tadabbur");
-      b.textContent = ar ? "تدبر الآية" : "Tadabbur";
-      var tf = tabs.querySelector('[data-t="tafsir"]');
-      if (tf && tf.nextSibling) tabs.insertBefore(b, tf.nextSibling); else tabs.appendChild(b);
-      b.addEventListener("click", function () {
-        var ayah = b.closest(".ayah");
-        if (!ayah) return;
-        openTadabbur(ayah, ayah.querySelector(".ay-panel"), b);
+      if (tabs.dataset.built === "1") return;
+      tabs.dataset.built = "1";
+      if (!tabs.querySelector('[data-t="tadabbur"]')) {
+        var b = addTab(tabs, "tadabbur");
+        b.addEventListener("click", function () {
+          var ayah = b.closest(".ayah");
+          if (ayah) openTadabbur(ayah, ayah.querySelector(".ay-panel"), b);
+        });
+        var tf = tabs.querySelector('[data-t="tafsir"]');
+        if (tf && tf.nextSibling) tabs.insertBefore(b, tf.nextSibling); else tabs.appendChild(b);
+      }
+      if (!tabs.querySelector('[data-t="study"]')) {
+        var g = addTab(tabs, "study");
+        g.addEventListener("click", function () {
+          var ayah = g.closest(".ayah");
+          if (ayah) openStudy(ayah, ayah.querySelector(".ay-panel"), g);
+        });
+        tabs.appendChild(g);
+      }
+      var more = document.createElement("div");
+      more.className = "ay-more"; more.hidden = true;
+      tabs.parentNode.insertBefore(more, tabs.nextSibling);
+      var hidden = Array.prototype.slice.call(tabs.querySelectorAll(".tab[data-t]")).filter(function (t) {
+        return VISIBLE_TABS.indexOf(t.getAttribute("data-t")) < 0;
       });
-      if (tabs.querySelector('[data-t="study"]')) return;
-      var g = document.createElement("button");
-      g.type = "button"; g.className = "tab"; g.setAttribute("data-t", "study");
-      g.textContent = ar ? "النحو والبلاغة" : "Grammar";
-      if (b.nextSibling) tabs.insertBefore(g, b.nextSibling); else tabs.appendChild(g);
-      g.addEventListener("click", function () {
-        var ayah = g.closest(".ayah");
-        if (!ayah) return;
-        openStudy(ayah, ayah.querySelector(".ay-panel"), g);
+      hidden.sort(function (a, b) {
+        var ia = MORE_ORDER.indexOf(a.getAttribute("data-t")), ib = MORE_ORDER.indexOf(b.getAttribute("data-t"));
+        if (ia < 0) ia = 99;
+        if (ib < 0) ib = 99;
+        return ia - ib;
+      });
+      hidden.forEach(function (t) {
+        var k = t.getAttribute("data-t");
+        if (t.getAttribute("data-i18n") && !t.querySelector(".tab-t")) {
+          t.removeAttribute("data-i18n");
+          t.setAttribute("data-i18n-tab", k);
+          t.innerHTML = tabFace(k, t.textContent.trim());
+        }
+        more.appendChild(t);
+      });
+      var mb = document.createElement("button");
+      mb.type = "button"; mb.className = "tab tab-more"; mb.setAttribute("data-t", "more");
+      mb.textContent = "\u2026";
+      mb.setAttribute("data-i18n-aria", "more"); mb.setAttribute("aria-label", t("more"));
+      tabs.appendChild(mb);
+      mb.addEventListener("click", function (e) {
+        e.stopPropagation();
+        var opening = more.hidden;
+        more.hidden = !opening;
+        mb.classList.toggle("on", opening);
+        mb.setAttribute("aria-expanded", opening ? "true" : "false");
       });
     });
   }
+
 
   function openTranslations(ayah, panel, btn) {
     if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
