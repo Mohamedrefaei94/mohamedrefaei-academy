@@ -1359,9 +1359,9 @@
     if (!repeatState || !audioEl) { stopRepTimer(); return; }
     if (!force && (audioEl.paused || !audioEl.duration)) return;
     var k = keyAt(audioEl.currentTime);
-    // past the last ayah of the file keyAt has nothing to give: that is the end
-    // of the range, so it repeats rather than falling through
-    if (k && repeatState.keys.indexOf(k) >= 0) return;
+    // force = the file has ended or it is about to move to the next surah, so
+    // this is the end of the range whatever keyAt says at that instant
+    if (!force && k && repeatState.keys.indexOf(k) >= 0) return;
     if (repeatState.left > 0) {
       repeatState.left--;
       showRepInd(repeatState.keys[0]);
