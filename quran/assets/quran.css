@@ -75,10 +75,10 @@ body.no-wbw .w i{line-height:1.7}
 .w.speaking i{color:var(--gold)}
 .ay-num{display:inline-flex;align-items:center;justify-content:center;min-width:1.55em;height:1.55em;padding:0 .18em;border:1.6px solid var(--gold);border-radius:999px;font-size:calc(var(--ar-size) * .52);color:var(--gold);align-self:flex-start;flex:0 0 auto;margin:6px 8px 0;line-height:1}
 .ay-num span{font-family:var(--ar-font),serif;line-height:1;padding-bottom:.04em}
-.ay-lit{margin:10px 0 0;font-size:14.5px;line-height:1.6;font-style:italic;color:var(--ink2);direction:ltr;text-align:left}
+.ay-lit{margin:10px 0 0;font-size:14.5px;line-height:1.6;font-style:italic;color:var(--ink2);direction:ltr;text-align:center}
 body.no-lit .ay-lit,body.no-lit .w em.lit{display:none}
-.ay-tr{margin:6px 0 6px;font-size:16px;line-height:1.75;color:var(--ink);direction:ltr;text-align:left}
-.ay-tabs{display:flex;flex-wrap:wrap;gap:4px 2px;align-items:center;margin:6px 0 2px}
+.ay-tr{margin:6px 0 6px;font-size:16px;line-height:1.75;color:var(--ink);direction:ltr;text-align:center}
+.ay-tabs{display:flex;flex-wrap:wrap;gap:4px 2px;align-items:center;justify-content:center;margin:6px 0 2px}
 .tab{font:600 12.5px/1 Arial,Helvetica,sans-serif;color:var(--ink2);background:none;border:0;border-radius:8px;padding:6px 9px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:5px}
 .tab:hover{background:var(--soft);color:var(--teal)}
 html[data-theme="dark"] .tab:hover{color:var(--gold)}
@@ -246,9 +246,9 @@ body.tajweed .w i .tj-ham_wasl,body.tajweed .w i .tj-laam_shamsiyah,body.tajweed
 html[data-theme="dark"] body.tajweed .w i .tj-madda_necessary{color:#7f8cff}
 
 /* ---------- Urdu translations ---------- */
-.ay-tr.tr-ur{font-family:"Noto Nastaliq Urdu","KFGQPC HAFS",serif;direction:rtl;text-align:right;font-size:19px;line-height:2.3}
-.ay-tr[dir="ltr"]{direction:ltr;text-align:left}
-.tr-item.urdu div{font-family:"Noto Nastaliq Urdu",serif;direction:rtl;text-align:right;font-size:18px;line-height:2.2}
+.ay-tr.tr-ur{font-family:"Noto Nastaliq Urdu","KFGQPC HAFS",serif;direction:rtl;text-align:center;font-size:19px;line-height:2.3}
+.ay-tr[dir="ltr"]{direction:ltr;text-align:center}
+.tr-item.urdu div{font-family:"Noto Nastaliq Urdu",serif;direction:rtl;text-align:center;font-size:18px;line-height:2.2}
 @media(max-width:640px){
   .ay-tr.tr-ur{font-size:17.5px;line-height:2.2}
 }
@@ -637,3 +637,6 @@ body.rep-open .jump{display:none}
 .rp-l{flex:1 0 100%;margin-bottom:2px}
 #rpNums .rp-l{flex:0 0 auto;margin-bottom:0}
 .rp-row .rp-b{font-size:15.5px}
+.tdb h4{margin:0 0 6px;font-size:17px}
+.tdb-s{margin:10px 0 4px;font-size:15.5px;font-weight:800;color:var(--teal)}
+.tdb-b{font-size:16.5px;line-height:1.95}

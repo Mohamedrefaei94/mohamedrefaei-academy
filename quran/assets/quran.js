@@ -839,6 +839,39 @@
       });
   }
 
+  /* Tadabbur: the verse's overall meaning, from the tafsir the site already
+     carries, opened from its own button beside Tafsir. */
+  function openTadabbur(ayah, panel, btn) {
+    if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
+    closePanels(ayah, btn);
+    btn.classList.add("on");
+    panel.hidden = false;
+    var ar = (settings.lang || "ar") !== "en";
+    panel.innerHTML = '<div class="tdb"><h4>' + (ar ? "تدبر الآية" : "Tadabbur") + " · " + ayah.dataset.k + "</h4>" +
+      '<div class="tdb-s">' + (ar ? "المعنى الإجمالي" : "Overall meaning") + '</div>' +
+      '<div class="tfbody tdb-b"><p class="muted">' + t("loading") + "</p></div></div>";
+    var keep = settings.tafsir;
+    settings.tafsir = ar ? 16 : 169;
+    loadTafsir(ayah.dataset.k, $(".tdb-b", panel));
+    settings.tafsir = keep;
+  }
+  function initTadabbur() {
+    var ar = (settings.lang || "ar") !== "en";
+    Array.prototype.forEach.call(document.querySelectorAll(".ay-tabs"), function (tabs) {
+      if (tabs.querySelector('[data-t="tadabbur"]')) return;
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "tab"; b.setAttribute("data-t", "tadabbur");
+      b.textContent = ar ? "تدبر الآية" : "Tadabbur";
+      var tf = tabs.querySelector('[data-t="tafsir"]');
+      if (tf && tf.nextSibling) tabs.insertBefore(b, tf.nextSibling); else tabs.appendChild(b);
+      b.addEventListener("click", function () {
+        var ayah = b.closest(".ayah");
+        if (!ayah) return;
+        openTadabbur(ayah, ayah.querySelector(".ay-panel"), b);
+      });
+    });
+  }
+
   function openTranslations(ayah, panel, btn) {
     if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
     closePanels(ayah, btn);
@@ -1593,7 +1626,7 @@
     // theme + interface language apply on every Quran page, including the lists
     try { applySettings(); applyLang(); } catch (e) {}
     var page = document.body.dataset.page;
-    if (page === "surah") { initSurah(); try { initContinue(); } catch (e) {} try { initPlaces(); } catch (e) {} try { resumeAudio(); } catch (e) {} try { initRepeat(); } catch (e) {} }
+    if (page === "surah") { initSurah(); try { initContinue(); } catch (e) {} try { initPlaces(); } catch (e) {} try { resumeAudio(); } catch (e) {} try { initRepeat(); } catch (e) {} try { initTadabbur(); } catch (e) {} }
     else if (page === "index") initIndex();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
