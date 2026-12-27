@@ -605,6 +605,6 @@ body:not(.iqp-gold) .iqp-page.img-mode.hidden-text .iqp-img{filter:invert(1) hue
   border:2px solid var(--gold);background:var(--paper);color:var(--teal);font-size:22px;line-height:1;
   box-shadow:0 8px 22px rgba(9,43,36,.22);z-index:60;cursor:pointer}
 .jump[hidden]{display:none}
-.qwrap{padding-bottom:92px}
+body.has-jump{padding-bottom:104px}
 .mk-flash{background:color-mix(in srgb,var(--gold) 24%,transparent);transition:background .5s ease}
 html[data-theme="dark"] .jump{background:#1b1913;color:#efe9da}

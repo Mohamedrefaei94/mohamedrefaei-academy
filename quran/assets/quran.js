@@ -962,6 +962,7 @@
     jump.className = "jump";
     jump.id = "jumpBtn";
     document.body.appendChild(jump);
+    document.body.classList.add("has-jump");
     var dir = "last";
     function lastHere() { var p = placeLast(); return p && p.s === surah ? p : null; }
     function goAyah(n) {
