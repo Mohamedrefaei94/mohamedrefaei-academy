@@ -354,6 +354,7 @@
   /* The recitation does not stop at the end of a surah: it moves on to the
      first ayah of the next one, in mushaf order, in the same page. */
   function goNextSurahAudio() {
+    if (repeatState) { repTick(true); return; }
     var lastKey = playingKey || ($$(".ayah")[0] || {}).dataset && ($$(".ayah")[0] || {}).dataset.k;
     var sn = parseInt(String(lastKey || "").split(":")[0], 10);
     if (!sn || sn >= 114) { stopAudio(); return; }
@@ -452,7 +453,7 @@
     playingKey = null;
     queue = null;
     continuous = false;
-    if (repeatState) { repeatState = null; hideRepInd(); }
+    if (repeatState) { repeatState = null; hideRepInd(); stopRepTimer(); }
     saveAudioState(null, false);
     $$(".ayah.playing").forEach(function (a) { a.classList.remove("playing"); });
     var bar = document.getElementById("playSurah");
@@ -511,6 +512,7 @@
     });
     audioEl.addEventListener("ended", function () {
       segEnd = 0;
+      if (repeatState) { repTick(true); return; }
       // one file per surah: the end of the file is the end of the surah, so the
       // recitation carries on with the first ayah of the next surah
       if (continuous) { goNextSurahAudio(); return; }
@@ -1327,15 +1329,49 @@
   function seekToKey(k) {
     var entry = timings && timings[k];
     if (!entry) return;
-    try { audioEl.currentTime = (entry[0] || 0) / 1000; } catch (e) {}
-    startedAt = nowMs();
-    playingKey = k;
-    $$(".ayah.playing").forEach(function (a) { a.classList.remove("playing"); });
-    var el = verseByKey(k);
-    if (el) {
-      el.classList.add("playing");
-      try { el.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) {}
+    var at = (entry[0] || 0) / 1000;
+    function place() {
+      try { audioEl.currentTime = at; } catch (e) {}
+      startedAt = nowMs();
+      playingKey = k;
+      $$(".ayah.playing").forEach(function (a) { a.classList.remove("playing"); });
+      var el = verseByKey(k);
+      if (el) {
+        el.classList.add("playing");
+        try { el.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) {}
+      }
+      var pr = audioEl.play();
+      if (pr && pr.catch) pr.catch(function () {});
     }
+    if (audioEl.readyState >= 2) { place(); return; }
+    audioEl.addEventListener("canplay", function once() {
+      audioEl.removeEventListener("canplay", once);
+      place();
+    });
+    try { audioEl.load(); } catch (e) {}
+  }
+  /* iOS sends timeupdate far less often than a desktop browser, so the repeat
+     watches the playhead on its own clock as well. */
+  var repTimer = null;
+  function stopRepTimer() { if (repTimer) { clearInterval(repTimer); repTimer = null; } }
+  function startRepTimer() { stopRepTimer(); repTimer = setInterval(repTick, 250); }
+  function repTick(force) {
+    if (!repeatState || !audioEl) { stopRepTimer(); return; }
+    if (!force && (audioEl.paused || !audioEl.duration)) return;
+    var k = keyAt(audioEl.currentTime);
+    // past the last ayah of the file keyAt has nothing to give: that is the end
+    // of the range, so it repeats rather than falling through
+    if (k && repeatState.keys.indexOf(k) >= 0) return;
+    if (repeatState.left > 0) {
+      repeatState.left--;
+      showRepInd(repeatState.keys[0]);
+      seekToKey(repeatState.keys[0]);
+      return;
+    }
+    hideRepInd();
+    repeatState = null;
+    stopRepTimer();
+    stopAudio();
   }
   function tryRepeat() {
     if (!repeatState) return false;
@@ -1354,6 +1390,7 @@
     LS.set("quran-repeat", repCfg);
     var total = Math.max(2, Math.min(50, +repCfg.count || 3));
     repeatState = { keys: keys, total: total, left: total - 1 };
+    startRepTimer();
     queue = keys.slice(1);
     continuous = false;
     showRepInd(keys[0]);
