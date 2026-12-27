@@ -1391,6 +1391,9 @@
     var total = Math.max(2, Math.min(50, +repCfg.count || 3));
     repeatState = { keys: keys, total: total, left: total - 1 };
     startRepTimer();
+    // the tap itself is the gesture iOS needs: start the element here, before
+    // any network wait, so the later play calls are allowed
+    if (audioEl) { audioEl.muted = false; var pr0 = audioEl.play(); if (pr0 && pr0.catch) pr0.catch(function () {}); }
     queue = keys.slice(1);
     continuous = false;
     showRepInd(keys[0]);
