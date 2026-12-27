@@ -1,11 +1,11 @@
-/* ELREFAEI ACADEMY: the Islamic sciences index, the sample question bank, and the section loader.
+/* Imam Mohamed Refaei: the Islamic sciences index, the sample question bank, and the section loader.
    - AG_ISLAMIC_INDEX: every science, whether it is available, its counts, and its sections.
    - AG_QUESTIONS: the flat bank (400 questions per level) so a round can start with no section screen.
    - AG_LOAD_SECTION: fetches one section file and keeps it in memory, so a section loads once.
    The full bank is far too large for one page: sections live in /assets/islamic/sections/<science>/<section>.json. */
-/* ELREFAEI ACADEMY: the sciences and sections index (built by build.py) */
+/* Imam Mohamed Refaei: the sciences and sections index (built by build.py) */
 window.AG_ISLAMIC_INDEX = {
- "schema": "academy-islamic-index/1",
+ "schema": "refaei-islamic-index/1",
  "order": [
   "quran",
   "tafsir",

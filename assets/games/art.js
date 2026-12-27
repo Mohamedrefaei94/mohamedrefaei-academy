@@ -1,4 +1,4 @@
-/* ELREFAEI ACADEMY — pictures for the games and the reading lessons.
+/* Imam Mohamed Refaei — pictures for the games and the reading lessons.
    Every picture is drawn here as SVG: objects, plants, sky and geometry only.
    No animate being of any kind is drawn anywhere in this file. */
 window.AG_ART = (function () {

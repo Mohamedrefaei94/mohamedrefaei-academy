@@ -1,4 +1,4 @@
-/* Quran reader — ELREFAEI ACADEMY
+/* Quran reader — Imam Mohamed Refaei
    Text, translations, word-by-word and recitations: open Quran text service.
    Tafsir is fetched from the same API when a verse's Tafsir tab is opened. */
 (function () {

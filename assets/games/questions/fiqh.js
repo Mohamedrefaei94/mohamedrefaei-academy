@@ -1,4 +1,4 @@
-/* ELREFAEI ACADEMY: Fiqh questions, loaded only when this science is chosen.
+/* Imam Mohamed Refaei: Fiqh questions, loaded only when this science is chosen.
    Structure: section, then level, then ten questions. */
 window.AG_SCIENCE_BANK = window.AG_SCIENCE_BANK || {};
 window.AG_SCIENCE_BANK["fiqh"] = {

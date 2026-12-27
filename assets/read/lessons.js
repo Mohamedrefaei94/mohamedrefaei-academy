@@ -1,4 +1,4 @@
-/* ELREFAEI ACADEMY — the reading course, in the Nour al-Bayan order.
+/* Imam Mohamed Refaei — the reading course, in the Nour al-Bayan order.
    Nine stages, 180 lessons: the letters (30), fatha, kasra and damma (28 each),
    madd (6), sukoon (4), tanween (6), shadda (6), connected reading (44).
    A mark never appears before the stage that teaches it.

@@ -1,6 +1,6 @@
-/* ELREFAEI ACADEMY: the sciences and sections index (built by build.py) */
+/* Imam Mohamed Refaei: the sciences and sections index (built by build.py) */
 window.AG_ISLAMIC_INDEX = {
- "schema": "academy-islamic-index/1",
+ "schema": "refaei-islamic-index/1",
  "order": [
   "quran",
   "tafsir",

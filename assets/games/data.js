@@ -1,6 +1,6 @@
-/* ELREFAEI ACADEMY: content for the games and the Islamic questions */
+/* Imam Mohamed Refaei: content for the games and the Islamic questions */
 window.AG_DATA = (function () {
-  /* 29 letters: 28 + hamza (as taught in the Academy series) */
+  /* 29 letters: 28 + hamza (as taught in the Refaei series) */
   var letters = [
     { ar: "ا", name: "Alif",   sound: "a",  join: false },
     { ar: "ب", name: "Ba",     sound: "b",  join: true  },

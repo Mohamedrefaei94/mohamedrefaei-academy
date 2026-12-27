@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Learn to Read | ELREFAEI ACADEMY</title>
+<title>Learn to Read | Imam Mohamed Refaei</title>
 <meta name="description" content="Learn to read Arabic and the Quran step by step, in the Nour al-Bayan order: the letters, the short vowels, madd, sukoon, tanween, shadda, then connected reading. Every lesson is open.">
 <link rel="canonical" href="https://mohamedrefaei.com/read">
 <link rel="alternate" hreflang="en" href="https://mohamedrefaei.com/read">
 <link rel="alternate" hreflang="ar" href="https://mohamedrefaei.com/read">
 <link rel="alternate" hreflang="x-default" href="https://mohamedrefaei.com/read">
-<meta property="og:site_name" content="ELREFAEI ACADEMY">
-<meta property="og:title" content="Learn to Read | ELREFAEI ACADEMY">
+<meta property="og:site_name" content="Imam Mohamed Refaei">
+<meta property="og:title" content="Learn to Read | Imam Mohamed Refaei">
 <meta property="og:description" content="Nine stages, 180 lessons: the letters, the short vowels, madd, sukoon, tanween, shadda and connected reading. Every lesson is open.">
 <meta property="og:type" content="website">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -34,12 +34,12 @@
 <style id="rtl-fix">html{overflow-x:hidden;background:#092b24;scrollbar-width:thin;scrollbar-color:#d6ad58 #092b24}body{overflow-x:hidden}::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#092b24}::-webkit-scrollbar-thumb{background:#d6ad58;border-radius:8px}::-webkit-scrollbar-corner{background:#092b24}header,header.site{width:100%;max-width:none}</style></head>
 <body>
 <header>
-  <a class="logo" href="/#home" aria-label="ELREFAEI ACADEMY - home">
+  <a class="logo" href="/#home" aria-label="Imam Mohamed Refaei - home">
     <img class="logo-mark" src="/assets/logo-mark.webp" alt="" width="512" height="512">
-    <span class="logo-text"><span class="lg-academy">ELREFAEI ACADEMY</span><span class="lg-name">Imam Mohamed Refaei</span></span>
+    <span class="logo-text"><span class="lg-name">Imam Mohamed Refaei</span></span>
   </a>
   <nav>
-    <a href="/#academy" data-en="Academy" data-ar="الأكاديمية">Academy</a>
+    <a href="/#lessons" data-en="Lessons" data-ar="الدروس">Lessons</a>
     <a href="/board" data-en="Board" data-ar="السبورة">Board</a>
     <a href="/read" data-en="Learn to Read" data-ar="تعلّم القراءة">Learn to Read</a>
     <a href="/arabic" data-en="Learn Arabic" data-ar="تعلّم العربية">Learn Arabic</a>
@@ -57,7 +57,7 @@
   <div id="read-root"></div>
 </main>
 <footer>
-  <p>&copy; 2026 ELREFAEI ACADEMY. All Rights Reserved.</p>
+  <p>&copy; 2026 Imam Mohamed Refaei. All Rights Reserved.</p>
   <p>Imam Mohamed Refaei &middot; Islamic Knowledge &amp; Education</p>
   <p><a href="mailto:contact@mohamedrefaei.com">contact@mohamedrefaei.com</a></p>
 </footer>
@@ -68,15 +68,15 @@
 <script>
 (function(){
   var root=document.getElementById("read-root");
-  if(!root||!window.AcademyRead)return;
+  if(!root||!window.RefaeiRead)return;
   function route(){
     var id=(location.hash||"").replace("#","");
-    if(!id){AcademyRead.mount(root,{hideTitle:true});return;}
-    if(id==="progress"){AcademyRead.progress(root,{hideTitle:true});return;}
-    var lesson=AcademyRead.lessons.filter(function(l){return l.id===id;})[0];
-    if(lesson){AcademyRead.openLesson(root,id,{});return;}
-    if(AcademyRead.stages.some(function(s){return s.id===id;})){AcademyRead.openStage(root,id,{});return;}
-    AcademyRead.mount(root,{hideTitle:true});
+    if(!id){RefaeiRead.mount(root,{hideTitle:true});return;}
+    if(id==="progress"){RefaeiRead.progress(root,{hideTitle:true});return;}
+    var lesson=RefaeiRead.lessons.filter(function(l){return l.id===id;})[0];
+    if(lesson){RefaeiRead.openLesson(root,id,{});return;}
+    if(RefaeiRead.stages.some(function(s){return s.id===id;})){RefaeiRead.openStage(root,id,{});return;}
+    RefaeiRead.mount(root,{hideTitle:true});
   }
   window.addEventListener("hashchange",route);
   route();

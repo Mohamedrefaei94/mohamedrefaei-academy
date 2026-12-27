@@ -17,7 +17,7 @@
   "header .brand-row{display:flex!important;align-items:center!important;gap:8px!important;flex:1 1 auto!important;min-width:0!important;flex-wrap:nowrap!important}",
   "header .logo-mark{width:34px!important;height:34px!important}",
   "header .logo-text{display:flex!important;flex-direction:column!important;line-height:1.06!important;min-width:0!important}",
-  "header .lg-academy{font-size:12.5px!important;letter-spacing:.03em!important;white-space:nowrap!important}",
+  "header .lg-title{font-size:12.5px!important;letter-spacing:.03em!important;white-space:nowrap!important}",
   "header .lg-name{font-size:12px!important;white-space:nowrap!important;opacity:.92}",
   "header nav{display:none!important}",
   "header .socials{display:none!important}",
@@ -114,7 +114,7 @@
       '<span>'+(ar?"٢. اختار «إضافة إلى الشاشة الرئيسية» (Add to Home Screen).":"2. Choose \u201cAdd to Home Screen\u201d.")+'</span></div>'+
       '<div style="display:flex;align-items:center;gap:10px;background:#efe9d8;border-radius:10px;padding:10px 12px;margin-bottom:14px">'+
       '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#092b24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>'+
-      '<span>'+(ar?"٣. دوس «إضافة»، وهتلاقي أيقونة الأكاديمية على الشاشة تفتح على طول من غير شريط المتصفح.":"3. Tap \u201cAdd\u201d, and the academy icon appears on your screen and opens without the browser bar.")+'</span></div>'+
+      '<span>'+(ar?"٣. دوس «إضافة»، وهتلاقي أيقونة الالموقع على الشاشة تفتح على طول من غير شريط المتصفح.":"3. Tap \u201cAdd\u201d, and the Refaei icon appears on your screen and opens without the browser bar.")+'</span></div>'+
       '<button id="mhInstallClose" style="width:100%;border:0;border-radius:10px;background:#092b24;color:#faf8f1;font:bold 16px Arial;padding:13px;cursor:pointer">'+(ar?"تمام":"Got it")+'</button>';
     wrap.appendChild(box);
     document.body.appendChild(wrap);

@@ -7,7 +7,7 @@
     return u;
   }
   function pageTitle() {
-    return (document.title || "ELREFAEI ACADEMY").trim();
+    return (document.title || "Imam Mohamed Refaei").trim();
   }
   function toast(msg) {
     var t = document.getElementById("shareToast");

@@ -1,4 +1,4 @@
-/* ELREFAEI ACADEMY: Quran questions, loaded only when this science is chosen.
+/* Imam Mohamed Refaei: Quran questions, loaded only when this science is chosen.
    Structure: section, then level, then ten questions. */
 window.AG_SCIENCE_BANK = window.AG_SCIENCE_BANK || {};
 window.AG_SCIENCE_BANK["quran"] = {

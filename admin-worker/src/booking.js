@@ -94,7 +94,7 @@ ${nav}
 <main class="wrap">
 ${body}
 </main>
-<footer>© 2026 Imam Mohamed Refaei · Academy</footer>
+<footer>© 2026 Imam Mohamed Refaei · Refaei</footer>
 <script>
 (function(){
 var K="mrf_lang";
@@ -311,7 +311,7 @@ async function paypalCreateOrder(env, settings, { lessons, amount, currency, uid
         amount: { currency_code: currency, value: amount },
       }],
       application_context: {
-        brand_name: "Mohamed Refaei Academy",
+        brand_name: "Imam Mohamed Refaei",
         user_action: "PAY_NOW",
         return_url: origin + "/api/pay/return",
         cancel_url: origin + "/account?cancel=1",
@@ -343,7 +343,7 @@ function authPages() {
     signup: page({
       title: "Create account",
       body: `<h1>${T("Create a student account", "افتح حساب طالب")}</h1>
-<p class="lead">${T("Signing up is free. Once you have an account you are a student in the academy.", "التسجيل مجاني، وبمجرد ما تعمل حساب تبقى طالب في الأكاديمية.")}</p>
+<p class="lead">${T("Signing up is free. Once you have an account you are a student in the Refaei.", "التسجيل مجاني، وبمجرد ما تعمل حساب تبقى طالب في الالموقع.")}</p>
 <div class="card">
 <label for="name">${T("Name", "الاسم")}</label><input id="name" type="text" autocomplete="name">
 <label for="email">${T("Email", "البريد الإلكتروني")}</label><input id="email" type="email" autocomplete="email">

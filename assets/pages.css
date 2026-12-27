@@ -5,7 +5,7 @@ header{background:#092b24;color:#fff;padding:16px 6%;display:flex;justify-conten
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#d6ad58;font-weight:bold;font-size:22px;line-height:1}
 .logo-mark{height:52px;width:52px;border-radius:50%;object-fit:cover;background:#0d3a30}
 .logo-text{display:flex;flex-direction:column;line-height:1.02;gap:2px}
-.logo-text .lg-academy{font-size:.80em;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
+.logo-text .lg-title{font-size:.80em;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
 .logo-text .lg-name{font-family:"Great Vibes","Segoe Script","Brush Script MT",cursive;font-size:1.12em;font-weight:400;color:#d6ad58;direction:ltr}
 header nav{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
 header nav a{color:#fff;text-decoration:none;font-size:17px}
@@ -44,7 +44,7 @@ footer a{color:#d6ad58}
   .grid{grid-template-columns:1fr}
   .logo{font-size:15px;gap:8px}
   .logo-mark{height:38px;width:38px;flex:0 0 38px}
-  .logo-text .lg-academy{font-size:11px;letter-spacing:.09em;white-space:nowrap}
+  .logo-text .lg-title{font-size:11px;letter-spacing:.09em;white-space:nowrap}
   .logo-text .lg-name{font-size:15px;white-space:nowrap}
   header nav a{font-size:15px}
 }

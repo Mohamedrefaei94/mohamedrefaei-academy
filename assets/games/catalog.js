@@ -1,8 +1,8 @@
-/* ELREFAEI ACADEMY — the game catalogue.
+/* Imam Mohamed Refaei — the game catalogue.
    A game = one engine + one content pack + one level. The engines live in games.js;
    this file lists what you can play, so every entry is a real game with real content. */
 (function () {
-  var AG = window.AcademyGames, D = window.AG_DATA;
+  var AG = window.RefaeiGames, D = window.AG_DATA;
   if (!AG || !D) return;
 
   var engines = {};

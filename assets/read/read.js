@@ -1,4 +1,4 @@
-/* ELREFAEI ACADEMY — Learn to Read: the player for the reading course.
+/* Imam Mohamed Refaei — Learn to Read: the player for the reading course.
    Nine stages in the Nour al-Bayan order, every lesson open, stars kept on the device.
    Interface text is English only. Arabic appears as the lesson itself, with the
    English meaning directly under it. */
@@ -372,7 +372,7 @@
       ".c .o{position:absolute;inset:0;opacity:.07;background-image:url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><g fill='none' stroke='%23092b24' stroke-width='1.4'><path d='M60 6 74 32 100 46 74 60 60 86 46 60 20 46 46 32Z'/></g></svg>\");background-size:120px 120px}" +
       ".c>*{position:relative}" +
       "</style></head><body><div class='c'><div class='o'></div>" +
-      "<h1>ELREFAEI ACADEMY &middot; Learn to Read</h1>" +
+      "<h1>Imam Mohamed Refaei &middot; Learn to Read</h1>" +
       "<h2>Reading Progress Certificate</h2>" +
       "<p>This records the lessons completed in the Learn to Read section.</p>" +
       "<div class='n'>" + esc(who) + "</div>" +
@@ -396,7 +396,7 @@
     x.fillStyle = "#fffdf6"; x.fillRect(0, 0, W, H);
     x.strokeStyle = "#d6ad58"; x.lineWidth = 8; x.strokeRect(24, 24, W - 48, H - 48);
     x.textAlign = "center";
-    x.fillStyle = "#0f6b52"; x.font = "600 26px Arial"; x.fillText("ELREFAEI ACADEMY · LEARN TO READ", W / 2, 150);
+    x.fillStyle = "#0f6b52"; x.font = "600 26px Arial"; x.fillText("Imam Mohamed Refaei · LEARN TO READ", W / 2, 150);
     x.fillStyle = "#092b24"; x.font = "800 52px Arial"; x.fillText("Reading Progress Certificate", W / 2, 230);
     x.fillStyle = "#3c4a44"; x.font = "400 24px Arial";
     x.fillText("This records the lessons completed in the Learn to Read section.", W / 2, 290);
@@ -826,7 +826,7 @@
     teach();
   }
 
-  window.AcademyRead = {
+  window.RefaeiRead = {
     mount: mount,
     progress: progressScreen,
     openStage: openStage,

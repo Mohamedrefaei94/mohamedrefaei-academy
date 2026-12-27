@@ -1,4 +1,4 @@
-/* ELREFAEI ACADEMY: games and Islamic questions engine
+/* Imam Mohamed Refaei: games and Islamic questions engine
    Shared by /games, /questions and the board. Interface text is English only;
    Arabic appears only as lesson content (a letter, a word, an ayah) and always
    with its English meaning beside it. */
@@ -300,7 +300,7 @@
     var head = h("div", "ag-head");
     var left = h("div");
     if (!opts.hideTitle) {
-      left.appendChild(h("div", "ag-title", esc(opts.title || "Academy Games")));
+      left.appendChild(h("div", "ag-title", esc(opts.title || "Games")));
       left.appendChild(h("div", "ag-sub", esc(opts.sub || "Pick a game and play. Every Arabic word comes with its English meaning.")));
     }
     head.appendChild(left);
@@ -1617,7 +1617,7 @@
         var share = h("button", "ag-btn", "Invite player · ادعُ لاعب");
         share.onclick = function () {
           if (navigator.share) {
-            navigator.share({ title: "ELREFAEI ACADEMY", text: inviteMsg(code), url: inviteLink(code) }).catch(function () {});
+            navigator.share({ title: "Imam Mohamed Refaei", text: inviteMsg(code), url: inviteLink(code) }).catch(function () {});
             return;
           }
           copyText(inviteLink(code), function (ok) {
@@ -2605,7 +2605,7 @@
   var ORDER = ["sound-match", "missing-letter", "find-letter", "letter-shapes", "word-builder", "meaning-match", "quran-memory", "letter-hunt", "verse-order", "complete-ayah", "name-surah", "surah-order", "hajji-game", "letter-maze"];
   GAMES.sort(function (a, b) { return ORDER.indexOf(a.id) - ORDER.indexOf(b.id); });
 
-  window.AcademyGames = {
+  window.RefaeiGames = {
     mountHub: mountHub,
     play: play,
     mountQuestions: mountQuestions,

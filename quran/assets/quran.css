@@ -4,7 +4,7 @@ body{overflow-x:hidden}
 ::-webkit-scrollbar-track{background:#092b24}
 ::-webkit-scrollbar-thumb{background:#d6ad58;border-radius:8px}
 ::-webkit-scrollbar-corner{background:#092b24}
-/* Quran reader — ELREFAEI ACADEMY
+/* Quran reader — Imam Mohamed Refaei
    Shares the site's palette and header; the mushaf text uses Amiri Quran. */
 @font-face{font-family:"Amiri Quran";src:url("/assets/fonts/amiri-quran-400.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Noto Nastaliq Urdu";src:url("/quran/fonts/urdu-nastaliq.woff2") format("woff2");font-weight:400 600;font-display:swap}
@@ -22,12 +22,12 @@ a{color:var(--teal)}
 html[data-theme="dark"] a{color:var(--gold)}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-/* ---------- the academy header (same as the rest of the site) ---------- */
+/* ---------- the site header (same as the rest of the site) ---------- */
 header.site{background:#092b24;color:#fff;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;position:relative;z-index:10}
 header.site .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#d6ad58;font-weight:bold;font-size:22px;line-height:1}
 header.site .logo-mark{height:52px;width:52px;border-radius:50%;object-fit:cover;background:#0d3a30}
 header.site .logo-text{display:flex;flex-direction:column;line-height:1.02;gap:2px}
-header.site .logo-text .lg-academy{font-size:.80em;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
+header.site .logo-text .lg-title{font-size:.80em;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
 header.site .logo-text .lg-name{font-family:"Great Vibes","Segoe Script","Brush Script MT",cursive;font-size:1.12em;font-weight:400;color:#d6ad58;direction:ltr}
 header.site nav{position:static;display:flex;gap:14px;flex-wrap:wrap;align-items:center;background:none;border:0;margin:0;padding:0;overflow:visible;justify-content:center}
 header.site nav a{color:#fff;text-decoration:none;font-size:16px;background:none;border:0;border-radius:0;padding:0;white-space:nowrap}
@@ -38,7 +38,7 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
   header.site{padding:12px 5%;justify-content:center;text-align:center}
   header.site .logo{font-size:15px;gap:8px}
   header.site .logo-mark{height:38px;width:38px;flex:0 0 38px}
-  header.site .logo-text .lg-academy{font-size:11px;letter-spacing:.09em;white-space:nowrap}
+  header.site .logo-text .lg-title{font-size:11px;letter-spacing:.09em;white-space:nowrap}
   header.site .logo-text .lg-name{font-size:15px;white-space:nowrap}
   header.site nav a{font-size:14px}
   header.site nav{gap:10px}

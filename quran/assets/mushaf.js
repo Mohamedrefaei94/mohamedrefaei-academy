@@ -1,4 +1,4 @@
-/* Quran mushaf reader — ELREFAEI ACADEMY
+/* Quran mushaf reader — Imam Mohamed Refaei
    One page of the 604-page mushaf fills the screen. Text: the QPC Hafs mushaf
    (IndoPak pages in Urdu mode). Recitations: the same archive as the surah
    pages, played ayah by ayah from the surah file. */
