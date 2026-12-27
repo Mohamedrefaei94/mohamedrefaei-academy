@@ -574,6 +574,18 @@
   function toLatinDigits(s) {
     return s.replace(/[\u0660-\u0669]/g, function (c) { return LAT_DIGITS.charAt(c.charCodeAt(0) - 0x0660); });
   }
+  /* Typed number boxes cannot show Arabic-Indic digits on their own, so the
+     repeat panel uses text boxes with a numeric keypad: the value is shown in
+     the interface language and read back as Latin digits. */
+  function parseNum(el) {
+    var v = toLatinDigits(el.value || "").replace(/[^0-9]/g, "");
+    return v ? +v : 0;
+  }
+  function localizeInput(el) {
+    var raw = toLatinDigits(el.value || "").replace(/[^0-9]/g, "");
+    var s = raw ? num(+raw) : "";
+    if (el.value !== s) el.value = s;
+  }
   /* Every number on the page follows the interface language: Arabic-Indic
      digits in Arabic, Latin digits in English and Urdu. The ayah numbers,
      page numbers and list numbering are baked into the page as Arabic-Indic,
@@ -614,6 +626,10 @@
       if (u !== t) batch.push([n, u]);
     }
     for (var i = 0; i < batch.length; i++) batch[i][0].nodeValue = batch[i][1];
+    ["rpFrom", "rpTo", "rpCount"].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) localizeInput(el);
+    });
     $$("[aria-label]").forEach(function (el) {
       var lab = el.getAttribute("aria-label");
       if (!lab || !HAS_DIGIT.test(lab)) return;
@@ -1121,12 +1137,12 @@
         chip("one", ar ? "آية واحدة" : "One verse", repCfg.mode) +
         chip("range", ar ? "من … إلى …" : "From … to …", repCfg.mode) +
         chip("all", ar ? "السورة كاملة" : "Whole surah", repCfg.mode) + "</div>" +
-      '<div class="rp-row" id="rpNums"><span class="rp-l">' + (ar ? "من" : "From") + '</span><input id="rpFrom" type="number" min="1" inputmode="numeric" value="' + (repCfg.from || 1) + '">' +
-        '<span class="rp-l">' + (ar ? "إلى" : "to") + '</span><input id="rpTo" type="number" min="1" inputmode="numeric" value="' + (repCfg.to || 1) + '"></div>' +
+      '<div class="rp-row" id="rpNums"><span class="rp-l">' + (ar ? "من" : "From") + '</span><input id="rpFrom" type="text" inputmode="numeric" value="' + num(repCfg.from || 1) + '">' +
+        '<span class="rp-l">' + (ar ? "إلى" : "to") + '</span><input id="rpTo" type="text" inputmode="numeric" value="' + num(repCfg.to || 1) + '"></div>' +
       '<div class="rp-row"><span class="rp-l">' + (ar ? "عدد المرات" : "Times") + "</span>" +
         chip("2", num(2), String(repCfg.count)) + chip("3", num(3), String(repCfg.count)) +
         chip("5", num(5), String(repCfg.count)) + chip("10", num(10), String(repCfg.count)) +
-        '<input id="rpCount" type="number" min="2" max="50" inputmode="numeric" value="' + (repCfg.count || 3) + '"></div>' +
+        '<input id="rpCount" type="text" inputmode="numeric" value="' + num(repCfg.count || 3) + '"></div>' +
       '<div class="rp-row rp-actions"><button type="button" class="rp-go" id="rpStart">' + (ar ? "ابدأ التكرار" : "Start repeating") + "</button>" +
         '<button type="button" class="rp-x" id="rpCancel">' + (ar ? "إلغاء" : "Cancel") + "</button></div>";
     box.appendChild(p);
@@ -1145,13 +1161,17 @@
           Array.prototype.forEach.call(p.querySelectorAll(".rp-b"), function (x) {
             if (["2", "3", "5", "10"].indexOf(x.getAttribute("data-v")) >= 0) x.classList.toggle("on", x === c);
           });
-          document.getElementById("rpCount").value = v;
+          document.getElementById("rpCount").value = num(v);
         }
       });
     });
-    document.getElementById("rpFrom").addEventListener("change", function () { repCfg.from = +this.value || 1; });
-    document.getElementById("rpTo").addEventListener("change", function () { repCfg.to = +this.value || 1; });
-    document.getElementById("rpCount").addEventListener("change", function () { repCfg.count = Math.max(2, Math.min(50, +this.value || 3)); });
+    ["rpFrom", "rpTo", "rpCount"].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.addEventListener("input", function () { localizeInput(this); });
+    });
+    document.getElementById("rpFrom").addEventListener("change", function () { localizeInput(this); repCfg.from = parseNum(this) || 1; });
+    document.getElementById("rpTo").addEventListener("change", function () { localizeInput(this); repCfg.to = parseNum(this) || 1; });
+    document.getElementById("rpCount").addEventListener("change", function () { localizeInput(this); repCfg.count = Math.max(2, Math.min(50, parseNum(this) || 3)); });
     document.getElementById("rpCancel").addEventListener("click", function () { p.hidden = true; b.classList.remove("on"); document.body.classList.remove("rep-open"); });
     document.getElementById("rpStart").addEventListener("click", function () { p.hidden = true; b.classList.remove("on"); document.body.classList.remove("rep-open"); startRepeat(); });
     document.getElementById("rpNums").hidden = repCfg.mode === "all";

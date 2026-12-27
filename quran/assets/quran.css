@@ -285,7 +285,7 @@ body.ip .ay-ip{display:block}
 .rcbar-btn:focus-visible{outline:none;box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 45%,transparent)}
 .rcbar-ico{display:inline-flex;align-items:center;justify-content:center;flex:none;width:27px;height:27px;color:var(--gold)}
 .rcbar-ico svg{width:100%;height:100%}
-.rcbar-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:62vw}
+.rcbar-name{white-space:normal;overflow:visible;max-width:66vw;line-height:1.25;text-align:center;overflow-wrap:anywhere}
 .rcbar-arrow{position:absolute;left:17px;top:50%;width:0;height:0;border-left:8px solid transparent;border-right:8px solid transparent;border-top:10px solid var(--gold);transform:translateY(-35%);pointer-events:none}
 .rcpanel{position:absolute;top:calc(100% + 8px);right:0;left:auto;min-width:min(340px,90vw);z-index:45;max-height:62vh;overflow:auto;padding:6px;background:var(--paper);border:2px solid var(--gold);border-radius:18px;box-shadow:0 14px 38px rgba(9,43,36,.28)}
 .rc-grp{position:sticky;top:-6px;padding:8px 12px 6px;font-size:15px;font-weight:800;letter-spacing:.2px;color:var(--gold);background:var(--paper)}
@@ -303,7 +303,7 @@ body.lang-ur .rcbar-name{font-family:"Noto Nastaliq Urdu","KFGQPC HAFS",serif;li
   .rcbar{padding:10px 10px 9px}
   .rcbar-btn{padding:8px 14px 8px 38px;gap:7px;font-size:19px}
   .rcbar-ico{width:23px;height:23px}
-  .rcbar-name{max-width:56vw}
+  .rcbar-name{max-width:66vw;font-size:17px}
   .rcbar-arrow{left:14px;border-left-width:7px;border-right-width:7px;border-top-width:9px}
   .rc-item{font-size:19px;padding:11px 12px}
   .rcpanel{max-height:56vh}
