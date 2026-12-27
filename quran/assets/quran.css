@@ -677,3 +677,13 @@ body.rep-open .jump{display:none}
 .rr-kids{font-weight:800;background:var(--gold);color:#0d1512;border-color:var(--gold)}
 .rr-kids.is-open{box-shadow:0 0 0 3px rgba(9,43,36,.35)}
 .rep-panel .rp-note{font-size:12.5px;color:var(--ink2);padding:2px 0 4px}
+
+/* parables: verse numbers of the surah's parables, as links */
+.gh-links{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.gh-links a{display:inline-block;min-width:34px;text-align:center;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--teal);font-weight:700;text-decoration:none}
+/* surah topics */
+.tp-i{padding:7px 0;border-bottom:1px solid var(--soft)}
+.tp-i:last-child{border-bottom:0}
+.tp-t{font-family:"Amiri Quran","Amiri",serif;font-size:16px;line-height:1.9;color:var(--ink);direction:rtl}
+.tp-r{font-size:12.5px;color:var(--ink2);margin-top:3px}
+.tp-c{color:var(--ink2)}

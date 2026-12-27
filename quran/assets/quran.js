@@ -528,7 +528,7 @@
   /* ---------------------------------------------------------------- interface languages */
   var I18N = {
     ar: {
-      siteTitle: "المصحف الشريف", tafsir: "تفسير", trans: "تراجم", wbw: "كلمة بكلمة", tadabbur: "تدبر الآية", study: "النحو والبلاغة", gharib: "معاني الغريب", asbab: "أسباب النزول", ahkam: "أحكام الآية", nasikh: "الناسخ والمنسوخ", more: "لوحات الآية",
+      siteTitle: "المصحف الشريف", tafsir: "تفسير", trans: "تراجم", wbw: "كلمة بكلمة", tadabbur: "تدبر الآية", study: "النحو والبلاغة", gharib: "معاني الغريب", asbab: "أسباب النزول", ahkam: "أحكام الآية", nasikh: "الناسخ والمنسوخ", amthal: "الأمثال", topics: "موضوعات السور", more: "لوحات الآية",
       similar: "آيات متشابهة", hadith: "حديث", reciter: "القارئ", settings: "الإعدادات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "القراء",
       playRange: "نطاق التلاوة", juzWord: "الجزء", hizbWord: "الحزب", pagesTitle: "صفحات المصحف", verses: "آية", rAll: "السورة كاملة", rOne: "آية واحدة", rRange: "من آية … لآية …", rAyah: "رقم الآية",
@@ -549,7 +549,7 @@
       simNotYet: "الآيات المتشابهة غير منشورة لهذه السورة بعد."
     },
     en: {
-      siteTitle: "The Quran", tafsir: "Tafsir", trans: "Translations", wbw: "Word by word", tadabbur: "Tadabbur", study: "Grammar & rhetoric", gharib: "Difficult words", asbab: "Occasion of revelation", ahkam: "Rulings of the verse", nasikh: "Abrogation", more: "Verse panels",
+      siteTitle: "The Quran", tafsir: "Tafsir", trans: "Translations", wbw: "Word by word", tadabbur: "Tadabbur", study: "Grammar & rhetoric", gharib: "Difficult words", asbab: "Occasion of revelation", ahkam: "Rulings of the verse", nasikh: "Abrogation", amthal: "Parables", topics: "Surah topics", more: "Verse panels",
       similar: "Similar verses", hadith: "Hadith", reciter: "Reciter", settings: "Settings",
       murattal: "Murattal", mujawwad: "Mujawwad", reciters: "Reciters",
       playRange: "Recitation range", juzWord: "Juz", hizbWord: "Hizb", pagesTitle: "Mushaf pages", verses: "verses", rAll: "Whole surah", rOne: "Single ayah", rRange: "From ayah … to ayah", rAyah: "Ayah number",
@@ -570,7 +570,7 @@
       simNotYet: "Similar verses are not published for this surah yet."
     },
     ur: {
-      siteTitle: "قرآن کریم", tafsir: "تفسیر", trans: "تراجم", wbw: "لفظ بہ لفظ", tadabbur: "تدبرِ آیت", study: "نحو و بلاغت", gharib: "مشکل الفاظ", asbab: "نزول کا سبب", ahkam: "آیت کے احکام", nasikh: "ناسخ و منسوخ", more: "آیت کے پینل",
+      siteTitle: "قرآن کریم", tafsir: "تفسیر", trans: "تراجم", wbw: "لفظ بہ لفظ", tadabbur: "تدبرِ آیت", study: "نحو و بلاغت", gharib: "مشکل الفاظ", asbab: "نزول کا سبب", ahkam: "آیت کے احکام", nasikh: "ناسخ و منسوخ", amthal: "امثال", topics: "سورت کے موضوعات", more: "آیت کے پینل",
       similar: "ملتی جلتی آیات", hadith: "حدیث", reciter: "قاری", settings: "ترتیبات",
       murattal: "مرتل", mujawwad: "مجود", reciters: "قاری",
       playRange: "تلاوت کی حد", juzWord: "پارہ", hizbWord: "حزب", pagesTitle: "مصحف کے صفحات", verses: "آیات", rAll: "پوری سورت", rOne: "ایک آیت", rRange: "آیت … سے آیت … تک", rAyah: "آیت نمبر",
@@ -1121,6 +1121,98 @@
         body.innerHTML = '<p class="muted">' + (ar ? "تعذّر تحميل الناسخ والمنسوخ." : "Could not load the abrogation entry.") + "</p>";
       });
   }
+  /* Parables: the verses whose own wording carries the word mathal, shown with
+     Ibn Kathir's commentary on them from the same tafsir source the Tafsir tab
+     uses. Nothing is written by the site. */
+  var amthalCache = {};
+  function openAmthal(ayah, panel, btn) {
+    if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
+    closePanels(ayah, btn);
+    btn.classList.add("on");
+    panel.hidden = false;
+    var ar = (settings.lang || "ar") !== "en";
+    var q = String(ayah.dataset.k).split(":");
+    var s = ("00" + (+q[0])).slice(-3);
+    panel.innerHTML = '<div class="gh"><h4>' + t("amthal") + " · " + kLabel(ayah) + "</h4>" +
+      '<div class="gh-i">' + (ar ? "الآيات التي فيها لفظ المثل، ومعها كلام ابن كثير عليها، منقولًا من المصدر المذكور تحت." :
+        "The verses whose wording carries the word parable, with Ibn Kathir on them, quoted from the source named below.") + "</div>" +
+      '<div class="gh-b"><p class="muted">' + t("loading") + "</p></div></div>";
+    var body = $(".gh-b", panel);
+    function paint(d) {
+      var list = (d && d.verses) || [];
+      var here = list.indexOf(+q[1]) >= 0;
+      var html = "";
+      if (here) {
+        html += '<div class="tfbody am-b"><p class="muted">' + t("loading") + "</p></div>";
+      } else {
+        html += '<p class="muted">' + (ar ? "الآية دي مش من آيات الأمثال. أمثال السورة:" :
+          "This verse is not one of the parables. The parables in this surah:") + "</p>";
+        html += '<div class="gh-links">' + list.map(function (n) {
+          return '<a href="#a' + q[0] + "-" + n + '">' + num(n) + "</a>";
+        }).join("") + "</div>";
+      }
+      html += '<div class="st-src">' + (ar ? "المصدر: " : "Source: ") + "تفسير ابن كثير" + "</div>";
+      body.innerHTML = html;
+      if (here) {
+        var keep = settings.tafsir;
+        settings.tafsir = ar ? 14 : 169;
+        loadTafsir(ayah.dataset.k, $(".am-b", panel));
+        settings.tafsir = keep;
+      }
+    }
+    if (amthalCache[s]) { paint(amthalCache[s]); return; }
+    fetch("/quran/data/amthal/" + s + ".json")
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) {
+        var sd = surahData && surahData.n === +q[0] ? surahData : null;
+        if (sd && sd.name && !d.name) d.name = sd.name;
+        amthalCache[s] = d; paint(d);
+      })
+      .catch(function () {
+        body.innerHTML = '<p class="muted">' + (ar ? "مفيش أمثال مسجلة للسورة دي." : "No parables recorded for this surah.") + "</p>";
+      });
+  }
+  /* Surah topics: the printed topical division that covers this verse, quoted
+     with the book it comes from. */
+  var topicsCache = {};
+  function openTopics(ayah, panel, btn) {
+    if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
+    closePanels(ayah, btn);
+    btn.classList.add("on");
+    panel.hidden = false;
+    var ar = (settings.lang || "ar") !== "en";
+    var q = String(ayah.dataset.k).split(":");
+    var s = ("00" + (+q[0])).slice(-3);
+    panel.innerHTML = '<div class="gh"><h4>' + t("topics") + " · " + kLabel(ayah) + "</h4>" +
+      '<div class="gh-i">' + (ar ? "الموضوع الذي وقعت فيه الآية في التقسيم الموضوعي المطبوع، منقولًا كما هو." :
+        "The topic this verse falls under in the printed topical division, quoted as it stands.") + "</div>" +
+      '<div class="gh-b"><p class="muted">' + t("loading") + "</p></div></div>";
+    var body = $(".gh-b", panel);
+    function paint(d) {
+      var n = +q[1];
+      var list = ((d && d.topics) || []).filter(function (x) { return n >= x.from && n <= x.to; });
+      if (!list.length) {
+        body.innerHTML = '<p class="muted">' + (ar ? "مفيش موضوع مسجل للآية دي." : "No topic recorded for this verse.") + "</p>";
+        return;
+      }
+      var html = list.map(function (x) {
+        var range = x.from === x.to ? num(x.from) : num(x.from) + "–" + num(x.to);
+        return '<div class="tp-i"><div class="tp-t">' + x.topic + '</div>' +
+          '<div class="tp-r">' + (ar ? "الآيات " : "Verses ") + range +
+          (x.category ? ' · <span class="tp-c">' + x.category + "</span>" : "") + "</div></div>";
+      }).join("");
+      body.innerHTML = '<div class="tp-b">' + html + "</div>" +
+        '<div class="st-src">' + (ar ? "المصدر: " : "Source: ") +
+        "التقسيم الموضوعي لآيات القرآن الكريم — من كتاب «التفسير الموضوعي للحافظ المتقن مع أسباب النزول وشرح المفردات»، دار غار حراء، دمشق (جدول مطبوع أسفل كل صفحة)" + "</div>";
+    }
+    if (topicsCache[s]) { paint(topicsCache[s]); return; }
+    fetch("/quran/data/topics/" + s + ".json")
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { topicsCache[s] = d; paint(d); })
+      .catch(function () {
+        body.innerHTML = '<p class="muted">' + (ar ? "تعذّر تحميل الموضوعات." : "Could not load the topics.") + "</p>";
+      });
+  }
   function openGharib(ayah, panel, btn) {
     if (btn.classList.contains("on")) { closePanels(ayah, null); return; }
     closePanels(ayah, btn);
@@ -1214,12 +1306,14 @@
   var VISIBLE_TABS = ["tafsir", "trans", "wbw"];
   /* Order of the "more" list. Every section is listed here in the order the
      sheikh set; a section only appears once it is actually built. */
-  var MORE_ORDER = ["tadabbur", "study", "asbab", "ahkam", "nasikh", "waqf", "gharib", "similar", "card", "plan"];
+  var MORE_ORDER = ["tadabbur", "study", "asbab", "ahkam", "nasikh", "amthal", "topics", "waqf", "gharib", "similar", "card", "plan"];
   var TAB_ICON = {
     study: '<path d="M4 5h6.2v14H4z"/><path d="M13.8 5H20v14h-6.2z"/>',
     asbab: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4.5l3 1.8"/>',
     ahkam: '<path d="M12 4v16M6 8h12M8 8l-3 6h6zM16 8l-3 6h6z"/>',
     nasikh: '<path d="M6 9h11M14 6l3 3-3 3"/><path d="M18 15H7M10 12l-3 3 3 3"/>',
+    amthal: '<path d="M12 4.5 20 19H4z"/><path d="M12 10v4M12 16.5v.5"/>',
+    topics: '<path d="M4 6h16M4 12h10M4 18h13"/>',
     waqf: '<path d="M9 5v14M15 5v14"/>',
     gharib: '<circle cx="12" cy="12" r="8"/><path d="M9.8 9.6a2.3 2.3 0 1 1 3.2 2.1c-.7.3-1 .9-1 1.6v.4"/><circle cx="12" cy="17" r=".9" fill="currentColor" stroke="none"/>',
     similar: '<rect x="4" y="6" width="11" height="12" rx="2"/><path d="M9 6V4h11v12h-2"/>',
@@ -1294,6 +1388,22 @@
           if (ayah) openNasikh(ayah, ayah.querySelector(".ay-panel"), ns);
         });
         tabs.appendChild(ns);
+      }
+      if (!tabs.querySelector('[data-t="amthal"]')) {
+        var am = addTab(tabs, "amthal");
+        am.addEventListener("click", function () {
+          var ayah = am.closest(".ayah");
+          if (ayah) openAmthal(ayah, ayah.querySelector(".ay-panel"), am);
+        });
+        tabs.appendChild(am);
+      }
+      if (!tabs.querySelector('[data-t="topics"]')) {
+        var tp = addTab(tabs, "topics");
+        tp.addEventListener("click", function () {
+          var ayah = tp.closest(".ayah");
+          if (ayah) openTopics(ayah, ayah.querySelector(".ay-panel"), tp);
+        });
+        tabs.appendChild(tp);
       }
       var more = document.createElement("div");
       more.className = "ay-more"; more.hidden = false;
