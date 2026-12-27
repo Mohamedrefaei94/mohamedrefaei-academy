@@ -1296,7 +1296,7 @@
         tabs.appendChild(ns);
       }
       var more = document.createElement("div");
-      more.className = "ay-more"; more.hidden = true;
+      more.className = "ay-more"; more.hidden = false;
       tabs.parentNode.insertBefore(more, tabs.nextSibling);
       var hidden = Array.prototype.slice.call(tabs.querySelectorAll(".tab[data-t]")).filter(function (t) {
         return VISIBLE_TABS.indexOf(t.getAttribute("data-t")) < 0;
@@ -1307,6 +1307,10 @@
         if (ib < 0) ib = 99;
         return ia - ib;
       });
+      var ayahEl = tabs.closest(".ayah");
+      var toolsEl = ayahEl && ayahEl.querySelector(".ay-tools");
+      var panelEl = ayahEl && ayahEl.querySelector(".ay-panel");
+      if (toolsEl && panelEl && toolsEl.nextElementSibling !== panelEl) ayahEl.insertBefore(toolsEl, panelEl);
       hidden.forEach(function (t) {
         var k = t.getAttribute("data-t");
         if (t.getAttribute("data-i18n") && !t.querySelector(".tab-t")) {
@@ -1315,19 +1319,6 @@
           t.innerHTML = tabFace(k, t.textContent.trim());
         }
         more.appendChild(t);
-      });
-      var mb = document.createElement("button");
-      mb.type = "button"; mb.className = "tab tab-more"; mb.setAttribute("data-t", "more");
-      mb.setAttribute("data-i18n-tab", "more");
-      mb.innerHTML = tabFace("more", t("more") + " \u25be");
-      mb.setAttribute("data-i18n-aria", "more"); mb.setAttribute("aria-label", t("more"));
-      tabs.appendChild(mb);
-      mb.addEventListener("click", function (e) {
-        e.stopPropagation();
-        var opening = more.hidden;
-        more.hidden = !opening;
-        mb.classList.toggle("on", opening);
-        mb.setAttribute("aria-expanded", opening ? "true" : "false");
       });
     });
   }
