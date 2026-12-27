@@ -258,6 +258,46 @@
     }, { once: true });
   }
 
+  /* ---- the recitation keeps its place across a reload ------------------- */
+  function saveAudioState(key, playing) {
+    try {
+      if (!key) { LS.set("quran-audio", { playing: false, at: Date.now() }); return; }
+      var q = String(key).split(":");
+      LS.set("quran-audio", { s: +q[0], a: +q[1], reciter: settings.reciter, range: playRange, playing: !!playing, at: Date.now() });
+    } catch (e) {}
+  }
+  function resumeAudio() {
+    var main = document.querySelector(".qwrap[data-surah]");
+    if (!main) return;
+    var st = LS.get("quran-audio", null);
+    if (!st || !st.playing || !st.a) return;
+    if (+st.s !== +main.dataset.surah) return;
+    if (Date.now() - (st.at || 0) > 8 * 3600 * 1000) return;
+    if (st.reciter && String(st.reciter) !== String(settings.reciter)) { settings.reciter = st.reciter; saveSettings(); }
+    if (st.range && st.range.mode) { playRange = st.range; LS.set("quran-playrange", playRange); try { syncRangeUI(); } catch (e) {} }
+    var key = st.s + ":" + st.a;
+    var ar = (settings.lang || "ar") !== "en";
+    var bar = document.createElement("div");
+    bar.className = "resume-audio";
+    bar.id = "resumeAudio";
+    bar.innerHTML = '<span class="ra-t">' + (ar ? "رجعت التلاوة من حيث وقفت · آية " : "Recitation resumed · ayah ") + num(st.a) + "</span>" +
+      '<button type="button" class="ra-go" id="raGo">' + (ar ? "استمر" : "Play") + "</button>" +
+      '<button type="button" class="ra-stop" id="raStop">' + (ar ? "إيقاف" : "Stop") + "</button>";
+    main.insertBefore(bar, main.firstChild);
+    function go() { playVerse(key, { scroll: true }); }
+    document.getElementById("raGo").addEventListener("click", go);
+    document.getElementById("raStop").addEventListener("click", function () {
+      stopAudio(); saveAudioState(null, false); bar.remove();
+    });
+    setTimeout(function () {
+      go();
+      setTimeout(function () {
+        if (audioEl && audioEl.paused) document.getElementById("raGo").classList.add("ra-wait");
+      }, 900);
+    }, 350);
+    setTimeout(function () { if (audioEl && !audioEl.paused && bar.parentNode) bar.remove(); }, 9000);
+  }
+
   function playVerse(key, opts) {
     opts = opts || {};
     loadSurah().then(function (d) {
@@ -271,6 +311,7 @@
         if (opts.scroll) el.scrollIntoView({ block: "center", behavior: "smooth" });
       }
       playingKey = key;
+      saveAudioState(key, true);
       var bar = document.getElementById("playSurah");
       if (bar) bar.classList.add("on");
       mediaSetup();
@@ -392,6 +433,7 @@
     playingKey = null;
     queue = null;
     continuous = false;
+    saveAudioState(null, false);
     $$(".ayah.playing").forEach(function (a) { a.classList.remove("playing"); });
     var bar = document.getElementById("playSurah");
     if (bar) bar.classList.remove("on");
@@ -1450,7 +1492,7 @@
     // theme + interface language apply on every Quran page, including the lists
     try { applySettings(); applyLang(); } catch (e) {}
     var page = document.body.dataset.page;
-    if (page === "surah") { initSurah(); try { initContinue(); } catch (e) {} try { initPlaces(); } catch (e) {} }
+    if (page === "surah") { initSurah(); try { initContinue(); } catch (e) {} try { initPlaces(); } catch (e) {} try { resumeAudio(); } catch (e) {} }
     else if (page === "index") initIndex();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
