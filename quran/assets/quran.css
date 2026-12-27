@@ -687,3 +687,11 @@ body.rep-open .jump{display:none}
 .tp-t{font-family:"Amiri Quran","Amiri",serif;font-size:16px;line-height:1.9;color:var(--ink);direction:rtl}
 .tp-r{font-size:12.5px;color:var(--ink2);margin-top:3px}
 .tp-c{color:var(--ink2)}
+
+/* the verse panels live behind the ... tool: a popover, not a permanent row */
+.ayah{position:relative}
+.ay-more{position:absolute;z-index:40;max-width:min(94%,560px);margin:0;box-shadow:0 14px 34px rgba(0,0,0,.28);display:none}
+.ay-more.open{display:flex}
+.ay-more-sep{flex-basis:100%;height:1px;background:var(--line);margin:5px 0 3px}
+.ay-more .ay-act{font-weight:700}
+.ay-tools .tool.more.on{background:var(--teal);color:#fff}

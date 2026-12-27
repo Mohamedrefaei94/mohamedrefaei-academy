@@ -1308,7 +1308,7 @@
      sheikh set; a section only appears once it is actually built. */
   var MORE_ORDER = ["tadabbur", "study", "asbab", "ahkam", "nasikh", "amthal", "topics", "waqf", "gharib", "similar", "card", "plan"];
   var TAB_ICON = {
-    study: '<path d="M4 5h6.2v14H4z"/><path d="M13.8 5H20v14h-6.2z"/>',
+    study: '<path d="M4 19.5l1.6-4.6L15.8 4.7a1.8 1.8 0 0 1 2.5 0l1 1a1.8 1.8 0 0 1 0 2.5L9.1 18.4z"/><path d="M14.6 6.1l3.3 3.3"/>',
     asbab: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4.5l3 1.8"/>',
     ahkam: '<path d="M12 4v16M6 8h12M8 8l-3 6h6zM16 8l-3 6h6z"/>',
     nasikh: '<path d="M6 9h11M14 6l3 3-3 3"/><path d="M18 15H7M10 12l-3 3 3 3"/>',
@@ -1406,7 +1406,7 @@
         tabs.appendChild(tp);
       }
       var more = document.createElement("div");
-      more.className = "ay-more"; more.hidden = false;
+      more.className = "ay-more"; more.hidden = true;
       tabs.parentNode.insertBefore(more, tabs.nextSibling);
       var hidden = Array.prototype.slice.call(tabs.querySelectorAll(".tab[data-t]")).filter(function (t) {
         return VISIBLE_TABS.indexOf(t.getAttribute("data-t")) < 0;
@@ -1421,6 +1421,48 @@
       var toolsEl = ayahEl && ayahEl.querySelector(".ay-tools");
       var panelEl = ayahEl && ayahEl.querySelector(".ay-panel");
       if (toolsEl && panelEl && toolsEl.nextElementSibling !== panelEl) ayahEl.insertBefore(toolsEl, panelEl);
+      var moreBtn = ayahEl && ayahEl.querySelector(".ay-tools .tool.more");
+      if (moreBtn && !moreBtn.dataset.panels) {
+        moreBtn.dataset.panels = "1";
+        moreBtn.setAttribute("aria-haspopup", "true");
+        moreBtn.setAttribute("aria-expanded", "false");
+        moreBtn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          var opening = more.hidden;
+          Array.prototype.forEach.call(document.querySelectorAll(".ay-more.open"), function (m) {
+            if (m !== more) { m.classList.remove("open"); m.hidden = true; }
+          });
+          Array.prototype.forEach.call(document.querySelectorAll(".ay-tools .tool.more.on"), function (b2) {
+            if (b2 !== moreBtn) { b2.classList.remove("on"); b2.setAttribute("aria-expanded", "false"); }
+          });
+          more.hidden = !opening;
+          more.classList.toggle("open", opening);
+          moreBtn.classList.toggle("on", opening);
+          moreBtn.setAttribute("aria-expanded", opening ? "true" : "false");
+          if (opening) placePanel();
+        });
+        function placePanel() {
+          if (!ayahEl) return;
+          // anchor its bottom edge just above the tool row, whatever its height
+          more.style.top = Math.max(0, toolsEl.offsetTop - 6) + "px";
+          more.style.transform = "translateY(-100%)";
+          more.style.right = Math.max(6, ayahEl.clientWidth - (toolsEl.offsetLeft + toolsEl.offsetWidth)) + "px";
+        }
+        document.addEventListener("click", function (e) {
+          if (more.hidden) return;
+          if (moreBtn.contains(e.target)) return;
+          if (more.contains(e.target)) {
+            // choosing a panel closes the list, so the panel itself is not hidden behind it
+            if (e.target.closest && e.target.closest(".tab")) {
+              more.hidden = true; more.classList.remove("open");
+              moreBtn.classList.remove("on"); moreBtn.setAttribute("aria-expanded", "false");
+            }
+            return;
+          }
+          more.hidden = true; more.classList.remove("open");
+          moreBtn.classList.remove("on"); moreBtn.setAttribute("aria-expanded", "false");
+        });
+      }
       hidden.forEach(function (t) {
         var k = t.getAttribute("data-t");
         if (t.getAttribute("data-i18n") && !t.querySelector(".tab-t")) {
@@ -1430,6 +1472,27 @@
         }
         more.appendChild(t);
       });
+      if (!more.querySelector('[data-act="link"]')) {
+        var sep = document.createElement("div");
+        sep.className = "ay-more-sep";
+        more.appendChild(sep);
+        [["link", "moreLink"], ["all", "moreCopy"], ["from", "morePlay"]].forEach(function (pair) {
+          var ab = document.createElement("button");
+          ab.type = "button"; ab.className = "tab ay-act"; ab.setAttribute("data-act", pair[0]);
+          ab.textContent = t(pair[1]);
+          ab.addEventListener("click", function () {
+            var vt = verseText(ayahEl);
+            var key = ayahEl.dataset.k;
+            if (pair[0] === "link") copyText(verseLink(key)).then(function () { toast(t("linkCopied")); });
+            if (pair[0] === "all") copyText(vt.ar + "\n\n" + vt.tr + "\n\n— Quran " + key + " (" + sourceName(settings.trans) + ")\n" + verseLink(key)).then(function () { toast(t("copied")); });
+            if (pair[0] === "from") startQueue(key);
+            more.hidden = true; more.classList.remove("open");
+            var mb2 = ayahEl.querySelector(".ay-tools .tool.more");
+            if (mb2) { mb2.classList.remove("on"); mb2.setAttribute("aria-expanded", "false"); }
+          });
+          more.appendChild(ab);
+        });
+      }
     });
   }
 
@@ -2095,7 +2158,9 @@
         if (navigator.share) navigator.share(data).catch(function () {});
         else copyText(data.text + "\n" + data.url).then(function () { toast(t("linkCopied")); });
       });
-      $(".tool.more", ayah).addEventListener("click", function () { openMore(ayah, panel, $(".tool.more", ayah)); });
+      // the ... tool opens the verse panels list itself (initTadabbur binds it);
+      // the copy/share/play actions it used to hold now sit at the foot of that list
+
 
       // tap a word to hear it
       $$(".w", ayah).forEach(function (w) {
