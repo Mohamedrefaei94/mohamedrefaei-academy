@@ -173,11 +173,36 @@
     });
   }
 
+  /* ---- the printed page's own font, one file per page ---- */
+  var fontSeen = {};
+  function pageFont(p) {
+    var name = "QPC2-" + p;
+    if (!fontSeen[p]) {
+      fontSeen[p] = true;
+      try {
+        var f = new FontFace(name, 'url("/quran/fonts/qpc2/p' + p + '.woff2") format("woff2")');
+        document.fonts.add(f);
+        f.load().then(function () { fit(); }).catch(function () {});
+      } catch (e) {}
+    }
+    return '"' + name + '","KFGQPC HAFS",serif';
+  }
+  function preloadFont(p) {
+    if (p >= 1 && p <= 604) pageFont(p);
+  }
+
   /* --------------------------------------------------------------- render */
   function render(d) {
     cur = d;
     var body = el.body;
     body.innerHTML = "";
+    /* the page is drawn with the mushaf's own glyphs: every word is the printed
+       ligature, so the spaces between words are the printed spaces and no line
+       is ever stretched. Tajweed colouring needs the letters, so that mode
+       falls back to the typeset text. */
+    var glyph = !settings.tajweed && d.l.some(function (l) { return l.q && l.q.length; });
+    body.style.fontFamily = glyph ? pageFont(d.p) : '"KFGQPC HAFS","Amiri",serif';
+    body.classList.toggle("glyph", glyph);
     var frag = document.createDocumentFragment();
     d.l.forEach(function (line, i) {
       if (line.k === "band") {
@@ -196,11 +221,21 @@
       }
       var ln = document.createElement("div");
       ln.className = "msh-line" + (i === d.l.length - 1 ? " last" : "");
-      var html = line.w.map(function (tok) {
-        if (tok.n) return '<span class="msh-pnum" data-k="' + tok.k + '">' + ROSETTE + arNum(tok.n) + "</span>";
-        return '<span class="mw" data-k="' + (tok.k || "") + '">' + tok.t + "</span>";
-      }).join(" ");
-      ln.innerHTML = html;
+      if (glyph && line.q) {
+        line.q.forEach(function (run, j) {
+          if (j) ln.appendChild(document.createTextNode(" "));
+          var sp = document.createElement("span");
+          sp.className = "mw";
+          sp.setAttribute("data-k", run[0] || "");
+          sp.textContent = run[1];
+          ln.appendChild(sp);
+        });
+      } else {
+        ln.innerHTML = line.w.map(function (tok) {
+          if (tok.n) return '<span class="msh-pnum" data-k="' + tok.k + '">' + ROSETTE + arNum(tok.n) + "</span>";
+          return '<span class="mw" data-k="' + (tok.k || "") + '">' + tok.t + "</span>";
+        }).join(" ");
+      }
       frag.appendChild(ln);
     });
     body.appendChild(frag);
@@ -212,6 +247,9 @@
     el.prev.disabled = d.p <= 1;
     el.next.disabled = d.p >= (index ? index.total : 604);
     fit();
+    document.fonts.ready.then(fit);
+    preloadFont(d.p + 1);
+    preloadFont(d.p - 1);
     markPlaying();
     drawRibbons();
     document.title = t("pageNo") + " " + arNum(d.p) + " — Quran";

@@ -44,6 +44,9 @@ body{overflow:hidden}
   direction:rtl;overflow:visible}
 body.msh-ip .msh-body{font-family:"Noto Naskh Arabic","KFGQPC HAFS",serif;line-height:2.05}
 .msh-line{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:baseline;white-space:nowrap}
+/* the printed page: one unbroken line of the mushaf's own glyphs, never stretched */
+.msh-body.glyph .msh-line{display:block;text-align:right;white-space:nowrap}
+.msh-body.glyph .msh-line.last{text-align:right}
 /* big type for weak eyesight: the whole page is enlarged as one piece, so every
    printed line stays one line. The page keeps its printed layout and grows past
    the screen; the reader scrolls it (both ways) instead of the text re-wrapping. */
