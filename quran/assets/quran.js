@@ -1430,12 +1430,14 @@
         var v = c.getAttribute("data-v");
         if (v === "one" || v === "range" || v === "all") {
           repCfg.mode = v;
+          LS.set("quran-repeat", repCfg);
           Array.prototype.forEach.call(p.querySelectorAll(".rp-b"), function (x) {
             if (["one", "range", "all"].indexOf(x.getAttribute("data-v")) >= 0) x.classList.toggle("on", x === c);
           });
           document.getElementById("rpNums").hidden = (v === "all");
         } else {
           repCfg.count = +v;
+          LS.set("quran-repeat", repCfg);
           Array.prototype.forEach.call(p.querySelectorAll(".rp-b"), function (x) {
             if (["2", "3", "5", "10"].indexOf(x.getAttribute("data-v")) >= 0) x.classList.toggle("on", x === c);
           });
@@ -1447,9 +1449,9 @@
       var el = document.getElementById(id);
       if (el) el.addEventListener("input", function () { localizeInput(this); });
     });
-    document.getElementById("rpFrom").addEventListener("change", function () { localizeInput(this); repCfg.from = Math.min(Math.max(1, parseNum(this) || 1), ayahCount()); });
-    document.getElementById("rpTo").addEventListener("change", function () { localizeInput(this); repCfg.to = Math.min(Math.max(repCfg.from || 1, parseNum(this) || 1), ayahCount()); });
-    document.getElementById("rpCount").addEventListener("change", function () { localizeInput(this); repCfg.count = Math.max(2, Math.min(50, parseNum(this) || 3)); });
+    document.getElementById("rpFrom").addEventListener("change", function () { localizeInput(this); repCfg.from = Math.min(Math.max(1, parseNum(this) || 1), ayahCount()); LS.set("quran-repeat", repCfg); });
+    document.getElementById("rpTo").addEventListener("change", function () { localizeInput(this); repCfg.to = Math.min(Math.max(repCfg.from || 1, parseNum(this) || 1), ayahCount()); LS.set("quran-repeat", repCfg); });
+    document.getElementById("rpCount").addEventListener("change", function () { localizeInput(this); repCfg.count = Math.max(2, Math.min(50, parseNum(this) || 3)); LS.set("quran-repeat", repCfg); });
     document.getElementById("rpCancel").addEventListener("click", function () {
       p.hidden = true; b.classList.remove("on"); document.body.classList.remove("rep-open");
       if (repeatState) { repeatState = null; hideRepInd(); }
