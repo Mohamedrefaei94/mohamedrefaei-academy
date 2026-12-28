@@ -910,6 +910,10 @@ def index_page(chs, built, translations, tafsirs, reciters):
   </div>
   <div id="results" class="results" hidden></div>
   <section class="surahs">
+    <h2 data-i18n="mushafTitle">المصحف</h2>
+    <a class="mcard" href="/quran/mushaf/?p=1"><span class="mc-t" data-i18n="mushafCard">اقرأ المصحف صفحة صفحة — ٦٠٤ صفحات</span><span class="mc-a" aria-hidden="true">←</span></a>
+  </section>
+  <section class="surahs">
     <h2 data-i18n="surahs">السور</h2>
     <div class="slist" id="slist">{''.join(rows)}</div>
   </section>
