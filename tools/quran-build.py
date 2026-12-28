@@ -162,6 +162,28 @@ def hafs(text):
     return (text or "").replace("\u0652", "\u06e1")
 
 
+# The ayah text_uthmani is authoritative. Two words arrive wrong from the
+# word-by-word endpoint; correct them here so every rebuild keeps the fix.
+WORD_CORRECTIONS = {
+    "11:13": ("\u0627\u0641\u06e1\u062a\u064e\u0631\u064e\u0627\u0647\u064f",
+              "\u0671\u0641\u06e1\u062a\u064e\u0631\u064e\u0649\u0670\u0647\u064f"),
+    "80:25": ("\u0627\u064e\u0646\u0651\u064e\u0627",
+              "\u0623\u064e\u0646\u0651\u064e\u0627"),
+}
+
+
+def apply_word_corrections(verses):
+    for v in verses:
+        fix = WORD_CORRECTIONS.get(v["k"])
+        if not fix:
+            continue
+        old, new = fix
+        for w in v["w"]:
+            if old in w[0]:
+                w[0] = w[0].replace(old, new)
+    return verses
+
+
 def surah_data(n, translations):
     tr_ids = ",".join(str(i) for i in TRANSLATIONS)
     d = cached(f"verses6_{n}",
@@ -205,7 +227,7 @@ def surah_data(n, translations):
             "r": v.get("ruku_number"),
             "s": v.get("sajdah_number"),
         })
-    return verses
+    return apply_word_corrections(verses)
 
 
 TJ_RX = re.compile(r"<tajweed class=([a-z_0-9]+)>(.*?)</tajweed>|<span class=end>.*?</span>", re.S)
@@ -478,8 +500,6 @@ def _bases(text):
     for i, ch in enumerate(text):
         if _is_mark(ch) or ch.isspace():
             continue
-        if ch == "\u0649" and i + 1 < len(text) and text[i + 1] == "\u0670":
-            continue          # ىٰ is the long a, written as a stretch in the other text
         b = _norm_base(ch)
         if b:
             out.append(b)
@@ -536,14 +556,7 @@ def tj_word(classes, plain, shown=None):
         return esc(shown)
     idx = -1
     parts = []
-    skip_next = False
     for i, ch in enumerate(shown):
-        if skip_next:
-            skip_next = False
-            continue
-        if ch == "\u0649" and i + 1 < len(shown) and shown[i + 1] == "\u0670":
-            skip_next = True
-            continue
         if not _is_mark(ch) and not ch.isspace():
             idx += 1
         cls = classes[idx] if 0 <= idx < len(classes) else None
