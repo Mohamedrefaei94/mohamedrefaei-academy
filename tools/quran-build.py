@@ -543,6 +543,20 @@ def tj_word_aligned(classes, src, shown):
     return tj_word(newc, shown, shown)
 
 
+WAQF_MARKS = "\u06d6\u06d7\u06d8\u06d9\u06da\u06db\u06de"
+
+def space_waqf(t):
+    """The mushaf prints the waqf sign as its own mark between the words, not
+    riding on the last letter. Give it a thin space so the font draws it alone."""
+    if not t:
+        return t
+    out = []
+    for ch in t:
+        if ch in WAQF_MARKS and out and not out[-1].isspace():
+            out.append("\u2009")
+        out.append(ch)
+    return "".join(out)
+
 def tj_word(classes, plain, shown=None):
     """One word, coloured by tajweed rule, painted onto the mushaf (QPC) text.
 
@@ -573,7 +587,7 @@ def ayah_html(v, surah_ar, similar=False, tj=None):
     num = v["k"].split(":")[1]
     segs = (tj or {}).get(v["k"])
     words = "".join(
-        f'<span class="w" data-a="{esc(w[2])}"><i><span class="u">{tj_word(segs[i] if segs and i < len(segs) else None, w[0], w[5] if len(w) > 5 else w[0])}</span>'
+        f'<span class="w" data-a="{esc(w[2])}"><i><span class="u">{tj_word(segs[i] if segs and i < len(segs) else None, w[0], space_waqf(w[5]) if len(w) > 5 else w[0])}</span>'
         f'<span class="p">{tj_word(segs[i] if segs and i < len(segs) else None, w[0], w[4] if len(w) > 4 else w[0])}</span></i>'
         f'<em class="lit">{esc(w[3] if len(w) > 3 else "")}</em><em class="gl">{esc(w[1])}</em></span>'
         for i, w in enumerate(v["w"]))
