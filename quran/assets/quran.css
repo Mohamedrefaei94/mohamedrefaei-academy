@@ -745,3 +745,11 @@ body.lang-en .qhead{text-align:left}
 body.lang-en .qh-meta{direction:ltr;justify-content:flex-start}
 .qchip{unicode-bidi:isolate}
 body.lang-en .qh-en{direction:ltr;justify-content:flex-start}
+
+/* My marks joins the repeat row and stays on one line on a phone */
+#rrange .pl-tog{padding:6px 11px;font-size:13px;font-weight:800;line-height:1.2;white-space:nowrap}
+#rrange .pl-list{flex:1 0 100%}
+@media(max-width:430px){
+  #rrange{gap:5px}
+  #rrange .rr-b,#rrange .pl-tog{font-size:12px;padding:6px 9px}
+}

@@ -2160,7 +2160,14 @@
           }).join("") + "</div>";
       }
       bar.innerHTML = html;
-      bar.hidden = !html;
+      var row = document.getElementById("rrange"), tg0 = document.getElementById("plTog");
+      if (row && tg0) {
+        tg0.className = "pl-tog rr-b";
+        row.appendChild(tg0);
+        var l0 = document.getElementById("plList");
+        if (l0) row.appendChild(l0);
+      }
+      bar.hidden = !bar.querySelector(".pl-go");
       var g = document.getElementById("plGo");
       if (g && p) g.addEventListener("click", function () { goAyah(p.a); });
       var tg = document.getElementById("plTog");
