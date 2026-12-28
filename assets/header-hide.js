@@ -125,7 +125,18 @@
     wrap.addEventListener("click",function(e){if(e.target===wrap)wrap.remove();});
     document.getElementById("mhInstallClose").onclick=function(){wrap.remove();};
   }
+  function isAndroid(){
+    var ua=navigator.userAgent||"";
+    return /Android/i.test(ua)&&!/Windows Phone/i.test(ua);
+  }
   installBtn.addEventListener("click",function(){
+    /* Android gets the real app file; iPhone and iPad keep the Add-to-Home-Screen steps. */
+    if(isAndroid()){
+      var a=document.createElement("a");
+      a.href="/app/elrefaei.apk";a.download="ELREFAEI.apk";
+      document.body.appendChild(a);a.click();a.remove();
+      return;
+    }
     if(deferredPrompt&&deferredPrompt.prompt){
       deferredPrompt.prompt();
       deferredPrompt.userChoice.then(function(){deferredPrompt=null;}).catch(function(){});
