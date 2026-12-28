@@ -159,6 +159,11 @@
     wrap.addEventListener("click",function(e){if(e.target===wrap)wrap.remove();});
     document.getElementById("mhInstallClose").onclick=function(){wrap.remove();};
   }
+  /* test hook: ?sheettest=android or ?sheettest=ios renders that sheet once */
+  try{
+    var _st=(location.search.match(/sheettest=(android|ios)/)||[])[1];
+    if(_st) window.addEventListener("load",function(){setTimeout(function(){ _st==="android"?androidSheet():shareSheet(); },700);});
+  }catch(e){}
   installBtn.addEventListener("click",function(){
     if(deferredPrompt&&deferredPrompt.prompt){
       deferredPrompt.prompt();
