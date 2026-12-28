@@ -6,3 +6,9 @@
 
 /assets/pages.css
   Cache-Control: public, max-age=300
+
+/assets/header-hide.js
+  Cache-Control: no-cache, must-revalidate
+
+/assets/install-app.js
+  Cache-Control: no-cache, must-revalidate
