@@ -2083,6 +2083,7 @@
   /* ---------------------------------------------------------------- bookmarks */
   function bookmarks() { return LS.get("quran-bm", []); }
   function isBookmarked(key) { return bookmarks().some(function (b) { return b.k === key; }); }
+  var refreshPlaces = null;
 
   /* ------------------------------------------------------ saved places --- */
   function placeLast() { return LS.get("quran-last", null); }
@@ -2123,48 +2124,55 @@
     function goAyah(n) {
       var el = document.getElementById("a" + surah + "-" + n);
       if (!el) return;
-      el.scrollIntoView({ block: "center", behavior: "smooth" });
+      var r = el.getBoundingClientRect(), vh = window.innerHeight || 800;
+      var head = document.querySelector(".site-header, header");
+      var off = (head ? head.getBoundingClientRect().height : 64) + 14;
+      var top = window.pageYOffset + r.top;
+      /* a long ayah is taller than the phone screen: land on its first line,
+         not in the middle of it */
+      var y = r.height > vh - off - 20 ? top - off : top - Math.max(off, (vh - r.height) / 2);
+      window.scrollTo({ top: Math.max(0, Math.round(y)), behavior: "smooth" });
       el.classList.add("mk-flash");
-      setTimeout(function () { el.classList.remove("mk-flash"); }, 1800);
+      setTimeout(function () { el.classList.remove("mk-flash"); }, 2200);
     }
     function render() {
       var p = lastHere(), marks = bookmarks(), html = "";
       if (p) html += '<button type="button" class="pl-go" id="plGo"><span class="pl-k">' +
         L("كمّل من حيث وقفت", "Continue where you left off") + '</span><span class="pl-v">' +
         (p.name || "") + " · " + L("آية ", "ayah ") + num(p.a) + "</span></button>";
-      if (marks.length) {
-        html += '<button type="button" class="pl-tog" id="plTog">' + L("علاماتي", "My marks") +
-          " (" + num(marks.length) + ')</button><div class="pl-list" id="plList" hidden>' +
-          marks.map(function (m, i) {
-            var q = String(m.k).split(":");
-            return '<div class="pl-row"><button type="button" class="pl-open" data-i="' + i + '">' +
-              (m.sn || "") + " · " + L("آية ", "ayah ") + num(q[1]) +
-              '</button><button type="button" class="pl-del" data-i="' + i + '" aria-label="' +
-              L("حذف العلامة", "Remove mark") + '">✕</button></div>';
-          }).join("") + "</div>";
-      }
+      html += '<button type="button" class="pl-tog" id="plTog" aria-expanded="false">' + L("علاماتي", "My marks") +
+        " (" + num(marks.length) + ')</button><div class="pl-list" id="plList" hidden>' +
+        (marks.length ? marks.map(function (m, i) {
+          var q = String(m.k).split(":");
+          return '<div class="pl-row"><button type="button" class="pl-open" data-i="' + i + '">' +
+            (m.sn || L("سورة ", "Surah ") + num(q[0])) + " · " + L("آية ", "ayah ") + num(q[1]) +
+            '</button><button type="button" class="pl-del" data-i="' + i + '" aria-label="' +
+            L("حذف العلامة", "Remove mark") + '">✕</button></div>';
+        }).join("") : '<div class="pl-empty">' +
+          L("لا توجد علامات بعد — اضغط علامة الحفظ عند أي آية.", "No marks yet — tap the bookmark icon on any verse.") +
+          "</div>") + "</div>";
       bar.innerHTML = html;
-      var row = document.getElementById("rrange"), tg0 = bar.querySelector("#plTog");
+      var row = document.getElementById("rrange");
       if (row) Array.prototype.forEach.call(row.querySelectorAll("#plTog,#plList"), function (n) { n.remove(); });
-      if (row && tg0) {
+      var tg0 = document.getElementById("plTog"), l0 = document.getElementById("plList");
+      if (row && tg0 && l0) {
         tg0.className = "pl-tog rr-b";
         row.appendChild(tg0);
-        var l0 = bar.querySelector("#plList");
-        if (l0) row.appendChild(l0);
+        row.appendChild(l0);
       }
       bar.hidden = !bar.querySelector(".pl-go");
       var g = document.getElementById("plGo");
       if (g && p) g.addEventListener("click", function () { goAyah(p.a); });
-      var tg = bar.querySelector("#plTog");
-      if (tg) tg.addEventListener("click", function () {
-        var l = document.getElementById("plList");
-        if (l) l.hidden = !l.hidden;
+      if (tg0 && l0) tg0.addEventListener("click", function () {
+        l0.hidden = !l0.hidden;
+        tg0.setAttribute("aria-expanded", l0.hidden ? "false" : "true");
       });
       Array.prototype.forEach.call((document.getElementById("plList")||bar).querySelectorAll(".pl-open"), function (b) {
         b.addEventListener("click", function () {
           var m = bookmarks()[+b.dataset.i];
           if (!m) return;
           var q = String(m.k).split(":");
+          if (l0) { l0.hidden = true; if (tg0) tg0.setAttribute("aria-expanded", "false"); }
           if (+q[0] === surah) goAyah(+q[1]);
           else location.href = "/quran/surah/" + q[0] + "/#a" + q[0] + "-" + q[1];
         });
@@ -2191,19 +2199,7 @@
       else { window.scrollTo({ top: 0, behavior: "smooth" }); dir = "last"; }
       render();
     });
-    Array.prototype.forEach.call(document.querySelectorAll(".tool.bm"), function (b) {
-      b.addEventListener("click", function () {
-        var ay = b.closest(".ayah");
-        if (!ay) return;
-        var k = ay.dataset.k;
-        var list = bookmarks();
-        list.forEach(function (m) { if (m.k === k) m.sn = surahTitle(); });
-        LS.set("quran-bm", list);
-        setLast(k);
-        dir = "last";
-        render();
-      });
-    });
+    refreshPlaces = function () { render(); };
     render();
   }
 
@@ -2215,11 +2211,13 @@
     if (idx >= 0) { list.splice(idx, 1); toast(t("removed")); }
     else {
       var vt = verseText(ayah);
-      list.push({ k: key, ar: vt.ar, tr: vt.tr, at: Date.now() });
+      list.push({ k: key, ar: vt.ar, tr: vt.tr, at: Date.now(), sn: surahTitle() });
+      setLast(key);
       toast(t("saved"));
     }
     LS.set("quran-bm", list);
     btn.classList.toggle("on", idx < 0);
+    if (refreshPlaces) { try { refreshPlaces(); } catch (e) {} }
   }
 
   /* ---------------------------------------------------------------- surah page */
