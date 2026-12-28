@@ -25,6 +25,10 @@
   "#mhCore a{color:#faf8f1;text-decoration:none;font-size:13px;white-space:nowrap;display:inline-flex;align-items:center;gap:5px}",
   "#mhLang{display:inline-block;border:0;border-radius:8px;background:#d6ad58;color:#092b24;font:bold 12px Arial;padding:7px 9px;min-height:34px;cursor:pointer}",
   "#mhInstall{border:1px solid #ffffff33;border-radius:8px;background:#d6ad58;color:#092b24;width:38px;height:34px;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}",
+  "#mhInstall{margin-inline:9px}",
+  "#mhLang{margin-inline-start:9px}",
+  "#mhBtn{margin-inline-start:9px}",
+  "#mhCore{margin-inline-start:9px}",
   "#mhBtn{border:1px solid #ffffff33;border-radius:8px;background:#0f3b31;color:#faf8f1;width:38px;height:34px;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}",
   "#mhPanel{display:none;position:absolute;top:100%;left:0;right:0;background:#092b24;border-top:1px solid #ffffff1f;box-shadow:0 14px 30px #00000055;padding:12px 14px 16px;z-index:950;max-height:calc(100vh - 56px);overflow:auto}",
   "body.mh-open #mhPanel{display:block}",
@@ -97,7 +101,7 @@
     var wrap=document.createElement("div");
     wrap.id="mhInstallSheet";
     wrap.style.cssText="position:fixed;inset:0;background:#00000080;z-index:1200;display:flex;align-items:flex-end;justify-content:center";
-    var ar=document.documentElement.lang==="ar";
+    var ar=false;
     var box=document.createElement("div");
     box.style.cssText="background:#faf8f1;color:#092b24;width:100%;max-width:520px;border-radius:16px 16px 0 0;padding:18px 18px 84px;box-shadow:0 -10px 40px #0006;font:15px/1.7 Arial;direction:"+(ar?"rtl":"ltr");
     box.innerHTML=

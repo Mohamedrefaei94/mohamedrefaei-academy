@@ -20,7 +20,7 @@
   }
   function sheet(){
     var old=document.getElementById("mhInstallSheet");if(old)old.remove();
-    var ar=(document.documentElement.lang||"").indexOf("ar")===0;
+    var ar=false;
     var wrap=document.createElement("div");
     wrap.id="mhInstallSheet";
     wrap.style.cssText="position:fixed;inset:0;background:#00000080;z-index:1200;display:flex;align-items:flex-end;justify-content:center";
@@ -57,7 +57,7 @@
     if(standalone())return;
     var f=document.querySelector("footer");
     var host=f||document.querySelector("main")||document.body;
-    var ar=(document.documentElement.lang||"").indexOf("ar")===0;
+    var ar=false;
     var b=document.createElement("button");
     b.type="button";b.setAttribute("data-ea-install","");
     b.style.cssText="margin:14px auto 0;display:flex;align-items:center;gap:9px;border:2px solid #d6ad58;border-radius:999px;background:transparent;color:#faf8f1;font:bold 16px Arial,Helvetica,sans-serif;padding:11px 20px;cursor:pointer";
