@@ -26,6 +26,11 @@ SIRA = os.path.join(ROOT, "islamic", "sira")
 # one switch for the «published earlier» list under the grid: flip to False and the
 # section page drops it, with every old page still on disk untouched
 SHOW_OLD = True
+
+# «قريبًا» cards: the plan's future titles are not the lessons the build is really
+# making (they part company at lesson 93), so no title the build has not produced
+# goes on the section page. Flip to True once the executed plan replaces plan.json.
+SHOW_CLOSED = False
 PAGE = os.path.join(SIRA, "index.html")
 PLAN = os.path.join(SIRA, "plan.json")
 MAP = os.path.join(SIRA, "number-map.json")
@@ -79,6 +84,8 @@ CSS = """<style id="sira-plan-css">
 .old-head .en-lbl{display:block;font:700 15px/1.5 Arial,sans-serif;color:#8a7b52;margin-top:3px;letter-spacing:.3px}
 .old-note{color:#4a5a54;font-size:14px;line-height:1.6;margin:8px 0 16px}
 .old-note .ar{display:block;font-family:"Scheherazade New",serif;font-size:19px;color:#2b3a35;margin-bottom:4px}
+.soon-note{margin:22px 0 6px;padding:14px 16px;background:#f4efec;border:1px dashed #d6ad58;border-radius:14px;color:#2b3a35;font:15px/1.6 Arial,sans-serif;text-align:center}
+.soon-note .ar{display:block;font-family:"Scheherazade New",serif;font-size:21px;line-height:1.7;color:#092b24;margin-bottom:4px}
 </style>"""
 
 
@@ -227,25 +234,30 @@ def main(write):
                          u.get("title_en") or ""))
     rows.sort(key=lambda r: r[0])
 
-    body, live, closed, unit_now = [], 0, 0, None
-    unit_en = ""
+    body, live, closed = [], 0, 0
     seen = set()
     first_id = {}
+    groups = []          # [(unit, unit_ar, unit_en, [cards], first_n)] in lesson order
     for n, unit, unit_ar, it, unit_en in rows:
-        if unit != unit_now:
-            unit_now = unit
-            more = " (continued)" if unit in seen else ""
-            seen.add(unit)
-            first_id.setdefault(unit, "u%s%s" % (unit, "" if not more else "-" + str(n)))
-            body.append('<h2 class="unit-head" id="u%s%s">Unit %s — %s%s%s</h2>'
-                        % (unit, "" if not more else "-" + str(n), unit, html.escape(unit_en), more,
-                           ("<small lang=\"ar\" dir=\"rtl\">%s</small>" % protect(html.escape(unit_ar))) if unit_ar else ""))
         c = card(it, old_to_new, done_new, unit, titles, cardt)
-        if 'class="more"' in c:
+        is_live = 'class="more"' in c
+        if is_live:
             live += 1
         else:
             closed += 1
-        body.append(c)
+            if not SHOW_CLOSED:
+                continue
+        if not groups or groups[-1][0] != unit:
+            groups.append((unit, unit_ar, unit_en, [], n))
+        groups[-1][3].append(c)
+    for unit, unit_ar, unit_en, cards, first_n in groups:
+        more = " (continued)" if unit in seen else ""
+        seen.add(unit)
+        first_id.setdefault(unit, "u%s%s" % (unit, "" if not more else "-" + str(first_n)))
+        body.append('<h2 class="unit-head" id="u%s%s">Unit %s — %s%s%s</h2>'
+                    % (unit, "" if not more else "-" + str(first_n), unit, html.escape(unit_en), more,
+                       ("<small lang=\"ar\" dir=\"rtl\">%s</small>" % protect(html.escape(unit_ar))) if unit_ar else ""))
+        body.extend(cards)
 
     total = len(rows)
     # the lessons published earlier keep their own list under the grid: same page,
@@ -296,11 +308,13 @@ def main(write):
                      'These lessons are already live with their real titles; their links work as before.</p>'
                      '<div class="plan-grid">\n%s\n</div>' % "\n".join(old_cards))
 
-    sub = ('<p class="sub">%d lessons in %d units — %d published so far; %d earlier lessons '
+    sub = ('<p class="sub">%d lessons published so far; %d earlier lessons '
            'are listed at the end of this page. Every lesson has a picture, one sentence, and a '
            'verse or hadith with its reference.</p>'
-           % (total, len(plan.get("units") or []), live, len(old_cards)))
-    title = "The Prophet's Life for Children — %d lessons" % total
+           % (live, len(old_cards)))
+    soon_note = ('<p class="soon-note"><span class="ar" lang="ar" dir="rtl">باقي الدروس تنزل تباعًا إن شاء الله</span>'
+                 'The rest of the lessons go up as they are ready.</p>')
+    title = "The Prophet's Life for Children — %d lessons" % live
 
     page = io.open(PAGE, encoding="utf-8").read()
     page = re.sub(r"<title>.*?</title>", "<title>%s</title>" % title, page, count=1, flags=re.S)
@@ -310,16 +324,15 @@ def main(write):
     head_html = page[:start]
     # keep the wrapper div closed and the menu script loaded
     tail = ('\n</div>\n<script src="/assets/header-nav.js" defer></script>\n</body>\n</html>\n')
-    units_list = plan.get("units") or []
     chips = "".join(
-        '<a href="#%s">%s. %s</a>' % (first_id.get(u.get("unit"), "u%s" % u.get("unit")),
-                                      u.get("unit"), html.escape(u.get("title_en") or ""))
-        for u in units_list)
+        '<a href="#%s">%s. %s</a>' % (first_id.get(unit, "u%s" % unit), unit, html.escape(uen or ""))
+        for unit, _uar, uen, _cards, _n in groups)
     menu = ('<details class="unit-menu"><summary>Units · الوحدات (%d) — tap to open</summary>'
-            '<div class="unit-links">%s</div></details>' % (len(units_list), chips))
+            '<div class="unit-links">%s</div></details>' % (len(groups), chips))
     head_html = re.sub(r'<nav><a href="#u1">.*?</nav>|<details class="unit-menu">.*?</details>',
                        menu, head_html, count=1, flags=re.S)
-    page = head_html + sub + '\n<div class="plan-grid">\n' + "\n".join(body) + "\n</div>\n" + old_block + "\n" + tail
+    page = (head_html + sub + '\n<div class="plan-grid">\n' + "\n".join(body) + "\n</div>\n"
+            + ("" if SHOW_CLOSED else soon_note + "\n") + old_block + "\n" + tail)
 
     if write:
         io.open(PAGE, "w", encoding="utf-8").write(page)
