@@ -168,7 +168,7 @@
     return p.then(function () {
       try {
         if (document.fonts && document.fonts.check && !document.fonts.check('16px "KFGQPC HAFS"')) {
-          var ff = new FontFace("KFGQPC HAFS", 'url("/quran/fonts/kfgqpc-hafs.woff2") format("woff2")');
+          var ff = new FontFace("KFGQPC HAFS", 'url("/quran/fonts/KFGQPC-Hafs-V30.ttf") format("truetype")');
           ff.load().then(function (f) { document.fonts.add(f); fit(); }).catch(function () {});
         }
       } catch (e) {}

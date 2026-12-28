@@ -3,7 +3,7 @@
    small type at the top, the text filling the page below them, the ayah numbers
    and the page number as the mushaf's own marks. Same line breaks, same font,
    same size as the Madinah page. */
-@font-face{font-family:"KFGQPC HAFS";src:url("/quran/fonts/kfgqpc-hafs.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"KFGQPC HAFS";src:url("/quran/fonts/KFGQPC-Hafs-V30.ttf") format("truetype");font-weight:400;font-display:swap}
 @font-face{font-family:"Amiri";src:url("/islamic/fonts/amiri-400.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Noto Naskh Arabic";src:url("/assets/fonts/noto-naskh-arabic-400.woff2") format("woff2");font-display:swap}
 :root{

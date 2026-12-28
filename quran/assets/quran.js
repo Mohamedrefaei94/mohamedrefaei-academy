@@ -68,7 +68,7 @@
       b.classList.toggle("on", !!settings.tr);
       b.setAttribute("aria-pressed", settings.tr ? "true" : "false");
     });
-    var fonts = { "kfgqpc": '"Amiri Quran","KFGQPC HAFS","Amiri","Scheherazade New",serif', "amiri": '"Amiri","Scheherazade New",serif', "amiri-quran": '"Amiri Quran","Scheherazade New",serif', "scheherazade": '"Scheherazade New",serif' };
+    var fonts = { "kfgqpc": '"KFGQPC HAFS","Amiri Quran","Amiri","Scheherazade New",serif', "amiri": '"Amiri","Scheherazade New",serif', "amiri-quran": '"Amiri Quran","Scheherazade New",serif', "scheherazade": '"Scheherazade New",serif' };
     root.style.setProperty("--ar-font", fonts[settings.font] || fonts["kfgqpc"]);
     root.setAttribute("data-theme", settings.night ? "dark" : "light");
     var s = document.getElementById("setSize");
