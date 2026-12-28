@@ -2145,6 +2145,7 @@
       }
       bar.innerHTML = html;
       var row = document.getElementById("rrange"), tg0 = document.getElementById("plTog");
+      if (row) Array.prototype.forEach.call(row.querySelectorAll("#plTog,#plList"), function (n) { n.remove(); });
       if (row && tg0) {
         tg0.className = "pl-tog rr-b";
         row.appendChild(tg0);
