@@ -727,3 +727,21 @@ body.lang-en .ay-more .ay-act{justify-content:flex-start}
 /* IndoPak script badge: the script in use is always visible */
 .ip-badge{font:600 10.5px/1 Arial,sans-serif;letter-spacing:.02em;color:#fff;background:var(--gold,#b8892b);border-radius:6px;padding:4px 6px;align-self:center;margin-inline-start:4px}
 .ip-badge[hidden]{display:none}
+
+/* ---- surah header: name on its own line, the facts as clean chips ---- */
+.qh-meta{display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center;margin-top:3px}
+.qchip{white-space:nowrap;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:2px 7px;font-size:11.5px;line-height:1.55;color:var(--ink2)}
+html[data-theme="dark"] .qchip{background:rgba(255,255,255,.05)}
+@media (max-width:560px){
+  .qbar{flex-wrap:wrap;row-gap:7px;padding:9px 12px}
+  .qbar .qhead{flex:1 1 100%;order:-1;min-width:0}
+  .qhead .qh-en{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+  .qh-ar-name{font-size:21px}
+  .qh-meta{gap:4px 5px}
+  .qchip{font-size:11px;padding:2px 6px}
+}
+/* English header reads left-to-right even though the page is RTL */
+body.lang-en .qhead{text-align:left}
+body.lang-en .qh-meta{direction:ltr;justify-content:flex-start}
+.qchip{unicode-bidi:isolate}
+body.lang-en .qh-en{direction:ltr;justify-content:flex-start}

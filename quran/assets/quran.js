@@ -213,6 +213,7 @@
 
   /* ---------------------------------------------------------------- audio */
   var segEnd = 0;        // seconds; end of the current ayah when the reciter serves a full-surah file
+  var singleVerse = false; // the reader tapped play on one ayah: stop when it ends
   var continuous = false; // whole-surah play: one file, no seeking between ayat
   var timings = null;     // verse key -> [startMs, endMs] for the current reciter
   var pendingSeek = null;
@@ -335,12 +336,16 @@
       mediaSetup();
 
       timings = pack.v || null;
+      // A plain tap on an ayah plays that ayah and stops at its end. Only the
+      // "play from this verse" / whole-surah paths carry on.
+      singleVerse = !!opts.single;
+      if (singleVerse) queue = null;
       if (pack.mode === "surah") {
         // One file per surah: the ayat are slices of it, one after another. Let
         // the file run and move the playhead only when it is not already inside
         // this ayah — that seek is the seam the reader hears as a tick.
-        continuous = true;
-        segEnd = 0;
+        continuous = !singleVerse;
+        segEnd = singleVerse && entry[1] ? entry[1] / 1000 : 0;
         var same = audioEl.dataset.src === pack.url;
         if (!same) {
           audioEl.dataset.src = pack.url;
@@ -359,7 +364,7 @@
         }
       } else {
         continuous = false;
-        segEnd = 0;
+        segEnd = 0;   // one file per ayah: the file itself ends at the ayah's end
         if (audioEl.dataset.src !== entry) {
           audioEl.dataset.src = entry;
           audioEl.src = entry;
@@ -530,6 +535,7 @@
     });
     audioEl.addEventListener("ended", function () {
       segEnd = 0;
+      if (singleVerse) { singleVerse = false; stopAudio(); return; }
       if (repeatState && repeatState.perAyah) { repAdvance(); return; }
       if (repeatState) { repTick(true); return; }
       // one file per surah: the end of the file is the end of the surah, so the
@@ -560,7 +566,7 @@
       tapPlay: "اضغط تشغيل مرة أخرى لبدء الصوت", saved: "تم الحفظ", removed: "تم حذف الحفظ",
       copied: "تم النسخ", linkCopied: "تم نسخ الرابط", wbwOn: "الترجمة تحت كل كلمة: ظاهرة",
       trHide: "إخفاء الترجمة", trShow: "إظهار الترجمة", trShowLbl: "إظهار الترجمة", scriptLbl: "الرسم", scrAuto: "تلقائي (حسب اللغة)", scrHint: "الرسم الإندوباكي — يظهر في وضع الأردو، أو لو اخترته بنفسك", trHidden: "الترجمة مخفية", trShown: "الترجمة ظاهرة",
-      shareVerse: "مشاركة الآية", copyVerse: "نسخ الآية", bmVerse: "حفظ الآية", playVerse: "تشغيل الآية",
+      playOne: "تشغيل الآية دي بس", shareVerse: "مشاركة الآية", copyVerse: "نسخ الآية", bmVerse: "حفظ الآية", playVerse: "تشغيل الآية",
       wbwOff: "الترجمة تحت كل كلمة: مخفية", reciterNow: "القارئ: ",
       moreLink: "نسخ رابط الآية", moreCopy: "نسخ الآية مع الترجمة", morePlay: "تشغيل من هذه الآية",
       allTrans: "كل التراجم", loading: "جارٍ التحميل…", noTafsir: "لا يوجد تفسير لهذه الآية في هذا المصدر.",
@@ -583,7 +589,7 @@
       tapPlay: "Tap play again to start the audio", saved: "Bookmarked", removed: "Bookmark removed",
       copied: "Copied", linkCopied: "Link copied", wbwOn: "Word by word: on",
       trHide: "Hide the translation", trShow: "Show the translation", trShowLbl: "Show translation", scriptLbl: "Script", scrAuto: "Auto (by language)", scrHint: "IndoPak script — shown in Urdu mode, or when you pick it here", trHidden: "Translation hidden", trShown: "Translation shown",
-      shareVerse: "Share", copyVerse: "Copy the verse", bmVerse: "Bookmark", playVerse: "Play from this verse",
+      playOne: "Play this verse only", shareVerse: "Share", copyVerse: "Copy the verse", bmVerse: "Bookmark", playVerse: "Play from this verse",
       wbwOff: "Word by word: off", reciterNow: "Reciter: ",
       moreLink: "Copy link", moreCopy: "Copy with translation", morePlay: "Play from this verse",
       allTrans: "All translations", loading: "Loading…", noTafsir: "No tafsir for this verse in this source.",
@@ -606,7 +612,7 @@
       tapPlay: "صوت شروع کرنے کے لیے دوبارہ پلے دبائیں", saved: "محفوظ ہو گیا", removed: "محفوظات سے ہٹا دیا",
       copied: "کاپی ہو گیا", linkCopied: "لنک کاپی ہو گیا", wbwOn: "لفظ بہ لفظ: آن",
       trHide: "ترجمہ چھپائیں", trShow: "ترجمہ دکھائیں", trShowLbl: "ترجمہ دکھائیں", scriptLbl: "رسم الخط", scrAuto: "خودکار (زبان کے مطابق)", scrHint: "انڈوپاک رسم الخط", trHidden: "ترجمہ چھپا ہوا ہے", trShown: "ترجمہ دکھائی ہے",
-      shareVerse: "آیت شیئر کریں", copyVerse: "آیت کاپی کریں", bmVerse: "آیت محفوظ کریں", playVerse: "آیت چلائیں",
+      playOne: "صرف یہ آیت چلائیں", shareVerse: "آیت شیئر کریں", copyVerse: "آیت کاپی کریں", bmVerse: "آیت محفوظ کریں", playVerse: "آیت چلائیں",
       wbwOff: "لفظ بہ لفظ: آف", reciterNow: "قاری: ",
       moreLink: "آیت کا لنک کاپی کریں", moreCopy: "آیت اور ترجمہ کاپی کریں", morePlay: "اسی آیت سے چلائیں",
       allTrans: "تمام تراجم", loading: "لوڈ ہو رہا ہے…", noTafsir: "اس آیت کا ترجمہ/تفسیر دستیاب نہیں۔",
@@ -714,7 +720,8 @@
     parts.push(num(d.count) + " " + t("ayah"));
     parts.push(d.place === "meccan" ? t("meccan") : t("medinan"));
     if (d.page) parts.push(t("page") + " " + range(d.page, d.pagelast || d.page));
-    return parts.join(" · ");
+    // one fact per chip: a chip never breaks across lines, so no orphaned "Juz" / "1"
+    return parts.map(function (x) { return '<span class="qchip">' + x + "</span>"; }).join("");
   }
   /* Static blocks that were written into the page in Arabic only: the juz and
      hizb tiles, the mushaf-pages link and the source note. They follow the
@@ -1327,10 +1334,10 @@
      "more" list behind a single button. A tab shows in the visible row only if
      its key is listed in VISIBLE_TABS; every other tab, including any added
      later, falls into the "more" list by default. */
-  var VISIBLE_TABS = ["tafsir", "trans", "wbw"];
+  var VISIBLE_TABS = [];   // every tab lives in the ⋯ menu; the row under the ayah stays empty
   /* Order of the "more" list. Every section is listed here in the order the
      sheikh set; a section only appears once it is actually built. */
-  var MORE_ORDER = ["tadabbur", "study", "asbab", "ahkam", "nasikh", "amthal", "topics", "waqf", "gharib", "similar", "card", "plan"];
+  var MORE_ORDER = ["tafsir", "trans", "wbw", "similar", "tadabbur", "study", "asbab", "ahkam", "nasikh", "amthal", "topics", "waqf", "gharib", "similar", "card", "plan"];
   var TAB_ICON = {
     study: '<path d="M4 19.5l1.6-4.6L15.8 4.7a1.8 1.8 0 0 1 2.5 0l1 1a1.8 1.8 0 0 1 0 2.5L9.1 18.4z"/><path d="M14.6 6.1l3.3 3.3"/>',
     asbab: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4.5l3 1.8"/>',
@@ -1431,6 +1438,8 @@
       }
       var more = document.createElement("div");
       more.className = "ay-more"; more.hidden = true;
+      // the tab row itself is gone: its buttons now live in the ⋯ menu
+      tabs.hidden = true;
       tabs.parentNode.insertBefore(more, tabs.nextSibling);
       var hidden = Array.prototype.slice.call(tabs.querySelectorAll(".tab[data-t]")).filter(function (t) {
         return VISIBLE_TABS.indexOf(t.getAttribute("data-t")) < 0;
@@ -1539,6 +1548,17 @@
           });
           more.appendChild(ab);
         });
+        var playOne = document.createElement("button");
+        playOne.type = "button"; playOne.className = "tab ay-act"; playOne.setAttribute("data-act", "playone");
+        playOne.innerHTML = (ACT_ICON.from || "") + '<span class="ay-act-t">' + t("playOne") + '</span>';
+        playOne.addEventListener("click", function () {
+          more.hidden = true; more.classList.remove("open");
+          var mbp = ayahEl.querySelector(".ay-tools .tool.more");
+          if (mbp) { mbp.classList.remove("on"); mbp.setAttribute("aria-expanded", "false"); }
+          if (audioEl) { audioEl.muted = false; var up = audioEl.play(); if (up && up.catch) up.catch(function () {}); }
+          playVerse(ayahEl.dataset.k, { scroll: true, single: true });
+        });
+        more.insertBefore(playOne, more.querySelector('[data-act="share"]') || null);
         [["share", "shareVerse", ".tool.share"], ["bm", "bmVerse", ".tool.bm"]].forEach(function (pair) {
           var tb = ayahEl.querySelector(".ay-tools " + pair[2]);
           if (!tb) return;
@@ -1625,6 +1645,7 @@
   }
 
   function startQueue(fromKey) {
+    singleVerse = false;
     var keys = rangeKeys();
     var i = keys.indexOf(fromKey);
     if (i < 0) { keys = $$(".ayah").map(function (a) { return a.dataset.k; }); i = keys.indexOf(fromKey); }
@@ -2245,7 +2266,7 @@
       });
       $(".tool.play", ayah).addEventListener("click", function () {
         if (audioEl) { audioEl.muted = false; var u = audioEl.play(); if (u && u.catch) u.catch(function () {}); }
-        playVerse(ayah.dataset.k, { scroll: false });
+        playVerse(ayah.dataset.k, { scroll: false, single: true });
       });
       var bm = $(".tool.bm", ayah);
       bm.classList.toggle("on", isBookmarked(ayah.dataset.k));
