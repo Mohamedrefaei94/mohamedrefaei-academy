@@ -3,7 +3,7 @@
   if("serviceWorker" in navigator&&!window.__eaSW){
     window.__eaSW=1;
     window.addEventListener("load",function(){
-      navigator.serviceWorker.register("/sw-136.js",{updateViaCache:"none"}).catch(function(){});
+      navigator.serviceWorker.register("/sw-136.js?v=37404745",{updateViaCache:"none"}).catch(function(){});
     });
   }
   var deferred=null;

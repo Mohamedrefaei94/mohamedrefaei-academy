@@ -677,6 +677,9 @@ body.rep-open .jump{display:none}
 .rr-kids{font-weight:800;background:var(--gold);color:#0d1512;border-color:var(--gold)}
 .rr-kids.is-open{box-shadow:0 0 0 3px rgba(9,43,36,.35)}
 .rep-panel .rp-note{font-size:12.5px;color:var(--ink2);padding:2px 0 4px}
+.rep-panel .kp-b{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:8px 14px;font-family:inherit;font-size:15px;cursor:pointer}
+.rep-panel .kp-b.on{background:var(--gold);border-color:var(--gold);color:#092b24;font-weight:800}
+.rep-panel .kp-s{font-size:14.5px;line-height:1.45;text-align:start;white-space:normal;max-width:100%}
 
 /* parables: verse numbers of the surah's parables, as links */
 .gh-links{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}

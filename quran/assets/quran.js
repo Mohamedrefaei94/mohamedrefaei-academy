@@ -1594,10 +1594,23 @@
   /* The teaching mushaf (al-Husary al-Mu'allim) is a reciter of its own: it has
      a file per ayah and nothing else, so it is offered through the children's
      repeat and never silently swapped in for another reciter. */
-  var KIDS_FOLDER = "Husary_Muallim_128kbps";
+  /* Two teaching recitations, both streamed from everyayah's CDN: al-Husary
+     al-Mu'allim and al-Minshawi's teaching mushaf, where a child repeats each
+     ayah after the sheikh. The children's repeat offers the choice; the default
+     stays al-Husary. */
+  var KIDS_SETS = {
+    husary: { folder: "Husary_Muallim_128kbps" },
+    minshawi: { folder: "Minshawy_Teacher_128kbps" }
+  };
+  var kidsSet = (function () {
+    var v = null;
+    try { v = LS.get("quran-kids-set", "husary"); } catch (e) {}
+    return KIDS_SETS[v] ? v : "husary";
+  })();
+  function kidsFolder() { return (KIDS_SETS[kidsSet] || KIDS_SETS.husary).folder; }
   var kidsMode = false;
   function ayahAudioUrl(key) {
-    var folder = kidsMode ? KIDS_FOLDER : AYAH_AUDIO[settings.reciter];
+    var folder = kidsMode ? kidsFolder() : AYAH_AUDIO[settings.reciter];
     if (!folder) return null;
     var q = String(key).split(":");
     if (!q[0] || !q[1]) return null;
@@ -1607,7 +1620,7 @@
   function kidsAudioUrl(key) {
     var q = String(key).split(":");
     if (!q[0] || !q[1]) return null;
-    return "https://everyayah.com/data/" + KIDS_FOLDER + "/" +
+    return "https://everyayah.com/data/" + kidsFolder() + "/" +
       ("00" + q[0]).slice(-3) + ("00" + q[1]).slice(-3) + ".mp3";
   }
   /* A cross-origin audio element reports a missing file through its error
@@ -1847,6 +1860,25 @@
     var kp = document.createElement("div");
     kp.id = "repKidsPanel"; kp.className = "rep-panel"; kp.hidden = true;
     function kchip(v, t, cur) { return '<button type="button" class="kp-b' + (cur === v ? " on" : "") + '" data-v="' + v + '">' + t + "</button>"; }
+    function kset(v, t) { return '<button type="button" class="rp-b kp-s' + (kidsSet === v ? " on" : "") + '" data-s="' + v + '">' + t + "</button>"; }
+    function syncKidsSet() {
+      Array.prototype.forEach.call(kp.querySelectorAll(".kp-s"), function (x) {
+        x.classList.toggle("on", x.getAttribute("data-s") === kidsSet);
+      });
+    }
+    /* a teaching recitation that is not reachable never stops the panel: say so
+       once and carry on with al-Husary, which is the set every surah has */
+    function kidsFallback(first) {
+      if (kidsSet !== "husary") {
+        kidsSet = "husary"; LS.set("quran-kids-set", "husary"); syncKidsSet();
+        toast(ar ? "تلاوة المنشاوي مش متاحة دلوقتي — بنكمل بالحصري المعلّم" : "al-Minshawi is not available right now — continuing with al-Husary");
+        probeAudio(kidsAudioUrl(first), function () { startRepeat(kidsCfg, true); }, function () {
+          toast(ar ? "التلاوة المعلّمة مش متاحة دلوقتي" : "The teaching recitation is not available right now");
+        });
+        return;
+      }
+      toast(ar ? "التلاوة المعلّمة مش متاحة دلوقتي" : "The teaching recitation is not available right now");
+    }
     kp.innerHTML =
       '<div class="rp-row"><span class="rp-l">' + (ar ? "الآيات" : "Verses") + "</span>" +
         kchip("one", ar ? "آية واحدة" : "One verse", kidsCfg.mode) +
@@ -1857,7 +1889,9 @@
         kchip("2", num(2), String(kidsCfg.count)) + kchip("3", num(3), String(kidsCfg.count)) +
         kchip("5", num(5), String(kidsCfg.count)) + kchip("10", num(10), String(kidsCfg.count)) +
         '<input id="kpCount" type="text" inputmode="numeric" value="' + num(kidsCfg.count || 3) + '"></div>' +
-      '<div class="rp-row rp-note">' + (ar ? "التلاوة المعلّمة — الحصري المعلم" : "The teaching recitation — al-Husary al-Mu'allim") + "</div>" +
+      '<div class="rp-row"><span class="rp-l">' + (ar ? "التلاوة" : "Recitation") + "</span>" +
+        kset("husary", ar ? "الحصري المعلّم" : "al-Husary al-Mu'allim") +
+        kset("minshawi", ar ? "المنشاوي مع ترديد الأطفال" : "al-Minshawi with children repeating") + "</div>" +
       '<div class="rp-row rp-actions"><button type="button" class="rp-go" id="kpStart">' + (ar ? "ابدأ التكرار" : "Start repeating") + "</button>" +
         '<button type="button" class="rp-x" id="kpCancel">' + (ar ? "إلغاء" : "Cancel") + "</button></div>";
     box.appendChild(kp);
@@ -1865,6 +1899,15 @@
       kp.hidden = !kp.hidden; kb.classList.toggle("is-open", !kp.hidden);
       if (!kp.hidden) { p.hidden = true; b.classList.remove("is-open"); }
       document.body.classList.toggle("rep-open", !kp.hidden);
+    });
+    Array.prototype.forEach.call(kp.querySelectorAll(".kp-s"), function (c) {
+      c.addEventListener("click", function () {
+        var v = c.getAttribute("data-s");
+        if (!KIDS_SETS[v] || v === kidsSet) return;
+        kidsSet = v; LS.set("quran-kids-set", v);
+        Array.prototype.forEach.call(kp.querySelectorAll(".kp-s"), function (x) { x.classList.toggle("on", x === c); });
+        if (repeatState) startRepeat(kidsCfg, true);   /* switch mid-run, same range */
+      });
     });
     Array.prototype.forEach.call(kp.querySelectorAll(".kp-b"), function (c) {
       c.addEventListener("click", function () {
@@ -1900,9 +1943,7 @@
       var keys = repKeys(kidsCfg);
       if (!keys.length) return;
       var first = keys[0];
-      probeAudio(kidsAudioUrl(first), function () { startRepeat(kidsCfg, true); }, function () {
-        toast(ar ? "التلاوة المعلّمة مش متاحة للسورة دي" : "The teaching recitation is not available for this surah");
-      });
+      probeAudio(kidsAudioUrl(first), function () { startRepeat(kidsCfg, true); }, function () { kidsFallback(first); });
     });
     document.getElementById("kpNums").hidden = kidsCfg.mode === "one";
     /* if the file disappears mid-run, say so instead of falling back to another reciter */
@@ -1911,7 +1952,8 @@
       audioEl.addEventListener("error", function () {
         if (!kidsMode || !repeatState) return;
         repeatState = null; hideRepInd(); stopRepTimer();
-        toast((settings.lang || "ar") !== "en" ? "التلاوة المعلّمة مش متاحة للسورة دي" : "The teaching recitation is not available for this surah");
+        var ks = repKeys(kidsCfg);
+        kidsFallback(ks[0] || repKeys({ mode: "one", from: 1, to: 1 })[0]);
       });
     }
   }
