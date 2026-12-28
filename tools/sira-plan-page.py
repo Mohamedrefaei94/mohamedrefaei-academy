@@ -131,8 +131,11 @@ def image_for(n, published, old_to_new, done_new, unit=None):
     # the page's subject, until the new lesson replaces it
     if n in done_new and os.path.exists(os.path.join(SIRA, "lesson-%02d" % n, "index.html")):
         cover = "images/lesson-%02d.jpg" % n
-        if os.path.exists(os.path.join(SIRA, cover)):
-            return cover
+        full = os.path.join(SIRA, cover)
+        if os.path.exists(full):
+            # a content hash in the URL, so a replaced picture is never served from cache
+            h = hashlib.md5(io.open(full, "rb").read()).hexdigest()[:8]
+            return "%s?v=%s" % (cover, h)
     own = "images/card-%02d.jpg" % n
     full = os.path.join(SIRA, own)
     if os.path.exists(full):
