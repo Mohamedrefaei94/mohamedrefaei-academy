@@ -229,7 +229,61 @@ img{max-width:100%;height:auto}
 h1,h2,h3{overflow-wrap:anywhere}
 body{overflow-x:hidden}
 </style>
-</head><body><div class="wrap">
+<style>
+/* ---- the academy header, kept apart from the page's own styles ---- */
+header.site{background:#092b24;color:#fff;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;position:relative;z-index:10}
+header.site .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#d6ad58;font-weight:bold;font-size:22px;line-height:1}
+header.site .logo-mark{height:52px;width:52px;border-radius:50%;object-fit:cover;background:#0d3a30}
+header.site .logo-text{display:flex;flex-direction:column;line-height:1.02;gap:2px}
+header.site .logo-text .lg-academy{font-size:.80em;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
+header.site .logo-text .lg-name{font-family:"Great Vibes","Segoe Script","Brush Script MT",cursive;font-size:1.12em;font-weight:400;color:#d6ad58;direction:ltr}
+header.site nav{position:static;display:flex;gap:14px;flex-wrap:wrap;align-items:center;background:none;border:0;margin:0;padding:0;overflow:visible;justify-content:center}
+header.site nav a{color:#fff;text-decoration:none;font-size:16px;background:none;border:0;border-radius:0;padding:0;white-space:nowrap}
+header.site nav a:hover{color:#d6ad58}
+header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9px;padding:8px 14px;font-weight:bold;font-size:15px;cursor:pointer;font-family:inherit}
+@media(max-width:640px){
+  header.site{padding:12px 5%;justify-content:center;text-align:center}
+  header.site .logo{font-size:15px;gap:8px}
+  header.site .logo-mark{height:38px;width:38px;flex:0 0 38px}
+  header.site .logo-text .lg-academy{font-size:11px;letter-spacing:.09em;white-space:nowrap}
+  header.site .logo-text .lg-name{font-size:15px;white-space:nowrap}
+  header.site nav a{font-size:14px}
+  header.site nav{gap:10px}
+}
+</style>
+<style id="mind-css">
+.mind{margin:26px 0 10px;border:1px solid #e3ddcd;border-radius:14px;background:#fbfaf6;padding:6px 16px 12px}
+.mind h2.mindh{margin:10px 0 4px;font-size:20px;color:#092b24;border:0;padding:0}
+.mind h2.mindh .ar-lbl{display:block;font-family:"Scheherazade New",serif;font-size:23px;color:#092b24}
+.mind h2.mindh .en-lbl{display:block;font:700 14px/1.5 Arial,sans-serif;color:#8a7b52;letter-spacing:.4px;text-transform:uppercase;margin-top:2px}
+.mind ol.mindlist{list-style:none;margin:6px 0 0;padding:0;counter-reset:mq}
+.mind ol.mindlist>li{counter-increment:mq;position:relative;padding:14px 0 12px 0;border-top:1px solid #e9e3d6}
+.mind ol.mindlist>li:first-child{border-top:0}
+.mind ol.mindlist>li:before{content:counter(mq);position:absolute;top:14px;inset-inline-start:0;width:26px;height:26px;border-radius:50%;background:#092b24;color:#fff;font:700 14px/26px Arial,sans-serif;text-align:center}
+.mind ol.mindlist>li>*{margin-inline-start:38px;margin-left:0}
+.mind .q-ar,.mind .a-ar{font-family:"Scheherazade New",serif;font-size:20px;line-height:1.95;direction:rtl;text-align:right;margin:0 0 2px}
+.mind .q-ar{color:#092b24}
+.mind .a-ar{color:#3c4a45}
+.mind .q-en,.mind .a-en{font:400 14px/1.6 Arial,sans-serif;color:#4a5a54;margin:0 0 8px;direction:ltr;text-align:left}
+.mind .a-en{color:#6a7a74}
+.mind .mref{display:none}
+.mind .saw{white-space:nowrap;display:inline-block}
+</style>
+</head><body>
+<header class="site">
+  <a class="logo" href="/#home" aria-label="ELREFAEI ACADEMY - home">
+    <img class="logo-mark" src="/assets/logo-mark.webp" alt="" width="512" height="512">
+    <span class="logo-text"><span class="lg-academy">ELREFAEI ACADEMY</span><span class="lg-name">Imam Mohamed Refaei</span></span>
+  </a>
+  <nav>
+    <a href="/islamic">Islamic Studies</a>
+    <a href="/arabic">Learn Arabic</a>
+    <a href="/books">Library</a>
+    <a href="/games">Games</a>
+    <a href="/#contact">Contact</a>
+    <button class="lang-btn" onclick="location.href='/'">Home</button>
+  </nav>
+</header><div class="wrap">
 <a class="back" href="../index.html">← Back to lessons</a>
 <h1>١١٨. تَبُوكُ: غَزْوَةُ الْعُسْرَةِ</h1>
 <p class="en"><span class="en-lbl">Lesson 118 · Unit 7: From Tabuk to the Farewell</span></p>
@@ -620,7 +674,7 @@ body{overflow-x:hidden}
 </ul>
 <div class="pcfoot"><img class="pcphoto" src="../images/imam.jpg" alt="Imam Mohamed Refaei"><div class="pcid"><div class="pcsig">Imam Mohamed Refaei</div><button class="pcshare" type="button" data-share><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16.1c-.8 0-1.5.3-2 .8l-7-4.1c.1-.3.1-.5.1-.8s0-.5-.1-.8l7-4.1c.5.5 1.2.8 2 .8 1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3c0 .3 0 .5.1.8l-7 4.1c-.5-.5-1.2-.8-2-.8-1.7 0-3 1.3-3 3s1.3 3 3 3c.8 0 1.5-.3 2-.8l7 4.1c-.1.3-.1.5-.1.8 0 1.7 1.3 3 3 3s3-1.3 3-3-1.3-3-3-3z"/></svg><span>Share this card with other parents</span></button><button class="pcshare pcshare-copy" type="button" data-share="copy">Copy link</button><p class="pcshareline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16.1c-.8 0-1.5.3-2 .8l-7-4.1c.1-.3.1-.5.1-.8s0-.5-.1-.8l7-4.1c.5.5 1.2.8 2 .8 1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3c0 .3 0 .5.1.8l-7 4.1c-.5-.5-1.2-.8-2-.8-1.7 0-3 1.3-3 3s1.3 3 3 3c.8 0 1.5-.3 2-.8l7 4.1c-.1.3-.1.5-.1.8 0 1.7 1.3 3 3 3s3-1.3 3-3-1.3-3-3-3z"/></svg><span>mohamedrefaei.com · Lesson 118</span></p></div></div>
 </section>
-<a class="dl" href="lesson-118.pdf" download>Download PDF</a>
+<section class="mind" id="mind"><h2 class="mindh"><span class="ar-lbl">أَسْئِلَةٌ عَقْلِيَّة</span><span class="en-lbl">Questions the mind asks</span></h2><ol class="mindlist"><li><p class="q-ar" lang="ar" dir="rtl">كَيْفَ يَكُونُ الرُّجُوعُ بِلَا قِتَالٍ نَصْرًا كَامِلًا؟</p><p class="q-en" dir="ltr">How is a return without fighting a complete victory?</p><p class="a-ar" lang="ar" dir="rtl">الْحَرْبُ لَيْسَتْ مَقْصُودَةً لِذَاتِهَا، بَلْ لِتَحْقِيقِ الْأَمْنِ وَإِقَامَةِ الْحَقِّ. وَفِي تَبُوكَ خَرَجَ ثَلَاثُونَ أَلْفًا فِي عُسْرَةٍ شَدِيدَةٍ، فَلَمَّا بَلَغُوا الْأَرْضَ وَجَدُوا الرُّعْبَ قَدْ سَبَقَهُمْ، فَتَفَرَّقَ الْعَدُوُّ، وَصَالَحَ أَهْلُ تِلْكَ الْأَرْضِ عَلَى الْجِزْيَةِ، وَأَمِنَتِ الطُّرُقُ. فَحَصَلَ الْمَقْصُودُ كُلُّهُ بِلَا قَتْلٍ وَلَا خَسَارَةٍ، وَهَذَا أَكْمَلُ مِنْ قِتَالٍ يَذْهَبُ فِيهِ الرِّجَالُ ثُمَّ يَبْقَى مَا بَعْدَهُ. وَالْعَاقِلُ يَعْرِفُ أَنَّ النَّصْرَ هُوَ بُلُوغُ الْغَرَضِ، لَا كَثْرَةُ الْجِرَاحِ.</p><p class="a-en" dir="ltr">War is not an aim in itself but for achieving safety and establishing right. At Tabuk thirty thousand went out in severe hardship; when they reached the land they found dread had preceded them, the enemy dispersed, the people of that land made peace for the jizyah, and the roads became safe. The whole aim was achieved with no killing and no loss, and that is more complete than a battle in which men perish and its aftermath remains. A wise person knows victory is reaching the goal, not the abundance of wounds.</p></li><li><p class="q-ar" lang="ar" dir="rtl">لِمَاذَا كَانَ الصِّدْقُ أَشَدَّ عَلَى كَعْبٍ مِنَ الْكَذِبِ، وَمَعَ ذَلِكَ نَجَا بِهِ؟</p><p class="q-en" dir="ltr">Why was truthfulness harder for Ka&#x27;b than lying, yet he was saved by it?</p><p class="a-ar" lang="ar" dir="rtl">لَوْ كَذَبَ كَعْبٌ لَاعْتَذَرَ بِعُذْرٍ ظَاهِرٍ وَنَجَا مِنَ الِاجْتِنَابِ فِي الْحَالِ، وَلَكِنَّهُ كَانَ يَعْلَمُ أَنَّ النَّبِيَّ ﷺ يُخْبَرُ بِالْوَحْيِ، فَيَكُونُ كَذِبُهُ طَعْنًا فِي الدِّينِ وَفِي نَفْسِهِ. فَاخْتَارَ الصِّدْقَ الْمُرَّ، فَأُمِرَ الْمُسْلِمُونَ بِاجْتِنَابِهِ خَمْسِينَ لَيْلَةً، حَتَّى ضَاقَتْ عَلَيْهِ الْأَرْضُ، ثُمَّ نَزَلَ قَوْلُهُ تَعَالَى فِيهِ وَفِي صَاحِبَيْهِ. فَكَانَ الصِّدْقُ أَشَدَّ فِي أَيَّامِهِ، وَأَبْقَى فِي عَاقِبَتِهِ: تَابَ اللهُ عَلَيْهِ، وَبَقِيَ حَدِيثُهُ يُقْرَأُ إِلَى يَوْمِ الْقِيَامَةِ. وَالْكَذِبُ يُنْجِي سَاعَةً وَيَقْتُلُ صَاحِبَهُ بَعْدَهَا.</p><p class="a-en" dir="ltr">Had Ka&#x27;b lied he would have offered a plausible excuse and escaped the shunning at once, but he knew the Prophet is informed by revelation, so his lie would be a blow to the religion and to himself. He chose the bitter truth, so the Muslims were ordered to shun him fifty nights until the earth seemed narrow to him, then His word came down about him and his two companions. Truthfulness was harder in its days and more lasting in its outcome: Allah accepted his repentance, and his story is recited to the Day of Resurrection. A lie saves an hour and kills its owner after it.</p></li><li><p class="q-ar" lang="ar" dir="rtl">مَا الَّذِي يَجْعَلُ الْمُنَافِقَ يُخْفِي نِفَاقَهُ وَهُوَ يَرَى النَّبِيَّ ﷺ؟</p><p class="q-en" dir="ltr">What makes a hypocrite hide his hypocrisy while he sees the Prophet?</p><p class="a-ar" lang="ar" dir="rtl">الْمُنَافِقُ يُخْفِي نِفَاقَهُ لِأَنَّهُ يَخَافُ النَّاسَ وَلَا يَخَافُ اللهَ، فَهُوَ يَحْسِبُ أَنَّ الْأَمْرَ يَدُورُ عَلَى الْقُوَّةِ الظَّاهِرَةِ لَا عَلَى الْوَحْيِ. وَلِذَلِكَ ظَهَرَ نِفَاقُهُمْ فِي تَبُوكَ: تَخَلَّفُوا، وَثَبَّطُوا، وَسَخِرُوا، وَحَاوَلُوا الْفَتْكَ عِنْدَ الْعَقَبَةِ، وَبَنَوْا مَسْجِدَ الضِّرَارِ. وَكُلَّمَا اشْتَدَّ الْأَمْرُ انْكَشَفُوا أَكْثَرَ، حَتَّى فَضَحَهُمُ اللهُ فِي كِتَابِهِ. وَفِي هَذَا أَنَّ الشِّدَّةَ نِعْمَةٌ لِأَنَّهَا تُخْرِجُ الْمُخْفِيَ إِلَى الْعَلَنِ، فَيُعْرَفُ مَنْ يُعْتَمَدُ عَلَيْهِ.</p><p class="a-en" dir="ltr">A hypocrite hides his hypocrisy because he fears people and does not fear Allah, imagining the matter turns on visible power, not on revelation. So their hypocrisy appeared at Tabuk: they stayed behind, held people back, mocked, tried to kill the Prophet at the pass, and built the mosque of harm. The harder the matter, the more they were exposed, until Allah disgraced them in His Book. In it: hardship is a blessing because it brings the hidden into the open, so it becomes known who can be relied on.</p></li></ol></section>
 <footer><span class="en-lbl">Unit 7: From Tabuk to the Farewell · Lesson 118 of 340</span></footer>
 </section>
 <section class="contact"><div class="cbar"><span class="barar">تَوَاصَلْ مَعَ الشَّيْخ</span><span class="baren">Contact the Sheikh</span></div><img class="cimg2" src="../images/imam.jpg" alt="Imam Mohamed Refaei"><p class="cname">Imam Mohamed Refaei</p><a class="clink g" href="https://wa.me/201111941145" target="_blank" rel="noopener"><p class="t1">WhatsApp: +20 111 194 1145</p><p class="t2">وَاتْسَاب</p><p class="t3">https://wa.me/201111941145</p></a><a class="clink b" href="https://mohamedrefaei.com" target="_blank" rel="noopener"><p class="t1">Website and lesson booking</p><p class="t2">الْمَوْقِع وَحَجْز الدُّرُوس</p><p class="t3">https://mohamedrefaei.com</p></a><a class="clink p" href="https://linktr.ee/Imammohamedrefaei" target="_blank" rel="noopener"><p class="t1">All my pages</p><p class="t2">كُلُّ صَفَحَاتِي</p><p class="t3">https://linktr.ee/Imammohamedrefaei</p></a><p class="cend">نَسْأَلُ اللهَ أَنْ يَنْفَعَ بِهِ<p class="en-p" dir="ltr">May Allah make it of benefit.</p></p></section>
