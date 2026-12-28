@@ -14,10 +14,13 @@
   };
 
   var settings = Object.assign({
-    size: 0, font: "kfgqpc", script: "auto", wbw: true, lit: true, night: false, tajweed: false, lang: "en", trans: 20, reciter: 123, tafsir: 169, langChosen: false, prevTrans: 20, sizeLevel: 0, tr: true
+    size: 0, font: "kfgqpc", script: "uthmani", wbw: true, lit: true, night: false, tajweed: false, lang: "en", trans: 20, reciter: 123, tafsir: 169, langChosen: false, prevTrans: 20, sizeLevel: 0, tr: true
   }, LS.get("quran-settings", {}));
 
   function saveSettings() { LS.set("quran-settings", settings); }
+  // Older builds tied the script to the interface language; anything but an explicit
+  // IndoPak choice now reads as Uthmani.
+  if (settings.script !== "indopak") settings.script = "uthmani";
 
   // Four text sizes for the mushaf text, the last one for weak eyesight.
   var SIZES = [30, 38, 50, 66];
@@ -76,9 +79,11 @@
     // The script is an explicit choice: auto follows the interface language (IndoPak for
     // Urdu), Uthmani and IndoPak force one. English and Arabic stay Uthmani unless the
     // reader picks IndoPak on purpose.
-    var wantIp = settings.script === "indopak" || (settings.script !== "uthmani" && settings.lang === "ur");
+    // IndoPak is shown only when the reader picks it in Settings. The interface
+    // language never changes the script, so an Urdu reader still sees Uthmani.
+    var wantIp = settings.script === "indopak";
     document.body.classList.toggle("ip", wantIp);
-    var scrSel = document.getElementById("setScript"); if (scrSel) scrSel.value = settings.script || "auto";
+    var scrSel = document.getElementById("setScript"); if (scrSel) scrSel.value = wantIp ? "indopak" : "uthmani";
     var ipb = document.getElementById("ipBadge");
     if (ipb) ipb.hidden = !wantIp;
     var w = document.getElementById("setWbw"); if (w) w.checked = !!settings.wbw;
@@ -2375,10 +2380,10 @@
       if (frow && !document.getElementById("setScript")) {
         var srow = document.createElement("label");
         srow.className = "row";
-        srow.innerHTML = '<span data-i18n="scriptLbl">' + t("scriptLbl") + '</span><select id="setScript"><option value="auto">' + t("scrAuto") + '</option><option value="uthmani">Uthmani</option><option value="indopak">IndoPak</option></select>';
+        srow.innerHTML = '<span data-i18n="scriptLbl">' + t("scriptLbl") + '</span><select id="setScript"><option value="uthmani">Uthmani</option><option value="indopak">IndoPak</option></select>';
         frow.parentNode.parentNode.insertBefore(srow, frow.parentNode.nextSibling);
         var sel = document.getElementById("setScript");
-        sel.value = settings.script || "auto";
+        sel.value = settings.script === "indopak" ? "indopak" : "uthmani";
         sel.addEventListener("change", function () { settings.script = sel.value; saveSettings(); applySettings(); });
       }
       var qbarEl = document.getElementById("qbar");
