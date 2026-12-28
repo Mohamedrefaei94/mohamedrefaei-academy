@@ -137,9 +137,9 @@
     wrap.style.cssText="position:fixed;inset:0;background:#00000080;z-index:1200;display:flex;align-items:flex-end;justify-content:center";
     var box=document.createElement("div");
     box.style.cssText="background:#faf8f1;color:#092b24;width:100%;max-width:520px;border-radius:16px 16px 0 0;padding:18px 18px 84px;box-shadow:0 -10px 40px #0006;font:15px/1.7 Arial;direction:ltr;text-align:left";
-    function row(txt){
+    function row(n,txt){
       return '<div style="display:flex;align-items:flex-start;gap:10px;background:#efe9d8;border-radius:10px;padding:10px 12px;margin-bottom:8px">'+
-        '<span style="flex:0 0 auto;width:22px;height:22px;border-radius:6px;background:#092b24;color:#d6ad58;font:bold 12px Arial;display:flex;align-items:center;justify-content:center">'+'</span>'+
+        '<span style="flex:0 0 auto;width:22px;height:22px;border-radius:6px;background:#092b24;color:#d6ad58;font:bold 12px Arial;display:flex;align-items:center;justify-content:center">'+n+'</span>'+
         '<span>'+txt+'</span></div>';
     }
     box.innerHTML=
@@ -148,10 +148,10 @@
       '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#d6ad58" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M8 8l4-4 4 4"/><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span>'+
       '<b style="font-size:17px">Add the app to your home screen</b></div>'+
       '<div style="margin-bottom:12px">On Android you install it from Chrome:</div>'+
-      row('1. Open <b>mohamedrefaei.com</b> in Chrome.')+
-      row('2. Tap the <b>three dots</b> at the top right of Chrome.')+
-      row('3. Tap <b>Install app</b> (on some phones: <b>Add to Home screen</b>).')+
-      row('4. Confirm <b>Install</b>. The icon appears on your home screen and opens without the browser bar.')+
+      row('1','1. Open <b>mohamedrefaei.com</b> in Chrome.')+
+      row('2','2. Tap the <b>three dots</b> at the top right of Chrome.')+
+      row('3','3. Tap <b>Install app</b> (on some phones: <b>Add to Home screen</b>).')+
+      row('4','4. Confirm <b>Install</b>. The icon appears on your home screen and opens without the browser bar.')+
       '<div style="margin:6px 0 14px;font-size:14px;color:#4a5a54">If Chrome shows neither option, the app is already installed: open it from your home screen.</div>'+
       '<button id="mhInstallClose" style="width:100%;border:0;border-radius:10px;background:#092b24;color:#faf8f1;font:bold 16px Arial;padding:13px;cursor:pointer">Got it</button>';
     wrap.appendChild(box);
