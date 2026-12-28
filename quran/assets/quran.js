@@ -548,7 +548,7 @@
       playSurah: "تشغيل السورة", noAudio: "التلاوة غير متاحة لهذا القارئ",
       tapPlay: "اضغط تشغيل مرة أخرى لبدء الصوت", saved: "تم الحفظ", removed: "تم حذف الحفظ",
       copied: "تم النسخ", linkCopied: "تم نسخ الرابط", wbwOn: "الترجمة تحت كل كلمة: ظاهرة",
-      trHide: "إخفاء الترجمة", trShow: "إظهار الترجمة", trHidden: "الترجمة مخفية", trShown: "الترجمة ظاهرة",
+      trHide: "إخفاء الترجمة", trShow: "إظهار الترجمة", trShowLbl: "إظهار الترجمة", trHidden: "الترجمة مخفية", trShown: "الترجمة ظاهرة",
       shareVerse: "مشاركة الآية", copyVerse: "نسخ الآية", bmVerse: "حفظ الآية", playVerse: "تشغيل الآية",
       wbwOff: "الترجمة تحت كل كلمة: مخفية", reciterNow: "القارئ: ",
       moreLink: "نسخ رابط الآية", moreCopy: "نسخ الآية مع الترجمة", morePlay: "تشغيل من هذه الآية",
@@ -571,7 +571,7 @@
       playSurah: "Play this surah", noAudio: "No recitation for this reciter",
       tapPlay: "Tap play again to start the audio", saved: "Bookmarked", removed: "Bookmark removed",
       copied: "Copied", linkCopied: "Link copied", wbwOn: "Word by word: on",
-      trHide: "Hide the translation", trShow: "Show the translation", trHidden: "Translation hidden", trShown: "Translation shown",
+      trHide: "Hide the translation", trShow: "Show the translation", trShowLbl: "Show translation", trHidden: "Translation hidden", trShown: "Translation shown",
       shareVerse: "Share", copyVerse: "Copy the verse", bmVerse: "Bookmark", playVerse: "Play from this verse",
       wbwOff: "Word by word: off", reciterNow: "Reciter: ",
       moreLink: "Copy link", moreCopy: "Copy with translation", morePlay: "Play from this verse",
@@ -594,7 +594,7 @@
       playSurah: "سورت چلائیں", noAudio: "اس قاری کی تلاوت دستیاب نہیں",
       tapPlay: "صوت شروع کرنے کے لیے دوبارہ پلے دبائیں", saved: "محفوظ ہو گیا", removed: "محفوظات سے ہٹا دیا",
       copied: "کاپی ہو گیا", linkCopied: "لنک کاپی ہو گیا", wbwOn: "لفظ بہ لفظ: آن",
-      trHide: "ترجمہ چھپائیں", trShow: "ترجمہ دکھائیں", trHidden: "ترجمہ چھپا ہوا ہے", trShown: "ترجمہ دکھائی ہے",
+      trHide: "ترجمہ چھپائیں", trShow: "ترجمہ دکھائیں", trShowLbl: "ترجمہ دکھائیں", trHidden: "ترجمہ چھپا ہوا ہے", trShown: "ترجمہ دکھائی ہے",
       shareVerse: "آیت شیئر کریں", copyVerse: "آیت کاپی کریں", bmVerse: "آیت محفوظ کریں", playVerse: "آیت چلائیں",
       wbwOff: "لفظ بہ لفظ: آف", reciterNow: "قاری: ",
       moreLink: "آیت کا لنک کاپی کریں", moreCopy: "آیت اور ترجمہ کاپی کریں", morePlay: "اسی آیت سے چلائیں",
@@ -2369,7 +2369,7 @@
       if (tsel && tsel.parentNode && !document.getElementById("setTr")) {
         var lab = document.createElement("label");
         lab.className = "row";
-        lab.innerHTML = '<span data-i18n="translation">' + t("translation") + '</span><input type="checkbox" id="setTr">';
+        lab.innerHTML = '<span data-i18n="trShowLbl">' + t("trShowLbl") + '</span><input type="checkbox" id="setTr">';
         tsel.parentNode.parentNode.insertBefore(lab, tsel.parentNode);
         var box = document.getElementById("setTr");
         box.checked = !!settings.tr;
