@@ -24,7 +24,7 @@
     var st = document.createElement("style");
     st.id = "pdfvStyle";
     st.textContent =
-      ".pdfv{margin:16px 0 6px;border:1px solid #e3ddcd;border-radius:12px;background:#f7f5f2;overflow:hidden}" +
+      ".pdfv{margin:16px 0 6px;direction:ltr;text-align:left;border:1px solid #e3ddcd;border-radius:12px;background:#f7f5f2;overflow:hidden}" +
       ".pdfv-bar{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px 10px;background:#092b24;color:#faf8f1;font:14px/1.2 Arial,Helvetica,sans-serif}" +
       ".pdfv-bar .g{display:flex;align-items:center;gap:4px}" +
       ".pdfv-bar button{border:1px solid #ffffff33;background:#12483c;color:#faf8f1;border-radius:7px;min-width:34px;height:30px;font:15px/1 Arial;cursor:pointer;padding:0 8px}" +
@@ -49,8 +49,9 @@
 
     var wrap = document.createElement("div");
     wrap.className = "pdfv";
+    wrap.setAttribute("dir", "ltr");
     wrap.innerHTML =
-      '<div class="pdfv-bar">' +
+      '<div class="pdfv-bar" dir="ltr">' +
         '<div class="g">' +
           '<button type="button" data-a="prev" aria-label="Previous page">&#8249;</button>' +
           '<span class="p"><b data-p>1</b> / <span data-t>–</span></span>' +
