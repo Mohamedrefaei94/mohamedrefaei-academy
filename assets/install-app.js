@@ -18,7 +18,7 @@
     }catch(e){}
     return false;
   }
-  function sheet(){
+  function iosSheet(){
     var old=document.getElementById("mhInstallSheet");if(old)old.remove();
     var ar=false;
     var wrap=document.createElement("div");
@@ -51,6 +51,43 @@
     document.body.appendChild(wrap);
     wrap.addEventListener("click",function(e){if(e.target===wrap)wrap.remove();});
     document.getElementById("mhInstallClose").onclick=function(){wrap.remove();};
+  }
+  function isAndroid(){
+    var ua=navigator.userAgent||"";
+    return /Android/i.test(ua);
+  }
+  function androidSheet(){
+    var old=document.getElementById("mhInstallSheet");if(old)old.remove();
+    var wrap=document.createElement("div");
+    wrap.id="mhInstallSheet";
+    wrap.style.cssText="position:fixed;inset:0;background:#00000080;z-index:1200;display:flex;align-items:flex-end;justify-content:center";
+    var box=document.createElement("div");
+    box.style.cssText="background:#faf8f1;color:#092b24;width:100%;max-width:520px;max-height:88vh;overflow:auto;border-radius:18px 18px 0 0;padding:20px 18px 26px;box-shadow:0 -10px 40px #0006;font:16.5px/1.75 Arial,Helvetica,sans-serif;direction:ltr;text-align:left";
+    function row(n,txt){
+      return '<div style="display:flex;align-items:flex-start;gap:10px;background:#efe9d8;border-radius:10px;padding:10px 12px;margin-bottom:8px">'+
+        '<span style="flex:0 0 auto;width:22px;height:22px;border-radius:6px;background:#092b24;color:#d6ad58;font:bold 12px Arial;display:flex;align-items:center;justify-content:center">'+n+'</span>'+
+        '<span>'+txt+'</span></div>';
+    }
+    box.innerHTML=
+      '<div style="display:flex;align-items:center;gap:10px;margin-bottom:6px">'+
+      '<span style="width:38px;height:38px;border-radius:10px;background:#092b24;display:inline-flex;align-items:center;justify-content:center">'+
+      '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#d6ad58" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M8 8l4-4 4 4"/><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span>'+
+      '<b style="font-size:21px">Add the app to your home screen</b></div>'+
+      '<div style="margin:4px 0 14px;font-size:16px;color:#4a5a54">On Android you install it from Chrome:</div>'+
+      row('1','1. Open <b>mohamedrefaei.com</b> in Chrome.')+
+      row('2','2. Tap the <b>three dots</b> at the top right of Chrome.')+
+      row('3','3. Tap <b>Install app</b> (on some phones: <b>Add to Home screen</b>).')+
+      row('4','4. Confirm <b>Install</b>. The icon appears on your home screen and opens without the browser bar.')+
+      '<div style="margin:6px 0 12px;font-size:15.5px;color:#4a5a54">If Chrome shows neither option, the app is already installed: open it from your home screen.</div>'+
+      '<button id="mhInstallClose" style="width:100%;border:0;border-radius:12px;background:#092b24;color:#faf8f1;font:bold 17px Arial;padding:15px;cursor:pointer">Got it</button>';
+    wrap.appendChild(box);
+    document.body.appendChild(wrap);
+    wrap.addEventListener("click",function(e){if(e.target===wrap)wrap.remove();});
+    document.getElementById("mhInstallClose").onclick=function(){wrap.remove();};
+  }
+  function sheet(){
+    if(isAndroid()){ androidSheet(); return; }
+    iosSheet();
   }
   function footerButton(){
     if(document.querySelector("[data-ea-install]"))return;
