@@ -1337,7 +1337,7 @@
   var VISIBLE_TABS = [];   // every tab lives in the ⋯ menu; the row under the ayah stays empty
   /* Order of the "more" list. Every section is listed here in the order the
      sheikh set; a section only appears once it is actually built. */
-  var MORE_ORDER = ["tafsir", "trans", "wbw", "similar", "tadabbur", "study", "asbab", "ahkam", "amthal", "topics", "waqf", "gharib", "similar", "card", "plan"];
+  var MORE_ORDER = ["tafsir", "trans", "wbw", "similar", "tadabbur", "study", "asbab", "ahkam", "topics", "waqf", "gharib", "similar", "card", "plan"];
   var TAB_ICON = {
     study: '<path d="M4 19.5l1.6-4.6L15.8 4.7a1.8 1.8 0 0 1 2.5 0l1 1a1.8 1.8 0 0 1 0 2.5L9.1 18.4z"/><path d="M14.6 6.1l3.3 3.3"/>',
     asbab: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4.5l3 1.8"/>',
@@ -1411,14 +1411,6 @@
           if (ayah) openAhkam(ayah, ayah.querySelector(".ay-panel"), hk);
         });
         tabs.appendChild(hk);
-      }
-      if (!tabs.querySelector('[data-t="amthal"]')) {
-        var am = addTab(tabs, "amthal");
-        am.addEventListener("click", function () {
-          var ayah = am.closest(".ayah");
-          if (ayah) openAmthal(ayah, ayah.querySelector(".ay-panel"), am);
-        });
-        tabs.appendChild(am);
       }
       if (!tabs.querySelector('[data-t="topics"]')) {
         var tp = addTab(tabs, "topics");
