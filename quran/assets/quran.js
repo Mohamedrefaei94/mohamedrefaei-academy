@@ -2144,18 +2144,18 @@
           }).join("") + "</div>";
       }
       bar.innerHTML = html;
-      var row = document.getElementById("rrange"), tg0 = document.getElementById("plTog");
+      var row = document.getElementById("rrange"), tg0 = bar.querySelector("#plTog");
       if (row) Array.prototype.forEach.call(row.querySelectorAll("#plTog,#plList"), function (n) { n.remove(); });
       if (row && tg0) {
         tg0.className = "pl-tog rr-b";
         row.appendChild(tg0);
-        var l0 = document.getElementById("plList");
+        var l0 = bar.querySelector("#plList");
         if (l0) row.appendChild(l0);
       }
       bar.hidden = !bar.querySelector(".pl-go");
       var g = document.getElementById("plGo");
       if (g && p) g.addEventListener("click", function () { goAyah(p.a); });
-      var tg = document.getElementById("plTog");
+      var tg = bar.querySelector("#plTog");
       if (tg) tg.addEventListener("click", function () {
         var l = document.getElementById("plList");
         if (l) l.hidden = !l.hidden;
