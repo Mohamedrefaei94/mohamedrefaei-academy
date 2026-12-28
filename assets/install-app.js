@@ -12,8 +12,17 @@
     [].forEach.call(document.querySelectorAll("[data-ea-install]"),function(b){b.style.display="none";});
   });
   var INST_KEY="ea-app-installed";
-  function markInstalled(v){try{ if(v)localStorage.setItem(INST_KEY,"1"); else localStorage.removeItem(INST_KEY); }catch(e){}}
-  function flagInstalled(){try{ return localStorage.getItem(INST_KEY)==="1"; }catch(e){ return false; }}
+  function markInstalled(v){try{ if(v)localStorage.setItem(INST_KEY,String(Date.now())); else localStorage.removeItem(INST_KEY); }catch(e){}}
+  function flagInstalled(){
+    try{
+      var v=localStorage.getItem(INST_KEY);
+      if(!v)return false;
+      if(v==="1")return true;
+      var age=Date.now()-parseInt(v,10);
+      if(!(age>=0)||age>5184000000){ localStorage.removeItem(INST_KEY); return false; }
+      return true;
+    }catch(e){ return false; }
+  }
   function relatedApps(cb){
     try{
       if(navigator.getInstalledRelatedApps){

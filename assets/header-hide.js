@@ -96,8 +96,17 @@
   /* is the app already on the home screen? standalone display, the appinstalled
      flag, or the browser's own list of related installed apps. */
   var INST_KEY="ea-app-installed";
-  function markInstalled(v){try{ if(v)localStorage.setItem(INST_KEY,"1"); else localStorage.removeItem(INST_KEY); }catch(e){}}
-  function flagInstalled(){try{ return localStorage.getItem(INST_KEY)==="1"; }catch(e){ return false; }}
+  function markInstalled(v){try{ if(v)localStorage.setItem(INST_KEY,String(Date.now())); else localStorage.removeItem(INST_KEY); }catch(e){}}
+  function flagInstalled(){
+    try{
+      var v=localStorage.getItem(INST_KEY);
+      if(!v)return false;
+      if(v==="1")return true;                      /* older flag */
+      var age=Date.now()-parseInt(v,10);
+      if(!(age>=0)||age>5184000000){ localStorage.removeItem(INST_KEY); return false; } /* 60 days */
+      return true;
+    }catch(e){ return false; }
+  }
   function relatedApps(cb){
     try{
       if(navigator.getInstalledRelatedApps){
@@ -198,6 +207,7 @@
   });
   window.addEventListener("appinstalled",function(){ markInstalled(true); hideInstall(); });
   if(isStandalone())installBtn.style.display="none";
+  try{ if(/[?&]installed=1/.test(location.search)){ markInstalled(true); hideInstall(); } }catch(e){}
   relatedApps(function(inst){ if(inst)hideInstall(); });
 
   hd.appendChild(core);hd.appendChild(installBtn);hd.appendChild(lang);hd.appendChild(btn);hd.appendChild(panel);
