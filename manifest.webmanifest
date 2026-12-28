@@ -1,9 +1,10 @@
 {
   "name": "Imam Mohamed Refaei",
   "short_name": "ELREFAEI",
-  "description": "Quran, Tajweed, Arabic and Islamic Studies with Imam Mohamed Refaei.",
+  "id": "/",
   "start_url": "/",
   "scope": "/",
+  "description": "Quran, Tajweed, Arabic and Islamic Studies with Imam Mohamed Refaei.",
   "display": "standalone",
   "background_color": "#faf8f1",
   "theme_color": "#092b24",

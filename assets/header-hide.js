@@ -93,6 +93,24 @@
     return false;
   }
   function hideInstall(){if(installBtn.parentNode)installBtn.style.display="none";}
+  /* is the app already on the home screen? standalone display, the appinstalled
+     flag, or the browser's own list of related installed apps. */
+  var INST_KEY="ea-app-installed";
+  function markInstalled(v){try{ if(v)localStorage.setItem(INST_KEY,"1"); else localStorage.removeItem(INST_KEY); }catch(e){}}
+  function flagInstalled(){try{ return localStorage.getItem(INST_KEY)==="1"; }catch(e){ return false; }}
+  function relatedApps(cb){
+    try{
+      if(navigator.getInstalledRelatedApps){
+        navigator.getInstalledRelatedApps().then(function(list){
+          if(list&&list.length){ markInstalled(true); cb(true); return; }
+          if(flagInstalled()&&!isStandalone())markInstalled(false);
+          cb(isStandalone());
+        }).catch(function(){ cb(isStandalone()||flagInstalled()); });
+        return;
+      }
+    }catch(e){}
+    cb(isStandalone()||flagInstalled());
+  }
   function isIOS(){
     var ua=navigator.userAgent||"";
     return /iPad|iPhone|iPod/.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
@@ -165,6 +183,7 @@
     if(_st) window.addEventListener("load",function(){setTimeout(function(){ _st==="android"?androidSheet():shareSheet(); },700);});
   }catch(e){}
   installBtn.addEventListener("click",function(){
+    if(isStandalone()||flagInstalled()){ markInstalled(true); hideInstall(); return; }
     if(deferredPrompt&&deferredPrompt.prompt){
       deferredPrompt.prompt();
       deferredPrompt.userChoice.then(function(){deferredPrompt=null;}).catch(function(){});
@@ -177,8 +196,9 @@
     e.preventDefault();deferredPrompt=e;
     if(!isStandalone())installBtn.style.display="";
   });
-  window.addEventListener("appinstalled",hideInstall);
+  window.addEventListener("appinstalled",function(){ markInstalled(true); hideInstall(); });
   if(isStandalone())installBtn.style.display="none";
+  relatedApps(function(inst){ if(inst)hideInstall(); });
 
   hd.appendChild(core);hd.appendChild(installBtn);hd.appendChild(lang);hd.appendChild(btn);hd.appendChild(panel);
 

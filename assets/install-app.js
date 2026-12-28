@@ -8,9 +8,25 @@
   }
   var deferred=null;
   window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();deferred=e;});
-  window.addEventListener("appinstalled",function(){
+  window.addEventListener("appinstalled",function(){ markInstalled(true);
     [].forEach.call(document.querySelectorAll("[data-ea-install]"),function(b){b.style.display="none";});
   });
+  var INST_KEY="ea-app-installed";
+  function markInstalled(v){try{ if(v)localStorage.setItem(INST_KEY,"1"); else localStorage.removeItem(INST_KEY); }catch(e){}}
+  function flagInstalled(){try{ return localStorage.getItem(INST_KEY)==="1"; }catch(e){ return false; }}
+  function relatedApps(cb){
+    try{
+      if(navigator.getInstalledRelatedApps){
+        navigator.getInstalledRelatedApps().then(function(list){
+          if(list&&list.length){ markInstalled(true); cb(true); return; }
+          if(flagInstalled()&&!standalone())markInstalled(false);
+          cb(standalone());
+        }).catch(function(){ cb(standalone()||flagInstalled()); });
+        return;
+      }
+    }catch(e){}
+    cb(standalone()||flagInstalled());
+  }
   function standalone(){
     try{
       if(window.navigator.standalone)return true;
@@ -99,7 +115,7 @@
     b.type="button";b.setAttribute("data-ea-install","");
     b.style.cssText="margin:14px auto 0;display:flex;align-items:center;gap:9px;border:2px solid #d6ad58;border-radius:999px;background:transparent;color:#faf8f1;font:bold 16px Arial,Helvetica,sans-serif;padding:11px 20px;cursor:pointer";
     b.innerHTML='<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#d6ad58" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M8 8l4-4 4 4"/><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg><span>'+(ar?"ثبّت التطبيق":"Install the app")+'</span>';
-    b.addEventListener("click",function(){ if(deferred&&deferred.prompt){deferred.prompt();deferred=null;return;} sheet(); });
+    b.addEventListener("click",function(){ if(standalone()||flagInstalled()){ markInstalled(true); b.style.display="none"; return; } if(deferred&&deferred.prompt){deferred.prompt();deferred=null;return;} sheet(); });
     host.appendChild(b);
   }
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",footerButton);
@@ -115,6 +131,7 @@
       b.style.cssText=css||"border:1px solid #ffffff33;border-radius:8px;background:#d6ad58;color:#092b24;width:38px;height:34px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0";
       b.innerHTML='<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4 17.5V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1.5"/></svg>';
       b.addEventListener("click",function(){
+        if(standalone()||flagInstalled()){ markInstalled(true); b.style.display="none"; return; }
         if(deferred&&deferred.prompt){deferred.prompt();deferred=null;return;}
         sheet();
       });
