@@ -14,7 +14,7 @@
   };
 
   var settings = Object.assign({
-    size: 0, font: "kfgqpc", script: "uthmani", wbw: true, lit: true, night: false, tajweed: false, lang: "en", trans: 20, reciter: 123, tafsir: 169, langChosen: false, prevTrans: 20, sizeLevel: 0, tr: true
+    size: 0, font: "kfgqpc", script: "auto", wbw: true, lit: true, night: false, tajweed: false, lang: "en", trans: 20, reciter: 123, tafsir: 169, langChosen: false, prevTrans: 20, sizeLevel: 0, tr: true
   }, LS.get("quran-settings", {}));
 
   function saveSettings() { LS.set("quran-settings", settings); }
@@ -73,8 +73,14 @@
     var fsel = document.getElementById("setFont"); if (fsel) fsel.value = settings.font || "kfgqpc";
     var scr = document.getElementById("setScript"); if (scr) scr.value = settings.script || "uthmani";
     // Urdu interface reads the IndoPak script; Arabic and English keep the Uthmani text.
-    var wantIp = settings.lang === "ur";   // IndoPak script is used in Urdu mode only
+    // The script is an explicit choice: auto follows the interface language (IndoPak for
+    // Urdu), Uthmani and IndoPak force one. English and Arabic stay Uthmani unless the
+    // reader picks IndoPak on purpose.
+    var wantIp = settings.script === "indopak" || (settings.script !== "uthmani" && settings.lang === "ur");
     document.body.classList.toggle("ip", wantIp);
+    var scrSel = document.getElementById("setScript"); if (scrSel) scrSel.value = settings.script || "auto";
+    var ipb = document.getElementById("ipBadge");
+    if (ipb) ipb.hidden = !wantIp;
     var w = document.getElementById("setWbw"); if (w) w.checked = !!settings.wbw;
     var lt = document.getElementById("setLit"); if (lt) lt.checked = !!settings.lit;
     var n = document.getElementById("setNight"); if (n) n.checked = !!settings.night;
@@ -548,7 +554,7 @@
       playSurah: "تشغيل السورة", noAudio: "التلاوة غير متاحة لهذا القارئ",
       tapPlay: "اضغط تشغيل مرة أخرى لبدء الصوت", saved: "تم الحفظ", removed: "تم حذف الحفظ",
       copied: "تم النسخ", linkCopied: "تم نسخ الرابط", wbwOn: "الترجمة تحت كل كلمة: ظاهرة",
-      trHide: "إخفاء الترجمة", trShow: "إظهار الترجمة", trShowLbl: "إظهار الترجمة", trHidden: "الترجمة مخفية", trShown: "الترجمة ظاهرة",
+      trHide: "إخفاء الترجمة", trShow: "إظهار الترجمة", trShowLbl: "إظهار الترجمة", scriptLbl: "الرسم", scrAuto: "تلقائي (حسب اللغة)", scrHint: "الرسم الإندوباكي — يظهر في وضع الأردو، أو لو اخترته بنفسك", trHidden: "الترجمة مخفية", trShown: "الترجمة ظاهرة",
       shareVerse: "مشاركة الآية", copyVerse: "نسخ الآية", bmVerse: "حفظ الآية", playVerse: "تشغيل الآية",
       wbwOff: "الترجمة تحت كل كلمة: مخفية", reciterNow: "القارئ: ",
       moreLink: "نسخ رابط الآية", moreCopy: "نسخ الآية مع الترجمة", morePlay: "تشغيل من هذه الآية",
@@ -571,7 +577,7 @@
       playSurah: "Play this surah", noAudio: "No recitation for this reciter",
       tapPlay: "Tap play again to start the audio", saved: "Bookmarked", removed: "Bookmark removed",
       copied: "Copied", linkCopied: "Link copied", wbwOn: "Word by word: on",
-      trHide: "Hide the translation", trShow: "Show the translation", trShowLbl: "Show translation", trHidden: "Translation hidden", trShown: "Translation shown",
+      trHide: "Hide the translation", trShow: "Show the translation", trShowLbl: "Show translation", scriptLbl: "Script", scrAuto: "Auto (by language)", scrHint: "IndoPak script — shown in Urdu mode, or when you pick it here", trHidden: "Translation hidden", trShown: "Translation shown",
       shareVerse: "Share", copyVerse: "Copy the verse", bmVerse: "Bookmark", playVerse: "Play from this verse",
       wbwOff: "Word by word: off", reciterNow: "Reciter: ",
       moreLink: "Copy link", moreCopy: "Copy with translation", morePlay: "Play from this verse",
@@ -594,7 +600,7 @@
       playSurah: "سورت چلائیں", noAudio: "اس قاری کی تلاوت دستیاب نہیں",
       tapPlay: "صوت شروع کرنے کے لیے دوبارہ پلے دبائیں", saved: "محفوظ ہو گیا", removed: "محفوظات سے ہٹا دیا",
       copied: "کاپی ہو گیا", linkCopied: "لنک کاپی ہو گیا", wbwOn: "لفظ بہ لفظ: آن",
-      trHide: "ترجمہ چھپائیں", trShow: "ترجمہ دکھائیں", trShowLbl: "ترجمہ دکھائیں", trHidden: "ترجمہ چھپا ہوا ہے", trShown: "ترجمہ دکھائی ہے",
+      trHide: "ترجمہ چھپائیں", trShow: "ترجمہ دکھائیں", trShowLbl: "ترجمہ دکھائیں", scriptLbl: "رسم الخط", scrAuto: "خودکار (زبان کے مطابق)", scrHint: "انڈوپاک رسم الخط", trHidden: "ترجمہ چھپا ہوا ہے", trShown: "ترجمہ دکھائی ہے",
       shareVerse: "آیت شیئر کریں", copyVerse: "آیت کاپی کریں", bmVerse: "آیت محفوظ کریں", playVerse: "آیت چلائیں",
       wbwOff: "لفظ بہ لفظ: آف", reciterNow: "قاری: ",
       moreLink: "آیت کا لنک کاپی کریں", moreCopy: "آیت اور ترجمہ کاپی کریں", morePlay: "اسی آیت سے چلائیں",
@@ -2364,6 +2370,25 @@
         eb.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.6 12S6.2 5.9 12 5.9 21.4 12 21.4 12 17.8 18.1 12 18.1 2.6 12 2.6 12z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="2.7" fill="none" stroke="currentColor" stroke-width="1.7"/><path class="slash" d="M4.2 19.8 19.8 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>';
         eb.addEventListener("click", function () { toggleTr(); });
         bar.insertBefore(eb, gear);
+      }
+      var frow = document.getElementById("setFont");
+      if (frow && !document.getElementById("setScript")) {
+        var srow = document.createElement("label");
+        srow.className = "row";
+        srow.innerHTML = '<span data-i18n="scriptLbl">' + t("scriptLbl") + '</span><select id="setScript"><option value="auto">' + t("scrAuto") + '</option><option value="uthmani">Uthmani</option><option value="indopak">IndoPak</option></select>';
+        frow.parentNode.parentNode.insertBefore(srow, frow.parentNode.nextSibling);
+        var sel = document.getElementById("setScript");
+        sel.value = settings.script || "auto";
+        sel.addEventListener("change", function () { settings.script = sel.value; saveSettings(); applySettings(); });
+      }
+      var qbarEl = document.getElementById("qbar");
+      if (qbarEl && !document.getElementById("ipBadge")) {
+        var bdg = document.createElement("span");
+        bdg.id = "ipBadge"; bdg.className = "ip-badge"; bdg.hidden = true;
+        bdg.textContent = "IndoPak";
+        bdg.title = t("scrHint");
+        var gear0 = document.getElementById("openSettings");
+        qbarEl.insertBefore(bdg, gear0 || null);
       }
       var tsel = document.getElementById("setTrans");
       if (tsel && tsel.parentNode && !document.getElementById("setTr")) {
