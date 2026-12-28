@@ -14,7 +14,7 @@
   };
 
   var settings = Object.assign({
-    size: 0, font: "kfgqpc", script: "uthmani", wbw: true, lit: true, night: false, tajweed: false, lang: "en", trans: 20, reciter: 123, tafsir: 169, langChosen: false, prevTrans: 20, sizeLevel: 0
+    size: 0, font: "kfgqpc", script: "uthmani", wbw: true, lit: true, night: false, tajweed: false, lang: "en", trans: 20, reciter: 123, tafsir: 169, langChosen: false, prevTrans: 20, sizeLevel: 0, tr: true
   }, LS.get("quran-settings", {}));
 
   function saveSettings() { LS.set("quran-settings", settings); }
@@ -58,6 +58,13 @@
     }
     document.body.classList.toggle("no-wbw", !settings.wbw);
     document.body.classList.toggle("no-lit", !settings.lit);
+    // translation show/hide (the reader's own switch, kept across visits)
+    document.body.classList.toggle("no-tr", !settings.tr);
+    var trBox = document.getElementById("setTr"); if (trBox) trBox.checked = !!settings.tr;
+    $$(".trEye").forEach(function (b) {
+      b.classList.toggle("on", !!settings.tr);
+      b.setAttribute("aria-pressed", settings.tr ? "true" : "false");
+    });
     var fonts = { "kfgqpc": '"KFGQPC HAFS","Amiri","Scheherazade New",serif', "amiri": '"Amiri","Scheherazade New",serif', "amiri-quran": '"Amiri Quran","Scheherazade New",serif', "scheherazade": '"Scheherazade New",serif' };
     root.style.setProperty("--ar-font", fonts[settings.font] || fonts["kfgqpc"]);
     root.setAttribute("data-theme", settings.night ? "dark" : "light");
@@ -541,6 +548,8 @@
       playSurah: "تشغيل السورة", noAudio: "التلاوة غير متاحة لهذا القارئ",
       tapPlay: "اضغط تشغيل مرة أخرى لبدء الصوت", saved: "تم الحفظ", removed: "تم حذف الحفظ",
       copied: "تم النسخ", linkCopied: "تم نسخ الرابط", wbwOn: "الترجمة تحت كل كلمة: ظاهرة",
+      trHide: "إخفاء الترجمة", trShow: "إظهار الترجمة", trHidden: "الترجمة مخفية", trShown: "الترجمة ظاهرة",
+      shareVerse: "مشاركة الآية", copyVerse: "نسخ الآية", bmVerse: "حفظ الآية", playVerse: "تشغيل الآية",
       wbwOff: "الترجمة تحت كل كلمة: مخفية", reciterNow: "القارئ: ",
       moreLink: "نسخ رابط الآية", moreCopy: "نسخ الآية مع الترجمة", morePlay: "تشغيل من هذه الآية",
       allTrans: "كل التراجم", loading: "جارٍ التحميل…", noTafsir: "لا يوجد تفسير لهذه الآية في هذا المصدر.",
@@ -562,8 +571,10 @@
       playSurah: "Play this surah", noAudio: "No recitation for this reciter",
       tapPlay: "Tap play again to start the audio", saved: "Bookmarked", removed: "Bookmark removed",
       copied: "Copied", linkCopied: "Link copied", wbwOn: "Word by word: on",
+      trHide: "Hide the translation", trShow: "Show the translation", trHidden: "Translation hidden", trShown: "Translation shown",
+      shareVerse: "Share", copyVerse: "Copy the verse", bmVerse: "Bookmark", playVerse: "Play from this verse",
       wbwOff: "Word by word: off", reciterNow: "Reciter: ",
-      moreLink: "Copy link to this verse", moreCopy: "Copy Arabic + translation", morePlay: "Play from this verse",
+      moreLink: "Copy link", moreCopy: "Copy with translation", morePlay: "Play from this verse",
       allTrans: "All translations", loading: "Loading…", noTafsir: "No tafsir for this verse in this source.",
       tafsirFail: "Could not load the tafsir right now. Please try again.",
       simTitle: "Verses with similar wording", simNone: "No similar-worded verses listed for this verse.",
@@ -583,6 +594,8 @@
       playSurah: "سورت چلائیں", noAudio: "اس قاری کی تلاوت دستیاب نہیں",
       tapPlay: "صوت شروع کرنے کے لیے دوبارہ پلے دبائیں", saved: "محفوظ ہو گیا", removed: "محفوظات سے ہٹا دیا",
       copied: "کاپی ہو گیا", linkCopied: "لنک کاپی ہو گیا", wbwOn: "لفظ بہ لفظ: آن",
+      trHide: "ترجمہ چھپائیں", trShow: "ترجمہ دکھائیں", trHidden: "ترجمہ چھپا ہوا ہے", trShown: "ترجمہ دکھائی ہے",
+      shareVerse: "آیت شیئر کریں", copyVerse: "آیت کاپی کریں", bmVerse: "آیت محفوظ کریں", playVerse: "آیت چلائیں",
       wbwOff: "لفظ بہ لفظ: آف", reciterNow: "قاری: ",
       moreLink: "آیت کا لنک کاپی کریں", moreCopy: "آیت اور ترجمہ کاپی کریں", morePlay: "اسی آیت سے چلائیں",
       allTrans: "تمام تراجم", loading: "لوڈ ہو رہا ہے…", noTafsir: "اس آیت کا ترجمہ/تفسیر دستیاب نہیں۔",
@@ -1422,6 +1435,8 @@
       var panelEl = ayahEl && ayahEl.querySelector(".ay-panel");
       if (toolsEl && panelEl && toolsEl.nextElementSibling !== panelEl) ayahEl.insertBefore(toolsEl, panelEl);
       var moreBtn = ayahEl && ayahEl.querySelector(".ay-tools .tool.more");
+      // only ⋯ stays on the verse row; every action lives inside its menu
+      if (toolsEl) toolsEl.classList.add("compact");
       if (moreBtn && !moreBtn.dataset.panels) {
         moreBtn.dataset.panels = "1";
         moreBtn.setAttribute("aria-haspopup", "true");
@@ -1444,9 +1459,23 @@
         function placePanel() {
           if (!ayahEl) return;
           // anchor its bottom edge just above the tool row, whatever its height
-          more.style.top = Math.max(0, toolsEl.offsetTop - 6) + "px";
-          more.style.transform = "translateY(-100%)";
+          var above = Math.max(0, toolsEl.offsetTop - 6);
+          var hgt = more.offsetHeight || 0;
           more.style.right = Math.max(6, ayahEl.clientWidth - (toolsEl.offsetLeft + toolsEl.offsetWidth)) + "px";
+          // open towards whichever side of the tool row has room in the window
+          var vr = toolsEl.getBoundingClientRect();
+          var roomUp = Math.max(160, vr.top - 14);
+          var roomDown = Math.max(160, window.innerHeight - vr.bottom - 14);
+          var goUp = roomUp >= roomDown;
+          more.style.maxHeight = Math.min(hgt || roomUp, goUp ? roomUp : roomDown) + "px";
+          if (!goUp) {
+            // not enough room above: open downwards so the list stays on screen
+            more.style.top = (toolsEl.offsetTop + toolsEl.offsetHeight + 6) + "px";
+            more.style.transform = "none";
+          } else {
+            more.style.top = above + "px";
+            more.style.transform = "translateY(-100%)";
+          }
         }
         document.addEventListener("click", function (e) {
           if (more.hidden) return;
@@ -1473,13 +1502,20 @@
         more.appendChild(t);
       });
       if (!more.querySelector('[data-act="link"]')) {
+      var ACT_ICON = {
+        link: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13.5a4 4 0 0 0 5.7 0l2.6-2.6a4 4 0 0 0-5.7-5.7L11.3 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M14 10.5a4 4 0 0 0-5.7 0l-2.6 2.6a4 4 0 0 0 5.7 5.7l1.3-1.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>',
+        all: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15.5 5.5h-9a2 2 0 0 0-2 2v9" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>',
+        from: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z" fill="currentColor"/></svg>',
+        share: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 14v4.5a1.5 1.5 0 0 0 1.5 1.5h11a1.5 1.5 0 0 0 1.5-1.5V14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+        bm: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>'
+      };
         var sep = document.createElement("div");
         sep.className = "ay-more-sep";
         more.appendChild(sep);
         [["link", "moreLink"], ["all", "moreCopy"], ["from", "morePlay"]].forEach(function (pair) {
           var ab = document.createElement("button");
           ab.type = "button"; ab.className = "tab ay-act"; ab.setAttribute("data-act", pair[0]);
-          ab.textContent = t(pair[1]);
+          ab.innerHTML = (ACT_ICON[pair[0]] || "") + '<span class="ay-act-t">' + t(pair[1]) + '</span>';
           ab.addEventListener("click", function () {
             var vt = verseText(ayahEl);
             var key = ayahEl.dataset.k;
@@ -1489,6 +1525,20 @@
             more.hidden = true; more.classList.remove("open");
             var mb2 = ayahEl.querySelector(".ay-tools .tool.more");
             if (mb2) { mb2.classList.remove("on"); mb2.setAttribute("aria-expanded", "false"); }
+          });
+          more.appendChild(ab);
+        });
+        [["share", "shareVerse", ".tool.share"], ["bm", "bmVerse", ".tool.bm"]].forEach(function (pair) {
+          var tb = ayahEl.querySelector(".ay-tools " + pair[2]);
+          if (!tb) return;
+          var ab = document.createElement("button");
+          ab.type = "button"; ab.className = "tab ay-act"; ab.setAttribute("data-act", pair[0]);
+          ab.innerHTML = (ACT_ICON[pair[0]] || "") + '<span class="ay-act-t">' + t(pair[1]) + '</span>';
+          ab.addEventListener("click", function () {
+            tb.click();
+            more.hidden = true; more.classList.remove("open");
+            var mb = ayahEl.querySelector(".ay-tools .tool.more");
+            if (mb) { mb.classList.remove("on"); mb.setAttribute("aria-expanded", "false"); }
           });
           more.appendChild(ab);
         });
@@ -2283,7 +2333,7 @@
           var line = $(".ay-tr", el);
           if (!line) return;
           var txt = v.tr[want];
-          if (!txt || (settings.lang === "ar" && !settings.pickedTrans)) {
+          if (!settings.tr || !txt || (settings.lang === "ar" && !settings.pickedTrans)) {
             line.textContent = ""; line.hidden = true; return;
           }
           line.hidden = false;
@@ -2297,6 +2347,36 @@
     }
     REFRESH_TR = showTranslation;
     showTranslation();
+
+    // ---- translation show / hide -------------------------------------------
+    function toggleTr(force) {
+      settings.tr = (typeof force === "boolean") ? force : !settings.tr;
+      saveSettings(); applySettings(); showTranslation();
+      toast(settings.tr ? t("trShown") : t("trHidden"));
+    }
+    (function buildTrUI() {
+      var gear = document.getElementById("openSettings");
+      var bar = gear && gear.parentNode;
+      if (bar && !document.getElementById("trToggle")) {
+        var eb = document.createElement("button");
+        eb.type = "button"; eb.className = "qbtn trEye on"; eb.id = "trToggle";
+        eb.setAttribute("aria-pressed", "true");
+        eb.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.6 12S6.2 5.9 12 5.9 21.4 12 21.4 12 17.8 18.1 12 18.1 2.6 12 2.6 12z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="2.7" fill="none" stroke="currentColor" stroke-width="1.7"/><path class="slash" d="M4.2 19.8 19.8 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>';
+        eb.addEventListener("click", function () { toggleTr(); });
+        bar.insertBefore(eb, gear);
+      }
+      var tsel = document.getElementById("setTrans");
+      if (tsel && tsel.parentNode && !document.getElementById("setTr")) {
+        var lab = document.createElement("label");
+        lab.className = "row";
+        lab.innerHTML = '<span data-i18n="translation">' + t("translation") + '</span><input type="checkbox" id="setTr">';
+        tsel.parentNode.parentNode.insertBefore(lab, tsel.parentNode);
+        var box = document.getElementById("setTr");
+        box.checked = !!settings.tr;
+        box.addEventListener("change", function () { toggleTr(!!box.checked); });
+      }
+      applySettings();
+    })();
 
     // deep link
     var hash = location.hash;

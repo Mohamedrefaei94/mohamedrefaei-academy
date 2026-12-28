@@ -698,3 +698,28 @@ body.rep-open .jump{display:none}
 .ay-more-sep{flex-basis:100%;height:1px;background:var(--line);margin:5px 0 3px}
 .ay-more .ay-act{font-weight:700}
 .ay-tools .tool.more.on{background:var(--teal);color:#fff}
+
+/* ---- translation show / hide + compact verse row ---- */
+body.no-tr .ay-tr{display:none}
+.ay-tools.compact .tool:not(.more){display:none}
+.ay-tools.compact{gap:0}
+#trToggle .slash{display:none}
+#trToggle:not(.on) .slash{display:block}
+#trToggle.on{color:var(--gold)}
+@media (max-width:520px){
+  #trToggle{width:40px;height:40px}
+  .ay-tools.compact .tool.more{width:40px;height:40px}
+  .ay-tools.compact .tool.more svg{width:19px;height:19px}
+}
+
+/* ⋯ menu: every entry is one row, icon + name */
+.ay-more .ay-act{flex:1 0 100%;display:flex;align-items:center;gap:9px;justify-content:flex-start;text-align:start;padding:9px 11px}
+.ay-more .ay-act svg{width:17px;height:17px;flex:0 0 17px;opacity:.9}
+.ay-more .ay-act-t{flex:1 1 auto}
+body.lang-en .ay-more .ay-act{justify-content:flex-start}
+@media (max-width:400px){ .ay-more .ay-act{padding:8px 10px;font-size:12.5px;gap:8px} }
+
+/* ⋯ menu: every entry is a full row, icon + name */
+.ay-more .tab{flex:1 0 100%;display:flex;align-items:center;justify-content:flex-start;text-align:start;gap:9px;padding:9px 11px}
+.ay-more.open{max-height:min(72vh,600px);overflow:auto;overscroll-behavior:contain}
+@media (max-width:400px){ .ay-more .tab{padding:8px 10px;font-size:12.5px;gap:8px} }
