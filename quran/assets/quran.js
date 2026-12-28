@@ -2175,7 +2175,7 @@
         var l = document.getElementById("plList");
         if (l) l.hidden = !l.hidden;
       });
-      Array.prototype.forEach.call(bar.querySelectorAll(".pl-open"), function (b) {
+      Array.prototype.forEach.call((document.getElementById("plList")||bar).querySelectorAll(".pl-open"), function (b) {
         b.addEventListener("click", function () {
           var m = bookmarks()[+b.dataset.i];
           if (!m) return;
@@ -2184,7 +2184,7 @@
           else location.href = "/quran/surah/" + q[0] + "/#a" + q[0] + "-" + q[1];
         });
       });
-      Array.prototype.forEach.call(bar.querySelectorAll(".pl-del"), function (b) {
+      Array.prototype.forEach.call((document.getElementById("plList")||bar).querySelectorAll(".pl-del"), function (b) {
         b.addEventListener("click", function () {
           var list = bookmarks(), m = list[+b.dataset.i];
           if (!m) return;
