@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keep Me from Your Punishment — Before Sleep</title>
+<style>
+@font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
+:root{--teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddcd;--soft:#eef3ee;--sand:#f4efec}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helvetica,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:26px 5% 70px}
+.back{display:inline-block;margin:0 0 6px;color:var(--teal);text-decoration:none;font-weight:700}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.25;margin:6px 0 4px;color:var(--teal)}
+.sub-ar{font-family:"Scheherazade New",serif;font-size:27px;color:var(--ink2);margin:0 0 14px;direction:rtl;text-align:right;line-height:1.7}
+.note{color:var(--ink2);font-size:15px;margin:0 0 6px;max-width:70ch}
+.note .ar{display:block;font-family:"Scheherazade New",serif;font-size:21px;color:#2b3a35;direction:rtl;text-align:right;margin-top:6px;line-height:1.9}
+.block-head{font-size:22px;color:var(--teal);margin:30px 0 2px;padding-bottom:8px;border-bottom:1px solid var(--line);display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.block-head .ar{font-family:"Scheherazade New",serif;font-size:26px;color:var(--gold);direction:rtl;font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin:18px 0 6px}
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:22px 12px;background:#fff;border:1px solid var(--line);border-radius:16px;text-decoration:none;color:var(--teal);text-align:center}
+a.tile:hover{border-color:var(--gold)}
+.tile svg{width:44px;height:44px;stroke:var(--teal);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tile b{font-size:16px;font-weight:700;line-height:1.3}
+.tile .tile-ar{font-family:"Scheherazade New",serif;font-size:20px;line-height:1.3;color:var(--ink2);direction:rtl;max-width:100%;overflow-wrap:anywhere}
+.tile .badge{font-size:12px;color:var(--ink2);background:var(--soft);border-radius:999px;padding:2px 10px;font-weight:700}
+.tile .badge.live{background:var(--teal);color:#fff}
+.tile.soon{background:#fbfaf6}
+.tile.soon svg{opacity:.65}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 2px 10px rgba(9,43,36,.05);display:flex;flex-direction:column;scroll-margin-top:20px}
+.card>a.img{display:block;line-height:0}
+.card>a.img img,.card>img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.cbody{padding:16px 16px 18px;display:flex;flex-direction:column;flex:1}
+.chead{display:flex;align-items:center;gap:10px;margin-bottom:2px}
+.num{flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;text-align:center;font:700 15px/34px Arial,sans-serif}
+.chead h3{font-size:19px;margin:0;line-height:1.35;color:var(--teal)}
+.chead h3 a{color:inherit;text-decoration:none}
+.dua-ar{font-family:"Scheherazade New",serif;font-size:31px;line-height:2.05;color:#092b24;direction:rtl;text-align:center;margin:12px 0 10px;padding:12px 6px 14px;border-top:1px solid rgba(214,173,88,.55);border-bottom:1px solid rgba(214,173,88,.55)}
+.dua-ar.short{font-size:40px;line-height:1.9;padding:16px 6px 18px}
+.dua-ar.long{font-size:25px;line-height:1.95;padding:10px 2px 12px}
+.dua-en{font-size:16.5px;line-height:1.6;color:var(--ink2);text-align:center;margin:0 0 12px}
+.src{align-self:center;background:var(--sand);color:#8a7b52;border:1px solid #e6d9bd;border-radius:999px;padding:5px 14px;font:700 13px/1.5 Arial,sans-serif;text-align:center}
+.cardfoot{margin:14px 0 0;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:center}
+.share{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--teal);border:1.5px solid var(--teal);border-radius:12px;padding:9px 16px;font:700 15px/1 Arial,sans-serif;cursor:pointer}
+.share:hover{background:var(--teal);color:#fff}
+.share svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.open{display:inline-flex;align-items:center;gap:6px;background:var(--teal);color:#fff;border:1.5px solid var(--teal);border-radius:12px;padding:9px 16px;font:700 15px/1 Arial,sans-serif;text-decoration:none}
+.open:hover{background:#0d3a30}
+.single{max-width:640px;margin:0 auto}
+.single .dua-ar{font-size:34px}
+.single .dua-ar.long{font-size:27px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:22px 0 0;font-size:15px}
+.pager a{color:var(--teal);font-weight:700;text-decoration:none}
+@media(max-width:760px){.cards{grid-template-columns:1fr;gap:16px}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.tile{padding:18px 10px}.tile svg{width:38px;height:38px}.single .dua-ar{font-size:31px}.single .dua-ar.long{font-size:25px}}
+.en-lbl{display:block;font-size:15px;color:var(--ink2);font-family:Arial,Helvetica,sans-serif;font-weight:400;margin-top:2px;line-height:1.5}footer{margin-top:30px;color:var(--ink2);font-size:15px;border-top:1px solid var(--line);padding-top:12px}</style>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-180-v2.png">
+<meta name="theme-color" content="#092b24">
+<style>
+header.site{background:#092b24;color:#fff;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;position:relative;z-index:10}
+header.site .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#d6ad58;font-weight:bold;font-size:22px;line-height:1}
+header.site .logo-mark{height:52px;width:52px;border-radius:50%;object-fit:cover;background:#0d3a30}
+header.site .logo-text{display:flex;flex-direction:column;line-height:1.02;gap:2px}
+.lg-academy{font-size:.80em;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
+header.site .logo-text .lg-name{font-family:"Great Vibes","Segoe Script","Brush Script MT",cursive;font-size:1.12em;font-weight:400;color:#d6ad58;direction:ltr}
+header.site nav{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:center}
+header.site nav a{color:#fff;text-decoration:none;font-size:16px;white-space:nowrap}
+header.site nav a:hover{color:#d6ad58}
+header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9px;padding:8px 14px;font-weight:bold;font-size:15px;cursor:pointer;font-family:inherit}
+@media(max-width:640px){
+  header.site{padding:12px 5%;justify-content:center;text-align:center}
+  header.site .logo{font-size:15px;gap:8px}
+  header.site .logo-mark{height:38px;width:38px;flex:0 0 38px}
+  header.site .logo-text .lg-name{font-size:15px;white-space:nowrap}
+  header.site nav a{font-size:14px}
+  header.site nav{gap:10px}
+}
+</style>
+<style id="rtl-fix">html{overflow-x:hidden;background:#092b24;scrollbar-width:thin;scrollbar-color:#d6ad58 #092b24}body{overflow-x:hidden}::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#092b24}::-webkit-scrollbar-thumb{background:#d6ad58;border-radius:8px}::-webkit-scrollbar-corner{background:#092b24}header,header.site{width:100%;max-width:none}</style>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="/#home" aria-label="ELREFAEI ACADEMY - home">
+    <img class="logo-mark" src="/assets/logo-mark.webp" alt="" width="512" height="512">
+    <span class="logo-text"><span class="lg-academy">ELREFAEI ACADEMY</span><span class="lg-name">Imam Mohamed Refaei</span></span>
+  </a>
+  <nav>
+    <a href="/islamic">Islamic Studies</a>
+    <a href="/arabic">Learn Arabic</a>
+    <a href="/books">Library</a>
+    <a href="/games">Games</a>
+    <a href="/#contact">Contact</a>
+    <button class="lang-btn" onclick="location.href='/'">Home</button>
+  </nav>
+</header>
+<div class="wrap">
+<a class="back" href="../">← Before Sleep</a>
+<div class="single">
+<article class="card">
+<img src="../../images/dua-qini-adhabak.jpg" alt="">
+<div class="cbody">
+<div class="chead"><span class="num">3</span><h3>Keep Me from Your Punishment</h3></div>
+<p class="dua-ar" lang="ar" dir="rtl">اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَجْمَعُ عِبَادَكَ</p>
+<p class="dua-en">O Allah, save me from Your punishment on the Day You gather Your servants.</p>
+<p class="src">Sunan Abi Dawud 5045</p>
+<div class="cardfoot">
+<button type="button" class="share" data-url="/islamic/duas/sleep/3/" data-img="/islamic/duas/images/dua-qini-adhabak.jpg"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.4 10.7 15.6 6.3M8.4 13.3l7.2 4.4"/></svg><span>Share this card</span></button>
+</div>
+</div>
+</article>
+<div class="pager"><a href="../2/">← Previous</a><a href="../4/">Next →</a></div>
+</div>
+<footer><span class="en-lbl">Duas and Adhkar for Children · Islamic Studies</span></footer>
+</div>
+<script src="/assets/header-nav.js" defer></script>
+<script>
+(function(){
+  function share(btn){
+    var card = btn.closest('.card');
+    var q = function(s){ var e = card.querySelector(s); return e ? e.textContent.replace(/\s+/g,' ').trim() : ''; };
+    var title = q('h3'), ar = q('.dua-ar'), en = q('.dua-en'), src = q('.src');
+    var text = title + '\n' + ar + '\n' + en + '\n' + src;
+    var url = location.origin + btn.getAttribute('data-url');
+    var img = btn.getAttribute('data-img') ? location.origin + btn.getAttribute('data-img') : '';
+    function wa(){ window.open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + url), '_blank'); }
+    if (!img || !navigator.canShare) {
+      if (navigator.share) { navigator.share({title: title, text: text, url: url}).catch(function(e){ if(e && e.name !== 'AbortError') wa(); }); return; }
+      wa(); return;
+    }
+    fetch(img, {cache: 'force-cache'}).then(function(r){ return r.blob(); }).then(function(blob){
+      var file = new File([blob], img.split('/').pop(), {type: blob.type || 'image/jpeg'});
+      if (navigator.canShare({files: [file]})) {
+        return navigator.share({files: [file], text: text + '\n' + url});
+      }
+      if (navigator.share) { return navigator.share({title: title, text: text, url: url}); }
+      wa();
+    }).catch(function(e){ if (!e || e.name !== 'AbortError') wa(); });
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('button.share') : null;
+    if (b) { e.preventDefault(); share(b); }
+  });
+})();
+</script>
+
+</body>
+</html>
