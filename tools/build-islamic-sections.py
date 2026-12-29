@@ -248,7 +248,7 @@ def build(write):
         if "plan-en" not in cur and "class=\"grid\"" not in cur:
             io.open(plan, "w", encoding="utf-8").write(cur)
             print("curriculum plan kept at islamic/plan-en/")
-        io.open(os.path.join(ISL, "index.html"), "w", encoding="utf-8").write(page("Islamic Studies — ELREFAEI ACADEMY", grid))
+        io.open(os.path.join(ISL, "index.html"), "w", encoding="utf-8").write(page("Islamic Studies", grid))
         made += 1
     finish()
     print("pages written:", made, "| sira lessons:", len(sira))

@@ -13,7 +13,7 @@ QBAR = ('<div class="qbar"><a class="qbtn" href="/quran/" aria-label="All surahs
         '<option value="ur">\u0627\u0631\u062f\u0648</option></select></span></div>')
 tail = ('<script src="/quran/assets/quran.js" defer></script>\n'
         '<script src="/assets/install-app.js" defer></script>\n</body></html>\n')
-head = head.replace('<title>صفحات المصحف — ELREFAEI ACADEMY</title>',
+head = head.replace('<title>صفحات المصحف</title>',
                     '<title>خطة ختمة — Khatma plan</title>')
 head = head.replace('<meta name="description" content="All 604 pages of the mushaf, each linked to its first verse.">',
                     '<meta name="description" content="Plan a full Quran reading: pick a period and follow a daily portion.">')

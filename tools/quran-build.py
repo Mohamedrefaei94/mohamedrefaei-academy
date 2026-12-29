@@ -432,9 +432,9 @@ HEAD = """<!doctype html>
 </head>
 <body data-page="{page}">
 <header class="site">
-  <a class="logo" href="/#home" aria-label="ELREFAEI ACADEMY - home">
+  <a class="logo" href="/#home" aria-label="Imam Mohamed Refaei - home">
     <img class="logo-mark" src="/assets/logo-mark.webp" alt="" width="512" height="512">
-    <span class="logo-text"><span class="lg-academy">ELREFAEI ACADEMY</span><span class="lg-name">Imam Mohamed Refaei</span></span>
+    <span class="logo-text"><span class="lg-name">Imam Mohamed Refaei</span></span>
   </a>
   <nav>
     <a href="/quran" class="is-here"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" style="vertical-align:-3px;margin-right:6px" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.6C10.4 5.2 8.2 4.7 5 4.9v12.4c3.2-.2 5.4.3 7 1.6 1.6-1.3 3.8-1.8 7-1.6V4.9c-3.2-.2-5.4.3-7 1.7Z"/><path d="M12 6.6v12.3"/></svg><span>The Quran</span></a>
@@ -453,7 +453,6 @@ header.site{background:#092b24;color:#fff;padding:16px 6%;display:flex;justify-c
 header.site .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#d6ad58;font-weight:bold;font-size:22px;line-height:1}
 header.site .logo-mark{height:52px;width:52px;border-radius:50%;object-fit:cover;background:#0d3a30}
 header.site .logo-text{display:flex;flex-direction:column;line-height:1.02;gap:2px}
-header.site .logo-text .lg-academy{font-size:.80em;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
 header.site .logo-text .lg-name{font-family:"Great Vibes","Segoe Script","Brush Script MT",cursive;font-size:1.12em;font-weight:400;color:#d6ad58;direction:ltr}
 header.site nav{position:static;display:flex;gap:14px;flex-wrap:wrap;align-items:center;background:none;border:0;margin:0;padding:0;overflow:visible;justify-content:center}
 header.site nav a{color:#fff;text-decoration:none;font-size:16px;background:none;border:0;border-radius:0;padding:0;white-space:nowrap}
@@ -464,7 +463,6 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
   header.site{padding:12px 5%;justify-content:center;text-align:center}
   header.site .logo{font-size:15px;gap:8px}
   header.site .logo-mark{height:38px;width:38px;flex:0 0 38px}
-  header.site .logo-text .lg-academy{font-size:11px;letter-spacing:.09em;white-space:nowrap}
   header.site .logo-text .lg-name{font-size:15px;white-space:nowrap}
   header.site nav a{font-size:14px}
   header.site nav{gap:10px}
@@ -649,7 +647,7 @@ def surah_page(ch, verses, translations, tafsirs, reciters, prev_ch, next_ch, si
     tf_attr = esc(json.dumps(tafsirs, ensure_ascii=False))
     rc_attr = esc(json.dumps(reciters, ensure_ascii=False))
     page = HEAD.format(
-        title=f'{ch["en"]} — Quran — ELREFAEI ACADEMY',
+        title=f'{ch["en"]} — Quran',
         desc=f'Read Surah {ch["en"]} ({ch["ar"]}) with word-by-word English, translations, tafsir and recitation.',
         page="surah")
     page += f"""<div class="qbar" id="qbar">
@@ -840,7 +838,7 @@ def mushaf_shell():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Mushaf — ELREFAEI ACADEMY</title>
+<title>Mushaf</title>
 <meta name="description" content="The 604-page mushaf, page by page, with recitation.">
 <meta name="theme-color" content="#0f2c25">
 <link rel="stylesheet" href="/quran/assets/mushaf.css">
@@ -909,7 +907,7 @@ def index_page(chs, built, translations, tafsirs, reciters):
     tr_attr = esc(json.dumps(translations, ensure_ascii=False))
     tf_attr = esc(json.dumps(tafsirs, ensure_ascii=False))
     rc_attr = esc(json.dumps(reciters, ensure_ascii=False))
-    page = HEAD.format(title="Quran — ELREFAEI ACADEMY",
+    page = HEAD.format(title="Quran",
                        desc="Read the whole Quran: Uthmani text, word-by-word English, translations, tafsir and recitation.",
                        page="index")
     page += f"""<div class="qbar">
@@ -1074,7 +1072,7 @@ def group_pages(chs, kind, count):
                      if g < count else '<span class="pnav off"></span>')
         word_key = "juzWord" if kind == "juz" else "hizbWord"
         word_ar = "الجزء" if kind == "juz" else "الحزب"
-        page = HEAD.format(title=f"{label} {g} — Quran — ELREFAEI ACADEMY",
+        page = HEAD.format(title=f"{label} {g} — Quran",
                            desc=f"Read {label} {g} of the Quran with word-by-word English, translations and tafsir.",
                            page="juz")
         page += (f'<div class="qbar"><a class="qbtn" href="/quran/" aria-label="All surahs">{ICON["list"]}</a>'
@@ -1106,7 +1104,7 @@ def pages_index(chs):
                     f'<span class="nm-en">{esc(ch["en"])}</span></b>'
                     f'<em>آية {ar_num(ayah)} · الجزء {ar_num(juz)} · الحزب {ar_num(hizb)}</em></span>'
                     f'<span class="sa" dir="rtl">{ar_num(surah)}</span></a>')
-    page = HEAD.format(title="صفحات المصحف — ELREFAEI ACADEMY",
+    page = HEAD.format(title="صفحات المصحف",
                        desc="All 604 pages of the mushaf, each linked to its first verse.",
                        page="juz")
     page += (f'<div class="qbar"><a class="qbtn" href="/quran/" aria-label="All surahs">{ICON["list"]}</a>'
