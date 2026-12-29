@@ -40,6 +40,7 @@ a.tile:hover{border-color:var(--gold)}
 .dua-ar{font-family:"Scheherazade New",serif;font-size:31px;line-height:2.05;color:#092b24;direction:rtl;text-align:center;margin:12px 0 10px;padding:12px 6px 14px;border-top:1px solid rgba(214,173,88,.55);border-bottom:1px solid rgba(214,173,88,.55)}
 .dua-ar.short{font-size:40px;line-height:1.9;padding:16px 6px 18px}
 .dua-ar.long{font-size:25px;line-height:1.95;padding:10px 2px 12px}
+.dua-tl{font:italic 15.5px/1.5 Arial,Helvetica,sans-serif;color:#2f6f63;text-align:center;margin:2px 0 10px;padding:0 8px}
 .dua-en{font-size:16.5px;line-height:1.6;color:var(--ink2);text-align:center;margin:0 0 12px}
 .src{align-self:center;background:var(--sand);color:#8a7b52;border:1px solid #e6d9bd;border-radius:999px;padding:5px 14px;font:700 13px/1.5 Arial,sans-serif;text-align:center}
 .cardfoot{margin:14px 0 0;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:center}
@@ -49,12 +50,25 @@ a.tile:hover{border-color:var(--gold)}
 .open{display:inline-flex;align-items:center;gap:6px;background:var(--teal);color:#fff;border:1.5px solid var(--teal);border-radius:12px;padding:9px 16px;font:700 15px/1 Arial,sans-serif;text-decoration:none}
 .open:hover{background:#0d3a30}
 .single{max-width:640px;margin:0 auto}
+.benefit{display:flex;gap:10px;align-items:flex-start;background:#f7f2e6;border:1px solid #ecdfc2;border-left:3px solid var(--gold);border-radius:12px;padding:12px 14px;margin:10px 0 12px}
+.benefit svg{width:22px;height:22px;flex:0 0 22px;stroke:#b8912f;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-top:4px}
+.benefit-ar{font-family:"Scheherazade New",serif;font-size:22px;line-height:1.75;color:#3c2f12;direction:rtl;text-align:right;margin:0}
+.benefit-en{font-size:14.5px;line-height:1.55;color:#5a4f36;margin:4px 0 0}
+.fawaid{margin:18px 0 0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.fawaid h2{font-size:19px;color:var(--teal);margin:0 0 2px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.fawaid h2 .ar{font-family:"Scheherazade New",serif;font-size:26px;color:var(--gold);direction:rtl;font-weight:400}
+.fawaid ol{margin:8px 0 0;padding:0;list-style:none;counter-reset:fw}
+.fawaid li{counter-increment:fw;position:relative;padding:12px 0 12px 40px;border-top:1px solid var(--line)}
+.fawaid li:first-child{border-top:0}
+.fawaid li::before{content:counter(fw);position:absolute;left:0;top:12px;width:26px;height:26px;border-radius:50%;background:var(--soft);color:var(--teal);font:700 14px/26px Arial,sans-serif;text-align:center}
+.fw-ar{font-family:"Scheherazade New",serif;font-size:21px;line-height:1.85;color:var(--ink);direction:rtl;text-align:right;margin:0}
+.fw-en{font-size:14.5px;line-height:1.55;color:var(--ink2);margin:2px 0 0}
 .single .dua-ar{font-size:34px}
 .single .dua-ar.long{font-size:27px}
 .pager{display:flex;justify-content:space-between;gap:12px;margin:22px 0 0;font-size:15px}
 .pager a{color:var(--teal);font-weight:700;text-decoration:none}
 @media(max-width:760px){.cards{grid-template-columns:1fr;gap:16px}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.tile{padding:18px 10px}.tile svg{width:38px;height:38px}.single .dua-ar{font-size:31px}.single .dua-ar.long{font-size:25px}}
-.en-lbl{display:block;font-size:15px;color:var(--ink2);font-family:Arial,Helvetica,sans-serif;font-weight:400;margin-top:2px;line-height:1.5}footer{margin-top:30px;color:var(--ink2);font-size:15px;border-top:1px solid var(--line);padding-top:12px}</style>
+.lg-academy{font-size:.80em;letter-spacing:.16em;font-weight:800;text-transform:uppercase}.en-lbl{display:block;font-size:15px;color:var(--ink2);font-family:Arial,Helvetica,sans-serif;font-weight:400;margin-top:2px;line-height:1.5}footer{margin-top:30px;color:var(--ink2);font-size:15px;border-top:1px solid var(--line);padding-top:12px}</style>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-180-v2.png">
 <meta name="theme-color" content="#092b24">
@@ -63,7 +77,6 @@ header.site{background:#092b24;color:#fff;padding:16px 6%;display:flex;justify-c
 header.site .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#d6ad58;font-weight:bold;font-size:22px;line-height:1}
 header.site .logo-mark{height:52px;width:52px;border-radius:50%;object-fit:cover;background:#0d3a30}
 header.site .logo-text{display:flex;flex-direction:column;line-height:1.02;gap:2px}
-.lg-academy{font-size:.80em;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
 header.site .logo-text .lg-name{font-family:"Great Vibes","Segoe Script","Brush Script MT",cursive;font-size:1.12em;font-weight:400;color:#d6ad58;direction:ltr}
 header.site nav{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:center}
 header.site nav a{color:#fff;text-decoration:none;font-size:16px;white-space:nowrap}
@@ -103,13 +116,16 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
 <div class="cbody">
 <div class="chead"><span class="num">1</span><h3>When We Set Out</h3></div>
 <p class="dua-ar" lang="ar" dir="rtl">سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ</p>
-<p class="dua-en">Glory to Him who has given us this to ride, though we could not have done it ourselves; and to our Lord we will surely return.</p>
-<p class="src">Sahih Muslim 1342</p>
+<p class="dua-tl" dir="ltr">Subhaanal-ladhee sakhkhara lanaa haadhaa wa maa kunnaa lahu muqrineen, wa innaa ilaa Rabbinaa lamunqaliboon</p>
+<p class="dua-en">Glory to the One who made this easy for us, though we could not do it ourselves, and to our Lord we will return.</p>
+<p class="src">Sahih Muslim 1342 · Sahih</p>
+<div class="benefit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6v2.2M8.6 6.2h6.8l1.3 3.2H7.3zM7.6 9.4h8.8l1.1 8.2a1.6 1.6 0 0 1-1.6 1.8H8.1a1.6 1.6 0 0 1-1.6-1.8zM10 13.4v2.6M14 13.4v2.6M12 6.2V4.8"/></svg><div><p class="benefit-ar" lang="ar" dir="rtl">عِنْدَ الرُّكُوبِ نَشْكُرُ اللَّهَ الَّذِي سَخَّرَ لَنَا الْمَرْكَبَ.</p><p class="benefit-en">When we ride we thank Allah, who made the vehicle serve us.</p></div></div>
 <div class="cardfoot">
-<button type="button" class="share" data-url="/islamic/duas/travel/1/" data-img="/islamic/duas/images/dua-travel.jpg"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.4 10.7 15.6 6.3M8.4 13.3l7.2 4.4"/></svg><span>Share this card</span></button>
+<button type="button" class="share" data-url="/islamic/duas/travel/1/" data-img="/islamic/duas/share/dua-travel.jpg"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.4 10.7 15.6 6.3M8.4 13.3l7.2 4.4"/></svg><span>Share this card</span></button>
 </div>
 </div>
 </article>
+<section class="fawaid"><h2><span class="ar" lang="ar" dir="rtl">الْفَوَائِد</span> The Benefits</h2><ol><li><p class="fw-ar" lang="ar" dir="rtl">لَا نَقْدِرُ عَلَى تَسْخِيرِ الْمَرَاكِبِ وَالدَّوَابِّ، اللَّهُ سَخَّرَهَا لَنَا.</p><p class="fw-en">We cannot make vehicles or animals serve us; Allah made them serve us.</p></li><li><p class="fw-ar" lang="ar" dir="rtl">وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ: كُلُّ سَفَرٍ تَذْكِيرٌ بِالرُّجُوعِ إِلَى اللَّهِ.</p><p class="fw-en">And to our Lord we will return: every journey reminds us that we go back to Allah.</p></li><li><p class="fw-ar" lang="ar" dir="rtl">نَدْعُو فِي السَّفَرِ وَنَحْنُ عَلَى طَهَارَةٍ.</p><p class="fw-en">We make dua while travelling, and we stay clean.</p></li><li><p class="fw-ar" lang="ar" dir="rtl">الْحَمْدُ لِلَّهِ عَلَى نِعْمَةِ الْمَرْكَبِ الَّتِي تُقَصِّرُ الطَّرِيقَ.</p><p class="fw-en">Praise to Allah for the gift of transport that shortens the road.</p></li></ol></section>
 <div class="pager"><a href="../">← All cards</a><span></span></div>
 </div>
 <footer><span class="en-lbl">Duas and Adhkar for Children · Islamic Studies</span></footer>
@@ -120,8 +136,8 @@ header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9p
   function share(btn){
     var card = btn.closest('.card');
     var q = function(s){ var e = card.querySelector(s); return e ? e.textContent.replace(/\s+/g,' ').trim() : ''; };
-    var title = q('h3'), ar = q('.dua-ar'), en = q('.dua-en'), src = q('.src');
-    var text = title + '\n' + ar + '\n' + en + '\n' + src;
+    var title = q('h3'), ar = q('.dua-ar'), tl = q('.dua-tl'), en = q('.dua-en'), src = q('.src');
+    var text = title + '\n' + ar + '\n' + tl + '\n' + en + '\n' + src;
     var url = location.origin + btn.getAttribute('data-url');
     var img = btn.getAttribute('data-img') ? location.origin + btn.getAttribute('data-img') : '';
     function wa(){ window.open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + url), '_blank'); }
