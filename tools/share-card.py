@@ -4,7 +4,7 @@
   python3 tools/share-card.py 27 30 31
 
 Reads the lesson page for its Arabic title, English title and cover, draws the card
-(cover, gold ELREFAEI ACADEMY line, lesson number, both titles) and writes
+(cover, lesson number, both titles) and writes
 islamic/sira/lesson-NN/card.jpg. Nothing is cropped off: the text block shrinks to
 fit and sits on a dark band over the lower half of the cover.
 """
@@ -38,8 +38,7 @@ html,body{width:1200px;height:630px;overflow:hidden;background:#092b24}
   <img class="cover" src="file://%(cover)s">
   <div class="shade"></div>
   <div class="topshade"></div>
-  <div class="top"><div class="brand">ELREFAEI ACADEMY<small>THE PROPHET'S LIFE</small></div>
-    <div class="site">mohamedrefaei.com</div></div>
+  <div class="top"><div class="site">mohamedrefaei.com</div></div>
   <div class="rule"></div>
   <div class="body">
     <div class="kicker">LESSON %(n)d</div>

@@ -47,7 +47,7 @@ def render(url, out, width=1080, port=10190):
           if(!card.querySelector('.card-foot')){
             var f=document.createElement('div'); f.className='card-foot';
             f.style.cssText='margin:16px 0 4px;text-align:center;font:700 15px Arial,sans-serif;color:#092b24;letter-spacing:.02em';
-            f.textContent='ELREFAEI ACADEMY \\u00b7 mohamedrefaei.com';
+            f.textContent='mohamedrefaei.com';
             card.appendChild(f);
           }
           var keep=card;
