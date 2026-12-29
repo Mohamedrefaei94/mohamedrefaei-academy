@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After Wudu — Wudu</title>
+<style>
+@font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
+:root{--teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddcd;--soft:#eef3ee;--sand:#f4efec}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helvetica,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:26px 5% 70px}
+.back{display:inline-block;margin:0 0 6px;color:var(--teal);text-decoration:none;font-weight:700}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.25;margin:6px 0 4px;color:var(--teal)}
+.sub-ar{font-family:"Scheherazade New",serif;font-size:27px;color:var(--ink2);margin:0 0 14px;direction:rtl;text-align:right;line-height:1.7}
+.note{color:var(--ink2);font-size:15px;margin:0 0 6px;max-width:70ch}
+.note .ar{display:block;font-family:"Scheherazade New",serif;font-size:21px;color:#2b3a35;direction:rtl;text-align:right;margin-top:6px;line-height:1.9}
+.block-head{font-size:22px;color:var(--teal);margin:30px 0 2px;padding-bottom:8px;border-bottom:1px solid var(--line);display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.block-head .ar{font-family:"Scheherazade New",serif;font-size:26px;color:var(--gold);direction:rtl;font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin:18px 0 6px}
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:22px 12px;background:#fff;border:1px solid var(--line);border-radius:16px;text-decoration:none;color:var(--teal);text-align:center}
+a.tile:hover{border-color:var(--gold)}
+.tile svg{width:44px;height:44px;stroke:var(--teal);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tile b{font-size:16px;font-weight:700;line-height:1.3}
+.tile .tile-ar{font-family:"Scheherazade New",serif;font-size:20px;line-height:1.3;color:var(--ink2);direction:rtl;max-width:100%;overflow-wrap:anywhere}
+.tile .badge{font-size:12px;color:var(--ink2);background:var(--soft);border-radius:999px;padding:2px 10px;font-weight:700}
+.tile .badge.live{background:var(--teal);color:#fff}
+.tile.soon{background:#fbfaf6}
+.tile.soon svg{opacity:.65}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 2px 10px rgba(9,43,36,.05);display:flex;flex-direction:column;scroll-margin-top:20px}
+.card>a.img{display:block;line-height:0}
+.card>a.img img,.card>img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.cbody{padding:16px 16px 18px;display:flex;flex-direction:column;flex:1}
+.chead{display:flex;align-items:center;gap:10px;margin-bottom:2px}
+.num{flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;text-align:center;font:700 15px/34px Arial,sans-serif}
+.chead h3{font-size:19px;margin:0;line-height:1.35;color:var(--teal)}
+.tit-ar{font-family:"Scheherazade New",serif;font-size:22px;line-height:1.6;color:#5d6b64;margin:2px 0 0;direction:rtl;text-align:left}
+.chead h3 a{color:inherit;text-decoration:none}
+.dua-ar{font-family:"Scheherazade New",serif;font-size:31px;line-height:2.05;color:#092b24;direction:rtl;text-align:center;margin:12px 0 10px;padding:12px 6px 14px;border-top:1px solid rgba(214,173,88,.55);border-bottom:1px solid rgba(214,173,88,.55)}
+.dua-ar.short{font-size:40px;line-height:1.9;padding:16px 6px 18px}
+.dua-ar.long{font-size:25px;line-height:1.95;padding:10px 2px 12px}
+.dua-tl{font:italic 15.5px/1.5 Arial,Helvetica,sans-serif;color:#2f6f63;text-align:center;margin:2px 0 10px;padding:0 8px}
+.dua-en{font-size:16.5px;line-height:1.6;color:var(--ink2);text-align:center;margin:0 0 12px}
+.src{align-self:center;background:var(--sand);color:#8a7b52;border:1px solid #e6d9bd;border-radius:999px;padding:5px 14px;font:700 13px/1.5 Arial,sans-serif;text-align:center}
+.cardfoot{margin:14px 0 0;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:center}
+.share{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--teal);border:1.5px solid var(--teal);border-radius:12px;padding:9px 16px;font:700 15px/1 Arial,sans-serif;cursor:pointer}
+.share:hover{background:var(--teal);color:#fff}
+.share svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.open{display:inline-flex;align-items:center;gap:6px;background:var(--teal);color:#fff;border:1.5px solid var(--teal);border-radius:12px;padding:9px 16px;font:700 15px/1 Arial,sans-serif;text-decoration:none}
+.open:hover{background:#0d3a30}
+.single{max-width:640px;margin:0 auto}
+.benefit{display:flex;gap:10px;align-items:flex-start;background:#f7f2e6;border:1px solid #ecdfc2;border-left:3px solid var(--gold);border-radius:12px;padding:12px 14px;margin:10px 0 12px}
+.benefit svg{width:22px;height:22px;flex:0 0 22px;stroke:#b8912f;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-top:4px}
+.benefit-ar{font-family:"Scheherazade New",serif;font-size:22px;line-height:1.75;color:#3c2f12;direction:rtl;text-align:right;margin:0}
+.benefit-en{font-size:14.5px;line-height:1.55;color:#5a4f36;margin:4px 0 0}
+.fawaid{margin:18px 0 0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.fawaid h2{font-size:19px;color:var(--teal);margin:0 0 2px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.fawaid h2 .ar{font-family:"Scheherazade New",serif;font-size:26px;color:var(--gold);direction:rtl;font-weight:400}
+.fawaid ol{margin:8px 0 0;padding:0;list-style:none;counter-reset:fw}
+.fawaid li{counter-increment:fw;position:relative;padding:12px 0 12px 40px;border-top:1px solid var(--line)}
+.fawaid li:first-child{border-top:0}
+.fawaid li::before{content:counter(fw);position:absolute;left:0;top:12px;width:26px;height:26px;border-radius:50%;background:var(--soft);color:var(--teal);font:700 14px/26px Arial,sans-serif;text-align:center}
+.fw-ar{font-family:"Scheherazade New",serif;font-size:21px;line-height:1.85;color:var(--ink);direction:rtl;text-align:right;margin:0}
+.fw-en{font-size:14.5px;line-height:1.55;color:var(--ink2);margin:2px 0 0}
+.teach{margin:18px 0 0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.teach>h2{font-size:19px;color:var(--teal);margin:0 0 6px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.teach>h2 .ar{font-family:"Scheherazade New",serif;font-size:26px;color:var(--gold);direction:rtl;font-weight:400}
+.teach h3{font-size:16px;color:var(--teal);margin:20px 0 6px;padding-bottom:6px;border-bottom:1px solid var(--line);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.teach h3 span{font-size:12.5px;color:#8a7b52;font-weight:700}
+.t-ar{font-family:"Scheherazade New",serif;font-size:21px;line-height:1.9;color:var(--ink);direction:rtl;text-align:right;margin:0}
+.t-en{font-size:14.5px;line-height:1.55;color:var(--ink2);margin:3px 0 0}
+.teach ul{margin:6px 0 0;padding:0;list-style:none}
+.teach ul>li{padding:10px 0;border-top:1px solid #f0ece0}
+.teach ul>li:first-child{border-top:0;padding-top:2px}
+.t-ph{font-family:"Scheherazade New",serif;font-size:23px;line-height:1.7;color:#8a6b1f;direction:rtl;text-align:right;margin:0 0 2px}
+.t-words li b{display:block;font-family:"Scheherazade New",serif;font-size:23px;color:var(--teal);direction:rtl;text-align:right;line-height:1.7}
+.t-pill{display:inline-block;margin-top:6px;background:var(--sand);color:#8a7b52;border:1px solid #e6d9bd;border-radius:999px;padding:3px 12px;font:700 12px/1.5 Arial,sans-serif}
+.t-q{font-family:"Scheherazade New",serif;font-size:21px;line-height:1.8;color:var(--teal);direction:rtl;text-align:right;margin:0}
+.t-a{font-family:"Scheherazade New",serif;font-size:21px;line-height:1.8;color:#3c2f12;direction:rtl;text-align:right;margin:0}
+.single .dua-ar{font-size:34px}
+.single .dua-ar.long{font-size:27px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:22px 0 0;font-size:15px}
+.pager a{color:var(--teal);font-weight:700;text-decoration:none}
+@media(max-width:760px){.cards{grid-template-columns:1fr;gap:16px}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.tile{padding:18px 10px}.tile svg{width:38px;height:38px}.single .dua-ar{font-size:31px}.single .dua-ar.long{font-size:25px}}.en-lbl{display:block;font-size:15px;color:var(--ink2);font-family:Arial,Helvetica,sans-serif;font-weight:400;margin-top:2px;line-height:1.5}footer{margin-top:30px;color:var(--ink2);font-size:15px;border-top:1px solid var(--line);padding-top:12px}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-180-v2.png">
+<meta name="theme-color" content="#092b24">
+<style>
+header.site{background:#092b24;color:#fff;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;position:relative;z-index:10}
+header.site .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#d6ad58;font-weight:bold;font-size:22px;line-height:1}
+header.site .logo-mark{height:52px;width:52px;border-radius:50%;object-fit:cover;background:#0d3a30}
+header.site .logo-text{display:flex;flex-direction:column;line-height:1.02;gap:2px}
+header.site .logo-text .lg-name{font-family:"Great Vibes","Segoe Script","Brush Script MT",cursive;font-size:1.12em;font-weight:400;color:#d6ad58;direction:ltr}
+header.site nav{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:center}
+header.site nav a{color:#fff;text-decoration:none;font-size:16px;white-space:nowrap}
+header.site nav a:hover{color:#d6ad58}
+header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9px;padding:8px 14px;font-weight:bold;font-size:15px;cursor:pointer;font-family:inherit}
+@media(max-width:640px){
+  header.site{padding:12px 5%;justify-content:center;text-align:center}
+  header.site .logo{font-size:15px;gap:8px}
+  header.site .logo-mark{height:38px;width:38px;flex:0 0 38px}
+  header.site .logo-text .lg-name{font-size:15px;white-space:nowrap}
+  header.site nav a{font-size:14px}
+  header.site nav{gap:10px}
+}
+</style>
+<style id="rtl-fix">html{overflow-x:hidden;background:#092b24;scrollbar-width:thin;scrollbar-color:#d6ad58 #092b24}body{overflow-x:hidden}::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#092b24}::-webkit-scrollbar-thumb{background:#d6ad58;border-radius:8px}::-webkit-scrollbar-corner{background:#092b24}header,header.site{width:100%;max-width:none}</style>
+</head>
+<body>
+<header class="site">
+  <a class="logo" href="/#home" aria-label="Imam Mohamed Refaei - home">
+    <img class="logo-mark" src="/assets/logo-mark.webp" alt="" width="512" height="512">
+    <span class="logo-text"><span class="lg-name">Imam Mohamed Refaei</span></span>
+  </a>
+  <nav>
+    <a href="/islamic">Islamic Studies</a>
+    <a href="/arabic">Learn Arabic</a>
+    <a href="/books">Library</a>
+    <a href="/games">Games</a>
+    <a href="/#contact">Contact</a>
+    <button class="lang-btn" onclick="location.href='/'">Home</button>
+  </nav>
+</header>
+<div class="wrap">
+<a class="back" href="../">← Wudu</a>
+<div class="single">
+<article class="card">
+<img src="../../images/dua-wudu.jpg" alt="">
+<div class="cbody">
+<div class="chead"><span class="num">2</span><h3>Finished wudu? Say this and eight doors open.</h3></div>
+<p class="tit-ar" lang="ar" dir="rtl">أَتْمَمْتَ وُضُوءَكَ؟ قُلْهَا وَتُفْتَحُ لَكَ أَبْوَابُ الْجَنَّةِ.</p>
+<p class="dua-ar" lang="ar" dir="rtl">أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ</p>
+<p class="dua-tl" dir="ltr">Ash-hadu an laa ilaaha illallaah, wa ash-hadu anna Muhammadan 'abduhu wa rasooluh</p>
+<p class="dua-en">I bear witness that there is no god but Allah, and that Muhammad is His servant and Messenger.</p>
+<p class="src">Sahih Muslim 234 · Sahih</p>
+<div class="benefit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6v2.2M8.6 6.2h6.8l1.3 3.2H7.3zM7.6 9.4h8.8l1.1 8.2a1.6 1.6 0 0 1-1.6 1.8H8.1a1.6 1.6 0 0 1-1.6-1.8zM10 13.4v2.6M14 13.4v2.6M12 6.2V4.8"/></svg><div><p class="benefit-ar" lang="ar" dir="rtl">بَعْدَ الْوُضُوءِ نَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَنَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُهُ.</p><p class="benefit-en">After wudu we bear witness that there is no god but Allah, and that Muhammad is His Messenger.</p></div></div>
+<div class="cardfoot">
+<button type="button" class="share" data-url="/islamic/duas/wudu/2/" data-img="/islamic/duas/share/dua-wudu.jpg"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.4 10.7 15.6 6.3M8.4 13.3l7.2 4.4"/></svg><span>Share this card</span></button>
+</div>
+</div>
+</article>
+<section class="fawaid"><h2><span class="ar" lang="ar" dir="rtl">الْفَوَائِد</span> The Benefits</h2><ol><li><p class="fw-ar" lang="ar" dir="rtl">الْوُضُوءُ طَهَارَةٌ لِلْبَدَنِ قَبْلَ الصَّلَاةِ.</p><p class="fw-en">Wudu is cleansing the body before prayer.</p></li><li><p class="fw-ar" lang="ar" dir="rtl">مَنْ تَوَضَّأَ فَقَالَ هَذِهِ الشَّهَادَةَ فُتِحَتْ لَهُ أَبْوَابُ الْجَنَّةِ الثَّمَانِيَةُ.</p><p class="fw-en">Whoever makes wudu and says this testimony, the eight gates of Paradise are opened for him.</p></li><li><p class="fw-ar" lang="ar" dir="rtl">الشَّهَادَةُ أَسَاسُ الْإِسْلَامِ: تَوْحِيدٌ لِلَّهِ وَاتِّبَاعٌ لِنَبِيِّهِ ﷺ.</p><p class="fw-en">The testimony is the base of Islam: Allah alone, and following His Prophet ﷺ.</p></li><li><p class="fw-ar" lang="ar" dir="rtl">نُحْسِنُ الْوُضُوءَ وَلَا نُسْرِفُ فِي الْمَاءِ.</p><p class="fw-en">We do wudu well and do not waste water.</p></li></ol></section>
+<section class="teach"><h2><span class="ar" lang="ar" dir="rtl">شَرْحُ الْحَدِيثِ لِلْمُعَلِّمِ</span> Teaching notes</h2><h3>الْمَعْنَى الْعَامُّ <span>Overall meaning</span></h3><p class="t-ar" lang="ar" dir="rtl">بَعْدَ الْوُضُوءِ نَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَنَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. الْوُضُوءُ طَهَارَةٌ لِلْبَدَنِ، وَهَذِهِ الْكَلِمَاتُ طَهَارَةٌ لِلْقَلْبِ، فَيُخْتَمُ الْعَمَلُ بِالتَّوْحِيدِ.</p><p class="t-en">After wudu we bear witness that there is no god but Allah, and that Muhammad is His servant and messenger. Wudu cleans the body and these words clean the heart, so the act ends with tawhid.</p><h3>شَرْحُ الدُّعَاءِ جُمْلَةً جُمْلَةً <span>Sentence by sentence</span></h3><ul><li><p class="t-ph" lang="ar" dir="rtl">أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ</p><p class="t-ar" lang="ar" dir="rtl">أُقِرُّ وَأُعْلِنُ أَنْ لَا مَعْبُودَ بِحَقٍّ إِلَّا اللَّهُ.</p><p class="t-en">I affirm and declare that nothing is rightly worshipped except Allah.</p></li><li><p class="t-ph" lang="ar" dir="rtl">وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ</p><p class="t-ar" lang="ar" dir="rtl">وَأُقِرُّ أَنَّ مُحَمَّدًا عَبْدُ اللَّهِ وَرَسُولُهُ إِلَى النَّاسِ.</p><p class="t-en">And I affirm that Muhammad is Allah's servant and His messenger to people.</p></li></ul><h3>غَرِيبُ الْكَلِمَاتِ <span>Difficult words</span></h3><ul class="t-words"><li><b lang="ar" dir="rtl">أَشْهَدُ</b><p class="t-ar" lang="ar" dir="rtl">أُقِرُّ وَأُعْلِنُ.</p><p class="t-en">I affirm and declare.</p></li><li><b lang="ar" dir="rtl">عَبْدُهُ وَرَسُولُهُ</b><p class="t-ar" lang="ar" dir="rtl">عَبْدٌ لَا يُعْبَدُ، وَرَسُولٌ لَا يُكَذَّبُ.</p><p class="t-en">A servant who is not worshipped, and a messenger who is not denied.</p></li></ul><h3>مَا يُعَلِّمُهُ لِلطِّفْلِ <span>What it teaches the child</span></h3><ul><li><p class="t-ar" lang="ar" dir="rtl">الْوُضُوءُ يَنْتَهِي بِذِكْرٍ، لَا بِمَاءٍ فَقَطْ؛ فَنُعَلِّمُ الطِّفْلَ الْكَلِمَاتِ بَعْدَ آخِرِ غَسْلَةٍ.</p><p class="t-en">Wudu ends with remembrance, not only with water; we teach the child these words after the last wash.</p></li><li><p class="t-ar" lang="ar" dir="rtl">الشَّهَادَتَانِ أَصْلُ الدِّينِ، وَلِذَلِكَ تُقَالُ فِي أَعْمَالٍ كَثِيرَةٍ: بَعْدَ الْوُضُوءِ، وَفِي التَّشَهُّدِ، وَعِنْدَ الْأَذَانِ.</p><p class="t-en">The two testimonies are the root of the religion, so they are said in many acts: after wudu, in the tashahhud, and at the adhan.</p></li><li><p class="t-ar" lang="ar" dir="rtl">نُتِمُّ الْوُضُوءَ وَلَا نَسْتَعْجِلُ؛ فَإِتْمَامُهُ سَبَبٌ لِفَتْحِ أَبْوَابِ الْجَنَّةِ.</p><p class="t-en">We complete the wudu and do not rush; completing it is a cause for the gates of Paradise to open.</p></li></ul><h3>الْفَضَائِلُ <span>Virtues</span></h3><ul><li><p class="t-ar" lang="ar" dir="rtl">قَالَ النَّبِيُّ ﷺ: مَا مِنْكُمْ مِنْ أَحَدٍ يَتَوَضَّأُ فَيُبْلِغُ - أَوْ فَيُسْبِغُ - الْوُضُوءَ، ثُمَّ يَقُولُ: أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، إِلَّا فُتِحَتْ لَهُ أَبْوَابُ الْجَنَّةِ الثَّمَانِيَةُ.</p><p class="t-en">The Prophet ﷺ said: none of you performs wudu and does it fully, then says: I bear witness that there is no god but Allah and that Muhammad is His servant and messenger, except that the eight gates of Paradise are opened for him.</p><span class="t-pill">Sahih Muslim 234 · Sahih</span></li></ul><h3>أَذْكَارُ هَذَا الْمَوْضِعِ <span>Other adhkar for this occasion</span></h3><ul><li><p class="t-ar" lang="ar" dir="rtl">بِسْمِ اللهِ. (قَبْلَ الْوُضُوءِ)</p><p class="t-en">In the name of Allah. (before wudu)</p><span class="t-pill">Sunan Abi Dawud 101 · Sahih (al-Albani)</span></li><li><p class="t-ar" lang="ar" dir="rtl">أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ. (بَعْدَ الْوُضُوءِ)</p><p class="t-en">I bear witness that there is no god but Allah alone, with no partner, and that Muhammad is His servant and messenger. (after wudu)</p><span class="t-pill">Sahih Muslim 234 · Sahih</span></li></ul><h3>قِصَّةٌ قَصِيرَةٌ <span>A short story</span></h3><p class="t-ar" lang="ar" dir="rtl">عَنْ عُقْبَةَ بْنِ عَامِرٍ رَضِيَ اللَّهُ عَنْهُ قَالَ: كَانَتْ عَلَيْنَا رِعَايَةُ الْإِبِلِ، فَجَاءَتْ نَوْبَتِي فَرَعَيْتُهَا، ثُمَّ رُحْتُ إِلَى رَسُولِ اللَّهِ ﷺ فَوَجَدْتُهُ قَائِمًا يُحَدِّثُ النَّاسَ، فَأَدْرَكْتُ مِنْ قَوْلِهِ: «مَا مِنْ مُسْلِمٍ يَتَوَضَّأُ فَيُحْسِنُ الْوُضُوءَ، ثُمَّ يَقُومُ فَيُصَلِّي رَكْعَتَيْنِ يُقْبِلُ عَلَيْهِمَا بِقَلْبِهِ وَوَجْهِهِ، إِلَّا وَجَبَتْ لَهُ الْجَنَّةُ».</p><p class="t-en">Uqbah bin Amir, may Allah be pleased with him, said: it was my turn to look after the camels, so I took them out, then came to the Messenger of Allah ﷺ and found him standing, speaking to people. I caught these words of his: "No Muslim performs wudu and does it well, then stands and prays two rak'ahs turning to them with his heart and face, except that Paradise becomes due for him."</p><span class="t-pill">Sahih Muslim 234 · Sahih</span><h3>خَطَأٌ شَائِعٌ <span>A common mistake</span></h3><p class="t-ar" lang="ar" dir="rtl">الْخَطَأُ: الِاسْتِعْجَالُ فِي الْوُضُوءِ ثُمَّ تَرْكُ الذِّكْرِ لِأَنَّ الْوَقْتَ ضَاقَ. الصَّوَابُ: يُتِمُّ وُضُوءَهُ وَلَوْ قَلَّ الْمَاءُ، ثُمَّ يَقُولُ الشَّهَادَتَيْنِ. وَخَطَأٌ آخَرُ: قَوْلُهَا بِسُرْعَةٍ دُونَ فَهْمِ مَعْنَاهَا.</p><p class="t-en">The mistake: rushing the wudu and then dropping the words because time is short. The right way: complete the wudu even with little water, then say the two testimonies. Another mistake: saying them fast without understanding what they mean.</p><h3>أَسْئِلَةٌ لِلطَّالِبِ <span>Questions for the student</span></h3><ul><li><p class="t-q" lang="ar" dir="rtl">مَاذَا نَقُولُ بَعْدَ الْوُضُوءِ؟</p><p class="t-a" lang="ar" dir="rtl">أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ.</p><p class="t-en">Q: What do we say after wudu? &nbsp; A: I bear witness that there is no god but Allah, and that Muhammad is His servant and messenger.</p></li><li><p class="t-q" lang="ar" dir="rtl">مَا الَّذِي يُفْتَحُ لِمَنْ قَالَهَا؟</p><p class="t-a" lang="ar" dir="rtl">أَبْوَابُ الْجَنَّةِ الثَّمَانِيَةُ.</p><p class="t-en">Q: What is opened for the one who says it? &nbsp; A: The eight gates of Paradise.</p></li><li><p class="t-q" lang="ar" dir="rtl">لِمَاذَا الشَّهَادَتَانِ بَعْدَ الْوُضُوءِ؟</p><p class="t-a" lang="ar" dir="rtl">لِأَنَّ الْوُضُوءَ طَهَارَةُ الْبَدَنِ، وَالشَّهَادَةُ طَهَارَةُ الْقَلْبِ.</p><p class="t-en">Q: Why the two testimonies after wudu? &nbsp; A: Because wudu cleans the body and the testimony cleans the heart.</p></li><li><p class="t-q" lang="ar" dir="rtl">هَلْ نُسْرِعُ فِي الْوُضُوءِ؟</p><p class="t-a" lang="ar" dir="rtl">لَا، نُتِمُّهُ وَلَوْ قَلَّ الْمَاءُ.</p><p class="t-en">Q: Do we rush the wudu? &nbsp; A: No; we complete it even with little water.</p></li></ul><h3>مَتَى يُقَالُ وَفَضْلُهُ <span>When it is said and its merit</span></h3><p class="t-ar" lang="ar" dir="rtl">يُقَالُ عَقِبَ الْوُضُوءِ بَعْدَ إِتْمَامِهِ. وَفَضْلُهُ: فَتْحُ أَبْوَابِ الْجَنَّةِ الثَّمَانِيَةِ.</p><p class="t-en">It is said right after completing wudu. Its virtue: the eight gates of Paradise are opened.</p></section>
+<div class="pager"><a href="../1/">← Previous</a><span></span></div>
+</div>
+<footer><span class="en-lbl">Duas and Adhkar for Children · Islamic Studies</span></footer>
+</div>
+<script src="/assets/header-nav.js" defer></script>
+<script>
+(function(){
+  function share(btn){
+    var card = btn.closest('.card');
+    var q = function(s){ var e = card.querySelector(s); return e ? e.textContent.replace(/\s+/g,' ').trim() : ''; };
+    var title = q('h3'), ar = q('.dua-ar'), tl = q('.dua-tl'), en = q('.dua-en'), src = q('.src');
+    var text = title + '\n' + ar + '\n' + tl + '\n' + en + '\n' + src;
+    var url = location.origin + btn.getAttribute('data-url');
+    var img = btn.getAttribute('data-img') ? location.origin + btn.getAttribute('data-img') : '';
+    function wa(){ window.open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + url), '_blank'); }
+    if (!img || !navigator.canShare) {
+      if (navigator.share) { navigator.share({title: title, text: text, url: url}).catch(function(e){ if(e && e.name !== 'AbortError') wa(); }); return; }
+      wa(); return;
+    }
+    fetch(img, {cache: 'force-cache'}).then(function(r){ return r.blob(); }).then(function(blob){
+      var file = new File([blob], img.split('/').pop(), {type: blob.type || 'image/jpeg'});
+      if (navigator.canShare({files: [file]})) {
+        return navigator.share({files: [file], text: text + '\n' + url});
+      }
+      if (navigator.share) { return navigator.share({title: title, text: text, url: url}); }
+      wa();
+    }).catch(function(e){ if (!e || e.name !== 'AbortError') wa(); });
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('button.share') : null;
+    if (b) { e.preventDefault(); share(b); }
+  });
+})();
+</script>
+
+</body>
+</html>
