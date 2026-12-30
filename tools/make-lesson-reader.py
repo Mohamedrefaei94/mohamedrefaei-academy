@@ -58,6 +58,18 @@ CSS = """
 .hit{position:absolute;background:transparent;border:0;padding:0;margin:0;border-radius:14px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .hit:hover,.hit.on{background:rgba(214,173,88,.28);box-shadow:0 0 0 3px rgba(214,173,88,.55) inset}
 .hint{font-size:14px;color:#5a6b62;margin:10px 0 0;line-height:1.7}
+.dl-card{margin:26px 0 0;padding:18px 16px 16px;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;text-align:center}
+.dl-btn{display:flex;align-items:center;justify-content:center;gap:10px;max-width:100%;background:#d6ad58;color:#092b24;border:2px solid #d6ad58;border-radius:10px;padding:14px 18px;font-size:17px;font-weight:bold;text-decoration:none;line-height:1.3}
+.dl-btn:hover{background:#e6c274}
+.dl-ico{font-size:20px;line-height:1}
+.dl-lbl{display:block}
+.dl-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;line-height:1.5;font-weight:400;margin-top:2px;direction:rtl}
+.dl-note{font-size:14px;color:#6b7a72;margin:10px 0 0;line-height:1.7}
+.rel-card{margin:18px 0 0;padding:18px 16px 16px;background:#092b24;border:2px solid #092b24;border-radius:14px;text-align:center}
+.rel-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;max-width:100%;background:#d6ad58;color:#092b24;border:2px solid #d6ad58;border-radius:10px;padding:13px 20px;font-size:17px;font-weight:bold;line-height:1.25;text-decoration:none;text-align:center}
+.rel-lbl{display:block}
+.rel-title{display:block;color:#fff;font-size:18px;font-weight:bold;margin-top:6px}
+.rel-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;line-height:1.5;font-weight:400;margin-top:3px;direction:rtl}
 .hint .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:18px;color:#0b6b52;direction:rtl;unicode-bidi:isolate}
 @media(min-width:760px){.bar{flex-wrap:nowrap}.playpage{flex:0 0 auto}.dlbtn{flex:0 0 auto}}
 """
@@ -135,6 +147,11 @@ def main():
     args = ap.parse_args()
 
     pages, hits = read_package(args.src, args.source)
+    titles = {}
+    tp = os.path.join(os.path.dirname(HERE), "data", "islamic", "muslim-child", "lessons.json")
+    if os.path.isfile(tp):
+        try: titles = json.load(open(tp, encoding="utf-8"))
+        except Exception: titles = {}
     gen = _gen()
     label, href = args.crumb.split("|", 1)
     canonical = args.canonical or "/islamic/muslim-child/lesson-%02d/" % int(args.lesson)
@@ -152,9 +169,7 @@ def main():
     doc.append('<p class="u-topic">%d pages &middot; tap a card on the page to hear it.</p>\n' % len(pages))
     pdf_name = args.pdf or ("lesson-%02d.pdf" % int(args.lesson))
     pdf_path = os.path.join(args.src, pdf_name)
-    dl_html = ('<a class="dlbtn" href="%s" download><span class="ico" aria-hidden="true">&#11015;</span>'
-               '<span>Download PDF <span class="ar" lang="ar" dir="rtl">حَمِّلِ الدَّرْسَ</span></span></a>'
-               % esc(pdf_name)) if os.path.isfile(pdf_path) else ''
+    dl_html = ''
     doc.append('<div class="bar">'
                '<button class="navbtn" id="prev" type="button" aria-label="Previous page">&#8249; Previous</button>'
                '<span class="pcount" id="num">1 / %d</span>'
@@ -163,6 +178,24 @@ def main():
                '%s</div>\n' % (len(pages), dl_html))
     doc.append('<div class="wrap"><img id="pg" src="%s" alt="Lesson %s, page 1">'
                '<div id="hits"></div></div>\n' % (esc(pages[0]), esc(args.lesson)))
+    cards = []
+    if os.path.isfile(pdf_path):
+        cards.append('<div class="dl-card"><a class="btn gold dl-btn" href="%s" download="%s">'
+                     '<span class="dl-ico" aria-hidden="true">&#11015;</span>'
+                     '<span><span class="dl-lbl">Download the lesson PDF</span>'
+                     '<span class="dl-ar" lang="ar" dir="rtl">حَمِّلْ دَرْسَ الْكِتَابِ PDF</span></span></a>'
+                     '<p class="dl-note">The whole lesson in one file, %d pages.</p></div>'
+                     % (esc(pdf_name), esc(pdf_name), len(pages)))
+    nxt = str(int(args.lesson) + 1)
+    if titles.get(nxt):
+        t2 = titles[nxt]
+        cards.append('<div class="rel-card"><a class="rel-btn" href="/islamic/muslim-child/lesson-%02d/">'
+                     '<span><span class="rel-lbl">Next: Lesson %s in this series '
+                     '<span aria-hidden="true">&#8594;</span></span>'
+                     '<span class="rel-title">%s</span>'
+                     '<span class="rel-ar" lang="ar" dir="rtl">%s</span></span></a></div>'
+                     % (int(nxt), esc(nxt), esc(t2.get("titleEn", "")), esc(t2.get("titleAr", ""))))
+    doc.extend(c + "\n" for c in cards)
     doc.append('<p class="hint">Tap a card to hear it. '
                '<span class="ar" lang="ar" dir="rtl">اِضْغَطْ عَلَى الْبِطَاقَةِ لِتَسْمَعَهَا.</span></p>\n')
     doc.append('</main>\n')

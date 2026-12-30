@@ -91,6 +91,18 @@ main.unit{max-width:900px;margin:0 auto;padding:26px 5% 90px}
 .hit{position:absolute;background:transparent;border:0;padding:0;margin:0;border-radius:14px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .hit:hover,.hit.on{background:rgba(214,173,88,.28);box-shadow:0 0 0 3px rgba(214,173,88,.55) inset}
 .hint{font-size:14px;color:#5a6b62;margin:10px 0 0;line-height:1.7}
+.dl-card{margin:26px 0 0;padding:18px 16px 16px;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;text-align:center}
+.dl-btn{display:flex;align-items:center;justify-content:center;gap:10px;max-width:100%;background:#d6ad58;color:#092b24;border:2px solid #d6ad58;border-radius:10px;padding:14px 18px;font-size:17px;font-weight:bold;text-decoration:none;line-height:1.3}
+.dl-btn:hover{background:#e6c274}
+.dl-ico{font-size:20px;line-height:1}
+.dl-lbl{display:block}
+.dl-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;line-height:1.5;font-weight:400;margin-top:2px;direction:rtl}
+.dl-note{font-size:14px;color:#6b7a72;margin:10px 0 0;line-height:1.7}
+.rel-card{margin:18px 0 0;padding:18px 16px 16px;background:#092b24;border:2px solid #092b24;border-radius:14px;text-align:center}
+.rel-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;max-width:100%;background:#d6ad58;color:#092b24;border:2px solid #d6ad58;border-radius:10px;padding:13px 20px;font-size:17px;font-weight:bold;line-height:1.25;text-decoration:none;text-align:center}
+.rel-lbl{display:block}
+.rel-title{display:block;color:#fff;font-size:18px;font-weight:bold;margin-top:6px}
+.rel-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;line-height:1.5;font-weight:400;margin-top:3px;direction:rtl}
 .hint .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:18px;color:#0b6b52;direction:rtl;unicode-bidi:isolate}
 @media(min-width:760px){.bar{flex-wrap:nowrap}.playpage{flex:0 0 auto}.dlbtn{flex:0 0 auto}}
 </style>
@@ -118,8 +130,9 @@ main.unit{max-width:900px;margin:0 auto;padding:26px 5% 90px}
 <p class="crumb"><a href="/islamic/">Islamic Studies</a> &rsaquo; <a href="/islamic/muslim-child/">What a Muslim Child Must Know</a> &rsaquo; <span class="nw">Lesson 1</span></p>
 <h1 class="u-title">Why Did Allah Create Me?<span class="u-title-ar" lang="ar" dir="rtl">1. لِمَاذَا خَلَقَنِيَ اللَّهُ؟</span></h1>
 <p class="u-topic">28 pages &middot; tap a card on the page to hear it.</p>
-<div class="bar"><button class="navbtn" id="prev" type="button" aria-label="Previous page">&#8249; Previous</button><span class="pcount" id="num">1 / 28</span><button class="navbtn" id="next" type="button" aria-label="Next page">Next &#8250;</button><button class="playpage" id="playPage" type="button" aria-pressed="false">Play the page</button><a class="dlbtn" href="lesson-01.pdf" download><span class="ico" aria-hidden="true">&#11015;</span><span>Download PDF <span class="ar" lang="ar" dir="rtl">حَمِّلِ الدَّرْسَ</span></span></a></div>
+<div class="bar"><button class="navbtn" id="prev" type="button" aria-label="Previous page">&#8249; Previous</button><span class="pcount" id="num">1 / 28</span><button class="navbtn" id="next" type="button" aria-label="Next page">Next &#8250;</button><button class="playpage" id="playPage" type="button" aria-pressed="false">Play the page</button></div>
 <div class="wrap"><img id="pg" src="pages/p01.jpg" alt="Lesson 1, page 1"><div id="hits"></div></div>
+<div class="dl-card"><a class="btn gold dl-btn" href="lesson-01.pdf" download="lesson-01.pdf"><span class="dl-ico" aria-hidden="true">&#11015;</span><span><span class="dl-lbl">Download the lesson PDF</span><span class="dl-ar" lang="ar" dir="rtl">حَمِّلْ دَرْسَ الْكِتَابِ PDF</span></span></a><p class="dl-note">The whole lesson in one file, 28 pages.</p></div>
 <p class="hint">Tap a card to hear it. <span class="ar" lang="ar" dir="rtl">اِضْغَطْ عَلَى الْبِطَاقَةِ لِتَسْمَعَهَا.</span></p>
 </main>
 <footer>
