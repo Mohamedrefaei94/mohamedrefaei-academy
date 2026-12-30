@@ -111,6 +111,7 @@ def main():
     cands = [os.path.join(pkg, "links", "lesson-%02d-links.json" % n),
              os.path.join(pkg, "links", "lesson-%02d.json" % n),
              os.path.join(pkg, "links.json"),
+             os.path.join(ROOT, "data", "islamic", "muslim-child", "links", "lesson-%02d-links.json" % n),
              os.path.join(ROOT, "data", "islamic", "muslim-child", "links", "lesson-%02d.json" % n)]
     links_file = next((f for f in cands if os.path.isfile(f)), None)
     nlinks = add_pdf_links(pdf_path, links_file) if links_file else 0
