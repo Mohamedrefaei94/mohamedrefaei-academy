@@ -104,9 +104,13 @@ JS = """
     if(!pageHits.length && !pageKeys.length && !probed[String(i+1)]){
       probed[String(i+1)]=1;
       var pk=PFX+"-p"+(i+1), pn=i;
-      fetch(AUDIO+pk+".mp3",{method:"HEAD"}).then(function(r){
-        if(r&&r.ok){ PAGE_AUDIO[String(pn+1)]=[pk]; if(pn===i) setBtn(1); }
-      }).catch(function(){});
+      function tryKey(k2,next){
+        fetch(AUDIO+k2+".mp3",{method:"HEAD"}).then(function(r){
+          if(r&&r.ok){ PAGE_AUDIO[String(pn+1)]=[k2]; if(pn===i) setBtn(1); }
+          else if(next) next();
+        }).catch(function(){ if(next) next(); });
+      }
+      tryKey(pk,function(){ tryKey(pk+"-a"); });
     }
     box.innerHTML="";
     (HITS[String(i+1)]||[]).forEach(function(h){
@@ -168,12 +172,18 @@ def main():
     if not prefix:
         prefix = "mcb%02d" % int(args.lesson)
     page_audio = {}
+    amp = os.path.join(args.src, "audio-map.json")
+    if os.path.isfile(amp):
+        try:
+            page_audio = {str(k): list(v) for k, v in json.load(open(amp, encoding="utf-8")).get("page_audio", {}).items()}
+        except Exception:
+            page_audio = {}
     adir = os.path.join(args.src, "audio")
     pat = re.compile(r"^" + re.escape(prefix) + r"-p(\d+)(-[a-z]+)?\.mp3$")
     if os.path.isdir(adir):
         for name in sorted(os.listdir(adir)):
             m2 = pat.match(name)
-            if m2:
+            if m2 and name[:-4] not in page_audio.get(m2.group(1), []):
                 page_audio.setdefault(m2.group(1), []).append(name[:-4])
     titles = {}
     tp = os.path.join(os.path.dirname(HERE), "data", "islamic", "muslim-child", "lessons.json")
