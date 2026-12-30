@@ -12,5 +12,6 @@
   "href": "/islamic/muslim-child/",
   "tail": "Lesson 1"
  },
- "pagesBase": "/assets/islamic/muslim-child/lesson-01/"
+ "pagesBase": "/assets/islamic/muslim-child/lesson-01/",
+ "playPage": true
 }

@@ -74,6 +74,10 @@ main.book{max-width:900px;margin:0 auto;padding:22px 4% 90px}
 .dl-note{font-size:14px;color:#6b7a72;margin:10px 0 0;line-height:1.7}
 .also-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 .also-row .dl-btn{flex:1 1 220px}
+.playpage{display:block;width:100%;margin:12px 0 0;background:#092b24;color:#d6ad58;border:2px solid #092b24;border-radius:12px;padding:14px 16px;font-size:17px;font-weight:bold;cursor:pointer;line-height:1.3}
+.playpage:hover{background:#0d3a52;background:#0d3a36}
+.playpage .ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-weight:400;font-size:20px;margin-top:2px}
+.playpage[aria-pressed="true"]{background:#0b6b52;border-color:#0b6b52;color:#fff}
 .rel-card{margin:18px 0 0;padding:18px 16px 16px;background:#092b24;border:2px solid #092b24;border-radius:14px;text-align:center}
 .rel-btn{display:inline-flex;align-items:center;gap:10px;max-width:100%;text-align:center;justify-content:center;flex-wrap:wrap;background:#d6ad58;color:#092b24;border:2px solid #d6ad58;border-radius:10px;padding:13px 20px;font-size:17px;font-weight:bold;line-height:1.25;text-decoration:none}
 .rel-btn .rel-lbl{display:block}
@@ -206,6 +210,29 @@ BOOK_JS = """
   prev.addEventListener("click", function(){ go(cur-1); });
   next.addEventListener("click", function(){ go(cur+1); });
   audio.addEventListener("ended", stop);
+
+  /* play the whole page: every clip on it, in page order */
+  var queue = [];
+  function ppBtn(){ return document.getElementById("playPage"); }
+  function queueDone(){ queue = []; var q = ppBtn(); if (q) q.setAttribute("aria-pressed", "false"); }
+  function queueNext(){
+    if (!queue.length) { queueDone(); return; }
+    var b = queue.shift();
+    stop();
+    audio.src = b.getAttribute("data-src");
+    audio.play().then(function(){ playing = b; b.classList.add("on"); }).catch(function(){ stop(); queueDone(); });
+  }
+  document.addEventListener("click", function(e){
+    var q = e.target && e.target.closest ? e.target.closest("#playPage") : null;
+    if (!q) return;
+    e.preventDefault();
+    if (queue.length || !audio.paused) { queue = []; stop(); queueDone(); return; }
+    queue = [].slice.call(hits.querySelectorAll(".hit"));
+    if (!queue.length) return;
+    q.setAttribute("aria-pressed", "true");
+    queueNext();
+  });
+  audio.addEventListener("ended", function(){ if (queue.length) queueNext(); });
   document.addEventListener("keydown", function(e){
     if (e.key === "ArrowRight") { go(cur+1); }
     else if (e.key === "ArrowLeft") { go(cur-1); }
@@ -278,6 +305,9 @@ def render(unit, pages, canonical, base, total):
     out.append('<div class="reader" id="reader">\n<div class="viewer" id="viewer"><div class="page-wrap">'
                '<img id="pageImg" src="%sp01.jpg" alt="%s, page 1" width="1240" height="1754">'
                '<div class="hits" id="hits"></div></div></div>\n' % (base, esc(title_en)))
+    if unit.get("playPage"):
+        out.append('<button class="playpage" id="playPage" type="button" aria-pressed="false">'
+                   'Play the page<span class="ar" lang="ar" dir="rtl">شَغِّلِ الصَّفْحَةَ</span></button>\n')
     out.append('<div class="bar">'
                '<button class="navbtn" id="prev" type="button" aria-label="Previous page">&#8249; Previous</button>'
                '<span class="pcount"><span id="pnum">1</span> / %d</span>'
