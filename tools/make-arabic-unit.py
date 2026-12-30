@@ -79,12 +79,12 @@ main.unit{{max-width:900px;margin:0 auto;padding:26px 5% 90px}}
 .ask ul{{margin:6px 0 0;padding-inline-start:22px}}
 .ask li{{font-family:"Scheherazade New","Amiri",serif;font-size:22px;direction:rtl;text-align:right;line-height:1.8;color:#0b6b52}}
 .empty{{color:#6b7a72;background:#fffdf6;border:2px dashed #e6dfc9;border-radius:12px;padding:14px;font-size:15px;text-align:center}}
-.dl-card{{margin:30px 0 0;padding:18px 16px 16px;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;text-align:center}}
+.dl-card{{margin:30px 0 0;padding:22px 18px 20px;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;text-align:center}}
 .dl-btn{{max-width:100%;text-align:center;justify-content:center;flex-wrap:wrap}}
 .dl-ico{{font-size:20px;line-height:1}}
 .dl-lbl{{display:block}}
 .dl-ar{{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;line-height:1.5;font-weight:400;margin-top:2px;direction:rtl}}
-.dl-note{{font-size:14px;color:#6b7a72;margin:10px 0 0;line-height:1.7}}
+.dl-note{{font-size:14px;color:#6b7a72;margin:16px 0 0;line-height:1.7}}
 @media(max-width:640px){{
   main.unit{{padding:18px 4% 80px}}
   .item{{padding:10px 12px;gap:10px}}

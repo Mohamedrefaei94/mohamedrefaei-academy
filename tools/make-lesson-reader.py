@@ -49,7 +49,7 @@ CSS = """
 .playpage{flex:1 1 100%;background:#092b24;color:#d6ad58;border:2px solid #092b24;border-radius:12px;padding:14px 16px;font-size:17px;font-weight:bold;cursor:pointer;line-height:1.3}
 .playpage:hover{background:#0d3a36}
 .playpage[aria-pressed="true"]{background:#0b6b52;border-color:#0b6b52;color:#fff}
-.playpage:disabled{background:#e8e2d2;border-color:#e8e2d2;color:#7b8b85;cursor:default}
+.playpage:disabled{opacity:.45;cursor:default}
 .dlbtn{flex:1 1 100%;display:flex;align-items:center;justify-content:center;gap:10px;background:#d6ad58;color:#092b24;border:2px solid #d6ad58;border-radius:12px;padding:14px 16px;font-size:17px;font-weight:bold;text-decoration:none;line-height:1.3}
 .dlbtn:hover{background:#e6c274}
 .dlbtn .ico{font-size:20px;line-height:1}
@@ -77,11 +77,12 @@ CSS = """
 
 JS = """
 (function(){
-  var PAGES=%s, HITS=%s, AUDIO="audio/";
-  var i=0, cur=null, aud=null, queue=[], qOn=false;
+  var PAGES=%s, HITS=%s, PAGE_AUDIO=%s, AUDIO="audio/", PFX="%s";
+  var i=0, cur=null, aud=null, queue=[], qOn=false, probed={};
   var pg=document.getElementById("pg"), box=document.getElementById("hits"),
       num=document.getElementById("num"), prev=document.getElementById("prev"),
       next=document.getElementById("next"), all=document.getElementById("playPage");
+  function setBtn(n){ if(!all) return; all.disabled=!n; all.textContent="Play the page"; all.setAttribute("aria-pressed","false"); }
   function stopAll(){ queue=[]; qOn=false; if(all) all.setAttribute("aria-pressed","false");
     if(aud){ try{ aud.pause(); }catch(e){} aud=null; }
     [].forEach.call(box.children,function(b){ b.classList.remove("on"); }); }
@@ -98,8 +99,15 @@ JS = """
     pg.src=PAGES[i]; pg.alt="Lesson 1, page "+(i+1);
     num.textContent=(i+1)+" / "+PAGES.length;
     prev.disabled=(i===0); next.disabled=(i===PAGES.length-1);
-    var pageHits=HITS[String(i+1)]||[];
-    if(all){ all.disabled=!pageHits.length; all.textContent=pageHits.length?"Play the page":"No cards on this page"; all.setAttribute("aria-pressed","false"); }
+    var pageHits=HITS[String(i+1)]||[], pageKeys=PAGE_AUDIO[String(i+1)]||[];
+    setBtn(pageHits.length+pageKeys.length);
+    if(!pageHits.length && !pageKeys.length && !probed[String(i+1)]){
+      probed[String(i+1)]=1;
+      var pk=PFX+"-p"+(i+1), pn=i;
+      fetch(AUDIO+pk+".mp3",{method:"HEAD"}).then(function(r){
+        if(r&&r.ok){ PAGE_AUDIO[String(pn+1)]=[pk]; if(pn===i) setBtn(1); }
+      }).catch(function(){});
+    }
     box.innerHTML="";
     (HITS[String(i+1)]||[]).forEach(function(h){
       var b=document.createElement("button");
@@ -117,11 +125,13 @@ JS = """
   next.addEventListener("click", function(){ if(i<PAGES.length-1){ i++; draw(); } });
   if(all) all.addEventListener("click", function(){
     if(qOn){ stopAll(); return; }
-    var list=HITS[String(i+1)]||[];
-    if(!list.length) return;
+    var list=HITS[String(i+1)]||[], pk=PAGE_AUDIO[String(i+1)]||[], seq=[], j;
+    for(j=0;j<pk.length;j++) seq.push({key:pk[j], btn:null});
+    for(j=0;j<list.length;j++) seq.push({key:list[j].key, btn:box.children[j]});
+    if(!seq.length) return;
     qOn=true; all.setAttribute("aria-pressed","true");
-    queue=list.slice(1).map(function(h){ return {key:h.key, btn:box.children[list.indexOf(h)]}; });
-    play(list[0].key, box.children[0]);
+    queue=seq.slice(1);
+    play(seq[0].key, seq[0].btn);
   });
   document.addEventListener("keydown", function(e){
     if(e.key==="ArrowLeft"){ if(i<PAGES.length-1){ i++; draw(); } }
@@ -150,6 +160,21 @@ def main():
     args = ap.parse_args()
 
     pages, hits = read_package(args.src, args.source)
+    prefix = ""
+    for v in hits.values():
+        if v:
+            prefix = v[0]["key"].rsplit("-", 1)[0]
+            break
+    if not prefix:
+        prefix = "mcb%02d" % int(args.lesson)
+    page_audio = {}
+    adir = os.path.join(args.src, "audio")
+    pat = re.compile(r"^" + re.escape(prefix) + r"-p(\d+)(-[a-z]+)?\.mp3$")
+    if os.path.isdir(adir):
+        for name in sorted(os.listdir(adir)):
+            m2 = pat.match(name)
+            if m2:
+                page_audio.setdefault(m2.group(1), []).append(name[:-4])
     titles = {}
     tp = os.path.join(os.path.dirname(HERE), "data", "islamic", "muslim-child", "lessons.json")
     if os.path.isfile(tp):
@@ -203,7 +228,8 @@ def main():
                '<span class="ar" lang="ar" dir="rtl">اِضْغَطْ عَلَى الْبِطَاقَةِ لِتَسْمَعَهَا.</span></p>\n')
     doc.append('</main>\n')
     doc.append(gen.FOOT)
-    doc.append('<script>%s</script>\n' % (JS % (json.dumps(pages), json.dumps(hits, ensure_ascii=False))))
+    doc.append('<script>%s</script>\n' % (JS % (json.dumps(pages), json.dumps(hits, ensure_ascii=False),
+                                                  json.dumps(page_audio, ensure_ascii=False), prefix)))
     doc.append('<script defer src="/assets/header-nav.js"></script>\n</body></html>\n')
     open(out_path, "w", encoding="utf-8").write("".join(doc))
     print("wrote %s (%d pages, %d cards)" % (out_path, len(pages), sum(len(v) for v in hits.values())))
