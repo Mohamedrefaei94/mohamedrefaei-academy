@@ -1,0 +1,104 @@
+{
+  "id": "g1u1",
+  "grade": "G1",
+  "unit": 1,
+  "slug": "unit-1",
+  "titleEn": "Unit 1",
+  "titleAr": "الْوَحْدَةُ الْأُولَى",
+  "topicEn": "Greetings and introducing yourself",
+  "topicAr": "التَّحِيَّاتُ وَالتَّعْرِيفُ بِالنَّفْسِ",
+  "introEn": "You greet people, say your name, ask your friend's name, and say goodbye.",
+  "introAr": "فِي هَذِهِ الْوَحْدَةِ تُسَلِّمُ، وَتَقُولُ اسْمَكَ، وَتَسْأَلُ صَدِيقَكَ عَنْ اسْمِهِ، وَتُوَدِّعُ.",
+  "sections": [
+    {
+      "key": "conversation",
+      "en": "Conversation",
+      "ar": "مُحَادَثَة",
+      "introEn": "Two pupils meet before the lesson. Listen to each line, then say it.",
+      "items": [
+        {"kind": "line", "who": "تِلْمِيذ ١", "ar": "وَعَلَيْكُمُ السَّلَامُ، أَهْلًا وَسَهْلًا.", "tl": "wa 'alaykumu s-salaam, ahlan wa sahlan.", "en": "And peace be upon you, welcome.", "audio": "g1u1-d02.mp3"},
+        {"kind": "line", "who": "تِلْمِيذ ٢", "ar": "كَيْفَ حَالُكَ؟", "tl": "kayfa haaluk?", "en": "How are you?", "audio": "g1u1-d03.mp3"},
+        {"kind": "line", "who": "تِلْمِيذ ١", "ar": "أَنَا بِخَيْرٍ وَالْحَمْدُ لِلَّهِ.", "tl": "ana bikhayrin wal-hamdu lillaah.", "en": "I am well, praise be to Allah.", "audio": "g1u1-d04.mp3"},
+        {"kind": "line", "who": "تِلْمِيذ ٢", "ar": "اِسْمِي أَحْمَدُ، وَأَنْتَ؟", "tl": "ismee Ahmad, wa anta?", "en": "My name is Ahmad, and you?", "audio": "g1u1-d06.mp3"},
+        {"kind": "line", "who": "تِلْمِيذ ١", "ar": "اِسْمِي مُحَمَّدٌ، أَنَا صَدِيقُكَ.", "tl": "ismee Muhammad, ana sadeequk.", "en": "My name is Muhammad, I am your friend.", "audio": "g1u1-d07.mp3"}
+      ]
+    },
+    {
+      "key": "words",
+      "en": "Words and expressions",
+      "ar": "أَلْفَاظٌ وَتَعْبِيرَات",
+      "introEn": "Tap the button and repeat the word out loud.",
+      "items": [
+        {"kind": "word", "ar": "السَّلَامُ عَلَيْكُمْ", "tl": "as-salaamu 'alaykum", "en": "Peace be upon you.", "audio": "g1u1-w01.mp3"},
+        {"kind": "word", "ar": "أَهْلًا وَسَهْلًا", "tl": "ahlan wa sahlan", "en": "Welcome.", "audio": "g1u1-w03.mp3"},
+        {"kind": "word", "ar": "مَرْحَبًا", "tl": "marhaban", "en": "Hello.", "audio": "g1u1-w04.mp3"},
+        {"kind": "word", "ar": "صَبَاحُ الْخَيْرِ", "tl": "sabaahul-khayr", "en": "Good morning.", "audio": "g1u1-w05.mp3"},
+        {"kind": "word", "ar": "مَسَاءُ الْخَيْرِ", "tl": "masaa'ul-khayr", "en": "Good evening.", "audio": "g1u1-w06.mp3"},
+        {"kind": "word", "ar": "كَيْفَ حَالُكَ؟", "tl": "kayfa haaluk?", "en": "How are you?", "audio": "g1u1-w07.mp3"},
+        {"kind": "word", "ar": "بِخَيْرٍ وَالْحَمْدُ لِلَّهِ", "tl": "bikhayrin wal-hamdu lillaah", "en": "Well, praise be to Allah.", "audio": "g1u1-w08.mp3"},
+        {"kind": "word", "ar": "اِسْمِي مُحَمَّدٌ", "tl": "ismee Muhammad", "en": "My name is Muhammad.", "audio": "g1u1-w10.mp3"},
+        {"kind": "word", "ar": "مَعَ السَّلَامَةِ", "tl": "ma'as-salaama", "en": "Goodbye.", "audio": "g1u1-w11.mp3"},
+        {"kind": "word", "ar": "إِلَى اللِّقَاءِ", "tl": "ilal-liqaa'", "en": "See you.", "audio": "g1u1-w12.mp3"}
+      ]
+    },
+    {
+      "key": "communication",
+      "en": "Communication",
+      "ar": "تَوَاصُل",
+      "introEn": "Say each sentence to the person next to you.",
+      "items": [
+        {"kind": "sentence", "ar": "صَبَاحُ الْخَيْرِ يَا أُسْتَاذُ.", "tl": "sabaahul-khayr yaa ustaadh.", "en": "Good morning, teacher.", "audio": "g1u1-s03.mp3"},
+        {"kind": "sentence", "ar": "مَسَاءُ الْخَيْرِ يَا أُمِّي.", "tl": "masaa'ul-khayr yaa ummee.", "en": "Good evening, mother.", "audio": "g1u1-s04.mp3"},
+        {"kind": "sentence", "ar": "كَيْفَ حَالُكَ يَا أَحْمَدُ؟", "tl": "kayfa haaluka yaa Ahmad?", "en": "How are you, Ahmad?", "audio": "g1u1-s05.mp3"},
+        {"kind": "sentence", "ar": "أَنَا طَالِبٌ فِي الْمَدْرَسَةِ.", "tl": "ana taalibun fil-madrasa.", "en": "I am a pupil at the school.", "audio": "g1u1-s09.mp3"},
+        {"kind": "sentence", "ar": "مَعَ السَّلَامَةِ يَا أُسْتَاذُ.", "tl": "ma'as-salaama yaa ustaadh.", "en": "Goodbye, teacher.", "audio": "g1u1-s11.mp3"}
+      ]
+    },
+    {
+      "key": "sounds",
+      "en": "Sounds",
+      "ar": "أَصْوَات",
+      "items": []
+    },
+    {
+      "key": "listening",
+      "en": "Listening",
+      "ar": "اِسْتِمَاع",
+      "items": []
+    },
+    {
+      "key": "reading",
+      "en": "Reading",
+      "ar": "قِرَاءَة",
+      "introEn": "Read each sentence out loud, then check the English line.",
+      "items": [
+        {"kind": "sentence", "ar": "هَذَا صَدِيقِي أَحْمَدُ.", "tl": "haadhaa sadeeqee Ahmad.", "en": "This is my friend Ahmad.", "audio": "g1u1-s10.mp3"},
+        {"kind": "sentence", "ar": "إِلَى اللِّقَاءِ غَدًا.", "tl": "ilal-liqaa'i ghadan.", "en": "See you tomorrow.", "audio": "g1u1-s12.mp3"}
+      ]
+    },
+    {
+      "key": "thinking",
+      "en": "Thinking",
+      "ar": "تَفْكِير",
+      "items": []
+    },
+    {
+      "key": "fun",
+      "en": "Fun",
+      "ar": "تَسْلِيَة",
+      "items": []
+    },
+    {
+      "key": "writing",
+      "en": "Writing",
+      "ar": "كِتَابَة",
+      "items": []
+    },
+    {
+      "key": "review",
+      "en": "Review",
+      "ar": "مُرَاجَعَة",
+      "items": []
+    }
+  ]
+}
