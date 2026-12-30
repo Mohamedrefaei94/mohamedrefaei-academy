@@ -72,7 +72,43 @@ main.book{max-width:900px;margin:0 auto;padding:22px 4% 90px}
 .dl-lbl{display:block}
 .dl-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;line-height:1.5;font-weight:400;margin-top:2px;direction:rtl}
 .dl-note{font-size:14px;color:#6b7a72;margin:10px 0 0;line-height:1.7}
+.rel-card{margin:18px 0 0;padding:18px 16px 16px;background:#092b24;border:2px solid #092b24;border-radius:14px;text-align:center}
+.rel-btn{display:inline-flex;align-items:center;gap:10px;max-width:100%;text-align:center;justify-content:center;flex-wrap:wrap;background:#d6ad58;color:#092b24;border:2px solid #d6ad58;border-radius:10px;padding:13px 20px;font-size:17px;font-weight:bold;line-height:1.25;text-decoration:none}
+.rel-btn .rel-lbl{display:block}
+.rel-btn .rel-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;line-height:1.5;font-weight:400;margin-top:3px;direction:rtl}
+.rel-btn[aria-disabled="true"]{background:#3f5b52;border-color:#3f5b52;color:#cfe4d8;cursor:default}
+.rel-note{font-size:14px;color:#cfe4d8;margin:10px 0 0;line-height:1.7}
 @media(min-width:760px){ .page-wrap{border-radius:16px} }
+"""
+
+REL_JS = """
+(function(){
+  var btn = document.getElementById("relBtn");
+  if (!btn) return;
+  var url = btn.getAttribute("data-religion");
+  if (!url) return;
+  var note = document.getElementById("relNote");
+  function live(){
+    btn.setAttribute("href", url);
+    btn.removeAttribute("aria-disabled");
+    if (note) note.textContent = "After the Arabic lesson, one short lesson in your religion.";
+  }
+  function probe(){
+    try {
+      fetch(url, {method:"HEAD", cache:"no-store"}).then(function(r){
+        if (r && r.ok) live();
+      }).catch(function(){});
+    } catch(e) {}
+  }
+  if (window.IntersectionObserver) {
+    var io = new IntersectionObserver(function(es){
+      for (var i = 0; i < es.length; i++) {
+        if (es[i].isIntersecting) { io.disconnect(); probe(); return; }
+      }
+    }, {rootMargin:"250px"});
+    io.observe(btn);
+  } else { probe(); }
+})();
 """
 
 BOOK_JS = """
@@ -251,6 +287,23 @@ def render(unit, pages, canonical, base, total):
                    % (esc(pdf["file"]), esc(pdf.get("name") or "unit.pdf"),
                       esc(pdf.get("labelAr") or "حَمِّلْ دَرْسَ الْوَحْدَةِ PDF"), esc(note)))
 
+    # after the Arabic lesson: the matching lesson in the religion section.
+    # One to one: Arabic unit N -> lesson N. The button stays inert (no href, so
+    # no dead link) until that lesson page answers, then the probe gives it its href.
+    religion = unit.get("religion") or {}
+    lesson_no = religion.get("lesson") or unit.get("unit")
+    if lesson_no:
+        section = religion.get("section") or "muslim-child"
+        rel_url = "/islamic/%s/lesson-%02d/" % (section, int(lesson_no))
+        rel_ar = religion.get("titleAr") or "مَا لَا يَسَعُ الطِّفْلَ الْمُسْلِمَ جَهْلُهُ"
+        out.append('<div class="rel-card">'
+                   '<a class="rel-btn" id="relBtn" aria-disabled="true" data-religion="%s">'
+                   '<span><span class="rel-lbl">Next: Lesson %d in your religion'
+                   ' <span aria-hidden="true">&#8594;</span></span>'
+                   '<span class="rel-ar" lang="ar" dir="rtl">%s</span></span>'
+                   '</a><p class="rel-note" id="relNote">Coming soon. This lesson is not published yet.</p></div>\n'
+                   % (esc(rel_url), int(lesson_no), esc(rel_ar)))
+
     out.append('<audio id="unit-audio" preload="none"></audio>\n</main>\n')
 
     data = {"total": total, "base": base, "audio": "/assets/arabic/audio/",
@@ -265,9 +318,9 @@ def render(unit, pages, canonical, base, total):
     if os.path.exists(layer_path):
         foot = foot.replace("</body>", open(layer_path, encoding="utf-8").read() + "\n</body>", 1)
     foot = foot.replace('<script defer src="/assets/header-hide.js"></script>',
-                        '<script>window.UNIT_PAGES=%s;</script>\n<script>%s</script>\n'
+                        '<script>window.UNIT_PAGES=%s;</script>\n<script>%s</script>\n<script>%s</script>\n'
                         '<script defer src="/assets/header-hide.js"></script>'
-                        % (json.dumps(data, ensure_ascii=False), BOOK_JS), 1)
+                        % (json.dumps(data, ensure_ascii=False), BOOK_JS, REL_JS), 1)
     out.append(foot)
     return "".join(out)
 
