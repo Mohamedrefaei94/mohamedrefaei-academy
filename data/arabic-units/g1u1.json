@@ -447,6 +447,20 @@
           "tl": "ṣabāḥu l-khayr",
           "en": "good morning",
           "audio": "g1u1-w05.mp3"
+        },
+        {
+          "kind": "word",
+          "ar": "مَسَاءُ الْخَيْرِ",
+          "tl": "masā'u l-khayr",
+          "en": "good evening",
+          "audio": "g1u1-w06.mp3"
+        },
+        {
+          "kind": "word",
+          "ar": "مَا اسْمُكَ؟",
+          "tl": "mā ismuka",
+          "en": "what is your name?",
+          "audio": "g1u1-w09.mp3"
         }
       ]
     },
@@ -483,6 +497,20 @@
           "tl": "mā ismuka",
           "en": "what is your name?",
           "audio": "g1u1-w09.mp3"
+        },
+        {
+          "kind": "word",
+          "ar": "كَيْفَ حَالُكَ؟",
+          "tl": "kayfa ḥāluka",
+          "en": "how are you?",
+          "audio": "g1u1-w07.mp3"
+        },
+        {
+          "kind": "word",
+          "ar": "وَعَلَيْكُمُ السَّلَامُ",
+          "tl": "wa 'alaykumu s-salām",
+          "en": "and upon you peace",
+          "audio": "g1u1-w02.mp3"
         }
       ]
     },
@@ -519,6 +547,20 @@
           "tl": "ilā l-liqā'",
           "en": "see you",
           "audio": "g1u1-w12.mp3"
+        },
+        {
+          "kind": "word",
+          "ar": "بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ",
+          "tl": "bi-khayrin wa l-ḥamdu lillāh",
+          "en": "well, praise be to Allah",
+          "audio": "g1u1-w08.mp3"
+        },
+        {
+          "kind": "word",
+          "ar": "صَبَاحُ الْخَيْرِ",
+          "tl": "ṣabāḥu l-khayr",
+          "en": "good morning",
+          "audio": "g1u1-w05.mp3"
         }
       ]
     },
