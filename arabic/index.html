@@ -30,6 +30,17 @@
 .ar-card .lv-ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:20px;color:#0b6b52;direction:rtl}
 .ar-card span.goal{display:block;font-size:14px;color:#5f6d66;line-height:1.6;margin-top:8px}
 .ar-card .ar-n{display:inline-block;margin-top:12px;font-size:13px;font-weight:bold;color:#0b6b52;background:#eaf5ef;border-radius:999px;padding:4px 10px}
+.ar-kids{margin:0 0 26px}
+.ar-kids .ar-card{display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding:22px 24px;border-color:#d6ad58;background:linear-gradient(180deg,#fffdf6,#fbf7e9)}
+.ar-kids .ar-card:hover{border-color:#092b24}
+.ar-kids .k-main{flex:1 1 280px;min-width:0}
+.ar-kids .k-main b{font-size:24px}
+.ar-kids .k-main .lv-ar{font-size:25px}
+.ar-kids .k-goal{flex:1 1 320px;min-width:0}
+.ar-kids .k-goal .goal{margin-top:0}
+.ar-kids .k-goal .goal+.goal{margin-top:4px}
+.ar-kids .ar-card .ar-n{margin-top:0;flex:0 0 auto;font-size:14px;padding:6px 14px;background:#092b24;color:#fff}
+@media(max-width:640px){.ar-kids .ar-card{gap:12px;padding:18px}.ar-kids .k-main b{font-size:20px}.ar-kids .k-main .lv-ar{font-size:22px}}
 .ar-card.on{border-color:#092b24;box-shadow:0 3px 0 rgba(9,43,36,.2)}
 .ar-row{display:flex;align-items:center;gap:14px;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;padding:14px 16px;margin-bottom:10px;text-decoration:none;color:#092b24;min-height:64px}
 .ar-row .ttl{font-size:17px;font-weight:bold;display:block}
@@ -66,12 +77,16 @@
   <p class="policy" id="arPolicy"></p>
 </div>
 <main class="ar-wrap">
-  <div class="ar-lv" id="arKids">
+  <div class="ar-kids" id="arKids">
     <a class="ar-card" href="/arabic/children/">
-      <b>Arabic for Children</b>
-      <div class="lv-ar" lang="ar" dir="rtl">تَعْلِيمُ الْعَرَبِيَّةِ لِلْأَطْفَالِ</div>
-      <span class="goal">One unit at a time: a conversation, the words, and a sentence to say out loud.</span>
-      <span class="goal bi-ar" lang="ar" dir="rtl">وَحْدَةً وَحْدَةً: مُحَادَثَةٌ، وَأَلْفَاظٌ، وَجُمْلَةٌ تَقُولُهَا بِصَوْتٍ عَالٍ.</span>
+      <div class="k-main">
+        <b>Arabic for Children</b>
+        <div class="lv-ar" lang="ar" dir="rtl">تَعْلِيمُ الْعَرَبِيَّةِ لِلْأَطْفَالِ</div>
+      </div>
+      <div class="k-goal">
+        <span class="goal">One unit at a time: a conversation, the words, and a sentence to say out loud.</span>
+        <span class="goal bi-ar" lang="ar" dir="rtl">وَحْدَةً وَحْدَةً: مُحَادَثَةٌ، وَأَلْفَاظٌ، وَجُمْلَةٌ تَقُولُهَا بِصَوْتٍ عَالٍ.</span>
+      </div>
       <span class="ar-n">Units</span>
     </a>
   </div>
