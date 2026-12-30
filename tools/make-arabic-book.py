@@ -46,6 +46,13 @@ main.book{max-width:900px;margin:0 auto;padding:22px 4% 90px}
 .u-topic{font-size:15px;color:#5a6b62;margin:2px 0 14px;line-height:1.7}
 .u-topic .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:20px;color:#0b6b52;direction:rtl;unicode-bidi:isolate}
 .reader{margin:0 0 6px}
+.viewer{position:relative}
+.viewer.zoom{max-height:80vh;overflow:auto;-webkit-overflow-scrolling:touch;border-radius:14px}
+.viewer.zoom .page-wrap{width:205%;max-width:none}
+.zoomctl{display:flex;gap:8px;justify-content:center;margin:12px 0 0;flex-wrap:wrap}
+.zoomctl button{flex:0 0 auto;background:#fffdf6;color:#0b6b52;border:2px solid #cfe4d8;border-radius:999px;padding:10px 16px;font-size:15px;font-weight:bold;cursor:pointer;line-height:1}
+.zoomctl button[aria-pressed="true"]{background:#092b24;color:#d6ad58;border-color:#092b24}
+.zoomctl button:hover{border-color:#0b6b52}
 .page-wrap{position:relative;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;overflow:hidden;line-height:0;touch-action:pan-y}
 .page-wrap img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
 .hits{position:absolute;inset:0}
@@ -77,9 +84,35 @@ BOOK_JS = """
   var prev = document.getElementById("prev"), next = document.getElementById("next");
   var audio = document.getElementById("unit-audio");
   var cur = 1, playing = null;
+  var viewer = document.getElementById("viewer");
+  var zfit = document.getElementById("zfit"), zbig = document.getElementById("zbig");
+
+  function centre(){
+    // start where the page's speaker column and the word itself are both in view
+    viewer.scrollTop = 0;
+    viewer.scrollLeft = Math.round(viewer.scrollWidth * 0.08);
+  }
+  function setZoom(big){
+    viewer.classList.toggle("zoom", big);
+    zfit.setAttribute("aria-pressed", big ? "false" : "true");
+    zbig.setAttribute("aria-pressed", big ? "true" : "false");
+    centre();
+    requestAnimationFrame(centre);
+  }
+  zfit.addEventListener("click", function(){ setZoom(false); });
+  zbig.addEventListener("click", function(){ setZoom(true); });
 
   function src(n){ return base + "p" + (n<10 ? "0"+n : n) + ".jpg"; }
 
+  var marks = {};
+  function keepMarks(){
+    if (!window.__expSave) return;
+    try { marks[cur] = window.__expSave(); } catch(e) {}
+  }
+  function loadMarks(){
+    if (!window.__expLoad) return;
+    try { window.__expLoad(marks[cur] || null); } catch(e) {}
+  }
   function draw(){
     img.src = src(cur);
     img.alt = "Unit 1, page " + cur;
@@ -98,13 +131,15 @@ BOOK_JS = """
       b.style.height = (h.h*100) + "%";
       hits.appendChild(b);
     });
+    loadMarks();
+    if (viewer.classList.contains("zoom")) { centre(); img.addEventListener("load", centre, {once:true}); }
     var pre = new Image(); if (cur < total) pre.src = src(cur+1);
     if (history.replaceState) history.replaceState(null, "", "#p" + cur);
   }
 
   function go(n){
     if (n < 1 || n > total || n === cur) return;
-    cur = n; stop(); draw();
+    keepMarks(); cur = n; stop(); draw();
     document.getElementById("reader").scrollIntoView({block:"start", behavior:"smooth"});
   }
 
@@ -144,6 +179,7 @@ BOOK_JS = """
     if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)*1.4) { go(dx < 0 ? cur+1 : cur-1); }
   }, {passive:true});
 
+  setZoom(window.innerWidth < 700);
   var m = /#p(\\d+)/.exec(location.hash);
   if (m) { var n = parseInt(m[1], 10); if (n >= 1 && n <= total) cur = n; }
   draw();
@@ -184,15 +220,19 @@ def render(unit, pages, canonical, base, total):
             topic += (' &middot; <span class="ar" lang="ar" dir="rtl">%s</span>' % esc(topic_ar))
         out.append('<p class="u-topic">%s</p>\n' % topic)
 
-    out.append('<div class="reader" id="reader">\n<div class="page-wrap">'
+    out.append('<div class="zoomctl" role="group" aria-label="Page size">'
+               '<button type="button" id="zfit" aria-pressed="false">Fit the page</button>'
+               '<button type="button" id="zbig" aria-pressed="false">Read larger</button>'
+               '</div>\n')
+    out.append('<div class="reader" id="reader">\n<div class="viewer" id="viewer"><div class="page-wrap">'
                '<img id="pageImg" src="%sp01.jpg" alt="%s, page 1" width="1240" height="1754">'
-               '<div class="hits" id="hits"></div></div>\n' % (base, esc(title_en)))
+               '<div class="hits" id="hits"></div></div></div>\n' % (base, esc(title_en)))
     out.append('<div class="bar">'
                '<button class="navbtn" id="prev" type="button" aria-label="Previous page">&#8249; Previous</button>'
                '<span class="pcount"><span id="pnum">1</span> / %d</span>'
                '<button class="navbtn" id="next" type="button" aria-label="Next page">Next &#8250;</button>'
                '</div>\n' % total)
-    out.append('<p class="hint">Turn the page to go through the book. Tap a speaker in the page to hear the line. '
+    out.append('<p class="hint">Turn the page to go through the book. Tap a speaker in the page to hear the line. On a phone the page opens larger: drag it to move around, or press Fit the page to see it whole. '
                '<span class="ar" lang="ar" dir="rtl">اقْلِبِ الصَّفْحَةَ، وَاضْغَطْ عَلَى السَّمَّاعَةِ لِتَسْمَعَ.</span></p>\n')
     out.append('</div>\n')
 
@@ -221,6 +261,9 @@ def render(unit, pages, canonical, base, total):
     if start != -1:
         end = foot.find("</script>", start) + len("</script>\n")
         foot = foot[:start] + foot[end:]
+    layer_path = os.path.join(HERE, "arabic-explain-layer.html")
+    if os.path.exists(layer_path):
+        foot = foot.replace("</body>", open(layer_path, encoding="utf-8").read() + "\n</body>", 1)
     foot = foot.replace('<script defer src="/assets/header-hide.js"></script>',
                         '<script>window.UNIT_PAGES=%s;</script>\n<script>%s</script>\n'
                         '<script defer src="/assets/header-hide.js"></script>'

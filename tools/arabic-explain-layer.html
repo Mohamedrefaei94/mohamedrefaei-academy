@@ -1,0 +1,579 @@
+<!-- شرح فوق الدرس: طبقة رسم للمعلم فوق الصفحة، تعمل باللمس والقلم -->
+<style>
+#expFab{position:fixed;right:16px;inset-inline-end:16px;bottom:96px;z-index:9800;-webkit-tap-highlight-color:transparent;width:46px;height:46px;border:0;border-radius:50%;background:#092b24;color:#faf8f1;box-shadow:0 6px 18px rgba(9,43,36,.32);display:flex;align-items:center;justify-content:center;cursor:pointer;touch-action:none;padding:0}
+#expFab svg{width:24px;height:24px;display:block}
+#expFab.on{background:#d6ad58;color:#092b24}
+#expLayer{position:fixed;top:0;left:0;right:0;bottom:0;inset:0;z-index:9500;display:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html.exp-mode{-webkit-user-select:none;user-select:none;overscroll-behavior:none;-webkit-overscroll-behavior:none}
+html.exp-mode body{overscroll-behavior:none;-webkit-overscroll-behavior:none}
+#expLayer.on{display:block}
+#expCanvas{position:absolute;top:0;left:0;right:0;bottom:0;inset:0;width:100%;height:100%;touch-action:none;-ms-touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;cursor:crosshair}
+#expLayer.pass #expCanvas{pointer-events:none;touch-action:auto;-ms-touch-action:auto;cursor:default}
+#expRow4{position:fixed;left:0;right:0;inset-inline:0;bottom:62px;z-index:9600;touch-action:manipulation;-webkit-tap-highlight-color:transparent;display:none;gap:8px;align-items:center;justify-content:center;padding:6px 4px;background:rgba(9,43,36,.97)}
+#expRow4.on{display:flex}
+#expRow4 button{flex:0 0 auto;min-width:46px;min-height:44px;border:0;border-radius:12px;background:rgba(255,255,255,.10);color:#faf8f1;font-weight:700;font-family:Arial,sans-serif;cursor:pointer}
+#expRow4 button.on{background:#d6ad58;color:#092b24}
+#expRow4 .lbl{color:#cfe0d8;font:600 12px Arial,sans-serif;padding:0 2px}
+.exp-inp{position:fixed;z-index:9700;min-width:130px;max-width:80vw;min-height:40px;padding:4px 8px;border:2px dashed #d6ad58;border-radius:8px;background:rgba(255,255,255,.97);font-family:"Scheherazade New","Amiri",Arial,sans-serif;line-height:1.45;resize:none;overflow:hidden;outline:none;direction:auto}
+html.exp-mode header,html.exp-mode .install-bar,html.exp-mode #installBar{display:none !important}
+html.exp-mode body{padding-top:0 !important}
+#expBar{position:fixed;left:0;right:0;inset-inline:0;bottom:0;z-index:9600;touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;display:flex;gap:3px;align-items:center;justify-content:center;padding:6px 4px calc(6px + env(safe-area-inset-bottom));background:rgba(9,43,36,.95);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+#expRow2,#expRow3{position:fixed;left:0;right:0;inset-inline:0;z-index:9600;touch-action:manipulation;-webkit-tap-highlight-color:transparent;display:none;gap:4px;align-items:center;justify-content:center;padding:6px 4px;background:rgba(9,43,36,.97)}
+#expRow2.on,#expRow3.on{display:flex}
+#expRow2{bottom:62px}
+#expRow3{bottom:62px}
+#expScroll{display:flex;gap:4px;align-items:center;flex:1 1 auto;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+#expScroll::-webkit-scrollbar{display:none}
+#expEnds{display:flex;gap:4px;align-items:center;flex:0 0 auto}
+#expBar::-webkit-scrollbar{display:none}
+#expBar.hide{display:none}
+#expBar button,#expRow2 button,#expRow3 button{flex:0 0 auto;min-width:40px;min-height:44px;border:0;border-radius:12px;background:rgba(255,255,255,.10);color:#faf8f1;font:600 13px Arial,sans-serif;padding:0 8px;cursor:pointer;touch-action:manipulation;display:inline-flex;align-items:center;justify-content:center}
+#expBar button.on,#expRow2 button.on,#expRow3 button.on{background:#d6ad58;color:#092b24}
+#expBar button svg,#expRow2 button svg,#expRow3 button svg{width:22px;height:22px;display:block}
+#expRow2 [data-pen]{min-width:44px;padding:0 4px}
+#expBar .sep{flex:0 0 auto;width:1px;height:28px;background:rgba(250,248,241,.22)}
+</style>
+<button id="expFab" type="button" aria-label="Explain" title="شرح">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l3.5-.8L20 6.7a2.1 2.1 0 0 0-3-3L4.5 16.2 4 20z"/><path d="M14.5 5.5l3 3"/></svg>
+</button>
+<div id="expLayer" aria-hidden="true">
+  <canvas id="expCanvas"></canvas>
+  <div id="expRow2"></div>
+  <div id="expRow3"></div>
+  <div id="expRow4"></div>
+  <div id="expBar"></div>
+  <input id="expImg" type="file" accept="image/*" style="display:none">
+</div>
+<script>
+/* the teacher's layer over a lesson: pens, highlighter, arrow, erasers, lasso,
+   image, undo and redo. Everything drawn is kept in arrays, so a later step can
+   save the board and load it back. */
+(function(){
+  var fab=document.getElementById("expFab"),
+      layer=document.getElementById("expLayer"),
+      canvas=document.getElementById("expCanvas"),
+      bar=document.getElementById("expBar"),
+      row2=document.getElementById("expRow2"),
+      row3=document.getElementById("expRow3"),
+      row4=document.getElementById("expRow4"),
+      fileIn=document.getElementById("expImg");
+  if(!fab||!layer||!canvas||!bar) return;
+  var ctx=canvas.getContext("2d"), dpr=Math.max(1,window.devicePixelRatio||1);
+  var PEN_COLORS=["#d32f2f","#1565c0","#29b6f6","#8e1b1b","#2e9e4f","#d6ad58","#7a7a7a"];
+  var state={strokes:[], images:[], texts:[]}, past=[], future=[];
+  var tool="pen", color="#d32f2f", drawing=false, cur=null, sel=null, dragFrom=null, layerOn=false, barOn=false;
+  var tsize=24, editing=false;
+
+  function cloneState(s){ return {strokes:s.strokes.slice(), images:s.images.slice(), texts:(s.texts||[]).slice()}; }
+  function pushHistory(){ past.push(cloneState(state)); if(past.length>80) past.shift(); future.length=0; syncButtons(); }
+  function undo(){ if(!past.length) return; future.push(cloneState(state)); state=past.pop(); sel=null; redraw(); syncButtons(); }
+  function redo(){ if(!future.length) return; past.push(cloneState(state)); state=future.pop(); sel=null; redraw(); syncButtons(); }
+
+  /* ---------- the bar, drawn once ---------- */
+  var ICON={
+    undo:'<path d="M9 14L4 9l5-5"/><path d="M4 9h9a7 7 0 0 1 0 14H8"/>',
+    redo:'<path d="M15 14l5-5-5-5"/><path d="M20 9h-9a7 7 0 0 0 0 14h5"/>',
+    hl:'<path d="M5 18h9"/><path d="M7 15l7-7 4 4-7 7H7v-4z"/>',
+    arrow:'<path d="M4 20L20 4"/><path d="M20 4h-6M20 4v6"/>',
+    eraser:'<path d="M4 15l7-7 6 6-4 4H7l-3-3z"/><path d="M11 20h9"/>',
+    clear:'<path d="M4 7h16"/><path d="M9 7V5h6v2"/><path d="M6 7l1 13h10l1-13"/>',
+    lasso:'<path d="M12 4c4.4 0 8 2.5 8 5.6 0 3-3.6 5.6-8 5.6S4 12.6 4 9.6C4 6.5 7.6 4 12 4z"/><path d="M9 15.5c0 2 1.4 2.6 1.4 4.2 0 .9-.7 1.3-1.4 1.3"/>',
+    image:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="M21 16l-5-5-6 6"/>',
+    more:'<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>',
+    trash:'<path d="M4 7h16"/><path d="M10 11v6M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V5h6v2"/>',
+    text:'<path d="M4 6h16"/><path d="M12 6v14"/><path d="M8.5 20h7"/>',
+    close:'<path d="M6 6l12 12M18 6L6 18"/>'
+  };
+  function svg(d,extra){ return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"'+(extra||'')+'>'+d+'</svg>'; }
+  function penIcon(c){
+    return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l4.6 8.2H7.4L12 2.5z" fill="'+c+'"/><path d="M7.4 10.7h9.2l-1 6.2H8.4l-1-6.2z" fill="#faf8f1" stroke="'+c+'" stroke-width="1.2"/><path d="M9.6 16.9h4.8l-1 3.1h-2.8l-1-3.1z" fill="'+c+'"/></svg>';
+  }
+  function build(){
+    var h='<button type="button" data-act="undo" title="Undo">'+svg(ICON.undo)+'</button>';
+    h+='<button type="button" data-act="redo" title="Redo">'+svg(ICON.redo)+'</button>';
+    h+='<button type="button" data-act="colors" class="on" title="Pens">'+penIcon(color)+'</button>';
+    h+='<button type="button" data-tool="hl" title="Highlighter">'+svg(ICON.hl)+'</button>';
+    h+='<button type="button" data-tool="arrow" title="Arrow">'+svg(ICON.arrow)+'</button>';
+    h+='<button type="button" data-tool="eraser" title="Eraser">'+svg(ICON.eraser)+'</button>';
+    h+='<button type="button" data-act="clear" title="Clear all">'+svg(ICON.clear)+'</button>';
+    h+='<button type="button" data-act="more" title="More">'+svg(ICON.more)+'</button>';
+    h+='<button type="button" data-act="close" title="Done">'+svg(ICON.close)+'</button>';
+    bar.innerHTML=h;
+    var c2="";
+    PEN_COLORS.forEach(function(c,i){
+      c2+='<button type="button" data-pen="'+c+'" class="'+(c===color?"on":"")+'" aria-label="pen '+c+'">'+penIcon(c)+'</button>';
+    });
+    row2.innerHTML=c2;
+    row3.innerHTML='<button type="button" data-tool="text" title="Write">'+svg(ICON.text)+'</button>'
+      +'<button type="button" data-tool="lasso" title="Select">'+svg(ICON.lasso)+'</button>'
+      +'<button type="button" data-act="image" title="Image">'+svg(ICON.image)+'</button>'
+      +'<button type="button" data-act="del" title="Delete selected" disabled>'+svg(ICON.trash)+'</button>'
+      +'<span class="lbl">Text</span>'
+      +'<button type="button" data-act="zout" title="Smaller">A−</button>'
+      +'<button type="button" data-act="zin" title="Bigger">A+</button>';
+    row4.innerHTML='<span class="lbl">Size</span>'
+      +'<button type="button" data-tsize="18" title="Small" style="font-size:13px">A</button>'
+      +'<button type="button" data-tsize="26" class="on" title="Medium" style="font-size:18px">A</button>'
+      +'<button type="button" data-tsize="38" title="Big" style="font-size:25px">A</button>';
+  }
+  function closeRows(){ row2.classList.remove("on"); row3.classList.remove("on"); row4.classList.remove("on"); }
+  function syncButtons(){
+    bar.querySelector('[data-act="undo"]').disabled=!past.length;
+    bar.querySelector('[data-act="redo"]').disabled=!future.length;
+    var d=row3.querySelector('[data-act="del"]'); if(d) d.disabled=!sel;
+  }
+
+  /* ---------- drawing ---------- */
+  function size(){
+    var r=canvas.getBoundingClientRect();
+    canvas.width=Math.round(r.width*dpr); canvas.height=Math.round(r.height*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0); redraw();
+  }
+  function style(s){
+    ctx.lineCap="round"; ctx.lineJoin="round"; ctx.globalCompositeOperation="source-over"; ctx.globalAlpha=1;
+    if(s.tool==="eraser"){ ctx.globalCompositeOperation="destination-out"; ctx.lineWidth=26; ctx.strokeStyle="#000"; }
+    else if(s.tool==="hl"){ ctx.globalAlpha=.3; ctx.lineWidth=20; ctx.strokeStyle=s.color; }
+    else { ctx.lineWidth=3.2; ctx.strokeStyle=s.color; }
+  }
+  function path(s){
+    if(!s.pts.length) return;
+    var m=mapper(s.a), P=s.pts.map(function(q){ return mapP(m,q); });
+    if(s.tool==="arrow"){
+      var a=P[0], b=P[P.length-1], dx=b.x-a.x, dy=b.y-a.y,
+          ang=Math.atan2(dy,dx), head=Math.min(22,Math.max(12,Math.hypot(dx,dy)*.28));
+      ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(b.x,b.y);
+      ctx.lineTo(b.x-head*Math.cos(ang-.42), b.y-head*Math.sin(ang-.42));
+      ctx.moveTo(b.x,b.y);
+      ctx.lineTo(b.x-head*Math.cos(ang+.42), b.y-head*Math.sin(ang+.42));
+      ctx.stroke(); return;
+    }
+    ctx.beginPath(); ctx.moveTo(P[0].x,P[0].y);
+    for(var i=1;i<P.length;i++) ctx.lineTo(P[i].x,P[i].y);
+    if(P.length===1) ctx.lineTo(P[0].x+.1,P[0].y+.1);
+    ctx.stroke();
+  }
+  function redraw(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    ctx.globalCompositeOperation="source-over"; ctx.globalAlpha=1;
+    state.images.forEach(function(im){
+      var m=mapper(im.a), p=mapP(m,{x:im.x,y:im.y});
+      try{ ctx.drawImage(im.img, p.x, p.y, im.w*(m?m.sx:1), im.h*(m?m.sy:1)); }catch(e){}
+    });
+    state.strokes.concat(cur?[cur]:[]).forEach(function(s){ style(s); path(s); });
+    state.texts.forEach(function(t){
+      var m=mapper(t.a), p=mapP(m,{x:t.x,y:t.y}), sz=t.size*(m?(m.sy+m.sx)/2:1);
+      ctx.globalCompositeOperation="source-over"; ctx.globalAlpha=1;
+      ctx.fillStyle=t.color; ctx.textBaseline="top";
+      ctx.font='600 '+sz+'px "Scheherazade New","Amiri",Arial,sans-serif';
+      ctx.fillText(t.text, p.x, p.y);
+    });
+    if(sel){
+      var b=bbox(sel);
+      if(b){ ctx.globalCompositeOperation="source-over"; ctx.globalAlpha=1;
+        ctx.setLineDash([6,4]); ctx.lineWidth=1.6; ctx.strokeStyle="#d6ad58";
+        ctx.strokeRect(b.x-6,b.y-6,b.w+12,b.h+12); ctx.setLineDash([]); }
+    }
+    ctx.globalAlpha=1; ctx.globalCompositeOperation="source-over";
+  }
+  function bbox(s){
+    if(!s) return null;
+    var m=mapper(s.a);
+    if(s.text!==undefined){
+      ctx.font='600 '+s.size+'px "Scheherazade New","Amiri",Arial,sans-serif';
+      var w=ctx.measureText(s.text).width||s.size, p=mapP(m,{x:s.x,y:s.y});
+      return {x:p.x,y:p.y,w:w,h:s.size*1.35};
+    }
+    if(!s.pts||!s.pts.length) return null;
+    var x1=1e9,y1=1e9,x2=-1e9,y2=-1e9;
+    s.pts.forEach(function(q){ var p=mapP(m,q); x1=Math.min(x1,p.x); y1=Math.min(y1,p.y); x2=Math.max(x2,p.x); y2=Math.max(y2,p.y); });
+    return {x:x1,y:y1,w:x2-x1,h:y2-y1};
+  }
+  function pt(e){ var r=canvas.getBoundingClientRect(); return {x:e.clientX-r.left, y:e.clientY-r.top}; }
+  /* what sits under the finger: the mark is tied to that element, so when the
+     lesson text grows the mark travels with the word it was drawn on */
+  function anchorAt(x,y){
+    var efp=document.elementsFromPoint||document.webkitElementsFromPoint;
+    var els=efp?efp.call(document,x,y)||[]:[], el=null;
+    for(var i=0;i<els.length;i++){
+      var e=els[i];
+      if(e===layer||e===canvas||e===fab||layer.contains(e)) continue;
+      if(e===document.body||e===document.documentElement) break;
+      el=e; break;
+    }
+    var r=el?el.getBoundingClientRect():{left:0,top:0,width:window.innerWidth,height:window.innerHeight};
+    return {el:el, l:r.left, t:r.top, w:r.width||1, h:r.height||1};
+  }
+  function mapper(a){
+    if(!a||!a.el) return null;
+    if(a.el.isConnected===false && document.documentElement.contains(a.el)===false) return null;
+    var r=a.el.getBoundingClientRect();
+    if(Math.abs(r.left-a.l)<0.5&&Math.abs(r.top-a.t)<0.5&&Math.abs(r.width-a.w)<0.5&&Math.abs(r.height-a.h)<0.5) return null;
+    return {sx:a.w?r.width/a.w:1, sy:a.h?r.height/a.h:1, l:a.l, t:a.t, nl:r.left, nt:r.top};
+  }
+  function mapP(m,p){ return m?{x:m.nl+(p.x-m.l)*m.sx, y:m.nt+(p.y-m.t)*m.sy}:p; }
+  function hit(p){
+    var best=null, bd=26;
+    state.strokes.forEach(function(s){
+      var m=mapper(s.a);
+      s.pts.forEach(function(q){
+        var mp=mapP(m,q), d=Math.hypot(mp.x-p.x,mp.y-p.y);
+        if(d<bd){ bd=d; best=s; }
+      });
+    });
+    state.images.forEach(function(im){
+      var m=mapper(im.a), mp=mapP(m,{x:im.x,y:im.y}), w=im.w*(m?m.sx:1), h=im.h*(m?m.sy:1);
+      if(p.x>=mp.x&&p.x<=mp.x+w&&p.y>=mp.y&&p.y<=mp.y+h){ var d=0; if(d<bd){ bd=d; best=im; } }
+    });
+    state.texts.forEach(function(t){
+      var b=bbox(t);
+      if(b&&p.x>=b.x-6&&p.x<=b.x+b.w+6&&p.y>=b.y-6&&p.y<=b.y+b.h+6){ var d=0; if(d<bd){ bd=d; best=t; } }
+    });
+    return best;
+  }
+  function down(e){
+    if(e.pointerType==="mouse"&&e.button!==0) return;
+    e.preventDefault();
+    var p=pt(e);
+    closeRows();
+    if(tool==="text"){ startText(p); return; }
+    if(tool==="lasso"){
+      var s=hit(p);
+      sel=s||null; dragFrom=s?p:null; if(s) pushHistory(); redraw(); syncButtons();
+      try{ canvas.setPointerCapture(e.pointerId); }catch(err){}
+      return;
+    }
+    drawing=true;
+    try{ canvas.setPointerCapture(e.pointerId); }catch(err){}
+    cur={tool:tool,color:color,pts:[p]};
+    redraw();
+  }
+  function move(e){
+    var p=pt(e);
+    if(tool==="lasso"&&dragFrom&&sel){
+      e.preventDefault();
+      var dx=p.x-dragFrom.x, dy=p.y-dragFrom.y;
+      if(sel.pts){ sel.pts.forEach(function(q){ q.x+=dx; q.y+=dy; }); }
+      else { sel.x+=dx; sel.y+=dy; }
+      dragFrom=p; redraw(); return;
+    }
+    if(!drawing||!cur) return;
+    e.preventDefault();
+    var evs=e.getCoalescedEvents?e.getCoalescedEvents():[e];
+    for(var i=0;i<evs.length;i++) cur.pts.push(pt(evs[i]));
+    redraw();
+  }
+  function up(e){
+    if(tool==="lasso"&&dragFrom){
+      dragFrom=null;
+      if(sel){
+        if(sel.text!==undefined){ sel.a=anchorAt(sel.x+4,sel.y+4); }
+        else if(sel.pts&&sel.pts.length){ var b=bbox(sel); if(b) sel.a=anchorAt(b.x+b.w/2,b.y+b.h/2); }
+        else if(sel.w){ sel.a=anchorAt(sel.x+sel.w/2,sel.y+sel.h/2); }
+        redraw();
+      }
+      try{canvas.releasePointerCapture(e.pointerId);}catch(err){} return;
+    }
+    if(!drawing||!cur) return;
+    drawing=false;
+    if(cur.pts.length){
+      pushHistory();
+      cur.a=anchorAt(cur.pts[0].x,cur.pts[0].y);
+      state.strokes.push(cur);
+    }
+    cur=null; redraw();
+    try{ canvas.releasePointerCapture(e.pointerId); }catch(err){}
+  }
+  /* writing on the page: a box opens where the finger is, and the words stay
+     as an object you can pick up again with the lasso and move */
+  function startText(p){
+    if(editing) return;
+    editing=true;
+    var x=Math.max(6,Math.min(window.innerWidth-190,p.x-8)),
+        y=Math.max(6,Math.min(window.innerHeight-90,p.y-16));
+    var inp=document.createElement("textarea");
+    inp.className="exp-inp";
+    inp.style.left=x+"px"; inp.style.top=y+"px";
+    inp.style.width=Math.max(130,Math.min(window.innerWidth-x-16,230))+"px";
+    inp.style.fontSize=tsize+"px"; inp.style.color=color;
+    inp.setAttribute("dir","auto"); inp.setAttribute("rows","1");
+    inp.setAttribute("aria-label","Write on the page");
+    layer.appendChild(inp);
+    setTimeout(function(){ try{ inp.focus(); }catch(e){} },40);
+    function done(keep){
+      if(!editing) return;
+      editing=false;
+      var txt=(inp.value||"").trim();
+      if(inp.parentNode) inp.parentNode.removeChild(inp);
+      if(keep&&txt){
+        pushHistory();
+        state.texts.push({text:txt, x:p.x, y:p.y, size:tsize, color:color, a:anchorAt(p.x,p.y)});
+        syncButtons();
+      }
+      redraw();
+    }
+    inp.addEventListener("keydown",function(ev){
+      if(ev.key==="Enter"&&!ev.shiftKey){ ev.preventDefault(); done(true); }
+      else if(ev.key==="Escape"){ ev.preventDefault(); done(false); }
+    });
+    inp.addEventListener("blur",function(){ done(true); });
+  }
+  if(window.PointerEvent){
+    canvas.addEventListener("pointerdown",down,{passive:false});
+    canvas.addEventListener("pointermove",move,{passive:false});
+    canvas.addEventListener("pointerup",up);
+    canvas.addEventListener("pointercancel",up);
+  } else {
+    /* older Safari has no pointer events: the same handlers run off touches */
+    var fake=function(t){ return {clientX:t.clientX, clientY:t.clientY, pointerId:t.identifier||1, pointerType:"touch", button:0, preventDefault:function(){}, stopPropagation:function(){}}; };
+    var first=function(list){ return list&&list.length?fake(list[0]):null; };
+    canvas.addEventListener("touchstart",function(e){ var t=first(e.changedTouches); if(!t) return; e.preventDefault(); down(t); },{passive:false});
+    canvas.addEventListener("touchmove",function(e){ var t=first(e.changedTouches); if(!t) return; e.preventDefault(); move(t); },{passive:false});
+    canvas.addEventListener("touchend",function(e){ var t=first(e.changedTouches)||fake({clientX:0,clientY:0}); e.preventDefault(); up(t); },{passive:false});
+    canvas.addEventListener("touchcancel",function(e){ var t=first(e.changedTouches)||fake({clientX:0,clientY:0}); up(t); },{passive:false});
+  }
+  /* while the layer is open, stop the page behind it from rubber-banding or
+     zooming on a double tap (Safari and Android both do this) */
+  layer.addEventListener("touchmove",function(e){ if(barOn) e.preventDefault(); },{passive:false});
+  canvas.addEventListener("contextmenu",function(e){e.preventDefault();});
+
+  function onClick(e){
+    var b=e.target.closest("button"); if(!b) return;
+    if(b.dataset.pen){
+      color=b.dataset.pen; tool="pen";
+      [].forEach.call(row2.querySelectorAll("[data-pen]"),function(x){x.classList.toggle("on",x===b);});
+      bar.querySelector('[data-act="colors"]').innerHTML=penIcon(color);
+      [].forEach.call(bar.querySelectorAll("[data-tool]"),function(x){x.classList.remove("on");});
+      row2.classList.remove("on");
+      return;
+    }
+    if(b.dataset.tool){
+      tool=b.dataset.tool; sel=null;
+      row4.classList.toggle("on",tool==="text");
+      row2.classList.remove("on");
+      if(tool==="text"){ row3.classList.remove("on"); } else { closeRows(); }
+      [].forEach.call(bar.querySelectorAll("[data-tool]"),function(x){x.classList.toggle("on",x===b);});
+      bar.querySelector('[data-act="colors"]').classList.remove("on");
+      redraw(); syncButtons(); return;
+    }
+    if(b.dataset.tsize){
+      tsize=parseInt(b.dataset.tsize,10)||24;
+      [].forEach.call(row4.querySelectorAll("[data-tsize]"),function(x){x.classList.toggle("on",x===b);});
+      row4.classList.remove("on");   /* the size is picked: give the screen back */
+      return;
+    }
+    var a=b.dataset.act;
+    if(a==="zin"){ applyZoom(zoom+ZSTEP,true); return; }
+    if(a==="zout"){ applyZoom(zoom-ZSTEP,true); return; }
+    if(a!=="more"&&a!=="colors") closeRows();
+    if(a==="undo"){ undo(); return; }
+    if(a==="redo"){ redo(); return; }
+    if(a==="clear"){ if(state.strokes.length||state.images.length||state.texts.length){ pushHistory(); state.strokes=[]; state.images=[]; state.texts=[]; sel=null; redraw(); syncButtons(); } return; }
+    if(a==="del"){ if(sel){ pushHistory(); state.strokes=state.strokes.filter(function(s){return s!==sel;});
+        state.images=state.images.filter(function(im){return im!==sel;});
+        state.texts=(state.texts||[]).filter(function(t){return t!==sel;}); sel=null; redraw(); syncButtons(); } return; }
+    if(a==="image"){ fileIn.click(); return; }
+    if(a==="colors"){ row3.classList.remove("on"); row2.classList.toggle("on"); return; }
+    if(a==="more"){ row2.classList.remove("on"); row3.classList.toggle("on"); return; }
+    if(a==="close"){ closeAll(); return; }
+  }
+  bar.addEventListener("click",onClick);
+  row2.addEventListener("click",onClick);
+  row3.addEventListener("click",onClick);
+  row4.addEventListener("click",onClick);
+
+  fileIn.addEventListener("change",function(){
+    var f=fileIn.files&&fileIn.files[0]; if(!f) return;
+    var url=URL.createObjectURL(f), im=new Image();
+    im.onload=function(){
+      var r=canvas.getBoundingClientRect(), w=r.width*0.45, h=w*(im.height/im.width);
+      pushHistory();
+      state.images.push({img:im, x:(r.width-w)/2, y:(r.height-h)/2, w:w, h:h, a:anchorAt(r.width/2,r.height/2)});
+      redraw(); syncButtons(); URL.revokeObjectURL(url);
+    };
+    im.src=url; fileIn.value="";
+  });
+
+  /* ---------- the size of the lesson text ---------- */
+  var ZKEY="ea-lsn-zoom", ZMIN=0.9, ZMAX=1.8, ZSTEP=0.1, zoom=1;
+  function applyZoom(z,save){
+    zoom=Math.round(Math.max(ZMIN,Math.min(ZMAX,z))*10)/10;
+    var w=document.getElementById("lsnZoom");
+    if(w){ w.style.zoom=zoom; }
+    if(save){ try{ localStorage.setItem(ZKEY,String(zoom)); }catch(e){} }
+    syncZoom();
+    if(layerOn) redraw();
+  }
+  function syncZoom(){
+    var o=bar.querySelector('[data-act="zout"]'), i=bar.querySelector('[data-act="zin"]');
+    if(o) o.disabled=zoom<=ZMIN+1e-6;
+    if(i) i.disabled=zoom>=ZMAX-1e-6;
+  }
+  (function(){ var v=1; try{ v=parseFloat(localStorage.getItem(ZKEY)||"1")||1; }catch(e){} applyZoom(v,false); })();
+
+  /* ---------- opening, collapsing, closing ---------- */
+  function showBar(){
+    barOn=true; bar.classList.remove("hide");
+    layer.classList.remove("pass");
+    document.documentElement.style.overflow="hidden";
+    fab.classList.add("on");
+    size();
+    ensureBarVisible();
+  }
+  function hideBar(){
+    barOn=false; bar.classList.add("hide");
+    row2.classList.remove("on"); row3.classList.remove("on"); row4.classList.remove("on");
+    layer.classList.add("pass");
+    document.documentElement.style.overflow="";
+    fab.classList.remove("on");
+  }
+  function openLayer(){
+    if(!layerOn){
+      layerOn=true;
+      layer.classList.add("on"); layer.setAttribute("aria-hidden","false");
+      document.documentElement.classList.add("exp-mode");
+    }
+    showBar(); redraw(); place(); ensureBarVisible();
+  }
+  function closeAll(){
+    /* leaving explain mode: the header comes back and the ink is hidden.
+       The strokes stay in memory, so opening it again in this session brings them back. */
+    layerOn=false; barOn=false;
+    layer.classList.remove("on"); layer.setAttribute("aria-hidden","true");
+    layer.classList.remove("pass");
+    bar.classList.add("hide");
+    row2.classList.remove("on"); row3.classList.remove("on"); row4.classList.remove("on");
+    document.documentElement.classList.remove("exp-mode");
+    document.documentElement.style.overflow="";
+    fab.classList.remove("on");
+    place();
+  }
+
+
+  /* ---------- the floating button and the bar always sit inside what you can see ----------
+     On an iPad a pinch zoom moves the visible area over the page; a plain fixed element
+     stays at the old corner and looks as if it vanished. So both are placed against
+     window.visualViewport every time it moves, and they live straight on <body> so no
+     transformed or clipped parent can trap them. */
+  var vv=window.visualViewport, userPos=null, seen={};
+  (function(){
+    if(fab.parentNode!==document.body) document.body.appendChild(fab);
+    if(layer.parentNode!==document.body) document.body.appendChild(layer);
+  })();
+  function visibleBox(){
+    if(!vv) return null;
+    var s=vv.scale||1;
+    if(Math.abs(s-1)<0.01 && !vv.offsetLeft && !vv.offsetTop) return null;
+    return {l:vv.offsetLeft, t:vv.offsetTop, w:vv.width, h:vv.height};
+  }
+  function place(){
+    var b=visibleBox(), W=window.innerWidth, H=window.innerHeight, explaining=document.documentElement.classList.contains("exp-mode");
+    if(!b){
+      if(explaining){ fab.style.left="auto"; fab.style.right="12px"; fab.style.top="12px"; fab.style.bottom="auto"; }
+      else if(userPos){ fab.style.left=userPos.x+"px"; fab.style.top=userPos.y+"px"; fab.style.right="auto"; fab.style.bottom="auto"; }
+      else { fab.style.left="auto"; fab.style.right="16px"; fab.style.top="auto"; fab.style.bottom="96px"; }
+      [bar,row2,row3,row4].forEach(function(el){ el.style.left=""; el.style.width=""; el.style.right=""; el.style.bottom=""; el.style.top=""; });
+      return;
+    }
+    var x=Math.round(b.l+b.w-16-46), y=explaining?Math.round(b.t+12):Math.round(b.t+b.h-96-46);
+    if(!explaining&&userPos){
+      x=Math.round(b.l+Math.min(Math.max(6,userPos.x-b.l),b.w-52));
+      y=Math.round(b.t+Math.min(Math.max(6,userPos.y-b.t),b.h-52));
+    }
+    fab.style.left=x+"px"; fab.style.top=y+"px"; fab.style.right="auto"; fab.style.bottom="auto";
+    var shift=Math.round(H-(b.t+b.h));
+    [bar,row2,row3,row4].forEach(function(el){
+      el.style.left=Math.round(b.l)+"px"; el.style.width=Math.round(b.w)+"px";
+      el.style.right="auto"; el.style.bottom=(shift+(el===bar?0:62))+"px"; el.style.top="auto";
+    });
+  }
+  function watchVV(){
+    place();
+    if(!vv) return;
+    if(vv.addEventListener){ vv.addEventListener("resize",place); vv.addEventListener("scroll",place); }
+  }
+  watchVV();
+
+  /* the little pen button can be dragged out of the way.
+     A finger is never perfectly still, so a tap is anything under 12px of travel:
+     the tap itself is handled on pointerup, which cannot be swallowed the way a
+     click can when the browser decides the touch was a scroll or a drag. */
+  var TAP_SLOP=12, lastTapAt=0;
+  function toggleFab(){ if(!layerOn) openLayer(); else closeAll(); }
+  (function(){
+    var sx=0,sy=0,ox=0,oy=0,moved=false;
+    function bindFab(){
+    fab.addEventListener("pointerdown",function(e){
+      moved=false; sx=e.clientX; sy=e.clientY;
+      var r=fab.getBoundingClientRect(); ox=r.left; oy=r.top;
+      function mv(ev){
+        var dx=ev.clientX-sx, dy=ev.clientY-sy;
+        if(!moved && Math.hypot(dx,dy)<TAP_SLOP) return;
+        if(!moved){ moved=true; try{ fab.setPointerCapture(e.pointerId); }catch(err){} }
+        var b=visibleBox();
+        var nx=Math.max(6,Math.min((b?b.w:window.innerWidth)-52, ox+dx));
+        var ny=Math.max(6,Math.min((b?b.h:window.innerHeight)-52, oy+dy));
+        if(document.documentElement.classList.contains("exp-mode")){ fab.style.left=nx+"px"; fab.style.top=ny+"px"; fab.style.right="auto"; fab.style.bottom="auto"; }
+        else { userPos={x:nx,y:ny}; place(); }
+      }
+      function end(){
+        fab.removeEventListener("pointermove",mv); fab.removeEventListener("pointerup",end);
+        fab.removeEventListener("pointercancel",end);
+        if(moved){ fab.dataset.dragged="1"; }
+        else { lastTapAt=Date.now(); toggleFab(); }
+      }
+      fab.addEventListener("pointermove",mv); fab.addEventListener("pointerup",end);
+      fab.addEventListener("pointercancel",end);
+    });
+    }
+    if(window.PointerEvent){ bindFab(); }
+    else {
+      /* no pointer events: a plain touch or click toggles, and a long touch drags */
+      fab.addEventListener("touchend",function(e){
+        var t=e.changedTouches&&e.changedTouches[0];
+        if(!t) return;
+        if(fab.dataset.dragged){ fab.dataset.dragged=""; e.preventDefault(); return; }
+        e.preventDefault(); lastTapAt=Date.now(); toggleFab();
+      },{passive:false});
+    }
+    /* a click only counts when no pointer sequence just handled it (keyboard, or a
+       browser that sends click without pointer events) */
+    fab.addEventListener("click",function(e){
+      if(fab.dataset.dragged){ fab.dataset.dragged=""; e.stopPropagation(); return; }
+      if(Date.now()-lastTapAt<800){ e.stopPropagation(); return; }
+      toggleFab();
+    },true);
+  })();
+
+  /* nothing silent: if the bar is somehow not on screen after opening, put it back */
+  function ensureBarVisible(){
+    if(!barOn) return;
+    bar.classList.remove("hide");
+    var r=bar.getBoundingClientRect();
+    if(!r.width || r.top>=window.innerHeight || r.bottom<=0){
+      [bar,row2,row3,row4].forEach(function(el){ el.style.left=""; el.style.width=""; el.style.right=""; el.style.top=""; el.style.bottom=""; });
+      bar.classList.remove("hide");
+      r=bar.getBoundingClientRect();
+      if(!r.width || r.top>=window.innerHeight){
+        bar.style.left="0"; bar.style.width="100%"; bar.style.right="auto"; bar.style.top="auto"; bar.style.bottom="0";
+      }
+    }
+  }
+
+  window.addEventListener("resize",function(){ if(layerOn) size(); place(); });
+  window.addEventListener("scroll",place,{passive:true});
+  window.addEventListener("orientationchange",function(){ setTimeout(function(){ if(layerOn) size(); place(); },250); });
+
+  build(); syncButtons(); bar.classList.add("hide"); syncZoom(); place();
+  /* the children's book keeps one layer per page: the page code saves the marks
+     before it turns the page and loads that page's marks when it comes back */
+  window.__expSave=function(){ return {strokes:state.strokes.slice(), images:state.images.slice(), texts:(state.texts||[]).slice()}; };
+  window.__expLoad=function(s){
+    state = s ? {strokes:s.strokes.slice(), images:s.images.slice(), texts:(s.texts||[]).slice()}
+              : {strokes:[], images:[], texts:[]};
+    past=[]; future=[]; sel=null; redraw(); syncButtons();
+  };
+  window.__expOpen=openLayer;
+  window.__expLayer={state:state, undo:undo, redo:redo, open:openLayer, close:closeAll, showBar:showBar, hideBar:hideBar, zoom:applyZoom, place:place, ensureBarVisible:ensureBarVisible, get z(){return zoom;}};
+})();
+</script>
