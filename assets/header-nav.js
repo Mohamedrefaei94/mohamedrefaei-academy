@@ -122,25 +122,38 @@
   }
   /* The children's Arabic is its own door, not a step of the adults' course.
      It sits in the menu right after Learn Arabic, wherever that entry is, so the
-     phone drawer (which copies the menu) carries it too. */
+     phone drawer (which copies the menu) carries it too. The religion section for
+     children is the second door, and it sits right after it. */
+  var DOORS = [
+    { after: "/arabic", href: "/arabic/children/",
+      en: "Arabic for Children", ar: "\u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0644\u0644\u0623\u0637\u0641\u0627\u0644" },
+    { after: "/arabic/children/", href: "/islamic/muslim-child/",
+      en: "What a Muslim Child Must Know", ar: "\u0645\u0627 \u0644\u0627 \u064a\u0633\u0639 \u0627\u0644\u0637\u0641\u0644 \u0627\u0644\u0645\u0633\u0644\u0645 \u062c\u0647\u0644\u0647" }
+  ];
+  function same(href, want) {
+    if (!href || !want) return false;
+    return href.replace(/\/+$/, "") === want.replace(/\/+$/, "");
+  }
   function kids() {
     var navs = document.querySelectorAll("header nav, header.site nav");
-    for (var i = 0; i < navs.length; i++) {
-      var nav = navs[i];
-      if (nav.querySelector('a[href="/arabic/children/"], a[href="/arabic/children"]')) continue;
-      var ar = null, links = nav.querySelectorAll("a");
-      for (var j = 0; j < links.length; j++) {
-        var h = links[j].getAttribute("href");
-        if (h === "/arabic" || h === "/arabic/") { ar = links[j]; break; }
+    var LANG = (document.documentElement.lang || "en").toLowerCase();
+    for (var d = 0; d < DOORS.length; d++) {
+      var door = DOORS[d];
+      for (var i = 0; i < navs.length; i++) {
+        var nav = navs[i], links = nav.querySelectorAll("a"), j, prev = null, here = false;
+        for (j = 0; j < links.length; j++) {
+          var h = links[j].getAttribute("href");
+          if (same(h, door.href)) here = true;
+          if (!prev && same(h, door.after)) prev = links[j];
+        }
+        if (here || !prev) continue;
+        var a = document.createElement("a");
+        a.href = door.href;
+        a.setAttribute("data-en", door.en);
+        a.setAttribute("data-ar", door.ar);
+        a.textContent = LANG.indexOf("ar") === 0 ? door.ar : door.en;
+        prev.parentNode.insertBefore(a, prev.nextSibling);
       }
-      if (!ar) continue;
-      var a = document.createElement("a");
-      a.href = "/arabic/children/";
-      a.setAttribute("data-en", "Arabic for Children");
-      a.setAttribute("data-ar", "\u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0644\u0644\u0623\u0637\u0641\u0627\u0644");
-      var LANG = (document.documentElement.lang || "en").toLowerCase();
-      a.textContent = LANG.indexOf("ar") === 0 ? a.getAttribute("data-ar") : a.getAttribute("data-en");
-      ar.parentNode.insertBefore(a, ar.nextSibling);
     }
   }
   style();
