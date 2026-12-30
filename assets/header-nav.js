@@ -32,6 +32,8 @@
     + ".nsub a{display:block;padding:8px 16px;color:#faf8f1;text-decoration:none;font-size:15px;white-space:nowrap;text-align:left;direction:ltr}"
     + ".nsub a:hover{color:#d6ad58;background:rgba(214,173,88,.10)}"
     + ".ndrop.open>.nsub{display:block}"
+    + ".nmorebtn{background:none;border:0;color:inherit;font:inherit;font-size:15px;padding:6px 4px;cursor:pointer;white-space:nowrap}"
+    + ".nmorebtn:hover{color:#d6ad58}"
     + "@media(max-width:900px){"
     + "  .ndrop{display:block;width:100%;text-align:center}"
     + "  .nsub{position:static;display:none;min-width:0;border:0;border-radius:0;box-shadow:none;background:none;padding:2px 0 6px}"
@@ -111,7 +113,79 @@
           caret.setAttribute("aria-expanded", "false");
         }
       });
+      arrange(nav, wrap);
     }
+  }
+  /* One short outer menu everywhere: Home, The Quran, Lessons, Islamic Studies,
+     About. Every other door moves into a single More menu, so the phone drawer
+     is not a wall of links. */
+  var PRIM = ["home", "quran", "lessons", "about"];
+  function primKey(h) {
+    h = (h || "").replace(/\/+$/, "");
+    if (h === "" || h === "#" || h === "#home" || h === "/#home" || h === "/index.html") return "home";
+    if (h === "/quran") return "quran";
+    if (h === "#lessons" || h === "/#lessons") return "lessons";
+    if (h === "#about" || h === "/#about") return "about";
+    return null;
+  }
+  function arrange(nav, drop) {
+    if (nav.dataset.nshort) return;
+    nav.dataset.nshort = "1";
+    var LANG = (document.documentElement.lang || "en").toLowerCase();
+    var kids = [], i;
+    for (i = 0; i < nav.children.length; i++) kids.push(nav.children[i]);
+    var keep = {}, moved = [], stay = [];
+    kids.forEach(function (el) {
+      if (el === drop) return;
+      if (el.classList && (el.classList.contains("nsub") || el.classList.contains("ndrop"))) return;
+      if (el.tagName === "A") {
+        var k = primKey(el.getAttribute("href"));
+        if (k && !keep[k]) { keep[k] = el; return; }
+        moved.push(el);
+        return;
+      }
+      if (el.tagName === "SPAN" && el.classList.contains("nav-break")) return;
+      if (el.tagName === "BUTTON" && !keep.home && /location\.href\s*=\s*['"]\/['"]/.test(el.getAttribute("onclick") || "")) { keep.home = el; return; }
+      stay.push(el);
+    });
+    var moreWrap = null;
+    if (moved.length) {
+      moreWrap = document.createElement("span");
+      moreWrap.className = "ndrop nmore";
+      var mbtn = document.createElement("button");
+      mbtn.type = "button";
+      mbtn.className = "nmorebtn";
+      mbtn.setAttribute("aria-expanded", "false");
+      mbtn.setAttribute("aria-label", "More pages");
+      mbtn.textContent = LANG.indexOf("ar") === 0 ? "\u0627\u0644\u0645\u0632\u064a\u062f \u25be" : "More \u25be";
+      var mul = document.createElement("ul");
+      mul.className = "nsub";
+      moved.forEach(function (a) {
+        var li = document.createElement("li");
+        li.appendChild(a);
+        mul.appendChild(li);
+      });
+      moreWrap.appendChild(mbtn);
+      moreWrap.appendChild(mul);
+      mbtn.addEventListener("click", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var open = moreWrap.classList.toggle("open");
+        mbtn.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      document.addEventListener("click", function (e) {
+        if (!moreWrap.contains(e.target)) {
+          moreWrap.classList.remove("open");
+          mbtn.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
+    var order = [keep.home, keep.quran, keep.lessons, drop, keep.about, moreWrap].filter(Boolean);
+    stay.forEach(function (el) { if (el !== drop) order.push(el); });
+    order.forEach(function (el) {
+      if (el.parentNode !== nav) nav.appendChild(el);
+      else nav.appendChild(el);
+    });
   }
   function style() {
     if (document.getElementById("ndrop-css")) return;
@@ -152,7 +226,14 @@
         a.setAttribute("data-en", door.en);
         a.setAttribute("data-ar", door.ar);
         a.textContent = LANG.indexOf("ar") === 0 ? door.ar : door.en;
-        prev.parentNode.insertBefore(a, prev.nextSibling);
+        var more = nav.querySelector(".nmore ul.nsub");
+        if (more) {
+          var li = document.createElement("li");
+          li.appendChild(a);
+          more.appendChild(li);
+        } else {
+          prev.parentNode.insertBefore(a, prev.nextSibling);
+        }
       }
     }
   }
