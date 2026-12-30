@@ -54,12 +54,47 @@ main.unit{max-width:900px;margin:0 auto;padding:26px 5% 90px}
 .ask ul{margin:6px 0 0;padding-inline-start:22px}
 .ask li{font-family:"Scheherazade New","Amiri",serif;font-size:22px;direction:rtl;text-align:right;line-height:1.8;color:#0b6b52}
 .empty{color:#6b7a72;background:#fffdf6;border:2px dashed #e6dfc9;border-radius:12px;padding:14px;font-size:15px;text-align:center}
+.dl-card{margin:30px 0 0;padding:18px 16px 16px;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;text-align:center}
+.dl-btn{max-width:100%;text-align:center;justify-content:center;flex-wrap:wrap}
+.dl-ico{font-size:20px;line-height:1}
+.dl-lbl{display:block}
+.dl-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;line-height:1.5;font-weight:400;margin-top:2px;direction:rtl}
+.dl-note{font-size:14px;color:#6b7a72;margin:10px 0 0;line-height:1.7}
 @media(max-width:640px){
   main.unit{padding:18px 4% 80px}
   .item{padding:10px 12px;gap:10px}
   .play{flex:0 0 44px;width:44px;height:44px}
 }
 @media(min-width:760px){ .chips{flex-wrap:wrap;overflow:visible} .item .ar{font-size:34px} }
+
+main.book{max-width:900px;margin:0 auto;padding:22px 4% 90px}
+.crumb{font-size:14px;color:#6b7a72;margin:0 0 10px}
+.crumb a{color:#0b6b52;text-decoration:none;font-weight:bold}
+.u-title{font-size:clamp(24px,4.6vw,34px);line-height:1.25;margin:0 0 2px}
+.u-title-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(26px,5.4vw,36px);color:#0b6b52;direction:rtl;line-height:1.6;margin-top:0}
+.u-topic{font-size:15px;color:#5a6b62;margin:2px 0 14px;line-height:1.7}
+.u-topic .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:20px;color:#0b6b52;direction:rtl;unicode-bidi:isolate}
+.reader{margin:0 0 6px}
+.page-wrap{position:relative;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;overflow:hidden;line-height:0;touch-action:pan-y}
+.page-wrap img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.hits{position:absolute;inset:0}
+.hit{position:absolute;background:transparent;border:0;padding:0;margin:0;border-radius:10px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hit:focus-visible{outline:3px solid #d6ad58;outline-offset:2px}
+.hit.on{background:rgba(214,173,88,.28);box-shadow:0 0 0 3px rgba(214,173,88,.55) inset}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0 0}
+.navbtn{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;background:#092b24;color:#d6ad58;border:2px solid #092b24;border-radius:10px;padding:12px 16px;font-size:16px;font-weight:bold;cursor:pointer;line-height:1}
+.navbtn:hover:not(:disabled){background:#0d3a30}
+.navbtn:disabled{opacity:.35;cursor:default}
+.pcount{font-size:16px;font-weight:bold;color:#0b6b52;white-space:nowrap}
+.hint{font-size:14px;color:#6b7a72;margin:10px 0 0;line-height:1.7;text-align:center}
+.hint .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:19px;color:#0b6b52;direction:rtl;unicode-bidi:isolate}
+.dl-card{margin:26px 0 0;padding:18px 16px 16px;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;text-align:center}
+.dl-btn{max-width:100%;text-align:center;justify-content:center;flex-wrap:wrap}
+.dl-ico{font-size:20px;line-height:1}
+.dl-lbl{display:block}
+.dl-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;line-height:1.5;font-weight:400;margin-top:2px;direction:rtl}
+.dl-note{font-size:14px;color:#6b7a72;margin:10px 0 0;line-height:1.7}
+@media(min-width:760px){ .page-wrap{border-radius:16px} }
 </style>
 <script defer src="/assets/pages.js"></script>
 <script defer src="/assets/pwa.js"></script>
@@ -81,198 +116,16 @@ main.unit{max-width:900px;margin:0 auto;padding:26px 5% 90px}
     <button class="lang-btn" id="langBtn" onclick="toggleLang()">العربية</button>
   </nav>
 </header>
-<main class="unit">
+<main class="book">
 <p class="crumb"><a href="/arabic">Learn Arabic</a> &rsaquo; <a href="/arabic/children/">Arabic for Children</a></p>
 <h1 class="u-title">Unit 1<span class="u-title-ar" lang="ar" dir="rtl">الْوَحْدَةُ الْأُولَى</span></h1>
 <p class="u-topic">Greetings and introducing yourself &middot; <span class="ar" lang="ar" dir="rtl">التَّحِيَّاتُ وَالتَّعْرِيفُ بِالنَّفْسِ</span></p>
-<div class="u-intro"><div>Arabic for Children series</div><span class="ar" lang="ar" dir="rtl">سِلْسِلَةُ الْعَرَبِيَّةِ لِلْأَطْفَالِ</span></div>
-<nav class="chips" aria-label="Unit sections"><a href="#objectives">In this unit</a><a href="#explanation-1">Explanation 1</a><a href="#explanation-2">Explanation 2</a><a href="#explanation-3">Explanation 3</a><a href="#conversation-1">Conversation 1</a><a href="#conversation-2">Conversation 2</a><a href="#conversation-3">Conversation 3</a><a href="#words-1">Words 1</a><a href="#words-2">Words 2</a><a href="#words-3">Words 3</a><a href="#words-4">Words 4</a><a href="#communication">Communicate: answer</a><a href="#sounds">Sounds</a><a href="#listening-1">Listening 1</a><a href="#listening-2">Listening 2</a><a href="#listening-3">Listening 3</a><a href="#reading-a">Reading a</a><a href="#reading-b">Reading b</a><a href="#reading-c">Reading c</a><a href="#thinking">Thinking</a><a href="#fun">Fun</a><a href="#writing-1">Writing 1</a><a href="#writing-2">Writing 2</a><a href="#review-1">Review 1</a><a href="#review-2">Review 2</a><a href="#well-done">Well done</a></nav>
-<section class="sec" id="objectives">
-<h2 class="sec-h">In this unit<span class="sec-ar" lang="ar" dir="rtl">فِي هَذِهِ الْوَحْدَةِ</span></h2>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-c01.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">أُسَلِّمُ عَلَى أُسْتَاذِي وَأَصْحَابِي.</p><p class="tl" dir="ltr">usallimu &#x27;alā ustādhī wa aṣḥābī</p><p class="en">I greet my teacher and my friends.</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-c02.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">أَقُولُ اسْمِي وَأَسْأَلُ صَدِيقِي عَنْ اسْمِهِ.</p><p class="tl" dir="ltr">aqūlu ismī wa as&#x27;alu ṣadīqī &#x27;an ismihi</p><p class="en">I say my name and ask my friend his name.</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-c03.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">أَسْأَلُ: كَيْفَ حَالُكَ؟ وَأُجِيبُ.</p><p class="tl" dir="ltr">as&#x27;alu: kayfa ḥāluka? wa ujību</p><p class="en">I ask: how are you? And I answer.</p></div></div>
-</section>
-<section class="sec" id="explanation-1">
-<h2 class="sec-h">Explanation 1<span class="sec-ar" lang="ar" dir="rtl">الشَّرْحُ لِلْأَطْفَالِ ١</span></h2>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-x1.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">أَهْلًا بِكَ يَا بُنَيَّ، أَنَا أُعَلِّمُكَ الْعَرَبِيَّةَ.</p><p class="tl" dir="ltr">ahlan bika yā bunayya, anā u&#x27;allimuka l-&#x27;arabiyya</p><p class="en">Welcome my dear son, I teach you Arabic.</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-x2.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">فِي هَذِهِ الْوَحْدَةِ تَتَعَلَّمُ كَيْفَ تُسَلِّمُ عَلَى النَّاسِ.</p><p class="tl" dir="ltr">fī hādhihi l-waḥdati tata&#x27;allamu kayfa tusallimu &#x27;alā n-nās</p><p class="en">In this unit you learn how to greet people.</p></div></div>
-</section>
-<section class="sec" id="explanation-2">
-<h2 class="sec-h">Explanation 2<span class="sec-ar" lang="ar" dir="rtl">الشَّرْحُ لِلْأَطْفَالِ ٢</span></h2>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-x3.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">إِذَا لَقِيتَ أَحَدًا فَقُلْ: السَّلَامُ عَلَيْكُمْ.</p><p class="tl" dir="ltr">idhā laqīta aḥadan faqul: as-salāmu &#x27;alaykum</p><p class="en">When you meet someone, say: peace be upon you.</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-x4.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">وَإِذَا سَأَلَكَ أَحَدٌ: كَيْفَ حَالُكَ؟ فَقُلْ: بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ.</p><p class="tl" dir="ltr">wa idhā sa&#x27;alaka aḥadun: kayfa ḥāluka? faqul: bi-khayrin, wa l-ḥamdu lillāh</p><p class="en">And if someone asks you: how are you? say: well, praise be to Allah.</p></div></div>
-</section>
-<section class="sec" id="explanation-3">
-<h2 class="sec-h">Explanation 3<span class="sec-ar" lang="ar" dir="rtl">الشَّرْحُ لِلْأَطْفَالِ ٣</span></h2>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-x5.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">وَقُلْ لَهُ اسْمَكَ: اسْمِي مُحَمَّدٌ.</p><p class="tl" dir="ltr">wa qul lahu ismaka: ismī Muḥammad</p><p class="en">And tell him your name: my name is Muhammad.</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-x6.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">وَعِنْدَمَا تَذْهَبُ فَقُلْ: مَعَ السَّلَامَةِ.</p><p class="tl" dir="ltr">wa &#x27;indamā tadhhabu faqul: ma&#x27;a s-salāma</p><p class="en">And when you leave, say: goodbye.</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-x7.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">قُلْ مَعِي بِصَوْتٍ عَالٍ، وَلَا تَخَفْ مِنَ الْخَطَأِ.</p><p class="tl" dir="ltr">qul ma&#x27;ī bi-ṣawtin &#x27;ālin, wa lā takhaf mina l-khaṭa&#x27;</p><p class="en">Say with me in a loud voice, and do not be afraid of a mistake.</p></div></div>
-</section>
-<section class="sec" id="conversation-1">
-<h2 class="sec-h">Conversation 1<span class="sec-ar" lang="ar" dir="rtl">الْمُحَادَثَةُ ١</span></h2>
-<p class="sec-intro">Look, listen and repeat.</p>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-d01.mp3">&#9654;</button><div class="body"><span class="who" lang="ar" dir="rtl">مُحَمَّد</span><p class="ar" lang="ar" dir="rtl">السَّلَامُ عَلَيْكُمْ.</p><p class="tl" dir="ltr">as-salāmu &#x27;alaykum</p><p class="en">Peace be upon you.</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-d02.mp3">&#9654;</button><div class="body"><span class="who" lang="ar" dir="rtl">أَحْمَد</span><p class="ar" lang="ar" dir="rtl">وَعَلَيْكُمُ السَّلَامُ، أَهْلًا وَسَهْلًا.</p><p class="tl" dir="ltr">wa &#x27;alaykumu s-salām, ahlan wa sahlan</p><p class="en">And upon you peace, welcome.</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-d03.mp3">&#9654;</button><div class="body"><span class="who" lang="ar" dir="rtl">مُحَمَّد</span><p class="ar" lang="ar" dir="rtl">كَيْفَ حَالُكَ؟</p><p class="tl" dir="ltr">kayfa ḥāluka</p><p class="en">How are you?</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-d04.mp3">&#9654;</button><div class="body"><span class="who" lang="ar" dir="rtl">أَحْمَد</span><p class="ar" lang="ar" dir="rtl">أَنَا بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ.</p><p class="tl" dir="ltr">anā bi-khayrin, wa l-ḥamdu lillāh</p><p class="en">I am well, praise be to Allah.</p></div></div>
-</section>
-<section class="sec" id="conversation-2">
-<h2 class="sec-h">Conversation 2<span class="sec-ar" lang="ar" dir="rtl">الْمُحَادَثَةُ ٢</span></h2>
-<p class="sec-intro">Look, listen and repeat.</p>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-d05.mp3">&#9654;</button><div class="body"><span class="who" lang="ar" dir="rtl">مُحَمَّد</span><p class="ar" lang="ar" dir="rtl">مَا اسْمُكَ؟</p><p class="tl" dir="ltr">mā ismuka</p><p class="en">What is your name?</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-d06.mp3">&#9654;</button><div class="body"><span class="who" lang="ar" dir="rtl">أَحْمَد</span><p class="ar" lang="ar" dir="rtl">اسْمِي أَحْمَدُ، وَأَنْتَ؟</p><p class="tl" dir="ltr">ismī Aḥmad, wa anta?</p><p class="en">My name is Ahmad, and you?</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-d07.mp3">&#9654;</button><div class="body"><span class="who" lang="ar" dir="rtl">مُحَمَّد</span><p class="ar" lang="ar" dir="rtl">اسْمِي مُحَمَّدٌ، أَنَا صَدِيقُكَ.</p><p class="tl" dir="ltr">ismī Muḥammad, anā ṣadīquka</p><p class="en">My name is Muhammad, I am your friend.</p></div></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">وَأَنْتَ؟ قُلْ أَنْتَ بِصَوْتٍ عَالٍ</p><p class="en">And you? Say anta in a loud voice.</p></div>
-</section>
-<section class="sec" id="conversation-3">
-<h2 class="sec-h">Conversation 3<span class="sec-ar" lang="ar" dir="rtl">الْمُحَادَثَةُ ٣</span></h2>
-<p class="sec-intro">Look, listen and repeat.</p>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-d08.mp3">&#9654;</button><div class="body"><span class="who" lang="ar" dir="rtl">مُحَمَّد</span><p class="ar" lang="ar" dir="rtl">مَعَ السَّلَامَةِ.</p><p class="tl" dir="ltr">ma&#x27;a s-salāma</p><p class="en">Goodbye.</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-s12.mp3">&#9654;</button><div class="body"><span class="who" lang="ar" dir="rtl">أَحْمَد</span><p class="ar" lang="ar" dir="rtl">إِلَى اللِّقَاءِ غَدًا.</p><p class="tl" dir="ltr">ilā l-liqā&#x27;i ghadan</p><p class="en">See you tomorrow.</p></div></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">وَأَنْتَ؟ قُلْ أَنْتَ بِصَوْتٍ عَالٍ</p><p class="en">And you? Say anta in a loud voice.</p></div>
-</section>
-<section class="sec" id="words-1">
-<h2 class="sec-h">Words 1<span class="sec-ar" lang="ar" dir="rtl">الْأَلْفَاظُ وَالتَّعْبِيرَاتُ ١</span></h2>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w01.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">السَّلَامُ عَلَيْكُمْ</p><p class="tl" dir="ltr">as-salāmu &#x27;alaykum</p><p class="en">peace be upon you</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w02.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">وَعَلَيْكُمُ السَّلَامُ</p><p class="tl" dir="ltr">wa &#x27;alaykumu s-salām</p><p class="en">and upon you peace</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w03.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">أَهْلًا وَسَهْلًا</p><p class="tl" dir="ltr">ahlan wa sahlan</p><p class="en">welcome</p></div></div>
-</section>
-<section class="sec" id="words-2">
-<h2 class="sec-h">Words 2<span class="sec-ar" lang="ar" dir="rtl">الْأَلْفَاظُ وَالتَّعْبِيرَاتُ ٢</span></h2>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w04.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَرْحَبًا</p><p class="tl" dir="ltr">marḥaban</p><p class="en">hello</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w05.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">صَبَاحُ الْخَيْرِ</p><p class="tl" dir="ltr">ṣabāḥu l-khayr</p><p class="en">good morning</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w06.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَسَاءُ الْخَيْرِ</p><p class="tl" dir="ltr">masā&#x27;u l-khayr</p><p class="en">good evening</p></div></div>
-</section>
-<section class="sec" id="words-3">
-<h2 class="sec-h">Words 3<span class="sec-ar" lang="ar" dir="rtl">الْأَلْفَاظُ وَالتَّعْبِيرَاتُ ٣</span></h2>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w07.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">كَيْفَ حَالُكَ؟</p><p class="tl" dir="ltr">kayfa ḥāluka</p><p class="en">how are you?</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w08.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ</p><p class="tl" dir="ltr">bi-khayrin wa l-ḥamdu lillāh</p><p class="en">well, praise be to Allah</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w09.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَا اسْمُكَ؟</p><p class="tl" dir="ltr">mā ismuka</p><p class="en">what is your name?</p></div></div>
-</section>
-<section class="sec" id="words-4">
-<h2 class="sec-h">Words 4<span class="sec-ar" lang="ar" dir="rtl">الْأَلْفَاظُ وَالتَّعْبِيرَاتُ ٤</span></h2>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w10.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">إِسْمِي مُحَمَّدٌ</p><p class="tl" dir="ltr">ismī Muḥammad</p><p class="en">my name is Muhammad</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w11.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَعَ السَّلَامَةِ</p><p class="tl" dir="ltr">ma&#x27;a s-salāma</p><p class="en">goodbye</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w12.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">إِلَى اللِّقَاءِ</p><p class="tl" dir="ltr">ilā l-liqā&#x27;</p><p class="en">see you</p></div></div>
-</section>
-<section class="sec" id="communication">
-<h2 class="sec-h">Communicate: answer<span class="sec-ar" lang="ar" dir="rtl">تَوَاصُل: أَجِبْ</span></h2>
-<p class="sec-intro">Listen to the question, answer aloud, then write your answer.</p>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w09.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَا اسْمُكَ؟</p><p class="tl" dir="ltr">mā ismuka</p><p class="en">what is your name?</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w07.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">كَيْفَ حَالُكَ؟</p><p class="tl" dir="ltr">kayfa ḥāluka</p><p class="en">how are you?</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w01.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">السَّلَامُ عَلَيْكُمْ</p><p class="tl" dir="ltr">as-salāmu &#x27;alaykum</p><p class="en">peace be upon you</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w11.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَعَ السَّلَامَةِ</p><p class="tl" dir="ltr">ma&#x27;a s-salāma</p><p class="en">goodbye</p></div></div>
-</section>
-<section class="sec" id="sounds">
-<h2 class="sec-h">Sounds<span class="sec-ar" lang="ar" dir="rtl">أَصْوَات: حَرْفُ الْحَاء</span></h2>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-x8.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">حَرْفُ الْحَاء</p><p class="tl" dir="ltr">ḥarfu l-ḥā&#x27;</p><p class="en">the letter haa</p></div></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">اسْمَعْ وَأَعِدْ. كُلُّ هَذِهِ الْكَلِمَاتِ فِيهَا حَرْفُ الْحَاءِ.</p><p class="en">Listen and repeat. All these words have the letter haa.</p></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w05.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">صَبَاحُ الْخَيْرِ</p><p class="tl" dir="ltr">ṣabāḥu l-khayr</p><p class="en">good morning</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w07.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">كَيْفَ حَالُكَ؟</p><p class="tl" dir="ltr">kayfa ḥāluka</p><p class="en">how are you?</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w08.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ</p><p class="tl" dir="ltr">bi-khayrin wa l-ḥamdu lillāh</p><p class="en">well, praise be to Allah</p></div></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">اسْمَعْ وَرَدِّدْ</p><p class="en">Listen and repeat</p></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-a01.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ</p><p class="tl" dir="ltr">al-ḥamdu lillāhi rabbi l-&#x27;ālamīn</p><p class="en">Praise be to Allah, Lord of the worlds. Al-Fatihah 1:2</p></div></div>
-</section>
-<section class="sec" id="listening-1">
-<h2 class="sec-h">Listening 1<span class="sec-ar" lang="ar" dir="rtl">الِاسْتِمَاعُ ١</span></h2>
-<p class="sec-intro">Listen to the words, then point to the word that matches the picture.</p>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w01.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">السَّلَامُ عَلَيْكُمْ</p><p class="tl" dir="ltr">as-salāmu &#x27;alaykum</p><p class="en">peace be upon you</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w06.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَسَاءُ الْخَيْرِ</p><p class="tl" dir="ltr">masā&#x27;u l-khayr</p><p class="en">good evening</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w11.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَعَ السَّلَامَةِ</p><p class="tl" dir="ltr">ma&#x27;a s-salāma</p><p class="en">goodbye</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w05.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">صَبَاحُ الْخَيْرِ</p><p class="tl" dir="ltr">ṣabāḥu l-khayr</p><p class="en">good morning</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w06.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَسَاءُ الْخَيْرِ</p><p class="tl" dir="ltr">masā&#x27;u l-khayr</p><p class="en">good evening</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w09.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَا اسْمُكَ؟</p><p class="tl" dir="ltr">mā ismuka</p><p class="en">what is your name?</p></div></div>
-</section>
-<section class="sec" id="listening-2">
-<h2 class="sec-h">Listening 2<span class="sec-ar" lang="ar" dir="rtl">الِاسْتِمَاعُ ٢</span></h2>
-<p class="sec-intro">Listen to the words, then point to the word that matches the picture.</p>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w11.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَعَ السَّلَامَةِ</p><p class="tl" dir="ltr">ma&#x27;a s-salāma</p><p class="en">goodbye</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w01.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">السَّلَامُ عَلَيْكُمْ</p><p class="tl" dir="ltr">as-salāmu &#x27;alaykum</p><p class="en">peace be upon you</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w04.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَرْحَبًا</p><p class="tl" dir="ltr">marḥaban</p><p class="en">hello</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w09.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَا اسْمُكَ؟</p><p class="tl" dir="ltr">mā ismuka</p><p class="en">what is your name?</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w07.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">كَيْفَ حَالُكَ؟</p><p class="tl" dir="ltr">kayfa ḥāluka</p><p class="en">how are you?</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w02.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">وَعَلَيْكُمُ السَّلَامُ</p><p class="tl" dir="ltr">wa &#x27;alaykumu s-salām</p><p class="en">and upon you peace</p></div></div>
-</section>
-<section class="sec" id="listening-3">
-<h2 class="sec-h">Listening 3<span class="sec-ar" lang="ar" dir="rtl">الِاسْتِمَاعُ ٣</span></h2>
-<p class="sec-intro">Listen to the words, then point to the word that matches the picture.</p>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w10.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">إِسْمِي مُحَمَّدٌ</p><p class="tl" dir="ltr">ismī Muḥammad</p><p class="en">my name is Muhammad</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w07.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">كَيْفَ حَالُكَ؟</p><p class="tl" dir="ltr">kayfa ḥāluka</p><p class="en">how are you?</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w03.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">أَهْلًا وَسَهْلًا</p><p class="tl" dir="ltr">ahlan wa sahlan</p><p class="en">welcome</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w12.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">إِلَى اللِّقَاءِ</p><p class="tl" dir="ltr">ilā l-liqā&#x27;</p><p class="en">see you</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w08.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ</p><p class="tl" dir="ltr">bi-khayrin wa l-ḥamdu lillāh</p><p class="en">well, praise be to Allah</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w05.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">صَبَاحُ الْخَيْرِ</p><p class="tl" dir="ltr">ṣabāḥu l-khayr</p><p class="en">good morning</p></div></div>
-</section>
-<section class="sec" id="reading-a">
-<h2 class="sec-h">Reading a<span class="sec-ar" lang="ar" dir="rtl">قِرَاءَة (أ): الْكَلِمَةُ الْمُخْتَلِفَة</span></h2>
-<p class="sec-intro">Put a cross in the circle under the odd word.</p>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">صَبَاحُ الْخَيْرِ · صَبَاحُ الْخَيْرِ · مَعَ السَّلَامَةِ</p><p class="en">good morning · good morning · goodbye</p></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">مَا اسْمُكَ؟ · كَيْفَ حَالُكَ؟ · مَا اسْمُكَ؟</p><p class="en">what is your name? · how are you? · what is your name?</p></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">أَهْلًا وَسَهْلًا · مَرْحَبًا · مَا اسْمُكَ؟</p><p class="en">welcome · hello · what is your name?</p></div>
-</section>
-<section class="sec" id="reading-b">
-<h2 class="sec-h">Reading b<span class="sec-ar" lang="ar" dir="rtl">قِرَاءَة (ب): صِلِ الْمُتَشَابِه</span></h2>
-<p class="sec-intro">Join the two matching words with a line.</p>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">صَبَاحُ الْخَيْرِ · صَبَاحُ الْخَيْرِ</p><p class="en">good morning · good morning</p></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">مَرْحَبًا · مَرْحَبًا</p><p class="en">hello · hello</p></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">كَيْفَ حَالُكَ؟ · كَيْفَ حَالُكَ؟</p><p class="en">how are you? · how are you?</p></div>
-</section>
-<section class="sec" id="reading-c">
-<h2 class="sec-h">Reading c<span class="sec-ar" lang="ar" dir="rtl">قِرَاءَة (ج): الْكَلِمَةُ وَالصُّورَة</span></h2>
-<p class="sec-intro">Join each word to the picture that matches it.</p>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">صَبَاحُ الْخَيْرِ</p><p class="tl" dir="ltr">ṣabāḥu l-khayr</p><p class="en">good morning</p></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">مَعَ السَّلَامَةِ</p><p class="tl" dir="ltr">ma&#x27;a s-salāma</p><p class="en">goodbye</p></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">مَا اسْمُكَ؟</p><p class="tl" dir="ltr">mā ismuka</p><p class="en">what is your name?</p></div>
-</section>
-<section class="sec" id="thinking">
-<h2 class="sec-h">Thinking<span class="sec-ar" lang="ar" dir="rtl">تَفْكِير: صِلْ بَيْنَ الشَّيْئَيْن</span></h2>
-<p class="sec-intro">Connect the two things that go together.</p>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">مَعْجُونُ الْأَسْنَانِ · فُرْشَاةُ الْأَسْنَانِ</p><p class="en">toothpaste · a toothbrush</p></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">قَلَمٌ · دَفْتَرٌ</p><p class="en">a pencil · a notebook</p></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">حِذَاءٌ · جَوْرَبٌ</p><p class="en">a shoe · a sock</p></div>
-</section>
-<section class="sec" id="fun">
-<h2 class="sec-h">Fun<span class="sec-ar" lang="ar" dir="rtl">تَسْلِيَة: مَاذَا يَقُولُ كُلُّ وَاحِد؟</span></h2>
-<p class="sec-intro">What does each one say? Say it, then write it in the space.</p>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">مُحَمَّد: ........................</p><p class="en">Muhammad: ........................</p></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">أَحْمَد: ........................</p><p class="en">Ahmad: ........................</p></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">أَحْمَد: ........................</p><p class="en">Ahmad: ........................</p></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">مُحَمَّد: ........................</p><p class="en">Muhammad: ........................</p></div>
-</section>
-<section class="sec" id="writing-1">
-<h2 class="sec-h">Writing 1<span class="sec-ar" lang="ar" dir="rtl">كِتَابَة ١: الْخُطُوط</span></h2>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">١ — ارْسُمْ خَطًّا مِنَ الْيَمِينِ إِلَى الْيَسَارِ</p><p class="en">Draw a line from right to left</p></div>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">٢ — ارْسُمْ خَطًّا مِنْ فَوْقُ إِلَى تَحْتُ</p><p class="en">Draw a line from top to bottom</p></div>
-</section>
-<section class="sec" id="writing-2">
-<h2 class="sec-h">Writing 2<span class="sec-ar" lang="ar" dir="rtl">كِتَابَة ٢: الْأَشْكَال</span></h2>
-<div class="item plain"><p class="ar" lang="ar" dir="rtl">لَوِّنِ الْأَشْكَال</p><p class="en">Colour the shapes</p></div>
-</section>
-<section class="sec" id="review-1">
-<h2 class="sec-h">Review 1<span class="sec-ar" lang="ar" dir="rtl">الْمُرَاجَعَةُ ١</span></h2>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w01.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">السَّلَامُ عَلَيْكُمْ</p><p class="tl" dir="ltr">as-salāmu &#x27;alaykum</p><p class="en">peace be upon you</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w02.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">وَعَلَيْكُمُ السَّلَامُ</p><p class="tl" dir="ltr">wa &#x27;alaykumu s-salām</p><p class="en">and upon you peace</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w03.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">أَهْلًا وَسَهْلًا</p><p class="tl" dir="ltr">ahlan wa sahlan</p><p class="en">welcome</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w04.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَرْحَبًا</p><p class="tl" dir="ltr">marḥaban</p><p class="en">hello</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w05.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">صَبَاحُ الْخَيْرِ</p><p class="tl" dir="ltr">ṣabāḥu l-khayr</p><p class="en">good morning</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w06.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَسَاءُ الْخَيْرِ</p><p class="tl" dir="ltr">masā&#x27;u l-khayr</p><p class="en">good evening</p></div></div>
-</section>
-<section class="sec" id="review-2">
-<h2 class="sec-h">Review 2<span class="sec-ar" lang="ar" dir="rtl">الْمُرَاجَعَةُ ٢</span></h2>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w07.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">كَيْفَ حَالُكَ؟</p><p class="tl" dir="ltr">kayfa ḥāluka</p><p class="en">how are you?</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w08.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ</p><p class="tl" dir="ltr">bi-khayrin wa l-ḥamdu lillāh</p><p class="en">well, praise be to Allah</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w09.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَا اسْمُكَ؟</p><p class="tl" dir="ltr">mā ismuka</p><p class="en">what is your name?</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w10.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">إِسْمِي مُحَمَّدٌ</p><p class="tl" dir="ltr">ismī Muḥammad</p><p class="en">my name is Muhammad</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w11.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">مَعَ السَّلَامَةِ</p><p class="tl" dir="ltr">ma&#x27;a s-salāma</p><p class="en">goodbye</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-w12.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">إِلَى اللِّقَاءِ</p><p class="tl" dir="ltr">ilā l-liqā&#x27;</p><p class="en">see you</p></div></div>
-</section>
-<section class="sec" id="well-done">
-<h2 class="sec-h">Well done<span class="sec-ar" lang="ar" dir="rtl">أَحْسَنْتَ يَا بَطَل</span></h2>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-c01.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">أُسَلِّمُ عَلَى أُسْتَاذِي وَأَصْحَابِي.</p><p class="tl" dir="ltr">usallimu &#x27;alā ustādhī wa aṣḥābī</p><p class="en">I greet my teacher and my friends.</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-c02.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">أَقُولُ اسْمِي وَأَسْأَلُ صَدِيقِي عَنْ اسْمِهِ.</p><p class="tl" dir="ltr">aqūlu ismī wa as&#x27;alu ṣadīqī &#x27;an ismihi</p><p class="en">I say my name and ask my friend his name.</p></div></div>
-<div class="item"><button class="play" type="button" aria-pressed="false" aria-label="Play" data-src="/assets/arabic/audio/g1u1-c03.mp3">&#9654;</button><div class="body"><p class="ar" lang="ar" dir="rtl">أَسْأَلُ: كَيْفَ حَالُكَ؟ وَأُجِيبُ.</p><p class="tl" dir="ltr">as&#x27;alu: kayfa ḥāluka? wa ujību</p><p class="en">I ask: how are you? And I answer.</p></div></div>
-</section>
+<div class="reader" id="reader">
+<div class="page-wrap"><img id="pageImg" src="/assets/arabic/units/g1u1/p01.jpg" alt="Unit 1, page 1" width="1240" height="1754"><div class="hits" id="hits"></div></div>
+<div class="bar"><button class="navbtn" id="prev" type="button" aria-label="Previous page">&#8249; Previous</button><span class="pcount"><span id="pnum">1</span> / 26</span><button class="navbtn" id="next" type="button" aria-label="Next page">Next &#8250;</button></div>
+<p class="hint">Turn the page to go through the book. Tap a speaker in the page to hear the line. <span class="ar" lang="ar" dir="rtl">اقْلِبِ الصَّفْحَةَ، وَاضْغَطْ عَلَى السَّمَّاعَةِ لِتَسْمَعَ.</span></p>
+</div>
+<div class="dl-card"><a class="btn gold dl-btn" href="/assets/arabic/units/g1u1.pdf" download="Arabic-for-Children-Unit-1.pdf"><span class="dl-ico" aria-hidden="true">&#11015;</span><span><span class="dl-lbl">Download the lesson PDF</span><span class="dl-ar" lang="ar" dir="rtl">حَمِّلْ دَرْسَ الْوَحْدَةِ PDF</span></span></a><p class="dl-note">The whole unit in one file, 26 pages.</p></div>
 <audio id="unit-audio" preload="none"></audio>
 </main>
 <footer>
@@ -280,32 +133,90 @@ main.unit{max-width:900px;margin:0 auto;padding:26px 5% 90px}
   <p>Imam Mohamed Refaei &middot; Islamic Knowledge &amp; Education</p>
   <p><a href="mailto:contact@mohamedrefaei.com">contact@mohamedrefaei.com</a></p>
 </footer>
+<script>window.UNIT_PAGES={"total": 26, "base": "/assets/arabic/units/g1u1/", "audio": "/assets/arabic/audio/", "hits": {"1": [{"x": 0.0726, "y": 0.6026, "w": 0.0742, "h": 0.053, "audio": "g1u1-c01.mp3"}, {"x": 0.0726, "y": 0.7309, "w": 0.0742, "h": 0.053, "audio": "g1u1-c02.mp3"}, {"x": 0.0726, "y": 0.8592, "w": 0.0742, "h": 0.053, "audio": "g1u1-c03.mp3"}], "2": [{"x": 0.0726, "y": 0.5576, "w": 0.071, "h": 0.0507, "audio": "g1u1-x1.mp3"}, {"x": 0.0726, "y": 0.7902, "w": 0.071, "h": 0.0507, "audio": "g1u1-x2.mp3"}], "3": [{"x": 0.0726, "y": 0.5576, "w": 0.071, "h": 0.0507, "audio": "g1u1-x3.mp3"}, {"x": 0.0726, "y": 0.7902, "w": 0.071, "h": 0.0507, "audio": "g1u1-x4.mp3"}], "4": [{"x": 0.0726, "y": 0.4487, "w": 0.071, "h": 0.0513, "audio": "g1u1-x5.mp3"}, {"x": 0.0726, "y": 0.638, "w": 0.071, "h": 0.0507, "audio": "g1u1-x6.mp3"}, {"x": 0.0726, "y": 0.8278, "w": 0.071, "h": 0.0507, "audio": "g1u1-x7.mp3"}], "5": [{"x": 0.0532, "y": 0.3375, "w": 0.8661, "h": 0.1043, "audio": "g1u1-d01.mp3"}, {"x": 0.0532, "y": 0.4686, "w": 0.8661, "h": 0.0958, "audio": "g1u1-d02.mp3"}, {"x": 0.0532, "y": 0.7326, "w": 0.8661, "h": 0.0912, "audio": "g1u1-d03.mp3"}, {"x": 0.0532, "y": 0.8523, "w": 0.8661, "h": 0.0889, "audio": "g1u1-d04.mp3"}], "6": [{"x": 0.0532, "y": 0.4783, "w": 0.8661, "h": 0.0946, "audio": "g1u1-d05.mp3"}, {"x": 0.0532, "y": 0.6117, "w": 0.8661, "h": 0.0867, "audio": "g1u1-d06.mp3"}, {"x": 0.0532, "y": 0.7412, "w": 0.8661, "h": 0.0867, "audio": "g1u1-d07.mp3"}], "7": [{"x": 0.0532, "y": 0.541, "w": 0.8065, "h": 0.106, "audio": "g1u1-d08.mp3"}, {"x": 0.0532, "y": 0.6745, "w": 0.8065, "h": 0.106, "audio": "g1u1-s12.mp3"}], "8": [{"x": 0.0726, "y": 0.2457, "w": 0.0806, "h": 0.0576, "audio": "g1u1-w01.mp3"}, {"x": 0.0726, "y": 0.5114, "w": 0.0806, "h": 0.0582, "audio": "g1u1-w02.mp3"}, {"x": 0.0726, "y": 0.7765, "w": 0.0806, "h": 0.0576, "audio": "g1u1-w03.mp3"}], "9": [{"x": 0.0726, "y": 0.2457, "w": 0.0806, "h": 0.0576, "audio": "g1u1-w04.mp3"}, {"x": 0.0726, "y": 0.5114, "w": 0.0806, "h": 0.0582, "audio": "g1u1-w05.mp3"}, {"x": 0.0726, "y": 0.7765, "w": 0.0806, "h": 0.0576, "audio": "g1u1-w06.mp3"}], "10": [{"x": 0.0726, "y": 0.2457, "w": 0.0806, "h": 0.0576, "audio": "g1u1-w07.mp3"}, {"x": 0.0726, "y": 0.5114, "w": 0.0806, "h": 0.0582, "audio": "g1u1-w08.mp3"}, {"x": 0.0726, "y": 0.7765, "w": 0.0806, "h": 0.0576, "audio": "g1u1-w09.mp3"}], "11": [{"x": 0.0726, "y": 0.2457, "w": 0.0806, "h": 0.0576, "audio": "g1u1-w10.mp3"}, {"x": 0.0726, "y": 0.5114, "w": 0.0806, "h": 0.0582, "audio": "g1u1-w11.mp3"}, {"x": 0.0726, "y": 0.7765, "w": 0.0806, "h": 0.0576, "audio": "g1u1-w12.mp3"}], "12": [{"x": 0.7952, "y": 0.264, "w": 0.0677, "h": 0.0485, "audio": "g1u1-w09.mp3"}, {"x": 0.7952, "y": 0.4527, "w": 0.0677, "h": 0.0485, "audio": "g1u1-w07.mp3"}, {"x": 0.7952, "y": 0.6408, "w": 0.0677, "h": 0.0485, "audio": "g1u1-w01.mp3"}, {"x": 0.7952, "y": 0.8295, "w": 0.0677, "h": 0.0485, "audio": "g1u1-w11.mp3"}], "13": [{"x": 0.05, "y": 0.1631, "w": 0.5161, "h": 0.0547, "audio": "g1u1-x8.mp3"}, {"x": 0.0726, "y": 0.3814, "w": 0.0742, "h": 0.053, "audio": "g1u1-w05.mp3"}, {"x": 0.0726, "y": 0.5285, "w": 0.0742, "h": 0.0536, "audio": "g1u1-w07.mp3"}, {"x": 0.0726, "y": 0.675, "w": 0.0742, "h": 0.053, "audio": "g1u1-w08.mp3"}, {"x": 0.0532, "y": 0.7651, "w": 0.8952, "h": 0.1368, "audio": "g1u1-a01.mp3"}], "14": [{"x": 0.0879, "y": 0.2645, "w": 0.0613, "h": 0.0439, "audio": "g1u1-w01.mp3"}, {"x": 0.0879, "y": 0.3689, "w": 0.0613, "h": 0.0445, "audio": "g1u1-w06.mp3"}, {"x": 0.0879, "y": 0.4732, "w": 0.0613, "h": 0.0439, "audio": "g1u1-w11.mp3"}, {"x": 0.0879, "y": 0.6323, "w": 0.0613, "h": 0.0445, "audio": "g1u1-w05.mp3"}, {"x": 0.0879, "y": 0.7366, "w": 0.0613, "h": 0.0439, "audio": "g1u1-w06.mp3"}, {"x": 0.0879, "y": 0.8409, "w": 0.0613, "h": 0.0439, "audio": "g1u1-w09.mp3"}], "15": [{"x": 0.0879, "y": 0.2645, "w": 0.0613, "h": 0.0439, "audio": "g1u1-w11.mp3"}, {"x": 0.0879, "y": 0.3689, "w": 0.0613, "h": 0.0445, "audio": "g1u1-w01.mp3"}, {"x": 0.0879, "y": 0.4732, "w": 0.0613, "h": 0.0439, "audio": "g1u1-w04.mp3"}, {"x": 0.0879, "y": 0.6323, "w": 0.0613, "h": 0.0445, "audio": "g1u1-w09.mp3"}, {"x": 0.0879, "y": 0.7366, "w": 0.0613, "h": 0.0439, "audio": "g1u1-w07.mp3"}, {"x": 0.0879, "y": 0.8409, "w": 0.0613, "h": 0.0439, "audio": "g1u1-w02.mp3"}], "16": [{"x": 0.0879, "y": 0.2645, "w": 0.0613, "h": 0.0439, "audio": "g1u1-w10.mp3"}, {"x": 0.0879, "y": 0.3689, "w": 0.0613, "h": 0.0445, "audio": "g1u1-w07.mp3"}, {"x": 0.0879, "y": 0.4732, "w": 0.0613, "h": 0.0439, "audio": "g1u1-w03.mp3"}, {"x": 0.0879, "y": 0.6323, "w": 0.0613, "h": 0.0445, "audio": "g1u1-w12.mp3"}, {"x": 0.0879, "y": 0.7366, "w": 0.0613, "h": 0.0439, "audio": "g1u1-w08.mp3"}, {"x": 0.0879, "y": 0.8409, "w": 0.0613, "h": 0.0439, "audio": "g1u1-w05.mp3"}], "24": [{"x": 0.0694, "y": 0.3501, "w": 0.0645, "h": 0.0462, "audio": "g1u1-w01.mp3"}, {"x": 0.0694, "y": 0.4561, "w": 0.0645, "h": 0.0462, "audio": "g1u1-w02.mp3"}, {"x": 0.0694, "y": 0.5616, "w": 0.0645, "h": 0.0462, "audio": "g1u1-w03.mp3"}, {"x": 0.0694, "y": 0.667, "w": 0.0645, "h": 0.0462, "audio": "g1u1-w04.mp3"}, {"x": 0.0694, "y": 0.7725, "w": 0.0645, "h": 0.0468, "audio": "g1u1-w05.mp3"}, {"x": 0.0694, "y": 0.8786, "w": 0.0645, "h": 0.0462, "audio": "g1u1-w06.mp3"}], "25": [{"x": 0.0694, "y": 0.3501, "w": 0.0645, "h": 0.0462, "audio": "g1u1-w07.mp3"}, {"x": 0.0694, "y": 0.4561, "w": 0.0645, "h": 0.0462, "audio": "g1u1-w08.mp3"}, {"x": 0.0694, "y": 0.5616, "w": 0.0645, "h": 0.0462, "audio": "g1u1-w09.mp3"}, {"x": 0.0694, "y": 0.667, "w": 0.0645, "h": 0.0462, "audio": "g1u1-w10.mp3"}, {"x": 0.0694, "y": 0.7725, "w": 0.0645, "h": 0.0468, "audio": "g1u1-w11.mp3"}, {"x": 0.0694, "y": 0.8786, "w": 0.0645, "h": 0.0462, "audio": "g1u1-w12.mp3"}], "26": [{"x": 0.0726, "y": 0.5639, "w": 0.071, "h": 0.0507, "audio": "g1u1-c01.mp3"}, {"x": 0.0726, "y": 0.7052, "w": 0.071, "h": 0.0507, "audio": "g1u1-c02.mp3"}, {"x": 0.0726, "y": 0.8472, "w": 0.071, "h": 0.0507, "audio": "g1u1-c03.mp3"}]}};</script>
+<script>
+(function(){
+  var pages = window.UNIT_PAGES, total = pages.total, base = pages.base, AUDIO = pages.audio;
+  var img = document.getElementById("pageImg");
+  var hits = document.getElementById("hits");
+  var pnum = document.getElementById("pnum");
+  var prev = document.getElementById("prev"), next = document.getElementById("next");
+  var audio = document.getElementById("unit-audio");
+  var cur = 1, playing = null;
+
+  function src(n){ return base + "p" + (n<10 ? "0"+n : n) + ".jpg"; }
+
+  function draw(){
+    img.src = src(cur);
+    img.alt = "Unit 1, page " + cur;
+    pnum.textContent = cur;
+    prev.disabled = cur === 1;
+    next.disabled = cur === total;
+    hits.innerHTML = "";
+    (pages.hits[String(cur)] || []).forEach(function(h){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "hit";
+      b.setAttribute("aria-label", "Play this line");
+      b.setAttribute("data-src", AUDIO + h.audio);
+      b.style.left = (h.x*100) + "%";
+      b.style.top = (h.y*100) + "%";
+      b.style.width = (h.w*100) + "%";
+      b.style.height = (h.h*100) + "%";
+      hits.appendChild(b);
+    });
+    var pre = new Image(); if (cur < total) pre.src = src(cur+1);
+    if (history.replaceState) history.replaceState(null, "", "#p" + cur);
+  }
+
+  function go(n){
+    if (n < 1 || n > total || n === cur) return;
+    cur = n; stop(); draw();
+    document.getElementById("reader").scrollIntoView({block:"start", behavior:"smooth"});
+  }
+
+  function stop(){
+    audio.pause(); audio.removeAttribute("src");
+    if (playing) { playing.classList.remove("on"); playing = null; }
+  }
+
+  hits.addEventListener("click", function(e){
+    var b = e.target.closest(".hit"); if (!b) return;
+    e.preventDefault();
+    if (b === playing) { stop(); return; }
+    stop();
+    audio.src = b.getAttribute("data-src");
+    audio.play().then(function(){ playing = b; b.classList.add("on"); }).catch(function(){ stop(); });
+  });
+
+  prev.addEventListener("click", function(){ go(cur-1); });
+  next.addEventListener("click", function(){ go(cur+1); });
+  audio.addEventListener("ended", stop);
+  document.addEventListener("keydown", function(e){
+    if (e.key === "ArrowRight") { go(cur+1); }
+    else if (e.key === "ArrowLeft") { go(cur-1); }
+  });
+
+  var sx = null, sy = null;
+  var wrap = document.querySelector(".page-wrap");
+  wrap.addEventListener("touchstart", function(e){
+    if (e.touches.length !== 1) return;
+    sx = e.touches[0].clientX; sy = e.touches[0].clientY;
+  }, {passive:true});
+  wrap.addEventListener("touchend", function(e){
+    if (sx === null) return;
+    var t = e.changedTouches[0];
+    var dx = t.clientX - sx, dy = t.clientY - sy;
+    sx = null; sy = null;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)*1.4) { go(dx < 0 ? cur+1 : cur-1); }
+  }, {passive:true});
+
+  var m = /#p(\d+)/.exec(location.hash);
+  if (m) { var n = parseInt(m[1], 10); if (n >= 1 && n <= total) cur = n; }
+  draw();
+})();
+</script>
 <script defer src="/assets/header-hide.js"></script>
 <script src="/assets/header-nav.js" defer></script>
 <script src="/assets/install-app.js" defer></script>
-<script>
-(function(){{
-  var audio = document.getElementById("unit-audio");
-  var current = null;
-  function reset(){{
-    if (current) {{ current.classList.remove("on"); current.setAttribute("aria-pressed","false"); current.textContent = "\u25B6"; current = null; }}
-  }}
-  document.addEventListener("click", function(e){{
-    var b = e.target.closest ? e.target.closest("button.play") : null;
-    if (!b) return;
-    e.preventDefault();
-    if (b === current) {{ audio.pause(); reset(); return; }}
-    var wasCurrent = current;
-    reset();
-    if (wasCurrent === b) return;
-    audio.src = b.getAttribute("data-src");
-    audio.play().then(function(){{
-      current = b; b.classList.add("on"); b.setAttribute("aria-pressed","true"); b.textContent = "\u2016";
-    }}).catch(function(){{ reset(); }});
-  }});
-  audio.addEventListener("ended", reset);
-  audio.addEventListener("pause", function(){{ if (!audio.ended) return; reset(); }});
-}})();
-</script>
 </body>
 </html>

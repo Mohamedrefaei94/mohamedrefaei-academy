@@ -1,0 +1,262 @@
+#!/usr/bin/env python3
+"""Render one Arabic-for-Children unit as the book itself, page by page.
+
+    python3 tools/make-arabic-book.py data/arabic-units/g1u1.json \
+        --out arabic/children/unit-1/index.html
+
+The unit page is the student book: every page of the PDF is shown as the book's
+own page image, unchanged (the JPEGs that sit inside the PDF, extracted with
+pdfimages -j). The student turns the pages; the audio plays from inside the
+page, from invisible hit areas laid exactly over the book's own printed speaker
+icons (and, on the conversation pages, over each speech bubble). Nothing is
+redrawn and no new art is added.
+
+Page images live at /assets/arabic/units/<slug>/pNN.jpg and the PDF of the same
+book at /assets/arabic/units/<slug>.pdf, which the download card at the end of
+the page serves.
+
+Hit areas come from the unit's -pages.json file:
+    {"pages": {"8": [{"x":0.07,"y":0.24,"w":0.08,"h":0.05,"audio":"g1u1-w01.mp3"}, ...]}}
+with x/y/w/h as fractions of the page image.
+"""
+
+import argparse
+import html
+import importlib.util
+import json
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def _load_text_renderer():
+    spec = importlib.util.spec_from_file_location("unitgen", os.path.join(HERE, "make-arabic-unit.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+BOOK_CSS = """
+main.book{max-width:900px;margin:0 auto;padding:22px 4% 90px}
+.crumb{font-size:14px;color:#6b7a72;margin:0 0 10px}
+.crumb a{color:#0b6b52;text-decoration:none;font-weight:bold}
+.u-title{font-size:clamp(24px,4.6vw,34px);line-height:1.25;margin:0 0 2px}
+.u-title-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(26px,5.4vw,36px);color:#0b6b52;direction:rtl;line-height:1.6;margin-top:0}
+.u-topic{font-size:15px;color:#5a6b62;margin:2px 0 14px;line-height:1.7}
+.u-topic .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:20px;color:#0b6b52;direction:rtl;unicode-bidi:isolate}
+.reader{margin:0 0 6px}
+.page-wrap{position:relative;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;overflow:hidden;line-height:0;touch-action:pan-y}
+.page-wrap img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.hits{position:absolute;inset:0}
+.hit{position:absolute;background:transparent;border:0;padding:0;margin:0;border-radius:10px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hit:focus-visible{outline:3px solid #d6ad58;outline-offset:2px}
+.hit.on{background:rgba(214,173,88,.28);box-shadow:0 0 0 3px rgba(214,173,88,.55) inset}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0 0}
+.navbtn{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;background:#092b24;color:#d6ad58;border:2px solid #092b24;border-radius:10px;padding:12px 16px;font-size:16px;font-weight:bold;cursor:pointer;line-height:1}
+.navbtn:hover:not(:disabled){background:#0d3a30}
+.navbtn:disabled{opacity:.35;cursor:default}
+.pcount{font-size:16px;font-weight:bold;color:#0b6b52;white-space:nowrap}
+.hint{font-size:14px;color:#6b7a72;margin:10px 0 0;line-height:1.7;text-align:center}
+.hint .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:19px;color:#0b6b52;direction:rtl;unicode-bidi:isolate}
+.dl-card{margin:26px 0 0;padding:18px 16px 16px;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;text-align:center}
+.dl-btn{max-width:100%;text-align:center;justify-content:center;flex-wrap:wrap}
+.dl-ico{font-size:20px;line-height:1}
+.dl-lbl{display:block}
+.dl-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;line-height:1.5;font-weight:400;margin-top:2px;direction:rtl}
+.dl-note{font-size:14px;color:#6b7a72;margin:10px 0 0;line-height:1.7}
+@media(min-width:760px){ .page-wrap{border-radius:16px} }
+"""
+
+BOOK_JS = """
+(function(){
+  var pages = window.UNIT_PAGES, total = pages.total, base = pages.base, AUDIO = pages.audio;
+  var img = document.getElementById("pageImg");
+  var hits = document.getElementById("hits");
+  var pnum = document.getElementById("pnum");
+  var prev = document.getElementById("prev"), next = document.getElementById("next");
+  var audio = document.getElementById("unit-audio");
+  var cur = 1, playing = null;
+
+  function src(n){ return base + "p" + (n<10 ? "0"+n : n) + ".jpg"; }
+
+  function draw(){
+    img.src = src(cur);
+    img.alt = "Unit 1, page " + cur;
+    pnum.textContent = cur;
+    prev.disabled = cur === 1;
+    next.disabled = cur === total;
+    hits.innerHTML = "";
+    (pages.hits[String(cur)] || []).forEach(function(h){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "hit";
+      b.setAttribute("aria-label", "Play this line");
+      b.setAttribute("data-src", AUDIO + h.audio);
+      b.style.left = (h.x*100) + "%";
+      b.style.top = (h.y*100) + "%";
+      b.style.width = (h.w*100) + "%";
+      b.style.height = (h.h*100) + "%";
+      hits.appendChild(b);
+    });
+    var pre = new Image(); if (cur < total) pre.src = src(cur+1);
+    if (history.replaceState) history.replaceState(null, "", "#p" + cur);
+  }
+
+  function go(n){
+    if (n < 1 || n > total || n === cur) return;
+    cur = n; stop(); draw();
+    document.getElementById("reader").scrollIntoView({block:"start", behavior:"smooth"});
+  }
+
+  function stop(){
+    audio.pause(); audio.removeAttribute("src");
+    if (playing) { playing.classList.remove("on"); playing = null; }
+  }
+
+  hits.addEventListener("click", function(e){
+    var b = e.target.closest(".hit"); if (!b) return;
+    e.preventDefault();
+    if (b === playing) { stop(); return; }
+    stop();
+    audio.src = b.getAttribute("data-src");
+    audio.play().then(function(){ playing = b; b.classList.add("on"); }).catch(function(){ stop(); });
+  });
+
+  prev.addEventListener("click", function(){ go(cur-1); });
+  next.addEventListener("click", function(){ go(cur+1); });
+  audio.addEventListener("ended", stop);
+  document.addEventListener("keydown", function(e){
+    if (e.key === "ArrowRight") { go(cur+1); }
+    else if (e.key === "ArrowLeft") { go(cur-1); }
+  });
+
+  var sx = null, sy = null;
+  var wrap = document.querySelector(".page-wrap");
+  wrap.addEventListener("touchstart", function(e){
+    if (e.touches.length !== 1) return;
+    sx = e.touches[0].clientX; sy = e.touches[0].clientY;
+  }, {passive:true});
+  wrap.addEventListener("touchend", function(e){
+    if (sx === null) return;
+    var t = e.changedTouches[0];
+    var dx = t.clientX - sx, dy = t.clientY - sy;
+    sx = null; sy = null;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)*1.4) { go(dx < 0 ? cur+1 : cur-1); }
+  }, {passive:true});
+
+  var m = /#p(\\d+)/.exec(location.hash);
+  if (m) { var n = parseInt(m[1], 10); if (n >= 1 && n <= total) cur = n; }
+  draw();
+})();
+"""
+
+
+def esc(v):
+    return html.escape(v or "", quote=True)
+
+
+def render(unit, pages, canonical, base, total):
+    gen = _load_text_renderer()
+    number = unit.get("unit")
+    title_en = unit.get("titleEn") or "Unit %s" % number
+    title_ar = unit.get("titleAr", "")
+    topic_en = unit.get("topicEn", "")
+    topic_ar = unit.get("topicAr", "")
+    page_title = "%s — Arabic for Children" % title_en
+    description = (topic_en or title_en) + " — Arabic for Children, Imam Mohamed Refaei."
+
+    out = [gen.HEAD.format(
+        title=esc(page_title),
+        description=esc(description),
+        robots="",
+        canonical=canonical,
+    ).replace("</style>\n<script defer", BOOK_CSS + "</style>\n<script defer", 1)]
+
+    out.append('<main class="book">\n')
+    out.append('<p class="crumb"><a href="/arabic">Learn Arabic</a> &rsaquo; '
+               '<a href="/arabic/children/">Arabic for Children</a></p>\n')
+    out.append('<h1 class="u-title">%s%s</h1>\n' % (
+        esc(title_en),
+        '<span class="u-title-ar" lang="ar" dir="rtl">%s</span>' % esc(title_ar) if title_ar else ""))
+    if topic_en or topic_ar:
+        topic = esc(topic_en)
+        if topic_ar:
+            topic += (' &middot; <span class="ar" lang="ar" dir="rtl">%s</span>' % esc(topic_ar))
+        out.append('<p class="u-topic">%s</p>\n' % topic)
+
+    out.append('<div class="reader" id="reader">\n<div class="page-wrap">'
+               '<img id="pageImg" src="%sp01.jpg" alt="%s, page 1" width="1240" height="1754">'
+               '<div class="hits" id="hits"></div></div>\n' % (base, esc(title_en)))
+    out.append('<div class="bar">'
+               '<button class="navbtn" id="prev" type="button" aria-label="Previous page">&#8249; Previous</button>'
+               '<span class="pcount"><span id="pnum">1</span> / %d</span>'
+               '<button class="navbtn" id="next" type="button" aria-label="Next page">Next &#8250;</button>'
+               '</div>\n' % total)
+    out.append('<p class="hint">Turn the page to go through the book. Tap a speaker in the page to hear the line. '
+               '<span class="ar" lang="ar" dir="rtl">اقْلِبِ الصَّفْحَةَ، وَاضْغَطْ عَلَى السَّمَّاعَةِ لِتَسْمَعَ.</span></p>\n')
+    out.append('</div>\n')
+
+    pdf = unit.get("pdf") or {}
+    if pdf.get("file"):
+        note = "The whole unit in one file"
+        if pdf.get("pages"):
+            note += ", %d pages" % pdf["pages"]
+        note += "."
+        out.append('<div class="dl-card">'
+                   '<a class="btn gold dl-btn" href="%s" download="%s">'
+                   '<span class="dl-ico" aria-hidden="true">&#11015;</span>'
+                   '<span><span class="dl-lbl">Download the lesson PDF</span>'
+                   '<span class="dl-ar" lang="ar" dir="rtl">%s</span></span>'
+                   '</a><p class="dl-note">%s</p></div>\n'
+                   % (esc(pdf["file"]), esc(pdf.get("name") or "unit.pdf"),
+                      esc(pdf.get("labelAr") or "حَمِّلْ دَرْسَ الْوَحْدَةِ PDF"), esc(note)))
+
+    out.append('<audio id="unit-audio" preload="none"></audio>\n</main>\n')
+
+    data = {"total": total, "base": base, "audio": "/assets/arabic/audio/",
+            "hits": {str(p): pages[p] for p in sorted(pages)}}
+    foot = gen.FOOT.format()
+    # the text renderer's own item player is not used on the book page
+    start = foot.find('<script>\n(function(){\n  var audio = document.getElementById("unit-audio");')
+    if start != -1:
+        end = foot.find("</script>", start) + len("</script>\n")
+        foot = foot[:start] + foot[end:]
+    foot = foot.replace('<script defer src="/assets/header-hide.js"></script>',
+                        '<script>window.UNIT_PAGES=%s;</script>\n<script>%s</script>\n'
+                        '<script defer src="/assets/header-hide.js"></script>'
+                        % (json.dumps(data, ensure_ascii=False), BOOK_JS), 1)
+    out.append(foot)
+    return "".join(out)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("unit_json")
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--canonical", default=None)
+    ap.add_argument("--pages-json", default=None,
+                    help="Hit-area map (default: <unit_json without .json>-pages.json)")
+    args = ap.parse_args()
+
+    unit = json.load(open(args.unit_json, encoding="utf-8"))
+    pj = args.pages_json or (os.path.splitext(args.unit_json)[0] + "-pages.json")
+    pages_data = json.load(open(pj, encoding="utf-8"))
+    pages = {int(k): v for k, v in pages_data["pages"].items()}
+
+    canonical = args.canonical or "/" + os.path.dirname(args.out).replace(os.sep, "/").strip("/") + "/"
+    slug = (unit.get("pdf") or {}).get("file", "")
+    base = (os.path.splitext(slug)[0] + "/") if slug else "/assets/arabic/units/unit/"
+    if not base.startswith("/"):
+        base = "/" + base
+
+    total = int(pages_data.get("total") or max(pages) if pages else 0)
+    page = render(unit, pages, canonical, base, total)
+    os.makedirs(os.path.dirname(args.out), exist_ok=True)
+    open(args.out, "w", encoding="utf-8").write(page)
+    print("wrote %s (%d bytes, %d pages, %d hit areas)" % (
+        args.out, len(page.encode("utf-8")), total, sum(len(v) for v in pages.values())))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
