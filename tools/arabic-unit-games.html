@@ -39,7 +39,10 @@
 .ug-big{max-width:420px;margin:0 auto 12px;border:3px solid #e6dfc9;border-radius:14px;background:#fff;padding:6px}
 .ug-big img{width:100%;display:block;border-radius:10px}
 .ug-connect{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}
-.ug-connect .ug-col{display:flex;flex-direction:column;gap:10px}
+.ug-connect .ug-col{display:grid;grid-auto-rows:104px;gap:10px}
+.ug-connect .ug-word{height:104px;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:6px}
+.ug-connect .ug-pic{height:104px;overflow:hidden}
+.ug-connect .ug-pic img{width:100%;height:100%;object-fit:contain}
 .ug-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
 .ug-lines line{stroke:#2e9e4f;stroke-width:4;stroke-linecap:round}
 .ug-slots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;direction:rtl;margin:0 0 14px;min-height:64px;padding:8px;border:2px dashed #cfc7ae;border-radius:12px;background:#fff}

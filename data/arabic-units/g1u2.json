@@ -1,0 +1,1414 @@
+{
+ "id": "g1u2",
+ "grade": "G1",
+ "unit": 2,
+ "slug": "unit-2",
+ "titleEn": "Unit 2",
+ "titleAr": "الْوَحْدَةُ الثَّانِيَة",
+ "topicEn": "My house and my family",
+ "topicAr": "بَيْتِي وَأُسْرَتِي",
+ "introEn": "Arabic for Children series",
+ "introAr": "سِلْسِلَةُ العَرَبِيَّةِ لِلْأَطْفَالِ",
+ "sections": [
+  {
+   "key": "objectives",
+   "en": "In this unit",
+   "ar": "فِي هَذِهِ الْوَحْدَةِ",
+   "items": [
+    {
+     "kind": "sentence",
+     "ar": "أُسَمِّي أَعْضَاءَ أُسْرَتِي.",
+     "en": "I name the members of my family.",
+     "audio": "g1u2-c01.mp3"
+    },
+    {
+     "kind": "sentence",
+     "ar": "أُسَمِّي غُرَفَ البَيْتِ.",
+     "en": "I name the rooms of the house.",
+     "audio": "g1u2-c02.mp3"
+    },
+    {
+     "kind": "sentence",
+     "ar": "أَقُولُ أَيْنَ أَسْكُنُ.",
+     "en": "I say where I live.",
+     "audio": "g1u2-c03.mp3"
+    }
+   ]
+  },
+  {
+   "key": "explanation-1",
+   "en": "Explanation 1",
+   "ar": "الشَّرْحُ لِلْأَطْفَالِ 1",
+   "items": [
+    {
+     "kind": "line",
+     "ar": "هَذِهِ أُسْرَتِي، وَهِيَ أُسْرَةٌ سَعِيدَةٌ.",
+     "tl": "hādhihi usratī, wa hiya usratun saʿīda",
+     "en": "This is my family, and it is a happy family.",
+     "audio": "g1u2-e01.mp3"
+    },
+    {
+     "kind": "line",
+     "ar": "هَذَا أَبِي، وَهَذِهِ أُمِّي.",
+     "tl": "hādhā abī, wa hādhihi ummī",
+     "en": "This is my father, and this is my mother.",
+     "audio": "g1u2-e02.mp3"
+    }
+   ]
+  },
+  {
+   "key": "explanation-2",
+   "en": "Explanation 2",
+   "ar": "الشَّرْحُ لِلْأَطْفَالِ 2",
+   "items": [
+    {
+     "kind": "line",
+     "ar": "هَذَا أَخِي عُمَرُ، وَهَذِهِ أُخْتِي مَرْيَمُ.",
+     "tl": "hādhā akhī ʿUmar, wa hādhihi ukhtī Maryam",
+     "en": "This is my brother Omar, and this is my sister Maryam.",
+     "audio": "g1u2-e03.mp3"
+    },
+    {
+     "kind": "line",
+     "ar": "هَذَا جَدِّي، وَهَذِهِ جَدَّتِي.",
+     "tl": "hādhā jaddī, wa hādhihi jaddatī",
+     "en": "This is my grandfather, and this is my grandmother.",
+     "audio": "g1u2-e04.mp3"
+    }
+   ]
+  },
+  {
+   "key": "explanation-3",
+   "en": "Explanation 3",
+   "ar": "الشَّرْحُ لِلْأَطْفَالِ 3",
+   "items": [
+    {
+     "kind": "line",
+     "ar": "بَيْتُنَا فِيهِ غُرَفٌ كَثِيرَةٌ.",
+     "tl": "baytunā fīhi ghurafun kathīra",
+     "en": "Our house has many rooms.",
+     "audio": "g1u2-e05.mp3"
+    },
+    {
+     "kind": "line",
+     "ar": "هَذِهِ غُرْفَتِي، وَفِيهَا سَرِيرٌ وَمَكْتَبٌ.",
+     "tl": "hādhihi ghurfatī, wa fīhā sarīrun wa maktab",
+     "en": "This is my room, and in it a bed and a desk.",
+     "audio": "g1u2-e06.mp3"
+    },
+    {
+     "kind": "line",
+     "ar": "نَأْكُلُ الطَّعَامَ عَلَى المَائِدَةِ.",
+     "tl": "naʾkulu ṭ-ṭaʿāma ʿalā l-māʾida",
+     "en": "We eat food at the table.",
+     "audio": "g1u2-e07.mp3"
+    }
+   ]
+  },
+  {
+   "key": "conversation-1",
+   "en": "Conversation 1",
+   "ar": "المُحَادَثَةُ 1",
+   "items": [
+    {
+     "kind": "line",
+     "who": "أَحْمَد",
+     "ar": "هَذَا بَيْتُنَا الجَدِيدُ.",
+     "tl": "hādhā baytunā l-jadīd",
+     "en": "This is our new house.",
+     "audio": "g1u2-d01.mp3"
+    },
+    {
+     "kind": "line",
+     "who": "مُحَمَّد",
+     "ar": "بَيْتٌ كَبِيرٌ وَجَمِيلٌ!",
+     "tl": "baytun kabīrun wa jamīl",
+     "en": "A big and beautiful house!",
+     "audio": "g1u2-d02.mp3"
+    },
+    {
+     "kind": "line",
+     "who": "أَحْمَد",
+     "ar": "هَذِهِ غُرْفَتُكَ، وَهَذَا بَابُهَا.",
+     "tl": "hādhihi ghurfatuka, wa hādhā bābuhā",
+     "en": "This is your room, and this is its door.",
+     "audio": "g1u2-d03.mp3"
+    },
+    {
+     "kind": "line",
+     "who": "مُحَمَّد",
+     "ar": "شُكْرًا يَا أَبِي.",
+     "tl": "shukran yā abī",
+     "en": "Thank you, father.",
+     "audio": "g1u2-d04.mp3"
+    }
+   ],
+   "introEn": "Look, listen and repeat."
+  },
+  {
+   "key": "conversation-2",
+   "en": "Conversation 2",
+   "ar": "المُحَادَثَةُ 2",
+   "items": [
+    {
+     "kind": "line",
+     "who": "مُحَمَّد",
+     "ar": "أَيْنَ أُمُّنَا يَا مَرْيَمُ؟",
+     "tl": "ayna ummunā yā Maryam",
+     "en": "Where is our mother, Maryam?",
+     "audio": "g1u2-d05.mp3"
+    },
+    {
+     "kind": "line",
+     "who": "أَحْمَد",
+     "ar": "هِيَ فِي المَطْبَخِ.",
+     "tl": "hiya fī l-maṭbakh",
+     "en": "She is in the kitchen.",
+     "audio": "g1u2-d06.mp3"
+    },
+    {
+     "kind": "line",
+     "who": "مُحَمَّد",
+     "ar": "وَأَيْنَ جَدُّنَا؟",
+     "tl": "wa ayna jaddunā",
+     "en": "And where is our grandfather?",
+     "audio": "g1u2-d07.mp3"
+    },
+    {
+     "kind": "line",
+     "who": "أَحْمَد",
+     "ar": "هُوَ فِي غُرْفَتِهِ.",
+     "tl": "huwa fī ghurfatihi",
+     "en": "He is in his room.",
+     "audio": "g1u2-d08.mp3"
+    }
+   ],
+   "introEn": "Look, listen and repeat."
+  },
+  {
+   "key": "conversation-3",
+   "en": "Conversation 3",
+   "ar": "المُحَادَثَةُ 3",
+   "items": [
+    {
+     "kind": "line",
+     "who": "مُحَمَّد",
+     "ar": "يَا عُمَرُ، هَذِهِ مَائِدَةُ الطَّعَامِ.",
+     "tl": "yā ʿUmar, hādhihi māʾidatu ṭ-ṭaʿām",
+     "en": "Omar, this is the dining table.",
+     "audio": "g1u2-d09.mp3"
+    },
+    {
+     "kind": "line",
+     "who": "أَحْمَد",
+     "ar": "أَنَا أُحِبُّ الطَّعَامَ عَلَى المَائِدَةِ.",
+     "tl": "anā uḥibbu ṭ-ṭaʿāma ʿalā l-māʾida",
+     "en": "I love food at the table.",
+     "audio": "g1u2-d10.mp3"
+    }
+   ],
+   "introEn": "Look, listen and repeat."
+  },
+  {
+   "key": "conversation-4",
+   "en": "Conversation 4",
+   "ar": "المُحَادَثَةُ 4",
+   "items": [
+    {
+     "kind": "line",
+     "who": "مُحَمَّد",
+     "ar": "جَدَّتِي، أَيْنَ أَبِي؟",
+     "tl": "jaddatī, ayna abī",
+     "en": "Grandmother, where is my father?",
+     "audio": "g1u2-d11.mp3"
+    },
+    {
+     "kind": "line",
+     "who": "أَحْمَد",
+     "ar": "هُوَ فِي غُرْفَةِ الجُلُوسِ يَا بُنَيَّ.",
+     "tl": "huwa fī ghurfat il-julūs yā bunayya",
+     "en": "He is in the living room, my son.",
+     "audio": "g1u2-d12.mp3"
+    }
+   ],
+   "introEn": "Look, listen and repeat."
+  },
+  {
+   "key": "words-1",
+   "en": "Words 1",
+   "ar": "الْأَلْفَاظُ وَالتَّعْبِيرَاتُ 1",
+   "items": [
+    {
+     "kind": "word",
+     "ar": "أَبٌ",
+     "tl": "ʔab",
+     "en": "a father",
+     "audio": "g1u2-w01.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أُمٌّ",
+     "tl": "ʔumm",
+     "en": "a mother",
+     "audio": "g1u2-w02.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أَخٌ",
+     "tl": "ʔakh",
+     "en": "a brother",
+     "audio": "g1u2-w03.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أُخْتٌ",
+     "tl": "ʔukht",
+     "en": "a sister",
+     "audio": "g1u2-w04.mp3"
+    }
+   ]
+  },
+  {
+   "key": "words-2",
+   "en": "Words 2",
+   "ar": "الْأَلْفَاظُ وَالتَّعْبِيرَاتُ 2",
+   "items": [
+    {
+     "kind": "word",
+     "ar": "جَدٌّ",
+     "tl": "jadd",
+     "en": "a grandfather",
+     "audio": "g1u2-w05.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "جَدَّةٌ",
+     "tl": "jadda",
+     "en": "a grandmother",
+     "audio": "g1u2-w06.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "عَمٌّ",
+     "tl": "ʿamm",
+     "en": "a paternal uncle",
+     "audio": "g1u2-w13.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "خَالٌ",
+     "tl": "khāl",
+     "en": "a maternal uncle",
+     "audio": "g1u2-w14.mp3"
+    }
+   ]
+  },
+  {
+   "key": "words-3",
+   "en": "Words 3",
+   "ar": "الْأَلْفَاظُ وَالتَّعْبِيرَاتُ 3",
+   "items": [
+    {
+     "kind": "word",
+     "ar": "عَمَّةٌ",
+     "tl": "ʿamma",
+     "en": "a paternal aunt",
+     "audio": "g1u2-w15.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "خَالَةٌ",
+     "tl": "khāla",
+     "en": "a maternal aunt",
+     "audio": "g1u2-w16.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أُسْرَةٌ",
+     "tl": "usra",
+     "en": "a family",
+     "audio": "g1u2-w07.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "بَيْتٌ",
+     "tl": "bayt",
+     "en": "a house",
+     "audio": "g1u2-w08.mp3"
+    }
+   ]
+  },
+  {
+   "key": "words-4",
+   "en": "Words 4",
+   "ar": "الْأَلْفَاظُ وَالتَّعْبِيرَاتُ 4",
+   "items": [
+    {
+     "kind": "word",
+     "ar": "بَابٌ",
+     "tl": "bāb",
+     "en": "a door",
+     "audio": "g1u2-w09.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "غُرْفَةٌ",
+     "tl": "ghurfa",
+     "en": "a room",
+     "audio": "g1u2-w10.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "صَالَةٌ",
+     "tl": "ṣāla",
+     "en": "a living room",
+     "audio": "g1u2-w17.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "مَطْبَخٌ",
+     "tl": "maṭbakh",
+     "en": "a kitchen",
+     "audio": "g1u2-w11.mp3"
+    }
+   ]
+  },
+  {
+   "key": "words-5",
+   "en": "Words 5",
+   "ar": "الْأَلْفَاظُ وَالتَّعْبِيرَاتُ 5",
+   "items": [
+    {
+     "kind": "word",
+     "ar": "حَمَّامٌ",
+     "tl": "ḥammām",
+     "en": "a bathroom",
+     "audio": "g1u2-w18.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "سَرِيرٌ",
+     "tl": "sarīr",
+     "en": "a bed",
+     "audio": "g1u2-w19.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "نَافِذَةٌ",
+     "tl": "nāfidha",
+     "en": "a window",
+     "audio": "g1u2-w20.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "مَائِدَةٌ",
+     "tl": "māʾida",
+     "en": "a table",
+     "audio": "g1u2-w12.mp3"
+    }
+   ]
+  },
+  {
+   "key": "words-6",
+   "en": "Words 6",
+   "ar": "الْأَلْفَاظُ وَالتَّعْبِيرَاتُ 6",
+   "items": [
+    {
+     "kind": "word",
+     "ar": "مَكْتَبٌ",
+     "tl": "maktab",
+     "en": "a desk",
+     "audio": "g1u2-w21.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "طَعَامٌ",
+     "tl": "ṭaʿām",
+     "en": "food",
+     "audio": "g1u2-w22.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "كَبِيرٌ",
+     "tl": "kabīr",
+     "en": "big",
+     "audio": "g1u2-w23.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "جَمِيلٌ",
+     "tl": "jamīl",
+     "en": "beautiful",
+     "audio": "g1u2-w24.mp3"
+    }
+   ]
+  },
+  {
+   "key": "communication",
+   "en": "Communicate: answer",
+   "ar": "تَوَاصُل: أَجِبْ",
+   "items": [
+    {
+     "kind": "word",
+     "ar": "مَنْ هَذَا؟",
+     "tl": "man hādhā",
+     "en": "who is this?",
+     "audio": "g1u2-a01.mp3"
+    },
+    {
+     "kind": "note",
+     "ar": "هَذَا أَبِي.",
+     "en": "model answer: this is my father",
+     "audio": "g1u2-a02.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أَيْنَ أُمُّكَ؟",
+     "tl": "ayna ummuka",
+     "en": "where is your mother?",
+     "audio": "g1u2-a03.mp3"
+    },
+    {
+     "kind": "note",
+     "ar": "أُمِّي فِي المَطْبَخِ.",
+     "en": "model answer: my mother is in the kitchen",
+     "audio": "g1u2-a04.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "كَمْ غُرْفَةً فِي بَيْتِكَ؟",
+     "tl": "kam ghurfatan fī baytika",
+     "en": "how many rooms are in your house?",
+     "audio": "g1u2-a05.mp3"
+    },
+    {
+     "kind": "note",
+     "ar": "فِي بَيْتِي ثَلَاثُ غُرَفٍ.",
+     "en": "model answer: in my house there are three rooms",
+     "audio": "g1u2-a06.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أَيْنَ تَسْكُنُ؟",
+     "tl": "ayna taskun",
+     "en": "where do you live?",
+     "audio": "g1u2-a07.mp3"
+    },
+    {
+     "kind": "note",
+     "ar": "أَسْكُنُ فِي القَاهِرَةِ.",
+     "en": "model answer: I live in Cairo",
+     "audio": "g1u2-a08.mp3"
+    }
+   ],
+   "introEn": "Listen to the question, answer aloud, then write your answer."
+  },
+  {
+   "key": "sounds",
+   "en": "Sounds",
+   "ar": "أَصْوَات: حَرْفُ البَاء",
+   "items": [
+    {
+     "kind": "word",
+     "ar": "حَرْفُ البَاء",
+     "tl": "harfu l-ba'",
+     "en": "the letter baa"
+    },
+    {
+     "kind": "note",
+     "ar": "اسْمَعْ وَأَعِدْ. كُلُّ هَذِهِ الكَلِمَاتِ فِيهَا حَرْفُ البَاءِ.",
+     "en": "Listen and repeat. All these words have the letter baa."
+    },
+    {
+     "kind": "word",
+     "ar": "بَيْتٌ",
+     "tl": "bayt",
+     "en": "a house",
+     "audio": "g1u2-w08.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "بَابٌ",
+     "tl": "bāb",
+     "en": "a door",
+     "audio": "g1u2-w09.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أَبٌ",
+     "tl": "ʔab",
+     "en": "a father",
+     "audio": "g1u2-w01.mp3"
+    },
+    {
+     "kind": "note",
+     "ar": "اسْمَعْ وَرَدِّدْ",
+     "en": "Listen and repeat"
+    },
+    {
+     "kind": "line",
+     "ar": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+     "en": "Al-Alaq 96:1"
+    }
+   ]
+  },
+  {
+   "key": "listening-1",
+   "en": "Listening 1",
+   "ar": "الاسْتِمَاعُ 1",
+   "items": [
+    {
+     "kind": "word",
+     "ar": "بَيْتٌ",
+     "tl": "bayt",
+     "en": "a house",
+     "audio": "g1u2-w08.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "مَطْبَخٌ",
+     "tl": "maṭbakh",
+     "en": "a kitchen",
+     "audio": "g1u2-w11.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أُمٌّ",
+     "tl": "ʔumm",
+     "en": "a mother",
+     "audio": "g1u2-w02.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "مَائِدَةٌ",
+     "tl": "māʾida",
+     "en": "a table",
+     "audio": "g1u2-w12.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "مَطْبَخٌ",
+     "tl": "maṭbakh",
+     "en": "a kitchen",
+     "audio": "g1u2-w11.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "جَدٌّ",
+     "tl": "jadd",
+     "en": "a grandfather",
+     "audio": "g1u2-w05.mp3"
+    }
+   ],
+   "introEn": "Listen to the words, then point to the word that matches the picture."
+  },
+  {
+   "key": "listening-2",
+   "en": "Listening 2",
+   "ar": "الاسْتِمَاعُ 2",
+   "items": [
+    {
+     "kind": "word",
+     "ar": "أَبٌ",
+     "tl": "ʔab",
+     "en": "a father",
+     "audio": "g1u2-w01.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أَخٌ",
+     "tl": "ʔakh",
+     "en": "a brother",
+     "audio": "g1u2-w03.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "جَدٌّ",
+     "tl": "jadd",
+     "en": "a grandfather",
+     "audio": "g1u2-w05.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أُخْتٌ",
+     "tl": "ʔukht",
+     "en": "a sister",
+     "audio": "g1u2-w04.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أُمٌّ",
+     "tl": "ʔumm",
+     "en": "a mother",
+     "audio": "g1u2-w02.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "جَدَّةٌ",
+     "tl": "jadda",
+     "en": "a grandmother",
+     "audio": "g1u2-w06.mp3"
+    }
+   ],
+   "introEn": "Listen to the words, then point to the word that matches the picture."
+  },
+  {
+   "key": "listening-3",
+   "en": "Listening 3",
+   "ar": "الاسْتِمَاعُ 3",
+   "items": [
+    {
+     "kind": "word",
+     "ar": "غُرْفَةٌ",
+     "tl": "ghurfa",
+     "en": "a room",
+     "audio": "g1u2-w10.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "بَابٌ",
+     "tl": "bāb",
+     "en": "a door",
+     "audio": "g1u2-w09.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "بَيْتٌ",
+     "tl": "bayt",
+     "en": "a house",
+     "audio": "g1u2-w08.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أُخْتٌ",
+     "tl": "ʔukht",
+     "en": "a sister",
+     "audio": "g1u2-w04.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أُمٌّ",
+     "tl": "ʔumm",
+     "en": "a mother",
+     "audio": "g1u2-w02.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "جَدَّةٌ",
+     "tl": "jadda",
+     "en": "a grandmother",
+     "audio": "g1u2-w06.mp3"
+    }
+   ],
+   "introEn": "Listen to the words, then point to the word that matches the picture."
+  },
+  {
+   "key": "listening-comprehension",
+   "en": "Listening comprehension",
+   "ar": "فَهْمُ المَسْمُوعِ",
+   "items": [
+    {
+     "kind": "line",
+     "ar": "بَيْتُ مُحَمَّدٍ كَبِيرٌ. فِيهِ غُرْفَةٌ وَمَطْبَخٌ. أُمُّهُ فِي المَطْبَخِ.",
+     "en": "Muhammad's house is big. In it there is a room and a kitchen. His mother is in the kitchen.",
+     "audio": "g1u2-l01.mp3"
+    },
+    {
+     "kind": "note",
+     "ar": "كَيْفَ بَيْتُ مُحَمَّدٍ؟",
+     "en": "How is Muhammad's house?",
+     "audio": "g1u2-l02.mp3",
+     "answers": [
+      "كَبِيرٌ",
+      "صَغِيرٌ",
+      "جَدِيدٌ"
+     ]
+    },
+    {
+     "kind": "note",
+     "ar": "أَيْنَ أُمُّهُ؟",
+     "en": "Where is his mother?",
+     "audio": "g1u2-l03.mp3",
+     "answers": [
+      "فِي المَطْبَخِ",
+      "فِي غُرْفَتِهِ",
+      "فِي غُرْفَةِ الجُلُوسِ"
+     ]
+    }
+   ],
+   "introEn": "Listen to the passage twice, then answer the questions."
+  },
+  {
+   "key": "reading-a",
+   "en": "Reading a",
+   "ar": "قِرَاءة (أ): الكَلِمَةُ المُخْتَلِفَة",
+   "items": [
+    {
+     "kind": "note",
+     "ar": "بَيْتٌ · بَيْتٌ · بَابٌ",
+     "en": "a house · a house · a door"
+    },
+    {
+     "kind": "note",
+     "ar": "أَبٌ · أُمٌّ · أَبٌ",
+     "en": "a father · a mother · a father"
+    },
+    {
+     "kind": "note",
+     "ar": "جَدٌّ · جَدَّةٌ · جَدٌّ",
+     "en": "a grandfather · a grandmother · a grandfather"
+    }
+   ],
+   "introEn": "Put a cross in the circle under the odd word."
+  },
+  {
+   "key": "reading-b",
+   "en": "Reading b",
+   "ar": "قِرَاءة (ب): صِلِ المُتَشَابِه",
+   "items": [
+    {
+     "kind": "note",
+     "ar": "أُسْرَةٌ · أَخٌ · أُخْتٌ",
+     "en": "a family · a brother · a sister"
+    },
+    {
+     "kind": "note",
+     "ar": "أَخٌ · أُخْتٌ · أُسْرَةٌ",
+     "en": "a brother · a sister · a family"
+    }
+   ],
+   "introEn": "Join the two matching words with a line."
+  },
+  {
+   "key": "reading-c",
+   "en": "Reading c",
+   "ar": "قِرَاءة (ج): الكَلِمَةُ وَالصُّورَة",
+   "items": [
+    {
+     "kind": "word",
+     "ar": "بَيْتٌ",
+     "tl": "bayt",
+     "en": "a house",
+     "audio": "g1u2-w08.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "مَطْبَخٌ",
+     "tl": "maṭbakh",
+     "en": "a kitchen",
+     "audio": "g1u2-w11.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "غُرْفَةٌ",
+     "tl": "ghurfa",
+     "en": "a room",
+     "audio": "g1u2-w10.mp3"
+    }
+   ],
+   "introEn": "Join each word to the picture that matches it."
+  },
+  {
+   "key": "reading-comprehension",
+   "en": "Reading comprehension",
+   "ar": "فَهْمُ المَقْرُوءِ",
+   "items": [
+    {
+     "kind": "line",
+     "ar": "هَذَا بَيْتُنَا. بَيْتُنَا كَبِيرٌ وَجَمِيلٌ، وَفِيهِ غُرَفٌ كَثِيرَةٌ. هَذَا أَبِي، وَهَذِهِ أُمِّي، وَهَذَا أَخِي عُمَرُ، وَهَذِهِ أُخْتِي مَرْيَمُ. جَدِّي وَجَدَّتِي فِي غُرْفَةِ الجُلُوسِ. نَأْكُلُ الطَّعَامَ عَلَى المَائِدَةِ، وَنَقُولُ: الحَمْدُ لِلَّهِ.",
+     "en": "This is our house. Our house is big and beautiful, and it has many rooms. This is my father, and this is my mother, and this is my brother Omar, and this is my sister Maryam. My grandfather and my grandmother are in the living room. We eat food at the table, and we say: praise be to Allah.",
+     "audio": "g1u2-p01.mp3"
+    },
+    {
+     "kind": "note",
+     "ar": "كَيْفَ البَيْتُ؟",
+     "en": "How is the house?",
+     "answers": [
+      "بَيْتٌ كَبِيرٌ وَجَمِيلٌ",
+      "بَيْتٌ صَغِيرٌ",
+      "مَطْبَخٌ"
+     ]
+    },
+    {
+     "kind": "note",
+     "ar": "مَنْ فِي غُرْفَةِ الجُلُوسِ؟",
+     "en": "Who is in the living room?",
+     "answers": [
+      "جَدِّي وَجَدَّتِي",
+      "أُمِّي",
+      "عُمَرُ"
+     ]
+    },
+    {
+     "kind": "note",
+     "ar": "أَيْنَ نَأْكُلُ الطَّعَامَ؟",
+     "en": "Where do we eat food?",
+     "answers": [
+      "عَلَى المَائِدَةِ",
+      "فِي المَطْبَخِ",
+      "فِي غُرْفَتِي"
+     ]
+    }
+   ],
+   "introEn": "Read the passage, then answer the questions."
+  },
+  {
+   "key": "thinking",
+   "en": "Thinking",
+   "ar": "تَفْكِير: صِلْ بَيْنَ الشَّيْئَيْن",
+   "items": [
+    {
+     "kind": "note",
+     "ar": "أَبٌ · أُمٌّ",
+     "en": "a father · a mother"
+    },
+    {
+     "kind": "note",
+     "ar": "أَخٌ · أُخْتٌ",
+     "en": "a brother · a sister"
+    },
+    {
+     "kind": "note",
+     "ar": "جَدٌّ · جَدَّةٌ",
+     "en": "a grandfather · a grandmother"
+    }
+   ],
+   "introEn": "Connect the two things that go together."
+  },
+  {
+   "key": "fun",
+   "en": "Fun",
+   "ar": "تَسْلِيَة: مَاذَا يَقُولُ كُلُّ وَاحِد؟",
+   "items": [
+    {
+     "kind": "note",
+     "ar": "مُحَمَّد: ........................",
+     "en": ": ........................"
+    },
+    {
+     "kind": "note",
+     "ar": "مَرْيَم: ........................",
+     "en": ": ........................"
+    },
+    {
+     "kind": "note",
+     "ar": "مُحَمَّد: ........................",
+     "en": ": ........................"
+    },
+    {
+     "kind": "note",
+     "ar": "الجَدَّةُ: ........................",
+     "en": ": ........................"
+    }
+   ],
+   "introEn": "What does each one say? Say it, then write it in the space."
+  },
+  {
+   "key": "writing-1",
+   "en": "Writing 1",
+   "ar": "كِتَابَةٌ ١: الحُرُوفُ",
+   "items": [
+    {
+     "kind": "note",
+     "ar": "ب — بَابٌ",
+     "tl": "bāb",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "م — مَائِدَةٌ",
+     "tl": "māʾida",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "ن — نَافِذَةٌ",
+     "tl": "nāfidha",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "س — سَرِيرٌ",
+     "tl": "sarīr",
+     "en": ""
+    }
+   ],
+   "introEn": "Trace the unit letter, then write its word"
+  },
+  {
+   "key": "writing-2",
+   "en": "Writing 2",
+   "ar": "كِتَابَةٌ ٢: خُطُوطُ الحُرُوفِ",
+   "items": [
+    {
+     "kind": "note",
+     "ar": "بَاء",
+     "en": "bowl"
+    },
+    {
+     "kind": "note",
+     "ar": "مِيم",
+     "en": "loop and tail"
+    },
+    {
+     "kind": "note",
+     "ar": "سِين",
+     "en": "teeth"
+    },
+    {
+     "kind": "note",
+     "ar": "لَام",
+     "en": "stem and foot"
+    }
+   ],
+   "introEn": "Trace the stroke from the green dot, following the arrow"
+  },
+  {
+   "key": "writing-3",
+   "en": "Writing 3",
+   "ar": "كِتَابَةٌ ٣: كَوِّنْ جُمْلَةً",
+   "items": [
+    {
+     "kind": "line",
+     "ar": "هَذَا بَيْتِي، وَهُوَ بَيْتٌ كَبِيرٌ.",
+     "en": "This is my house, and it is a big house.",
+     "audio": "g1u2-b01.mp3"
+    },
+    {
+     "kind": "note",
+     "ar": "هَذَا · هَذِهِ · بَيْتِي · أُمِّي · فِي · المَطْبَخِ · أَخِي · كَبِيرٌ",
+     "en": "the words in the box"
+    }
+   ],
+   "introEn": "Choose words from the box, then build a sentence and write it."
+  },
+  {
+   "key": "writing-4",
+   "en": "Writing 4",
+   "ar": "كِتَابَةٌ ٤: الإِمْلَاءُ",
+   "items": [
+    {
+     "kind": "note",
+     "ar": "................................",
+     "en": "sentence 1",
+     "audio": "g1u2-i01.mp3"
+    },
+    {
+     "kind": "note",
+     "ar": "................................",
+     "en": "sentence 2",
+     "audio": "g1u2-i02.mp3"
+    },
+    {
+     "kind": "note",
+     "ar": "................................",
+     "en": "sentence 3",
+     "audio": "g1u2-i03.mp3"
+    }
+   ],
+   "introEn": "Listen to the sentence from your teacher, then write it."
+  },
+  {
+   "key": "review-1",
+   "en": "Review 1",
+   "ar": "المُرَاجَعَةُ 1",
+   "items": [
+    {
+     "kind": "word",
+     "ar": "أَبٌ",
+     "tl": "ʔab",
+     "en": "a father",
+     "audio": "g1u2-w01.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أُمٌّ",
+     "tl": "ʔumm",
+     "en": "a mother",
+     "audio": "g1u2-w02.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أَخٌ",
+     "tl": "ʔakh",
+     "en": "a brother",
+     "audio": "g1u2-w03.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "أُخْتٌ",
+     "tl": "ʔukht",
+     "en": "a sister",
+     "audio": "g1u2-w04.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "جَدٌّ",
+     "tl": "jadd",
+     "en": "a grandfather",
+     "audio": "g1u2-w05.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "جَدَّةٌ",
+     "tl": "jadda",
+     "en": "a grandmother",
+     "audio": "g1u2-w06.mp3"
+    }
+   ]
+  },
+  {
+   "key": "review-2",
+   "en": "Review 2",
+   "ar": "المُرَاجَعَةُ 2",
+   "items": [
+    {
+     "kind": "word",
+     "ar": "أُسْرَةٌ",
+     "tl": "usra",
+     "en": "a family",
+     "audio": "g1u2-w07.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "بَيْتٌ",
+     "tl": "bayt",
+     "en": "a house",
+     "audio": "g1u2-w08.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "بَابٌ",
+     "tl": "bāb",
+     "en": "a door",
+     "audio": "g1u2-w09.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "غُرْفَةٌ",
+     "tl": "ghurfa",
+     "en": "a room",
+     "audio": "g1u2-w10.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "مَطْبَخٌ",
+     "tl": "maṭbakh",
+     "en": "a kitchen",
+     "audio": "g1u2-w11.mp3"
+    },
+    {
+     "kind": "word",
+     "ar": "مَائِدَةٌ",
+     "tl": "māʾida",
+     "en": "a table",
+     "audio": "g1u2-w12.mp3"
+    }
+   ]
+  },
+  {
+   "key": "pen-practice-1",
+   "en": "Pen practice 1",
+   "ar": "تَدْرِيبُ القَلَمِ ١: كَلِمَاتُ الدَّرْسِ",
+   "items": [
+    {
+     "kind": "note",
+     "ar": "أَبٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "أُمٌّ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "أَخٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "أُخْتٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "جَدٌّ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "جَدَّةٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "عَمٌّ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "خَالٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "عَمَّةٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "خَالَةٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "أُسْرَةٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "بَيْتٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "بَابٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "غُرْفَةٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "صَالَةٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "مَطْبَخٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "حَمَّامٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "سَرِيرٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "نَافِذَةٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "مَائِدَةٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "مَكْتَبٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "طَعَامٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "كَبِيرٌ",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "جَمِيلٌ",
+     "en": ""
+    }
+   ],
+   "introEn": "Trace each word with your pen over the grey line."
+  },
+  {
+   "key": "pen-practice-2",
+   "en": "Pen practice 2",
+   "ar": "تَدْرِيبُ القَلَمِ 2: جُمَلُ الدَّرْسِ",
+   "items": [
+    {
+     "kind": "note",
+     "ar": "هَذِهِ أُسْرَتِي، وَهِيَ أُسْرَةٌ سَعِيدَةٌ.",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "هَذَا أَبِي، وَهَذِهِ أُمِّي.",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "هَذَا أَخِي عُمَرُ، وَهَذِهِ أُخْتِي مَرْيَمُ.",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "هَذَا جَدِّي، وَهَذِهِ جَدَّتِي.",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "بَيْتُنَا فِيهِ غُرَفٌ كَثِيرَةٌ.",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "هَذِهِ غُرْفَتِي، وَفِيهَا سَرِيرٌ وَمَكْتَبٌ.",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "نَأْكُلُ الطَّعَامَ عَلَى المَائِدَةِ.",
+     "en": ""
+    }
+   ],
+   "introEn": "Trace each sentence with your pen over the grey line."
+  },
+  {
+   "key": "pen-practice-3",
+   "en": "Pen practice 3",
+   "ar": "تَدْرِيبُ القَلَمِ 3: جُمَلُ الدَّرْسِ",
+   "items": [
+    {
+     "kind": "note",
+     "ar": "هَذَا بَيْتُنَا الجَدِيدُ.",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "بَيْتٌ كَبِيرٌ وَجَمِيلٌ!",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "هَذِهِ غُرْفَتُكَ، وَهَذَا بَابُهَا.",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "شُكْرًا يَا أَبِي.",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "أَيْنَ أُمُّنَا يَا مَرْيَمُ؟",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "هِيَ فِي المَطْبَخِ.",
+     "en": ""
+    }
+   ],
+   "introEn": "Trace each sentence with your pen over the grey line."
+  },
+  {
+   "key": "pen-practice-4",
+   "en": "Pen practice 4",
+   "ar": "تَدْرِيبُ القَلَمِ 4: جُمَلُ الدَّرْسِ",
+   "items": [
+    {
+     "kind": "note",
+     "ar": "وَأَيْنَ جَدُّنَا؟",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "هُوَ فِي غُرْفَتِهِ.",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "يَا عُمَرُ، هَذِهِ مَائِدَةُ الطَّعَامِ.",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "أَنَا أُحِبُّ الطَّعَامَ عَلَى المَائِدَةِ.",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "جَدَّتِي، أَيْنَ أَبِي؟",
+     "en": ""
+    },
+    {
+     "kind": "note",
+     "ar": "هُوَ فِي غُرْفَةِ الجُلُوسِ يَا بُنَيَّ.",
+     "en": ""
+    }
+   ],
+   "introEn": "Trace each sentence with your pen over the grey line."
+  },
+  {
+   "key": "unit-check",
+   "en": "Unit check",
+   "ar": "اِخْتِبَارُ الوَحْدَة",
+   "items": [
+    {
+     "kind": "note",
+     "ar": "فَهْمٌ: كَيْفَ بَيْتُكَ؟",
+     "en": "Comprehension: How is your house?",
+     "audio": "g1u2-k01.mp3"
+    },
+    {
+     "kind": "note",
+     "ar": "كَلَامٌ: مَنْ فِي بَيْتِكَ؟",
+     "en": "Speaking: Who is in your house?",
+     "audio": "g1u2-k02.mp3"
+    },
+    {
+     "kind": "note",
+     "ar": "كِتَابَةٌ: اُكْتُبْ: أُمِّي فِي المَطْبَخِ.",
+     "en": "Writing: Write: my mother is in the kitchen.",
+     "audio": "g1u2-k03.mp3"
+    }
+   ],
+   "introEn": "Answer the three questions: comprehension, speaking, writing."
+  },
+  {
+   "key": "well-done",
+   "en": "Well done",
+   "ar": "أَحْسَنْتَ يَا بَطَل",
+   "items": [
+    {
+     "kind": "sentence",
+     "ar": "أُسَمِّي أَعْضَاءَ أُسْرَتِي.",
+     "en": "I name the members of my family.",
+     "audio": "g1u2-c01.mp3"
+    },
+    {
+     "kind": "sentence",
+     "ar": "أُسَمِّي غُرَفَ البَيْتِ.",
+     "en": "I name the rooms of the house.",
+     "audio": "g1u2-c02.mp3"
+    },
+    {
+     "kind": "sentence",
+     "ar": "أَقُولُ أَيْنَ أَسْكُنُ.",
+     "en": "I say where I live.",
+     "audio": "g1u2-c03.mp3"
+    }
+   ]
+  }
+ ],
+ "pdf": {
+  "file": "/assets/arabic/units/g1u2.pdf",
+  "name": "Arabic-for-Children-Unit-2.pdf",
+  "pages": 38,
+  "labelAr": "حَمِّلْ دَرْسَ الوَحْدَةِ PDF"
+ }
+}

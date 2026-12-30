@@ -24,7 +24,8 @@ def render(unit, spec, canonical):
     number = unit.get("unit"); slug = unit.get("slug") or "unit-%s" % number
     title_en = unit.get("titleEn") or "Unit %s" % number
     title_ar = unit.get("titleAr", "")
-    base = "/assets/arabic/units/%s/" % slug
+    _pdf = (unit.get("pdf") or {}).get("file", "")
+    base = ("/" + os.path.splitext(_pdf)[0].lstrip("/") + "/") if _pdf else "/assets/arabic/units/%s/" % slug
     page_title = "%s — games — Arabic for Children" % title_en
     description = "Games from the words and pictures of %s — Arabic for Children, Imam Mohamed Refaei." % title_en
     out = [gen.HEAD.format(title=esc(page_title), description=esc(description), robots="", canonical=canonical)]

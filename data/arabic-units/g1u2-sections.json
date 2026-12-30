@@ -1,0 +1,105 @@
+{
+ "audio": "/assets/arabic/audio/",
+ "passage": {
+  "ar": "هَذَا بَيْتُنَا. بَيْتُنَا كَبِيرٌ وَجَمِيلٌ، وَفِيهِ غُرَفٌ كَثِيرَةٌ. هَذَا أَبِي، وَهَذِهِ أُمِّي، وَهَذَا أَخِي عُمَرُ، وَهَذِهِ أُخْتِي مَرْيَمُ. جَدِّي وَجَدَّتِي فِي غُرْفَةِ الجُلُوسِ. نَأْكُلُ الطَّعَامَ عَلَى المَائِدَةِ، وَنَقُولُ: الحَمْدُ لِلَّهِ.",
+  "en": "This is our house. Our house is big and beautiful, and it has many rooms. This is my father, and this is my mother, and this is my brother Omar, and this is my sister Maryam. My grandfather and my grandmother are in the living room. We eat food at the table, and we say: praise be to Allah.",
+  "audio": "g1u2-p01.mp3",
+  "questions": [
+   {
+    "ar": "كَيْفَ البَيْتُ؟",
+    "en": "How is the house?"
+   },
+   {
+    "ar": "مَنْ فِي غُرْفَةِ الجُلُوسِ؟",
+    "en": "Who is in the living room?"
+   },
+   {
+    "ar": "أَيْنَ نَأْكُلُ الطَّعَامَ؟",
+    "en": "Where do we eat food?"
+   }
+  ]
+ },
+ "listening": {
+  "ar": "بَيْتُ مُحَمَّدٍ كَبِيرٌ. فِيهِ غُرْفَةٌ وَمَطْبَخٌ. أُمُّهُ فِي المَطْبَخِ.",
+  "en": "Muhammad's house is big. In it there is a room and a kitchen. His mother is in the kitchen.",
+  "audio": "g1u2-l01.mp3",
+  "questions": [
+   {
+    "ar": "كَيْفَ بَيْتُ مُحَمَّدٍ؟",
+    "en": "How is Muhammad's house?"
+   },
+   {
+    "ar": "أَيْنَ أُمُّهُ؟",
+    "en": "Where is his mother?"
+   }
+  ]
+ },
+ "dialogue": [
+  {
+   "ar": "هَذَا بَيْتُنَا الجَدِيدُ.",
+   "en": "This is our new house.",
+   "audio": "g1u2-d01.mp3"
+  },
+  {
+   "ar": "بَيْتٌ كَبِيرٌ وَجَمِيلٌ!",
+   "en": "A big and beautiful house!",
+   "audio": "g1u2-d02.mp3"
+  },
+  {
+   "ar": "هَذِهِ غُرْفَتُكَ، وَهَذَا بَابُهَا.",
+   "en": "This is your room, and this is its door.",
+   "audio": "g1u2-d03.mp3"
+  },
+  {
+   "ar": "شُكْرًا يَا أَبِي.",
+   "en": "Thank you, father.",
+   "audio": "g1u2-d04.mp3"
+  }
+ ],
+ "speak": [
+  {
+   "ar": "كَيْفَ بَيْتُكَ؟",
+   "en": "How is your house? Answer aloud.",
+   "audio": "g1u2-k01.mp3"
+  },
+  {
+   "ar": "مَنْ فِي بَيْتِكَ؟",
+   "en": "Who is in your house? Answer aloud.",
+   "audio": "g1u2-k02.mp3"
+  },
+  {
+   "ar": "أَيْنَ نَأْكُلُ الطَّعَامَ؟",
+   "en": "Where do we eat food? Answer aloud."
+  }
+ ],
+ "writing": {
+  "copy": [
+   {
+    "ar": "هَذَا بَيْتِي، وَهُوَ بَيْتٌ كَبِيرٌ."
+   }
+  ],
+  "dictation": [
+   {
+    "ar": "أُمِّي فِي المَطْبَخِ.",
+    "audio": "g1u2-k03.mp3"
+   }
+  ]
+ },
+ "check": [
+  {
+   "ar": "فَهْمٌ: كَيْفَ بَيْتُكَ؟",
+   "en": "Comprehension: How is your house?",
+   "audio": "g1u2-k01.mp3"
+  },
+  {
+   "ar": "كَلَامٌ: مَنْ فِي بَيْتِكَ؟",
+   "en": "Speaking: Who is in your house?",
+   "audio": "g1u2-k02.mp3"
+  },
+  {
+   "ar": "كِتَابَةٌ: اُكْتُبْ: أُمِّي فِي المَطْبَخِ.",
+   "en": "Writing: Write: my mother is in the kitchen.",
+   "audio": "g1u2-k03.mp3"
+  }
+ ]
+}

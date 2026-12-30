@@ -72,6 +72,8 @@ main.book{max-width:900px;margin:0 auto;padding:22px 4% 90px}
 .dl-lbl{display:block}
 .dl-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;line-height:1.5;font-weight:400;margin-top:2px;direction:rtl}
 .dl-note{font-size:14px;color:#6b7a72;margin:10px 0 0;line-height:1.7}
+.also-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.also-row .dl-btn{flex:1 1 220px}
 .rel-card{margin:18px 0 0;padding:18px 16px 16px;background:#092b24;border:2px solid #092b24;border-radius:14px;text-align:center}
 .rel-btn{display:inline-flex;align-items:center;gap:10px;max-width:100%;text-align:center;justify-content:center;flex-wrap:wrap;background:#d6ad58;color:#092b24;border:2px solid #d6ad58;border-radius:10px;padding:13px 20px;font-size:17px;font-weight:bold;line-height:1.25;text-decoration:none}
 .rel-btn .rel-lbl{display:block}
@@ -121,7 +123,7 @@ REL_JS = """
 
 BOOK_JS = """
 (function(){
-  var pages = window.UNIT_PAGES, total = pages.total, base = pages.base, AUDIO = pages.audio;
+  var pages = window.UNIT_PAGES, total = pages.total, base = pages.base, AUDIO = pages.audio, UNIT_LABEL = pages.label || pages.titleEn || "Unit";
   var img = document.getElementById("pageImg");
   var hits = document.getElementById("hits");
   var pnum = document.getElementById("pnum");
@@ -159,7 +161,7 @@ BOOK_JS = """
   }
   function draw(){
     img.src = src(cur);
-    img.alt = "Unit 1, page " + cur;
+    img.alt = UNIT_LABEL + ", page " + cur;
     pnum.textContent = cur;
     prev.disabled = cur === 1;
     next.disabled = cur === total;
@@ -242,8 +244,13 @@ def render(unit, pages, canonical, base, total):
     title_ar = unit.get("titleAr", "")
     topic_en = unit.get("topicEn", "")
     topic_ar = unit.get("topicAr", "")
-    page_title = "%s — Arabic for Children" % title_en
-    description = (topic_en or title_en) + " — Arabic for Children, Imam Mohamed Refaei."
+    kind = unit.get("kind") or "unit"
+    sec = unit.get("section") or {}
+    sec_en = sec.get("titleEn") or "Arabic for Children"
+    sec_href = sec.get("href") or "/arabic/children/"
+    sec_tail = sec.get("tail") or ("Unit %s" % unit.get("unit", 1))
+    page_title = "%s — %s" % (title_en, sec_en)
+    description = (topic_en or title_en) + " — %s, Imam Mohamed Refaei." % sec_en
 
     out = [gen.HEAD.format(
         title=esc(page_title),
@@ -253,8 +260,8 @@ def render(unit, pages, canonical, base, total):
     ).replace("</style>\n<script defer", BOOK_CSS + "</style>\n<script defer", 1)]
 
     out.append('<main class="book">\n')
-    out.append('<p class="crumb"><a href="/arabic/children/">Arabic for Children</a>'
-               ' &rsaquo; Unit %d</p>\n' % unit.get("unit", 1))
+    out.append('<p class="crumb"><a href="%s">%s</a> &rsaquo; %s</p>\n'
+               % (esc(sec_href), esc(sec_en), esc(sec_tail)))
     out.append('<h1 class="u-title">%s%s</h1>\n' % (
         esc(title_en),
         '<span class="u-title-ar" lang="ar" dir="rtl">%s</span>' % esc(title_ar) if title_ar else ""))
@@ -295,11 +302,27 @@ def render(unit, pages, canonical, base, total):
                    % (esc(pdf["file"]), esc(pdf.get("name") or "unit.pdf"),
                       esc(pdf.get("labelAr") or "حَمِّلْ دَرْسَ الْوَحْدَةِ PDF"), esc(note)))
 
+    # every unit carries its own two extra pages: read-and-write and games
+    slug_u = unit.get("slug") or ("unit-%s" % unit.get("unit"))
+    also = (unit.get("alsoInUnit") or [
+        {"href": "/arabic/children/%s/sections/" % slug_u, "en": "Read and write", "ar": "اِقْرَأْ وَاكْتُبْ"},
+        {"href": "/arabic/children/%s/games/" % slug_u, "en": "Games", "ar": "أَلْعَاب"},
+    ]) if kind == "unit" else []
+    if also:
+        out.append('<div class="dl-card"><div class="also-row">')
+        for a in also:
+            out.append('<a class="btn gold dl-btn" href="%s">'
+                       '<span><span class="dl-lbl">%s</span>'
+                       '<span class="dl-ar" lang="ar" dir="rtl">%s</span></span></a>'
+                       % (esc(a["href"]), esc(a["en"]), esc(a["ar"])))
+        out.append('</div><p class="dl-note">%s</p></div>\n'
+                   % esc("Same unit, on its own page."))
+
     # after the Arabic lesson: the matching lesson in the religion section.
     # One to one: Arabic unit N -> lesson N. The button stays inert (no href, so
     # no dead link) until that lesson page answers, then the probe gives it its href.
-    religion = unit.get("religion") or {}
-    lesson_no = religion.get("lesson") or unit.get("unit")
+    religion = {} if kind == "lesson" else (unit.get("religion") or {})
+    lesson_no = None if kind == "lesson" else (religion.get("lesson") or unit.get("unit"))
     if lesson_no:
         section = religion.get("section") or "muslim-child"
         rel_url = "/islamic/%s/lesson-%02d/" % (section, int(lesson_no))
@@ -316,6 +339,7 @@ def render(unit, pages, canonical, base, total):
     out.append('<audio id="unit-audio" preload="none"></audio>\n</main>\n')
 
     data = {"total": total, "base": base, "audio": "/assets/arabic/audio/",
+            "label": unit.get("titleEn") or "Unit",
             "hits": {str(p): pages[p] for p in sorted(pages)}}
     foot = gen.FOOT.format()
     # the text renderer's own item player is not used on the book page
@@ -350,9 +374,11 @@ def main():
 
     canonical = args.canonical or "/" + os.path.dirname(args.out).replace(os.sep, "/").strip("/") + "/"
     slug = (unit.get("pdf") or {}).get("file", "")
-    base = (os.path.splitext(slug)[0] + "/") if slug else "/assets/arabic/units/unit/"
+    base = unit.get("pagesBase") or ((os.path.splitext(slug)[0] + "/") if slug else "/assets/arabic/units/unit/")
     if not base.startswith("/"):
         base = "/" + base
+    if not base.endswith("/"):
+        base += "/"
 
     total = int(pages_data.get("total") or max(pages) if pages else 0)
     page = render(unit, pages, canonical, base, total)
