@@ -842,5 +842,11 @@
         }
       ]
     }
-  ]
+  ],
+  "pdf": {
+    "file": "/assets/arabic/units/g1u1.pdf",
+    "name": "Arabic-for-Children-Unit-1.pdf",
+    "pages": 29,
+    "labelAr": "حَمِّلْ دَرْسَ الْوَحْدَةِ PDF"
+  }
 }

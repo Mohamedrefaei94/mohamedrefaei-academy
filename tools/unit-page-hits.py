@@ -97,6 +97,9 @@ def main():
     ap.add_argument("--img-dir", required=True)
     ap.add_argument("--pages-json", required=True)
     ap.add_argument("--manual", default=None, help="JSON: page number -> boxes in page pixels")
+    ap.add_argument("--map", dest="pmap", default=None,
+                    help="JSON: page number -> section number, when a later book page belongs to "
+                         "an earlier section (e.g. new practice pages pushed the last page down)")
     args = ap.parse_args()
 
     unit = json.load(open(args.unit, encoding="utf-8"))
@@ -104,11 +107,14 @@ def main():
     manual = {}
     if args.manual and os.path.exists(args.manual):
         manual = {int(k): v for k, v in json.load(open(args.manual, encoding="utf-8")).items()}
+    pmap = {}
+    if args.pmap and os.path.exists(args.pmap):
+        pmap = {int(k): int(v) for k, v in json.load(open(args.pmap, encoding="utf-8")).items()}
 
     pages = extract_pages(args.pdf, args.img_dir)
     print("%d page images in %s" % (len(pages), args.img_dir))
     if len(pages) != len(sections):
-        print("NOTE: %d pages but %d sections - the page order and the section order differ"
+        print("NOTE: %d pages but %d sections - check the page-to-section map"
               % (len(pages), len(sections)), file=sys.stderr)
 
     out, problems = {}, []
@@ -116,16 +122,17 @@ def main():
     for i, path in enumerate(pages, start=1):
         auto, W, H = detect_speakers(path)
         boxes = manual.get(i, auto)
+        sec = pmap.get(i, i)
         audio = []
-        if i <= len(sections):
-            audio = [it["audio"] for it in sections[i - 1].get("items", []) if it.get("audio")]
+        if 1 <= sec <= len(sections):
+            audio = [it["audio"] for it in sections[sec - 1].get("items", []) if it.get("audio")]
         if boxes and len(boxes) != len(audio):
             problems.append((i, len(boxes), len(audio)))
         if len(boxes) == len(audio) and audio:
             out[i] = [{"x": round(b[0] / W, 4), "y": round(b[1] / H, 4),
                        "w": round(b[2] / W, 4), "h": round(b[3] / H, 4), "audio": a}
                       for b, a in zip(boxes, audio)]
-        key = sections[i - 1]["key"] if i <= len(sections) else "-"
+        key = sections[sec - 1]["key"] if 1 <= sec <= len(sections) else "-"
         print("%3d %-15s boxes=%-2d audio=%-2d %s" % (
             i, key, len(boxes), len(audio), "ok" if len(boxes) == len(audio) else "MISMATCH"))
 

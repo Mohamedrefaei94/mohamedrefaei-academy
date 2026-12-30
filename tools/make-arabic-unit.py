@@ -79,6 +79,12 @@ main.unit{{max-width:900px;margin:0 auto;padding:26px 5% 90px}}
 .ask ul{{margin:6px 0 0;padding-inline-start:22px}}
 .ask li{{font-family:"Scheherazade New","Amiri",serif;font-size:22px;direction:rtl;text-align:right;line-height:1.8;color:#0b6b52}}
 .empty{{color:#6b7a72;background:#fffdf6;border:2px dashed #e6dfc9;border-radius:12px;padding:14px;font-size:15px;text-align:center}}
+.dl-card{{margin:30px 0 0;padding:18px 16px 16px;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;text-align:center}}
+.dl-btn{{max-width:100%;text-align:center;justify-content:center;flex-wrap:wrap}}
+.dl-ico{{font-size:20px;line-height:1}}
+.dl-lbl{{display:block}}
+.dl-ar{{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;line-height:1.5;font-weight:400;margin-top:2px;direction:rtl}}
+.dl-note{{font-size:14px;color:#6b7a72;margin:10px 0 0;line-height:1.7}}
 @media(max-width:640px){{
   main.unit{{padding:18px 4% 80px}}
   .item{{padding:10px 12px;gap:10px}}
@@ -202,6 +208,29 @@ def render_item(item, audio_dir):
     return "".join(out)
 
 
+def render_pdf(unit):
+    """The download card at the end of the unit: the unit's own PDF, hosted on the site."""
+    pdf = unit.get("pdf") or {}
+    href = pdf.get("file")
+    if not href:
+        return ""
+    name = pdf.get("name") or "unit.pdf"
+    pages = pdf.get("pages")
+    ar = pdf.get("labelAr") or "\u062d\u064e\u0645\u0650\u0651\u0644\u0652 \u062f\u064e\u0631\u0652\u0633\u064e \u0627\u0644\u0648\u064e\u062d\u0652\u062f\u064e\u0629\u0650 PDF"
+    note = "The whole unit in one file"
+    if pages:
+        note += ", %d pages" % pages
+    note += "."
+    return ('<div class="dl-card">'
+            '<a class="btn gold dl-btn" href="%s" download="%s">'
+            '<span class="dl-ico" aria-hidden="true">&#11015;</span>'
+            '<span><span class="dl-lbl">Download the lesson PDF</span>'
+            '<span class="dl-ar" lang="ar" dir="rtl">%s</span></span>'
+            '</a>'
+            '<p class="dl-note">%s</p>'
+            '</div>\n' % (esc(href), esc(name), ar, esc(note)))
+
+
 def render(unit, canonical, preview, audio_dir):
     number = unit.get("unit")
     title_en = unit.get("titleEn") or "Unit %s" % number
@@ -272,6 +301,7 @@ def render(unit, canonical, preview, audio_dir):
             parts.append('<div class="empty">This part is still being written.</div>\n')
         parts.append("</section>\n")
 
+    parts.append(render_pdf(unit))
     parts.append('<audio id="unit-audio" preload="none"></audio>\n')
     parts.append("</main>\n")
     parts.append(FOOT)
