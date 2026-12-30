@@ -1,0 +1,129 @@
+<!-- The break game: a picture from the book, cut into pieces, dragged into place.
+     No words, no letters, no dice, no chance, no sound. Separate from the unit's games. -->
+<style>
+.jg{margin:22px 0 0}
+.jg-open{display:block;width:100%;border:2px solid #d6ad58;background:#092b24;color:#faf8f1;font:700 17px Arial,sans-serif;padding:14px;border-radius:14px;cursor:pointer;min-height:52px}
+.jg-open .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:21px;color:#d6ad58;margin-inline-start:8px}
+.jg-box{display:none;margin:14px 0 0;background:#fffdf6;border:2px solid #e6dfc9;border-radius:16px;padding:14px 12px 16px}
+.jg-box.on{display:block}
+.jg h2{margin:0 0 2px;font-size:22px;color:#092b24}
+.jg .jg-ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:24px;color:#0b6b52;direction:rtl;line-height:1.6;margin:0 0 6px}
+.jg .jg-sub{font-size:15px;color:#5a6b62;margin:0 0 12px;line-height:1.6}
+.jg .jg-sub .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:18px;color:#0b6b52;direction:rtl;unicode-bidi:isolate}
+.jg-board{position:relative;width:100%;max-width:460px;margin:0 auto;aspect-ratio:1/1;background:#fff;border-radius:12px;box-shadow:0 2px 10px #0000001a;display:grid;gap:2px;padding:2px;touch-action:none}
+.jg-slot{background:#f1eee2;border-radius:6px;position:relative;overflow:hidden}
+.jg-slot.done{background:#fff}
+.jg-slot.done .jg-piece{position:absolute;inset:0;width:100%;height:100%}
+.jg-tray{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0 0;min-height:60px;touch-action:none}
+.jg-piece{width:56px;height:56px;border-radius:8px;background-repeat:no-repeat;box-shadow:0 2px 6px #0000002e;cursor:grab;touch-action:none;border:2px solid #fff}
+.jg-piece.drag{position:fixed;z-index:9999;pointer-events:none;opacity:.92;transform:translate(-50%,-50%);width:74px;height:74px}
+.jg-note{font-size:16px;color:#0b6b52;font-weight:bold;text-align:center;margin:10px 0 0}
+.jg-note .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:20px}
+.jg-row{display:flex;gap:8px;justify-content:center;margin:10px 0 0}
+.jg-btn{border:2px solid #e6dfc9;background:#fff;color:#092b24;font:600 14px Arial,sans-serif;padding:9px 14px;border-radius:11px;cursor:pointer;min-height:44px}
+</style>
+<div class="jg">
+  <button type="button" class="jg-open" id="jgOpen">Break: a picture puzzle <span class="ar" lang="ar" dir="rtl">اِسْتِرَاحَة</span></button>
+  <div class="jg-box" id="jgBox">
+    <h2>Picture puzzle</h2>
+    <p class="jg-ar" lang="ar" dir="rtl">لُغْزُ الصُّورَةِ</p>
+    <p class="jg-sub">Drag each piece to its place until the picture is whole.
+      <span class="ar" lang="ar" dir="rtl">اسْحَبْ كُلَّ قِطْعَةٍ إِلَى مَكَانِهَا حَتَّى تَتِمَّ الصُّورَةُ.</span></p>
+    <div class="jg-board" id="jgBoard"></div>
+    <div class="jg-tray" id="jgTray"></div>
+    <div class="jg-row"><button type="button" class="jg-btn" id="jgAgain">Start again</button></div>
+  </div>
+</div>
+<script>
+(function(){
+  var D=window.JG_DATA||{};
+  var openBtn=document.getElementById("jgOpen"), box=document.getElementById("jgBox"),
+      board=document.getElementById("jgBoard"), tray=document.getElementById("jgTray"),
+      again=document.getElementById("jgAgain");
+  if(!openBtn||!board) return;
+  var N = D.grid || 3, img = D.image || "";
+  var placed = 0, dragEl = null, dragIdx = -1, offX = 0, offY = 0;
+
+  function build(){
+    board.innerHTML=""; tray.innerHTML=""; placed=0;
+    board.style.gridTemplateColumns="repeat("+N+",1fr)";
+    var order=[]; for(var i=0;i<N*N;i++) order.push(i);
+    for(var k=order.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1));var t=order[k];order[k]=order[j];order[j]=t;}
+    for(var s=0;s<N*N;s++){
+      var slot=document.createElement("div"); slot.className="jg-slot"; slot.dataset.i=s;
+      board.appendChild(slot);
+    }
+    order.forEach(function(i){
+      var p=document.createElement("div"); p.className="jg-piece"; p.dataset.i=i;
+      var col=i%N, row=Math.floor(i/N);
+      p.style.backgroundImage="url('"+img+"')";
+      p.style.backgroundSize=(N*100)+"% "+(N*100)+"%";
+      p.style.backgroundPosition=(col*100/(N-1))+"% "+(row*100/(N-1))+"%";
+      tray.appendChild(p);
+    });
+  }
+  function startDrag(e, piece){
+    e.preventDefault();
+    dragIdx=parseInt(piece.dataset.i,10);
+    dragEl=piece.cloneNode(true);
+    dragEl.classList.add("drag");
+    var r=piece.getBoundingClientRect();
+    dragEl.style.width=r.width+"px"; dragEl.style.height=r.height+"px";
+    dragEl.style.backgroundSize=piece.style.backgroundSize;
+    dragEl.style.backgroundPosition=piece.style.backgroundPosition;
+    dragEl.style.backgroundImage=piece.style.backgroundImage;
+    dragEl.style.left=e.clientX+"px"; dragEl.style.top=e.clientY+"px";
+    document.body.appendChild(dragEl);
+    piece.style.opacity=".35";
+    piece.__src=piece;
+  }
+  function moveDrag(e){
+    if(!dragEl) return;
+    dragEl.style.left=e.clientX+"px"; dragEl.style.top=e.clientY+"px";
+  }
+  function endDrag(e){
+    if(!dragEl) return;
+    dragEl.remove();
+    var el=document.elementFromPoint(e.clientX, e.clientY);
+    var slot=el && el.closest ? el.closest(".jg-slot") : null;
+    var pieces=[].slice.call(tray.children);
+    var src=pieces.filter(function(p){return parseInt(p.dataset.i,10)===dragIdx;})[0];
+    if(slot && !slot.classList.contains("done") && parseInt(slot.dataset.i,10)===dragIdx){
+      slot.classList.add("done");
+      var img2=document.createElement("div");
+      img2.className="jg-piece";
+      img2.style.backgroundImage=src.style.backgroundImage;
+      img2.style.backgroundSize=src.style.backgroundSize;
+      img2.style.backgroundPosition=src.style.backgroundPosition;
+      img2.style.width="100%"; img2.style.height="100%"; img2.style.border="0"; img2.style.boxShadow="none";
+      slot.appendChild(img2);
+      src.remove(); placed++;
+      if(placed===N*N){
+        var n=document.createElement("p"); n.className="jg-note";
+        n.innerHTML='The picture is whole! <span class="ar" lang="ar" dir="rtl">أَحْسَنْتَ!</span>';
+        box.appendChild(n);
+      }
+    } else if(src){ src.style.opacity="1"; }
+    dragEl=null; dragIdx=-1;
+  }
+  tray.addEventListener("pointerdown", function(e){
+    var p=e.target.closest ? e.target.closest(".jg-piece") : null;
+    if(!p) return;
+    startDrag(e,p);
+  });
+  document.addEventListener("pointermove", moveDrag);
+  document.addEventListener("pointerup", endDrag);
+  openBtn.addEventListener("click", function(){
+    var on=box.classList.toggle("on");
+    openBtn.textContent = on ? "Hide the puzzle" : "Break: a picture puzzle";
+    if(on && !board.children.length) build();
+    if(on) box.scrollIntoView({block:"nearest"});
+  });
+  again.addEventListener("click", function(){
+    var n=box.querySelector(".jg-note"); if(n) n.remove();
+    build();
+  });
+  build();
+  window.__jgState=function(){ return {placed:placed, total:N*N, pieces:tray.children.length}; };
+})();
+</script>

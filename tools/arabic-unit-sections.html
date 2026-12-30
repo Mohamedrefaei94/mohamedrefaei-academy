@@ -1,0 +1,219 @@
+<!-- The unit's learning sections: a short passage with questions, repeat after
+     me with the unit's audio, questions the student answers aloud, a writing
+     track (copy, build, dictation), and a small check at the end.
+     All content comes from the unit's own list; nothing is written here. -->
+<style>
+.us{margin:26px 0 0;background:#fffdf6;border:2px solid #e6dfc9;border-radius:16px;padding:14px 12px 18px}
+.us h2{margin:0 0 2px;font-size:22px;color:#092b24}
+.us .us-ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:26px;color:#0b6b52;direction:rtl;line-height:1.6;margin:0 0 6px}
+.us .us-sub{font-size:15px;color:#5a6b62;margin:0 0 12px;line-height:1.6}
+.us-sub .ar,.us .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:19px;color:#0b6b52;direction:rtl;unicode-bidi:isolate}
+.us-part{border-top:2px dashed #e6dfc9;padding:16px 0 4px;margin:14px 0 0}
+.us-part:first-of-type{border-top:0;padding-top:6px;margin-top:0}
+.us-h{font-size:18px;font-weight:bold;color:#092b24;margin:0 0 8px}
+.us-h .ar{font-size:22px;font-weight:400}
+.us-text{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(21px,5.6vw,28px);line-height:2;color:#123;direction:rtl;text-align:right;background:#fff;border:2px solid #e6dfc9;border-radius:14px;padding:14px 16px;margin:0 0 12px}
+.us-line{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid #e6dfc9;border-radius:14px;padding:10px 12px;margin:0 0 10px}
+.us-line .txt{flex:1 1 auto;min-width:0;text-align:right;direction:rtl;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(20px,5.4vw,27px);color:#092b24;line-height:1.6}
+.us-line .en{display:block;font-family:Arial,sans-serif;font-size:14px;color:#6b7a72;direction:ltr;text-align:left;margin-top:2px}
+.us-play{flex:0 0 auto;width:48px;height:48px;border:0;border-radius:50%;background:#1e88e5;color:#fff;font-size:19px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.us-play:active{background:#1565c0}
+.us-q{background:#fff;border:2px solid #e6dfc9;border-radius:14px;padding:12px;margin:0 0 10px}
+.us-q p{margin:0 0 8px;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(19px,5vw,25px);color:#092b24;direction:rtl;text-align:right;line-height:1.6}
+.us-q .en{font-family:Arial,sans-serif;font-size:14px;color:#6b7a72;direction:ltr;text-align:left;display:block;margin-top:2px}
+.us-opt{display:block;width:100%;text-align:right;direction:rtl;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(18px,4.8vw,24px);background:#fffdf6;border:2px solid #e6dfc9;border-radius:11px;padding:10px 12px;margin:0 0 8px;cursor:pointer;color:#092b24}
+.us-opt.done{border-color:#2e9e4f;background:#f2fbf5}
+.us-opt.bad{border-color:#d32f2f;animation:usshake .3s}
+@keyframes usshake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.us-note{font-size:15px;color:#0b6b52;font-weight:bold;margin:6px 0 0}
+.us-note .ar{font-size:20px}
+.us-canvas{position:relative;width:100%;height:150px;background:#fff;border:2px solid #e6dfc9;border-radius:12px;margin:0 0 8px;touch-action:none;overflow:hidden}
+.us-canvas canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.us-canvas .rule{position:absolute;inset:0;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 36px,#e9e4d4 36px,#e9e4d4 38px);pointer-events:none}
+.us-model{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(20px,5.4vw,27px);color:#0b6b52;direction:rtl;text-align:right;line-height:1.7;margin:0 0 6px}
+.us-model.hide{visibility:hidden}
+.us-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 10px}
+.us-btn{border:2px solid #e6dfc9;background:#fff;color:#092b24;font:600 14px Arial,sans-serif;padding:9px 12px;border-radius:11px;cursor:pointer;min-height:44px}
+.us-btn.on{background:#092b24;color:#faf8f1;border-color:#092b24}
+.us-built{min-height:52px;border:2px dashed #cfc7ae;border-radius:12px;background:#fff;padding:10px 12px;direction:rtl;text-align:right;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(19px,5vw,25px);color:#0b6b52;line-height:1.7;margin:0 0 10px}
+.us-tiles{display:flex;gap:8px;flex-wrap:wrap;direction:rtl;margin:0 0 10px}
+.us-tile{border:2px solid #e6dfc9;background:#fff;color:#092b24;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(19px,5vw,25px);padding:8px 12px;border-radius:11px;cursor:pointer;min-height:44px}
+.us-tile.done{visibility:hidden}
+.us-tile.bad{border-color:#d32f2f;animation:usshake .3s}
+.us-score{font-size:17px;color:#092b24;font-weight:bold;margin:10px 0 0}
+.us-score .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:21px;color:#0b6b52}
+</style>
+<div class="us" id="usRoot">
+  <h2 id="usTitle">This unit</h2>
+  <p class="us-ar" lang="ar" dir="rtl" id="usTitleAr">هَذِهِ الْوَحْدَةُ</p>
+  <p class="us-sub">Read, listen, say it aloud, and write it.
+    <span class="ar" lang="ar" dir="rtl">اقْرَأْ، وَاسْتَمِعْ، وَقُلْ بِصَوْتٍ عَالٍ، وَاكْتُبْ.</span></p>
+  <div id="usBody"></div>
+</div>
+<script>
+(function(){
+  var D=window.US_DATA||{}; var root=document.getElementById("usRoot"); if(!root) return;
+  var body=document.getElementById("usBody");
+  var audio=document.getElementById("unit-audio") || document.createElement("audio");
+  if(!audio.parentNode) document.body.appendChild(audio);
+  function el(t,cls,txt){var e=document.createElement(t); if(cls)e.className=cls; if(txt!=null)e.textContent=txt; return e;}
+  function play(src){ if(!src) return; audio.pause(); audio.src=(D.audio||"")+src; audio.currentTime=0; audio.play().catch(function(){}); }
+  function playBtn(src){
+    var b=el("button","us-play","▶"); b.type="button"; b.setAttribute("aria-label","Play");
+    b.addEventListener("click", function(){ play(src); });
+    return b;
+  }
+  function part(titleEn, titleAr){
+    var s=el("div","us-part");
+    var h=el("p","us-h",titleEn+" "); var a=el("span","ar",titleAr); a.setAttribute("lang","ar"); a.setAttribute("dir","rtl"); h.appendChild(a);
+    s.appendChild(h); return s;
+  }
+  function note(en,ar){ var p=el("p","us-note",en+" "); var a=el("span","ar",ar); a.setAttribute("lang","ar"); a.setAttribute("dir","rtl"); p.appendChild(a); return p; }
+
+  /* --- passage and its questions --- */
+  if(D.passage && D.passage.ar){
+    var s1=part("Read, then answer","اقْرَأْ ثُمَّ أَجِبْ");
+    s1.appendChild(el("div","us-text",D.passage.ar));
+    if(D.passage.en) { var en=el("p","us-sub",D.passage.en); s1.appendChild(en); }
+    (D.passage.questions||[]).forEach(function(q){
+      var box=el("div","us-q"); var p=el("p",null,q.ar);
+      if(q.en){ var e=el("span","en",q.en); p.appendChild(e); }
+      box.appendChild(p);
+      (q.options||[]).forEach(function(o){
+        var b=el("button","us-opt",o.ar); b.type="button";
+        b.addEventListener("click", function(){
+          if(b.classList.contains("done")) return;
+          if(o.ok){ b.classList.add("done"); box.appendChild(note("Right.","صَحِيح.")); }
+          else { b.classList.add("bad"); setTimeout(function(){b.classList.remove("bad");},450); }
+        });
+        box.appendChild(b);
+      });
+      s1.appendChild(box);
+    });
+    body.appendChild(s1);
+  }
+
+  /* --- repeat after me --- */
+  if((D.dialogue||[]).length){
+    var s2=part("Listen, then say it after me","اسْتَمِعْ ثُمَّ رَدِّدْ");
+    D.dialogue.forEach(function(l){
+      var row=el("div","us-line");
+      if(l.audio) row.appendChild(playBtn(l.audio));
+      var t=el("div","txt",l.ar); if(l.en) t.appendChild(el("span","en",l.en));
+      row.appendChild(t); s2.appendChild(row);
+    });
+    body.appendChild(s2);
+  }
+
+  /* --- answer aloud --- */
+  if((D.speak||[]).length){
+    var s3=part("Answer aloud","أَجِبْ بِصَوْتٍ عَالٍ");
+    D.speak.forEach(function(l){
+      var row=el("div","us-line");
+      if(l.audio) row.appendChild(playBtn(l.audio));
+      var t=el("div","txt",l.ar); if(l.en) t.appendChild(el("span","en",l.en));
+      row.appendChild(t); s3.appendChild(row);
+    });
+    body.appendChild(s3);
+  }
+
+  /* --- writing track: copy, build, dictation --- */
+  if(D.writing){
+    var s4=part("Write","اكْتُبْ");
+    var W=D.writing;
+    function writeBox(){
+      var w=el("div","us-canvas"); w.appendChild(el("div","rule"));
+      var c=document.createElement("canvas"); w.appendChild(c);
+      var ctx=c.getContext("2d"), drawing=false, last=null;
+      function fit(){ var r=w.getBoundingClientRect(), d=Math.min(3,Math.max(1,window.devicePixelRatio||1));
+        c.width=Math.round(r.width*d); c.height=Math.round(r.height*d); }
+      setTimeout(fit,60); window.addEventListener("resize", fit);
+      function pos(e){ var r=c.getBoundingClientRect(); return [(e.clientX-r.left)*c.width/r.width,(e.clientY-r.top)*c.height/r.height]; }
+      c.addEventListener("pointerdown", function(e){ e.preventDefault(); c.setPointerCapture(e.pointerId); drawing=true; last=pos(e); });
+      c.addEventListener("pointermove", function(e){ if(!drawing) return; e.preventDefault();
+        var p=pos(e); ctx.strokeStyle="#0b6b52"; ctx.lineWidth=Math.max(2,c.width/140); ctx.lineCap="round";
+        ctx.beginPath(); ctx.moveTo(last[0],last[1]); ctx.lineTo(p[0],p[1]); ctx.stroke(); last=p; });
+      ["pointerup","pointercancel","pointerleave"].forEach(function(t){ c.addEventListener(t, function(){drawing=false;}); });
+      w.__clear=function(){ ctx.clearRect(0,0,c.width,c.height); };
+      return w;
+    }
+    (W.copy||[]).forEach(function(it){
+      var h=el("p","us-h","Copy it "); var a=el("span","ar","اُنْسَخْ"); a.setAttribute("lang","ar"); a.setAttribute("dir","rtl"); h.appendChild(a);
+      s4.appendChild(h);
+      var model=el("div","us-model",it.ar); s4.appendChild(model);
+      var box=writeBox(); s4.appendChild(box);
+      var row=el("div","us-row");
+      var show=el("button","us-btn","Hide the model"); show.type="button";
+      show.addEventListener("click", function(){ model.classList.toggle("hide"); show.textContent=model.classList.contains("hide")?"Show the model":"Hide the model"; });
+      var clr=el("button","us-btn","Clear"); clr.type="button"; clr.addEventListener("click", function(){ box.__clear(); });
+      row.appendChild(show); row.appendChild(clr); s4.appendChild(row);
+    });
+    (W.build||[]).forEach(function(it){
+      var h=el("p","us-h","Build the sentence "); var a=el("span","ar","كَوِّنِ الْجُمْلَةَ"); a.setAttribute("lang","ar"); a.setAttribute("dir","rtl"); h.appendChild(a);
+      s4.appendChild(h);
+      var target=(it.words||[]).slice(), built=[], order=target.slice();
+      for(var i=order.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=order[i];order[i]=order[j];order[j]=t;}
+      var out=el("div","us-built",""); s4.appendChild(out);
+      var tiles=el("div","us-tiles"); s4.appendChild(tiles);
+      order.forEach(function(w){
+        var b=el("button","us-tile",w); b.type="button"; b.setAttribute("lang","ar"); b.setAttribute("dir","rtl");
+        b.addEventListener("click", function(){
+          if(b.classList.contains("done")) return;
+          if(w===target[built.length]){ b.classList.add("done"); built.push(w); out.textContent=built.join(" ")+" ";
+            if(built.length===target.length) s4.appendChild(note("Well done!","أَحْسَنْتَ!")); }
+          else { b.classList.add("bad"); setTimeout(function(){b.classList.remove("bad");},450); }
+        });
+        tiles.appendChild(b);
+      });
+      var row=el("div","us-row"); var undo=el("button","us-btn","Undo the last word"); undo.type="button";
+      undo.addEventListener("click", function(){
+        if(!built.length) return; built.pop(); out.textContent=built.join(" ")+" ";
+        var used=[].slice.call(tiles.querySelectorAll(".us-tile.done"));
+        if(used.length) used[used.length-1].classList.remove("done");
+      });
+      row.appendChild(undo); s4.appendChild(row);
+    });
+    (W.dictation||[]).forEach(function(it){
+      var h=el("p","us-h","Listen and write it "); var a=el("span","ar","اسْتَمِعْ وَاكْتُبْ"); a.setAttribute("lang","ar"); a.setAttribute("dir","rtl"); h.appendChild(a);
+      s4.appendChild(h);
+      var row=el("div","us-row"); if(it.audio) row.appendChild(playBtn(it.audio));
+      var box=writeBox();
+      var reveal=el("button","us-btn","Show the answer"); reveal.type="button";
+      var answer=el("div","us-model hide",it.ar);
+      reveal.addEventListener("click", function(){ answer.classList.toggle("hide"); reveal.textContent=answer.classList.contains("hide")?"Show the answer":"Hide the answer"; });
+      var clr=el("button","us-btn","Clear"); clr.type="button"; clr.addEventListener("click", function(){ box.__clear(); });
+      row.appendChild(reveal); row.appendChild(clr); s4.appendChild(row); s4.appendChild(box); s4.appendChild(answer);
+    });
+    body.appendChild(s4);
+  }
+
+  /* --- the unit check --- */
+  if((D.check||[]).length){
+    var s5=part("Unit check","اِخْتِبَارُ الْوَحْدَةِ");
+    var right=0, answered=0;
+    D.check.forEach(function(c){
+      var box=el("div","us-q"); var p=el("p",null,c.ar); if(c.en){ var e=el("span","en",c.en); p.appendChild(e); }
+      box.appendChild(p);
+      (c.options||[]).forEach(function(o){
+        var b=el("button","us-opt",o.ar); b.type="button";
+        b.addEventListener("click", function(){
+          if(box.dataset.done) return;
+          if(o.ok){ b.classList.add("done"); box.dataset.done="1"; right++; answered++; }
+          else { b.classList.add("bad"); setTimeout(function(){b.classList.remove("bad");},450); }
+          if(answered===D.check.length || document.querySelectorAll(".us-q[data-done]").length===D.check.length){
+            if(!document.getElementById("usScore")){
+              var sc=el("p","us-score","You answered "+right+" of "+D.check.length+" right. ");
+              var a2=el("span","ar","أَجَبْتَ عَنْ "+right+" مِنْ "+D.check.length+" إِجَابَاتٍ صَحِيحَةً."); a2.setAttribute("lang","ar"); a2.setAttribute("dir","rtl");
+              sc.appendChild(a2); sc.id="usScore"; s5.appendChild(sc);
+            }
+          }
+        });
+        box.appendChild(b);
+      });
+      s5.appendChild(box);
+    });
+    body.appendChild(s5);
+  }
+  window.__usState=function(){ return {parts:body.children.length}; };
+})();
+</script>

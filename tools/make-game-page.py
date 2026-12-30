@@ -37,6 +37,12 @@ def render(unit, spec, canonical):
     data = {"words": spec.get("words", []), "conversation": spec.get("conversation", []), "base": base}
     out.append('<script>window.UG_DATA=%s;</script>\n' % json.dumps(data, ensure_ascii=False))
     out.append(open(os.path.join(HERE, "arabic-unit-games.html"), encoding="utf-8").read())
+    if spec.get("jigsaw"):
+        jg = spec["jigsaw"]
+        out.append('<script>window.JG_DATA=%s;</script>\n'
+                   % json.dumps({"image": base + jg.get("image", "card-1.jpg"),
+                                 "grid": jg.get("grid", 3)}, ensure_ascii=False))
+        out.append(open(os.path.join(HERE, "arabic-jigsaw.html"), encoding="utf-8").read())
     foot = gen.FOOT.format()
     start = foot.find('<script>\n(function(){\n  var audio = document.getElementById("unit-audio");')
     if start != -1:
