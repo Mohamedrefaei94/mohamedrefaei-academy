@@ -1,0 +1,195 @@
+<!-- The unit's games: built only from this unit's own words and pictures.
+     No sound, no music, no dice, no chance: every game is answered by thinking. -->
+<style>
+.ug{margin:26px 0 0;background:#fffdf6;border:2px solid #e6dfc9;border-radius:16px;padding:14px 12px 18px}
+.ug h2{margin:0 0 2px;font-size:22px;color:#092b24}
+.ug .ug-ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:26px;color:#0b6b52;direction:rtl;line-height:1.6;margin:0 0 6px}
+.ug .ug-sub{font-size:15px;color:#5a6b62;margin:0 0 12px;line-height:1.6}
+.ug .ug-sub .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:19px;color:#0b6b52;direction:rtl;unicode-bidi:isolate}
+.ug-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.ug-tabs button{border:2px solid #e6dfc9;background:#fff;color:#0b6b52;font:600 15px Arial,sans-serif;padding:9px 14px;border-radius:11px;cursor:pointer;min-height:44px}
+.ug-tabs button.on{background:#092b24;color:#faf8f1;border-color:#092b24}
+.ug-panel{min-height:220px}
+.ug-say{font-size:17px;color:#092b24;margin:0 0 10px;line-height:1.6}
+.ug-say .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;color:#0b6b52;direction:rtl;unicode-bidi:isolate}
+.ug-grid{display:grid;gap:10px}
+.ug-pics{grid-template-columns:repeat(3,1fr)}
+.ug-words{grid-template-columns:repeat(3,1fr);margin-top:12px}
+.ug-pic{border:3px solid #e6dfc9;border-radius:14px;background:#fff;padding:4px;cursor:pointer;display:block;width:100%}
+.ug-pic img{width:100%;display:block;border-radius:10px}
+.ug-word{border:3px solid #e6dfc9;border-radius:14px;background:#fff;padding:12px 8px;cursor:pointer;text-align:center;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(20px,5.4vw,28px);color:#092b24;line-height:1.5;min-height:60px}
+.ug-pic.on,.ug-word.on{border-color:#d6ad58;box-shadow:0 0 0 3px #d6ad5855}
+.ug-pic.done,.ug-word.done{border-color:#2e9e4f;background:#f2fbf5;opacity:.85;cursor:default}
+.ug-pic.bad,.ug-word.bad{border-color:#d32f2f;animation:ugshake .3s}
+@keyframes ugshake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.ug-done-note{margin:12px 0 0;font-size:16px;color:#0b6b52;font-weight:bold}
+.ug-done-note .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;direction:rtl;unicode-bidi:isolate}
+.ug-cards{grid-template-columns:repeat(3,1fr)}
+.ug-card{aspect-ratio:1/1;border:3px solid #e6dfc9;border-radius:14px;background:#092b24;color:#d6ad58;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:28px;padding:6px;overflow:hidden}
+.ug-card.open{background:#fff;color:#092b24;cursor:default}
+.ug-card.open img{width:100%;height:100%;object-fit:contain}
+.ug-card.open span{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(16px,4.4vw,24px);direction:rtl;line-height:1.4;text-align:center}
+.ug-card.done{border-color:#2e9e4f}
+.ug-order{display:flex;flex-direction:column;gap:10px}
+.ug-line{border:3px solid #e6dfc9;border-radius:14px;background:#fff;padding:12px 14px;cursor:pointer;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(20px,5.2vw,27px);color:#092b24;direction:rtl;text-align:right;line-height:1.6}
+.ug-line.done{border-color:#2e9e4f;background:#f2fbf5;cursor:default}
+.ug-line.bad{border-color:#d32f2f;animation:ugshake .3s}
+.ug-built{display:flex;flex-direction:column;gap:6px;margin:0 0 12px;padding:10px 12px;border:2px dashed #cfc7ae;border-radius:12px;background:#fff;min-height:56px}
+.ug-built div{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(18px,4.8vw,25px);color:#0b6b52;direction:rtl;text-align:right;line-height:1.5}
+.ug-big{max-width:420px;margin:0 auto 12px;border:3px solid #e6dfc9;border-radius:14px;background:#fff;padding:6px}
+.ug-big img{width:100%;display:block;border-radius:10px}
+.ug-hint{font-size:14px;color:#6b7a72;margin:10px 0 0;text-align:center;line-height:1.6}
+.ug-hint .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:18px;color:#0b6b52;direction:rtl;unicode-bidi:isolate}
+</style>
+<div class="ug" id="ugRoot">
+  <h2>Games</h2>
+  <p class="ug-ar" lang="ar" dir="rtl">أَلْعَابُ الْوَحْدَةِ</p>
+  <p class="ug-sub">Every game here is made from this unit's own words and pictures.
+    <span class="ar" lang="ar" dir="rtl">كُلُّ لُعْبَةٍ هُنَا مِنْ كَلِمَاتِ الْوَحْدَةِ وَصُوَرِهَا.</span></p>
+  <div class="ug-tabs" id="ugTabs"></div>
+  <div class="ug-panel" id="ugPanel"></div>
+  <p class="ug-hint">Tap to answer. <span class="ar" lang="ar" dir="rtl">اضْغَطْ لِلْإِجَابَةِ.</span></p>
+</div>
+<script>
+(function(){
+  var D=window.UG_DATA||{words:[],conversation:[],base:""};
+  var root=document.getElementById("ugRoot"); if(!root) return;
+  var tabs=document.getElementById("ugTabs"), panel=document.getElementById("ugPanel");
+  var words=D.words||[], conv=D.conversation||[], base=D.base||"";
+  function el(tag,cls,txt){var e=document.createElement(tag); if(cls)e.className=cls; if(txt!=null)e.textContent=txt; return e;}
+  function shuffle(a){a=a.slice(); for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)); var t=a[i];a[i]=a[j];a[j]=t;} return a;}
+  function img(src){var i=document.createElement("img"); i.src=base+src; i.alt=""; i.loading="lazy"; return i;}
+  function done(msgEn,msgAr){var p=el("p","ug-done-note",msgEn+" "); var s=el("span","ar",msgAr); s.setAttribute("lang","ar"); s.setAttribute("dir","rtl"); p.appendChild(s); return p;}
+
+  /* 1. match the word to its picture */
+  function gameMatch(){
+    panel.innerHTML="";
+    var p=el("p","ug-say","Tap a word, then its picture. ");
+    var a=el("span","ar","اضْغَطْ عَلَى الْكَلِمَةِ ثُمَّ عَلَى صُورَتِهَا."); a.setAttribute("lang","ar"); a.setAttribute("dir","rtl"); p.appendChild(a);
+    panel.appendChild(p);
+    var pics=el("div","ug-grid ug-pics"), ws=el("div","ug-grid ug-words");
+    var picked=null, left=words.length;
+    shuffle(words).forEach(function(w){
+      var b=el("button","ug-pic"); b.type="button"; b.appendChild(img(w.img));
+      b.dataset.key=w.ar;
+      b.addEventListener("click", function(){
+        if(b.classList.contains("done")) return;
+        if(!picked){ flash(b); return; }
+        if(picked.dataset.key===b.dataset.key){
+          picked.classList.add("done"); b.classList.add("done"); picked.classList.remove("on");
+          picked=null; left--; if(!left) panel.appendChild(done("Well done!","أَحْسَنْتَ!"));
+        } else { flash(picked); flash(b); picked.classList.remove("on"); picked=null; }
+      });
+      pics.appendChild(b);
+    });
+    shuffle(words).forEach(function(w){
+      var b=el("button","ug-word",w.ar); b.type="button"; b.dataset.key=w.ar;
+      b.addEventListener("click", function(){
+        if(b.classList.contains("done")) return;
+        if(picked) picked.classList.remove("on");
+        picked=b; b.classList.add("on");
+      });
+      ws.appendChild(b);
+    });
+    panel.appendChild(pics); panel.appendChild(ws);
+  }
+  function flash(node){ node.classList.add("bad"); setTimeout(function(){node.classList.remove("bad");},450); }
+
+  /* 2. pairs: word and picture */
+  function gamePairs(){
+    panel.innerHTML="";
+    var p=el("p","ug-say","Turn two cards. Find the word and its picture. ");
+    var a=el("span","ar","اقْلِبْ بَطَاقَتَيْنِ: الْكَلِمَةُ وَصُورَتُهَا."); a.setAttribute("lang","ar"); a.setAttribute("dir","rtl"); p.appendChild(a);
+    panel.appendChild(p);
+    var grid=el("div","ug-grid ug-cards");
+    var deck=[];
+    words.forEach(function(w,i){ deck.push({key:"k"+i,kind:"word",w:w}); deck.push({key:"k"+i,kind:"pic",w:w}); });
+    var open=[], left=words.length;
+    shuffle(deck).forEach(function(c){
+      var b=el("button","ug-card","؟"); b.type="button";
+      b.addEventListener("click", function(){
+        if(b.classList.contains("open")||b.classList.contains("done")||open.length===2) return;
+        b.classList.add("open"); b.innerHTML="";
+        if(c.kind==="pic") b.appendChild(img(c.w.img)); else { var s=el("span",null,c.w.ar); s.setAttribute("lang","ar"); s.setAttribute("dir","rtl"); b.appendChild(s); }
+        open.push({b:b,c:c});
+        if(open.length===2){
+          var A=open[0], B=open[1];
+          if(A.c.key===B.c.key && A.c.kind!==B.c.kind){
+            A.b.classList.add("done"); B.b.classList.add("done"); open=[]; left--;
+            if(!left) panel.appendChild(done("Well done!","أَحْسَنْتَ!"));
+          } else {
+            setTimeout(function(){
+              [A,B].forEach(function(o){ o.b.classList.remove("open"); o.b.textContent="؟"; });
+              open=[];
+            }, 900);
+          }
+        }
+      });
+      grid.appendChild(b);
+    });
+    panel.appendChild(grid);
+  }
+
+  /* 3. put the conversation in order */
+  function gameOrder(){
+    panel.innerHTML="";
+    var p=el("p","ug-say","Put the conversation in order, from the first line to the last. ");
+    var a=el("span","ar","رَتِّبِ الْمُحَادَثَةَ مِنْ أَوَّلِ سَطْرٍ إِلَى آخِرِهِ."); a.setAttribute("lang","ar"); a.setAttribute("dir","rtl"); p.appendChild(a);
+    panel.appendChild(p);
+    var built=el("div","ug-built"); panel.appendChild(built);
+    var list=el("div","ug-order"); panel.appendChild(list);
+    var next=0;
+    var order=conv.map(function(t,i){return {t:t,i:i};});
+    shuffle(order).forEach(function(o){
+      var b=el("button","ug-line",o.t); b.type="button"; b.setAttribute("lang","ar"); b.setAttribute("dir","rtl");
+      b.addEventListener("click", function(){
+        if(b.classList.contains("done")) return;
+        if(o.i===next){
+          b.classList.add("done"); var d=el("div",null,o.t); d.setAttribute("lang","ar"); d.setAttribute("dir","rtl"); built.appendChild(d);
+          next++;
+          if(next===order.length) panel.appendChild(done("Well done!","أَحْسَنْتَ!"));
+        } else { b.classList.add("bad"); setTimeout(function(){b.classList.remove("bad");},450); }
+      });
+      list.appendChild(b);
+    });
+  }
+
+  /* 4. which word goes with the picture? */
+  function gameWhich(){
+    panel.innerHTML="";
+    var p=el("p","ug-say","Which word goes with the picture? ");
+    var a=el("span","ar","أَيُّ كَلِمَةٍ لِهَذِهِ الصُّورَةِ؟"); a.setAttribute("lang","ar"); a.setAttribute("dir","rtl"); p.appendChild(a);
+    panel.appendChild(p);
+    var pick=words[Math.floor(Math.random()*words.length)];
+    var big=el("div","ug-big"); big.appendChild(img(pick.img)); panel.appendChild(big);
+    var row=el("div","ug-grid ug-words"); row.style.gridTemplateColumns="1fr";
+    var opts=shuffle([pick].concat(shuffle(words.filter(function(w){return w.ar!==pick.ar;})).slice(0,2)));
+    var answered=false;
+    opts.forEach(function(w){
+      var b=el("button","ug-word",w.ar); b.type="button"; b.setAttribute("lang","ar"); b.setAttribute("dir","rtl");
+      b.addEventListener("click", function(){
+        if(answered) return;
+        if(w.ar===pick.ar){ answered=true; b.classList.add("done"); panel.appendChild(done("Well done!","أَحْسَنْتَ!")); }
+        else flash(b);
+      });
+      row.appendChild(b);
+    });
+    panel.appendChild(row);
+  }
+
+  var GAMES=[{k:"match",label:"Word and picture",fn:gameMatch},
+             {k:"pairs",label:"Pairs",fn:gamePairs},
+             {k:"order",label:"In order",fn:gameOrder},
+             {k:"which",label:"Which word?",fn:gameWhich}];
+  GAMES.forEach(function(g,i){
+    var b=el("button",null,g.label); b.type="button";
+    b.addEventListener("click", function(){
+      [].forEach.call(tabs.children,function(x){x.classList.remove("on");});
+      b.classList.add("on"); g.fn();
+    });
+    tabs.appendChild(b);
+  });
+  if(GAMES.length){ tabs.firstChild.classList.add("on"); GAMES[0].fn(); }
+  window.__ugState=function(){ return {game:(tabs.querySelector(".on")||{}).textContent, nodes:panel.children.length}; };
+})();
+</script>
