@@ -83,6 +83,8 @@ main.book{max-width:900px;margin:0 auto;padding:22px 4% 90px}
 .rel-btn .rel-lbl{display:block}
 .rel-btn .rel-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;line-height:1.5;font-weight:400;margin-top:3px;direction:rtl}
 .rel-btn[aria-disabled="true"]{background:#3f5b52;border-color:#3f5b52;color:#cfe4d8;cursor:default}
+.rel-title{display:block;color:#ffffff;font-size:18px;font-weight:bold;line-height:1.35;margin-top:6px}
+.rel-series{display:block;color:#5c4715;font-size:13px;line-height:1.6;margin-top:6px;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;direction:rtl}
 .rel-note{font-size:14px;color:#cfe4d8;margin:10px 0 0;line-height:1.7}
 .rel-note .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:18px;color:#eaf5ef;direction:rtl;unicode-bidi:isolate;display:inline-block;line-height:1.7}
 @media(min-width:760px){ .page-wrap{border-radius:16px} }
@@ -357,14 +359,26 @@ def render(unit, pages, canonical, base, total):
         section = religion.get("section") or "muslim-child"
         rel_url = "/islamic/%s/lesson-%02d/" % (section, int(lesson_no))
         rel_section = "/islamic/%s/" % section
-        rel_ar = religion.get("titleAr") or "مَا لَا يَسَعُ الطِّفْلَ الْمُسْلِمَ جَهْلُهُ"
+        series_ar = religion.get("titleAr") or "مَا لَا يَسَعُ الطِّفْلَ الْمُسْلِمَ جَهْلُهُ"
+        # the card names the lesson the student is going to, not just the series
+        titles = {}
+        tp = os.path.join(os.path.dirname(HERE), "data", "islamic", "muslim-child", "lessons.json")
+        if os.path.isfile(tp):
+            try: titles = json.load(open(tp, encoding="utf-8"))
+            except Exception: titles = {}
+        t = titles.get(str(int(lesson_no))) or {}
+        title_en = t.get("titleEn") or ""
+        title_ar = t.get("titleAr") or ""
+        inner = ('<span class="rel-lbl">Next: Lesson %d in your religion'
+                 ' <span aria-hidden="true">&#8594;</span></span>' % int(lesson_no))
+        if title_en: inner += '<span class="rel-title">%s</span>' % esc(title_en)
+        inner += '<span class="rel-ar" lang="ar" dir="rtl">%s</span>' % esc(title_ar or series_ar)
+        if title_ar: inner += '<span class="rel-series" lang="ar" dir="rtl">%s</span>' % esc(series_ar)
         out.append('<div class="rel-card">'
                    '<a class="rel-btn" id="relBtn" href="%s" data-religion="%s">'
-                   '<span><span class="rel-lbl">Next: Lesson %d in your religion'
-                   ' <span aria-hidden="true">&#8594;</span></span>'
-                   '<span class="rel-ar" lang="ar" dir="rtl">%s</span></span>'
+                   '<span>%s</span>'
                    '</a><p class="rel-note" id="relNote">%s</p></div>\n'
-                   % (esc(rel_section), esc(rel_url), int(lesson_no), esc(rel_ar), REL_NOTE_SOON))
+                   % (esc(rel_section), esc(rel_url), inner, REL_NOTE_SOON))
 
     out.append('<audio id="unit-audio" preload="none"></audio>\n</main>\n')
 
