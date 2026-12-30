@@ -14,6 +14,54 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TITLES = os.path.join(ROOT, "data", "islamic", "muslim-child", "lessons.json")
 
 
+def add_pdf_links(pdf_path, links_file):
+    """Stamp the book section's link map onto the rebuilt PDF.
+
+    The map gives one entry per page: url plus x, y, w, h in the 1240x1754 page
+    image, measured from the top-left. Each becomes a real PDF link annotation,
+    so the download behaves like the book section's own PDF. Nothing visual changes.
+    """
+    import json
+    from pypdf import PdfReader, PdfWriter
+    from pypdf.annotations import Link
+
+    m = json.load(open(links_file, encoding="utf-8"))
+    pages = m.get("pages") or {}
+    reader = PdfReader(pdf_path)
+    writer = PdfWriter()
+    writer.append(reader)
+    added = 0
+    for key, items in pages.items():
+        idx = int(key) - 1
+        if idx < 0 or idx >= len(writer.pages):
+            continue
+        page = writer.pages[idx]
+        pw = float(page.mediabox.width)
+        ph = float(page.mediabox.height)
+        sx = pw / 1240.0
+        sy = ph / 1754.0
+        for it in items:
+            x, y, w, h = float(it["x"]), float(it["y"]), float(it["w"]), float(it["h"])
+            rect = (x * sx, ph - (y + h) * sy, (x + w) * sx, ph - y * sy)
+            writer.add_annotation(page_number=idx, annotation=Link(rect=rect, url=it["url"]))
+            added += 1
+    with open(pdf_path, "wb") as fh:
+        writer.write(fh)
+
+    check = PdfReader(pdf_path)
+    found = 0
+    for pg in check.pages:
+        for a in (pg.get("/Annots") or []):
+            try:
+                if a.get_object().get("/A", {}).get("/URI"):
+                    found += 1
+            except Exception:
+                pass
+    if found != added:
+        raise SystemExit("PDF links: wrote %d, found %d in %s" % (added, found, pdf_path))
+    return found
+
+
 def main():
     if len(sys.argv) < 3:
         sys.exit(__doc__)
@@ -52,8 +100,15 @@ def main():
     from PIL import Image
     imgs = [Image.open(f).convert("RGB") for f in sorted(glob.glob(os.path.join(dest, "pages", "p*.jpg")))]
     imgs[0].save(os.path.join(dest, "lesson-%02d.pdf" % n), save_all=True, append_images=imgs[1:], resolution=150.0)
-    print("lesson %02d: %d pages, %d clips, PDF %.1f MB" %
-          (n, len(imgs), len(clips), os.path.getsize(os.path.join(dest, "lesson-%02d.pdf" % n)) / 1e6))
+    pdf_path = os.path.join(dest, "lesson-%02d.pdf" % n)
+    cands = [os.path.join(pkg, "links", "lesson-%02d-links.json" % n),
+             os.path.join(pkg, "links", "lesson-%02d.json" % n),
+             os.path.join(pkg, "links.json"),
+             os.path.join(ROOT, "data", "islamic", "muslim-child", "links", "lesson-%02d.json" % n)]
+    links_file = next((f for f in cands if os.path.isfile(f)), None)
+    nlinks = add_pdf_links(pdf_path, links_file) if links_file else 0
+    print("lesson %02d: %d pages, %d clips, %d PDF links, PDF %.1f MB" %
+          (n, len(imgs), len(clips), nlinks, os.path.getsize(pdf_path) / 1e6))
 
 
 if __name__ == "__main__":
