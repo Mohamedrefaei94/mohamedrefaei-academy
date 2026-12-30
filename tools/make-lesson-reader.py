@@ -49,13 +49,17 @@ CSS = """
 .playpage{flex:1 1 100%;background:#092b24;color:#d6ad58;border:2px solid #092b24;border-radius:12px;padding:14px 16px;font-size:17px;font-weight:bold;cursor:pointer;line-height:1.3}
 .playpage:hover{background:#0d3a36}
 .playpage[aria-pressed="true"]{background:#0b6b52;border-color:#0b6b52;color:#fff}
+.dlbtn{flex:1 1 100%;display:flex;align-items:center;justify-content:center;gap:10px;background:#d6ad58;color:#092b24;border:2px solid #d6ad58;border-radius:12px;padding:14px 16px;font-size:17px;font-weight:bold;text-decoration:none;line-height:1.3}
+.dlbtn:hover{background:#e6c274}
+.dlbtn .ico{font-size:20px;line-height:1}
+.dlbtn .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-weight:400;font-size:20px}
 .wrap{position:relative;margin:14px 0 0;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;overflow:hidden;line-height:0}
 .wrap img{width:100%;height:auto;display:block}
 .hit{position:absolute;background:transparent;border:0;padding:0;margin:0;border-radius:14px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .hit:hover,.hit.on{background:rgba(214,173,88,.28);box-shadow:0 0 0 3px rgba(214,173,88,.55) inset}
 .hint{font-size:14px;color:#5a6b62;margin:10px 0 0;line-height:1.7}
 .hint .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:18px;color:#0b6b52;direction:rtl;unicode-bidi:isolate}
-@media(min-width:760px){.bar{flex-wrap:nowrap}.playpage{flex:0 0 auto}}
+@media(min-width:760px){.bar{flex-wrap:nowrap}.playpage{flex:0 0 auto}.dlbtn{flex:0 0 auto}}
 """
 
 JS = """
@@ -124,6 +128,8 @@ def main():
     ap.add_argument("--lesson", default="1")
     ap.add_argument("--canonical", default=None)
     ap.add_argument("--out", default=None)
+    ap.add_argument("--pdf", default=None,
+                    help="PDF file name inside the lesson folder (default: lesson-NN.pdf); the button only appears when the file exists")
     ap.add_argument("--source", default=None,
                     help="the reader package's own index.html to read PAGES/HITS from (default: <src>/index.html)")
     args = ap.parse_args()
@@ -144,12 +150,17 @@ def main():
     doc.append('<h1 class="u-title">%s<span class="u-title-ar" lang="ar" dir="rtl">%s</span></h1>\n'
                % (esc(args.title_en), esc(args.title_ar)))
     doc.append('<p class="u-topic">%d pages &middot; tap a card on the page to hear it.</p>\n' % len(pages))
+    pdf_name = args.pdf or ("lesson-%02d.pdf" % int(args.lesson))
+    pdf_path = os.path.join(args.src, pdf_name)
+    dl_html = ('<a class="dlbtn" href="%s" download><span class="ico" aria-hidden="true">&#11015;</span>'
+               '<span>Download PDF <span class="ar" lang="ar" dir="rtl">حَمِّلِ الدَّرْسَ</span></span></a>'
+               % esc(pdf_name)) if os.path.isfile(pdf_path) else ''
     doc.append('<div class="bar">'
                '<button class="navbtn" id="prev" type="button" aria-label="Previous page">&#8249; Previous</button>'
                '<span class="pcount" id="num">1 / %d</span>'
                '<button class="navbtn" id="next" type="button" aria-label="Next page">Next &#8250;</button>'
                '<button class="playpage" id="playPage" type="button" aria-pressed="false">Play the page</button>'
-               '</div>\n' % len(pages))
+               '%s</div>\n' % (len(pages), dl_html))
     doc.append('<div class="wrap"><img id="pg" src="%s" alt="Lesson %s, page 1">'
                '<div id="hits"></div></div>\n' % (esc(pages[0]), esc(args.lesson)))
     doc.append('<p class="hint">Tap a card to hear it. '
