@@ -120,7 +120,31 @@
     s.textContent = CSS;
     document.head.appendChild(s);
   }
+  /* The children's Arabic is its own door, not a step of the adults' course.
+     It sits in the menu right after Learn Arabic, wherever that entry is, so the
+     phone drawer (which copies the menu) carries it too. */
+  function kids() {
+    var navs = document.querySelectorAll("header nav, header.site nav");
+    for (var i = 0; i < navs.length; i++) {
+      var nav = navs[i];
+      if (nav.querySelector('a[href="/arabic/children/"], a[href="/arabic/children"]')) continue;
+      var ar = null, links = nav.querySelectorAll("a");
+      for (var j = 0; j < links.length; j++) {
+        var h = links[j].getAttribute("href");
+        if (h === "/arabic" || h === "/arabic/") { ar = links[j]; break; }
+      }
+      if (!ar) continue;
+      var a = document.createElement("a");
+      a.href = "/arabic/children/";
+      a.setAttribute("data-en", "Arabic for Children");
+      a.setAttribute("data-ar", "\u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0644\u0644\u0623\u0637\u0641\u0627\u0644");
+      var LANG = (document.documentElement.lang || "en").toLowerCase();
+      a.textContent = LANG.indexOf("ar") === 0 ? a.getAttribute("data-ar") : a.getAttribute("data-en");
+      ar.parentNode.insertBefore(a, ar.nextSibling);
+    }
+  }
   style();
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", build);
-  else build();
+  function boot() { build(); kids(); }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
 })();
