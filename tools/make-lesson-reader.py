@@ -1,0 +1,166 @@
+#!/usr/bin/env python3
+"""Put the picture-book reader of a religion lesson inside the site shell.
+
+    python3 tools/make-lesson-reader.py islamic/muslim-child/lesson-01 \
+        --title-ar "١. لِمَاذَا خَلَقَنِيَ اللَّهُ؟" --title-en "Why Did Allah Create Me?" \
+        --crumb "What a Muslim Child Must Know|/islamic/muslim-child/" --lesson 1
+
+The pages, the audio and the card boxes come from the reader package (pages/,
+audio/, and the PAGES/HITS lists in its index.html). Only the shell changes:
+the site's header and footer, an English bar (Previous / Next / Play the page)
+and a link back to the section. The lesson content itself is untouched.
+"""
+import argparse, html, importlib.util, json, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def _gen():
+    spec = importlib.util.spec_from_file_location("mau", os.path.join(HERE, "make-arabic-unit.py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod); return mod
+
+
+def esc(v): return html.escape(v or "", quote=True)
+
+
+def read_package(src, source=None):
+    page = open(source or os.path.join(src, "index.html"), encoding="utf-8").read()
+    m = re.search(r"const PAGES=(\[.*?\])\s*,\s*HITS=(\{.*?\});", page, re.S)
+    if not m:
+        sys.exit("could not find PAGES/HITS in %s/index.html" % src)
+    pages = json.loads(m.group(1))
+    hits = json.loads(m.group(2))
+    return pages, hits
+
+
+CSS = """
+.bk{max-width:1000px;margin:0 auto;padding:18px 4% 60px}
+.crumb{font-size:14px;color:#6b7a72;margin:0 0 10px}
+.crumb .nw{white-space:nowrap}
+.crumb a{color:#0b6b52;text-decoration:none;font-weight:bold}
+.u-title{font-size:clamp(24px,5.4vw,34px);line-height:1.3;color:#092b24;margin:0 0 4px}
+.u-title-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-weight:400;font-size:clamp(26px,6vw,36px);color:#0b6b52;direction:rtl;margin-top:4px}
+.u-topic{font-size:15px;color:#5a6b62;margin:2px 0 14px;line-height:1.7}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0 0;flex-wrap:wrap}
+.navbtn{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;background:#092b24;color:#d6ad58;border:2px solid #092b24;border-radius:10px;padding:12px 16px;font-size:16px;font-weight:bold;cursor:pointer;line-height:1}
+.navbtn:hover:not(:disabled){background:#0d3a36}
+.navbtn:disabled{background:#cbd5e0;border-color:#cbd5e0;color:#7b8b85;cursor:default}
+.pcount{font-size:15px;color:#4a5a54;min-width:70px;text-align:center}
+.playpage{flex:1 1 100%;background:#092b24;color:#d6ad58;border:2px solid #092b24;border-radius:12px;padding:14px 16px;font-size:17px;font-weight:bold;cursor:pointer;line-height:1.3}
+.playpage:hover{background:#0d3a36}
+.playpage[aria-pressed="true"]{background:#0b6b52;border-color:#0b6b52;color:#fff}
+.wrap{position:relative;margin:14px 0 0;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;overflow:hidden;line-height:0}
+.wrap img{width:100%;height:auto;display:block}
+.hit{position:absolute;background:transparent;border:0;padding:0;margin:0;border-radius:14px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hit:hover,.hit.on{background:rgba(214,173,88,.28);box-shadow:0 0 0 3px rgba(214,173,88,.55) inset}
+.hint{font-size:14px;color:#5a6b62;margin:10px 0 0;line-height:1.7}
+.hint .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:18px;color:#0b6b52;direction:rtl;unicode-bidi:isolate}
+@media(min-width:760px){.bar{flex-wrap:nowrap}.playpage{flex:0 0 auto}}
+"""
+
+JS = """
+(function(){
+  var PAGES=%s, HITS=%s, AUDIO="audio/";
+  var i=0, cur=null, aud=null, queue=[], qOn=false;
+  var pg=document.getElementById("pg"), box=document.getElementById("hits"),
+      num=document.getElementById("num"), prev=document.getElementById("prev"),
+      next=document.getElementById("next"), all=document.getElementById("playPage");
+  function stopAll(){ queue=[]; qOn=false; if(all) all.setAttribute("aria-pressed","false");
+    if(aud){ try{ aud.pause(); }catch(e){} aud=null; }
+    [].forEach.call(box.children,function(b){ b.classList.remove("on"); }); }
+  function play(key,btn){
+    if(aud){ try{ aud.pause(); }catch(e){} }
+    aud=new Audio(AUDIO+key+".mp3");
+    aud.onended=function(){ if(btn) btn.classList.remove("on"); if(queue.length){ var n=queue.shift(); play(n.key,n.btn); } else { qOn=false; if(all) all.setAttribute("aria-pressed","false"); } };
+    aud.onerror=function(){ if(queue.length){ var n=queue.shift(); play(n.key,n.btn); } };
+    if(btn) btn.classList.add("on");
+    aud.play().catch(function(){ if(btn) btn.classList.remove("on"); });
+  }
+  function draw(){
+    stopAll();
+    pg.src=PAGES[i]; pg.alt="Lesson 1, page "+(i+1);
+    num.textContent=(i+1)+" / "+PAGES.length;
+    prev.disabled=(i===0); next.disabled=(i===PAGES.length-1);
+    box.innerHTML="";
+    (HITS[String(i+1)]||[]).forEach(function(h){
+      var b=document.createElement("button");
+      b.type="button"; b.className="hit"; b.dataset.k=h.key;
+      b.setAttribute("aria-label","Play this line");
+      b.style.left=(h.x*100)+"%%"; b.style.top=(h.y*100)+"%%";
+      b.style.width=(h.w*100)+"%%"; b.style.height=(h.h*100)+"%%";
+      b.addEventListener("click", function(e){ e.preventDefault(); stopAll(); play(h.key,b); });
+      box.appendChild(b);
+    });
+    if(history.replaceState) history.replaceState(null,"","?p="+(i+1));
+    var pre=new Image(); if(i<PAGES.length-1) pre.src=PAGES[i+1];
+  }
+  prev.addEventListener("click", function(){ if(i>0){ i--; draw(); } });
+  next.addEventListener("click", function(){ if(i<PAGES.length-1){ i++; draw(); } });
+  if(all) all.addEventListener("click", function(){
+    if(qOn){ stopAll(); return; }
+    var list=HITS[String(i+1)]||[];
+    if(!list.length) return;
+    qOn=true; all.setAttribute("aria-pressed","true");
+    queue=list.slice(1).map(function(h){ return {key:h.key, btn:box.children[list.indexOf(h)]}; });
+    play(list[0].key, box.children[0]);
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key==="ArrowLeft"){ if(i<PAGES.length-1){ i++; draw(); } }
+    else if(e.key==="ArrowRight"){ if(i>0){ i--; draw(); } }
+  });
+  var m=new URLSearchParams(location.search).get("p");
+  i=Math.min(Math.max((parseInt(m,10)||1)-1,0),PAGES.length-1);
+  draw();
+})();
+"""
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("src")
+    ap.add_argument("--title-ar", required=True)
+    ap.add_argument("--title-en", required=True)
+    ap.add_argument("--crumb", required=True, help="Label|/href of the section")
+    ap.add_argument("--lesson", default="1")
+    ap.add_argument("--canonical", default=None)
+    ap.add_argument("--out", default=None)
+    ap.add_argument("--source", default=None,
+                    help="the reader package's own index.html to read PAGES/HITS from (default: <src>/index.html)")
+    args = ap.parse_args()
+
+    pages, hits = read_package(args.src, args.source)
+    gen = _gen()
+    label, href = args.crumb.split("|", 1)
+    canonical = args.canonical or "/islamic/muslim-child/lesson-%02d/" % int(args.lesson)
+    out_path = args.out or os.path.join(args.src, "index.html")
+
+    title = "Lesson %s — %s" % (args.lesson, label)
+    doc = [gen.HEAD.format(title=esc(title),
+                           description=esc("%s — %s, Imam Mohamed Refaei." % (args.title_en, label)),
+                           robots="", canonical=canonical).replace("</style>\n<script defer", CSS + "</style>\n<script defer", 1)]
+    doc.append('<main class="bk">\n')
+    doc.append('<p class="crumb"><a href="/islamic/">Islamic Studies</a> &rsaquo; '
+               '<a href="%s">%s</a> &rsaquo; <span class="nw">Lesson %s</span></p>\n' % (esc(href), esc(label), esc(args.lesson)))
+    doc.append('<h1 class="u-title">%s<span class="u-title-ar" lang="ar" dir="rtl">%s</span></h1>\n'
+               % (esc(args.title_en), esc(args.title_ar)))
+    doc.append('<p class="u-topic">%d pages &middot; tap a card on the page to hear it.</p>\n' % len(pages))
+    doc.append('<div class="bar">'
+               '<button class="navbtn" id="prev" type="button" aria-label="Previous page">&#8249; Previous</button>'
+               '<span class="pcount" id="num">1 / %d</span>'
+               '<button class="navbtn" id="next" type="button" aria-label="Next page">Next &#8250;</button>'
+               '<button class="playpage" id="playPage" type="button" aria-pressed="false">Play the page</button>'
+               '</div>\n' % len(pages))
+    doc.append('<div class="wrap"><img id="pg" src="%s" alt="Lesson %s, page 1">'
+               '<div id="hits"></div></div>\n' % (esc(pages[0]), esc(args.lesson)))
+    doc.append('<p class="hint">Tap a card to hear it. '
+               '<span class="ar" lang="ar" dir="rtl">اِضْغَطْ عَلَى الْبِطَاقَةِ لِتَسْمَعَهَا.</span></p>\n')
+    doc.append('</main>\n')
+    doc.append(gen.FOOT)
+    doc.append('<script>%s</script>\n' % (JS % (json.dumps(pages), json.dumps(hits, ensure_ascii=False))))
+    doc.append('<script defer src="/assets/header-nav.js"></script>\n</body></html>\n')
+    open(out_path, "w", encoding="utf-8").write("".join(doc))
+    print("wrote %s (%d pages, %d cards)" % (out_path, len(pages), sum(len(v) for v in hits.values())))
+
+
+if __name__ == "__main__":
+    main()
