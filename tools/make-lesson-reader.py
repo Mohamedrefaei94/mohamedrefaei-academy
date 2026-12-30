@@ -54,7 +54,12 @@ CSS = """
 .dlbtn:hover{background:#e6c274}
 .dlbtn .ico{font-size:20px;line-height:1}
 .dlbtn .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-weight:400;font-size:20px}
-.wrap{position:relative;margin:18px 0 0;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;overflow:hidden;line-height:0}
+.wrap{position:relative;margin:18px 0 0;background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;overflow:hidden;line-height:0;aspect-ratio:1240/1754}
+@supports not (aspect-ratio:1/1){.wrap{min-height:420px}}
+.load{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:rgba(255,253,246,.92);z-index:4}
+.wrap.busy .load{display:flex}
+.spin{width:38px;height:38px;border:3px solid #e6dfc9;border-top-color:#0b6b52;border-radius:50%;animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
 .wrap img{width:100%;height:auto;display:block}
 .hit{position:absolute;background:transparent;border:0;padding:0;margin:0;border-radius:14px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .hit:hover,.hit.on{background:rgba(214,173,88,.28);box-shadow:0 0 0 3px rgba(214,173,88,.55) inset}
@@ -80,7 +85,7 @@ JS = """
   var PAGES=%s, HITS=%s, PAGE_AUDIO=%s, AUDIO="audio/", PFX="%s";
   var i=0, cur=null, aud=null, queue=[], qOn=false, probed={};
   var pg=document.getElementById("pg"), box=document.getElementById("hits"),
-      num=document.getElementById("num"), prev=document.getElementById("prev"),
+      wrap=document.getElementById("wrap"), num=document.getElementById("num"), prev=document.getElementById("prev"),
       next=document.getElementById("next"), all=document.getElementById("playPage");
   function setBtn(n){ if(!all) return; all.disabled=!n; all.textContent="Play the page"; all.setAttribute("aria-pressed","false"); }
   function stopAll(){ queue=[]; qOn=false; if(all) all.setAttribute("aria-pressed","false");
@@ -96,7 +101,14 @@ JS = """
   }
   function draw(){
     stopAll();
-    pg.src=PAGES[i]; pg.alt="Lesson 1, page "+(i+1);
+    var want=PAGES[i]; pg.alt="Lesson 1, page "+(i+1);
+    if(pg.getAttribute("src")!==want){
+      wrap.classList.add("busy");
+      var im=new Image();
+      im.onload=function(){ pg.src=want; wrap.classList.remove("busy"); };
+      im.onerror=function(){ wrap.classList.remove("busy"); };
+      im.src=want;
+    } else if(pg.complete){ wrap.classList.remove("busy"); }
     num.textContent=(i+1)+" / "+PAGES.length;
     prev.disabled=(i===0); next.disabled=(i===PAGES.length-1);
     var pageHits=HITS[String(i+1)]||[], pageKeys=PAGE_AUDIO[String(i+1)]||[];
@@ -123,7 +135,7 @@ JS = """
       box.appendChild(b);
     });
     if(history.replaceState) history.replaceState(null,"","?p="+(i+1));
-    var pre=new Image(); if(i<PAGES.length-1) pre.src=PAGES[i+1];
+    [i+1,i+2,i-1].forEach(function(k){ if(k>=0&&k<PAGES.length){ var pre=new Image(); pre.src=PAGES[k]; } });
   }
   prev.addEventListener("click", function(){ if(i>0){ i--; draw(); } });
   next.addEventListener("click", function(){ if(i<PAGES.length-1){ i++; draw(); } });
@@ -214,8 +226,9 @@ def main():
                '<button class="navbtn" id="next" type="button" aria-label="Next page">Next &#8250;</button>'
                '<button class="playpage" id="playPage" type="button" aria-pressed="false">Play the page</button>'
                '%s</div>\n' % (len(pages), dl_html))
-    doc.append('<div class="wrap"><img id="pg" src="%s" alt="Lesson %s, page 1">'
-               '<div id="hits"></div></div>\n' % (esc(pages[0]), esc(args.lesson)))
+    doc.append('<div class="wrap" id="wrap"><img id="pg" src="%s" alt="Lesson %s, page 1">'
+               '<div id="hits"></div><div class="load"><div class="spin"></div></div></div>\n'
+               % (esc(pages[0]), esc(args.lesson)))
     cards = []
     if os.path.isfile(pdf_path):
         cards.append('<div class="dl-card"><a class="btn gold dl-btn" href="%s" download="%s">'
