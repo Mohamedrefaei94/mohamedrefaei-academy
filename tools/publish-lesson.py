@@ -26,7 +26,13 @@ def add_pdf_links(pdf_path, links_file):
     from pypdf.annotations import Link
 
     m = json.load(open(links_file, encoding="utf-8"))
-    pages = m.get("pages") or {}
+    raw = m.get("pages") or {}
+    # the book section sends either {page: [links]} or [{page, links}]
+    if isinstance(raw, list):
+        pages = {str(e["page"]): e.get("links", []) for e in raw}
+    else:
+        pages = raw
+    expect = sum(len(v) for v in pages.values())
     reader = PdfReader(pdf_path)
     writer = PdfWriter()
     writer.append(reader)
@@ -57,8 +63,9 @@ def add_pdf_links(pdf_path, links_file):
                     found += 1
             except Exception:
                 pass
-    if found != added:
-        raise SystemExit("PDF links: wrote %d, found %d in %s" % (added, found, pdf_path))
+    if found != added or found != expect:
+        raise SystemExit("PDF links: map has %d, wrote %d, found %d in %s"
+                         % (expect, added, found, pdf_path))
     return found
 
 
