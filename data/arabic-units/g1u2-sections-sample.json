@@ -15,7 +15,8 @@
           {
             "ar": "كَيْفَ حَالُكَ؟"
           }
-        ]
+        ],
+        "img": "/assets/arabic/units/g1u2/card-1.jpg"
       },
       {
         "ar": "مَاذَا قَالَ؟ اكْتُبْ مَا سَمِعْتَ.",
@@ -29,7 +30,8 @@
     {
       "ar": "السَّلَامُ عَلَيْكُمْ",
       "en": "Peace be upon you.",
-      "audio": "g1u1-d01.mp3"
+      "audio": "g1u1-d01.mp3",
+      "img": "/assets/arabic/units/g1u2/card-1.jpg"
     },
     {
       "ar": "وَعَلَيْكُمُ السَّلَامُ، أَهْلًا وَسَهْلًا",

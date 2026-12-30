@@ -16,6 +16,9 @@
 .us-line{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid #e6dfc9;border-radius:14px;padding:10px 12px;margin:0 0 10px}
 .us-line .txt{flex:1 1 auto;min-width:0;text-align:right;direction:rtl;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(20px,5.4vw,27px);color:#092b24;line-height:1.6}
 .us-line .en{display:block;font-family:Arial,sans-serif;font-size:14px;color:#6b7a72;direction:ltr;text-align:left;margin-top:2px}
+.us-pic{flex:0 0 auto;width:66px;height:66px;object-fit:cover;border:2px solid #e6dfc9;border-radius:10px;background:#fff}
+.us-picrow{display:flex;gap:10px;align-items:center;margin:0 0 8px}
+.us-picrow p{margin:0;flex:1 1 auto;min-width:0}
 .us-play{flex:0 0 auto;width:48px;height:48px;border:0;border-radius:50%;background:#1e88e5;color:#fff;font-size:19px;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .us-play:active{background:#1565c0}
 .us-q{background:#fff;border:2px solid #e6dfc9;border-radius:14px;padding:12px;margin:0 0 10px}
@@ -64,6 +67,10 @@
     var b=el("button","us-play","▶"); b.type="button"; b.setAttribute("aria-label","Play");
     b.addEventListener("click", function(){ play(src); });
     return b;
+  }
+  /* a character's picture beside the sentence that names him */
+  function pic(src){
+    var i=document.createElement("img"); i.className="us-pic"; i.src=src; i.alt=""; i.loading="lazy"; return i;
   }
   function part(titleEn, titleAr){
     var s=el("div","us-part");
@@ -121,7 +128,8 @@
       s0.appendChild(el("p","us-note","Write your answer, then show the answer to check it."));
     (L.questions||[]).forEach(function(q){
       var box=el("div","us-q"); var p=el("p",null,q.ar); if(q.en){ p.appendChild(el("span","en",q.en)); }
-      box.appendChild(p);
+      if(q.img){ var pr=el("div","us-picrow"); pr.appendChild(pic(q.img)); pr.appendChild(p); box.appendChild(pr); }
+      else box.appendChild(p);
       if(q.write){
         askedL++;
         var wb=writeBox(); box.appendChild(wb);
@@ -157,7 +165,8 @@
     (D.passage.questions||[]).forEach(function(q){
       var box=el("div","us-q"); var p=el("p",null,q.ar);
       if(q.en){ var e=el("span","en",q.en); p.appendChild(e); }
-      box.appendChild(p);
+      if(q.img){ var pr=el("div","us-picrow"); pr.appendChild(pic(q.img)); pr.appendChild(p); box.appendChild(pr); }
+      else box.appendChild(p);
       (q.options||[]).forEach(function(o){
         var b=el("button","us-opt",o.ar); b.type="button";
         b.addEventListener("click", function(){
@@ -179,7 +188,8 @@
       var row=el("div","us-line");
       if(l.audio) row.appendChild(playBtn(l.audio));
       var t=el("div","txt",l.ar); if(l.en) t.appendChild(el("span","en",l.en));
-      row.appendChild(t); s2.appendChild(row);
+      row.appendChild(t); if(l.img) row.insertBefore(pic(l.img), t);
+      s2.appendChild(row);
     });
     body.appendChild(s2);
   }
@@ -191,7 +201,8 @@
       var row=el("div","us-line");
       if(l.audio) row.appendChild(playBtn(l.audio));
       var t=el("div","txt",l.ar); if(l.en) t.appendChild(el("span","en",l.en));
-      row.appendChild(t); s3.appendChild(row);
+      row.appendChild(t); if(l.img) row.insertBefore(pic(l.img), t);
+      s3.appendChild(row);
     });
     body.appendChild(s3);
   }
