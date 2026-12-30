@@ -209,8 +209,8 @@ def render(unit, pages, canonical, base, total):
     ).replace("</style>\n<script defer", BOOK_CSS + "</style>\n<script defer", 1)]
 
     out.append('<main class="book">\n')
-    out.append('<p class="crumb"><a href="/arabic">Learn Arabic</a> &rsaquo; '
-               '<a href="/arabic/children/">Arabic for Children</a></p>\n')
+    out.append('<p class="crumb"><a href="/arabic/children/">Arabic for Children</a>'
+               ' &rsaquo; Unit %d</p>\n' % unit.get("unit", 1))
     out.append('<h1 class="u-title">%s%s</h1>\n' % (
         esc(title_en),
         '<span class="u-title-ar" lang="ar" dir="rtl">%s</span>' % esc(title_ar) if title_ar else ""))
