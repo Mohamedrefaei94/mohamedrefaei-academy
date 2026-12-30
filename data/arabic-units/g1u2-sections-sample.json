@@ -1,0 +1,112 @@
+{
+  "listening": {
+    "audio": "g1u1-d02.mp3",
+    "ar": "السَّلَامُ عَلَيْكُمْ، أَنَا مُحَمَّدٌ، وَهَذِهِ أُسْرَتِي.",
+    "en": "Peace be upon you, I am Mohamed, and this is my family.",
+    "questions": [
+      {
+        "ar": "أَيُّ كَلِمَةٍ سَمِعْتَهَا فِي الْبِدَايَةِ؟",
+        "en": "Which word did you hear at the start?",
+        "options": [
+          {
+            "ar": "السَّلَامُ عَلَيْكُمْ",
+            "ok": true
+          },
+          {
+            "ar": "كَيْفَ حَالُكَ؟"
+          }
+        ]
+      },
+      {
+        "ar": "مَاذَا قَالَ؟ اكْتُبْ مَا سَمِعْتَ.",
+        "en": "What did he say? Write what you heard.",
+        "write": true,
+        "answer": "السَّلَامُ عَلَيْكُمْ"
+      }
+    ]
+  },
+  "dialogue": [
+    {
+      "ar": "السَّلَامُ عَلَيْكُمْ",
+      "en": "Peace be upon you.",
+      "audio": "g1u1-d01.mp3"
+    },
+    {
+      "ar": "وَعَلَيْكُمُ السَّلَامُ، أَهْلًا وَسَهْلًا",
+      "en": "And upon you peace, welcome.",
+      "audio": "g1u1-d02.mp3"
+    },
+    {
+      "ar": "كَيْفَ حَالُكَ؟",
+      "en": "How are you?",
+      "audio": "g1u1-d03.mp3"
+    },
+    {
+      "ar": "أَنَا بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ",
+      "en": "I am well, praise be to Allah.",
+      "audio": "g1u1-d04.mp3"
+    }
+  ],
+  "speak": [
+    {
+      "ar": "كَيْفَ حَالُكَ؟",
+      "en": "How are you? Answer aloud.",
+      "audio": "g1u1-d03.mp3"
+    }
+  ],
+  "writing": {
+    "copy": [
+      {
+        "ar": "السَّلَامُ عَلَيْكُمْ"
+      }
+    ],
+    "build": [
+      {
+        "words": [
+          "السَّلَامُ",
+          "عَلَيْكُمْ"
+        ]
+      },
+      {
+        "words": [
+          "أَهْلًا",
+          "وَسَهْلًا"
+        ]
+      }
+    ],
+    "dictation": [
+      {
+        "ar": "أَهْلًا وَسَهْلًا",
+        "audio": "g1u1-d02.mp3"
+      }
+    ]
+  },
+  "check": [
+    {
+      "ar": "أَيُّ كَلِمَةٍ تَعْنِي «welcome»؟",
+      "en": "Which word means welcome?",
+      "options": [
+        {
+          "ar": "أَهْلًا وَسَهْلًا",
+          "ok": true
+        },
+        {
+          "ar": "كَيْفَ حَالُكَ؟"
+        }
+      ]
+    },
+    {
+      "ar": "أَيُّ كَلِمَةٍ تَعْنِي «how are you»؟",
+      "en": "Which word means how are you?",
+      "options": [
+        {
+          "ar": "السَّلَامُ عَلَيْكُمْ"
+        },
+        {
+          "ar": "كَيْفَ حَالُكَ؟",
+          "ok": true
+        }
+      ]
+    }
+  ]
+}

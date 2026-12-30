@@ -26,12 +26,14 @@
 .us-opt.bad{border-color:#d32f2f;animation:usshake .3s}
 @keyframes usshake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
 .us-note{font-size:15px;color:#0b6b52;font-weight:bold;margin:6px 0 0}
-.us-note .ar{font-size:20px}
+.us-note .ar{font-size:20px;unicode-bidi:isolate}
 .us-canvas{position:relative;width:100%;height:150px;background:#fff;border:2px solid #e6dfc9;border-radius:12px;margin:0 0 8px;touch-action:none;overflow:hidden}
 .us-canvas canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
 .us-canvas .rule{position:absolute;inset:0;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 36px,#e9e4d4 36px,#e9e4d4 38px);pointer-events:none}
 .us-model{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(20px,5.4vw,27px);color:#0b6b52;direction:rtl;text-align:right;line-height:1.7;margin:0 0 6px}
 .us-model.hide{visibility:hidden}
+.us-text.hide{display:none}
+.us-sub.hide{display:none}
 .us-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 10px}
 .us-btn{border:2px solid #e6dfc9;background:#fff;color:#092b24;font:600 14px Arial,sans-serif;padding:9px 12px;border-radius:11px;cursor:pointer;min-height:44px}
 .us-btn.on{background:#092b24;color:#faf8f1;border-color:#092b24}
@@ -69,6 +71,83 @@
     s.appendChild(h); return s;
   }
   function note(en,ar){ var p=el("p","us-note",en+" "); var a=el("span","ar",ar); a.setAttribute("lang","ar"); a.setAttribute("dir","rtl"); p.appendChild(a); return p; }
+
+  /* a ruled writing box the child writes in with a finger: no keyboard anywhere */
+  function writeBox(){
+    var w=el("div","us-canvas"); w.appendChild(el("div","rule"));
+    var c=document.createElement("canvas"); w.appendChild(c);
+    var ctx=c.getContext("2d"), drawing=false, last=null;
+    function fit(){ var r=w.getBoundingClientRect(), d=Math.min(3,Math.max(1,window.devicePixelRatio||1));
+      c.width=Math.round(r.width*d); c.height=Math.round(r.height*d); }
+    setTimeout(fit,60); window.addEventListener("resize", fit);
+    function pos(e){ var r=c.getBoundingClientRect(); return [(e.clientX-r.left)*c.width/r.width,(e.clientY-r.top)*c.height/r.height]; }
+    c.addEventListener("pointerdown", function(e){ e.preventDefault(); c.setPointerCapture(e.pointerId); drawing=true; last=pos(e); });
+    c.addEventListener("pointermove", function(e){ if(!drawing) return; e.preventDefault();
+      var p=pos(e); ctx.strokeStyle="#0b6b52"; ctx.lineWidth=Math.max(2,c.width/140); ctx.lineCap="round";
+      ctx.beginPath(); ctx.moveTo(last[0],last[1]); ctx.lineTo(p[0],p[1]); ctx.stroke(); last=p; });
+    ["pointerup","pointercancel","pointerleave"].forEach(function(t){ c.addEventListener(t, function(){drawing=false;}); });
+    w.__clear=function(){ ctx.clearRect(0,0,c.width,c.height); };
+    return w;
+  }
+
+  /* --- listening comprehension: a short passage, then questions on it --- */
+  if(D.listening && ((D.listening.questions||[]).length || D.listening.audio)){
+    var L=D.listening;
+    var s0=part("Listen and understand","فَهْمُ الْمَسْمُوعِ");
+    var rowL=el("div","us-row");
+    if(L.audio) rowL.appendChild(playBtn(L.audio));
+    var again=el("button","us-btn","Play it again"); again.type="button";
+    if(L.audio) again.addEventListener("click", function(){ play(L.audio); });
+    rowL.appendChild(again);
+    var wordsBox=el("div","us-text hide",L.ar||"");
+    var wordsEn=el("p","us-sub hide",L.en||"");
+    if(L.ar){
+      var wordsShown=false;
+      var showWords=el("button","us-btn","Show the words"); showWords.type="button";
+      rowL.appendChild(showWords);
+      showWords.addEventListener("click", function(){
+        wordsShown=!wordsShown;
+        wordsBox.classList.toggle("hide", !wordsShown);
+        if(L.en) wordsEn.classList.toggle("hide", !wordsShown);
+        showWords.textContent = wordsShown ? "Hide the words" : "Show the words";
+        showWords.classList.toggle("on", wordsShown);
+      });
+    }
+    s0.appendChild(rowL);
+    if(L.ar) s0.appendChild(wordsBox);
+    if(L.en) s0.appendChild(wordsEn);
+    var rightL=0, askedL=0;
+    if((L.questions||[]).some(function(q){ return q.write; }))
+      s0.appendChild(el("p","us-note","Write your answer, then show the answer to check it."));
+    (L.questions||[]).forEach(function(q){
+      var box=el("div","us-q"); var p=el("p",null,q.ar); if(q.en){ p.appendChild(el("span","en",q.en)); }
+      box.appendChild(p);
+      if(q.write){
+        askedL++;
+        var wb=writeBox(); box.appendChild(wb);
+        var row=el("div","us-row");
+        var rev=el("button","us-btn","Show the answer"); rev.type="button";
+        var ans=el("div","us-model hide",q.answer||"");
+        rev.addEventListener("click", function(){ ans.classList.toggle("hide");
+          rev.textContent=ans.classList.contains("hide")?"Show the answer":"Hide the answer"; });
+        var clr=el("button","us-btn","Clear"); clr.type="button"; clr.addEventListener("click", function(){ wb.__clear(); });
+        row.appendChild(rev); row.appendChild(clr); box.appendChild(row); box.appendChild(ans);
+      } else {
+        (q.options||[]).forEach(function(o){
+          var b=el("button","us-opt",o.ar); b.type="button";
+          b.addEventListener("click", function(){
+            if(box.dataset.done) return;
+            if(o.ok){ b.classList.add("done"); box.dataset.done="1"; rightL++;
+              box.appendChild(note("Right.","صَحِيح.")); }
+            else { b.classList.add("bad"); setTimeout(function(){b.classList.remove("bad");},450); }
+          });
+          box.appendChild(b);
+        });
+      }
+      s0.appendChild(box);
+    });
+    body.appendChild(s0);
+  }
 
   /* --- passage and its questions --- */
   if(D.passage && D.passage.ar){
@@ -121,22 +200,6 @@
   if(D.writing){
     var s4=part("Write","اكْتُبْ");
     var W=D.writing;
-    function writeBox(){
-      var w=el("div","us-canvas"); w.appendChild(el("div","rule"));
-      var c=document.createElement("canvas"); w.appendChild(c);
-      var ctx=c.getContext("2d"), drawing=false, last=null;
-      function fit(){ var r=w.getBoundingClientRect(), d=Math.min(3,Math.max(1,window.devicePixelRatio||1));
-        c.width=Math.round(r.width*d); c.height=Math.round(r.height*d); }
-      setTimeout(fit,60); window.addEventListener("resize", fit);
-      function pos(e){ var r=c.getBoundingClientRect(); return [(e.clientX-r.left)*c.width/r.width,(e.clientY-r.top)*c.height/r.height]; }
-      c.addEventListener("pointerdown", function(e){ e.preventDefault(); c.setPointerCapture(e.pointerId); drawing=true; last=pos(e); });
-      c.addEventListener("pointermove", function(e){ if(!drawing) return; e.preventDefault();
-        var p=pos(e); ctx.strokeStyle="#0b6b52"; ctx.lineWidth=Math.max(2,c.width/140); ctx.lineCap="round";
-        ctx.beginPath(); ctx.moveTo(last[0],last[1]); ctx.lineTo(p[0],p[1]); ctx.stroke(); last=p; });
-      ["pointerup","pointercancel","pointerleave"].forEach(function(t){ c.addEventListener(t, function(){drawing=false;}); });
-      w.__clear=function(){ ctx.clearRect(0,0,c.width,c.height); };
-      return w;
-    }
     (W.copy||[]).forEach(function(it){
       var h=el("p","us-h","Copy it "); var a=el("span","ar","اُنْسَخْ"); a.setAttribute("lang","ar"); a.setAttribute("dir","rtl"); h.appendChild(a);
       s4.appendChild(h);
