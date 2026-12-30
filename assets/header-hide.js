@@ -112,7 +112,7 @@
       if(el.tagName==="A"){links.appendChild(el.cloneNode(true));continue;}
       if(el.classList&&el.classList.contains("ndrop")){
         var mainA=el.querySelector("a");
-        var lab=mainA?((mainA.textContent||"").trim()||mainA.getAttribute("data-en")||""):"";
+        var lab=mainA?((LANG.indexOf("ar")===0?(mainA.getAttribute("data-ar")||mainA.textContent):(mainA.textContent||mainA.getAttribute("data-en")))||"").trim():"";
         if(el.classList.contains("nmore"))lab=(LANG.indexOf("ar")===0?"\u0627\u0644\u0645\u0632\u064a\u062f":"More");
         if(lab)group(el,lab);
       }
