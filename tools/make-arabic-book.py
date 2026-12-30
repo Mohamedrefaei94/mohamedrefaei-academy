@@ -78,8 +78,16 @@ main.book{max-width:900px;margin:0 auto;padding:22px 4% 90px}
 .rel-btn .rel-ar{display:block;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:22px;line-height:1.5;font-weight:400;margin-top:3px;direction:rtl}
 .rel-btn[aria-disabled="true"]{background:#3f5b52;border-color:#3f5b52;color:#cfe4d8;cursor:default}
 .rel-note{font-size:14px;color:#cfe4d8;margin:10px 0 0;line-height:1.7}
+.rel-note .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:18px;color:#eaf5ef;direction:rtl;unicode-bidi:isolate;display:inline-block;line-height:1.7}
 @media(min-width:760px){ .page-wrap{border-radius:16px} }
 """
+
+REL_NOTE_SOON = ("The lesson is coming soon. For now this opens the section. "
+                  '<span class="ar" lang="ar" dir="rtl">'
+                  'الدَّرْسُ قَرِيبًا، وَهَذَا يَفْتَحُ الْقِسْمَ الْآنَ.</span>')
+REL_NOTE_LIVE = ("After the Arabic lesson, one short lesson in your religion. "
+                  '<span class="ar" lang="ar" dir="rtl">'
+                  'بَعْدَ دَرْسِ الْعَرَبِيَّةِ: دَرْسٌ قَصِيرٌ فِي دِينِكَ.</span>')
 
 REL_JS = """
 (function(){
@@ -88,10 +96,10 @@ REL_JS = """
   var url = btn.getAttribute("data-religion");
   if (!url) return;
   var note = document.getElementById("relNote");
+  var NOTE_LIVE = %s;
   function live(){
     btn.setAttribute("href", url);
-    btn.removeAttribute("aria-disabled");
-    if (note) note.textContent = "After the Arabic lesson, one short lesson in your religion.";
+    if (note) note.innerHTML = NOTE_LIVE;
   }
   function probe(){
     try {
@@ -109,7 +117,7 @@ REL_JS = """
     io.observe(btn);
   } else { probe(); }
 })();
-"""
+""" % repr(REL_NOTE_LIVE).replace("\\", "\\\\")
 
 BOOK_JS = """
 (function(){
@@ -295,14 +303,15 @@ def render(unit, pages, canonical, base, total):
     if lesson_no:
         section = religion.get("section") or "muslim-child"
         rel_url = "/islamic/%s/lesson-%02d/" % (section, int(lesson_no))
+        rel_section = "/islamic/%s/" % section
         rel_ar = religion.get("titleAr") or "مَا لَا يَسَعُ الطِّفْلَ الْمُسْلِمَ جَهْلُهُ"
         out.append('<div class="rel-card">'
-                   '<a class="rel-btn" id="relBtn" aria-disabled="true" data-religion="%s">'
+                   '<a class="rel-btn" id="relBtn" href="%s" data-religion="%s">'
                    '<span><span class="rel-lbl">Next: Lesson %d in your religion'
                    ' <span aria-hidden="true">&#8594;</span></span>'
                    '<span class="rel-ar" lang="ar" dir="rtl">%s</span></span>'
-                   '</a><p class="rel-note" id="relNote">Coming soon. This lesson is not published yet.</p></div>\n'
-                   % (esc(rel_url), int(lesson_no), esc(rel_ar)))
+                   '</a><p class="rel-note" id="relNote">%s</p></div>\n'
+                   % (esc(rel_section), esc(rel_url), int(lesson_no), esc(rel_ar), REL_NOTE_SOON))
 
     out.append('<audio id="unit-audio" preload="none"></audio>\n</main>\n')
 
