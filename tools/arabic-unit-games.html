@@ -38,6 +38,18 @@
 .ug-built div{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(18px,4.8vw,25px);color:#0b6b52;direction:rtl;text-align:right;line-height:1.5}
 .ug-big{max-width:420px;margin:0 auto 12px;border:3px solid #e6dfc9;border-radius:14px;background:#fff;padding:6px}
 .ug-big img{width:100%;display:block;border-radius:10px}
+.ug-connect{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}
+.ug-connect .ug-col{display:flex;flex-direction:column;gap:10px}
+.ug-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.ug-lines line{stroke:#2e9e4f;stroke-width:4;stroke-linecap:round}
+.ug-slots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;direction:rtl;margin:0 0 14px;min-height:64px;padding:8px;border:2px dashed #cfc7ae;border-radius:12px;background:#fff}
+.ug-slot{min-width:46px;min-height:52px;display:flex;align-items:center;justify-content:center;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(22px,6vw,32px);color:#0b6b52;border-bottom:2px solid #e6dfc9;padding:0 4px}
+.ug-tiles{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;direction:rtl}
+.ug-tile{min-width:56px;min-height:56px;border:3px solid #e6dfc9;border-radius:14px;background:#fff;color:#092b24;font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(24px,6.4vw,34px);cursor:pointer;padding:2px 10px;line-height:1.2}
+.ug-tile.on{border-color:#d6ad58;box-shadow:0 0 0 3px #d6ad5855}
+.ug-tile.done{visibility:hidden}
+.ug-tile.bad{border-color:#d32f2f;animation:ugshake .3s}
+.ug-word-guide{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:clamp(26px,7vw,38px);color:#cfd6d2;direction:rtl;text-align:center;margin:0 0 10px;line-height:1.6}
 .ug-hint{font-size:14px;color:#6b7a72;margin:10px 0 0;text-align:center;line-height:1.6}
 .ug-hint .ar{font-family:"Scheherazade New","Amiri","Traditional Arabic","Geeza Pro",serif;font-size:18px;color:#0b6b52;direction:rtl;unicode-bidi:isolate}
 </style>
@@ -177,10 +189,99 @@
     panel.appendChild(row);
   }
 
+
+  /* 5. connect: draw a line between each word and its picture */
+  function gameConnect(){
+    panel.innerHTML="";
+    var p=el("p","ug-say","Join each word to its picture. Tap the word, then its picture. ");
+    var a=el("span","ar","صِلْ كُلَّ كَلِمَةٍ بِصُورَتِهَا: اضْغَطْ عَلَى الْكَلِمَةِ ثُمَّ عَلَى الصُّورَةِ.");
+    a.setAttribute("lang","ar"); a.setAttribute("dir","rtl"); p.appendChild(a); panel.appendChild(p);
+    var wrap=el("div","ug-connect");
+    var svg=document.createElementNS("http://www.w3.org/2000/svg","svg");
+    svg.setAttribute("class","ug-lines"); wrap.appendChild(svg);
+    var colW=el("div","ug-col"), colP=el("div","ug-col");
+    var picked=null, left=words.length;
+    shuffle(words).forEach(function(w){
+      var b=el("button","ug-word",w.ar); b.type="button"; b.dataset.key=w.ar;
+      b.setAttribute("lang","ar"); b.setAttribute("dir","rtl");
+      b.addEventListener("click", function(){
+        if(b.classList.contains("done")) return;
+        if(picked) picked.classList.remove("on");
+        picked=b; b.classList.add("on");
+      });
+      colW.appendChild(b);
+    });
+    shuffle(words).forEach(function(w){
+      var b=el("button","ug-pic"); b.type="button"; b.dataset.key=w.ar; b.appendChild(img(w.img));
+      b.addEventListener("click", function(){
+        if(b.classList.contains("done")) return;
+        if(!picked){ flash(b); return; }
+        if(picked.dataset.key===b.dataset.key){
+          picked.classList.add("done"); b.classList.add("done");
+          line(picked,b); picked.classList.remove("on"); picked=null; left--;
+          if(!left) panel.appendChild(done("Well done!","أَحْسَنْتَ!"));
+        } else { flash(picked); flash(b); picked.classList.remove("on"); picked=null; }
+      });
+      colP.appendChild(b);
+    });
+    wrap.appendChild(colW); wrap.appendChild(colP);
+    panel.appendChild(wrap);
+    function line(a1,b1){
+      var r=wrap.getBoundingClientRect(), ra=a1.getBoundingClientRect(), rb=b1.getBoundingClientRect();
+      svg.setAttribute("viewBox", "0 0 "+r.width+" "+r.height);
+      var l=document.createElementNS("http://www.w3.org/2000/svg","line");
+      l.setAttribute("x1", ra.left-r.left+(ra.width/2)); l.setAttribute("y1", ra.top-r.top+(ra.height/2));
+      l.setAttribute("x2", rb.left-r.left+(rb.width/2)); l.setAttribute("y2", rb.top-r.top+(rb.height/2));
+      svg.appendChild(l);
+    }
+  }
+
+  /* 6. letters: tap the letters in the right order to build the word */
+  function gameLetters(){
+    panel.innerHTML="";
+    var p=el("p","ug-say","Tap the letters in the right order to build the word. ");
+    var a=el("span","ar","اضْغَطْ عَلَى الْحُرُوفِ بِالتَّرْتِيبِ لِتُكَوِّنَ الْكَلِمَةَ.");
+    a.setAttribute("lang","ar"); a.setAttribute("dir","rtl"); p.appendChild(a); panel.appendChild(p);
+    function clusters(t){ return t.match(/[\u0621-\u064A][\u064B-\u0652\u0670\u0640]*/g) || [t]; }
+    /* one word, not a whole phrase: take the unit's own single words, 3 to 7 letters */
+    var singles=[];
+    words.forEach(function(x){
+      x.ar.split(/[\s\u060C\u061B\u061F!.,]+/).forEach(function(tok){
+        tok=tok.replace(/[\u0640]/g,"");
+        var n=clusters(tok).length;
+        if(n>=3 && n<=7) singles.push({ar:tok, img:x.img});
+      });
+    });
+    var pool=(singles.length?singles:words).slice();
+    var w=pool[Math.floor(Math.random()*pool.length)] || words[0];
+    var guide=el("p","ug-word-guide",w.ar); guide.setAttribute("lang","ar"); guide.setAttribute("dir","rtl");
+    panel.appendChild(guide);
+    var parts=w.ar.match(/[\u0621-\u064A][\u064B-\u0652\u0670\u0640]*/g) || [w.ar];
+    var slots=el("div","ug-slots"), tiles=el("div","ug-tiles");
+    var built=[], next=0;
+    parts.forEach(function(){ slots.appendChild(el("span","ug-slot","")); });
+    shuffle(parts.map(function(c,i){return {c:c,i:i};})).forEach(function(o){
+      var b=el("button","ug-tile",o.c); b.type="button"; b.dataset.i=o.i; b.setAttribute("lang","ar"); b.setAttribute("dir","rtl");
+      b.addEventListener("click", function(){
+        if(b.classList.contains("done")) return;
+        if(o.i===next){
+          b.classList.add("done");
+          slots.children[next].textContent=o.c;
+          next++;
+          if(next===parts.length) panel.appendChild(done("Well done!","أَحْسَنْتَ!"));
+        } else { flash(b); }
+      });
+      tiles.appendChild(b);
+    });
+    panel.appendChild(slots); panel.appendChild(tiles);
+  }
+
   var GAMES=[{k:"match",label:"Word and picture",fn:gameMatch},
              {k:"pairs",label:"Pairs",fn:gamePairs},
              {k:"order",label:"In order",fn:gameOrder},
-             {k:"which",label:"Which word?",fn:gameWhich}];
+             {k:"which",label:"Which word?",fn:gameWhich},
+             {k:"connect",label:"Join",fn:gameConnect},
+             {k:"letters",label:"Letters",fn:gameLetters}];
   GAMES.forEach(function(g,i){
     var b=el("button",null,g.label); b.type="button";
     b.addEventListener("click", function(){
