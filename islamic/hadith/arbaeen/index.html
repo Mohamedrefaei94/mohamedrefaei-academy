@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hadith — Islamic Studies</title>
+<style>
+@font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
+:root{--teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddcd;--soft:#eef3ee}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helvetica,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:26px 5% 70px}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.25;margin:6px 0 4px;color:var(--teal)}
+.ar-name{font-size:20px;color:var(--ink2);margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px;margin:22px 0 10px}
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px 12px;background:#fff;border:1px solid var(--line);border-radius:16px;text-decoration:none;color:var(--teal);text-align:center;transition:border-color .15s,transform .15s}
+.tile:hover{border-color:var(--gold);transform:translateY(-2px)}
+.tile svg{width:46px;height:46px;stroke:var(--teal);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tile b{font-size:16px;font-weight:700;line-height:1.3}
+.tile .tile-ar{font-family:"Scheherazade New",serif;font-size:19px;line-height:1.2;color:var(--ink2)}
+.tile .badge{font-size:12px;color:var(--ink2);background:var(--soft);border-radius:999px;padding:2px 9px}
+.tile .badge.live{background:var(--teal);color:#fff}
+.rows{list-style:none;padding:0;margin:18px 0}
+.rows li{display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+.rows .n{width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;font:700 15px/34px Arial;text-align:center}
+.rows a{color:var(--teal);text-decoration:none;font-weight:700;font-size:18px}
+.rows a:hover{text-decoration:underline}
+.rows .ar{display:block;font-family:"Scheherazade New",serif;font-size:20px;color:var(--ink2);direction:rtl;text-align:right;margin-top:4px}
+.rows li.unit-head{border-bottom:0;padding:22px 0 4px}
+.rows li.unit-head b{font-size:19px;color:var(--gold)}
+.rows .soon{font-size:13px;color:#8a7b52;background:#f4ecd8;border-radius:999px;padding:1px 9px;margin-left:8px}
+.rows .plain{font-weight:700;font-size:18px;color:var(--ink)}
+.cta{display:inline-block;margin:8px 0 0;padding:11px 18px;border-radius:12px;background:var(--gold);color:var(--teal);font-weight:700;text-decoration:none}
+.note{color:var(--ink2);font-size:16px;margin:10px 0 0}
+.note a{color:var(--teal)}
+.back{display:inline-block;margin:0 0 6px;color:var(--teal);text-decoration:none;font-weight:700}
+@media(max-width:640px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.tile{padding:20px 10px}.tile svg{width:40px;height:40px}.rows li{grid-template-columns:38px 1fr}.rows .n{width:30px;height:30px;line-height:30px;font-size:14px}}
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-180-v2.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#092b24">
+<style>
+/* ---- the site header, kept apart from the page's own styles ---- */
+header.site{background:#092b24;color:#fff;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;position:relative;z-index:10}
+header.site .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#d6ad58;font-weight:bold;font-size:22px;line-height:1}
+header.site .logo-mark{height:52px;width:52px;border-radius:50%;object-fit:cover;background:#0d3a30}
+header.site .logo-text{display:flex;flex-direction:column;line-height:1.02;gap:2px}
+header.site .logo-text .lg-title{font-size:.80em;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
+header.site .logo-text .lg-name{font-family:"Great Vibes","Segoe Script","Brush Script MT",cursive;font-size:1.12em;font-weight:400;color:#d6ad58;direction:ltr}
+header.site nav{position:static;display:flex;gap:14px;flex-wrap:wrap;align-items:center;background:none;border:0;margin:0;padding:0;overflow:visible;justify-content:center}
+header.site nav a{color:#fff;text-decoration:none;font-size:16px;background:none;border:0;border-radius:0;padding:0;white-space:nowrap}
+header.site nav a:hover{color:#d6ad58}
+header.site .lang-btn{background:#d6ad58;color:#092b24;border:0;border-radius:9px;padding:8px 14px;font-weight:bold;font-size:15px;cursor:pointer;font-family:inherit}
+@media(max-width:640px){
+  header.site{padding:12px 5%;justify-content:center;text-align:center}
+  header.site .logo{font-size:15px;gap:8px}
+  header.site .logo-mark{height:38px;width:38px;flex:0 0 38px}
+  header.site .logo-text .lg-title{font-size:11px;letter-spacing:.09em;white-space:nowrap}
+  header.site .logo-text .lg-name{font-size:15px;white-space:nowrap}
+  header.site nav a{font-size:14px}
+  header.site nav{gap:10px}
+}
+</style>
+<style id="rtl-fix">html{overflow-x:hidden;background:#092b24;scrollbar-width:thin;scrollbar-color:#d6ad58 #092b24}body{overflow-x:hidden}::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-track{background:#092b24}::-webkit-scrollbar-thumb{background:#d6ad58;border-radius:8px}::-webkit-scrollbar-corner{background:#092b24}header,header.site{width:100%;max-width:none}</style></head>
+<body>
+<header class="site">
+  <a class="logo" href="/#home" aria-label="Imam Mohamed Refaei - home">
+    <img class="logo-mark" src="/assets/logo-mark.webp" alt="" width="512" height="512">
+    <span class="logo-text"><span class="lg-name">Imam Mohamed Refaei</span></span>
+  </a>
+  <nav>
+    <a href="/islamic">Islamic Studies</a>
+    <a href="/arabic">Learn Arabic</a>
+    <a href="/books">Library</a>
+    <a href="/games">Games</a>
+    <a href="/#contact">Contact</a>
+    <button class="lang-btn" onclick="location.href='/'">Home</button>
+  </nav>
+</header>
+
+<div class="wrap">
+<a class="back" href="/islamic/hadith">← Hadith</a>
+<h1>The Forty Hadith of an-Nawawi</h1>
+<p class="ar-name" lang="ar" dir="rtl">الأربعون النووية</p>
+<p class="note">The forty-two hadiths collected by Imam an-Nawawi, each one a great principle of the religion. 0 published so far; the rest are marked Soon.</p>
+<ol class="rows">
+<li><span class="n">1</span><span><span class="plain">Hadith 1</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">إنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ …</span></span></li>
+<li><span class="n">2</span><span><span class="plain">Hadith 2</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">بَيْنَمَا نَحْنُ جُلُوسٌ عِنْدَ رَسُولِ اللَّهِ ﷺ ذَاتَ يَوْمٍ …</span></span></li>
+<li><span class="n">3</span><span><span class="plain">Hadith 3</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ …</span></span></li>
+<li><span class="n">4</span><span><span class="plain">Hadith 4</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">إنَّ أَحَدَكُمْ يُجْمَعُ خَلْقُهُ فِي بَطْنِ أُمِّهِ أَرْبَعِينَ يَوْمًا …</span></span></li>
+<li><span class="n">5</span><span><span class="plain">Hadith 5</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ …</span></span></li>
+<li><span class="n">6</span><span><span class="plain">Hadith 6</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">إنَّ الْحَلَالَ بَيِّنٌ، وَإِنَّ الْحَرَامَ بَيِّنٌ، وَبَيْنَهُمَا أُمُورٌ مُشْتَبِهَاتٌ …</span></span></li>
+<li><span class="n">7</span><span><span class="plain">Hadith 7</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">الدِّينُ النَّصِيحَةُ …</span></span></li>
+<li><span class="n">8</span><span><span class="plain">Hadith 8</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَشْهَدُوا أَنْ لَا إِلَهَ …</span></span></li>
+<li><span class="n">9</span><span><span class="plain">Hadith 9</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">مَا نَهَيْتُكُمْ عَنْهُ فَاجْتَنِبُوهُ، وَمَا أَمَرْتُكُمْ بِهِ فَأْتُوا مِنْهُ …</span></span></li>
+<li><span class="n">10</span><span><span class="plain">Hadith 10</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">إنَّ اللَّهَ طَيِّبٌ لَا يَقْبَلُ إلَّا طَيِّبًا، وَإِنَّ اللَّهَ …</span></span></li>
+<li><span class="n">11</span><span><span class="plain">Hadith 11</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">دَعْ مَا يَرِيبُكَ إِلَى مَا لَا يَرِيبُكَ …</span></span></li>
+<li><span class="n">12</span><span><span class="plain">Hadith 12</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">مِنْ حُسْنِ إسْلَامِ الْمَرْءِ تَرْكُهُ مَا لَا يَعْنِيهِ …</span></span></li>
+<li><span class="n">13</span><span><span class="plain">Hadith 13</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ …</span></span></li>
+<li><span class="n">14</span><span><span class="plain">Hadith 14</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ [ يشهد أن لا …</span></span></li>
+<li><span class="n">15</span><span><span class="plain">Hadith 15</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ …</span></span></li>
+<li><span class="n">16</span><span><span class="plain">Hadith 16</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">لَا تَغْضَبْ …</span></span></li>
+<li><span class="n">17</span><span><span class="plain">Hadith 17</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">إِنَّ اللَّهَ كَتَبَ الْإِحْسَانَ عَلَى كُلِّ شَيْءٍ …</span></span></li>
+<li><span class="n">18</span><span><span class="plain">Hadith 18</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ …</span></span></li>
+<li><span class="n">19</span><span><span class="plain">Hadith 19</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">احْفَظِ اللَّهَ يَحْفَظْكَ …</span></span></li>
+<li><span class="n">20</span><span><span class="plain">Hadith 20</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">إنَّ مِمَّا أَدْرَكَ النَّاسُ مِنْ كَلَامِ النُّبُوَّةِ الْأُولَى: إذَا …</span></span></li>
+<li><span class="n">21</span><span><span class="plain">Hadith 21</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">قُلْت: يَا رَسُولَ اللَّهِ! قُلْ لِي فِي الْإِسْلَامِ قَوْلًا …</span></span></li>
+<li><span class="n">22</span><span><span class="plain">Hadith 22</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">أَنَّ رَجُلًا سَأَلَ رَسُولَ اللَّهِ ﷺ فَقَالَ: أَرَأَيْت إذَا …</span></span></li>
+<li><span class="n">23</span><span><span class="plain">Hadith 23</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">الطَّهُورُ شَطْرُ الْإِيمَانِ، وَالْحَمْدُ لِلَّهِ تَمْلَأُ الْمِيزَانَ، وَسُبْحَانَ اللَّ …</span></span></li>
+<li><span class="n">24</span><span><span class="plain">Hadith 24</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">يَا عِبَادِي: إنِّي حَرَّمْت الظُّلْمَ عَلَى نَفْسِي، وَجَعَلْته بَيْنَكُمْ …</span></span></li>
+<li><span class="n">25</span><span><span class="plain">Hadith 25</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">أَنَّ نَاسًا مِنْ أَصْحَابِ رَسُولِ اللَّهِ ﷺ قَالُوا لِلنَّبِيِّ …</span></span></li>
+<li><span class="n">26</span><span><span class="plain">Hadith 26</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">كُلُّ سُلَامَى مِنْ النَّاسِ عَلَيْهِ صَدَقَةٌ، كُلَّ يَوْمٍ تَطْلُعُ …</span></span></li>
+<li><span class="n">27</span><span><span class="plain">Hadith 27</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">الْبِرُّ حُسْنُ الْخُلُقِ، وَالْإِثْمُ مَا حَاكَ فِي صَدْرِك، وَكَرِهْت …</span></span></li>
+<li><span class="n">28</span><span><span class="plain">Hadith 28</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">وَعَظَنَا رَسُولُ اللَّهِ ﷺ مَوْعِظَةً وَجِلَتْ مِنْهَا الْقُلُوبُ، وَذَ …</span></span></li>
+<li><span class="n">29</span><span><span class="plain">Hadith 29</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">لَقَدْ سَأَلْت عَنْ عَظِيمٍ، وَإِنَّهُ لَيَسِيرٌ عَلَى مَنْ يَسَّرَهُ …</span></span></li>
+<li><span class="n">30</span><span><span class="plain">Hadith 30</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">إنَّ اللَّهَ تَعَالَى فَرَضَ فَرَائِضَ فَلَا تُضَيِّعُوهَا، وَحَدَّ حُدُودًا …</span></span></li>
+<li><span class="n">31</span><span><span class="plain">Hadith 31</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">ازْهَدْ فِي الدُّنْيَا يُحِبَّك اللهُ، وَازْهَدْ فِيمَا عِنْدَ النَّاسِ …</span></span></li>
+<li><span class="n">32</span><span><span class="plain">Hadith 32</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">لَا ضَرَرَ وَلَا ضِرَارَ …</span></span></li>
+<li><span class="n">33</span><span><span class="plain">Hadith 33</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">لَوْ يُعْطَى النَّاسُ بِدَعْوَاهُمْ لَادَّعَى رِجَالٌ أَمْوَالَ قَوْمٍ وَدِمَاءَهُمْ …</span></span></li>
+<li><span class="n">34</span><span><span class="plain">Hadith 34</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">مَنْ رَأَى مِنْكُمْ مُنْكَرًا فَلْيُغَيِّرْهُ بِيَدِهِ، فَإِنْ لَمْ يَسْتَطِعْ …</span></span></li>
+<li><span class="n">35</span><span><span class="plain">Hadith 35</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">لَا تَحَاسَدُوا، وَلَا تَنَاجَشُوا، وَلَا تَبَاغَضُوا، وَلَا تَدَابَرُوا، وَلَا …</span></span></li>
+<li><span class="n">36</span><span><span class="plain">Hadith 36</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا نَفَّسَ …</span></span></li>
+<li><span class="n">37</span><span><span class="plain">Hadith 37</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">إنَّ اللَّهَ كَتَبَ الْحَسَنَاتِ وَالسَّيِّئَاتِ، ثُمَّ بَيَّنَ ذَلِكَ، فَمَنْ …</span></span></li>
+<li><span class="n">38</span><span><span class="plain">Hadith 38</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">مَنْ عَادَى لِي وَلِيًّا فَقْد آذَنْتهُ بِالْحَرْبِ، وَمَا تَقَرَّبَ …</span></span></li>
+<li><span class="n">39</span><span><span class="plain">Hadith 39</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">إنَّ اللَّهَ تَجَاوَزَ لِي عَنْ أُمَّتِي الْخَطَأَ وَالنِّسْيَانَ وَمَا …</span></span></li>
+<li><span class="n">40</span><span><span class="plain">Hadith 40</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">كُنْ فِي الدُّنْيَا كَأَنَّك غَرِيبٌ أَوْ عَابِرُ سَبِيلٍ …</span></span></li>
+<li><span class="n">41</span><span><span class="plain">Hadith 41</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يَكُونَ هَوَاهُ تَبَعًا لِمَا جِئْتُ …</span></span></li>
+<li><span class="n">42</span><span><span class="plain">Hadith 42</span> <span class="soon">Soon</span><span class="ar" lang="ar" dir="rtl">يَا ابْنَ آدَمَ! إِنَّكَ مَا دَعَوْتنِي وَرَجَوْتنِي غَفَرْتُ لَك …</span></span></li>
+</ol>
+</div>
+<script src="/assets/header-nav.js" defer></script>
+<script src="/assets/install-app.js?v=fa0ef0d5" defer></script>
+</body>
+</html>
