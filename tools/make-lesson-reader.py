@@ -82,7 +82,7 @@ CSS = """
 
 JS = """
 (function(){
-  var PAGES=%s, HITS=%s, PAGE_AUDIO=%s, AUDIO="%s", PFX="%s";
+  var PAGES=%s, HITS=%s, PAGE_AUDIO=%s, AUDIO="%s", PFX="%s", ALT="%s";
   var i=0, cur=null, aud=null, queue=[], qOn=false, probed={};
   var pg=document.getElementById("pg"), box=document.getElementById("hits"),
       wrap=document.getElementById("wrap"), num=document.getElementById("num"), prev=document.getElementById("prev"),
@@ -101,7 +101,7 @@ JS = """
   }
   function draw(){
     stopAll();
-    var want=PAGES[i]; pg.alt="Lesson 1, page "+(i+1);
+    var want=PAGES[i]; pg.alt=ALT+" page "+(i+1);
     if(pg.getAttribute("src")!==want){
       wrap.classList.add("busy");
       var im=new Image();
@@ -167,6 +167,8 @@ def main():
     ap.add_argument("--title-en", required=True)
     ap.add_argument("--crumb", required=True, help="Label|/href of the section")
     ap.add_argument("--lesson", default="1")
+    ap.add_argument("--alt-label", default=None,
+                    help='Label used for the page image alt text, e.g. "Unit 7" or "Lesson 4"')
     ap.add_argument("--canonical", default=None)
     ap.add_argument("--out", default=None)
     ap.add_argument("--audio-base", default="audio/",
@@ -228,9 +230,10 @@ def main():
                '<button class="navbtn" id="next" type="button" aria-label="Next page">Next &#8250;</button>'
                '<button class="playpage" id="playPage" type="button" aria-pressed="false">Play the page</button>'
                '%s</div>\n' % (len(pages), dl_html))
-    doc.append('<div class="wrap" id="wrap"><img id="pg" src="%s" alt="Lesson %s, page 1">'
+    alt_label = args.alt_label or ("Lesson %s" % args.lesson)
+    doc.append('<div class="wrap" id="wrap"><img id="pg" src="%s" alt="%s page 1">'
                '<div id="hits"></div><div class="load"><div class="spin"></div></div></div>\n'
-               % (esc(pages[0]), esc(args.lesson)))
+               % (esc(pages[0]), esc(alt_label)))
     cards = []
     if os.path.isfile(pdf_path):
         cards.append('<div class="dl-card"><a class="btn gold dl-btn" href="%s" download="%s">'
@@ -270,7 +273,7 @@ def main():
     doc.append(gen.FOOT)
     doc.append('<script>%s</script>\n' % (JS % (json.dumps(pages), json.dumps(hits, ensure_ascii=False),
                                                   json.dumps(page_audio, ensure_ascii=False),
-                                                  esc(args.audio_base), prefix)))
+                                                  esc(args.audio_base), prefix, esc(alt_label))))
     doc.append('<script defer src="/assets/header-nav.js"></script>\n</body></html>\n')
     open(out_path, "w", encoding="utf-8").write("".join(doc))
     print("wrote %s (%d pages, %d cards)" % (out_path, len(pages), sum(len(v) for v in hits.values())))

@@ -144,7 +144,7 @@ main.book{max-width:900px;margin:0 auto;padding:22px 4% 90px}
 <p class="u-topic">My house and my family &middot; <span class="ar" lang="ar" dir="rtl">بَيْتِي وَأُسْرَتِي</span></p>
 <div class="zoomctl" role="group" aria-label="Page size"><button type="button" id="zfit" aria-pressed="false">Fit the page</button><button type="button" id="zbig" aria-pressed="false">Read larger</button></div>
 <div class="reader" id="reader">
-<div class="viewer" id="viewer"><div class="page-wrap"><img id="pageImg" src="/assets/arabic/units/g1u2/p01.jpg" alt="Unit 2, page 1" width="1240" height="1754"><div class="hits" id="hits"></div></div></div>
+<div class="viewer" id="viewer"><div class="page-wrap"><img id="pageImg" src="/assets/arabic/units/g1u2/p01.jpg" alt="Unit 2 — page 1" width="1240" height="1754"><div class="hits" id="hits"></div></div></div>
 <div class="bar"><button class="navbtn" id="prev" type="button" aria-label="Previous page">&#8249; Previous</button><span class="pcount"><span id="pnum">1</span> / 38</span><button class="navbtn" id="next" type="button" aria-label="Next page">Next &#8250;</button></div>
 <p class="hint">Turn the page to go through the book. Tap a speaker in the page to hear the line. On a phone the page opens larger: drag it to move around, or press Fit the page to see it whole. <span class="ar" lang="ar" dir="rtl">اقْلِبِ الصَّفْحَةَ، وَاضْغَطْ عَلَى السَّمَّاعَةِ لِتَسْمَعَ.</span></p>
 </div>
@@ -202,7 +202,7 @@ main.book{max-width:900px;margin:0 auto;padding:22px 4% 90px}
   }
   function draw(){
     img.src = src(cur);
-    img.alt = UNIT_LABEL + ", page " + cur;
+    img.alt = UNIT_LABEL + " — page " + cur;
     pnum.textContent = cur;
     prev.disabled = cur === 1;
     next.disabled = cur === total;
