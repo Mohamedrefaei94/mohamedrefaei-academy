@@ -1,0 +1,313 @@
+#!/usr/bin/env python3
+"""Build a play-first games page from one spec file (Arabic units or religion lessons).
+
+    python3 tools/make-games-page.py <spec.json> <out-dir> [--series unit|lesson] [--back URL]
+
+Every game type is its own game, with three levels that unlock in turn, a round of
+six questions each, stars, and no punishment: a wrong answer shows the right one and
+moves on. No timer. Content comes only from the spec.
+"""
+import json, os, sys, html, random
+
+LABELS = {
+    "fill":   ("أَكْمِلِ الْفَرَاغَ", "Fill the blank"),
+    "word":   ("اخْتَرِ الْكَلِمَةَ", "Choose the word"),
+    "match":  ("صِلِ الْكَلِمَةَ بِمَعْنَاهَا", "Match"),
+    "order":  ("رَتِّبِ الْجُمْلَةَ", "Put it in order"),
+    "letters": ("الْحَرْفُ النَّاقِصُ", "The missing letter"),
+    "odd":    ("الْكَلِمَةُ الدَّخِيلَةُ", "The odd one out"),
+    "tf":     ("صَحّ أَمْ خَطَأ", "True or false"),
+    "listen": ("اسْتَمِعْ وَاخْتَرْ", "Listen and choose"),
+}
+ORDER = ["fill", "word", "match", "order", "letters", "odd", "tf", "listen"]
+LEVELS = ["سَهْل", "مُتَوَسِّط", "صَعِيب"]
+CHARACTERS = ["محمد", "مريم", "الجد", "الجدة"]
+
+CSS = """
+:root{--teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddc9;--ok:#0b6b52;--no:#b4423a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helvetica,sans-serif}
+.book{max-width:900px;margin:0 auto;padding:20px 4% 70px}
+.crumb{font-size:14px;color:#6b7a72;margin:0 0 10px}
+.crumb a{color:var(--ok);text-decoration:none;font-weight:bold}
+h1{font-size:clamp(23px,5vw,30px);color:var(--teal);margin:0 0 2px;unicode-bidi:plaintext}
+h1 .ar{display:block;font-family:"Scheherazade New",serif;font-size:clamp(24px,6vw,32px);color:var(--ok);direction:rtl}
+.hud{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#fffdf6;border:2px solid var(--line);
+  border-radius:14px;padding:10px 14px;margin:14px 0}
+.hud .star{color:var(--gold);font-size:20px}
+.hud .pt{font-weight:bold;color:var(--teal)}
+.hud .badge{margin-inline-start:auto;background:var(--teal);color:var(--gold);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:bold}
+.hud .badge[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.tile{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px;cursor:pointer;text-align:right}
+.tile:hover{border-color:var(--gold)}
+.tile .nm{font-family:"Scheherazade New",serif;font-size:23px;color:var(--teal);direction:rtl;line-height:1.5}
+.tile .en{font-size:13px;color:var(--ink2)}
+.pips{display:flex;gap:6px;margin-top:8px}
+.pip{width:26px;height:8px;border-radius:999px;background:#e6dfc9}
+.pip.on{background:var(--ok)}
+.pip.now{background:var(--gold)}
+.round{display:none}
+.round.on{display:block}
+.topbar{display:flex;align-items:center;gap:10px;margin:0 0 10px;flex-wrap:wrap}
+.back{background:#fff;border:2px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:15px;color:var(--teal);font-weight:bold}
+.dots{display:flex;gap:5px;margin-inline-start:auto}
+.dot{width:10px;height:10px;border-radius:50%;background:#e6dfc9}
+.dot.ok{background:var(--ok)}.dot.now{background:var(--gold)}
+.bubble{display:flex;gap:10px;align-items:flex-start;background:#eef3ee;border-radius:14px;padding:10px 14px;margin:0 0 14px}
+.bubble b{color:var(--teal)}
+.bubble .say{font-size:15px}
+.card{background:#fffdf6;border:2px solid var(--line);border-radius:16px;padding:16px}
+.qar{font-family:"Scheherazade New",serif;font-size:clamp(21px,5vw,26px);line-height:1.9;direction:rtl;text-align:right;margin:0 0 12px}
+input[type=text]{width:100%;font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;padding:10px 12px;
+  border:2px solid var(--line);border-radius:10px;background:#fff;margin:0 0 10px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.opt:hover{border-color:var(--gold)}
+.opt.ok{background:#e7f4ec;border-color:var(--ok)}
+.opt.no{background:#fbeceb;border-color:var(--no)}
+.btn{background:var(--teal);color:var(--gold);border:2px solid var(--teal);border-radius:12px;padding:10px 18px;font-size:16px;font-weight:bold;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--teal)}
+.fb{font-size:16px;font-weight:bold;margin:10px 0 0}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+.fb .en{display:block;font-size:14px;font-weight:normal;color:var(--ink2);margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.chip{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;font-family:"Scheherazade New",serif;font-size:20px}
+.chip.used{opacity:.35}
+.build{min-height:52px;border:2px dashed #d8cfae;border-radius:12px;padding:8px 12px;margin:0 0 10px;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right;background:#fff}
+.match{display:flex;gap:16px;flex-wrap:wrap}
+.match ul{list-style:none;margin:0;padding:0;flex:1 1 180px}
+.match li{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;margin:0 0 8px;cursor:pointer;font-size:18px}
+.match li.ar{font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.match li.sel{border-color:var(--gold)}
+.match li.done{background:#e7f4ec;border-color:var(--ok);cursor:default}
+.pop{position:fixed;inset:0;background:rgba(9,43,36,.55);display:none;align-items:center;justify-content:center;padding:20px}
+.pop.on{display:flex}
+.pop .box{background:#fffdf6;border-radius:20px;padding:26px;text-align:center;max-width:420px}
+.pop h3{margin:0 0 6px;color:var(--teal);font-size:22px}
+.pop .big{font-size:40px;color:var(--gold)}
+"""
+
+JS = r"""
+(function(){
+  var D=window.GAME_DATA;
+  var root=document.getElementById("games"), roundBox=document.getElementById("round");
+  var starsEl=document.getElementById("stars"), ptEl=document.getElementById("pts"), badgeEl=document.getElementById("badge");
+  var state={stars:0,pts:0,done:{}};
+  var cur=null;
+  function norm(s){return (s||"").replace(/[\u064B-\u0652\u0670\u0640]/g,"")
+    .replace(/[\u0623\u0625\u0622]/g,"\u0627").replace(/\u0649/g,"\u064A").replace(/\u0629/g,"\u0647")
+    .replace(/[\u060C\u061B\u061F.,!?]/g,"").replace(/\s+/g," ").trim();}
+  function stripAl(s){return norm(s).replace(/^ال/,"");}
+  function same(a,b){return norm(a)===norm(b)||stripAl(a)===stripAl(b);}
+  function say(who,txt){var w=document.getElementById("say"); w.innerHTML="<b>"+who+"</b> يقول: "+txt;}
+  function upd(){
+    starsEl.textContent=state.stars; ptEl.textContent=state.pts;
+    var total=D.games.length*3, got=0;
+    D.games.forEach(function(g){got+=Object.keys(state.done[g.type]||{}).length;});
+    if(got>=total){badgeEl.hidden=false;badgeEl.textContent="أتممت كل الألعاب";}
+  }
+  function shuffled(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function levels(qs){
+    if(!qs.length) return [[],[],[]];
+    var per=6, out=[[],[],[]];
+    for(var l=0;l<3;l++){
+      var pool=shuffled(qs);
+      while(pool.length<per) pool=pool.concat(shuffled(qs));
+      out[l]=pool.slice(0,Math.min(per,Math.max(qs.length,per)));
+      if(qs.length<per) out[l]=shuffled(qs);
+    }
+    return out;
+  }
+  function tile(g){
+    var done=Object.keys(state.done[g.type]||{}).length;
+    var pips="";
+    for(var l=0;l<3;l++){pips+='<span class="pip '+(l<done?"on":(l===done?"now":""))+'"></span>';}
+    var lab=D.labels[g.type];
+    var el=document.createElement("div");
+    el.className="tile";
+    el.innerHTML='<div class="nm">'+lab[0]+'</div><div class="en">'+lab[1]+'</div><div class="pips">'+pips+'</div>';
+    el.onclick=function(){ if(done>=3){ start(g,2); } else start(g,done); };
+    return el;
+  }
+  function grid(){
+    root.innerHTML=""; roundBox.className="round"; root.style.display="";
+    D.games.forEach(function(g){ root.appendChild(tile(g)); });
+    say("مريم","اختَرْ لُعْبَةً وَنَلْعَبْ مَعًا.");
+  }
+  function start(g,level){
+    var qs=levels(g.items)[level]||[];
+    cur={g:g,level:level,i:0,right:0,qs:qs};
+    root.style.display="none"; roundBox.className="round on";
+    document.getElementById("rname").textContent=D.labels[g.type][0]+" · "+D.levels[level];
+    draw();
+  }
+  function dots(){
+    var d=document.getElementById("dots"); d.innerHTML="";
+    cur.qs.forEach(function(_,i){var s=document.createElement("span");
+      s.className="dot "+(i<cur.i?"ok":(i===cur.i?"now":""));d.appendChild(s);});
+  }
+  function draw(){
+    dots();
+    var box=document.getElementById("qbox");
+    if(cur.i>=cur.qs.length){ finish(); return; }
+    var q=cur.qs[cur.i], t=cur.g.type;
+    var h="";
+    if(t==="fill"||t==="letters"){
+      h='<p class="qar">'+(q.q||"")+'</p><input id="ans" type="text" autocomplete="off" aria-label="answer">'+
+        '<button class="btn" id="go">تَحَقَّقْ</button>';
+    } else if(t==="word"||t==="odd"||t==="listen"){
+      h='<p class="qar">'+(q.q||"")+'</p>';
+      if(t==="listen"){h+='<button class="btn ghost" id="play">شَغِّلِ الصَّوْت</button><div style="height:10px"></div>';}
+      h+='<div class="opts">';
+      q.options.forEach(function(o,i){h+='<button class="opt" data-i="'+i+'">'+o+'</button>';});
+      h+='</div>';
+    } else if(t==="tf"){
+      h='<p class="qar">'+(q.q||"")+'</p><div class="opts"><button class="opt" data-v="صح">صَحّ</button><button class="opt" data-v="خطأ">خَطَأ</button></div>';
+    } else if(t==="order"){
+      var words=(q.q||[]);
+      h='<div class="build" id="build"></div><div class="chips">';
+      shuffled(words).forEach(function(w,i){h+='<span class="chip" data-w="'+w+'">'+w+'</span>';});
+      h+='</div><button class="btn" id="go">تَحَقَّقْ</button>';
+    } else if(t==="match"){
+      var pairs=q.pairs||[];
+      h='<p class="qar">'+(q.prompt_ar||"صِلِ الْكَلِمَةَ بِمَعْنَاهَا")+'</p><div class="match"><ul>';
+      pairs.forEach(function(p,i){h+='<li class="ar" data-side="a" data-pair="'+i+'">'+p.ar+'</li>';});
+      h+='</ul><ul>';
+      shuffled(pairs.map(function(p,i){return {en:p.en,i:i};})).forEach(function(p){h+='<li data-side="b" data-pair="'+p.i+'">'+p.en+'</li>';});
+      h+='</ul></div>';
+    }
+    h+='<p class="fb" id="fb"></p>';
+    box.innerHTML=h;
+    bind(q,t);
+    say(D.chars[cur.i%D.chars.length],"");
+  }
+  function good(msg,en){
+    var fb=document.getElementById("fb");
+    fb.className="fb ok"; fb.innerHTML="ما شاء الله! "+(msg||"")+(en?'<span class="en">'+en+'</span>':"");
+    state.stars++; state.pts+=10; upd();
+    setTimeout(next,1100);
+  }
+  function bad(right,en){
+    var fb=document.getElementById("fb");
+    fb.className="fb no"; fb.innerHTML="الصَّوَاب: "+right+(en?'<span class="en">'+en+'</span>':"");
+    setTimeout(next,1800);
+  }
+  function next(){ cur.i++; draw(); }
+  function bind(q,t){
+    var go=document.getElementById("go");
+    if(go) go.onclick=function(){
+      if(t==="fill"){ var v=document.getElementById("ans").value; same(v,q.answer)?good("",q.answer_en):bad(q.answer,q.answer_en); }
+      else if(t==="letters"){ var v2=document.getElementById("ans").value; same(v2,q.answer)?good(q.word||"",q.answer_en):bad(q.answer,q.answer_en); }
+      else if(t==="order"){ var b=document.getElementById("build").textContent; same(b,q.answer)?good(q.answer,q.answer_en):bad(q.answer,q.answer_en); }
+    };
+    var play=document.getElementById("play");
+    if(play) play.onclick=function(){ if(!q.audio){say("الجد","الصوت لسه ما اتسجلش، اختَرْ مِنَ الْكَلِمَاتِ.");return;}
+      var a=new Audio(D.audio+q.audio); a.play().catch(function(){say("الجد","الصوت لسه ما اتسجلش، اختَرْ مِنَ الْكَلِمَاتِ.");}); };
+    [].forEach.call(document.querySelectorAll(".opt"),function(b){
+      b.onclick=function(){
+        var v=b.dataset.v||b.textContent;
+        if(t==="tf"){ same(v,q.answer)?good(q.answer_en?"":"", q.answer_en):bad(q.answer,q.answer_en); return; }
+        same(v,q.answer)?good("", q.answer_en||""):bad(q.answer,q.answer_en);
+      };
+    });
+    var build=document.getElementById("build");
+    [].forEach.call(document.querySelectorAll(".chip"),function(c){
+      c.onclick=function(){ if(c.classList.contains("used"))return; c.classList.add("used");
+        build.textContent=(build.textContent+" "+c.dataset.w).trim(); };
+    });
+    var selA=null, selB=null;
+    [].forEach.call(document.querySelectorAll(".match li"),function(li){
+      li.onclick=function(){
+        if(li.classList.contains("done"))return;
+        if(!li.classList.contains("sel")){ li.classList.add("sel");
+          if(li.dataset.side==="a"){ if(selA)selA.classList.remove("sel"); selA=li; } else { if(selB)selB.classList.remove("sel"); selB=li; }
+        } else { li.classList.remove("sel"); if(li.dataset.side==="a")selA=null; else selB=null; return; }
+        if(selA&&selB){
+          if(selA.dataset.pair===selB.dataset.pair){ selA.classList.add("done"); selB.classList.add("done");
+            selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            var left=document.querySelectorAll(".match li:not(.done)").length;
+            if(left===0) good("", ""); }
+          else { selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            var fb=document.getElementById("fb"); fb.className="fb no"; fb.textContent="مش متطابقين، جَرِّبْ تاني."; }
+        }
+      };
+    });
+  }
+  function finish(){
+    var key=cur.g.type; state.done[key]=state.done[key]||{}; state.done[key][cur.level]=1;
+    upd();
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">أَحْسَنْت! خَلَّصْتَ الْمُسْتَوَى.</p>'+
+      '<button class="btn" id="again">اِلْعَبْ تاني</button> <button class="btn ghost" id="back">كُلُّ الأَلْعَاب</button>';
+    document.getElementById("again").onclick=function(){ start(cur.g,cur.level); };
+    document.getElementById("back").onclick=grid;
+    var nextL=cur.level+1;
+    if(nextL<3){ box.innerHTML+='<p class="fb ok">فَتَحْتَ مُسْتَوًى جَدِيدًا: '+D.levels[nextL]+'</p>'; }
+    say("محمد","ما شاء الله! ");
+    upd();
+  }
+  document.getElementById("rback").onclick=grid;
+  grid(); upd();
+})();
+"""
+
+
+def esc(v):
+    return html.escape(str(v or ""), quote=True)
+
+
+def build(spec, back, series):
+    games, labels = [], {}
+    for t in ORDER:
+        items = [g for g in spec.get("games", []) if g.get("type") == t]
+        if not items:
+            continue
+        games.append({"type": t, "items": items})
+        labels[t] = LABELS[t]
+    title_en = spec.get("title_en", "")
+    title_ar = spec.get("title_ar", "")
+    data = {"games": games, "labels": labels, "levels": LEVELS, "chars": CHARACTERS,
+            "audio": "/assets/arabic/audio/"}
+    crumb = ('<p class="crumb"><a href="/arabic/children/">Arabic for Children</a> &rsaquo; '
+             '<a href="%s">%s</a> &rsaquo; Games</p>' % (back, esc(title_en))) if series == "unit" else \
+            ('<p class="crumb"><a href="/islamic/muslim-child/">What a Muslim Child Must Know</a> &rsaquo; '
+             '<a href="%s">%s</a> &rsaquo; Games</p>' % (back, esc(title_en)))
+    return ('<!doctype html>\n<html lang="ar" dir="rtl">\n<head>\n<meta charset="utf-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+            '<title>%s — Games</title>\n<link rel="stylesheet" href="/assets/pages.css">\n'
+            '<style>@font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}\n%s</style>\n'
+            '</head>\n<body>\n<main class="book">\n%s\n'
+            '<h1>%s<span class="ar">أَلْعَابٌ</span></h1>\n'
+            '<div class="hud"><span class="star">★</span><span class="pt" id="stars">0</span>'
+            '<span>نجمة</span><span class="pt" id="pts">0</span><span>نقطة</span>'
+            '<span class="badge" id="badge" hidden></span></div>\n'
+            '<div class="bubble"><span>💬</span><span class="say" id="say"></span></div>\n'
+            '<div class="grid" id="games"></div>\n'
+            '<div class="round" id="round"><div class="topbar">'
+            '<button class="back" id="rback">&#8592; كُلُّ الأَلْعَاب</button>'
+            '<span id="rname"></span><span class="dots" id="dots"></span></div>'
+            '<div class="card" id="qbox"></div></div>\n'
+            '<p class="crumb"><a href="%s">&#8592; رجوع</a></p>\n'
+            '</main>\n<script>window.GAME_DATA=%s;</script>\n<script>%s</script>\n</body></html>\n'
+            % (esc(title_en), CSS, crumb, esc(title_en), back,
+               json.dumps(data, ensure_ascii=False), JS))
+
+
+def main():
+    if len(sys.argv) < 3:
+        sys.exit(__doc__)
+    spec = json.load(open(sys.argv[1], encoding="utf-8"))
+    out_dir = sys.argv[2]
+    series = "unit" if "unit" in spec and "lesson" not in spec else "lesson"
+    n = int(spec.get("unit") if series == "unit" else spec["lesson"])
+    back = ("/arabic/children/unit-%d/" % n) if series == "unit" else ("/islamic/muslim-child/lesson-%02d/" % n)
+    os.makedirs(out_dir, exist_ok=True)
+    open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8").write(build(spec, back, series))
+    print("games -> %s" % out_dir)
+
+
+if __name__ == "__main__":
+    main()

@@ -214,7 +214,11 @@ def main():
         n = int(spec["lesson"])
         dest = os.path.join(ROOT, "islamic", "muslim-child", "lesson-%02d" % n)
     made = []
-    for kind in ("read-write", "games"):
+    # the games page is its own generator now (play-first, three levels)
+    import subprocess as _sp
+    _sp.check_call([sys.executable, os.path.join(ROOT, "tools", "make-games-page.py"),
+                    sys.argv[1], os.path.join(dest, "games")])
+    for kind in ("read-write",):
         d = os.path.join(dest, kind)
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(page(spec, kind))
