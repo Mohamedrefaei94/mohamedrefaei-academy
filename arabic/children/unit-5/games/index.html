@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 5 — Nature — Games</title>
+<link rel="stylesheet" href="/assets/pages.css">
+<style>@font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
+
+:root{--teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddc9;--ok:#0b6b52;--no:#b4423a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helvetica,sans-serif}
+.book{max-width:900px;margin:0 auto;padding:20px 4% 70px}
+.crumb{font-size:14px;color:#6b7a72;margin:0 0 10px}
+.crumb a{color:var(--ok);text-decoration:none;font-weight:bold}
+h1{font-size:clamp(23px,5vw,30px);color:var(--teal);margin:0 0 2px;unicode-bidi:plaintext}
+h1 .ar{display:block;font-family:"Scheherazade New",serif;font-size:clamp(24px,6vw,32px);color:var(--ok);direction:rtl}
+.hud{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#fffdf6;border:2px solid var(--line);
+  border-radius:14px;padding:10px 14px;margin:14px 0}
+.hud .star{color:var(--gold);font-size:20px}
+.hud .pt{font-weight:bold;color:var(--teal)}
+.hud .badge{margin-inline-start:auto;background:var(--teal);color:var(--gold);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:bold}
+.hud .badge[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.tile{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px;cursor:pointer;text-align:right}
+.tile:hover{border-color:var(--gold)}
+.tile .nm{font-family:"Scheherazade New",serif;font-size:23px;color:var(--teal);direction:rtl;line-height:1.5}
+.tile .en{font-size:13px;color:var(--ink2)}
+.pips{display:flex;gap:6px;margin-top:8px}
+.pip{width:26px;height:8px;border-radius:999px;background:#e6dfc9}
+.pip.on{background:var(--ok)}
+.pip.now{background:var(--gold)}
+.round{display:none}
+.round.on{display:block}
+.topbar{display:flex;align-items:center;gap:10px;margin:0 0 10px;flex-wrap:wrap}
+.back{background:#fff;border:2px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:15px;color:var(--teal);font-weight:bold}
+.dots{display:flex;gap:5px;margin-inline-start:auto}
+.dot{width:10px;height:10px;border-radius:50%;background:#e6dfc9}
+.dot.ok{background:var(--ok)}.dot.now{background:var(--gold)}
+.bubble{display:flex;gap:10px;align-items:flex-start;background:#eef3ee;border-radius:14px;padding:10px 14px;margin:0 0 14px}
+.bubble b{color:var(--teal)}
+.bubble .say{font-size:15px}
+.card{background:#fffdf6;border:2px solid var(--line);border-radius:16px;padding:16px}
+.qar{font-family:"Scheherazade New",serif;font-size:clamp(21px,5vw,26px);line-height:1.9;direction:rtl;text-align:right;margin:0 0 12px}
+input[type=text]{width:100%;font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;padding:10px 12px;
+  border:2px solid var(--line);border-radius:10px;background:#fff;margin:0 0 10px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.opt:hover{border-color:var(--gold)}
+.opt.ok{background:#e7f4ec;border-color:var(--ok)}
+.opt.no{background:#fbeceb;border-color:var(--no)}
+.btn{background:var(--teal);color:var(--gold);border:2px solid var(--teal);border-radius:12px;padding:10px 18px;font-size:16px;font-weight:bold;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--teal)}
+.fb{font-size:16px;font-weight:bold;margin:10px 0 0}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+.fb .en{display:block;font-size:14px;font-weight:normal;color:var(--ink2);margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.bubble .say,.fb,#rname,.build,.chips{unicode-bidi:plaintext}
+.qen{unicode-bidi:isolate;font-size:14px;color:#5f6b64;margin:-6px 0 12px;direction:ltr;text-align:right;font-family:system-ui,sans-serif}
+.blankfill{color:#1f7a4d;border-bottom:2px solid #1f7a4d;padding:0 2px}
+.blankfill.bad{color:#b23b2e;border-bottom-color:#b23b2e}
+.opt .en{display:block;font-size:12px;color:#6b7a72;direction:ltr;text-align:right}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.chip{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;font-family:"Scheherazade New",serif;font-size:20px}
+.chip.used{opacity:.35}
+.build{min-height:52px;border:2px dashed #d8cfae;border-radius:12px;padding:8px 12px;margin:0 0 10px;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right;background:#fff}
+.match{display:flex;gap:16px;flex-wrap:wrap}
+.match ul{list-style:none;margin:0;padding:0;flex:1 1 180px}
+.match li{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;margin:0 0 8px;cursor:pointer;font-size:18px}
+.match li.ar{font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.match li.sel{border-color:var(--gold)}
+.match li.done{background:#e7f4ec;border-color:var(--ok);cursor:default}
+.pop{position:fixed;inset:0;background:rgba(9,43,36,.55);display:none;align-items:center;justify-content:center;padding:20px}
+.pop.on{display:flex}
+.pop .box{background:#fffdf6;border-radius:20px;padding:26px;text-align:center;max-width:420px}
+.pop h3{margin:0 0 6px;color:var(--teal);font-size:22px}
+.pop .big{font-size:40px;color:var(--gold)}
+</style>
+</head>
+<body>
+<main class="book">
+<p class="crumb"><a href="/arabic/children/">Arabic for Children</a> &rsaquo; <a href="/arabic/children/unit-5/">Unit 5 — Nature</a> &rsaquo; Games</p>
+<h1>Unit 5 — Nature<span class="ar">Games</span></h1>
+<div class="hud"><span class="star">★</span><span class="pt" id="stars">0</span><span>Stars</span><span class="pt" id="pts">0</span><span>Points</span><span class="badge" id="badge" hidden></span></div>
+<div class="bubble"><span>💬</span><span class="say" id="say"></span></div>
+<div class="grid" id="games"></div>
+<div class="round" id="round"><div class="topbar"><button class="back" id="rback">&#8592; All games</button><span id="rname"></span><span class="dots" id="dots"></span></div><div class="card" id="qbox"></div></div>
+<p class="crumb"><a href="/arabic/children/unit-5/">&#8592; Back</a></p>
+</main>
+<script>window.GAME_DATA={"games": [{"type": "fill", "items": [{"type": "fill", "q": "اُنْظُرْ إِلَى ______ يَا مُحَمَّدُ.", "q_en": "Look at ______, Mohamed.", "answer": "الشَّمْسِ", "answer_en": "the sun", "word": "شَمْسٌ", "ans_en": "the sun"}, {"type": "fill", "q": "______ مُنِيرٌ اللَّيْلَةَ.", "q_en": "______ is bright tonight.", "answer": "الْقَمَرُ", "answer_en": "the moon", "word": "قَمَرٌ", "ans_en": "the moon"}, {"type": "fill", "q": "الْمَطَرُ يَنْزِلُ مِنَ ______.", "q_en": "The rain comes down from ______.", "answer": "السَّمَاءِ", "answer_en": "the sky", "word": "سَمَاءٌ", "ans_en": "the sky"}, {"type": "fill", "q": "______ يَنْزِلُ مِنَ السَّمَاءِ.", "q_en": "The ______ comes down from the sky.", "answer": "الْمَطَرُ", "answer_en": "rain", "word": "مَطَرٌ", "ans_en": "rain"}, {"type": "fill", "q": "هَذَا ______ عَالٍ.", "q_en": "This is a high ______.", "answer": "جَبَلٌ", "answer_en": "a mountain", "word": "جَبَلٌ", "ans_en": "a mountain"}, {"type": "fill", "q": "______ خَضْرَاءُ.", "q_en": "The ______ is green.", "answer": "الشَّجَرَةُ", "answer_en": "a tree", "word": "شَجَرَةٌ", "ans_en": "a tree"}, {"type": "fill", "q": "______ حَمْرَاءُ وَجَمِيلَةٌ.", "q_en": "The ______ is red and beautiful.", "answer": "الْوَرْدَةُ", "answer_en": "a rose", "word": "وَرْدَةٌ", "ans_en": "a rose"}]}, {"type": "word", "items": [{"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «the sun»؟", "options": ["شَمْسٌ", "مَطَرٌ", "نُورٌ", "فَرَاشَةٌ"], "answer": "شَمْسٌ", "q_en": "Which word means «the sun»?", "answer_en": "the sun", "options_en": ["the sun", "rain", "light", "a butterfly"], "ans_en": "the sun"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «the moon»؟", "options": ["قَمَرٌ", "سَمَاءٌ", "مَطَرٌ", "بَحْرٌ"], "answer": "قَمَرٌ", "q_en": "Which word means «the moon»?", "answer_en": "the moon", "options_en": ["the moon", "the sky", "rain", "the sea"], "ans_en": "the moon"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a crescent»؟", "options": ["هِلَالٌ", "عُشْبٌ", "فَرَاشَةٌ", "شَمْسٌ"], "answer": "هِلَالٌ", "q_en": "Which word means «a crescent»?", "answer_en": "a crescent", "options_en": ["a crescent", "grass", "a butterfly", "the sun"], "ans_en": "a crescent"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a star»؟", "options": ["نَجْمٌ", "أَرْضٌ", "تُرَابٌ", "نَخْلَةٌ"], "answer": "نَجْمٌ", "q_en": "Which word means «a star»?", "answer_en": "a star", "options_en": ["a star", "the earth", "soil", "a palm tree"], "ans_en": "a star"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «the sky»؟", "options": ["سَمَاءٌ", "ثَلْجٌ", "حَجَرٌ", "عُشْبٌ"], "answer": "سَمَاءٌ", "q_en": "Which word means «the sky»?", "answer_en": "the sky", "options_en": ["the sky", "snow", "a stone", "grass"], "ans_en": "the sky"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «clouds»؟", "options": ["سَحَابٌ", "شَمْسٌ", "تُرَابٌ", "بَحْرٌ"], "answer": "سَحَابٌ", "q_en": "Which word means «clouds»?", "answer_en": "clouds", "options_en": ["clouds", "the sun", "soil", "the sea"], "ans_en": "clouds"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «rain»؟", "options": ["مَطَرٌ", "رَمْلٌ", "جَبَلٌ", "ثَلْجٌ"], "answer": "مَطَرٌ", "q_en": "Which word means «rain»?", "answer_en": "rain", "options_en": ["rain", "sand", "a mountain", "snow"], "ans_en": "rain"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «snow»؟", "options": ["ثَلْجٌ", "هِلَالٌ", "تُرَابٌ", "جَبَلٌ"], "answer": "ثَلْجٌ", "q_en": "Which word means «snow»?", "answer_en": "snow", "options_en": ["snow", "a crescent", "soil", "a mountain"], "ans_en": "snow"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «the wind»؟", "options": ["رِيحٌ", "عُشْبٌ", "سَحَابٌ", "نَهْرٌ"], "answer": "رِيحٌ", "q_en": "Which word means «the wind»?", "answer_en": "the wind", "options_en": ["the wind", "grass", "clouds", "a river"], "ans_en": "the wind"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «the earth»؟", "options": ["أَرْضٌ", "بُسْتَانٌ", "شَجَرَةٌ", "نَهْرٌ"], "answer": "أَرْضٌ", "q_en": "Which word means «the earth»?", "answer_en": "the earth", "options_en": ["the earth", "a garden", "a tree", "a river"], "ans_en": "the earth"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a mountain»؟", "options": ["جَبَلٌ", "مَطَرٌ", "شَمْسٌ", "بُسْتَانٌ"], "answer": "جَبَلٌ", "q_en": "Which word means «a mountain»?", "answer_en": "a mountain", "options_en": ["a mountain", "rain", "the sun", "a garden"], "ans_en": "a mountain"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a tree»؟", "options": ["شَجَرَةٌ", "هِلَالٌ", "بَحْرٌ", "نَهْرٌ"], "answer": "شَجَرَةٌ", "q_en": "Which word means «a tree»?", "answer_en": "a tree", "options_en": ["a tree", "a crescent", "the sea", "a river"], "ans_en": "a tree"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a rose»؟", "options": ["وَرْدَةٌ", "بَحْرٌ", "عُشْبٌ", "سَمَاءٌ"], "answer": "وَرْدَةٌ", "q_en": "Which word means «a rose»?", "answer_en": "a rose", "options_en": ["a rose", "the sea", "grass", "the sky"], "ans_en": "a rose"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «grass»؟", "options": ["عُشْبٌ", "نَجْمٌ", "شَجَرَةٌ", "حَجَرٌ"], "answer": "عُشْبٌ", "q_en": "Which word means «grass»?", "answer_en": "grass", "options_en": ["grass", "a star", "a tree", "a stone"], "ans_en": "grass"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a river»؟", "options": ["نَهْرٌ", "شَجَرَةٌ", "تُرَابٌ", "هِلَالٌ"], "answer": "نَهْرٌ", "q_en": "Which word means «a river»?", "answer_en": "a river", "options_en": ["a river", "a tree", "soil", "a crescent"], "ans_en": "a river"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «the sea»؟", "options": ["بَحْرٌ", "سَحَابٌ", "رَمْلٌ", "شَجَرَةٌ"], "answer": "بَحْرٌ", "q_en": "Which word means «the sea»?", "answer_en": "the sea", "options_en": ["the sea", "clouds", "sand", "a tree"], "ans_en": "the sea"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «sand»؟", "options": ["رَمْلٌ", "تُرَابٌ", "سَحَابٌ", "وَرْدَةٌ"], "answer": "رَمْلٌ", "q_en": "Which word means «sand»?", "answer_en": "sand", "options_en": ["sand", "soil", "clouds", "a rose"], "ans_en": "sand"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a stone»؟", "options": ["حَجَرٌ", "قَمَرٌ", "وَرْدَةٌ", "أَرْضٌ"], "answer": "حَجَرٌ", "q_en": "Which word means «a stone»?", "answer_en": "a stone", "options_en": ["a stone", "the moon", "a rose", "the earth"], "ans_en": "a stone"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «shade»؟", "options": ["ظِلٌّ", "شَمْسٌ", "نَهْرٌ", "رِيحٌ"], "answer": "ظِلٌّ", "q_en": "Which word means «shade»?", "answer_en": "shade", "options_en": ["shade", "the sun", "a river", "the wind"], "ans_en": "shade"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «light»؟", "options": ["نُورٌ", "نَجْمٌ", "حَجَرٌ", "أَرْضٌ"], "answer": "نُورٌ", "q_en": "Which word means «light»?", "answer_en": "light", "options_en": ["light", "a star", "a stone", "the earth"], "ans_en": "light"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a garden»؟", "options": ["بُسْتَانٌ", "نَهْرٌ", "حَجَرٌ", "شَجَرَةٌ"], "answer": "بُسْتَانٌ", "q_en": "Which word means «a garden»?", "answer_en": "a garden", "options_en": ["a garden", "a river", "a stone", "a tree"], "ans_en": "a garden"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a palm tree»؟", "options": ["نَخْلَةٌ", "نَجْمٌ", "رَمْلٌ", "أَرْضٌ"], "answer": "نَخْلَةٌ", "q_en": "Which word means «a palm tree»?", "answer_en": "a palm tree", "options_en": ["a palm tree", "a star", "sand", "the earth"], "ans_en": "a palm tree"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a butterfly»؟", "options": ["فَرَاشَةٌ", "نَخْلَةٌ", "نَجْمٌ", "بَحْرٌ"], "answer": "فَرَاشَةٌ", "q_en": "Which word means «a butterfly»?", "answer_en": "a butterfly", "options_en": ["a butterfly", "a palm tree", "a star", "the sea"], "ans_en": "a butterfly"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «soil»؟", "options": ["تُرَابٌ", "مَطَرٌ", "أَرْضٌ", "حَجَرٌ"], "answer": "تُرَابٌ", "q_en": "Which word means «soil»?", "answer_en": "soil", "options_en": ["soil", "rain", "the earth", "a stone"], "ans_en": "soil"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «شَمْسٌ»؟", "q_en": "What is the meaning of «⁨شَمْسٌ⁩»?", "options": ["the sun", "rain", "light", "a butterfly"], "answer": "the sun", "ans_en": "the sun"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «قَمَرٌ»؟", "q_en": "What is the meaning of «⁨قَمَرٌ⁩»?", "options": ["the moon", "the sky", "rain", "the sea"], "answer": "the moon", "ans_en": "the moon"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «هِلَالٌ»؟", "q_en": "What is the meaning of «⁨هِلَالٌ⁩»?", "options": ["a crescent", "grass", "a butterfly", "the sun"], "answer": "a crescent", "ans_en": "a crescent"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «نَجْمٌ»؟", "q_en": "What is the meaning of «⁨نَجْمٌ⁩»?", "options": ["a star", "the earth", "soil", "a palm tree"], "answer": "a star", "ans_en": "a star"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «سَمَاءٌ»؟", "q_en": "What is the meaning of «⁨سَمَاءٌ⁩»?", "options": ["the sky", "snow", "a stone", "grass"], "answer": "the sky", "ans_en": "the sky"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «سَحَابٌ»؟", "q_en": "What is the meaning of «⁨سَحَابٌ⁩»?", "options": ["clouds", "the sun", "soil", "the sea"], "answer": "clouds", "ans_en": "clouds"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «مَطَرٌ»؟", "q_en": "What is the meaning of «⁨مَطَرٌ⁩»?", "options": ["rain", "sand", "a mountain", "snow"], "answer": "rain", "ans_en": "rain"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «ثَلْجٌ»؟", "q_en": "What is the meaning of «⁨ثَلْجٌ⁩»?", "options": ["snow", "a crescent", "soil", "a mountain"], "answer": "snow", "ans_en": "snow"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «رِيحٌ»؟", "q_en": "What is the meaning of «⁨رِيحٌ⁩»?", "options": ["the wind", "grass", "clouds", "a river"], "answer": "the wind", "ans_en": "the wind"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «أَرْضٌ»؟", "q_en": "What is the meaning of «⁨أَرْضٌ⁩»?", "options": ["the earth", "a garden", "a tree", "a river"], "answer": "the earth", "ans_en": "the earth"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «جَبَلٌ»؟", "q_en": "What is the meaning of «⁨جَبَلٌ⁩»?", "options": ["a mountain", "rain", "the sun", "a garden"], "answer": "a mountain", "ans_en": "a mountain"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «شَجَرَةٌ»؟", "q_en": "What is the meaning of «⁨شَجَرَةٌ⁩»?", "options": ["a tree", "a crescent", "the sea", "a river"], "answer": "a tree", "ans_en": "a tree"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «وَرْدَةٌ»؟", "q_en": "What is the meaning of «⁨وَرْدَةٌ⁩»?", "options": ["a rose", "the sea", "grass", "the sky"], "answer": "a rose", "ans_en": "a rose"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «عُشْبٌ»؟", "q_en": "What is the meaning of «⁨عُشْبٌ⁩»?", "options": ["grass", "a star", "a tree", "a stone"], "answer": "grass", "ans_en": "grass"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «نَهْرٌ»؟", "q_en": "What is the meaning of «⁨نَهْرٌ⁩»?", "options": ["a river", "a tree", "soil", "a crescent"], "answer": "a river", "ans_en": "a river"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «بَحْرٌ»؟", "q_en": "What is the meaning of «⁨بَحْرٌ⁩»?", "options": ["the sea", "clouds", "sand", "a tree"], "answer": "the sea", "ans_en": "the sea"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «رَمْلٌ»؟", "q_en": "What is the meaning of «⁨رَمْلٌ⁩»?", "options": ["sand", "soil", "clouds", "a rose"], "answer": "sand", "ans_en": "sand"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «حَجَرٌ»؟", "q_en": "What is the meaning of «⁨حَجَرٌ⁩»?", "options": ["a stone", "the moon", "a rose", "the earth"], "answer": "a stone", "ans_en": "a stone"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «ظِلٌّ»؟", "q_en": "What is the meaning of «⁨ظِلٌّ⁩»?", "options": ["shade", "the sun", "a river", "the wind"], "answer": "shade", "ans_en": "shade"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «نُورٌ»؟", "q_en": "What is the meaning of «⁨نُورٌ⁩»?", "options": ["light", "a star", "a stone", "the earth"], "answer": "light", "ans_en": "light"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «بُسْتَانٌ»؟", "q_en": "What is the meaning of «⁨بُسْتَانٌ⁩»?", "options": ["a garden", "a river", "a stone", "a tree"], "answer": "a garden", "ans_en": "a garden"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «نَخْلَةٌ»؟", "q_en": "What is the meaning of «⁨نَخْلَةٌ⁩»?", "options": ["a palm tree", "a star", "sand", "the earth"], "answer": "a palm tree", "ans_en": "a palm tree"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «فَرَاشَةٌ»؟", "q_en": "What is the meaning of «⁨فَرَاشَةٌ⁩»?", "options": ["a butterfly", "a palm tree", "a star", "the sea"], "answer": "a butterfly", "ans_en": "a butterfly"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «تُرَابٌ»؟", "q_en": "What is the meaning of «⁨تُرَابٌ⁩»?", "options": ["soil", "rain", "the earth", "a stone"], "answer": "soil", "ans_en": "soil"}]}, {"type": "match", "items": [{"type": "match", "pairs": [{"ar": "شَمْسٌ", "en": "the sun"}, {"ar": "قَمَرٌ", "en": "the moon"}, {"ar": "هِلَالٌ", "en": "a crescent"}, {"ar": "نَجْمٌ", "en": "a star"}, {"ar": "سَمَاءٌ", "en": "the sky"}, {"ar": "سَحَابٌ", "en": "clouds"}, {"ar": "مَطَرٌ", "en": "rain"}, {"ar": "ثَلْجٌ", "en": "snow"}, {"ar": "رِيحٌ", "en": "the wind"}, {"ar": "أَرْضٌ", "en": "the earth"}, {"ar": "جَبَلٌ", "en": "a mountain"}, {"ar": "شَجَرَةٌ", "en": "a tree"}, {"ar": "وَرْدَةٌ", "en": "a rose"}, {"ar": "عُشْبٌ", "en": "grass"}, {"ar": "نَهْرٌ", "en": "a river"}, {"ar": "بَحْرٌ", "en": "the sea"}, {"ar": "رَمْلٌ", "en": "sand"}, {"ar": "حَجَرٌ", "en": "a stone"}, {"ar": "ظِلٌّ", "en": "shade"}, {"ar": "نُورٌ", "en": "light"}, {"ar": "بُسْتَانٌ", "en": "a garden"}, {"ar": "نَخْلَةٌ", "en": "a palm tree"}, {"ar": "فَرَاشَةٌ", "en": "a butterfly"}, {"ar": "تُرَابٌ", "en": "soil"}], "q_en": "Match the word with its meaning."}]}, {"type": "order", "items": [{"type": "order", "q": ["إِلَى", "مُحَمَّدُ.", "اُنْظُرْ", "يَا", "الشَّمْسِ"], "answer": "اُنْظُرْ إِلَى الشَّمْسِ يَا مُحَمَّدُ.", "answer_en": "Look at the sun, Mohamed.", "q_en": ["the", ".", "at", "sun,", "Look", "Mohamed"], "ans_en": "Look at the sun, Mohamed."}, {"type": "order", "q": ["اللَّهِ.", "نِعْمَةٌ", "مِنَ", "الشَّمْسُ"], "answer": "الشَّمْسُ نِعْمَةٌ مِنَ اللَّهِ.", "answer_en": "The sun is a blessing from Allah.", "q_en": ["from", "The", "Allah", "blessing", "sun", ".", "is", "a"], "ans_en": "The sun is a blessing from Allah."}, {"type": "order", "q": ["اللَّيْلَةَ.", "مُنِيرٌ", "الْقَمَرُ"], "answer": "الْقَمَرُ مُنِيرٌ اللَّيْلَةَ.", "answer_en": "The moon is bright tonight.", "q_en": ["is", ".", "moon", "bright", "The", "tonight"], "ans_en": "The moon is bright tonight."}, {"type": "order", "q": ["مَنْ", "هَذَا؟", "كُلَّ", "خَلَقَ"], "answer": "مَنْ خَلَقَ كُلَّ هَذَا؟", "answer_en": "Who created all this?", "q_en": ["all", "Who", "this?", "created"], "ans_en": "Who created all this?"}, {"type": "order", "q": ["كُلَّ", "شَيْءٍ.", "خَلَقَ", "اللَّهُ"], "answer": "اللَّهُ خَلَقَ كُلَّ شَيْءٍ.", "answer_en": "Allah created everything.", "q_en": ["everything", "Allah", ".", "created"], "ans_en": "Allah created everything."}]}, {"type": "letters", "items": [{"type": "letters", "q": "شَـ؟ـسٌ", "answer": "مْ", "word": "شَمْسٌ", "answer_en": "the sun", "q_en": "Which letter is missing in this word?", "word_en": "the sun", "ans_en": ""}, {"type": "letters", "q": "قَـ؟ـرٌ", "answer": "مَ", "word": "قَمَرٌ", "answer_en": "the moon", "q_en": "Which letter is missing in this word?", "word_en": "the moon", "ans_en": ""}, {"type": "letters", "q": "هِلَـ؟ـلٌ", "answer": "ا", "word": "هِلَالٌ", "answer_en": "a crescent", "q_en": "Which letter is missing in this word?", "word_en": "a crescent", "ans_en": ""}, {"type": "letters", "q": "نَـ؟ـمٌ", "answer": "جْ", "word": "نَجْمٌ", "answer_en": "a star", "q_en": "Which letter is missing in this word?", "word_en": "a star", "ans_en": ""}, {"type": "letters", "q": "سَمَـ؟ـءٌ", "answer": "ا", "word": "سَمَاءٌ", "answer_en": "the sky", "q_en": "Which letter is missing in this word?", "word_en": "the sky", "ans_en": ""}, {"type": "letters", "q": "سَحَـ؟ـبٌ", "answer": "ا", "word": "سَحَابٌ", "answer_en": "clouds", "q_en": "Which letter is missing in this word?", "word_en": "clouds", "ans_en": ""}, {"type": "letters", "q": "مَـ؟ـرٌ", "answer": "طَ", "word": "مَطَرٌ", "answer_en": "rain", "q_en": "Which letter is missing in this word?", "word_en": "rain", "ans_en": ""}, {"type": "letters", "q": "ثَـ؟ـجٌ", "answer": "لْ", "word": "ثَلْجٌ", "answer_en": "snow", "q_en": "Which letter is missing in this word?", "word_en": "snow", "ans_en": ""}, {"type": "letters", "q": "رِـ؟ـحٌ", "answer": "ي", "word": "رِيحٌ", "answer_en": "the wind", "q_en": "Which letter is missing in this word?", "word_en": "the wind", "ans_en": ""}, {"type": "letters", "q": "أَـ؟ـضٌ", "answer": "رْ", "word": "أَرْضٌ", "answer_en": "the earth", "q_en": "Which letter is missing in this word?", "word_en": "the earth", "ans_en": ""}, {"type": "letters", "q": "جَـ؟ـلٌ", "answer": "بَ", "word": "جَبَلٌ", "answer_en": "a mountain", "q_en": "Which letter is missing in this word?", "word_en": "a mountain", "ans_en": ""}, {"type": "letters", "q": "شَجَـ؟ـةٌ", "answer": "رَ", "word": "شَجَرَةٌ", "answer_en": "a tree", "q_en": "Which letter is missing in this word?", "word_en": "a tree", "ans_en": ""}, {"type": "letters", "q": "وَرْـ؟ـةٌ", "answer": "دَ", "word": "وَرْدَةٌ", "answer_en": "a rose", "q_en": "Which letter is missing in this word?", "word_en": "a rose", "ans_en": ""}, {"type": "letters", "q": "عُـ؟ـبٌ", "answer": "شْ", "word": "عُشْبٌ", "answer_en": "grass", "q_en": "Which letter is missing in this word?", "word_en": "grass", "ans_en": ""}, {"type": "letters", "q": "نَـ؟ـرٌ", "answer": "هْ", "word": "نَهْرٌ", "answer_en": "a river", "q_en": "Which letter is missing in this word?", "word_en": "a river", "ans_en": ""}, {"type": "letters", "q": "بَـ؟ـرٌ", "answer": "حْ", "word": "بَحْرٌ", "answer_en": "the sea", "q_en": "Which letter is missing in this word?", "word_en": "the sea", "ans_en": ""}, {"type": "letters", "q": "رَـ؟ـلٌ", "answer": "مْ", "word": "رَمْلٌ", "answer_en": "sand", "q_en": "Which letter is missing in this word?", "word_en": "sand", "ans_en": ""}, {"type": "letters", "q": "حَـ؟ـرٌ", "answer": "جَ", "word": "حَجَرٌ", "answer_en": "a stone", "q_en": "Which letter is missing in this word?", "word_en": "a stone", "ans_en": ""}, {"type": "letters", "q": "نُـ؟ـرٌ", "answer": "و", "word": "نُورٌ", "answer_en": "light", "q_en": "Which letter is missing in this word?", "word_en": "light", "ans_en": ""}, {"type": "letters", "q": "بُسْـ؟ـانٌ", "answer": "تَ", "word": "بُسْتَانٌ", "answer_en": "a garden", "q_en": "Which letter is missing in this word?", "word_en": "a garden", "ans_en": ""}, {"type": "letters", "q": "نَخْـ؟ـةٌ", "answer": "لَ", "word": "نَخْلَةٌ", "answer_en": "a palm tree", "q_en": "Which letter is missing in this word?", "word_en": "a palm tree", "ans_en": ""}, {"type": "letters", "q": "فَرَـ؟ـشَةٌ", "answer": "ا", "word": "فَرَاشَةٌ", "answer_en": "a butterfly", "q_en": "Which letter is missing in this word?", "word_en": "a butterfly", "ans_en": ""}, {"type": "letters", "q": "تُرَـ؟ـبٌ", "answer": "ا", "word": "تُرَابٌ", "answer_en": "soil", "q_en": "Which letter is missing in this word?", "word_en": "soil", "ans_en": ""}]}, {"type": "odd", "items": [{"type": "odd", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ الْوَحْدَةِ؟", "options": ["شَمْسٌ", "هِلَالٌ", "خُبْزٌ", "قَمَرٌ"], "answer": "خُبْزٌ", "q_en": "Which word is not from this unit?", "options_en": ["the sun", "a crescent", "bread", "the moon"], "answer_en": "bread", "ans_en": "bread"}, {"type": "odd", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ الْوَحْدَةِ؟", "options": ["قِطَّةٌ", "سَمَاءٌ", "نَجْمٌ", "هِلَالٌ"], "answer": "قِطَّةٌ", "q_en": "Which word is not from this unit?", "options_en": ["a cat", "the sky", "a star", "a crescent"], "answer_en": "a cat", "ans_en": "a cat"}, {"type": "odd", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ الْوَحْدَةِ؟", "options": ["سَمَاءٌ", "سَحَابٌ", "أَبٌ", "مَطَرٌ"], "answer": "أَبٌ", "q_en": "Which word is not from this unit?", "options_en": ["the sky", "clouds", "a father", "rain"], "answer_en": "a father", "ans_en": "a father"}, {"type": "odd", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ الْوَحْدَةِ؟", "options": ["رِيحٌ", "مَاءٌ", "مَطَرٌ", "ثَلْجٌ"], "answer": "مَاءٌ", "q_en": "Which word is not from this unit?", "options_en": ["the wind", "water", "rain", "snow"], "answer_en": "water", "ans_en": "water"}]}, {"type": "tf", "items": [{"type": "tf", "q": "مَعْنَى «شَمْسٌ» هُوَ «the sun».", "answer": "صح", "answer_en": "true", "q_en": "The meaning of «شَمْسٌ» is «the sun».", "ans_en": "true"}, {"type": "tf", "q": "مَعْنَى «قَمَرٌ» هُوَ «a crescent».", "answer": "خطأ", "answer_en": "false", "q_en": "The meaning of «قَمَرٌ» is «a crescent».", "ans_en": "false"}, {"type": "tf", "q": "مَعْنَى «هِلَالٌ» هُوَ «a crescent».", "answer": "صح", "answer_en": "true", "q_en": "The meaning of «هِلَالٌ» is «a crescent».", "ans_en": "true"}, {"type": "tf", "q": "مَعْنَى «نَجْمٌ» هُوَ «the sky».", "answer": "خطأ", "answer_en": "false", "q_en": "The meaning of «نَجْمٌ» is «the sky».", "ans_en": "false"}, {"type": "tf", "q": "مَعْنَى «سَمَاءٌ» هُوَ «the sky».", "answer": "صح", "answer_en": "true", "q_en": "The meaning of «سَمَاءٌ» is «the sky».", "ans_en": "true"}, {"type": "tf", "q": "مَعْنَى «سَحَابٌ» هُوَ «rain».", "answer": "خطأ", "answer_en": "false", "q_en": "The meaning of «سَحَابٌ» is «rain».", "ans_en": "false"}, {"type": "tf", "q": "مَعْنَى «مَطَرٌ» هُوَ «rain».", "answer": "صح", "answer_en": "true", "q_en": "The meaning of «مَطَرٌ» is «rain».", "ans_en": "true"}, {"type": "tf", "q": "مَعْنَى «ثَلْجٌ» هُوَ «the wind».", "answer": "خطأ", "answer_en": "false", "q_en": "The meaning of «ثَلْجٌ» is «the wind».", "ans_en": "false"}]}, {"type": "listen", "items": [{"type": "listen", "audio": "g1u5-c32", "options": ["شَمْسٌ", "بَحْرٌ", "نَخْلَةٌ", "تُرَابٌ"], "answer": "شَمْسٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["the sun", "the sea", "a palm tree", "soil"], "answer_en": "the sun"}, {"type": "listen", "audio": "g1u5-c33", "options": ["قَمَرٌ", "بَحْرٌ", "سَمَاءٌ", "فَرَاشَةٌ"], "answer": "قَمَرٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["the moon", "the sea", "the sky", "a butterfly"], "answer_en": "the moon"}, {"type": "listen", "audio": "g1u5-c34", "options": ["هِلَالٌ", "أَرْضٌ", "عُشْبٌ", "سَمَاءٌ"], "answer": "هِلَالٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a crescent", "the earth", "grass", "the sky"], "answer_en": "a crescent"}, {"type": "listen", "audio": "g1u5-c35", "options": ["نَجْمٌ", "رَمْلٌ", "تُرَابٌ", "ثَلْجٌ"], "answer": "نَجْمٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a star", "sand", "soil", "snow"], "answer_en": "a star"}, {"type": "listen", "audio": "g1u5-c36", "options": ["سَمَاءٌ", "بُسْتَانٌ", "مَطَرٌ", "نَهْرٌ"], "answer": "سَمَاءٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["the sky", "a garden", "rain", "a river"], "answer_en": "the sky"}, {"type": "listen", "audio": "g1u5-c37", "options": ["سَحَابٌ", "ظِلٌّ", "وَرْدَةٌ", "مَطَرٌ"], "answer": "سَحَابٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["clouds", "shade", "a rose", "rain"], "answer_en": "clouds"}, {"type": "listen", "audio": "g1u5-c38", "options": ["مَطَرٌ", "بُسْتَانٌ", "نَهْرٌ", "شَمْسٌ"], "answer": "مَطَرٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["rain", "a garden", "a river", "the sun"], "answer_en": "rain"}, {"type": "listen", "audio": "g1u5-c39", "options": ["ثَلْجٌ", "ظِلٌّ", "نَجْمٌ", "أَرْضٌ"], "answer": "ثَلْجٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["snow", "shade", "a star", "the earth"], "answer_en": "snow"}, {"type": "listen", "audio": "g1u5-c40", "options": ["رِيحٌ", "سَحَابٌ", "ظِلٌّ", "شَجَرَةٌ"], "answer": "رِيحٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["the wind", "clouds", "shade", "a tree"], "answer_en": "the wind"}, {"type": "listen", "audio": "g1u5-c41", "options": ["أَرْضٌ", "بُسْتَانٌ", "شَجَرَةٌ", "نَجْمٌ"], "answer": "أَرْضٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["the earth", "a garden", "a tree", "a star"], "answer_en": "the earth"}, {"type": "listen", "audio": "g1u5-c42", "options": ["جَبَلٌ", "شَمْسٌ", "نَهْرٌ", "سَحَابٌ"], "answer": "جَبَلٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a mountain", "the sun", "a river", "clouds"], "answer_en": "a mountain"}, {"type": "listen", "audio": "g1u5-c43", "options": ["شَجَرَةٌ", "حَجَرٌ", "نُورٌ", "عُشْبٌ"], "answer": "شَجَرَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a tree", "a stone", "light", "grass"], "answer_en": "a tree"}, {"type": "listen", "audio": "g1u5-c44", "options": ["وَرْدَةٌ", "هِلَالٌ", "شَمْسٌ", "أَرْضٌ"], "answer": "وَرْدَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a rose", "a crescent", "the sun", "the earth"], "answer_en": "a rose"}, {"type": "listen", "audio": "g1u5-c45", "options": ["عُشْبٌ", "جَبَلٌ", "سَحَابٌ", "ظِلٌّ"], "answer": "عُشْبٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["grass", "a mountain", "clouds", "shade"], "answer_en": "grass"}, {"type": "listen", "audio": "g1u5-c46", "options": ["نَهْرٌ", "رَمْلٌ", "سَحَابٌ", "نَجْمٌ"], "answer": "نَهْرٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a river", "sand", "clouds", "a star"], "answer_en": "a river"}, {"type": "listen", "audio": "g1u5-c47", "options": ["بَحْرٌ", "قَمَرٌ", "سَمَاءٌ", "حَجَرٌ"], "answer": "بَحْرٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["the sea", "the moon", "the sky", "a stone"], "answer_en": "the sea"}, {"type": "listen", "audio": "g1u5-c48", "options": ["رَمْلٌ", "نُورٌ", "ظِلٌّ", "سَمَاءٌ"], "answer": "رَمْلٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["sand", "light", "shade", "the sky"], "answer_en": "sand"}, {"type": "listen", "audio": "g1u5-c49", "options": ["حَجَرٌ", "رِيحٌ", "عُشْبٌ", "سَحَابٌ"], "answer": "حَجَرٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a stone", "the wind", "grass", "clouds"], "answer_en": "a stone"}, {"type": "listen", "audio": "g1u5-c51", "options": ["نُورٌ", "رِيحٌ", "ظِلٌّ", "فَرَاشَةٌ"], "answer": "نُورٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["light", "the wind", "shade", "a butterfly"], "answer_en": "light"}, {"type": "listen", "audio": "g1u5-c52", "options": ["بُسْتَانٌ", "أَرْضٌ", "عُشْبٌ", "بَحْرٌ"], "answer": "بُسْتَانٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a garden", "the earth", "grass", "the sea"], "answer_en": "a garden"}, {"type": "listen", "audio": "g1u5-c53", "options": ["نَخْلَةٌ", "قَمَرٌ", "هِلَالٌ", "سَمَاءٌ"], "answer": "نَخْلَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a palm tree", "the moon", "a crescent", "the sky"], "answer_en": "a palm tree"}, {"type": "listen", "audio": "g1u5-c54", "options": ["فَرَاشَةٌ", "قَمَرٌ", "بُسْتَانٌ", "نَجْمٌ"], "answer": "فَرَاشَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a butterfly", "the moon", "a garden", "a star"], "answer_en": "a butterfly"}, {"type": "listen", "audio": "g1u5-c55", "options": ["تُرَابٌ", "قَمَرٌ", "ظِلٌّ", "جَبَلٌ"], "answer": "تُرَابٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["soil", "the moon", "shade", "a mountain"], "answer_en": "soil"}]}], "labels": {"fill": ["أَكْمِلِ الْفَرَاغَ", "Fill the blank"], "word": ["اخْتَرِ الْكَلِمَةَ", "Choose the word"], "match": ["صِلِ الْكَلِمَةَ بِمَعْنَاهَا", "Match"], "order": ["رَتِّبِ الْجُمْلَةَ", "Put it in order"], "letters": ["الْحَرْفُ النَّاقِصُ", "The missing letter"], "odd": ["الْكَلِمَةُ الدَّخِيلَةُ", "The odd one out"], "tf": ["صَحّ أَمْ خَطَأ", "True or false"], "listen": ["اسْتَمِعْ وَاخْتَرْ", "Listen and choose"]}, "levels": ["سَهْل", "مُتَوَسِّط", "صَعِيب"], "chars": ["Muhammad", "Mariam", "Grandpa", "Grandma"], "words": ["شَمْسٌ", "قَمَرٌ", "هِلَالٌ", "نَجْمٌ", "سَمَاءٌ", "سَحَابٌ", "مَطَرٌ", "ثَلْجٌ", "رِيحٌ", "أَرْضٌ", "جَبَلٌ", "شَجَرَةٌ", "وَرْدَةٌ", "عُشْبٌ", "نَهْرٌ", "بَحْرٌ", "رَمْلٌ", "حَجَرٌ", "ظِلٌّ", "نُورٌ", "بُسْتَانٌ", "نَخْلَةٌ", "فَرَاشَةٌ", "تُرَابٌ"], "gloss": {"شمس": "the sun", "قمر": "the moon", "هلال": "a crescent", "نجم": "a star", "سماء": "the sky", "سحاب": "clouds", "مطر": "rain", "ثلج": "snow", "ريح": "the wind", "أرض": "the earth", "جبل": "a mountain", "شجرة": "a tree", "وردة": "a rose", "عشب": "grass", "نهر": "a river", "بحر": "the sea", "رمل": "sand", "حجر": "a stone", "ظل": "shade", "نور": "light", "بستان": "a garden", "نخلة": "a palm tree", "فراشة": "a butterfly", "تراب": "soil"}, "audio": "/assets/arabic/audio/"};</script>
+<script>
+(function(){
+  var D=window.GAME_DATA;
+  var root=document.getElementById("games"), roundBox=document.getElementById("round");
+  var starsEl=document.getElementById("stars"), ptEl=document.getElementById("pts"), badgeEl=document.getElementById("badge");
+  var state={stars:0,pts:0,done:{},seen:{}}, cur=null;
+  var LV={easy:"Easy", hard:"Harder"};
+  var PICT={"worship":"\uD83D\uDD4C","created":"\uD83C\uDF0D","purpose":"\uD83C\uDFAF","intention":"\uD83D\uDCAD","heart":"\u2764\uFE0F","tongue":"\uD83D\uDC45","limbs":"\uD83D\uDD90","smile":"\uD83D\uDE0A","lord":"\uD83E\uDD32","creator":"\u2728"};
+  function norm(s){return (s||"").toString().toLowerCase().replace(/[\u064B-\u0652\u0670\u0640]/g,"")
+    .replace(/[\u0623\u0625\u0622]/g,"\u0627").replace(/\u0649/g,"\u064A").replace(/\u0629/g,"\u0647")
+    .replace(/[\u060C\u061B\u061F.,!?:]/g,"").replace(/\s+/g," ").trim();}
+  function bare(s){return (s||"").replace(/[\u064B-\u0652\u0670\u0640]/g,"");}
+  function stripAl(s){return norm(s).replace(/^ال/,"");}
+  function same(a,b){return norm(a)===norm(b)||stripAl(a)===stripAl(b);}
+  function right(a,q){return same(a,q.answer)||(q.ans_en&&norm(a)===norm(q.ans_en));}
+  function say(who,txt){document.getElementById("say").innerHTML="<b>"+who+"</b> says: "+txt;}
+  function upd(){
+    starsEl.textContent=state.stars; ptEl.textContent=state.pts;
+    var total=0, got=0;
+    D.games.forEach(function(g){total+=keysOf(g).length; got+=Object.keys(state.done[g.type]||{}).length;});
+    if(total&&got>=total){badgeEl.hidden=false; badgeEl.textContent="All games finished";}
+  }
+  function shuffled(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function glossOf(w){var k=bare(w||""); return D.gloss[k]||D.gloss[k.replace(/^ال/,"")]||"";}
+  function pict(q){var s=(q||"");for(var k in PICT){if(new RegExp("\\b"+k+"\\b","i").test(s))return PICT[k];}return "";}
+  function poolOf(g,k){return g.items.filter(function(it){return (it.level||"easy")===k;});}
+  function keysOf(g){var ks=[];["easy","hard"].forEach(function(k){if(poolOf(g,k).length)ks.push(k);});return ks;}
+  function qkey(q){return norm(q.q||"")+"|"+norm(q.answer||"");}
+  function roundFor(g,key){
+    var all=poolOf(g,key), sk=g.type+"|"+key, seen=state.seen[sk]||(state.seen[sk]={});
+    var fresh=all.filter(function(it){return !seen[qkey(it)];});
+    if(!fresh.length) return {qs:[],done:true};
+    var pick=shuffled(fresh).slice(0,6);
+    pick.forEach(function(it){seen[qkey(it)]=1;});
+    return {qs:pick,done:false,left:fresh.length-pick.length};
+  }
+  function choices(q,n){
+    var ans=q.answer, pool=(q.options||[]).filter(function(o){return norm(o)!==norm(ans);});
+    if(!pool.length) pool=(D.words||[]).filter(function(w){return norm(w)!==norm(ans);});
+    pool=shuffled(pool).slice(0,Math.max(0,n-1));
+    return shuffled([ans].concat(pool));
+  }
+  function optBtn(o){var g=glossOf(o);return '<button class="opt" data-v="'+String(o).replace(/"/g,"&quot;")+'">'+o+(g?'<span class="en">'+g+'</span>':'')+'</button>';}
+  function tile(g){
+    var ks=keysOf(g), done=state.done[g.type]||{}, pips="";
+    for(var l=0;l<ks.length;l++){pips+='<span class="pip '+(done[ks[l]]?"on":"")+'"></span>';}
+    var lab=D.labels[g.type];
+    var el=document.createElement("div");
+    el.className="tile";
+    el.innerHTML='<div class="nm">'+lab[1]+'</div><div class="pips">'+pips+'</div>';
+    el.onclick=function(){ start(g,0); };
+    return el;
+  }
+  function grid(){
+    root.innerHTML=""; roundBox.className="round"; root.style.display="";
+    D.games.forEach(function(g){ root.appendChild(tile(g)); });
+    say("Mariam","Pick a game and let's play.");
+  }
+  function start(g,idx){
+    var ks=keysOf(g); if(!ks.length) return;
+    idx=Math.min(idx,ks.length-1); var key=ks[idx];
+    var r=roundFor(g,key);
+    cur={g:g,idx:idx,key:key,easy:(key==="easy"),keys:ks,i:0,qs:r.qs,typing:false};
+    root.style.display="none"; roundBox.className="round on";
+    document.getElementById("rname").textContent=D.labels[g.type][1]+" · "+LV[key];
+    if(r.done){ levelDone(); return; }
+    draw();
+  }
+  function dots(){
+    var d=document.getElementById("dots"); d.innerHTML="";
+    cur.qs.forEach(function(_,i){var s=document.createElement("span");
+      s.className="dot "+(i<cur.i?"ok":(i===cur.i?"now":""));d.appendChild(s);});
+  }
+  function draw(){
+    dots();
+    var box=document.getElementById("qbox");
+    if(cur.i>=cur.qs.length){ finish(); return; }
+    var q=cur.qs[cur.i], t=cur.g.type, h="", pic=cur.easy?pict((q.q||"")+" "+(q.q_en||"")):"";
+    var qen=q.q_en?'<p class="qen">'+q.q_en+'</p>':"";
+    if(t==="fill"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar" id="sent">'+(q.q||"")+'</p>'+qen;
+      if(cur.typing){
+        h+='<input id="ans" type="text" autocomplete="off" aria-label="answer">'+
+           '<button class="btn" id="go">Check</button> <button class="btn ghost" id="hint">Hint</button>';
+      } else {
+        h+='<div class="opts">';
+        choices(q,cur.easy?3:4).forEach(function(o){h+=optBtn(o);});
+        h+='</div>';
+        if(!cur.easy) h+='<p style="margin:12px 0 0"><button class="btn ghost" id="typemode">Type the answer</button></p>';
+      }
+    } else if(t==="letters"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      var lans=q.answer, lo=shuffled(cur.g.items.map(function(i){return i.answer;}).filter(function(x){return norm(x)!==norm(lans);}));
+      var lo2=shuffled([lans].concat(lo.slice(0,cur.easy?2:3)));
+      h+='<div class="opts">'; lo2.forEach(function(o){h+='<button class="opt" data-v="'+o+'">'+o+'</button>';}); h+='</div>';
+    } else if(t==="word"||t==="odd"||t==="listen"||t==="meaning"||t==="first"||t==="last"||t==="count"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      if(t==="listen"){h+='<button class="btn ghost" id="play">Play the sound</button><div style="height:10px"></div>';}
+      var os=(t==="listen")?(q.options||[]):choices(q,cur.easy?3:4);
+      h+='<div class="opts">'; os.forEach(function(o){h+=optBtn(o);}); h+='</div>';
+    } else if(t==="tf"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen+
+        '<div class="opts"><button class="opt" data-v="\u0635\u062D">True</button>'+
+        '<button class="opt" data-v="\u062E\u0637\u0623">False</button></div>';
+    } else if(t==="order"){
+      var instr=(q.q||""), cut=instr.indexOf(":"), tail=instr;
+      if(cut>0){ tail=instr.slice(cut+1); }
+      var words=(tail.indexOf("/")>=0)? tail.split("/").map(function(w){return w.trim();}).filter(Boolean)
+                                       : (q.answer||"").split(/\s+/).filter(Boolean);
+      h='<p class="qar">Put the words in order to make a sentence:</p>'+qen+'<div class="build" id="build"></div><div class="chips">';
+      shuffled(words).forEach(function(w){h+='<span class="chip" data-w="'+w+'">'+w+'</span>';});
+      h+='</div>';
+    } else if(t==="match"){
+      var pairs=(q.pairs||[]).slice();
+      if(cur.easy) pairs=pairs.slice(0,3);
+      h='<p class="qar">'+(q.prompt_ar||"")+'</p>'+(q.q_en?'<p class="qen">'+q.q_en+'</p>':'')+'<div class="match"><ul>';
+      pairs.forEach(function(p,i){h+='<li class="ar" data-side="a" data-pair="'+i+'">'+p[0]+'</li>';});
+      h+='</ul><ul>';
+      shuffled(pairs.map(function(p,i){return {en:p[1],i:i};})).forEach(function(p){h+='<li data-side="b" data-pair="'+p.i+'">'+p.en+'</li>';});
+      h+='</ul></div>';
+    }
+    h+='<p class="fb" id="fb"></p>';
+    box.innerHTML=h;
+    bind(q,t);
+    say(D.chars[cur.i%D.chars.length], cur.easy?"Choose the right answer.":"Think, then choose.");
+  }
+  function reveal(q,ok){
+    var s=document.getElementById("sent");
+    if(s&&q&&q.q){ s.innerHTML=(q.q||"").replace(/_{3,}/,'<b class="blankfill'+(ok?"":" bad")+'">'+(q.answer||"")+'</b>'); }
+    var b=document.getElementById("build");
+    if(b&&cur&&cur.g.type==="order"&&q&&q.answer){ b.innerHTML='<b class="blankfill'+(ok?"":" bad")+'">'+q.answer+'</b>'; }
+  }
+  function good(msg,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb ok"; fb.innerHTML="Mashallah! "+(msg||"")+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,true);
+    state.stars++; state.pts+=10; upd();
+    setTimeout(next,3600);
+  }
+  function bad(r2,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb no"; fb.innerHTML="Correct: "+r2+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,false);
+    setTimeout(next,4200);
+  }
+  function next(){ cur.i++; draw(); }
+  function bind(q,t){
+    var go=document.getElementById("go");
+    if(go) go.onclick=function(){
+      var v=document.getElementById("ans").value;
+      right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+    };
+    var hint=document.getElementById("hint");
+    if(hint) hint.onclick=function(){ say("Grandpa","First letter: "+bare(q.answer).charAt(0)); };
+    var tm=document.getElementById("typemode");
+    if(tm) tm.onclick=function(){ cur.typing=true; draw(); };
+    var play=document.getElementById("play");
+    if(play) play.onclick=function(){ if(!q.audio){say("Grandpa","No recording yet.");return;}
+      var a=new Audio(D.audio+q.audio); a.play().catch(function(){say("Grandpa","No recording yet.");}); };
+    [].forEach.call(document.querySelectorAll(".opt"),function(b){
+      b.onclick=function(){
+        if(b.classList.contains("done")) return;
+        var v=b.dataset.v||b.childNodes[0].nodeValue||b.textContent;
+        if(t==="tf"){ same(v,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); return; }
+        right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+      };
+    });
+    var build=document.getElementById("build");
+    var total=(q.answer||"").split(/\s+/).filter(Boolean).length;
+    [].forEach.call(document.querySelectorAll(".chip"),function(c){
+      c.onclick=function(){ if(c.classList.contains("used"))return; c.classList.add("used");
+        build.textContent=(build.textContent+" "+c.dataset.w).trim();
+        if(build.textContent.split(/\s+/).filter(Boolean).length>=total){
+          setTimeout(function(){ same(build.textContent,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); },150);
+        }
+      };
+    });
+    var selA=null, selB=null;
+    [].forEach.call(document.querySelectorAll(".match li"),function(li){
+      li.onclick=function(){
+        if(li.classList.contains("done"))return;
+        if(!li.classList.contains("sel")){ li.classList.add("sel");
+          if(li.dataset.side==="a"){ if(selA)selA.classList.remove("sel"); selA=li; } else { if(selB)selB.classList.remove("sel"); selB=li; }
+        } else { li.classList.remove("sel"); if(li.dataset.side==="a")selA=null; else selB=null; return; }
+        if(selA&&selB){
+          if(selA.dataset.pair===selB.dataset.pair){ selA.classList.add("done"); selB.classList.add("done");
+            selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            if(document.querySelectorAll(".match li:not(.done)").length===0) good("",""); }
+          else { selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            var fb=document.getElementById("fb"); fb.className="fb no"; fb.textContent="Try again."; }
+        }
+      };
+    });
+  }
+  function levelDone(){
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">You have answered every question in this level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ state.seen[cur.g.type+"|"+cur.key]={}; start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    say("Muhammad","You finished this level. Try another game.");
+  }
+  function finish(){
+    var key=cur.g.type; state.done[key]=state.done[key]||{}; state.done[key][cur.key]=1;
+    upd();
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">Well done! You finished the level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    if(cur.idx+1<cur.keys.length){ box.innerHTML+='<p class="fb ok">A new level has opened: '+LV[cur.keys[cur.idx+1]]+'</p>'; }
+    say("Muhammad","Mashallah!");
+  }
+  document.getElementById("rback").onclick=grid;
+  grid(); upd();
+})();
+</script>
+</body></html>
