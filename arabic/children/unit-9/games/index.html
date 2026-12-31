@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 9 — Numbers — Games</title>
+<link rel="stylesheet" href="/assets/pages.css">
+<style>@font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
+
+:root{--teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddc9;--ok:#0b6b52;--no:#b4423a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helvetica,sans-serif}
+.book{max-width:900px;margin:0 auto;padding:20px 4% 70px}
+.crumb{font-size:14px;color:#6b7a72;margin:0 0 10px}
+.crumb a{color:var(--ok);text-decoration:none;font-weight:bold}
+h1{font-size:clamp(23px,5vw,30px);color:var(--teal);margin:0 0 2px;unicode-bidi:plaintext}
+h1 .ar{display:block;font-family:"Scheherazade New",serif;font-size:clamp(24px,6vw,32px);color:var(--ok);direction:rtl}
+.hud{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#fffdf6;border:2px solid var(--line);
+  border-radius:14px;padding:10px 14px;margin:14px 0}
+.hud .star{color:var(--gold);font-size:20px}
+.hud .pt{font-weight:bold;color:var(--teal)}
+.hud .badge{margin-inline-start:auto;background:var(--teal);color:var(--gold);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:bold}
+.hud .badge[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.tile{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px;cursor:pointer;text-align:right}
+.tile:hover{border-color:var(--gold)}
+.tile .nm{font-family:"Scheherazade New",serif;font-size:23px;color:var(--teal);direction:rtl;line-height:1.5}
+.tile .en{font-size:13px;color:var(--ink2)}
+.pips{display:flex;gap:6px;margin-top:8px}
+.pip{width:26px;height:8px;border-radius:999px;background:#e6dfc9}
+.pip.on{background:var(--ok)}
+.pip.now{background:var(--gold)}
+.round{display:none}
+.round.on{display:block}
+.topbar{display:flex;align-items:center;gap:10px;margin:0 0 10px;flex-wrap:wrap}
+.back{background:#fff;border:2px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:15px;color:var(--teal);font-weight:bold}
+.dots{display:flex;gap:5px;margin-inline-start:auto}
+.dot{width:10px;height:10px;border-radius:50%;background:#e6dfc9}
+.dot.ok{background:var(--ok)}.dot.now{background:var(--gold)}
+.bubble{display:flex;gap:10px;align-items:flex-start;background:#eef3ee;border-radius:14px;padding:10px 14px;margin:0 0 14px}
+.bubble b{color:var(--teal)}
+.bubble .say{font-size:15px}
+.card{background:#fffdf6;border:2px solid var(--line);border-radius:16px;padding:16px}
+.qar{font-family:"Scheherazade New",serif;font-size:clamp(21px,5vw,26px);line-height:1.9;direction:rtl;text-align:right;margin:0 0 12px}
+input[type=text]{width:100%;font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;padding:10px 12px;
+  border:2px solid var(--line);border-radius:10px;background:#fff;margin:0 0 10px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.opt:hover{border-color:var(--gold)}
+.opt.ok{background:#e7f4ec;border-color:var(--ok)}
+.opt.no{background:#fbeceb;border-color:var(--no)}
+.btn{background:var(--teal);color:var(--gold);border:2px solid var(--teal);border-radius:12px;padding:10px 18px;font-size:16px;font-weight:bold;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--teal)}
+.fb{font-size:16px;font-weight:bold;margin:10px 0 0}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+.fb .en{display:block;font-size:14px;font-weight:normal;color:var(--ink2);margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.bubble .say,.fb,#rname,.build,.chips{unicode-bidi:plaintext}
+.qen{unicode-bidi:isolate;font-size:14px;color:#5f6b64;margin:-6px 0 12px;direction:ltr;text-align:right;font-family:system-ui,sans-serif}
+.blankfill{color:#1f7a4d;border-bottom:2px solid #1f7a4d;padding:0 2px}
+.blankfill.bad{color:#b23b2e;border-bottom-color:#b23b2e}
+.opt .en{display:block;font-size:12px;color:#6b7a72;direction:ltr;text-align:right}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.chip{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;font-family:"Scheherazade New",serif;font-size:20px}
+.chip.used{opacity:.35}
+.build{min-height:52px;border:2px dashed #d8cfae;border-radius:12px;padding:8px 12px;margin:0 0 10px;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right;background:#fff}
+.match{display:flex;gap:16px;flex-wrap:wrap}
+.match ul{list-style:none;margin:0;padding:0;flex:1 1 180px}
+.match li{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;margin:0 0 8px;cursor:pointer;font-size:18px}
+.match li.ar{font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.match li.sel{border-color:var(--gold)}
+.match li.done{background:#e7f4ec;border-color:var(--ok);cursor:default}
+.pop{position:fixed;inset:0;background:rgba(9,43,36,.55);display:none;align-items:center;justify-content:center;padding:20px}
+.pop.on{display:flex}
+.pop .box{background:#fffdf6;border-radius:20px;padding:26px;text-align:center;max-width:420px}
+.pop h3{margin:0 0 6px;color:var(--teal);font-size:22px}
+.pop .big{font-size:40px;color:var(--gold)}
+</style>
+</head>
+<body>
+<main class="book">
+<p class="crumb"><a href="/arabic/children/">Arabic for Children</a> &rsaquo; <a href="/arabic/children/unit-9/">Unit 9 — Numbers</a> &rsaquo; Games</p>
+<h1>Unit 9 — Numbers<span class="ar">Games</span></h1>
+<div class="hud"><span class="star">★</span><span class="pt" id="stars">0</span><span>Stars</span><span class="pt" id="pts">0</span><span>Points</span><span class="badge" id="badge" hidden></span></div>
+<div class="bubble"><span>💬</span><span class="say" id="say"></span></div>
+<div class="grid" id="games"></div>
+<div class="round" id="round"><div class="topbar"><button class="back" id="rback">&#8592; All games</button><span id="rname"></span><span class="dots" id="dots"></span></div><div class="card" id="qbox"></div></div>
+<p class="crumb"><a href="/arabic/children/unit-9/">&#8592; Back</a></p>
+</main>
+<script>window.GAME_DATA={"games": [{"type": "fill", "items": [{"type": "fill", "q": "______، اِثْنَانِ، ثَلَاثَةٌ.", "q_en": "______, two, three.", "answer": "وَاحِدٌ", "answer_en": "one", "word": "وَاحِدٌ", "ans_en": "one"}, {"type": "fill", "q": "وَاحِدٌ، ______، ثَلَاثَةٌ.", "q_en": "One, ______, three.", "answer": "اِثْنَانِ", "answer_en": "two", "word": "اِثْنَانِ", "ans_en": "two"}, {"type": "fill", "q": "وَاحِدٌ، اِثْنَانِ، ______.", "q_en": "One, two, ______.", "answer": "ثَلَاثَةٌ", "answer_en": "three", "word": "ثَلَاثَةٌ", "ans_en": "three"}, {"type": "fill", "q": "______ عَصَافِيرَ.", "q_en": "______ birds.", "answer": "أَرْبَعَةُ", "answer_en": "four", "word": "أَرْبَعَةٌ", "ans_en": "four"}, {"type": "fill", "q": "عِنْدِي ______ أَقْلَامٍ.", "q_en": "I have ______ pens.", "answer": "سِتَّةُ", "answer_en": "six", "word": "سِتَّةٌ", "ans_en": "six"}, {"type": "fill", "q": "______ أَيَّامٍ يَا أَبِي.", "q_en": "______ days, father.", "answer": "سَبْعَةُ", "answer_en": "seven", "word": "سَبْعَةٌ", "ans_en": "seven"}, {"type": "fill", "q": "فِي الْحَدِيقَةِ ______ أَزْهَارٍ.", "q_en": "In the garden there are ______ flowers.", "answer": "ثَمَانِيَةُ", "answer_en": "eight", "word": "ثَمَانِيَةٌ", "ans_en": "eight"}, {"type": "fill", "q": "______ تَلَامِيذَ يَا أُسْتَاذُ.", "q_en": "______ pupils, teacher.", "answer": "عَشَرَةُ", "answer_en": "ten", "word": "عَشَرَةٌ", "ans_en": "ten"}, {"type": "fill", "q": "كَمْ ______ عَلَى الشَّجَرَةِ؟", "q_en": "How many ______s are on the tree?", "answer": "عُصْفُورًا", "answer_en": "a bird", "word": "عُصْفُورٌ", "ans_en": "a bird"}, {"type": "fill", "q": "وَكَمْ ______ فِي الْمَاءِ؟", "q_en": "And how many ______ in the water?", "answer": "سَمَكَةً", "answer_en": "a fish", "word": "سَمَكَةٌ", "ans_en": "a fish"}]}, {"type": "word", "items": [{"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «one»؟", "options": ["وَاحِدٌ", "سَبْعَةٌ", "بَطَّةٌ", "عَصِيرٌ"], "answer": "وَاحِدٌ", "q_en": "Which word means «one»?", "answer_en": "one", "options_en": ["one", "seven", "a duck", "juice"], "ans_en": "one"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «two»؟", "options": ["اِثْنَانِ", "خَمْسَةٌ", "سَبْعَةٌ", "وَلَدٌ"], "answer": "اِثْنَانِ", "q_en": "Which word means «two»?", "answer_en": "two", "options_en": ["two", "five", "seven", "a boy"], "ans_en": "two"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «three»؟", "options": ["ثَلَاثَةٌ", "زَهْرَةٌ", "عَصِيرٌ", "وَاحِدٌ"], "answer": "ثَلَاثَةٌ", "q_en": "Which word means «three»?", "answer_en": "three", "options_en": ["three", "a flower", "juice", "one"], "ans_en": "three"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «four»؟", "options": ["أَرْبَعَةٌ", "عَشَرَةٌ", "مِظَلَّةٌ", "سَحَابَةٌ"], "answer": "أَرْبَعَةٌ", "q_en": "Which word means «four»?", "answer_en": "four", "options_en": ["four", "ten", "an umbrella", "a cloud"], "ans_en": "four"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «five»؟", "options": ["خَمْسَةٌ", "ثَمَانِيَةٌ", "كُرَةٌ", "زَهْرَةٌ"], "answer": "خَمْسَةٌ", "q_en": "Which word means «five»?", "answer_en": "five", "options_en": ["five", "eight", "a ball", "a flower"], "ans_en": "five"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «six»؟", "options": ["سِتَّةٌ", "وَاحِدٌ", "مِظَلَّةٌ", "وَلَدٌ"], "answer": "سِتَّةٌ", "q_en": "Which word means «six»?", "answer_en": "six", "options_en": ["six", "one", "an umbrella", "a boy"], "ans_en": "six"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «seven»؟", "options": ["سَبْعَةٌ", "بِنْتٌ", "عُصْفُورٌ", "ثَمَانِيَةٌ"], "answer": "سَبْعَةٌ", "q_en": "Which word means «seven»?", "answer_en": "seven", "options_en": ["seven", "a girl", "a bird", "eight"], "ans_en": "seven"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «eight»؟", "options": ["ثَمَانِيَةٌ", "ثَلَاثَةٌ", "مِظَلَّةٌ", "عُصْفُورٌ"], "answer": "ثَمَانِيَةٌ", "q_en": "Which word means «eight»?", "answer_en": "eight", "options_en": ["eight", "three", "an umbrella", "a bird"], "ans_en": "eight"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «nine»؟", "options": ["تِسْعَةٌ", "زَهْرَةٌ", "سِتَّةٌ", "بَيْضَةٌ"], "answer": "تِسْعَةٌ", "q_en": "Which word means «nine»?", "answer_en": "nine", "options_en": ["nine", "a flower", "six", "an egg"], "ans_en": "nine"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «ten»؟", "options": ["عَشَرَةٌ", "دِيكٌ", "سَمَكَةٌ", "بَيْضَةٌ"], "answer": "عَشَرَةٌ", "q_en": "Which word means «ten»?", "answer_en": "ten", "options_en": ["ten", "a rooster", "a fish", "an egg"], "ans_en": "ten"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a bird»؟", "options": ["عُصْفُورٌ", "سَبْعَةٌ", "وَاحِدٌ", "دِيكٌ"], "answer": "عُصْفُورٌ", "q_en": "Which word means «a bird»?", "answer_en": "a bird", "options_en": ["a bird", "seven", "one", "a rooster"], "ans_en": "a bird"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a fish»؟", "options": ["سَمَكَةٌ", "ثَلَاثَةٌ", "وَلَدٌ", "بَيْضَةٌ"], "answer": "سَمَكَةٌ", "q_en": "Which word means «a fish»?", "answer_en": "a fish", "options_en": ["a fish", "three", "a boy", "an egg"], "ans_en": "a fish"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a star»؟", "options": ["نَجْمَةٌ", "وَلَدٌ", "زَهْرَةٌ", "خَمْسَةٌ"], "answer": "نَجْمَةٌ", "q_en": "Which word means «a star»?", "answer_en": "a star", "options_en": ["a star", "a boy", "a flower", "five"], "ans_en": "a star"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a flower»؟", "options": ["زَهْرَةٌ", "أَرْبَعَةٌ", "سَمَكَةٌ", "كُرَةٌ"], "answer": "زَهْرَةٌ", "q_en": "Which word means «a flower»?", "answer_en": "a flower", "options_en": ["a flower", "four", "a fish", "a ball"], "ans_en": "a flower"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «an egg»؟", "options": ["بَيْضَةٌ", "سَمَكَةٌ", "مِظَلَّةٌ", "ثَلَاثَةٌ"], "answer": "بَيْضَةٌ", "q_en": "Which word means «an egg»?", "answer_en": "an egg", "options_en": ["an egg", "a fish", "an umbrella", "three"], "ans_en": "an egg"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a boy»؟", "options": ["وَلَدٌ", "سِتَّةٌ", "بِنْتٌ", "سَمَكَةٌ"], "answer": "وَلَدٌ", "q_en": "Which word means «a boy»?", "answer_en": "a boy", "options_en": ["a boy", "six", "a girl", "a fish"], "ans_en": "a boy"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a girl»؟", "options": ["بِنْتٌ", "مِظَلَّةٌ", "سِتَّةٌ", "نَجْمَةٌ"], "answer": "بِنْتٌ", "q_en": "Which word means «a girl»?", "answer_en": "a girl", "options_en": ["a girl", "an umbrella", "six", "a star"], "ans_en": "a girl"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a ball»؟", "options": ["كُرَةٌ", "اِثْنَانِ", "نَجْمَةٌ", "عَشَرَةٌ"], "answer": "كُرَةٌ", "q_en": "Which word means «a ball»?", "answer_en": "a ball", "options_en": ["a ball", "two", "a star", "ten"], "ans_en": "a ball"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a candle»؟", "options": ["شَمْعَةٌ", "وَاحِدٌ", "بَيْضَةٌ", "تِسْعَةٌ"], "answer": "شَمْعَةٌ", "q_en": "Which word means «a candle»?", "answer_en": "a candle", "options_en": ["a candle", "one", "an egg", "nine"], "ans_en": "a candle"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a duck»؟", "options": ["بَطَّةٌ", "أَرْبَعَةٌ", "كُرَةٌ", "عَشَرَةٌ"], "answer": "بَطَّةٌ", "q_en": "Which word means «a duck»?", "answer_en": "a duck", "options_en": ["a duck", "four", "a ball", "ten"], "ans_en": "a duck"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a rooster»؟", "options": ["دِيكٌ", "بَيْضَةٌ", "كُرَةٌ", "سَمَكَةٌ"], "answer": "دِيكٌ", "q_en": "Which word means «a rooster»?", "answer_en": "a rooster", "options_en": ["a rooster", "an egg", "a ball", "a fish"], "ans_en": "a rooster"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a cloud»؟", "options": ["سَحَابَةٌ", "أَرْبَعَةٌ", "بِنْتٌ", "عَشَرَةٌ"], "answer": "سَحَابَةٌ", "q_en": "Which word means «a cloud»?", "answer_en": "a cloud", "options_en": ["a cloud", "four", "a girl", "ten"], "ans_en": "a cloud"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «juice»؟", "options": ["عَصِيرٌ", "سَحَابَةٌ", "أَرْبَعَةٌ", "وَلَدٌ"], "answer": "عَصِيرٌ", "q_en": "Which word means «juice»?", "answer_en": "juice", "options_en": ["juice", "a cloud", "four", "a boy"], "ans_en": "juice"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «an umbrella»؟", "options": ["مِظَلَّةٌ", "سَبْعَةٌ", "عَشَرَةٌ", "كُرَةٌ"], "answer": "مِظَلَّةٌ", "q_en": "Which word means «an umbrella»?", "answer_en": "an umbrella", "options_en": ["an umbrella", "seven", "ten", "a ball"], "ans_en": "an umbrella"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «وَاحِدٌ»؟", "q_en": "What is the meaning of «⁨وَاحِدٌ⁩»?", "options": ["one", "seven", "a duck", "juice"], "answer": "one", "ans_en": "one"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «اِثْنَانِ»؟", "q_en": "What is the meaning of «⁨اِثْنَانِ⁩»?", "options": ["two", "five", "seven", "a boy"], "answer": "two", "ans_en": "two"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «ثَلَاثَةٌ»؟", "q_en": "What is the meaning of «⁨ثَلَاثَةٌ⁩»?", "options": ["three", "a flower", "juice", "one"], "answer": "three", "ans_en": "three"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «أَرْبَعَةٌ»؟", "q_en": "What is the meaning of «⁨أَرْبَعَةٌ⁩»?", "options": ["four", "ten", "an umbrella", "a cloud"], "answer": "four", "ans_en": "four"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «خَمْسَةٌ»؟", "q_en": "What is the meaning of «⁨خَمْسَةٌ⁩»?", "options": ["five", "eight", "a ball", "a flower"], "answer": "five", "ans_en": "five"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «سِتَّةٌ»؟", "q_en": "What is the meaning of «⁨سِتَّةٌ⁩»?", "options": ["six", "one", "an umbrella", "a boy"], "answer": "six", "ans_en": "six"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «سَبْعَةٌ»؟", "q_en": "What is the meaning of «⁨سَبْعَةٌ⁩»?", "options": ["seven", "a girl", "a bird", "eight"], "answer": "seven", "ans_en": "seven"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «ثَمَانِيَةٌ»؟", "q_en": "What is the meaning of «⁨ثَمَانِيَةٌ⁩»?", "options": ["eight", "three", "an umbrella", "a bird"], "answer": "eight", "ans_en": "eight"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «تِسْعَةٌ»؟", "q_en": "What is the meaning of «⁨تِسْعَةٌ⁩»?", "options": ["nine", "a flower", "six", "an egg"], "answer": "nine", "ans_en": "nine"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «عَشَرَةٌ»؟", "q_en": "What is the meaning of «⁨عَشَرَةٌ⁩»?", "options": ["ten", "a rooster", "a fish", "an egg"], "answer": "ten", "ans_en": "ten"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «عُصْفُورٌ»؟", "q_en": "What is the meaning of «⁨عُصْفُورٌ⁩»?", "options": ["a bird", "seven", "one", "a rooster"], "answer": "a bird", "ans_en": "a bird"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «سَمَكَةٌ»؟", "q_en": "What is the meaning of «⁨سَمَكَةٌ⁩»?", "options": ["a fish", "three", "a boy", "an egg"], "answer": "a fish", "ans_en": "a fish"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «نَجْمَةٌ»؟", "q_en": "What is the meaning of «⁨نَجْمَةٌ⁩»?", "options": ["a star", "a boy", "a flower", "five"], "answer": "a star", "ans_en": "a star"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «زَهْرَةٌ»؟", "q_en": "What is the meaning of «⁨زَهْرَةٌ⁩»?", "options": ["a flower", "four", "a fish", "a ball"], "answer": "a flower", "ans_en": "a flower"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «بَيْضَةٌ»؟", "q_en": "What is the meaning of «⁨بَيْضَةٌ⁩»?", "options": ["an egg", "a fish", "an umbrella", "three"], "answer": "an egg", "ans_en": "an egg"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «وَلَدٌ»؟", "q_en": "What is the meaning of «⁨وَلَدٌ⁩»?", "options": ["a boy", "six", "a girl", "a fish"], "answer": "a boy", "ans_en": "a boy"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «بِنْتٌ»؟", "q_en": "What is the meaning of «⁨بِنْتٌ⁩»?", "options": ["a girl", "an umbrella", "six", "a star"], "answer": "a girl", "ans_en": "a girl"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «كُرَةٌ»؟", "q_en": "What is the meaning of «⁨كُرَةٌ⁩»?", "options": ["a ball", "two", "a star", "ten"], "answer": "a ball", "ans_en": "a ball"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «شَمْعَةٌ»؟", "q_en": "What is the meaning of «⁨شَمْعَةٌ⁩»?", "options": ["a candle", "one", "an egg", "nine"], "answer": "a candle", "ans_en": "a candle"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «بَطَّةٌ»؟", "q_en": "What is the meaning of «⁨بَطَّةٌ⁩»?", "options": ["a duck", "four", "a ball", "ten"], "answer": "a duck", "ans_en": "a duck"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «دِيكٌ»؟", "q_en": "What is the meaning of «⁨دِيكٌ⁩»?", "options": ["a rooster", "an egg", "a ball", "a fish"], "answer": "a rooster", "ans_en": "a rooster"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «سَحَابَةٌ»؟", "q_en": "What is the meaning of «⁨سَحَابَةٌ⁩»?", "options": ["a cloud", "four", "a girl", "ten"], "answer": "a cloud", "ans_en": "a cloud"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «عَصِيرٌ»؟", "q_en": "What is the meaning of «⁨عَصِيرٌ⁩»?", "options": ["juice", "a cloud", "four", "a boy"], "answer": "juice", "ans_en": "juice"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «مِظَلَّةٌ»؟", "q_en": "What is the meaning of «⁨مِظَلَّةٌ⁩»?", "options": ["an umbrella", "seven", "ten", "a ball"], "answer": "an umbrella", "ans_en": "an umbrella"}]}, {"type": "match", "items": [{"type": "match", "pairs": [{"ar": "وَاحِدٌ", "en": "one"}, {"ar": "اِثْنَانِ", "en": "two"}, {"ar": "ثَلَاثَةٌ", "en": "three"}, {"ar": "أَرْبَعَةٌ", "en": "four"}, {"ar": "خَمْسَةٌ", "en": "five"}, {"ar": "سِتَّةٌ", "en": "six"}, {"ar": "سَبْعَةٌ", "en": "seven"}, {"ar": "ثَمَانِيَةٌ", "en": "eight"}, {"ar": "تِسْعَةٌ", "en": "nine"}, {"ar": "عَشَرَةٌ", "en": "ten"}, {"ar": "عُصْفُورٌ", "en": "a bird"}, {"ar": "سَمَكَةٌ", "en": "a fish"}, {"ar": "نَجْمَةٌ", "en": "a star"}, {"ar": "زَهْرَةٌ", "en": "a flower"}, {"ar": "بَيْضَةٌ", "en": "an egg"}, {"ar": "وَلَدٌ", "en": "a boy"}, {"ar": "بِنْتٌ", "en": "a girl"}, {"ar": "كُرَةٌ", "en": "a ball"}, {"ar": "شَمْعَةٌ", "en": "a candle"}, {"ar": "بَطَّةٌ", "en": "a duck"}, {"ar": "دِيكٌ", "en": "a rooster"}, {"ar": "سَحَابَةٌ", "en": "a cloud"}, {"ar": "عَصِيرٌ", "en": "juice"}, {"ar": "مِظَلَّةٌ", "en": "an umbrella"}], "q_en": "Match the word with its meaning."}]}, {"type": "order", "items": [{"type": "order", "q": ["مُحَمَّدُ.", "عُدَّ", "التُّفَّاحَاتِ", "يَا"], "answer": "عُدَّ التُّفَّاحَاتِ يَا مُحَمَّدُ.", "answer_en": "Count the apples, Mohamed.", "q_en": ["Count", "the", "Mohamed", "apples,", "."], "ans_en": "Count the apples, Mohamed."}, {"type": "order", "q": ["اِثْنَانِ،", "ثَلَاثَةٌ.", "وَاحِدٌ،"], "answer": "وَاحِدٌ، اِثْنَانِ، ثَلَاثَةٌ.", "answer_en": "One, two, three.", "q_en": ["three", "One,", ".", "two,"], "ans_en": "One, two, three."}, {"type": "order", "q": ["عِنْدَكَ؟", "تُفَّاحَةً", "كَمْ"], "answer": "كَمْ تُفَّاحَةً عِنْدَكَ؟", "answer_en": "How many apples do you have?", "q_en": ["apples", "have?", "many", "do", "How", "you"], "ans_en": "How many apples do you have?"}, {"type": "order", "q": ["تُفَّاحَاتٍ.", "ثَلَاثُ", "عِنْدِي"], "answer": "عِنْدِي ثَلَاثُ تُفَّاحَاتٍ.", "answer_en": "I have three apples.", "q_en": ["I", "have", "apples", "three", "."], "ans_en": "I have three apples."}, {"type": "order", "q": ["كَمْ", "الْأُسْبُوعِ؟", "فِي", "يَوْمًا"], "answer": "كَمْ يَوْمًا فِي الْأُسْبُوعِ؟", "answer_en": "How many days are in the week?", "q_en": ["the", "week?", "in", "How", "are", "many", "days"], "ans_en": "How many days are in the week?"}, {"type": "order", "q": ["يَا", "أَبِي.", "أَيَّامٍ", "سَبْعَةُ"], "answer": "سَبْعَةُ أَيَّامٍ يَا أَبِي.", "answer_en": "Seven days, father.", "q_en": ["father", "Seven", ".", "days,"], "ans_en": "Seven days, father."}, {"type": "order", "q": ["وَكَمْ", "فِي", "الْيَوْمِ؟", "صَلَاةً"], "answer": "وَكَمْ صَلَاةً فِي الْيَوْمِ؟", "answer_en": "And how many prayers in the day?", "q_en": ["the", "day?", "in", "And", "prayers", "how", "many"], "ans_en": "And how many prayers in the day?"}, {"type": "order", "q": ["لِلَّهِ.", "الْحَمْدُ", "صَلَوَاتٍ،", "خَمْسُ"], "answer": "خَمْسُ صَلَوَاتٍ، الْحَمْدُ لِلَّهِ.", "answer_en": "Five prayers, praise be to Allah.", "q_en": ["Allah", ".", "to", "Five", "be", "prayers,", "praise"], "ans_en": "Five prayers, praise be to Allah."}]}, {"type": "letters", "items": [{"type": "letters", "q": "وَاـ؟ـدٌ", "answer": "حِ", "word": "وَاحِدٌ", "answer_en": "one", "q_en": "Which letter is missing in this word?", "word_en": "one", "ans_en": ""}, {"type": "letters", "q": "اِثْـ؟ـانِ", "answer": "نَ", "word": "اِثْنَانِ", "answer_en": "two", "q_en": "Which letter is missing in this word?", "word_en": "two", "ans_en": ""}, {"type": "letters", "q": "ثَلَـ؟ـثَةٌ", "answer": "ا", "word": "ثَلَاثَةٌ", "answer_en": "three", "q_en": "Which letter is missing in this word?", "word_en": "three", "ans_en": ""}, {"type": "letters", "q": "أَرْـ؟ـعَةٌ", "answer": "بَ", "word": "أَرْبَعَةٌ", "answer_en": "four", "q_en": "Which letter is missing in this word?", "word_en": "four", "ans_en": ""}, {"type": "letters", "q": "خَمْـ؟ـةٌ", "answer": "سَ", "word": "خَمْسَةٌ", "answer_en": "five", "q_en": "Which letter is missing in this word?", "word_en": "five", "ans_en": ""}, {"type": "letters", "q": "سِـ؟ـةٌ", "answer": "تَّ", "word": "سِتَّةٌ", "answer_en": "six", "q_en": "Which letter is missing in this word?", "word_en": "six", "ans_en": ""}, {"type": "letters", "q": "سَبْـ؟ـةٌ", "answer": "عَ", "word": "سَبْعَةٌ", "answer_en": "seven", "q_en": "Which letter is missing in this word?", "word_en": "seven", "ans_en": ""}, {"type": "letters", "q": "ثَمَاـ؟ـيَةٌ", "answer": "نِ", "word": "ثَمَانِيَةٌ", "answer_en": "eight", "q_en": "Which letter is missing in this word?", "word_en": "eight", "ans_en": ""}, {"type": "letters", "q": "تِسْـ؟ـةٌ", "answer": "عَ", "word": "تِسْعَةٌ", "answer_en": "nine", "q_en": "Which letter is missing in this word?", "word_en": "nine", "ans_en": ""}, {"type": "letters", "q": "عَشَـ؟ـةٌ", "answer": "رَ", "word": "عَشَرَةٌ", "answer_en": "ten", "q_en": "Which letter is missing in this word?", "word_en": "ten", "ans_en": ""}, {"type": "letters", "q": "عُصْـ؟ـورٌ", "answer": "فُ", "word": "عُصْفُورٌ", "answer_en": "a bird", "q_en": "Which letter is missing in this word?", "word_en": "a bird", "ans_en": ""}, {"type": "letters", "q": "سَمَـ؟ـةٌ", "answer": "كَ", "word": "سَمَكَةٌ", "answer_en": "a fish", "q_en": "Which letter is missing in this word?", "word_en": "a fish", "ans_en": ""}, {"type": "letters", "q": "نَجْـ؟ـةٌ", "answer": "مَ", "word": "نَجْمَةٌ", "answer_en": "a star", "q_en": "Which letter is missing in this word?", "word_en": "a star", "ans_en": ""}, {"type": "letters", "q": "زَهْـ؟ـةٌ", "answer": "رَ", "word": "زَهْرَةٌ", "answer_en": "a flower", "q_en": "Which letter is missing in this word?", "word_en": "a flower", "ans_en": ""}, {"type": "letters", "q": "بَيْـ؟ـةٌ", "answer": "ضَ", "word": "بَيْضَةٌ", "answer_en": "an egg", "q_en": "Which letter is missing in this word?", "word_en": "an egg", "ans_en": ""}, {"type": "letters", "q": "وَـ؟ـدٌ", "answer": "لَ", "word": "وَلَدٌ", "answer_en": "a boy", "q_en": "Which letter is missing in this word?", "word_en": "a boy", "ans_en": ""}, {"type": "letters", "q": "بِـ؟ـتٌ", "answer": "نْ", "word": "بِنْتٌ", "answer_en": "a girl", "q_en": "Which letter is missing in this word?", "word_en": "a girl", "ans_en": ""}, {"type": "letters", "q": "كُـ؟ـةٌ", "answer": "رَ", "word": "كُرَةٌ", "answer_en": "a ball", "q_en": "Which letter is missing in this word?", "word_en": "a ball", "ans_en": ""}, {"type": "letters", "q": "شَمْـ؟ـةٌ", "answer": "عَ", "word": "شَمْعَةٌ", "answer_en": "a candle", "q_en": "Which letter is missing in this word?", "word_en": "a candle", "ans_en": ""}, {"type": "letters", "q": "بَـ؟ـةٌ", "answer": "طَّ", "word": "بَطَّةٌ", "answer_en": "a duck", "q_en": "Which letter is missing in this word?", "word_en": "a duck", "ans_en": ""}, {"type": "letters", "q": "دِـ؟ـكٌ", "answer": "ي", "word": "دِيكٌ", "answer_en": "a rooster", "q_en": "Which letter is missing in this word?", "word_en": "a rooster", "ans_en": ""}, {"type": "letters", "q": "سَحَـ؟ـبَةٌ", "answer": "ا", "word": "سَحَابَةٌ", "answer_en": "a cloud", "q_en": "Which letter is missing in this word?", "word_en": "a cloud", "ans_en": ""}, {"type": "letters", "q": "عَصِـ؟ـرٌ", "answer": "ي", "word": "عَصِيرٌ", "answer_en": "juice", "q_en": "Which letter is missing in this word?", "word_en": "juice", "ans_en": ""}, {"type": "letters", "q": "مِظَـ؟ـةٌ", "answer": "لَّ", "word": "مِظَلَّةٌ", "answer_en": "an umbrella", "q_en": "Which letter is missing in this word?", "word_en": "an umbrella", "ans_en": ""}]}, {"type": "odd", "items": [{"type": "odd", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ الْوَحْدَةِ؟", "options": ["وَاحِدٌ", "اِثْنَانِ", "بَابٌ", "ثَلَاثَةٌ"], "answer": "بَابٌ", "q_en": "Which word is not from this unit?", "options_en": ["one", "two", "a door", "three"], "answer_en": "a door", "ans_en": "a door"}, {"type": "odd", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ الْوَحْدَةِ؟", "options": ["خَمْسَةٌ", "شَمْسٌ", "ثَلَاثَةٌ", "أَرْبَعَةٌ"], "answer": "شَمْسٌ", "q_en": "Which word is not from this unit?", "options_en": ["five", "the sun", "three", "four"], "answer_en": "the sun", "ans_en": "the sun"}, {"type": "odd", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ الْوَحْدَةِ؟", "options": ["سَبْعَةٌ", "خَمْسَةٌ", "قِطَّةٌ", "سِتَّةٌ"], "answer": "قِطَّةٌ", "q_en": "Which word is not from this unit?", "options_en": ["seven", "five", "a cat", "six"], "answer_en": "a cat", "ans_en": "a cat"}, {"type": "odd", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ الْوَحْدَةِ؟", "options": ["حَلِيبٌ", "تِسْعَةٌ", "ثَمَانِيَةٌ", "سَبْعَةٌ"], "answer": "حَلِيبٌ", "q_en": "Which word is not from this unit?", "options_en": ["milk", "nine", "eight", "seven"], "answer_en": "milk", "ans_en": "milk"}]}, {"type": "tf", "items": [{"type": "tf", "q": "مَعْنَى «وَاحِدٌ» هُوَ «one».", "answer": "صح", "answer_en": "true", "q_en": "The meaning of «وَاحِدٌ» is «one».", "ans_en": "true"}, {"type": "tf", "q": "مَعْنَى «اِثْنَانِ» هُوَ «three».", "answer": "خطأ", "answer_en": "false", "q_en": "The meaning of «اِثْنَانِ» is «three».", "ans_en": "false"}, {"type": "tf", "q": "مَعْنَى «ثَلَاثَةٌ» هُوَ «three».", "answer": "صح", "answer_en": "true", "q_en": "The meaning of «ثَلَاثَةٌ» is «three».", "ans_en": "true"}, {"type": "tf", "q": "مَعْنَى «أَرْبَعَةٌ» هُوَ «five».", "answer": "خطأ", "answer_en": "false", "q_en": "The meaning of «أَرْبَعَةٌ» is «five».", "ans_en": "false"}, {"type": "tf", "q": "مَعْنَى «خَمْسَةٌ» هُوَ «five».", "answer": "صح", "answer_en": "true", "q_en": "The meaning of «خَمْسَةٌ» is «five».", "ans_en": "true"}, {"type": "tf", "q": "مَعْنَى «سِتَّةٌ» هُوَ «seven».", "answer": "خطأ", "answer_en": "false", "q_en": "The meaning of «سِتَّةٌ» is «seven».", "ans_en": "false"}, {"type": "tf", "q": "مَعْنَى «سَبْعَةٌ» هُوَ «seven».", "answer": "صح", "answer_en": "true", "q_en": "The meaning of «سَبْعَةٌ» is «seven».", "ans_en": "true"}, {"type": "tf", "q": "مَعْنَى «ثَمَانِيَةٌ» هُوَ «nine».", "answer": "خطأ", "answer_en": "false", "q_en": "The meaning of «ثَمَانِيَةٌ» is «nine».", "ans_en": "false"}]}, {"type": "listen", "items": [{"type": "listen", "audio": "g1u9-c32", "options": ["وَاحِدٌ", "خَمْسَةٌ", "بَيْضَةٌ", "شَمْعَةٌ"], "answer": "وَاحِدٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["one", "five", "an egg", "a candle"], "answer_en": "one"}, {"type": "listen", "audio": "g1u9-c33", "options": ["اِثْنَانِ", "ثَلَاثَةٌ", "خَمْسَةٌ", "تِسْعَةٌ"], "answer": "اِثْنَانِ", "q_en": "Listen and choose the word you hear.", "options_en": ["two", "three", "five", "nine"], "answer_en": "two"}, {"type": "listen", "audio": "g1u9-c34", "options": ["ثَلَاثَةٌ", "سَحَابَةٌ", "دِيكٌ", "ثَمَانِيَةٌ"], "answer": "ثَلَاثَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["three", "a cloud", "a rooster", "eight"], "answer_en": "three"}, {"type": "listen", "audio": "g1u9-c35", "options": ["أَرْبَعَةٌ", "اِثْنَانِ", "سَبْعَةٌ", "سِتَّةٌ"], "answer": "أَرْبَعَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["four", "two", "seven", "six"], "answer_en": "four"}, {"type": "listen", "audio": "g1u9-c36", "options": ["خَمْسَةٌ", "بَيْضَةٌ", "بَطَّةٌ", "شَمْعَةٌ"], "answer": "خَمْسَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["five", "an egg", "a duck", "a candle"], "answer_en": "five"}, {"type": "listen", "audio": "g1u9-c37", "options": ["سِتَّةٌ", "سَحَابَةٌ", "نَجْمَةٌ", "سَمَكَةٌ"], "answer": "سِتَّةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["six", "a cloud", "a star", "a fish"], "answer_en": "six"}, {"type": "listen", "audio": "g1u9-c38", "options": ["سَبْعَةٌ", "عُصْفُورٌ", "سِتَّةٌ", "عَصِيرٌ"], "answer": "سَبْعَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["seven", "a bird", "six", "juice"], "answer_en": "seven"}, {"type": "listen", "audio": "g1u9-c39", "options": ["ثَمَانِيَةٌ", "عَشَرَةٌ", "ثَلَاثَةٌ", "تِسْعَةٌ"], "answer": "ثَمَانِيَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["eight", "ten", "three", "nine"], "answer_en": "eight"}, {"type": "listen", "audio": "g1u9-c40", "options": ["تِسْعَةٌ", "وَلَدٌ", "بِنْتٌ", "ثَلَاثَةٌ"], "answer": "تِسْعَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["nine", "a boy", "a girl", "three"], "answer_en": "nine"}, {"type": "listen", "audio": "g1u9-c41", "options": ["عَشَرَةٌ", "كُرَةٌ", "وَاحِدٌ", "سَمَكَةٌ"], "answer": "عَشَرَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["ten", "a ball", "one", "a fish"], "answer_en": "ten"}, {"type": "listen", "audio": "g1u9-c42", "options": ["عُصْفُورٌ", "خَمْسَةٌ", "وَاحِدٌ", "عَصِيرٌ"], "answer": "عُصْفُورٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a bird", "five", "one", "juice"], "answer_en": "a bird"}, {"type": "listen", "audio": "g1u9-c43", "options": ["سَمَكَةٌ", "نَجْمَةٌ", "بَطَّةٌ", "بِنْتٌ"], "answer": "سَمَكَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a fish", "a star", "a duck", "a girl"], "answer_en": "a fish"}, {"type": "listen", "audio": "g1u9-c44", "options": ["نَجْمَةٌ", "زَهْرَةٌ", "ثَلَاثَةٌ", "عَشَرَةٌ"], "answer": "نَجْمَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a star", "a flower", "three", "ten"], "answer_en": "a star"}, {"type": "listen", "audio": "g1u9-c45", "options": ["زَهْرَةٌ", "ثَمَانِيَةٌ", "خَمْسَةٌ", "عَشَرَةٌ"], "answer": "زَهْرَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a flower", "eight", "five", "ten"], "answer_en": "a flower"}, {"type": "listen", "audio": "g1u9-c46", "options": ["بَيْضَةٌ", "ثَلَاثَةٌ", "مِظَلَّةٌ", "سِتَّةٌ"], "answer": "بَيْضَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["an egg", "three", "an umbrella", "six"], "answer_en": "an egg"}, {"type": "listen", "audio": "g1u9-c47", "options": ["وَلَدٌ", "اِثْنَانِ", "خَمْسَةٌ", "سِتَّةٌ"], "answer": "وَلَدٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a boy", "two", "five", "six"], "answer_en": "a boy"}, {"type": "listen", "audio": "g1u9-c48", "options": ["بِنْتٌ", "بَطَّةٌ", "شَمْعَةٌ", "خَمْسَةٌ"], "answer": "بِنْتٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a girl", "a duck", "a candle", "five"], "answer_en": "a girl"}, {"type": "listen", "audio": "g1u9-c49", "options": ["كُرَةٌ", "تِسْعَةٌ", "زَهْرَةٌ", "سِتَّةٌ"], "answer": "كُرَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a ball", "nine", "a flower", "six"], "answer_en": "a ball"}, {"type": "listen", "audio": "g1u9-c50", "options": ["شَمْعَةٌ", "تِسْعَةٌ", "بَطَّةٌ", "عَصِيرٌ"], "answer": "شَمْعَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a candle", "nine", "a duck", "juice"], "answer_en": "a candle"}, {"type": "listen", "audio": "g1u9-c51", "options": ["بَطَّةٌ", "عَشَرَةٌ", "زَهْرَةٌ", "وَلَدٌ"], "answer": "بَطَّةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a duck", "ten", "a flower", "a boy"], "answer_en": "a duck"}, {"type": "listen", "audio": "g1u9-c52", "options": ["دِيكٌ", "اِثْنَانِ", "ثَلَاثَةٌ", "خَمْسَةٌ"], "answer": "دِيكٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a rooster", "two", "three", "five"], "answer_en": "a rooster"}, {"type": "listen", "audio": "g1u9-c53", "options": ["سَحَابَةٌ", "اِثْنَانِ", "دِيكٌ", "أَرْبَعَةٌ"], "answer": "سَحَابَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a cloud", "two", "a rooster", "four"], "answer_en": "a cloud"}, {"type": "listen", "audio": "g1u9-c54", "options": ["عَصِيرٌ", "اِثْنَانِ", "شَمْعَةٌ", "عُصْفُورٌ"], "answer": "عَصِيرٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["juice", "two", "a candle", "a bird"], "answer_en": "juice"}, {"type": "listen", "audio": "g1u9-c55", "options": ["مِظَلَّةٌ", "عَشَرَةٌ", "أَرْبَعَةٌ", "سَمَكَةٌ"], "answer": "مِظَلَّةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["an umbrella", "ten", "four", "a fish"], "answer_en": "an umbrella"}]}], "labels": {"fill": ["أَكْمِلِ الْفَرَاغَ", "Fill the blank"], "word": ["اخْتَرِ الْكَلِمَةَ", "Choose the word"], "match": ["صِلِ الْكَلِمَةَ بِمَعْنَاهَا", "Match"], "order": ["رَتِّبِ الْجُمْلَةَ", "Put it in order"], "letters": ["الْحَرْفُ النَّاقِصُ", "The missing letter"], "odd": ["الْكَلِمَةُ الدَّخِيلَةُ", "The odd one out"], "tf": ["صَحّ أَمْ خَطَأ", "True or false"], "listen": ["اسْتَمِعْ وَاخْتَرْ", "Listen and choose"]}, "levels": ["سَهْل", "مُتَوَسِّط", "صَعِيب"], "chars": ["Muhammad", "Mariam", "Grandpa", "Grandma"], "words": ["وَاحِدٌ", "اِثْنَانِ", "ثَلَاثَةٌ", "أَرْبَعَةٌ", "خَمْسَةٌ", "سِتَّةٌ", "سَبْعَةٌ", "ثَمَانِيَةٌ", "تِسْعَةٌ", "عَشَرَةٌ", "عُصْفُورٌ", "سَمَكَةٌ", "نَجْمَةٌ", "زَهْرَةٌ", "بَيْضَةٌ", "وَلَدٌ", "بِنْتٌ", "كُرَةٌ", "شَمْعَةٌ", "بَطَّةٌ", "دِيكٌ", "سَحَابَةٌ", "عَصِيرٌ", "مِظَلَّةٌ"], "gloss": {"واحد": "one", "اثنان": "two", "ثلاثة": "three", "أربعة": "four", "خمسة": "five", "ستة": "six", "سبعة": "seven", "ثمانية": "eight", "تسعة": "nine", "عشرة": "ten", "عصفور": "a bird", "سمكة": "a fish", "نجمة": "a star", "زهرة": "a flower", "بيضة": "an egg", "ولد": "a boy", "بنت": "a girl", "كرة": "a ball", "شمعة": "a candle", "بطة": "a duck", "ديك": "a rooster", "سحابة": "a cloud", "عصير": "juice", "مظلة": "an umbrella"}, "audio": "/assets/arabic/audio/"};</script>
+<script>
+(function(){
+  var D=window.GAME_DATA;
+  var root=document.getElementById("games"), roundBox=document.getElementById("round");
+  var starsEl=document.getElementById("stars"), ptEl=document.getElementById("pts"), badgeEl=document.getElementById("badge");
+  var state={stars:0,pts:0,done:{},seen:{}}, cur=null;
+  var LV={easy:"Easy", hard:"Harder"};
+  var PICT={"worship":"\uD83D\uDD4C","created":"\uD83C\uDF0D","purpose":"\uD83C\uDFAF","intention":"\uD83D\uDCAD","heart":"\u2764\uFE0F","tongue":"\uD83D\uDC45","limbs":"\uD83D\uDD90","smile":"\uD83D\uDE0A","lord":"\uD83E\uDD32","creator":"\u2728"};
+  function norm(s){return (s||"").toString().toLowerCase().replace(/[\u064B-\u0652\u0670\u0640]/g,"")
+    .replace(/[\u0623\u0625\u0622]/g,"\u0627").replace(/\u0649/g,"\u064A").replace(/\u0629/g,"\u0647")
+    .replace(/[\u060C\u061B\u061F.,!?:]/g,"").replace(/\s+/g," ").trim();}
+  function bare(s){return (s||"").replace(/[\u064B-\u0652\u0670\u0640]/g,"");}
+  function stripAl(s){return norm(s).replace(/^ال/,"");}
+  function same(a,b){return norm(a)===norm(b)||stripAl(a)===stripAl(b);}
+  function right(a,q){return same(a,q.answer)||(q.ans_en&&norm(a)===norm(q.ans_en));}
+  function say(who,txt){document.getElementById("say").innerHTML="<b>"+who+"</b> says: "+txt;}
+  function upd(){
+    starsEl.textContent=state.stars; ptEl.textContent=state.pts;
+    var total=0, got=0;
+    D.games.forEach(function(g){total+=keysOf(g).length; got+=Object.keys(state.done[g.type]||{}).length;});
+    if(total&&got>=total){badgeEl.hidden=false; badgeEl.textContent="All games finished";}
+  }
+  function shuffled(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function glossOf(w){var k=bare(w||""); return D.gloss[k]||D.gloss[k.replace(/^ال/,"")]||"";}
+  function pict(q){var s=(q||"");for(var k in PICT){if(new RegExp("\\b"+k+"\\b","i").test(s))return PICT[k];}return "";}
+  function poolOf(g,k){return g.items.filter(function(it){return (it.level||"easy")===k;});}
+  function keysOf(g){var ks=[];["easy","hard"].forEach(function(k){if(poolOf(g,k).length)ks.push(k);});return ks;}
+  function qkey(q){return norm(q.q||"")+"|"+norm(q.answer||"");}
+  function roundFor(g,key){
+    var all=poolOf(g,key), sk=g.type+"|"+key, seen=state.seen[sk]||(state.seen[sk]={});
+    var fresh=all.filter(function(it){return !seen[qkey(it)];});
+    if(!fresh.length) return {qs:[],done:true};
+    var pick=shuffled(fresh).slice(0,6);
+    pick.forEach(function(it){seen[qkey(it)]=1;});
+    return {qs:pick,done:false,left:fresh.length-pick.length};
+  }
+  function choices(q,n){
+    var ans=q.answer, pool=(q.options||[]).filter(function(o){return norm(o)!==norm(ans);});
+    if(!pool.length) pool=(D.words||[]).filter(function(w){return norm(w)!==norm(ans);});
+    pool=shuffled(pool).slice(0,Math.max(0,n-1));
+    return shuffled([ans].concat(pool));
+  }
+  function optBtn(o){var g=glossOf(o);return '<button class="opt" data-v="'+String(o).replace(/"/g,"&quot;")+'">'+o+(g?'<span class="en">'+g+'</span>':'')+'</button>';}
+  function tile(g){
+    var ks=keysOf(g), done=state.done[g.type]||{}, pips="";
+    for(var l=0;l<ks.length;l++){pips+='<span class="pip '+(done[ks[l]]?"on":"")+'"></span>';}
+    var lab=D.labels[g.type];
+    var el=document.createElement("div");
+    el.className="tile";
+    el.innerHTML='<div class="nm">'+lab[1]+'</div><div class="pips">'+pips+'</div>';
+    el.onclick=function(){ start(g,0); };
+    return el;
+  }
+  function grid(){
+    root.innerHTML=""; roundBox.className="round"; root.style.display="";
+    D.games.forEach(function(g){ root.appendChild(tile(g)); });
+    say("Mariam","Pick a game and let's play.");
+  }
+  function start(g,idx){
+    var ks=keysOf(g); if(!ks.length) return;
+    idx=Math.min(idx,ks.length-1); var key=ks[idx];
+    var r=roundFor(g,key);
+    cur={g:g,idx:idx,key:key,easy:(key==="easy"),keys:ks,i:0,qs:r.qs,typing:false};
+    root.style.display="none"; roundBox.className="round on";
+    document.getElementById("rname").textContent=D.labels[g.type][1]+" · "+LV[key];
+    if(r.done){ levelDone(); return; }
+    draw();
+  }
+  function dots(){
+    var d=document.getElementById("dots"); d.innerHTML="";
+    cur.qs.forEach(function(_,i){var s=document.createElement("span");
+      s.className="dot "+(i<cur.i?"ok":(i===cur.i?"now":""));d.appendChild(s);});
+  }
+  function draw(){
+    dots();
+    var box=document.getElementById("qbox");
+    if(cur.i>=cur.qs.length){ finish(); return; }
+    var q=cur.qs[cur.i], t=cur.g.type, h="", pic=cur.easy?pict((q.q||"")+" "+(q.q_en||"")):"";
+    var qen=q.q_en?'<p class="qen">'+q.q_en+'</p>':"";
+    if(t==="fill"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar" id="sent">'+(q.q||"")+'</p>'+qen;
+      if(cur.typing){
+        h+='<input id="ans" type="text" autocomplete="off" aria-label="answer">'+
+           '<button class="btn" id="go">Check</button> <button class="btn ghost" id="hint">Hint</button>';
+      } else {
+        h+='<div class="opts">';
+        choices(q,cur.easy?3:4).forEach(function(o){h+=optBtn(o);});
+        h+='</div>';
+        if(!cur.easy) h+='<p style="margin:12px 0 0"><button class="btn ghost" id="typemode">Type the answer</button></p>';
+      }
+    } else if(t==="letters"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      var lans=q.answer, lo=shuffled(cur.g.items.map(function(i){return i.answer;}).filter(function(x){return norm(x)!==norm(lans);}));
+      var lo2=shuffled([lans].concat(lo.slice(0,cur.easy?2:3)));
+      h+='<div class="opts">'; lo2.forEach(function(o){h+='<button class="opt" data-v="'+o+'">'+o+'</button>';}); h+='</div>';
+    } else if(t==="word"||t==="odd"||t==="listen"||t==="meaning"||t==="first"||t==="last"||t==="count"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      if(t==="listen"){h+='<button class="btn ghost" id="play">Play the sound</button><div style="height:10px"></div>';}
+      var os=(t==="listen")?(q.options||[]):choices(q,cur.easy?3:4);
+      h+='<div class="opts">'; os.forEach(function(o){h+=optBtn(o);}); h+='</div>';
+    } else if(t==="tf"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen+
+        '<div class="opts"><button class="opt" data-v="\u0635\u062D">True</button>'+
+        '<button class="opt" data-v="\u062E\u0637\u0623">False</button></div>';
+    } else if(t==="order"){
+      var instr=(q.q||""), cut=instr.indexOf(":"), tail=instr;
+      if(cut>0){ tail=instr.slice(cut+1); }
+      var words=(tail.indexOf("/")>=0)? tail.split("/").map(function(w){return w.trim();}).filter(Boolean)
+                                       : (q.answer||"").split(/\s+/).filter(Boolean);
+      h='<p class="qar">Put the words in order to make a sentence:</p>'+qen+'<div class="build" id="build"></div><div class="chips">';
+      shuffled(words).forEach(function(w){h+='<span class="chip" data-w="'+w+'">'+w+'</span>';});
+      h+='</div>';
+    } else if(t==="match"){
+      var pairs=(q.pairs||[]).slice();
+      if(cur.easy) pairs=pairs.slice(0,3);
+      h='<p class="qar">'+(q.prompt_ar||"")+'</p>'+(q.q_en?'<p class="qen">'+q.q_en+'</p>':'')+'<div class="match"><ul>';
+      pairs.forEach(function(p,i){h+='<li class="ar" data-side="a" data-pair="'+i+'">'+p[0]+'</li>';});
+      h+='</ul><ul>';
+      shuffled(pairs.map(function(p,i){return {en:p[1],i:i};})).forEach(function(p){h+='<li data-side="b" data-pair="'+p.i+'">'+p.en+'</li>';});
+      h+='</ul></div>';
+    }
+    h+='<p class="fb" id="fb"></p>';
+    box.innerHTML=h;
+    bind(q,t);
+    say(D.chars[cur.i%D.chars.length], cur.easy?"Choose the right answer.":"Think, then choose.");
+  }
+  function reveal(q,ok){
+    var s=document.getElementById("sent");
+    if(s&&q&&q.q){ s.innerHTML=(q.q||"").replace(/_{3,}/,'<b class="blankfill'+(ok?"":" bad")+'">'+(q.answer||"")+'</b>'); }
+    var b=document.getElementById("build");
+    if(b&&cur&&cur.g.type==="order"&&q&&q.answer){ b.innerHTML='<b class="blankfill'+(ok?"":" bad")+'">'+q.answer+'</b>'; }
+  }
+  function good(msg,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb ok"; fb.innerHTML="Mashallah! "+(msg||"")+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,true);
+    state.stars++; state.pts+=10; upd();
+    setTimeout(next,3600);
+  }
+  function bad(r2,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb no"; fb.innerHTML="Correct: "+r2+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,false);
+    setTimeout(next,4200);
+  }
+  function next(){ cur.i++; draw(); }
+  function bind(q,t){
+    var go=document.getElementById("go");
+    if(go) go.onclick=function(){
+      var v=document.getElementById("ans").value;
+      right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+    };
+    var hint=document.getElementById("hint");
+    if(hint) hint.onclick=function(){ say("Grandpa","First letter: "+bare(q.answer).charAt(0)); };
+    var tm=document.getElementById("typemode");
+    if(tm) tm.onclick=function(){ cur.typing=true; draw(); };
+    var play=document.getElementById("play");
+    if(play) play.onclick=function(){ if(!q.audio){say("Grandpa","No recording yet.");return;}
+      var a=new Audio(D.audio+q.audio); a.play().catch(function(){say("Grandpa","No recording yet.");}); };
+    [].forEach.call(document.querySelectorAll(".opt"),function(b){
+      b.onclick=function(){
+        if(b.classList.contains("done")) return;
+        var v=b.dataset.v||b.childNodes[0].nodeValue||b.textContent;
+        if(t==="tf"){ same(v,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); return; }
+        right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+      };
+    });
+    var build=document.getElementById("build");
+    var total=(q.answer||"").split(/\s+/).filter(Boolean).length;
+    [].forEach.call(document.querySelectorAll(".chip"),function(c){
+      c.onclick=function(){ if(c.classList.contains("used"))return; c.classList.add("used");
+        build.textContent=(build.textContent+" "+c.dataset.w).trim();
+        if(build.textContent.split(/\s+/).filter(Boolean).length>=total){
+          setTimeout(function(){ same(build.textContent,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); },150);
+        }
+      };
+    });
+    var selA=null, selB=null;
+    [].forEach.call(document.querySelectorAll(".match li"),function(li){
+      li.onclick=function(){
+        if(li.classList.contains("done"))return;
+        if(!li.classList.contains("sel")){ li.classList.add("sel");
+          if(li.dataset.side==="a"){ if(selA)selA.classList.remove("sel"); selA=li; } else { if(selB)selB.classList.remove("sel"); selB=li; }
+        } else { li.classList.remove("sel"); if(li.dataset.side==="a")selA=null; else selB=null; return; }
+        if(selA&&selB){
+          if(selA.dataset.pair===selB.dataset.pair){ selA.classList.add("done"); selB.classList.add("done");
+            selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            if(document.querySelectorAll(".match li:not(.done)").length===0) good("",""); }
+          else { selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            var fb=document.getElementById("fb"); fb.className="fb no"; fb.textContent="Try again."; }
+        }
+      };
+    });
+  }
+  function levelDone(){
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">You have answered every question in this level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ state.seen[cur.g.type+"|"+cur.key]={}; start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    say("Muhammad","You finished this level. Try another game.");
+  }
+  function finish(){
+    var key=cur.g.type; state.done[key]=state.done[key]||{}; state.done[key][cur.key]=1;
+    upd();
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">Well done! You finished the level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    if(cur.idx+1<cur.keys.length){ box.innerHTML+='<p class="fb ok">A new level has opened: '+LV[cur.keys[cur.idx+1]]+'</p>'; }
+    say("Muhammad","Mashallah!");
+  }
+  document.getElementById("rback").onclick=grid;
+  grid(); upd();
+})();
+</script>
+</body></html>
