@@ -155,7 +155,7 @@ input[type=text]{width:100%;font-family:"Scheherazade New",serif;font-size:22px;
     dots();
     var box=document.getElementById("qbox");
     if(cur.i>=cur.qs.length){ finish(); return; }
-    var q=cur.qs[cur.i], t=cur.g.type, h="", pic=cur.easy?pict(q.q):"";
+    var q=cur.qs[cur.i], t=cur.g.type, h="", pic=cur.easy?pict((q.q||"")+" "+(q.q_en||"")):"";
     var qen=q.q_en?'<p class="qen">'+q.q_en+'</p>':"";
     if(t==="fill"){
       h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
@@ -202,7 +202,7 @@ input[type=text]{width:100%;font-family:"Scheherazade New",serif;font-size:22px;
     h+='<p class="fb" id="fb"></p>';
     box.innerHTML=h;
     bind(q,t);
-    say(D.chars[cur.i%D.chars.length],"");
+    say(D.chars[cur.i%D.chars.length], cur.easy?"اِخْتَرِ الإِجَابَةَ الصَّحِيحَةَ.":"فَكِّرْ قَلِيلًا ثُمَّ اخْتَرْ.");
   }
   function good(msg,en){
     var fb=document.getElementById("fb");
