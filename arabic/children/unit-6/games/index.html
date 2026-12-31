@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 6 — The house — Games</title>
+<link rel="stylesheet" href="/assets/pages.css">
+<style>@font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
+
+:root{--teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddc9;--ok:#0b6b52;--no:#b4423a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helvetica,sans-serif}
+.book{max-width:900px;margin:0 auto;padding:20px 4% 70px}
+.crumb{font-size:14px;color:#6b7a72;margin:0 0 10px}
+.crumb a{color:var(--ok);text-decoration:none;font-weight:bold}
+h1{font-size:clamp(23px,5vw,30px);color:var(--teal);margin:0 0 2px;unicode-bidi:plaintext}
+h1 .ar{display:block;font-family:"Scheherazade New",serif;font-size:clamp(24px,6vw,32px);color:var(--ok);direction:rtl}
+.hud{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#fffdf6;border:2px solid var(--line);
+  border-radius:14px;padding:10px 14px;margin:14px 0}
+.hud .star{color:var(--gold);font-size:20px}
+.hud .pt{font-weight:bold;color:var(--teal)}
+.hud .badge{margin-inline-start:auto;background:var(--teal);color:var(--gold);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:bold}
+.hud .badge[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.tile{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px;cursor:pointer;text-align:right}
+.tile:hover{border-color:var(--gold)}
+.tile .nm{font-family:"Scheherazade New",serif;font-size:23px;color:var(--teal);direction:rtl;line-height:1.5}
+.tile .en{font-size:13px;color:var(--ink2)}
+.pips{display:flex;gap:6px;margin-top:8px}
+.pip{width:26px;height:8px;border-radius:999px;background:#e6dfc9}
+.pip.on{background:var(--ok)}
+.pip.now{background:var(--gold)}
+.round{display:none}
+.round.on{display:block}
+.topbar{display:flex;align-items:center;gap:10px;margin:0 0 10px;flex-wrap:wrap}
+.back{background:#fff;border:2px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:15px;color:var(--teal);font-weight:bold}
+.dots{display:flex;gap:5px;margin-inline-start:auto}
+.dot{width:10px;height:10px;border-radius:50%;background:#e6dfc9}
+.dot.ok{background:var(--ok)}.dot.now{background:var(--gold)}
+.bubble{display:flex;gap:10px;align-items:flex-start;background:#eef3ee;border-radius:14px;padding:10px 14px;margin:0 0 14px}
+.bubble b{color:var(--teal)}
+.bubble .say{font-size:15px}
+.card{background:#fffdf6;border:2px solid var(--line);border-radius:16px;padding:16px}
+.qar{font-family:"Scheherazade New",serif;font-size:clamp(21px,5vw,26px);line-height:1.9;direction:rtl;text-align:right;margin:0 0 12px}
+input[type=text]{width:100%;font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;padding:10px 12px;
+  border:2px solid var(--line);border-radius:10px;background:#fff;margin:0 0 10px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.opt:hover{border-color:var(--gold)}
+.opt.ok{background:#e7f4ec;border-color:var(--ok)}
+.opt.no{background:#fbeceb;border-color:var(--no)}
+.btn{background:var(--teal);color:var(--gold);border:2px solid var(--teal);border-radius:12px;padding:10px 18px;font-size:16px;font-weight:bold;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--teal)}
+.fb{font-size:16px;font-weight:bold;margin:10px 0 0}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+.fb .en{display:block;font-size:14px;font-weight:normal;color:var(--ink2);margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.bubble .say,.fb,#rname,.build,.chips{unicode-bidi:plaintext}
+.qen{unicode-bidi:isolate;font-size:14px;color:#5f6b64;margin:-6px 0 12px;direction:ltr;text-align:right;font-family:system-ui,sans-serif}
+.blankfill{color:#1f7a4d;border-bottom:2px solid #1f7a4d;padding:0 2px}
+.blankfill.bad{color:#b23b2e;border-bottom-color:#b23b2e}
+.opt .en{display:block;font-size:12px;color:#6b7a72;direction:ltr;text-align:right}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.chip{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;font-family:"Scheherazade New",serif;font-size:20px}
+.chip.used{opacity:.35}
+.build{min-height:52px;border:2px dashed #d8cfae;border-radius:12px;padding:8px 12px;margin:0 0 10px;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right;background:#fff}
+.match{display:flex;gap:16px;flex-wrap:wrap}
+.match ul{list-style:none;margin:0;padding:0;flex:1 1 180px}
+.match li{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;margin:0 0 8px;cursor:pointer;font-size:18px}
+.match li.ar{font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.match li.sel{border-color:var(--gold)}
+.match li.done{background:#e7f4ec;border-color:var(--ok);cursor:default}
+.pop{position:fixed;inset:0;background:rgba(9,43,36,.55);display:none;align-items:center;justify-content:center;padding:20px}
+.pop.on{display:flex}
+.pop .box{background:#fffdf6;border-radius:20px;padding:26px;text-align:center;max-width:420px}
+.pop h3{margin:0 0 6px;color:var(--teal);font-size:22px}
+.pop .big{font-size:40px;color:var(--gold)}
+</style>
+</head>
+<body>
+<main class="book">
+<p class="crumb"><a href="/arabic/children/">Arabic for Children</a> &rsaquo; <a href="/arabic/children/unit-6/">Unit 6 — The house</a> &rsaquo; Games</p>
+<h1>Unit 6 — The house<span class="ar">Games</span></h1>
+<div class="hud"><span class="star">★</span><span class="pt" id="stars">0</span><span>Stars</span><span class="pt" id="pts">0</span><span>Points</span><span class="badge" id="badge" hidden></span></div>
+<div class="bubble"><span>💬</span><span class="say" id="say"></span></div>
+<div class="grid" id="games"></div>
+<div class="round" id="round"><div class="topbar"><button class="back" id="rback">&#8592; All games</button><span id="rname"></span><span class="dots" id="dots"></span></div><div class="card" id="qbox"></div></div>
+<p class="crumb"><a href="/arabic/children/unit-6/">&#8592; Back</a></p>
+</main>
+<script>window.GAME_DATA={"games": [{"type": "fill", "items": [{"type": "fill", "q": "هَذَا ______.", "q_en": "This is my ______.", "answer": "بَيْتِي", "answer_en": "a house", "word": "بَيْتٌ", "ans_en": "a house"}, {"type": "fill", "q": "اِفْتَحِ ______ بِالْمِفْتَاحِ.", "q_en": "Open the ______ with the key.", "answer": "الْبَابَ", "answer_en": "a door", "word": "بَابٌ", "ans_en": "a door"}, {"type": "fill", "q": "اُنْظُرْ إِلَى ______.", "q_en": "Look at the ______.", "answer": "النَّافِذَةِ", "answer_en": "a window", "word": "نَافِذَةٌ", "ans_en": "a window"}, {"type": "fill", "q": "أَحْسَنْتَ، ضَعْهُ فِي ______.", "q_en": "Well done, put it in the ______.", "answer": "الْمَطْبَخِ", "answer_en": "a kitchen", "word": "مَطْبَخٌ", "ans_en": "a kitchen"}, {"type": "fill", "q": "هَذَا ______.", "q_en": "This is ______.", "answer": "كُرْسِيٌّ", "answer_en": "a chair", "word": "كُرْسِيٌّ", "ans_en": "a chair"}, {"type": "fill", "q": "الْكُوبُ عَلَى ______.", "q_en": "The cup is on the ______.", "answer": "الطَّاوِلَةِ", "answer_en": "a table", "word": "طَاوِلَةٌ", "ans_en": "a table"}, {"type": "fill", "q": "هَذَا ______.", "q_en": "This is ______.", "answer": "مِفْتَاحٌ", "answer_en": "a key", "word": "مِفْتَاحٌ", "ans_en": "a key"}, {"type": "fill", "q": "أَيْنَ ______ يَا مُحَمَّدُ؟", "q_en": "Where is the ______, Mohamed?", "answer": "الْكُوبُ", "answer_en": "a cup", "word": "كُوبٌ", "ans_en": "a cup"}, {"type": "fill", "q": "وَهَذَا ______ جَدِيدٌ.", "q_en": "And this is a new ______.", "answer": "مِصْبَاحٌ", "answer_en": "a lamp", "word": "مِصْبَاحٌ", "ans_en": "a lamp"}]}, {"type": "word", "items": [{"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a house»؟", "options": ["بَيْتٌ", "سَرِيرٌ", "بَطَّانِيَةٌ", "حَائِطٌ"], "answer": "بَيْتٌ", "q_en": "Which word means «a house»?", "answer_en": "a house", "options_en": ["a house", "a bed", "a blanket", "a wall"], "ans_en": "a house"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a door»؟", "options": ["بَابٌ", "مَطْبَخٌ", "سَرِيرٌ", "سَاعَةٌ"], "answer": "بَابٌ", "q_en": "Which word means «a door»?", "answer_en": "a door", "options_en": ["a door", "a kitchen", "a bed", "a clock"], "ans_en": "a door"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a window»؟", "options": ["نَافِذَةٌ", "صَحْنٌ", "حَائِطٌ", "بَيْتٌ"], "answer": "نَافِذَةٌ", "q_en": "Which word means «a window»?", "answer_en": "a window", "options_en": ["a window", "a plate", "a wall", "a house"], "ans_en": "a window"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a room»؟", "options": ["غُرْفَةٌ", "مَكْتَبٌ", "أَرِيكَةٌ", "سَلَّةٌ"], "answer": "غُرْفَةٌ", "q_en": "Which word means «a room»?", "answer_en": "a room", "options_en": ["a room", "a desk", "a sofa", "a basket"], "ans_en": "a room"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a kitchen»؟", "options": ["مَطْبَخٌ", "كُرْسِيٌّ", "مِرْآةٌ", "صَحْنٌ"], "answer": "مَطْبَخٌ", "q_en": "Which word means «a kitchen»?", "answer_en": "a kitchen", "options_en": ["a kitchen", "a chair", "a mirror", "a plate"], "ans_en": "a kitchen"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a bathroom»؟", "options": ["حَمَّامٌ", "بَيْتٌ", "أَرِيكَةٌ", "سَاعَةٌ"], "answer": "حَمَّامٌ", "q_en": "Which word means «a bathroom»?", "answer_en": "a bathroom", "options_en": ["a bathroom", "a house", "a sofa", "a clock"], "ans_en": "a bathroom"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a bed»؟", "options": ["سَرِيرٌ", "مِصْبَاحٌ", "سَجَّادَةٌ", "كُرْسِيٌّ"], "answer": "سَرِيرٌ", "q_en": "Which word means «a bed»?", "answer_en": "a bed", "options_en": ["a bed", "a lamp", "a carpet", "a chair"], "ans_en": "a bed"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a chair»؟", "options": ["كُرْسِيٌّ", "نَافِذَةٌ", "أَرِيكَةٌ", "سَجَّادَةٌ"], "answer": "كُرْسِيٌّ", "q_en": "Which word means «a chair»?", "answer_en": "a chair", "options_en": ["a chair", "a window", "a sofa", "a carpet"], "ans_en": "a chair"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a table»؟", "options": ["طَاوِلَةٌ", "صَحْنٌ", "حَمَّامٌ", "مِلْعَقَةٌ"], "answer": "طَاوِلَةٌ", "q_en": "Which word means «a table»?", "answer_en": "a table", "options_en": ["a table", "a plate", "a bathroom", "a spoon"], "ans_en": "a table"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a desk»؟", "options": ["مَكْتَبٌ", "خِزَانَةٌ", "مِفْتَاحٌ", "مِلْعَقَةٌ"], "answer": "مَكْتَبٌ", "q_en": "Which word means «a desk»?", "answer_en": "a desk", "options_en": ["a desk", "a cupboard", "a key", "a spoon"], "ans_en": "a desk"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a carpet»؟", "options": ["سَجَّادَةٌ", "سَرِيرٌ", "بَيْتٌ", "خِزَانَةٌ"], "answer": "سَجَّادَةٌ", "q_en": "Which word means «a carpet»?", "answer_en": "a carpet", "options_en": ["a carpet", "a bed", "a house", "a cupboard"], "ans_en": "a carpet"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a key»؟", "options": ["مِفْتَاحٌ", "نَافِذَةٌ", "سَاعَةٌ", "مِلْعَقَةٌ"], "answer": "مِفْتَاحٌ", "q_en": "Which word means «a key»?", "answer_en": "a key", "options_en": ["a key", "a window", "a clock", "a spoon"], "ans_en": "a key"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a cup»؟", "options": ["كُوبٌ", "سَاعَةٌ", "صَحْنٌ", "مَطْبَخٌ"], "answer": "كُوبٌ", "q_en": "Which word means «a cup»?", "answer_en": "a cup", "options_en": ["a cup", "a clock", "a plate", "a kitchen"], "ans_en": "a cup"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a plate»؟", "options": ["صَحْنٌ", "غُرْفَةٌ", "مِفْتَاحٌ", "مِرْآةٌ"], "answer": "صَحْنٌ", "q_en": "Which word means «a plate»?", "answer_en": "a plate", "options_en": ["a plate", "a room", "a key", "a mirror"], "ans_en": "a plate"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a spoon»؟", "options": ["مِلْعَقَةٌ", "مِفْتَاحٌ", "أَرِيكَةٌ", "نَافِذَةٌ"], "answer": "مِلْعَقَةٌ", "q_en": "Which word means «a spoon»?", "answer_en": "a spoon", "options_en": ["a spoon", "a key", "a sofa", "a window"], "ans_en": "a spoon"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a clock»؟", "options": ["سَاعَةٌ", "حَمَّامٌ", "مِصْبَاحٌ", "مِفْتَاحٌ"], "answer": "سَاعَةٌ", "q_en": "Which word means «a clock»?", "answer_en": "a clock", "options_en": ["a clock", "a bathroom", "a lamp", "a key"], "ans_en": "a clock"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a lamp»؟", "options": ["مِصْبَاحٌ", "أَرِيكَةٌ", "حَمَّامٌ", "كُوبٌ"], "answer": "مِصْبَاحٌ", "q_en": "Which word means «a lamp»?", "answer_en": "a lamp", "options_en": ["a lamp", "a sofa", "a bathroom", "a cup"], "ans_en": "a lamp"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a mirror»؟", "options": ["مِرْآةٌ", "بَابٌ", "كُوبٌ", "مَكْتَبٌ"], "answer": "مِرْآةٌ", "q_en": "Which word means «a mirror»?", "answer_en": "a mirror", "options_en": ["a mirror", "a door", "a cup", "a desk"], "ans_en": "a mirror"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a pillow»؟", "options": ["وِسَادَةٌ", "بَيْتٌ", "مِلْعَقَةٌ", "طَاوِلَةٌ"], "answer": "وِسَادَةٌ", "q_en": "Which word means «a pillow»?", "answer_en": "a pillow", "options_en": ["a pillow", "a house", "a spoon", "a table"], "ans_en": "a pillow"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a blanket»؟", "options": ["بَطَّانِيَةٌ", "غُرْفَةٌ", "مِرْآةٌ", "مَكْتَبٌ"], "answer": "بَطَّانِيَةٌ", "q_en": "Which word means «a blanket»?", "answer_en": "a blanket", "options_en": ["a blanket", "a room", "a mirror", "a desk"], "ans_en": "a blanket"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a cupboard»؟", "options": ["خِزَانَةٌ", "مِلْعَقَةٌ", "مِرْآةٌ", "مِفْتَاحٌ"], "answer": "خِزَانَةٌ", "q_en": "Which word means «a cupboard»?", "answer_en": "a cupboard", "options_en": ["a cupboard", "a spoon", "a mirror", "a key"], "ans_en": "a cupboard"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a basket»؟", "options": ["سَلَّةٌ", "غُرْفَةٌ", "مِصْبَاحٌ", "مَكْتَبٌ"], "answer": "سَلَّةٌ", "q_en": "Which word means «a basket»?", "answer_en": "a basket", "options_en": ["a basket", "a room", "a lamp", "a desk"], "ans_en": "a basket"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a wall»؟", "options": ["حَائِطٌ", "سَلَّةٌ", "غُرْفَةٌ", "سَاعَةٌ"], "answer": "حَائِطٌ", "q_en": "Which word means «a wall»?", "answer_en": "a wall", "options_en": ["a wall", "a basket", "a room", "a clock"], "ans_en": "a wall"}, {"type": "word", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «a sofa»؟", "options": ["أَرِيكَةٌ", "سَرِيرٌ", "مَكْتَبٌ", "مِرْآةٌ"], "answer": "أَرِيكَةٌ", "q_en": "Which word means «a sofa»?", "answer_en": "a sofa", "options_en": ["a sofa", "a bed", "a desk", "a mirror"], "ans_en": "a sofa"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «بَيْتٌ»؟", "q_en": "What is the meaning of «⁨بَيْتٌ⁩»?", "options": ["a house", "a bed", "a blanket", "a wall"], "answer": "a house", "ans_en": "a house"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «بَابٌ»؟", "q_en": "What is the meaning of «⁨بَابٌ⁩»?", "options": ["a door", "a kitchen", "a bed", "a clock"], "answer": "a door", "ans_en": "a door"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «نَافِذَةٌ»؟", "q_en": "What is the meaning of «⁨نَافِذَةٌ⁩»?", "options": ["a window", "a plate", "a wall", "a house"], "answer": "a window", "ans_en": "a window"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «غُرْفَةٌ»؟", "q_en": "What is the meaning of «⁨غُرْفَةٌ⁩»?", "options": ["a room", "a desk", "a sofa", "a basket"], "answer": "a room", "ans_en": "a room"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «مَطْبَخٌ»؟", "q_en": "What is the meaning of «⁨مَطْبَخٌ⁩»?", "options": ["a kitchen", "a chair", "a mirror", "a plate"], "answer": "a kitchen", "ans_en": "a kitchen"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «حَمَّامٌ»؟", "q_en": "What is the meaning of «⁨حَمَّامٌ⁩»?", "options": ["a bathroom", "a house", "a sofa", "a clock"], "answer": "a bathroom", "ans_en": "a bathroom"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «سَرِيرٌ»؟", "q_en": "What is the meaning of «⁨سَرِيرٌ⁩»?", "options": ["a bed", "a lamp", "a carpet", "a chair"], "answer": "a bed", "ans_en": "a bed"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «كُرْسِيٌّ»؟", "q_en": "What is the meaning of «⁨كُرْسِيٌّ⁩»?", "options": ["a chair", "a window", "a sofa", "a carpet"], "answer": "a chair", "ans_en": "a chair"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «طَاوِلَةٌ»؟", "q_en": "What is the meaning of «⁨طَاوِلَةٌ⁩»?", "options": ["a table", "a plate", "a bathroom", "a spoon"], "answer": "a table", "ans_en": "a table"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «مَكْتَبٌ»؟", "q_en": "What is the meaning of «⁨مَكْتَبٌ⁩»?", "options": ["a desk", "a cupboard", "a key", "a spoon"], "answer": "a desk", "ans_en": "a desk"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «سَجَّادَةٌ»؟", "q_en": "What is the meaning of «⁨سَجَّادَةٌ⁩»?", "options": ["a carpet", "a bed", "a house", "a cupboard"], "answer": "a carpet", "ans_en": "a carpet"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «مِفْتَاحٌ»؟", "q_en": "What is the meaning of «⁨مِفْتَاحٌ⁩»?", "options": ["a key", "a window", "a clock", "a spoon"], "answer": "a key", "ans_en": "a key"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «كُوبٌ»؟", "q_en": "What is the meaning of «⁨كُوبٌ⁩»?", "options": ["a cup", "a clock", "a plate", "a kitchen"], "answer": "a cup", "ans_en": "a cup"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «صَحْنٌ»؟", "q_en": "What is the meaning of «⁨صَحْنٌ⁩»?", "options": ["a plate", "a room", "a key", "a mirror"], "answer": "a plate", "ans_en": "a plate"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «مِلْعَقَةٌ»؟", "q_en": "What is the meaning of «⁨مِلْعَقَةٌ⁩»?", "options": ["a spoon", "a key", "a sofa", "a window"], "answer": "a spoon", "ans_en": "a spoon"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «سَاعَةٌ»؟", "q_en": "What is the meaning of «⁨سَاعَةٌ⁩»?", "options": ["a clock", "a bathroom", "a lamp", "a key"], "answer": "a clock", "ans_en": "a clock"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «مِصْبَاحٌ»؟", "q_en": "What is the meaning of «⁨مِصْبَاحٌ⁩»?", "options": ["a lamp", "a sofa", "a bathroom", "a cup"], "answer": "a lamp", "ans_en": "a lamp"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «مِرْآةٌ»؟", "q_en": "What is the meaning of «⁨مِرْآةٌ⁩»?", "options": ["a mirror", "a door", "a cup", "a desk"], "answer": "a mirror", "ans_en": "a mirror"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «وِسَادَةٌ»؟", "q_en": "What is the meaning of «⁨وِسَادَةٌ⁩»?", "options": ["a pillow", "a house", "a spoon", "a table"], "answer": "a pillow", "ans_en": "a pillow"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «بَطَّانِيَةٌ»؟", "q_en": "What is the meaning of «⁨بَطَّانِيَةٌ⁩»?", "options": ["a blanket", "a room", "a mirror", "a desk"], "answer": "a blanket", "ans_en": "a blanket"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «خِزَانَةٌ»؟", "q_en": "What is the meaning of «⁨خِزَانَةٌ⁩»?", "options": ["a cupboard", "a spoon", "a mirror", "a key"], "answer": "a cupboard", "ans_en": "a cupboard"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «سَلَّةٌ»؟", "q_en": "What is the meaning of «⁨سَلَّةٌ⁩»?", "options": ["a basket", "a room", "a lamp", "a desk"], "answer": "a basket", "ans_en": "a basket"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «حَائِطٌ»؟", "q_en": "What is the meaning of «⁨حَائِطٌ⁩»?", "options": ["a wall", "a basket", "a room", "a clock"], "answer": "a wall", "ans_en": "a wall"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «أَرِيكَةٌ»؟", "q_en": "What is the meaning of «⁨أَرِيكَةٌ⁩»?", "options": ["a sofa", "a bed", "a desk", "a mirror"], "answer": "a sofa", "ans_en": "a sofa"}]}, {"type": "match", "items": [{"type": "match", "pairs": [{"ar": "بَيْتٌ", "en": "a house"}, {"ar": "بَابٌ", "en": "a door"}, {"ar": "نَافِذَةٌ", "en": "a window"}, {"ar": "غُرْفَةٌ", "en": "a room"}, {"ar": "مَطْبَخٌ", "en": "a kitchen"}, {"ar": "حَمَّامٌ", "en": "a bathroom"}, {"ar": "سَرِيرٌ", "en": "a bed"}, {"ar": "كُرْسِيٌّ", "en": "a chair"}, {"ar": "طَاوِلَةٌ", "en": "a table"}, {"ar": "مَكْتَبٌ", "en": "a desk"}, {"ar": "سَجَّادَةٌ", "en": "a carpet"}, {"ar": "مِفْتَاحٌ", "en": "a key"}, {"ar": "كُوبٌ", "en": "a cup"}, {"ar": "صَحْنٌ", "en": "a plate"}, {"ar": "مِلْعَقَةٌ", "en": "a spoon"}, {"ar": "سَاعَةٌ", "en": "a clock"}, {"ar": "مِصْبَاحٌ", "en": "a lamp"}, {"ar": "مِرْآةٌ", "en": "a mirror"}, {"ar": "وِسَادَةٌ", "en": "a pillow"}, {"ar": "بَطَّانِيَةٌ", "en": "a blanket"}, {"ar": "خِزَانَةٌ", "en": "a cupboard"}, {"ar": "سَلَّةٌ", "en": "a basket"}, {"ar": "حَائِطٌ", "en": "a wall"}, {"ar": "أَرِيكَةٌ", "en": "a sofa"}], "q_en": "Match the word with its meaning."}]}, {"type": "order", "items": [{"type": "order", "q": ["مُحَمَّدُ.", "هَذَا", "بَيْتُنَا", "يَا"], "answer": "هَذَا بَيْتُنَا يَا مُحَمَّدُ.", "answer_en": "This is our house, Mohamed.", "q_en": ["our", ".", "is", "house,", "This", "Mohamed"], "ans_en": "This is our house, Mohamed."}, {"type": "order", "q": ["يَا", "جَمِيلٌ", "أَبِي.", "بَيْتُنَا"], "answer": "بَيْتُنَا جَمِيلٌ يَا أَبِي.", "answer_en": "Our house is beautiful, father.", "q_en": ["is", ".", "house", "beautiful,", "Our", "father"], "ans_en": "Our house is beautiful, father."}, {"type": "order", "q": ["بِالْمِفْتَاحِ.", "الْبَابَ", "اِفْتَحِ"], "answer": "اِفْتَحِ الْبَابَ بِالْمِفْتَاحِ.", "answer_en": "Open the door with the key.", "q_en": ["key", ".", "the", "Open", "with", "the", "door"], "ans_en": "Open the door with the key."}, {"type": "order", "q": ["أَيْنَ", "مُحَمَّدُ؟", "يَا", "الْكُوبُ"], "answer": "أَيْنَ الْكُوبُ يَا مُحَمَّدُ؟", "answer_en": "Where is the cup, Mohamed?", "q_en": ["Where", "is", "cup,", "the", "Mohamed?"], "ans_en": "Where is the cup, Mohamed?"}, {"type": "order", "q": ["الطَّاوِلَةِ.", "عَلَى", "الْكُوبُ"], "answer": "الْكُوبُ عَلَى الطَّاوِلَةِ.", "answer_en": "The cup is on the table.", "q_en": ["table", ".", "the", "The", "on", "cup", "is"], "ans_en": "The cup is on the table."}, {"type": "order", "q": ["فِي", "الْمَطْبَخِ.", "أَحْسَنْتَ،", "ضَعْهُ"], "answer": "أَحْسَنْتَ، ضَعْهُ فِي الْمَطْبَخِ.", "answer_en": "Well done, put it in the kitchen.", "q_en": ["the", "Well", "kitchen", "in", "done,", ".", "put", "it"], "ans_en": "Well done, put it in the kitchen."}, {"type": "order", "q": ["أُمِّي.", "حَاضِرٌ", "يَا"], "answer": "حَاضِرٌ يَا أُمِّي.", "answer_en": "Ready, mother.", "q_en": ["mother", ".", "Ready,"], "ans_en": "Ready, mother."}]}, {"type": "letters", "items": [{"type": "letters", "q": "بَـ؟ـتٌ", "answer": "يْ", "word": "بَيْتٌ", "answer_en": "a house", "q_en": "Which letter is missing in this word?", "word_en": "a house", "ans_en": ""}, {"type": "letters", "q": "بَـ؟ـبٌ", "answer": "ا", "word": "بَابٌ", "answer_en": "a door", "q_en": "Which letter is missing in this word?", "word_en": "a door", "ans_en": ""}, {"type": "letters", "q": "نَاـ؟ـذَةٌ", "answer": "فِ", "word": "نَافِذَةٌ", "answer_en": "a window", "q_en": "Which letter is missing in this word?", "word_en": "a window", "ans_en": ""}, {"type": "letters", "q": "غُرْـ؟ـةٌ", "answer": "فَ", "word": "غُرْفَةٌ", "answer_en": "a room", "q_en": "Which letter is missing in this word?", "word_en": "a room", "ans_en": ""}, {"type": "letters", "q": "مَطْـ؟ـخٌ", "answer": "بَ", "word": "مَطْبَخٌ", "answer_en": "a kitchen", "q_en": "Which letter is missing in this word?", "word_en": "a kitchen", "ans_en": ""}, {"type": "letters", "q": "حَمَّـ؟ـمٌ", "answer": "ا", "word": "حَمَّامٌ", "answer_en": "a bathroom", "q_en": "Which letter is missing in this word?", "word_en": "a bathroom", "ans_en": ""}, {"type": "letters", "q": "سَرِـ؟ـرٌ", "answer": "ي", "word": "سَرِيرٌ", "answer_en": "a bed", "q_en": "Which letter is missing in this word?", "word_en": "a bed", "ans_en": ""}, {"type": "letters", "q": "كُرْـ؟ـيٌّ", "answer": "سِ", "word": "كُرْسِيٌّ", "answer_en": "a chair", "q_en": "Which letter is missing in this word?", "word_en": "a chair", "ans_en": ""}, {"type": "letters", "q": "طَاـ؟ـلَةٌ", "answer": "وِ", "word": "طَاوِلَةٌ", "answer_en": "a table", "q_en": "Which letter is missing in this word?", "word_en": "a table", "ans_en": ""}, {"type": "letters", "q": "مَكْـ؟ـبٌ", "answer": "تَ", "word": "مَكْتَبٌ", "answer_en": "a desk", "q_en": "Which letter is missing in this word?", "word_en": "a desk", "ans_en": ""}, {"type": "letters", "q": "سَجَّـ؟ـدَةٌ", "answer": "ا", "word": "سَجَّادَةٌ", "answer_en": "a carpet", "q_en": "Which letter is missing in this word?", "word_en": "a carpet", "ans_en": ""}, {"type": "letters", "q": "مِفْـ؟ـاحٌ", "answer": "تَ", "word": "مِفْتَاحٌ", "answer_en": "a key", "q_en": "Which letter is missing in this word?", "word_en": "a key", "ans_en": ""}, {"type": "letters", "q": "كُـ؟ـبٌ", "answer": "و", "word": "كُوبٌ", "answer_en": "a cup", "q_en": "Which letter is missing in this word?", "word_en": "a cup", "ans_en": ""}, {"type": "letters", "q": "صَـ؟ـنٌ", "answer": "حْ", "word": "صَحْنٌ", "answer_en": "a plate", "q_en": "Which letter is missing in this word?", "word_en": "a plate", "ans_en": ""}, {"type": "letters", "q": "مِلْـ؟ـقَةٌ", "answer": "عَ", "word": "مِلْعَقَةٌ", "answer_en": "a spoon", "q_en": "Which letter is missing in this word?", "word_en": "a spoon", "ans_en": ""}, {"type": "letters", "q": "سَاـ؟ـةٌ", "answer": "عَ", "word": "سَاعَةٌ", "answer_en": "a clock", "q_en": "Which letter is missing in this word?", "word_en": "a clock", "ans_en": ""}, {"type": "letters", "q": "مِصْـ؟ـاحٌ", "answer": "بَ", "word": "مِصْبَاحٌ", "answer_en": "a lamp", "q_en": "Which letter is missing in this word?", "word_en": "a lamp", "ans_en": ""}, {"type": "letters", "q": "مِرْـ؟ـةٌ", "answer": "آ", "word": "مِرْآةٌ", "answer_en": "a mirror", "q_en": "Which letter is missing in this word?", "word_en": "a mirror", "ans_en": ""}, {"type": "letters", "q": "وِسَـ؟ـدَةٌ", "answer": "ا", "word": "وِسَادَةٌ", "answer_en": "a pillow", "q_en": "Which letter is missing in this word?", "word_en": "a pillow", "ans_en": ""}, {"type": "letters", "q": "بَطَّاـ؟ـيَةٌ", "answer": "نِ", "word": "بَطَّانِيَةٌ", "answer_en": "a blanket", "q_en": "Which letter is missing in this word?", "word_en": "a blanket", "ans_en": ""}, {"type": "letters", "q": "خِزَـ؟ـنَةٌ", "answer": "ا", "word": "خِزَانَةٌ", "answer_en": "a cupboard", "q_en": "Which letter is missing in this word?", "word_en": "a cupboard", "ans_en": ""}, {"type": "letters", "q": "سَـ؟ـةٌ", "answer": "لَّ", "word": "سَلَّةٌ", "answer_en": "a basket", "q_en": "Which letter is missing in this word?", "word_en": "a basket", "ans_en": ""}, {"type": "letters", "q": "حَاـ؟ـطٌ", "answer": "ئِ", "word": "حَائِطٌ", "answer_en": "a wall", "q_en": "Which letter is missing in this word?", "word_en": "a wall", "ans_en": ""}, {"type": "letters", "q": "أَرِـ؟ـكَةٌ", "answer": "ي", "word": "أَرِيكَةٌ", "answer_en": "a sofa", "q_en": "Which letter is missing in this word?", "word_en": "a sofa", "ans_en": ""}]}, {"type": "odd", "items": [{"type": "odd", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ الْوَحْدَةِ؟", "options": ["بَيْتٌ", "شَمْسٌ", "بَابٌ", "نَافِذَةٌ"], "answer": "شَمْسٌ", "q_en": "Which word is not from this unit?", "options_en": ["a house", "the sun", "a door", "a window"], "answer_en": "the sun", "ans_en": "the sun"}, {"type": "odd", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ الْوَحْدَةِ؟", "options": ["غُرْفَةٌ", "خُبْزٌ", "نَافِذَةٌ", "مَطْبَخٌ"], "answer": "خُبْزٌ", "q_en": "Which word is not from this unit?", "options_en": ["a room", "bread", "a window", "a kitchen"], "answer_en": "bread", "ans_en": "bread"}, {"type": "odd", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ الْوَحْدَةِ؟", "options": ["قِطَّةٌ", "حَمَّامٌ", "مَطْبَخٌ", "سَرِيرٌ"], "answer": "قِطَّةٌ", "q_en": "Which word is not from this unit?", "options_en": ["a cat", "a bathroom", "a kitchen", "a bed"], "answer_en": "a cat", "ans_en": "a cat"}, {"type": "odd", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ الْوَحْدَةِ؟", "options": ["طَاوِلَةٌ", "مَاءٌ", "سَرِيرٌ", "كُرْسِيٌّ"], "answer": "مَاءٌ", "q_en": "Which word is not from this unit?", "options_en": ["a table", "water", "a bed", "a chair"], "answer_en": "water", "ans_en": "water"}]}, {"type": "tf", "items": [{"type": "tf", "q": "مَعْنَى «بَيْتٌ» هُوَ «a house».", "answer": "صح", "answer_en": "true", "q_en": "The meaning of «بَيْتٌ» is «a house».", "ans_en": "true"}, {"type": "tf", "q": "مَعْنَى «بَابٌ» هُوَ «a window».", "answer": "خطأ", "answer_en": "false", "q_en": "The meaning of «بَابٌ» is «a window».", "ans_en": "false"}, {"type": "tf", "q": "مَعْنَى «نَافِذَةٌ» هُوَ «a window».", "answer": "صح", "answer_en": "true", "q_en": "The meaning of «نَافِذَةٌ» is «a window».", "ans_en": "true"}, {"type": "tf", "q": "مَعْنَى «غُرْفَةٌ» هُوَ «a kitchen».", "answer": "خطأ", "answer_en": "false", "q_en": "The meaning of «غُرْفَةٌ» is «a kitchen».", "ans_en": "false"}, {"type": "tf", "q": "مَعْنَى «مَطْبَخٌ» هُوَ «a kitchen».", "answer": "صح", "answer_en": "true", "q_en": "The meaning of «مَطْبَخٌ» is «a kitchen».", "ans_en": "true"}, {"type": "tf", "q": "مَعْنَى «حَمَّامٌ» هُوَ «a bed».", "answer": "خطأ", "answer_en": "false", "q_en": "The meaning of «حَمَّامٌ» is «a bed».", "ans_en": "false"}, {"type": "tf", "q": "مَعْنَى «سَرِيرٌ» هُوَ «a bed».", "answer": "صح", "answer_en": "true", "q_en": "The meaning of «سَرِيرٌ» is «a bed».", "ans_en": "true"}, {"type": "tf", "q": "مَعْنَى «كُرْسِيٌّ» هُوَ «a table».", "answer": "خطأ", "answer_en": "false", "q_en": "The meaning of «كُرْسِيٌّ» is «a table».", "ans_en": "false"}]}, {"type": "listen", "items": [{"type": "listen", "audio": "g1u6-c32", "options": ["بَيْتٌ", "مَطْبَخٌ", "مِلْعَقَةٌ", "بَطَّانِيَةٌ"], "answer": "بَيْتٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a house", "a kitchen", "a spoon", "a blanket"], "answer_en": "a house"}, {"type": "listen", "audio": "g1u6-c33", "options": ["بَابٌ", "نَافِذَةٌ", "مَطْبَخٌ", "طَاوِلَةٌ"], "answer": "بَابٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a door", "a window", "a kitchen", "a table"], "answer_en": "a door"}, {"type": "listen", "audio": "g1u6-c34", "options": ["نَافِذَةٌ", "سَلَّةٌ", "خِزَانَةٌ", "كُرْسِيٌّ"], "answer": "نَافِذَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a window", "a basket", "a cupboard", "a chair"], "answer_en": "a window"}, {"type": "listen", "audio": "g1u6-c35", "options": ["غُرْفَةٌ", "بَابٌ", "سَرِيرٌ", "حَمَّامٌ"], "answer": "غُرْفَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a room", "a door", "a bed", "a bathroom"], "answer_en": "a room"}, {"type": "listen", "audio": "g1u6-c36", "options": ["مَطْبَخٌ", "مِلْعَقَةٌ", "بَطَّانِيَةٌ", "وِسَادَةٌ"], "answer": "مَطْبَخٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a kitchen", "a spoon", "a blanket", "a pillow"], "answer_en": "a kitchen"}, {"type": "listen", "audio": "g1u6-c37", "options": ["حَمَّامٌ", "سَلَّةٌ", "كُوبٌ", "مِفْتَاحٌ"], "answer": "حَمَّامٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a bathroom", "a basket", "a cup", "a key"], "answer_en": "a bathroom"}, {"type": "listen", "audio": "g1u6-c38", "options": ["سَرِيرٌ", "سَجَّادَةٌ", "حَمَّامٌ", "حَائِطٌ"], "answer": "سَرِيرٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a bed", "a carpet", "a bathroom", "a wall"], "answer_en": "a bed"}, {"type": "listen", "audio": "g1u6-c39", "options": ["كُرْسِيٌّ", "مَكْتَبٌ", "نَافِذَةٌ", "طَاوِلَةٌ"], "answer": "كُرْسِيٌّ", "q_en": "Listen and choose the word you hear.", "options_en": ["a chair", "a desk", "a window", "a table"], "answer_en": "a chair"}, {"type": "listen", "audio": "g1u6-c40", "options": ["طَاوِلَةٌ", "سَاعَةٌ", "مِصْبَاحٌ", "نَافِذَةٌ"], "answer": "طَاوِلَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a table", "a clock", "a lamp", "a window"], "answer_en": "a table"}, {"type": "listen", "audio": "g1u6-c41", "options": ["مَكْتَبٌ", "مِرْآةٌ", "بَيْتٌ", "مِفْتَاحٌ"], "answer": "مَكْتَبٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a desk", "a mirror", "a house", "a key"], "answer_en": "a desk"}, {"type": "listen", "audio": "g1u6-c42", "options": ["سَجَّادَةٌ", "مَطْبَخٌ", "بَيْتٌ", "حَائِطٌ"], "answer": "سَجَّادَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a carpet", "a kitchen", "a house", "a wall"], "answer_en": "a carpet"}, {"type": "listen", "audio": "g1u6-c43", "options": ["مِفْتَاحٌ", "كُوبٌ", "بَطَّانِيَةٌ", "مِصْبَاحٌ"], "answer": "مِفْتَاحٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a key", "a cup", "a blanket", "a lamp"], "answer_en": "a key"}, {"type": "listen", "audio": "g1u6-c44", "options": ["كُوبٌ", "صَحْنٌ", "نَافِذَةٌ", "مَكْتَبٌ"], "answer": "كُوبٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a cup", "a plate", "a window", "a desk"], "answer_en": "a cup"}, {"type": "listen", "audio": "g1u6-c45", "options": ["صَحْنٌ", "كُرْسِيٌّ", "مَطْبَخٌ", "مَكْتَبٌ"], "answer": "صَحْنٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a plate", "a chair", "a kitchen", "a desk"], "answer_en": "a plate"}, {"type": "listen", "audio": "g1u6-c46", "options": ["مِلْعَقَةٌ", "نَافِذَةٌ", "أَرِيكَةٌ", "حَمَّامٌ"], "answer": "مِلْعَقَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a spoon", "a window", "a sofa", "a bathroom"], "answer_en": "a spoon"}, {"type": "listen", "audio": "g1u6-c47", "options": ["سَاعَةٌ", "بَابٌ", "مَطْبَخٌ", "حَمَّامٌ"], "answer": "سَاعَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a clock", "a door", "a kitchen", "a bathroom"], "answer_en": "a clock"}, {"type": "listen", "audio": "g1u6-c48", "options": ["مِصْبَاحٌ", "بَطَّانِيَةٌ", "وِسَادَةٌ", "مَطْبَخٌ"], "answer": "مِصْبَاحٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a lamp", "a blanket", "a pillow", "a kitchen"], "answer_en": "a lamp"}, {"type": "listen", "audio": "g1u6-c49", "options": ["مِرْآةٌ", "طَاوِلَةٌ", "صَحْنٌ", "حَمَّامٌ"], "answer": "مِرْآةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a mirror", "a table", "a plate", "a bathroom"], "answer_en": "a mirror"}, {"type": "listen", "audio": "g1u6-c50", "options": ["وِسَادَةٌ", "طَاوِلَةٌ", "بَطَّانِيَةٌ", "حَائِطٌ"], "answer": "وِسَادَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a pillow", "a table", "a blanket", "a wall"], "answer_en": "a pillow"}, {"type": "listen", "audio": "g1u6-c51", "options": ["بَطَّانِيَةٌ", "مَكْتَبٌ", "صَحْنٌ", "سَاعَةٌ"], "answer": "بَطَّانِيَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a blanket", "a desk", "a plate", "a clock"], "answer_en": "a blanket"}, {"type": "listen", "audio": "g1u6-c52", "options": ["خِزَانَةٌ", "بَابٌ", "نَافِذَةٌ", "مَطْبَخٌ"], "answer": "خِزَانَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a cupboard", "a door", "a window", "a kitchen"], "answer_en": "a cupboard"}, {"type": "listen", "audio": "g1u6-c53", "options": ["سَلَّةٌ", "بَابٌ", "خِزَانَةٌ", "غُرْفَةٌ"], "answer": "سَلَّةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a basket", "a door", "a cupboard", "a room"], "answer_en": "a basket"}, {"type": "listen", "audio": "g1u6-c54", "options": ["حَائِطٌ", "بَابٌ", "وِسَادَةٌ", "سَجَّادَةٌ"], "answer": "حَائِطٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a wall", "a door", "a pillow", "a carpet"], "answer_en": "a wall"}, {"type": "listen", "audio": "g1u6-c55", "options": ["أَرِيكَةٌ", "مَكْتَبٌ", "غُرْفَةٌ", "مِفْتَاحٌ"], "answer": "أَرِيكَةٌ", "q_en": "Listen and choose the word you hear.", "options_en": ["a sofa", "a desk", "a room", "a key"], "answer_en": "a sofa"}]}], "labels": {"fill": ["أَكْمِلِ الْفَرَاغَ", "Fill the blank"], "word": ["اخْتَرِ الْكَلِمَةَ", "Choose the word"], "match": ["صِلِ الْكَلِمَةَ بِمَعْنَاهَا", "Match"], "order": ["رَتِّبِ الْجُمْلَةَ", "Put it in order"], "letters": ["الْحَرْفُ النَّاقِصُ", "The missing letter"], "odd": ["الْكَلِمَةُ الدَّخِيلَةُ", "The odd one out"], "tf": ["صَحّ أَمْ خَطَأ", "True or false"], "listen": ["اسْتَمِعْ وَاخْتَرْ", "Listen and choose"]}, "levels": ["سَهْل", "مُتَوَسِّط", "صَعِيب"], "chars": ["Muhammad", "Mariam", "Grandpa", "Grandma"], "words": ["بَيْتٌ", "بَابٌ", "نَافِذَةٌ", "غُرْفَةٌ", "مَطْبَخٌ", "حَمَّامٌ", "سَرِيرٌ", "كُرْسِيٌّ", "طَاوِلَةٌ", "مَكْتَبٌ", "سَجَّادَةٌ", "مِفْتَاحٌ", "كُوبٌ", "صَحْنٌ", "مِلْعَقَةٌ", "سَاعَةٌ", "مِصْبَاحٌ", "مِرْآةٌ", "وِسَادَةٌ", "بَطَّانِيَةٌ", "خِزَانَةٌ", "سَلَّةٌ", "حَائِطٌ", "أَرِيكَةٌ"], "gloss": {"بيت": "a house", "باب": "a door", "نافذة": "a window", "غرفة": "a room", "مطبخ": "a kitchen", "حمام": "a bathroom", "سرير": "a bed", "كرسي": "a chair", "طاولة": "a table", "مكتب": "a desk", "سجادة": "a carpet", "مفتاح": "a key", "كوب": "a cup", "صحن": "a plate", "ملعقة": "a spoon", "ساعة": "a clock", "مصباح": "a lamp", "مرآة": "a mirror", "وسادة": "a pillow", "بطانية": "a blanket", "خزانة": "a cupboard", "سلة": "a basket", "حائط": "a wall", "أريكة": "a sofa"}, "audio": "/assets/arabic/audio/"};</script>
+<script>
+(function(){
+  var D=window.GAME_DATA;
+  var root=document.getElementById("games"), roundBox=document.getElementById("round");
+  var starsEl=document.getElementById("stars"), ptEl=document.getElementById("pts"), badgeEl=document.getElementById("badge");
+  var state={stars:0,pts:0,done:{},seen:{}}, cur=null;
+  var LV={easy:"Easy", hard:"Harder"};
+  var PICT={"worship":"\uD83D\uDD4C","created":"\uD83C\uDF0D","purpose":"\uD83C\uDFAF","intention":"\uD83D\uDCAD","heart":"\u2764\uFE0F","tongue":"\uD83D\uDC45","limbs":"\uD83D\uDD90","smile":"\uD83D\uDE0A","lord":"\uD83E\uDD32","creator":"\u2728"};
+  function norm(s){return (s||"").toString().toLowerCase().replace(/[\u064B-\u0652\u0670\u0640]/g,"")
+    .replace(/[\u0623\u0625\u0622]/g,"\u0627").replace(/\u0649/g,"\u064A").replace(/\u0629/g,"\u0647")
+    .replace(/[\u060C\u061B\u061F.,!?:]/g,"").replace(/\s+/g," ").trim();}
+  function bare(s){return (s||"").replace(/[\u064B-\u0652\u0670\u0640]/g,"");}
+  function stripAl(s){return norm(s).replace(/^ال/,"");}
+  function same(a,b){return norm(a)===norm(b)||stripAl(a)===stripAl(b);}
+  function right(a,q){return same(a,q.answer)||(q.ans_en&&norm(a)===norm(q.ans_en));}
+  function say(who,txt){document.getElementById("say").innerHTML="<b>"+who+"</b> says: "+txt;}
+  function upd(){
+    starsEl.textContent=state.stars; ptEl.textContent=state.pts;
+    var total=0, got=0;
+    D.games.forEach(function(g){total+=keysOf(g).length; got+=Object.keys(state.done[g.type]||{}).length;});
+    if(total&&got>=total){badgeEl.hidden=false; badgeEl.textContent="All games finished";}
+  }
+  function shuffled(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function glossOf(w){var k=bare(w||""); return D.gloss[k]||D.gloss[k.replace(/^ال/,"")]||"";}
+  function pict(q){var s=(q||"");for(var k in PICT){if(new RegExp("\\b"+k+"\\b","i").test(s))return PICT[k];}return "";}
+  function poolOf(g,k){return g.items.filter(function(it){return (it.level||"easy")===k;});}
+  function keysOf(g){var ks=[];["easy","hard"].forEach(function(k){if(poolOf(g,k).length)ks.push(k);});return ks;}
+  function qkey(q){return norm(q.q||"")+"|"+norm(q.answer||"");}
+  function roundFor(g,key){
+    var all=poolOf(g,key), sk=g.type+"|"+key, seen=state.seen[sk]||(state.seen[sk]={});
+    var fresh=all.filter(function(it){return !seen[qkey(it)];});
+    if(!fresh.length) return {qs:[],done:true};
+    var pick=shuffled(fresh).slice(0,6);
+    pick.forEach(function(it){seen[qkey(it)]=1;});
+    return {qs:pick,done:false,left:fresh.length-pick.length};
+  }
+  function choices(q,n){
+    var ans=q.answer, pool=(q.options||[]).filter(function(o){return norm(o)!==norm(ans);});
+    if(!pool.length) pool=(D.words||[]).filter(function(w){return norm(w)!==norm(ans);});
+    pool=shuffled(pool).slice(0,Math.max(0,n-1));
+    return shuffled([ans].concat(pool));
+  }
+  function optBtn(o){var g=glossOf(o);return '<button class="opt" data-v="'+String(o).replace(/"/g,"&quot;")+'">'+o+(g?'<span class="en">'+g+'</span>':'')+'</button>';}
+  function tile(g){
+    var ks=keysOf(g), done=state.done[g.type]||{}, pips="";
+    for(var l=0;l<ks.length;l++){pips+='<span class="pip '+(done[ks[l]]?"on":"")+'"></span>';}
+    var lab=D.labels[g.type];
+    var el=document.createElement("div");
+    el.className="tile";
+    el.innerHTML='<div class="nm">'+lab[1]+'</div><div class="pips">'+pips+'</div>';
+    el.onclick=function(){ start(g,0); };
+    return el;
+  }
+  function grid(){
+    root.innerHTML=""; roundBox.className="round"; root.style.display="";
+    D.games.forEach(function(g){ root.appendChild(tile(g)); });
+    say("Mariam","Pick a game and let's play.");
+  }
+  function start(g,idx){
+    var ks=keysOf(g); if(!ks.length) return;
+    idx=Math.min(idx,ks.length-1); var key=ks[idx];
+    var r=roundFor(g,key);
+    cur={g:g,idx:idx,key:key,easy:(key==="easy"),keys:ks,i:0,qs:r.qs,typing:false};
+    root.style.display="none"; roundBox.className="round on";
+    document.getElementById("rname").textContent=D.labels[g.type][1]+" · "+LV[key];
+    if(r.done){ levelDone(); return; }
+    draw();
+  }
+  function dots(){
+    var d=document.getElementById("dots"); d.innerHTML="";
+    cur.qs.forEach(function(_,i){var s=document.createElement("span");
+      s.className="dot "+(i<cur.i?"ok":(i===cur.i?"now":""));d.appendChild(s);});
+  }
+  function draw(){
+    dots();
+    var box=document.getElementById("qbox");
+    if(cur.i>=cur.qs.length){ finish(); return; }
+    var q=cur.qs[cur.i], t=cur.g.type, h="", pic=cur.easy?pict((q.q||"")+" "+(q.q_en||"")):"";
+    var qen=q.q_en?'<p class="qen">'+q.q_en+'</p>':"";
+    if(t==="fill"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar" id="sent">'+(q.q||"")+'</p>'+qen;
+      if(cur.typing){
+        h+='<input id="ans" type="text" autocomplete="off" aria-label="answer">'+
+           '<button class="btn" id="go">Check</button> <button class="btn ghost" id="hint">Hint</button>';
+      } else {
+        h+='<div class="opts">';
+        choices(q,cur.easy?3:4).forEach(function(o){h+=optBtn(o);});
+        h+='</div>';
+        if(!cur.easy) h+='<p style="margin:12px 0 0"><button class="btn ghost" id="typemode">Type the answer</button></p>';
+      }
+    } else if(t==="letters"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      var lans=q.answer, lo=shuffled(cur.g.items.map(function(i){return i.answer;}).filter(function(x){return norm(x)!==norm(lans);}));
+      var lo2=shuffled([lans].concat(lo.slice(0,cur.easy?2:3)));
+      h+='<div class="opts">'; lo2.forEach(function(o){h+='<button class="opt" data-v="'+o+'">'+o+'</button>';}); h+='</div>';
+    } else if(t==="word"||t==="odd"||t==="listen"||t==="meaning"||t==="first"||t==="last"||t==="count"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      if(t==="listen"){h+='<button class="btn ghost" id="play">Play the sound</button><div style="height:10px"></div>';}
+      var os=(t==="listen")?(q.options||[]):choices(q,cur.easy?3:4);
+      h+='<div class="opts">'; os.forEach(function(o){h+=optBtn(o);}); h+='</div>';
+    } else if(t==="tf"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen+
+        '<div class="opts"><button class="opt" data-v="\u0635\u062D">True</button>'+
+        '<button class="opt" data-v="\u062E\u0637\u0623">False</button></div>';
+    } else if(t==="order"){
+      var instr=(q.q||""), cut=instr.indexOf(":"), tail=instr;
+      if(cut>0){ tail=instr.slice(cut+1); }
+      var words=(tail.indexOf("/")>=0)? tail.split("/").map(function(w){return w.trim();}).filter(Boolean)
+                                       : (q.answer||"").split(/\s+/).filter(Boolean);
+      h='<p class="qar">Put the words in order to make a sentence:</p>'+qen+'<div class="build" id="build"></div><div class="chips">';
+      shuffled(words).forEach(function(w){h+='<span class="chip" data-w="'+w+'">'+w+'</span>';});
+      h+='</div>';
+    } else if(t==="match"){
+      var pairs=(q.pairs||[]).slice();
+      if(cur.easy) pairs=pairs.slice(0,3);
+      h='<p class="qar">'+(q.prompt_ar||"")+'</p>'+(q.q_en?'<p class="qen">'+q.q_en+'</p>':'')+'<div class="match"><ul>';
+      pairs.forEach(function(p,i){h+='<li class="ar" data-side="a" data-pair="'+i+'">'+p[0]+'</li>';});
+      h+='</ul><ul>';
+      shuffled(pairs.map(function(p,i){return {en:p[1],i:i};})).forEach(function(p){h+='<li data-side="b" data-pair="'+p.i+'">'+p.en+'</li>';});
+      h+='</ul></div>';
+    }
+    h+='<p class="fb" id="fb"></p>';
+    box.innerHTML=h;
+    bind(q,t);
+    say(D.chars[cur.i%D.chars.length], cur.easy?"Choose the right answer.":"Think, then choose.");
+  }
+  function reveal(q,ok){
+    var s=document.getElementById("sent");
+    if(s&&q&&q.q){ s.innerHTML=(q.q||"").replace(/_{3,}/,'<b class="blankfill'+(ok?"":" bad")+'">'+(q.answer||"")+'</b>'); }
+    var b=document.getElementById("build");
+    if(b&&cur&&cur.g.type==="order"&&q&&q.answer){ b.innerHTML='<b class="blankfill'+(ok?"":" bad")+'">'+q.answer+'</b>'; }
+  }
+  function good(msg,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb ok"; fb.innerHTML="Mashallah! "+(msg||"")+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,true);
+    state.stars++; state.pts+=10; upd();
+    setTimeout(next,3600);
+  }
+  function bad(r2,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb no"; fb.innerHTML="Correct: "+r2+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,false);
+    setTimeout(next,4200);
+  }
+  function next(){ cur.i++; draw(); }
+  function bind(q,t){
+    var go=document.getElementById("go");
+    if(go) go.onclick=function(){
+      var v=document.getElementById("ans").value;
+      right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+    };
+    var hint=document.getElementById("hint");
+    if(hint) hint.onclick=function(){ say("Grandpa","First letter: "+bare(q.answer).charAt(0)); };
+    var tm=document.getElementById("typemode");
+    if(tm) tm.onclick=function(){ cur.typing=true; draw(); };
+    var play=document.getElementById("play");
+    if(play) play.onclick=function(){ if(!q.audio){say("Grandpa","No recording yet.");return;}
+      var a=new Audio(D.audio+q.audio); a.play().catch(function(){say("Grandpa","No recording yet.");}); };
+    [].forEach.call(document.querySelectorAll(".opt"),function(b){
+      b.onclick=function(){
+        if(b.classList.contains("done")) return;
+        var v=b.dataset.v||b.childNodes[0].nodeValue||b.textContent;
+        if(t==="tf"){ same(v,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); return; }
+        right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+      };
+    });
+    var build=document.getElementById("build");
+    var total=(q.answer||"").split(/\s+/).filter(Boolean).length;
+    [].forEach.call(document.querySelectorAll(".chip"),function(c){
+      c.onclick=function(){ if(c.classList.contains("used"))return; c.classList.add("used");
+        build.textContent=(build.textContent+" "+c.dataset.w).trim();
+        if(build.textContent.split(/\s+/).filter(Boolean).length>=total){
+          setTimeout(function(){ same(build.textContent,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); },150);
+        }
+      };
+    });
+    var selA=null, selB=null;
+    [].forEach.call(document.querySelectorAll(".match li"),function(li){
+      li.onclick=function(){
+        if(li.classList.contains("done"))return;
+        if(!li.classList.contains("sel")){ li.classList.add("sel");
+          if(li.dataset.side==="a"){ if(selA)selA.classList.remove("sel"); selA=li; } else { if(selB)selB.classList.remove("sel"); selB=li; }
+        } else { li.classList.remove("sel"); if(li.dataset.side==="a")selA=null; else selB=null; return; }
+        if(selA&&selB){
+          if(selA.dataset.pair===selB.dataset.pair){ selA.classList.add("done"); selB.classList.add("done");
+            selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            if(document.querySelectorAll(".match li:not(.done)").length===0) good("",""); }
+          else { selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            var fb=document.getElementById("fb"); fb.className="fb no"; fb.textContent="Try again."; }
+        }
+      };
+    });
+  }
+  function levelDone(){
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">You have answered every question in this level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ state.seen[cur.g.type+"|"+cur.key]={}; start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    say("Muhammad","You finished this level. Try another game.");
+  }
+  function finish(){
+    var key=cur.g.type; state.done[key]=state.done[key]||{}; state.done[key][cur.key]=1;
+    upd();
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">Well done! You finished the level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    if(cur.idx+1<cur.keys.length){ box.innerHTML+='<p class="fb ok">A new level has opened: '+LV[cur.keys[cur.idx+1]]+'</p>'; }
+    say("Muhammad","Mashallah!");
+  }
+  document.getElementById("rback").onclick=grid;
+  grid(); upd();
+})();
+</script>
+</body></html>
