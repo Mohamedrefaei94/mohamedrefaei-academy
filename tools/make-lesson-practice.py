@@ -126,23 +126,38 @@ def crumb(n, en, leaf):
             % (SECTION, n, n, esc(leaf)))
 
 
+def is_unit(spec):
+    return "unit" in spec and "lesson" not in spec
+
+
 def page(spec, kind):
-    n = int(spec["lesson"])
+    unit = is_unit(spec)
+    n = int(spec.get("unit") if unit else spec["lesson"])
     title_en = spec.get("title_en", "")
     title_ar = spec.get("title_ar", "")
-    canonical = "https://mohamedrefaei.com/islamic/muslim-child/lesson-%02d/%s/" % (n, kind)
+    if unit:
+        slug = "unit-%d" % n
+        canonical = "https://mohamedrefaei.com/arabic/children/%s/%s/" % (slug, kind)
+    else:
+        canonical = "https://mohamedrefaei.com/islamic/muslim-child/lesson-%02d/%s/" % (n, kind)
     leaf = "Read and write" if kind == "read-write" else "Games"
     out = [head("%s — Lesson %d — %s" % (title_en, n, leaf), "%s — %s" % (title_en, SECTION), canonical)]
     out.append('<main class="book">\n')
-    out.append(crumb(n, title_en, leaf))
+    if unit:
+        out.append('<p class="crumb"><a href="/arabic/children/">Arabic for Children</a> &rsaquo; '
+                   '<a href="/arabic/children/%s/">%s</a> &rsaquo; %s</p>\n'
+                   % (spec.get("slug") or ("unit-%d" % n), esc(title_en), esc(leaf)))
+    else:
+        out.append(crumb(n, title_en, leaf))
     out.append('<h1>%s<span class="ar" lang="ar">%s</span></h1>\n' % (esc(title_en), esc(title_ar)))
     if kind == "read-write":
         out.append('<p class="topic">Read it, say it, then write it &middot; <span class="ar" lang="ar">اقْرَأْهَا وَقُلْهَا ثُمَّ اكْتُبْهَا</span></p>\n')
         out.append('<section class="card"><h2>كَلِمَاتُ الدَّرْسِ<span class="ar">The lesson\'s words</span></h2>\n')
         for w in spec.get("words", []):
-            out.append('<div class="word"><span class="ar" lang="ar">%s</span><span class="en">%s</span>'
+            tr = ('<span class="tr">%s</span>' % esc(w.get("tr"))) if w.get("tr") else ""
+            out.append('<div class="word"><span class="ar" lang="ar">%s</span>%s<span class="en">%s</span>'
                        '<span class="trace" aria-hidden="true">%s</span></div>\n'
-                       % (esc(w.get("ar")), esc(w.get("en")), esc(w.get("ar"))))
+                       % (esc(w.get("ar")), tr, esc(w.get("en")), esc(w.get("ar"))))
         out.append('</section>\n')
         out.append('<p class="hint">Write each word in the dashed box, then check it against the word beside it.</p>\n')
     else:
@@ -171,7 +186,8 @@ def page(spec, kind):
         if match:
             out.append('<section class="card"><h2>صِلِ الْكَلِمَةَ بِمَعْنَاهَا<span class="ar">Match</span></h2>\n')
             for g in match:
-                pairs = g.get("pairs", [])
+                pairs = [ (p.get("ar"), p.get("en")) if isinstance(p, dict) else (p[0], p[1])
+                          for p in g.get("pairs", []) ]
                 out.append('<div class="q"><p class="qar" lang="ar">%s</p><div class="match"><ul>' % esc(g.get("prompt_ar")))
                 for i, p in enumerate(pairs):
                     out.append('<li class="ar" data-side="a" data-pair="%d" onclick="sel(this)" lang="ar">%s</li>' % (i, esc(p[0])))
@@ -180,7 +196,9 @@ def page(spec, kind):
                     out.append('<li data-side="b" data-pair="%d" onclick="sel(this)">%s</li>' % (i, esc(p[1])))
                 out.append('</ul></div><p class="fb"></p></div>\n')
             out.append('</section>\n')
-    out.append('<p class="hint"><a href="/islamic/muslim-child/lesson-%02d/">&#8592; رجوع إلى الدرس</a></p>\n' % n)
+    back = ("/arabic/children/%s/" % ("unit-%d" % n)) if unit \
+           else ("/islamic/muslim-child/lesson-%02d/" % n)
+    out.append('<p class="hint"><a href="%s">&#8592; رجوع</a></p>\n' % back)
     out.append('</main>\n<script>%s</script>\n</body></html>\n' % JS)
     return "".join(out)
 
@@ -189,15 +207,19 @@ def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     spec = json.load(open(sys.argv[1], encoding="utf-8"))
-    n = int(spec["lesson"])
-    dest = os.path.join(ROOT, "islamic", "muslim-child", "lesson-%02d" % n)
+    if is_unit(spec):
+        n = int(spec["unit"])
+        dest = os.path.join(ROOT, "arabic", "children", "unit-%d" % n)
+    else:
+        n = int(spec["lesson"])
+        dest = os.path.join(ROOT, "islamic", "muslim-child", "lesson-%02d" % n)
     made = []
     for kind in ("read-write", "games"):
         d = os.path.join(dest, kind)
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(page(spec, kind))
         made.append(kind)
-    print("lesson %02d: %s" % (n, ", ".join(made)))
+    print("%s %02d: %s" % ("unit" if is_unit(spec) else "lesson", n, ", ".join(made)))
 
 
 if __name__ == "__main__":
