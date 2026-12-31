@@ -26,12 +26,12 @@ body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helve
 .book{max-width:900px;margin:0 auto;padding:24px 5% 70px}
 .crumb{font-size:14px;color:#6b7a72;margin:0 0 10px}
 .crumb a{color:#0b6b52;text-decoration:none;font-weight:bold}
-h1{font-size:clamp(24px,5vw,32px);line-height:1.3;color:var(--teal);margin:0 0 2px}
+h1{font-size:clamp(24px,5vw,32px);line-height:1.3;color:var(--teal);margin:0 0 2px;unicode-bidi:plaintext}
 h1 .ar{display:block;font-family:"Scheherazade New",serif;font-weight:400;font-size:clamp(24px,6vw,34px);color:#0b6b52;direction:rtl;margin-top:4px}
-.topic{font-size:15px;color:#5a6b62;margin:2px 0 16px}
+.topic{font-size:15px;color:#5a6b62;margin:2px 0 16px;unicode-bidi:plaintext}
 .topic .ar{font-family:"Scheherazade New",serif;font-size:20px;color:#0b6b52;direction:rtl}
 .card{background:#fffdf6;border:2px solid var(--line);border-radius:16px;padding:16px;margin:0 0 16px}
-.card h2{margin:0 0 10px;font-size:20px;color:var(--teal)}
+.card h2{margin:0 0 10px;font-size:20px;color:var(--teal);unicode-bidi:plaintext}
 .card h2 .ar{font-family:"Scheherazade New",serif;font-size:23px;color:var(--gold);direction:rtl;margin-inline-start:8px}
 .word{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 0;border-top:1px solid var(--line)}
 .word:first-of-type{border-top:0}
