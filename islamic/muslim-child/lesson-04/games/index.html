@@ -3,119 +3,309 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Allah&#x27;s Names: The Most Merciful, the Bestower of Mercy — Lesson 4 — Games</title>
-<meta name="description" content="Allah&#x27;s Names: The Most Merciful, the Bestower of Mercy — What a Muslim Child Must Know">
-<link rel="canonical" href="https://mohamedrefaei.com/islamic/muslim-child/lesson-04/games/">
+<title>Allah&#x27;s Names: The Most Merciful, the Bestower of Mercy — Games</title>
 <link rel="stylesheet" href="/assets/pages.css">
 <style>@font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
 
-:root{--teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddc9;--soft:#eef3ee}
+:root{--teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddc9;--ok:#0b6b52;--no:#b4423a}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helvetica,sans-serif}
-.book{max-width:900px;margin:0 auto;padding:24px 5% 70px}
+.book{max-width:900px;margin:0 auto;padding:20px 4% 70px}
 .crumb{font-size:14px;color:#6b7a72;margin:0 0 10px}
-.crumb a{color:#0b6b52;text-decoration:none;font-weight:bold}
-h1{font-size:clamp(24px,5vw,32px);line-height:1.3;color:var(--teal);margin:0 0 2px;unicode-bidi:plaintext}
-h1 .ar{display:block;font-family:"Scheherazade New",serif;font-weight:400;font-size:clamp(24px,6vw,34px);color:#0b6b52;direction:rtl;margin-top:4px}
-.topic{font-size:15px;color:#5a6b62;margin:2px 0 16px;unicode-bidi:plaintext}
-.topic .ar{font-family:"Scheherazade New",serif;font-size:20px;color:#0b6b52;direction:rtl}
-.card{background:#fffdf6;border:2px solid var(--line);border-radius:16px;padding:16px;margin:0 0 16px}
-.card h2{margin:0 0 10px;font-size:20px;color:var(--teal);unicode-bidi:plaintext}
-.card h2 .ar{font-family:"Scheherazade New",serif;font-size:23px;color:var(--gold);direction:rtl;margin-inline-start:8px}
-.word{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 0;border-top:1px solid var(--line)}
-.word:first-of-type{border-top:0}
-.word .ar{font-family:"Scheherazade New",serif;font-size:clamp(28px,7vw,38px);line-height:1.6;color:var(--ink);direction:rtl;flex:0 0 auto}
-.word .en{font-size:15px;color:var(--ink2);flex:0 0 auto}
-.word .trace{flex:1 1 220px;min-height:64px;border:2px dashed #d8cfae;border-radius:12px;background:#fff;
-  display:flex;align-items:center;justify-content:center;font-family:"Scheherazade New",serif;font-size:30px;color:#e4dcc0;direction:rtl}
-.q{border-top:1px solid var(--line);padding:14px 0}
-.q:first-of-type{border-top:0}
-.q .qar{font-family:"Scheherazade New",serif;font-size:23px;line-height:1.9;direction:rtl;text-align:right;margin:0 0 8px}
-.q .qen{font-size:14px;color:var(--ink2);margin:0 0 8px}
-.ans{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.ans input{flex:1 1 220px;font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;padding:8px 12px;
-  border:2px solid var(--line);border-radius:10px;background:#fff}
-.opt{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 14px;font-family:"Scheherazade New",serif;
-  font-size:22px;direction:rtl;cursor:pointer}
+.crumb a{color:var(--ok);text-decoration:none;font-weight:bold}
+h1{font-size:clamp(23px,5vw,30px);color:var(--teal);margin:0 0 2px;unicode-bidi:plaintext}
+h1 .ar{display:block;font-family:"Scheherazade New",serif;font-size:clamp(24px,6vw,32px);color:var(--ok);direction:rtl}
+.hud{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#fffdf6;border:2px solid var(--line);
+  border-radius:14px;padding:10px 14px;margin:14px 0}
+.hud .star{color:var(--gold);font-size:20px}
+.hud .pt{font-weight:bold;color:var(--teal)}
+.hud .badge{margin-inline-start:auto;background:var(--teal);color:var(--gold);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:bold}
+.hud .badge[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.tile{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px;cursor:pointer;text-align:right}
+.tile:hover{border-color:var(--gold)}
+.tile .nm{font-family:"Scheherazade New",serif;font-size:23px;color:var(--teal);direction:rtl;line-height:1.5}
+.tile .en{font-size:13px;color:var(--ink2)}
+.pips{display:flex;gap:6px;margin-top:8px}
+.pip{width:26px;height:8px;border-radius:999px;background:#e6dfc9}
+.pip.on{background:var(--ok)}
+.pip.now{background:var(--gold)}
+.round{display:none}
+.round.on{display:block}
+.topbar{display:flex;align-items:center;gap:10px;margin:0 0 10px;flex-wrap:wrap}
+.back{background:#fff;border:2px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:15px;color:var(--teal);font-weight:bold}
+.dots{display:flex;gap:5px;margin-inline-start:auto}
+.dot{width:10px;height:10px;border-radius:50%;background:#e6dfc9}
+.dot.ok{background:var(--ok)}.dot.now{background:var(--gold)}
+.bubble{display:flex;gap:10px;align-items:flex-start;background:#eef3ee;border-radius:14px;padding:10px 14px;margin:0 0 14px}
+.bubble b{color:var(--teal)}
+.bubble .say{font-size:15px}
+.card{background:#fffdf6;border:2px solid var(--line);border-radius:16px;padding:16px}
+.qar{font-family:"Scheherazade New",serif;font-size:clamp(21px,5vw,26px);line-height:1.9;direction:rtl;text-align:right;margin:0 0 12px}
+input[type=text]{width:100%;font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;padding:10px 12px;
+  border:2px solid var(--line);border-radius:10px;background:#fff;margin:0 0 10px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
 .opt:hover{border-color:var(--gold)}
-.opt.ok{background:#e7f4ec;border-color:#0b6b52}
-.opt.no{background:#fbeceb;border-color:#b4423a}
-.btn{background:var(--teal);color:var(--gold);border:2px solid var(--teal);border-radius:10px;padding:9px 16px;
-  font-size:15px;font-weight:bold;cursor:pointer}
-.btn:hover{background:#0d3a36}
-.fb{font-size:15px;font-weight:bold;margin:8px 0 0}
-.fb.ok{color:#0b6b52}.fb.no{color:#b4423a}
-.match{display:flex;gap:20px;flex-wrap:wrap}
-.match ul{list-style:none;margin:0;padding:0;flex:1 1 200px}
+.opt.ok{background:#e7f4ec;border-color:var(--ok)}
+.opt.no{background:#fbeceb;border-color:var(--no)}
+.btn{background:var(--teal);color:var(--gold);border:2px solid var(--teal);border-radius:12px;padding:10px 18px;font-size:16px;font-weight:bold;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--teal)}
+.fb{font-size:16px;font-weight:bold;margin:10px 0 0}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+.fb .en{display:block;font-size:14px;font-weight:normal;color:var(--ink2);margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.bubble .say,.fb,#rname,.build,.chips{unicode-bidi:plaintext}
+.qen{unicode-bidi:isolate;font-size:14px;color:#5f6b64;margin:-6px 0 12px;direction:ltr;text-align:right;font-family:system-ui,sans-serif}
+.blankfill{color:#1f7a4d;border-bottom:2px solid #1f7a4d;padding:0 2px}
+.blankfill.bad{color:#b23b2e;border-bottom-color:#b23b2e}
+.opt .en{display:block;font-size:12px;color:#6b7a72;direction:ltr;text-align:right}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.chip{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;font-family:"Scheherazade New",serif;font-size:20px}
+.chip.used{opacity:.35}
+.build{min-height:52px;border:2px dashed #d8cfae;border-radius:12px;padding:8px 12px;margin:0 0 10px;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right;background:#fff}
+.match{display:flex;gap:16px;flex-wrap:wrap}
+.match ul{list-style:none;margin:0;padding:0;flex:1 1 180px}
 .match li{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;margin:0 0 8px;cursor:pointer;font-size:18px}
-.match li.ar{font-family:"Scheherazade New",serif;font-size:23px;direction:rtl;text-align:right}
+.match li.ar{font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
 .match li.sel{border-color:var(--gold)}
-.match li.done{background:#e7f4ec;border-color:#0b6b52;cursor:default}
-.hint{font-size:14px;color:#6b7a72;margin:10px 0 0}
+.match li.done{background:#e7f4ec;border-color:var(--ok);cursor:default}
+.pop{position:fixed;inset:0;background:rgba(9,43,36,.55);display:none;align-items:center;justify-content:center;padding:20px}
+.pop.on{display:flex}
+.pop .box{background:#fffdf6;border-radius:20px;padding:26px;text-align:center;max-width:420px}
+.pop h3{margin:0 0 6px;color:var(--teal);font-size:22px}
+.pop .big{font-size:40px;color:var(--gold)}
 </style>
 </head>
 <body>
 <main class="book">
-<p class="crumb"><a href="/islamic/">Islamic Studies</a> &rsaquo; <a href="/islamic/muslim-child/">What a Muslim Child Must Know</a> &rsaquo; <a href="/islamic/muslim-child/lesson-04/">Lesson 4</a> &rsaquo; Games</p>
-<h1>Allah&#x27;s Names: The Most Merciful, the Bestower of Mercy<span class="ar" lang="ar">أَسْمَاءُ اللَّهِ: الرَّحْمَنُ الرَّحِيمُ</span></h1>
-<p class="topic">Games from this lesson &middot; <span class="ar" lang="ar">أَلْعَابٌ مِنْ دَرْسِكَ</span></p>
-<section class="card"><h2>أَكْمِلِ الْفَرَاغَ<span class="ar">Fill the blank</span></h2>
-<div class="q"><p class="qar" lang="ar">وَ______ اللَّهِ لَيْسَتْ كَرَحْمَةِ النَّاسِ، فَرَحْمَةُ النَّاسِ تَنْقَطِعُ غَدًا، وَرَحْمَتُهُ لَا تَنْقَطِعُ أَبَدًا.</p><div class="ans"><input type="text" data-answer="رَحْمَةُ" aria-label="answer"><button class="btn" type="button" onclick="checkFill(this)">تحقّق</button></div><p class="fb"></p></div>
-<div class="q"><p class="qar" lang="ar">وَهُوَ ______ الْمُؤْمِنَ وَالْكَافِرَ فِي الدُّنْيَا: يَرْزُقُهُمَا، وَيَشْفِيهِمَا، وَيُمْهِلُهُمَا لِلتَّوْبَةِ.</p><div class="ans"><input type="text" data-answer="يَرْحَمُ" aria-label="answer"><button class="btn" type="button" onclick="checkFill(this)">تحقّق</button></div><p class="fb"></p></div>
-<div class="q"><p class="qar" lang="ar">وَلَا أَضْرِبُ قِطًّا وَلَا طَيْرًا وَلَا نَمْلَةً، فَالنَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَخْبَرَ أَنَّ امْرَأَةً عُذِّبَتْ فِي ______ حَبَسَتْهَا.</p><div class="ans"><input type="text" data-answer="هِرَّةٍ" aria-label="answer"><button class="btn" type="button" onclick="checkFill(this)">تحقّق</button></div><p class="fb"></p></div>
-</section>
-<section class="card"><h2>اخْتَرِ الْكَلِمَةَ<span class="ar">Choose the word</span></h2>
-<div class="q"><p class="qar" lang="ar">أَيُّ كَلِمَةٍ مَعْنَاهَا «the Most Merciful»؟</p><div class="ans"><button class="opt" type="button" data-answer="رَحْمَن" onclick="pick(this)" lang="ar">رَحْمَن</button><button class="opt" type="button" data-answer="رَحْمَن" onclick="pick(this)" lang="ar">رَحِيم</button><button class="opt" type="button" data-answer="رَحْمَن" onclick="pick(this)" lang="ar">رَحْمَة</button></div><p class="fb"></p></div>
-<div class="q"><p class="qar" lang="ar">أَيُّ كَلِمَةٍ مَعْنَاهَا «the Bestower of mercy»؟</p><div class="ans"><button class="opt" type="button" data-answer="رَحِيم" onclick="pick(this)" lang="ar">رَحِيم</button><button class="opt" type="button" data-answer="رَحِيم" onclick="pick(this)" lang="ar">رَحْمَة</button><button class="opt" type="button" data-answer="رَحِيم" onclick="pick(this)" lang="ar">يَرْحَم</button></div><p class="fb"></p></div>
-<div class="q"><p class="qar" lang="ar">أَيُّ كَلِمَةٍ مَعْنَاهَا «mercy»؟</p><div class="ans"><button class="opt" type="button" data-answer="رَحْمَة" onclick="pick(this)" lang="ar">رَحْمَة</button><button class="opt" type="button" data-answer="رَحْمَة" onclick="pick(this)" lang="ar">يَرْحَم</button><button class="opt" type="button" data-answer="رَحْمَة" onclick="pick(this)" lang="ar">رَاحِم</button></div><p class="fb"></p></div>
-<div class="q"><p class="qar" lang="ar">أَيُّ كَلِمَةٍ مَعْنَاهَا «has mercy»؟</p><div class="ans"><button class="opt" type="button" data-answer="يَرْحَم" onclick="pick(this)" lang="ar">يَرْحَم</button><button class="opt" type="button" data-answer="يَرْحَم" onclick="pick(this)" lang="ar">رَاحِم</button><button class="opt" type="button" data-answer="يَرْحَم" onclick="pick(this)" lang="ar">أُمّ</button></div><p class="fb"></p></div>
-<div class="q"><p class="qar" lang="ar">أَيُّ كَلِمَةٍ مَعْنَاهَا «one who shows mercy»؟</p><div class="ans"><button class="opt" type="button" data-answer="رَاحِم" onclick="pick(this)" lang="ar">رَاحِم</button><button class="opt" type="button" data-answer="رَاحِم" onclick="pick(this)" lang="ar">أُمّ</button><button class="opt" type="button" data-answer="رَاحِم" onclick="pick(this)" lang="ar">دَابَّة</button></div><p class="fb"></p></div>
-<div class="q"><p class="qar" lang="ar">أَيُّ كَلِمَةٍ مَعْنَاهَا «mother»؟</p><div class="ans"><button class="opt" type="button" data-answer="أُمّ" onclick="pick(this)" lang="ar">أُمّ</button><button class="opt" type="button" data-answer="أُمّ" onclick="pick(this)" lang="ar">دَابَّة</button><button class="opt" type="button" data-answer="أُمّ" onclick="pick(this)" lang="ar">هِرَّة</button></div><p class="fb"></p></div>
-<div class="q"><p class="qar" lang="ar">أَيُّ كَلِمَةٍ مَعْنَاهَا «animal»؟</p><div class="ans"><button class="opt" type="button" data-answer="دَابَّة" onclick="pick(this)" lang="ar">دَابَّة</button><button class="opt" type="button" data-answer="دَابَّة" onclick="pick(this)" lang="ar">هِرَّة</button><button class="opt" type="button" data-answer="دَابَّة" onclick="pick(this)" lang="ar">رَحْمَن</button></div><p class="fb"></p></div>
-<div class="q"><p class="qar" lang="ar">أَيُّ كَلِمَةٍ مَعْنَاهَا «cat»؟</p><div class="ans"><button class="opt" type="button" data-answer="هِرَّة" onclick="pick(this)" lang="ar">هِرَّة</button><button class="opt" type="button" data-answer="هِرَّة" onclick="pick(this)" lang="ar">رَحْمَن</button><button class="opt" type="button" data-answer="هِرَّة" onclick="pick(this)" lang="ar">رَحِيم</button></div><p class="fb"></p></div>
-</section>
-<section class="card"><h2>صِلِ الْكَلِمَةَ بِمَعْنَاهَا<span class="ar">Match</span></h2>
-<div class="q"><p class="qar" lang="ar">صِلِ الْكَلِمَةَ بِمَعْنَاهَا.</p><div class="match"><ul><li class="ar" data-side="a" data-pair="0" onclick="sel(this)" lang="ar">رَحْمَن</li><li class="ar" data-side="a" data-pair="1" onclick="sel(this)" lang="ar">رَحِيم</li><li class="ar" data-side="a" data-pair="2" onclick="sel(this)" lang="ar">رَحْمَة</li><li class="ar" data-side="a" data-pair="3" onclick="sel(this)" lang="ar">يَرْحَم</li><li class="ar" data-side="a" data-pair="4" onclick="sel(this)" lang="ar">رَاحِم</li></ul><ul><li data-side="b" data-pair="0" onclick="sel(this)">the Most Merciful</li><li data-side="b" data-pair="1" onclick="sel(this)">the Bestower of mercy</li><li data-side="b" data-pair="2" onclick="sel(this)">mercy</li><li data-side="b" data-pair="3" onclick="sel(this)">has mercy</li><li data-side="b" data-pair="4" onclick="sel(this)">one who shows mercy</li></ul></div><p class="fb"></p></div>
-</section>
-<p class="hint"><a href="/islamic/muslim-child/lesson-04/">&#8592; رجوع إلى الدرس</a></p>
+<p class="crumb"><a href="/islamic/muslim-child/">What a Muslim Child Must Know</a> &rsaquo; <a href="/islamic/muslim-child/lesson-04/">Allah&#x27;s Names: The Most Merciful, the Bestower of Mercy</a> &rsaquo; Games</p>
+<h1>Allah&#x27;s Names: The Most Merciful, the Bestower of Mercy<span class="ar">Games</span></h1>
+<div class="hud"><span class="star">★</span><span class="pt" id="stars">0</span><span>Stars</span><span class="pt" id="pts">0</span><span>Points</span><span class="badge" id="badge" hidden></span></div>
+<div class="bubble"><span>💬</span><span class="say" id="say"></span></div>
+<div class="grid" id="games"></div>
+<div class="round" id="round"><div class="topbar"><button class="back" id="rback">&#8592; All games</button><span id="rname"></span><span class="dots" id="dots"></span></div><div class="card" id="qbox"></div></div>
+<p class="crumb"><a href="/islamic/muslim-child/lesson-04/">&#8592; Back</a></p>
 </main>
+<script>window.GAME_DATA={"games": [{"type": "fill", "items": [{"type": "fill", "level": "hard", "q": "وَ______ اللَّهِ لَيْسَتْ كَرَحْمَةِ النَّاسِ، فَرَحْمَةُ النَّاسِ تَنْقَطِعُ غَدًا، وَرَحْمَتُهُ لَا تَنْقَطِعُ أَبَدًا.", "answer": "رَحْمَةُ", "answer_en": "mercy", "ans_en": "mercy", "q_en": ""}, {"type": "fill", "level": "hard", "q": "وَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ لِلَّهِ مِائَةَ ______، أَنْزَلَ مِنْهَا رَحْمَةً وَاحِدَةً فِي الْأَرْضِ، يَتَرَاحَمُ بِهَا الْخَلْقُ.", "answer": "رَحْمَةٍ", "answer_en": "mercy", "ans_en": "mercy", "q_en": ""}, {"type": "fill", "level": "hard", "q": "أَنْ تَسْتَيْقِظَ صَبَاحًا وَأَنْتَ تَتَنَفَّسُ: هَذِهِ ______. وَأَنْ تَجِدَ طَعَامًا: رَحْمَةٌ. وَأَنْ يَكُونَ مَعَكَ أَبٌ وَأُمٌّ: رَحْمَةٌ.", "answer": "رَحْمَةٌ", "answer_en": "mercy", "ans_en": "mercy", "q_en": ""}, {"type": "fill", "level": "hard", "q": "وَهُوَ ______ الْمُؤْمِنَ وَالْكَافِرَ فِي الدُّنْيَا: يَرْزُقُهُمَا، وَيَشْفِيهِمَا، وَيُمْهِلُهُمَا لِلتَّوْبَةِ.", "answer": "يَرْحَمُ", "answer_en": "has mercy", "ans_en": "has mercy", "q_en": ""}, {"type": "fill", "level": "hard", "q": "فَبِهَذِهِ الرَّحْمَةِ الْوَاحِدَةِ تَرْحَمُ الْأُمُّ وَلَدَهَا، وَتَحْنُو الدَّابَّةُ عَلَى وَلَدِهَا، وَ______ الصَّغِيرُ الْكَبِيرَ.", "answer": "يَرْحَمُ", "answer_en": "has mercy", "ans_en": "has mercy", "q_en": ""}, {"type": "fill", "level": "hard", "q": "وَاللَّهُ ______نَا حِينَ نُخْطِئُ، فَيَسْتُرُنَا وَلَا يَفْضَحُنَا، وَيَقْبَلُ تَوْبَتَنَا إِذَا رَجَعْنَا إِلَيْهِ.", "answer": "يَرْحَمُ", "answer_en": "has mercy", "ans_en": "has mercy", "q_en": ""}, {"type": "fill", "level": "hard", "q": "وَلَا أَضْرِبُ قِطًّا وَلَا طَيْرًا وَلَا نَمْلَةً، فَالنَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَخْبَرَ أَنَّ امْرَأَةً عُذِّبَتْ فِي ______ حَبَسَتْهَا.", "answer": "هِرَّةٍ", "answer_en": "cat", "ans_en": "cat", "q_en": ""}]}, {"type": "word", "items": [{"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «the Most Merciful»؟", "options": ["رَحْمَن", "رَحِيم", "رَحْمَة"], "answer": "رَحْمَن", "ans_en": "the Most Merciful", "q_en": "Which word means «the Most Merciful»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «the Bestower of mercy»؟", "options": ["رَحِيم", "رَحْمَة", "يَرْحَم"], "answer": "رَحِيم", "ans_en": "the Bestower of mercy", "q_en": "Which word means «the Bestower of mercy»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «mercy»؟", "options": ["رَحْمَة", "يَرْحَم", "رَاحِم"], "answer": "رَحْمَة", "ans_en": "mercy", "q_en": "Which word means «mercy»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «has mercy»؟", "options": ["يَرْحَم", "رَاحِم", "أُمّ"], "answer": "يَرْحَم", "ans_en": "has mercy", "q_en": "Which word means «has mercy»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «one who shows mercy»؟", "options": ["رَاحِم", "أُمّ", "دَابَّة"], "answer": "رَاحِم", "ans_en": "one who shows mercy", "q_en": "Which word means «one who shows mercy»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «mother»؟", "options": ["أُمّ", "دَابَّة", "هِرَّة"], "answer": "أُمّ", "ans_en": "mother", "q_en": "Which word means «mother»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «animal»؟", "options": ["دَابَّة", "هِرَّة", "رَحْمَن"], "answer": "دَابَّة", "ans_en": "animal", "q_en": "Which word means «animal»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «cat»؟", "options": ["هِرَّة", "رَحْمَن", "رَحِيم"], "answer": "هِرَّة", "ans_en": "cat", "q_en": "Which word means «cat»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: وَ______ اللَّهِ لَيْسَتْ كَرَحْمَةِ النَّاسِ، فَرَحْمَةُ النَّاسِ تَنْقَطِعُ غَدًا، وَرَحْمَتُهُ لَا تَنْقَطِعُ أَبَدًا.", "options": ["رَحْمَة", "يَرْحَم", "رَاحِم"], "answer": "رَحْمَة", "ans_en": "mercy", "q_en": "Which word means «mercy»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: وَهُوَ ______ الْمُؤْمِنَ وَالْكَافِرَ فِي الدُّنْيَا: يَرْزُقُهُمَا، وَيَشْفِيهِمَا، وَيُمْهِلُهُمَا لِلتَّوْبَةِ.", "options": ["يَرْحَم", "رَاحِم", "أُمّ"], "answer": "يَرْحَم", "ans_en": "has mercy", "q_en": "Which word means «has mercy»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: وَلَا أَضْرِبُ قِطًّا وَلَا طَيْرًا وَلَا نَمْلَةً، فَالنَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَخْبَرَ أَنَّ امْرَأَةً عُذِّبَتْ فِي ______ حَبَسَتْهَا.", "options": ["هِرَّة", "رَحْمَن", "رَحِيم"], "answer": "هِرَّة", "ans_en": "cat", "q_en": "Which word means «cat»?"}, {"type": "word", "level": "hard", "q": "مَا مَعْنَى الرَّحْمَنِ الرَّحِيمِ؟", "options": ["أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ.", "لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ.", "مِائَةُ رَحْمَةٍ، أَنْزَلَ مِنْهَا وَاحِدَةً فِي الْأَرْضِ."], "answer": "أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "هَلْ رَحْمَةُ اللَّهِ مِثْلُ رَحْمَةِ النَّاسِ؟", "options": ["لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ.", "أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ.", "مِائَةُ رَحْمَةٍ، أَنْزَلَ مِنْهَا وَاحِدَةً فِي الْأَرْضِ."], "answer": "لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "كَمْ رَحْمَةً لِلَّهِ؟", "options": ["مِائَةُ رَحْمَةٍ، أَنْزَلَ مِنْهَا وَاحِدَةً فِي الْأَرْضِ.", "أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ.", "لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ."], "answer": "مِائَةُ رَحْمَةٍ، أَنْزَلَ مِنْهَا وَاحِدَةً فِي الْأَرْضِ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "اذْكُرْ ثَلَاثَ رَحَمَاتٍ فِي يَوْمِكَ.", "options": ["الصِّحَّةُ، وَالطَّعَامُ، وَالْأُمُّ وَالْأَبُ.", "أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ.", "لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ."], "answer": "الصِّحَّةُ، وَالطَّعَامُ، وَالْأُمُّ وَالْأَبُ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "كَيْفَ أَكُونُ رَحِيمًا بِالْحَيَوَانِ؟", "options": ["أُطْعِمُهُ وَلَا أَضْرِبُهُ وَلَا أُؤْذِيهِ.", "أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ.", "لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ."], "answer": "أُطْعِمُهُ وَلَا أَضْرِبُهُ وَلَا أُؤْذِيهِ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَا جَزَاءُ الرَّاحِمِينَ؟", "options": ["أَنْ يَرْحَمَهُمُ الرَّحْمَنُ.", "أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ.", "لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ."], "answer": "أَنْ يَرْحَمَهُمُ الرَّحْمَنُ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "هَلِ الرَّحْمَةُ تَعْنِي السُّكُوتَ عَنِ الْخَطَأِ؟", "options": ["لَا، بَلْ نُصَحِّحُ الْخَطَأَ بِلُطْفٍ.", "أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ.", "لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ."], "answer": "لَا، بَلْ نُصَحِّحُ الْخَطَأَ بِلُطْفٍ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «رَحْمَن»؟", "q_en": "What is the meaning of «⁨رَحْمَن⁩»?", "options": ["the Most Merciful", "the Bestower of mercy", "mercy"], "answer": "the Most Merciful", "ans_en": "the Most Merciful"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «رَحِيم»؟", "q_en": "What is the meaning of «⁨رَحِيم⁩»?", "options": ["the Bestower of mercy", "mercy", "has mercy"], "answer": "the Bestower of mercy", "ans_en": "the Bestower of mercy"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «رَحْمَة»؟", "q_en": "What is the meaning of «⁨رَحْمَة⁩»?", "options": ["mercy", "has mercy", "one who shows mercy"], "answer": "mercy", "ans_en": "mercy"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «يَرْحَم»؟", "q_en": "What is the meaning of «⁨يَرْحَم⁩»?", "options": ["has mercy", "one who shows mercy", "mother"], "answer": "has mercy", "ans_en": "has mercy"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «رَاحِم»؟", "q_en": "What is the meaning of «⁨رَاحِم⁩»?", "options": ["one who shows mercy", "mother", "animal"], "answer": "one who shows mercy", "ans_en": "one who shows mercy"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «أُمّ»؟", "q_en": "What is the meaning of «⁨أُمّ⁩»?", "options": ["mother", "animal", "cat"], "answer": "mother", "ans_en": "mother"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «دَابَّة»؟", "q_en": "What is the meaning of «⁨دَابَّة⁩»?", "options": ["animal", "cat", "the Most Merciful"], "answer": "animal", "ans_en": "animal"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «هِرَّة»؟", "q_en": "What is the meaning of «⁨هِرَّة⁩»?", "options": ["cat", "the Most Merciful", "the Bestower of mercy"], "answer": "cat", "ans_en": "cat"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «رَحْمَة»؟", "q_en": "What is the meaning of «⁨رَحْمَة⁩»?", "options": ["mercy", "has mercy", "one who shows mercy"], "answer": "mercy", "ans_en": "mercy"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «يَرْحَم»؟", "q_en": "What is the meaning of «⁨يَرْحَم⁩»?", "options": ["has mercy", "one who shows mercy", "mother"], "answer": "has mercy", "ans_en": "has mercy"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «هِرَّة»؟", "q_en": "What is the meaning of «⁨هِرَّة⁩»?", "options": ["cat", "the Most Merciful", "the Bestower of mercy"], "answer": "cat", "ans_en": "cat"}]}, {"type": "meaning", "items": [{"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «رَحْمَن»؟", "options": ["the Most Merciful", "the Bestower of mercy", "mercy"], "answer": "the Most Merciful", "ans_en": "", "q_en": "What is the meaning of «⁨رَحْمَن⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «رَحِيم»؟", "options": ["the Bestower of mercy", "mercy", "has mercy"], "answer": "the Bestower of mercy", "ans_en": "", "q_en": "What is the meaning of «⁨رَحِيم⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «رَحْمَة»؟", "options": ["mercy", "has mercy", "one who shows mercy"], "answer": "mercy", "ans_en": "", "q_en": "What is the meaning of «⁨رَحْمَة⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «يَرْحَم»؟", "options": ["has mercy", "one who shows mercy", "mother"], "answer": "has mercy", "ans_en": "", "q_en": "What is the meaning of «⁨يَرْحَم⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «رَاحِم»؟", "options": ["one who shows mercy", "mother", "animal"], "answer": "one who shows mercy", "ans_en": "", "q_en": "What is the meaning of «⁨رَاحِم⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «أُمّ»؟", "options": ["mother", "animal", "cat"], "answer": "mother", "ans_en": "", "q_en": "What is the meaning of «⁨أُمّ⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «دَابَّة»؟", "options": ["animal", "cat", "the Most Merciful"], "answer": "animal", "ans_en": "", "q_en": "What is the meaning of «⁨دَابَّة⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «هِرَّة»؟", "options": ["cat", "the Most Merciful", "the Bestower of mercy"], "answer": "cat", "ans_en": "", "q_en": "What is the meaning of «⁨هِرَّة⁩»?"}]}, {"type": "first", "items": [{"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «يَرْحَم»؟", "options": ["ي", "ر", "أ"], "answer": "ي", "ans_en": "", "q_en": "Which letter does «⁨يَرْحَم⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «رَاحِم»؟", "options": ["ر", "أ", "د"], "answer": "ر", "ans_en": "", "q_en": "Which letter does «⁨رَاحِم⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «أُمّ»؟", "options": ["أ", "د", "ه"], "answer": "أ", "ans_en": "", "q_en": "Which letter does «⁨أُمّ⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «دَابَّة»؟", "options": ["د", "ه", "ر"], "answer": "د", "ans_en": "", "q_en": "Which letter does «⁨دَابَّة⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «هِرَّة»؟", "options": ["ه", "ر", "ر"], "answer": "ه", "ans_en": "", "q_en": "Which letter does «⁨هِرَّة⁩» begin with?"}]}, {"type": "last", "items": [{"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «رَحْمَن»؟", "options": ["ن", "م", "ة"], "answer": "ن", "ans_en": "", "q_en": "Which letter does «⁨رَحْمَن⁩» end with?"}, {"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «هِرَّة»؟", "options": ["ة", "ن", "م"], "answer": "ة", "ans_en": "", "q_en": "Which letter does «⁨هِرَّة⁩» end with?"}]}, {"type": "count", "items": [{"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «رَاحِم»؟", "options": ["4", "2", "3"], "answer": "4", "ans_en": "", "q_en": "How many letters are in «⁨رَاحِم⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «أُمّ»؟", "options": ["2", "3", "4"], "answer": "2", "ans_en": "", "q_en": "How many letters are in «⁨أُمّ⁩»?"}]}, {"type": "match", "items": [{"type": "match", "level": "easy", "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).", "pairs": [["رَحْمَن", "the Most Merciful"], ["رَحِيم", "the Bestower of mercy"], ["رَحْمَة", "mercy"], ["يَرْحَم", "has mercy"], ["رَاحِم", "one who shows mercy"]], "q_en": "Match the word with its meaning."}, {"type": "match", "level": "hard", "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).", "pairs": [["أُمّ", "mother"], ["دَابَّة", "animal"], ["هِرَّة", "cat"]], "q_en": "Match the word with its meaning."}]}, {"type": "order", "items": [{"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: النَّاسِ / كَرَحْمَةِ / لَيْسَتْ / اللَّهِ / وَرَحْمَةُ", "answer": "وَرَحْمَةُ اللَّهِ لَيْسَتْ كَرَحْمَةِ النَّاسِ", "ans_en": "", "q_en": "Put the words in order to make a sentence."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … مِنْهَا / أَنْزَلَ / رَحْمَةٍ، / مِائَةَ / لِلَّهِ", "answer": "لِلَّهِ مِائَةَ رَحْمَةٍ، أَنْزَلَ مِنْهَا", "ans_en": "", "q_en": "Put the words in order to make a sentence."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … رَحْمَةً / مِنْهَا / أَنْزَلَ / رَحْمَةٍ، / مِائَةَ", "answer": "مِائَةَ رَحْمَةٍ، أَنْزَلَ مِنْهَا رَحْمَةً", "ans_en": "", "q_en": "Put the words in order to make a sentence."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … أَنْزَلَ / رَحْمَةٍ، / مِائَةَ / لِلَّهِ / إِنَّ", "answer": "إِنَّ لِلَّهِ مِائَةَ رَحْمَةٍ، أَنْزَلَ", "ans_en": "", "q_en": "Put the words in order to make a sentence."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَاحِدَةً / رَحْمَةً / مِنْهَا / أَنْزَلَ / رَحْمَةٍ،", "answer": "رَحْمَةٍ، أَنْزَلَ مِنْهَا رَحْمَةً وَاحِدَةً", "ans_en": "", "q_en": "Put the words in order to make a sentence."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … رَحْمَةٍ / مِائَةَ / لِلَّهِ / إِنَّ / وَسَلَّمَ:", "answer": "وَسَلَّمَ: إِنَّ لِلَّهِ مِائَةَ رَحْمَةٍ", "ans_en": "", "q_en": "Put the words in order to make a sentence."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: فِي / وَالْكَافِرَ / الْمُؤْمِنَ / يَرْحَمُ / وَهُوَ", "answer": "وَهُوَ يَرْحَمُ الْمُؤْمِنَ وَالْكَافِرَ فِي", "ans_en": "", "q_en": "Put the words in order to make a sentence."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الدُّنْيَا: / فِي / وَالْكَافِرَ / الْمُؤْمِنَ / يَرْحَمُ", "answer": "يَرْحَمُ الْمُؤْمِنَ وَالْكَافِرَ فِي الدُّنْيَا:", "ans_en": "", "q_en": "Put the words in order to make a sentence."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْكَبِيرَ / الصَّغِيرُ / وَيَرْحَمُ / وَلَدِهَا، / عَلَى", "answer": "عَلَى وَلَدِهَا، وَيَرْحَمُ الصَّغِيرُ الْكَبِيرَ", "ans_en": "", "q_en": "Put the words in order to make a sentence."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الصَّغِيرُ / وَيَرْحَمُ / وَلَدِهَا، / عَلَى / الدَّابَّةُ", "answer": "الدَّابَّةُ عَلَى وَلَدِهَا، وَيَرْحَمُ الصَّغِيرُ", "ans_en": "", "q_en": "Put the words in order to make a sentence."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَيَرْحَمُ / وَلَدِهَا، / عَلَى / الدَّابَّةُ / وَتَحْنُو", "answer": "وَتَحْنُو الدَّابَّةُ عَلَى وَلَدِهَا، وَيَرْحَمُ", "ans_en": "", "q_en": "Put the words in order to make a sentence."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … حَبَسَتْهَا / هِرَّةٍ / فِي / عُذِّبَتْ / امْرَأَةً", "answer": "امْرَأَةً عُذِّبَتْ فِي هِرَّةٍ حَبَسَتْهَا", "ans_en": "", "q_en": "Put the words in order to make a sentence."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … هِرَّةٍ / فِي / عُذِّبَتْ / امْرَأَةً / أَنَّ", "answer": "أَنَّ امْرَأَةً عُذِّبَتْ فِي هِرَّةٍ", "ans_en": "", "q_en": "Put the words in order to make a sentence."}]}, {"type": "letters", "items": [{"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …حْمَن  (the Most Merciful)", "answer": "ر", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? the Most Merciful"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَ…مَن  (the Most Merciful)", "answer": "ح", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? the Most Merciful"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحْ…ن  (the Most Merciful)", "answer": "م", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? the Most Merciful"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحْمَ…  (the Most Merciful)", "answer": "ن", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? the Most Merciful"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …حِيم  (the Bestower of mercy)", "answer": "ر", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? the Bestower of mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَ…يم  (the Bestower of mercy)", "answer": "ح", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? the Bestower of mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحِ…م  (the Bestower of mercy)", "answer": "ي", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? the Bestower of mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحِي…  (the Bestower of mercy)", "answer": "م", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? the Bestower of mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …حْمَة  (mercy)", "answer": "ر", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَ…مَة  (mercy)", "answer": "ح", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحْ…ة  (mercy)", "answer": "م", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحْمَ…  (mercy)", "answer": "ة", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …رْحَم  (has mercy)", "answer": "ي", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? has mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَ…حَم  (has mercy)", "answer": "ر", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? has mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَرْ…م  (has mercy)", "answer": "ح", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? has mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَرْحَ…  (has mercy)", "answer": "م", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? has mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …احِم  (one who shows mercy)", "answer": "ر", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? one who shows mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَ…حِم  (one who shows mercy)", "answer": "ا", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? one who shows mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَا…م  (one who shows mercy)", "answer": "ح", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? one who shows mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَاحِ…  (one who shows mercy)", "answer": "م", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? one who shows mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …مّ  (mother)", "answer": "أ", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? mother"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ أُ…  (mother)", "answer": "م", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? mother"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ابَّة  (animal)", "answer": "د", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? animal"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ دَ…بَّة  (animal)", "answer": "ا", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? animal"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ دَا…ة  (animal)", "answer": "ب", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? animal"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ دَابَّ…  (animal)", "answer": "ة", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? animal"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …رَّة  (cat)", "answer": "ه", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? cat"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ هِ…ة  (cat)", "answer": "ر", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? cat"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ هِرَّ…  (cat)", "answer": "ة", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? cat"}]}, {"type": "odd", "items": [{"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رَحْمَن / رَحِيم / رَحْمَة / عِبَادَة)", "options": ["رَحْمَن", "رَحِيم", "رَحْمَة", "عِبَادَة"], "answer": "عِبَادَة", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رَحِيم / رَحْمَة / يَرْحَم / خَلَقَ)", "options": ["رَحِيم", "رَحْمَة", "يَرْحَم", "خَلَقَ"], "answer": "خَلَقَ", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رَحْمَة / يَرْحَم / رَاحِم / غَايَة)", "options": ["رَحْمَة", "يَرْحَم", "رَاحِم", "غَايَة"], "answer": "غَايَة", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (يَرْحَم / رَاحِم / أُمّ / نِيَّة)", "options": ["يَرْحَم", "رَاحِم", "أُمّ", "نِيَّة"], "answer": "نِيَّة", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رَاحِم / أُمّ / دَابَّة / قَلْب)", "options": ["رَاحِم", "أُمّ", "دَابَّة", "قَلْب"], "answer": "قَلْب", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (أُمّ / دَابَّة / هِرَّة / لِسَان)", "options": ["أُمّ", "دَابَّة", "هِرَّة", "لِسَان"], "answer": "لِسَان", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (دَابَّة / هِرَّة / رَحْمَن / جَوَارِح)", "options": ["دَابَّة", "هِرَّة", "رَحْمَن", "جَوَارِح"], "answer": "جَوَارِح", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (هِرَّة / رَحْمَن / رَحِيم / بِسْمَة)", "options": ["هِرَّة", "رَحْمَن", "رَحِيم", "بِسْمَة"], "answer": "بِسْمَة", "ans_en": "", "q_en": "Which word is not from this lesson?"}]}, {"type": "tf", "items": [{"type": "tf", "level": "easy", "q": "مَعْنَى «رَحْمَن» هُوَ the Most Merciful", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «رَحْمَن» هُوَ the Bestower of mercy", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «رَحِيم» هُوَ the Bestower of mercy", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «رَحِيم» هُوَ mercy", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «رَحْمَة» هُوَ mercy", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «رَحْمَة» هُوَ has mercy", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «يَرْحَم» هُوَ has mercy", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «يَرْحَم» هُوَ one who shows mercy", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «رَاحِم» هُوَ one who shows mercy", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «رَاحِم» هُوَ mother", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «أُمّ» هُوَ mother", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «أُمّ» هُوَ animal", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «دَابَّة» هُوَ animal", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «دَابَّة» هُوَ cat", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «هِرَّة» هُوَ cat", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «هِرَّة» هُوَ the Most Merciful", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «رَحْمَن» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «رَحِيم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «رَحْمَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «يَرْحَم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «رَاحِم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «أُمّ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «دَابَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «هِرَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "صَحّ أَمْ خَطَأٌ: مِائَةُ يَرْحَمٍ، أَنْزَلَ مِنْهَا وَاحِدَةً فِي الْأَرْضِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "صَحّ أَمْ خَطَأٌ: وَهُوَ رَاحِمُ الْمُؤْمِنَ وَالْكَافِرَ فِي الدُّنْيَا: يَرْزُقُهُمَا، وَيَشْفِيهِمَا، وَيُمْهِلُهُمَا لِلتَّوْبَةِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}]}], "labels": {"fill": ["أَكْمِلِ الْفَرَاغَ", "Fill the blank"], "word": ["اخْتَرِ الْكَلِمَةَ", "Choose the word"], "meaning": ["مَعْنَى الْكَلِمَة", "Word meaning"], "first": ["الْحَرْفُ الْأَوَّل", "First letter"], "last": ["الْحَرْفُ الْأَخِير", "Last letter"], "count": ["عَدَدُ الْحُرُوف", "How many letters"], "match": ["صِلِ الْكَلِمَةَ بِمَعْنَاهَا", "Match"], "order": ["رَتِّبِ الْجُمْلَةَ", "Put it in order"], "letters": ["الْحَرْفُ النَّاقِصُ", "The missing letter"], "odd": ["الْكَلِمَةُ الدَّخِيلَةُ", "The odd one out"], "tf": ["صَحّ أَمْ خَطَأ", "True or false"]}, "levels": ["سَهْل", "مُتَوَسِّط", "صَعِيب"], "chars": ["Muhammad", "Mariam", "Grandpa", "Grandma"], "words": ["رَحْمَن", "رَحِيم", "رَحْمَة", "يَرْحَم", "رَاحِم", "أُمّ", "دَابَّة", "هِرَّة"], "gloss": {"رحمن": "the Most Merciful", "رحيم": "the Bestower of mercy", "رحمة": "mercy", "يرحم": "has mercy", "راحم": "one who shows mercy", "أم": "mother", "دابة": "animal", "هرة": "cat"}, "audio": "/assets/arabic/audio/"};</script>
 <script>
-function norm(s){
-  return (s||"").replace(/[\u064B-\u0652\u0670\u0640]/g,"")
+(function(){
+  var D=window.GAME_DATA;
+  var root=document.getElementById("games"), roundBox=document.getElementById("round");
+  var starsEl=document.getElementById("stars"), ptEl=document.getElementById("pts"), badgeEl=document.getElementById("badge");
+  var state={stars:0,pts:0,done:{},seen:{}}, cur=null;
+  var LV={easy:"Easy", hard:"Harder"};
+  var PICT={"worship":"\uD83D\uDD4C","created":"\uD83C\uDF0D","purpose":"\uD83C\uDFAF","intention":"\uD83D\uDCAD","heart":"\u2764\uFE0F","tongue":"\uD83D\uDC45","limbs":"\uD83D\uDD90","smile":"\uD83D\uDE0A","lord":"\uD83E\uDD32","creator":"\u2728"};
+  function norm(s){return (s||"").toString().toLowerCase().replace(/[\u064B-\u0652\u0670\u0640]/g,"")
     .replace(/[\u0623\u0625\u0622]/g,"\u0627").replace(/\u0649/g,"\u064A").replace(/\u0629/g,"\u0647")
-    .replace(/\s+/g," ").trim();
-}
-function stripAl(s){ return norm(s).replace(/^ال/,""); }
-function checkFill(btn){
-  var box=btn.closest(".q"), inp=box.querySelector("input"), fb=box.querySelector(".fb");
-  var want=inp.dataset.answer, ok=(norm(inp.value)===norm(want))||(stripAl(inp.value)===stripAl(want));
-  fb.textContent = ok ? "أحسنت! إجابة صحيحة." : "حاول مرة أخرى.";
-  fb.className = "fb " + (ok?"ok":"no");
-}
-function pick(btn){
-  var box=btn.closest(".q"), fb=box.querySelector(".fb"), want=btn.dataset.answer;
-  var ok=norm(btn.textContent)===norm(want);
-  [].forEach.call(box.querySelectorAll(".opt"),function(b){ b.classList.remove("ok","no"); });
-  btn.classList.add(ok?"ok":"no");
-  fb.textContent = ok ? "أحسنت! إجابة صحيحة." : "الإجابة الصحيحة: " + want;
-  fb.className = "fb " + (ok?"ok":"no");
-}
-function sel(li){
-  var list=li.parentNode, box=li.closest(".q");
-  if(li.classList.contains("done")) return;
-  if(!li.classList.contains("sel")){
-    [].forEach.call(list.querySelectorAll("li"),function(x){ if(x.dataset.side===li.dataset.side) x.classList.remove("sel"); });
-    li.classList.add("sel"); return;
+    .replace(/[\u060C\u061B\u061F.,!?:]/g,"").replace(/\s+/g," ").trim();}
+  function bare(s){return (s||"").replace(/[\u064B-\u0652\u0670\u0640]/g,"");}
+  function stripAl(s){return norm(s).replace(/^ال/,"");}
+  function same(a,b){return norm(a)===norm(b)||stripAl(a)===stripAl(b);}
+  function right(a,q){return same(a,q.answer)||(q.ans_en&&norm(a)===norm(q.ans_en));}
+  function say(who,txt){document.getElementById("say").innerHTML="<b>"+who+"</b> says: "+txt;}
+  function upd(){
+    starsEl.textContent=state.stars; ptEl.textContent=state.pts;
+    var total=0, got=0;
+    D.games.forEach(function(g){total+=keysOf(g).length; got+=Object.keys(state.done[g.type]||{}).length;});
+    if(total&&got>=total){badgeEl.hidden=false; badgeEl.textContent="All games finished";}
   }
-  li.classList.remove("sel");
-  var pickA=list.querySelector('li.sel[data-side="a"]'), pickB=list.querySelector('li.sel[data-side="b"]');
-  if(pickA&&pickB){
-    var ok = pickA.dataset.pair===pickB.dataset.pair;
-    var fb=box.querySelector(".fb");
-    if(ok){ pickA.classList.add("done"); pickB.classList.add("done"); pickA.classList.remove("sel"); pickB.classList.remove("sel");
-      fb.textContent="صحيح."; fb.className="fb ok"; }
-    else { pickA.classList.remove("sel"); pickB.classList.remove("sel"); fb.textContent="مش متطابقين، جرب تاني."; fb.className="fb no"; }
+  function shuffled(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function glossOf(w){var k=bare(w||""); return D.gloss[k]||D.gloss[k.replace(/^ال/,"")]||"";}
+  function pict(q){var s=(q||"");for(var k in PICT){if(new RegExp("\\b"+k+"\\b","i").test(s))return PICT[k];}return "";}
+  function poolOf(g,k){return g.items.filter(function(it){return (it.level||"easy")===k;});}
+  function keysOf(g){var ks=[];["easy","hard"].forEach(function(k){if(poolOf(g,k).length)ks.push(k);});return ks;}
+  function qkey(q){return norm(q.q||"")+"|"+norm(q.answer||"");}
+  function roundFor(g,key){
+    var all=poolOf(g,key), sk=g.type+"|"+key, seen=state.seen[sk]||(state.seen[sk]={});
+    var fresh=all.filter(function(it){return !seen[qkey(it)];});
+    if(!fresh.length) return {qs:[],done:true};
+    var pick=shuffled(fresh).slice(0,6);
+    pick.forEach(function(it){seen[qkey(it)]=1;});
+    return {qs:pick,done:false,left:fresh.length-pick.length};
   }
-}
+  function choices(q,n){
+    var ans=q.answer, pool=(q.options||[]).filter(function(o){return norm(o)!==norm(ans);});
+    if(!pool.length) pool=(D.words||[]).filter(function(w){return norm(w)!==norm(ans);});
+    pool=shuffled(pool).slice(0,Math.max(0,n-1));
+    return shuffled([ans].concat(pool));
+  }
+  function optBtn(o){var g=glossOf(o);return '<button class="opt" data-v="'+String(o).replace(/"/g,"&quot;")+'">'+o+(g?'<span class="en">'+g+'</span>':'')+'</button>';}
+  function tile(g){
+    var ks=keysOf(g), done=state.done[g.type]||{}, pips="";
+    for(var l=0;l<ks.length;l++){pips+='<span class="pip '+(done[ks[l]]?"on":"")+'"></span>';}
+    var lab=D.labels[g.type];
+    var el=document.createElement("div");
+    el.className="tile";
+    el.innerHTML='<div class="nm">'+lab[1]+'</div><div class="pips">'+pips+'</div>';
+    el.onclick=function(){ start(g,0); };
+    return el;
+  }
+  function grid(){
+    root.innerHTML=""; roundBox.className="round"; root.style.display="";
+    D.games.forEach(function(g){ root.appendChild(tile(g)); });
+    say("Mariam","Pick a game and let's play.");
+  }
+  function start(g,idx){
+    var ks=keysOf(g); if(!ks.length) return;
+    idx=Math.min(idx,ks.length-1); var key=ks[idx];
+    var r=roundFor(g,key);
+    cur={g:g,idx:idx,key:key,easy:(key==="easy"),keys:ks,i:0,qs:r.qs,typing:false};
+    root.style.display="none"; roundBox.className="round on";
+    document.getElementById("rname").textContent=D.labels[g.type][1]+" · "+LV[key];
+    if(r.done){ levelDone(); return; }
+    draw();
+  }
+  function dots(){
+    var d=document.getElementById("dots"); d.innerHTML="";
+    cur.qs.forEach(function(_,i){var s=document.createElement("span");
+      s.className="dot "+(i<cur.i?"ok":(i===cur.i?"now":""));d.appendChild(s);});
+  }
+  function draw(){
+    dots();
+    var box=document.getElementById("qbox");
+    if(cur.i>=cur.qs.length){ finish(); return; }
+    var q=cur.qs[cur.i], t=cur.g.type, h="", pic=cur.easy?pict((q.q||"")+" "+(q.q_en||"")):"";
+    var qen=q.q_en?'<p class="qen">'+q.q_en+'</p>':"";
+    if(t==="fill"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar" id="sent">'+(q.q||"")+'</p>'+qen;
+      if(cur.typing){
+        h+='<input id="ans" type="text" autocomplete="off" aria-label="answer">'+
+           '<button class="btn" id="go">Check</button> <button class="btn ghost" id="hint">Hint</button>';
+      } else {
+        h+='<div class="opts">';
+        choices(q,cur.easy?3:4).forEach(function(o){h+=optBtn(o);});
+        h+='</div>';
+        if(!cur.easy) h+='<p style="margin:12px 0 0"><button class="btn ghost" id="typemode">Type the answer</button></p>';
+      }
+    } else if(t==="letters"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      var lans=q.answer, lo=shuffled(cur.g.items.map(function(i){return i.answer;}).filter(function(x){return norm(x)!==norm(lans);}));
+      var lo2=shuffled([lans].concat(lo.slice(0,cur.easy?2:3)));
+      h+='<div class="opts">'; lo2.forEach(function(o){h+='<button class="opt" data-v="'+o+'">'+o+'</button>';}); h+='</div>';
+    } else if(t==="word"||t==="odd"||t==="listen"||t==="meaning"||t==="first"||t==="last"||t==="count"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      if(t==="listen"){h+='<button class="btn ghost" id="play">Play the sound</button><div style="height:10px"></div>';}
+      var os=(t==="listen")?(q.options||[]):choices(q,cur.easy?3:4);
+      h+='<div class="opts">'; os.forEach(function(o){h+=optBtn(o);}); h+='</div>';
+    } else if(t==="tf"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen+
+        '<div class="opts"><button class="opt" data-v="\u0635\u062D">True</button>'+
+        '<button class="opt" data-v="\u062E\u0637\u0623">False</button></div>';
+    } else if(t==="order"){
+      var instr=(q.q||""), cut=instr.indexOf(":"), tail=instr;
+      if(cut>0){ tail=instr.slice(cut+1); }
+      var words=(tail.indexOf("/")>=0)? tail.split("/").map(function(w){return w.trim();}).filter(Boolean)
+                                       : (q.answer||"").split(/\s+/).filter(Boolean);
+      h='<p class="qar">Put the words in order to make a sentence:</p>'+qen+'<div class="build" id="build"></div><div class="chips">';
+      shuffled(words).forEach(function(w){h+='<span class="chip" data-w="'+w+'">'+w+'</span>';});
+      h+='</div>';
+    } else if(t==="match"){
+      var pairs=(q.pairs||[]).slice();
+      if(cur.easy) pairs=pairs.slice(0,3);
+      h='<p class="qar">'+(q.prompt_ar||"")+'</p>'+(q.q_en?'<p class="qen">'+q.q_en+'</p>':'')+'<div class="match"><ul>';
+      pairs.forEach(function(p,i){h+='<li class="ar" data-side="a" data-pair="'+i+'">'+p[0]+'</li>';});
+      h+='</ul><ul>';
+      shuffled(pairs.map(function(p,i){return {en:p[1],i:i};})).forEach(function(p){h+='<li data-side="b" data-pair="'+p.i+'">'+p.en+'</li>';});
+      h+='</ul></div>';
+    }
+    h+='<p class="fb" id="fb"></p>';
+    box.innerHTML=h;
+    bind(q,t);
+    say(D.chars[cur.i%D.chars.length], cur.easy?"Choose the right answer.":"Think, then choose.");
+  }
+  function reveal(q,ok){
+    var s=document.getElementById("sent");
+    if(s&&q&&q.q){ s.innerHTML=(q.q||"").replace(/_{3,}/,'<b class="blankfill'+(ok?"":" bad")+'">'+(q.answer||"")+'</b>'); }
+    var b=document.getElementById("build");
+    if(b&&cur&&cur.g.type==="order"&&q&&q.answer){ b.innerHTML='<b class="blankfill'+(ok?"":" bad")+'">'+q.answer+'</b>'; }
+  }
+  function good(msg,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb ok"; fb.innerHTML="Mashallah! "+(msg||"")+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,true);
+    state.stars++; state.pts+=10; upd();
+    setTimeout(next,3600);
+  }
+  function bad(r2,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb no"; fb.innerHTML="Correct: "+r2+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,false);
+    setTimeout(next,4200);
+  }
+  function next(){ cur.i++; draw(); }
+  function bind(q,t){
+    var go=document.getElementById("go");
+    if(go) go.onclick=function(){
+      var v=document.getElementById("ans").value;
+      right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+    };
+    var hint=document.getElementById("hint");
+    if(hint) hint.onclick=function(){ say("Grandpa","First letter: "+bare(q.answer).charAt(0)); };
+    var tm=document.getElementById("typemode");
+    if(tm) tm.onclick=function(){ cur.typing=true; draw(); };
+    var play=document.getElementById("play");
+    if(play) play.onclick=function(){ if(!q.audio){say("Grandpa","No recording yet.");return;}
+      var a=new Audio(D.audio+q.audio); a.play().catch(function(){say("Grandpa","No recording yet.");}); };
+    [].forEach.call(document.querySelectorAll(".opt"),function(b){
+      b.onclick=function(){
+        if(b.classList.contains("done")) return;
+        var v=b.dataset.v||b.childNodes[0].nodeValue||b.textContent;
+        if(t==="tf"){ same(v,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); return; }
+        right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+      };
+    });
+    var build=document.getElementById("build");
+    var total=(q.answer||"").split(/\s+/).filter(Boolean).length;
+    [].forEach.call(document.querySelectorAll(".chip"),function(c){
+      c.onclick=function(){ if(c.classList.contains("used"))return; c.classList.add("used");
+        build.textContent=(build.textContent+" "+c.dataset.w).trim();
+        if(build.textContent.split(/\s+/).filter(Boolean).length>=total){
+          setTimeout(function(){ same(build.textContent,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); },150);
+        }
+      };
+    });
+    var selA=null, selB=null;
+    [].forEach.call(document.querySelectorAll(".match li"),function(li){
+      li.onclick=function(){
+        if(li.classList.contains("done"))return;
+        if(!li.classList.contains("sel")){ li.classList.add("sel");
+          if(li.dataset.side==="a"){ if(selA)selA.classList.remove("sel"); selA=li; } else { if(selB)selB.classList.remove("sel"); selB=li; }
+        } else { li.classList.remove("sel"); if(li.dataset.side==="a")selA=null; else selB=null; return; }
+        if(selA&&selB){
+          if(selA.dataset.pair===selB.dataset.pair){ selA.classList.add("done"); selB.classList.add("done");
+            selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            if(document.querySelectorAll(".match li:not(.done)").length===0) good("",""); }
+          else { selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            var fb=document.getElementById("fb"); fb.className="fb no"; fb.textContent="Try again."; }
+        }
+      };
+    });
+  }
+  function levelDone(){
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">You have answered every question in this level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ state.seen[cur.g.type+"|"+cur.key]={}; start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    say("Muhammad","You finished this level. Try another game.");
+  }
+  function finish(){
+    var key=cur.g.type; state.done[key]=state.done[key]||{}; state.done[key][cur.key]=1;
+    upd();
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">Well done! You finished the level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    if(cur.idx+1<cur.keys.length){ box.innerHTML+='<p class="fb ok">A new level has opened: '+LV[cur.keys[cur.idx+1]]+'</p>'; }
+    say("Muhammad","Mashallah!");
+  }
+  document.getElementById("rback").onclick=grid;
+  grid(); upd();
+})();
 </script>
 </body></html>
