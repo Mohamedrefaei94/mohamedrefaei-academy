@@ -161,9 +161,13 @@ input[type=text]{width:100%;font-family:"Scheherazade New",serif;font-size:22px;
     } else if(t==="tf"){
       h='<p class="qar">'+(q.q||"")+'</p><div class="opts"><button class="opt" data-v="صح">صَحّ</button><button class="opt" data-v="خطأ">خَطَأ</button></div>';
     } else if(t==="order"){
-      var words=(q.q||[]);
-      h='<div class="build" id="build"></div><div class="chips">';
-      shuffled(words).forEach(function(w,i){h+='<span class="chip" data-w="'+w+'">'+w+'</span>';});
+      var instr=(q.q||""), cut=instr.indexOf(":"), head="", tail=instr;
+      if(cut>0){ head=instr.slice(0,cut+1); tail=instr.slice(cut+1); }
+      var words=(tail.indexOf("/")>=0)? tail.split("/").map(function(w){return w.trim();}).filter(Boolean)
+                                       : (q.answer||"").split(/\s+/).filter(Boolean);
+      if(!words.length) words=(q.answer||"").split(/\s+/).filter(Boolean);
+      h=(head?'<p class="qar">'+head+'</p>':'')+'<div class="build" id="build"></div><div class="chips">';
+      shuffled(words).forEach(function(w){h+='<span class="chip" data-w="'+w+'">'+w+'</span>';});
       h+='</div><button class="btn" id="go">تَحَقَّقْ</button>';
     } else if(t==="match"){
       var pairs=q.pairs||[];
