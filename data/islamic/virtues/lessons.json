@@ -1,6 +1,22 @@
 {
-  "1": {"ar": "فَضْلُ بِرِّ الْوَالِدَيْنِ", "en": "Lesson 1 — The Virtue of Honouring Parents"},
-  "2": {"ar": "فَضْلُ الصِّدْقِ", "en": "Lesson 2 — The Virtue of Truthfulness"},
-  "3": {"ar": "فَضْلُ الرَّحْمَةِ وَالرِّفْقِ", "en": "Lesson 3 — The Virtue of Mercy and Gentleness"},
-  "4": {"ar": "فَضْلُ الْأَمَانَةِ", "en": "Lesson 4 — The Virtue of Trustworthiness"}
+  "1": {
+    "ar": "فَضْلُ بِرِّ الْوَالِدَيْنِ",
+    "en": "Lesson 1 — The Virtue of Honouring Parents"
+  },
+  "2": {
+    "ar": "فَضْلُ الصِّدْقِ",
+    "en": "Lesson 2 — The Virtue of Truthfulness"
+  },
+  "3": {
+    "ar": "فَضْلُ الرَّحْمَةِ وَالرِّفْقِ",
+    "en": "Lesson 3 — The Virtue of Mercy and Gentleness"
+  },
+  "4": {
+    "ar": "فَضْلُ الْأَمَانَةِ",
+    "en": "Lesson 4 — The Virtue of Trustworthiness"
+  },
+  "5": {
+    "ar": "فَضْلُ الْحَيَاءِ",
+    "en": "Lesson 5 — The Virtue of Modesty"
+  }
 }
