@@ -82,7 +82,7 @@ CSS = """
 
 JS = """
 (function(){
-  var PAGES=%s, HITS=%s, PAGE_AUDIO=%s, AUDIO="audio/", PFX="%s";
+  var PAGES=%s, HITS=%s, PAGE_AUDIO=%s, AUDIO="%s", PFX="%s";
   var i=0, cur=null, aud=null, queue=[], qOn=false, probed={};
   var pg=document.getElementById("pg"), box=document.getElementById("hits"),
       wrap=document.getElementById("wrap"), num=document.getElementById("num"), prev=document.getElementById("prev"),
@@ -169,6 +169,8 @@ def main():
     ap.add_argument("--lesson", default="1")
     ap.add_argument("--canonical", default=None)
     ap.add_argument("--out", default=None)
+    ap.add_argument("--audio-base", default="audio/",
+                    help="folder the recordings live in, relative to the page or absolute")
     ap.add_argument("--pdf", default=None,
                     help="PDF file name inside the lesson folder (default: lesson-NN.pdf); the button only appears when the file exists")
     ap.add_argument("--source", default=None,
@@ -253,7 +255,8 @@ def main():
     doc.append('</main>\n')
     doc.append(gen.FOOT)
     doc.append('<script>%s</script>\n' % (JS % (json.dumps(pages), json.dumps(hits, ensure_ascii=False),
-                                                  json.dumps(page_audio, ensure_ascii=False), prefix)))
+                                                  json.dumps(page_audio, ensure_ascii=False),
+                                                  esc(args.audio_base), prefix)))
     doc.append('<script defer src="/assets/header-nav.js"></script>\n</body></html>\n')
     open(out_path, "w", encoding="utf-8").write("".join(doc))
     print("wrote %s (%d pages, %d cards)" % (out_path, len(pages), sum(len(v) for v in hits.values())))
