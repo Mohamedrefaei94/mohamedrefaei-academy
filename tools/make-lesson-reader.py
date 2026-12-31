@@ -80,6 +80,23 @@ CSS = """
 @media(min-width:760px){.bar{flex-wrap:nowrap}.playpage{flex:0 0 auto}.dlbtn{flex:0 0 auto}}
 """
 
+# "cards" theme: the page sits in a gold frame like a lesson card, with a green
+# title band over it. Used by the Arbaeen hadith section.
+CSS_CARDS = """
+.bk{background:#faf8f1}
+.bk .u-title{background:#0b3b30;color:#fff;border:2px solid #d6ad58;border-radius:16px;padding:16px 18px 14px;margin:6px 0 10px;box-shadow:0 4px 14px rgba(9,43,36,.10)}
+.bk .u-title-ar{color:#f4e7c9}
+.bk .u-topic{color:#5a6b62}
+.bk .bar{background:#fffdf6;border:2px solid #e6dfc9;border-radius:14px;padding:8px 12px;margin-top:10px}
+.bk .navbtn{border-radius:10px;border:2px solid #0b3b30;background:#fffdf6;color:#0b3b30;font-weight:700;padding:8px 14px}
+.bk .navbtn:disabled{opacity:.45}
+.bk .playpage{border-radius:10px;background:#0b3b30;color:#fff;border:2px solid #0b3b30;font-weight:700;padding:8px 16px}
+.bk .pcount{font-weight:700;color:#0b3b30}
+.bk .wrap{aspect-ratio:auto;border:3px solid #d6ad58;border-radius:18px;background:#fffdf6;padding:10px;box-shadow:0 8px 26px rgba(9,43,36,.10);margin-top:16px}
+.bk .wrap img{border-radius:12px}
+.bk .dl-card{background:#fffdf6;border:2px solid #d6ad58;border-radius:16px}
+"""
+
 JS = """
 (function(){
   var PAGES=%s, HITS=%s, PAGE_AUDIO=%s, AUDIO="%s", PFX="%s", ALT="%s";
@@ -167,6 +184,8 @@ def main():
     ap.add_argument("--title-en", required=True)
     ap.add_argument("--crumb", required=True, help="Label|/href of the section")
     ap.add_argument("--lesson", default="1")
+    ap.add_argument("--theme", default="plain", choices=["plain", "cards"],
+                    help="cards = gold-framed page in a green title band (Arbaeen section)")
     ap.add_argument("--alt-label", default=None,
                     help='Label used for the page image alt text, e.g. "Unit 7" or "Lesson 4"')
     ap.add_argument("--canonical", default=None)
@@ -214,7 +233,7 @@ def main():
     title = "Lesson %s — %s" % (args.lesson, label)
     doc = [gen.HEAD.format(title=esc(title),
                            description=esc("%s — %s, Imam Mohamed Refaei." % (args.title_en, label)),
-                           robots="", canonical=canonical).replace("</style>\n<script defer", CSS + "</style>\n<script defer", 1)]
+                           robots="", canonical=canonical).replace("</style>\n<script defer", CSS + (CSS_CARDS if args.theme == "cards" else "") + "</style>\n<script defer", 1)]
     doc.append('<main class="bk">\n')
     doc.append('<p class="crumb"><a href="/islamic/">Islamic Studies</a> &rsaquo; '
                '<a href="%s">%s</a> &rsaquo; <span class="nw">Lesson %s</span></p>\n' % (esc(href), esc(label), esc(args.lesson)))
