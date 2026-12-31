@@ -97,17 +97,13 @@ def main():
     title_ar = t.get("titleAr", "")
     if not title_ar.startswith("%d." % n):
         title_ar = "%d. %s" % (n, title_ar)
-    subprocess.check_call([sys.executable, os.path.join(ROOT, "tools", "make-lesson-reader.py"), dest,
-                           "--title-ar", title_ar, "--title-en", t.get("titleEn", ""),
-                           "--crumb", "What a Muslim Child Must Know|/islamic/muslim-child/",
-                           "--lesson", str(n),
-                           "--source", os.path.join(pkg, "index.html"),
-                           "--out", os.path.join(dest, "index.html")])
+    pdf_path = os.path.join(dest, "lesson-%02d.pdf" % n)
 
+    # 1) build the PDF first: the reader page offers its download button only
+    #    when the file is already in the lesson folder
     from PIL import Image
     imgs = [Image.open(f).convert("RGB") for f in sorted(glob.glob(os.path.join(dest, "pages", "p*.jpg")))]
-    imgs[0].save(os.path.join(dest, "lesson-%02d.pdf" % n), save_all=True, append_images=imgs[1:], resolution=150.0)
-    pdf_path = os.path.join(dest, "lesson-%02d.pdf" % n)
+    imgs[0].save(pdf_path, save_all=True, append_images=imgs[1:], resolution=150.0)
     cands = [os.path.join(pkg, "links", "lesson-%02d-links.json" % n),
              os.path.join(pkg, "links", "lesson-%02d.json" % n),
              os.path.join(pkg, "links.json"),
@@ -115,6 +111,15 @@ def main():
              os.path.join(ROOT, "data", "islamic", "muslim-child", "links", "lesson-%02d.json" % n)]
     links_file = next((f for f in cands if os.path.isfile(f)), None)
     nlinks = add_pdf_links(pdf_path, links_file) if links_file else 0
+
+    # 2) then the reader page
+    subprocess.check_call([sys.executable, os.path.join(ROOT, "tools", "make-lesson-reader.py"), dest,
+                           "--title-ar", title_ar, "--title-en", t.get("titleEn", ""),
+                           "--crumb", "What a Muslim Child Must Know|/islamic/muslim-child/",
+                           "--lesson", str(n),
+                           "--source", os.path.join(pkg, "index.html"),
+                           "--out", os.path.join(dest, "index.html")])
+
     print("lesson %02d: %d pages, %d clips, %d PDF links, PDF %.1f MB" %
           (n, len(imgs), len(clips), nlinks, os.path.getsize(pdf_path) / 1e6))
 

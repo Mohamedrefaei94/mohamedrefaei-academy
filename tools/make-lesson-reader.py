@@ -238,7 +238,8 @@ def main():
                      '<p class="dl-note">The whole lesson in one file, %d pages.</p></div>'
                      % (esc(pdf_name), esc(pdf_name), len(pages)))
     nxt = str(int(args.lesson) + 1)
-    if titles.get(nxt):
+    sib = os.path.join(os.path.dirname(os.path.abspath(args.src)), "lesson-%02d" % int(nxt), "index.html")
+    if titles.get(nxt) and os.path.isfile(sib):
         t2 = titles[nxt]
         cards.append('<div class="rel-card"><a class="rel-btn" href="/islamic/muslim-child/lesson-%02d/">'
                      '<span><span class="rel-lbl">Next: Lesson %s in this series '
