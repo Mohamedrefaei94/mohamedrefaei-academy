@@ -239,6 +239,20 @@ def main():
                      '<span class="dl-ar" lang="ar" dir="rtl">حَمِّلْ دَرْسَ الْكِتَابِ PDF</span></span></a>'
                      '<p class="dl-note">The whole lesson in one file, %d pages.</p></div>'
                      % (esc(pdf_name), esc(pdf_name), len(pages)))
+    # read-and-write and games: the same two cards every Arabic unit has, shown
+    # as soon as their pages exist in the lesson folder
+    for slug, label_en, label_ar, note in (
+            ("read-write", "Read and write", "اقْرَأْ وَاكْتَبْ",
+             "The lesson's words, with a writing practice for each."),
+            ("games", "Games", "أَلْعَابٌ", "Games made from this lesson's own questions.")):
+        page = os.path.join(args.src, slug, "index.html")
+        if os.path.isfile(page):
+            cards.append('<div class="dl-card"><a class="btn gold dl-btn" href="%s/index.html">'
+                         '<span class="dl-ico" aria-hidden="true">&#9654;</span>'
+                         '<span><span class="dl-lbl">%s</span>'
+                         '<span class="dl-ar" lang="ar" dir="rtl">%s</span></span></a>'
+                         '<p class="dl-note">%s</p></div>'
+                         % (slug, esc(label_en), esc(label_ar), esc(note)))
     nxt = str(int(args.lesson) + 1)
     sib = os.path.join(os.path.dirname(os.path.abspath(args.src)), "lesson-%02d" % int(nxt), "index.html")
     if titles.get(nxt) and os.path.isfile(sib):
