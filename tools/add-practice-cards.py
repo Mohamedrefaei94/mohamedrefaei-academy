@@ -55,6 +55,10 @@ def add_cards(lesson_dir):
         anchor = '<p class="hint">'
         i = doc.find(anchor)
         if i < 0:
+            i = doc.find('</main>')
+        if i < 0:
+            i = doc.find("</body>")
+        if i < 0:
             return "no place found"
         doc = doc[:i] + block + doc[i:]
     open(index, "w", encoding="utf-8").write(doc)
