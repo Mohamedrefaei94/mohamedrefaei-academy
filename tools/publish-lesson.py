@@ -8,7 +8,7 @@ builds the reader page inside the site shell, and rebuilds the lesson PDF.
 The lesson's titles come from data/islamic/muslim-child/lessons.json, so add
 them there first; the next-lesson card on the previous lesson then picks them up.
 """
-import json, os, subprocess, sys, glob
+import glob, json, os, shutil, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TITLES = os.path.join(ROOT, "data", "islamic", "muslim-child", "lessons.json")
@@ -99,11 +99,18 @@ def main():
         title_ar = "%d. %s" % (n, title_ar)
     pdf_path = os.path.join(dest, "lesson-%02d.pdf" % n)
 
-    # 1) build the PDF first: the reader page offers its download button only
-    #    when the file is already in the lesson folder
+    # 1) the download file: if the package carries the book's own PDF, serve that
+    #    file as it is. Only fall back to rebuilding it from the page images when
+    #    there is no source PDF, so nothing re-encodes the book's PDF.
     from PIL import Image
+    src_pdf = next((f for f in (os.path.join(pkg, "source.pdf"),
+                                os.path.join(pkg, "lesson-%02d.pdf" % n)) if os.path.isfile(f)), None)
     imgs = [Image.open(f).convert("RGB") for f in sorted(glob.glob(os.path.join(dest, "pages", "p*.jpg")))]
-    imgs[0].save(pdf_path, save_all=True, append_images=imgs[1:], resolution=150.0)
+    if src_pdf:
+        shutil.copyfile(src_pdf, pdf_path)
+        print("PDF: served the package's own file %s" % os.path.basename(src_pdf))
+    else:
+        imgs[0].save(pdf_path, save_all=True, append_images=imgs[1:], resolution=150.0)
     cands = [os.path.join(pkg, "links", "lesson-%02d-links.json" % n),
              os.path.join(pkg, "links", "lesson-%02d.json" % n),
              os.path.join(pkg, "links.json"),
