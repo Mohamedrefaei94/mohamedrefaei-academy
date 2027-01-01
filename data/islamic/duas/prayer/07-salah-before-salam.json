@@ -1,0 +1,98 @@
+{
+ "category": {
+  "slug": "salah-before-salam",
+  "title_en": "Before the Closing Salam",
+  "title_ar": "دُعَاءٌ قَبْلَ السَّلَام",
+  "note": "Four duas said at the end of the prayer before the salam. 4 cards."
+ },
+ "cards": [
+  {
+   "n": 1,
+   "img": "dua-salah-before-salam-1.jpg",
+   "action": "Before you end the prayer, ask for four shelters.",
+   "tit_ar": "أَرْبَعُ اسْتِعَاذَاتٍ قَبْلَ السَّلَامِ.",
+   "dua_ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَمِنْ عَذَابِ جَهَنَّمَ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+   "tl": "Allāhumma innī aʿūdhu bika min ʿadhābi l-qabri, wamin ʿadhābi jahannama, wamin fitnati l-maḥyā wa-l-mamāti, wamin sharri fitnati l-masīḥi ad-dajjāl",
+   "en": "O Allah, I take refuge in You from the punishment of the grave, from the torment of the Fire, from the trials and tribulations of life and death and from the evil affliction of Al-Maseeh Ad-Dajjal.",
+   "src": "Al-Bukhari 2/102, Muslim 1/412, and this is Muslim's wording.",
+   "benefit_ar": "يَسْتَعِيذُ مِنْ عَذَابِ الْقَبْرِ، وَعَذَابِ جَهَنَّمَ، وَفِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَفِتْنَةِ الْمَسِيحِ الدَّجَّالِ.",
+   "benefit_en": "It asks refuge from four: the punishment of the grave, the punishment of Hell, the trial of life and death, and the trial of the false messiah.",
+   "fawaid": [
+    [
+     "يُقَالُ قَبْلَ السَّلَامِ فِي آخِرِ الصَّلَاةِ.",
+     "It is said before the closing salam at the end of the prayer."
+    ],
+    [
+     "الْفِتْنَةُ هُنَا الِاخْتِبَارُ، وَأَعْظَمُهَا فِتْنَةُ الدَّجَّالِ.",
+     "'Fitnah' here means trial, and the greatest of them is the false messiah."
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "img": "dua-salah-before-salam-2.jpg",
+   "action": "Admit you wronged yourself, and ask Him alone to forgive.",
+   "tit_ar": "ظَلَمْتُ نَفْسِي، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ.",
+   "dua_ar": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْماً كَثِيراً، وَلاَ يَغْفِرُ الذُّنوبَ إِلاَّ أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي، إِنَّكَ أَنْتَ الغَفورُ الرَّحيمُ",
+   "tl": "Allāhumma innī ẓalamtu nafsī ẓulman ka-thīran, walā yaghfiru adh-dhunwba illā anta, fa ighfir lī maghfiratan min ʿindika wa irḥamnī, innaka anta l-ghafwru ar-raḥīm",
+   "en": "O Allah, I have indeed oppressed my soul excessively and none can forgive sin except You, so forgive me a forgiveness from Yourself and have mercy upon me. Surely, You are The Most-Forgiving, The Most-Merciful.",
+   "src": "Al-Bukhari 8/168, Muslim 4/2078.",
+   "benefit_ar": "اعْتِرَافٌ بِالظُّلْمِ، وَإِثْبَاتٌ أَنَّ الْمَغْفِرَةَ لِلَّهِ وَحْدَهُ، ثُمَّ طَلَبُ رَحْمَةٍ وَمَغْفِرَةٍ.",
+   "benefit_en": "It admits the wrong, affirms that forgiveness belongs to Allah alone, then asks for mercy and forgiveness.",
+   "fawaid": [
+    [
+     "يُقَالُ فِي الصَّلَاةِ قَبْلَ السَّلَامِ.",
+     "It is said in the prayer, before the closing salam."
+    ],
+    [
+     "«لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ» تَوْحِيدٌ فِي الْمَغْفِرَةِ.",
+     "'None forgives sins but You' is tawhid in forgiveness."
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "img": "dua-salah-before-salam-3.jpg",
+   "action": "Ask Him to help you remember Him, thank Him and worship Him well.",
+   "tit_ar": "أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ.",
+   "dua_ar": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ، وَشُكْرِكَ، وَحُسْنِ عِبادَتِكَ",
+   "tl": "Allāhumma aʿinnī ʿalā dhikrika, wa shukrika, wa ḥusni ʿibdatik",
+   "en": "O Allah, help me to remember You, to thank You, and to worship You in the best of manners.",
+   "src": "Abu Dawud 2/86, An-Nasa'i 3/53. See also Al-Albani Sahih Abu Dawud 1 /284.",
+   "benefit_ar": "ثَلَاثُ طَلَبَاتٍ: ذِكْرٌ، وَشُكْرٌ، وَإِحْسَانٌ فِي الْعِبَادَةِ.",
+   "benefit_en": "Three requests: remembrance, gratitude, and doing the worship well.",
+   "fawaid": [
+    [
+     "كَانَ النَّبِيُّ ﷺ يُوصِي بِهِ مُعَاذًا رَضِيَ اللَّهُ عَنْهُ فِي آخِرِ كُلِّ صَلَاةٍ.",
+     "The Prophet ﷺ told Mu'adh to say it after every prayer."
+    ],
+    [
+     "«حُسْنِ عِبَادَتِكَ» أَيْ أَدَاؤُهَا كَمَا تُحِبُّ.",
+     "'The best of manners in worship' means doing it as He loves."
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "img": "dua-salah-before-salam-4.jpg",
+   "action": "One line: ask for Paradise, take refuge from the Fire.",
+   "tit_ar": "أَسْأَلُكَ الْجَنَّةَ، وَأَعُوذُ بِكَ مِنَ النَّارِ.",
+   "dua_ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَأَعُوذُ بِكَ مِنَ النَّارِ",
+   "tl": "Allāhumma innī asʾaluka l-jannata wa aʿūdhu bika mina an-nār",
+   "en": "O Allah, I ask You to grant me Paradise and I take refuge in You from the Fire.",
+   "src": "Abu Dawud. See also Al-Albani, Sahih Ibn Majah 2/328.",
+   "benefit_ar": "أَقْصَرُ دُعَاءٍ فِي هَذَا الْبَابِ: طَلَبُ الْجَنَّةِ وَالِاسْتِعَاذَةُ مِنَ النَّارِ.",
+   "benefit_en": "The shortest dua in this chapter: asking for Paradise and seeking refuge from the Fire.",
+   "fawaid": [
+    [
+     "يُقَالُ قَبْلَ السَّلَامِ، وَكَانَ النَّبِيُّ ﷺ يَدْعُو بِهِ.",
+     "It is said before the salam, and the Prophet ﷺ made this dua."
+    ],
+    [
+     "يَجْمَعُ بَيْنَ الرَّغْبَةِ وَالرَّهْبَةِ فِي جُمْلَةٍ وَاحِدَةٍ.",
+     "It joins hope and fear in one line."
+    ]
+   ]
+  }
+ ]
+}
