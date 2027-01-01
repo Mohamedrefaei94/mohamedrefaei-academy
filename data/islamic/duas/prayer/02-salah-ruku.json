@@ -1,0 +1,90 @@
+{
+ "category": {
+  "slug": "salah-ruku",
+  "title_en": "Bowing in the Prayer",
+  "title_ar": "دُعَاءُ الرُّكُوع",
+  "note": "Five things said while bowing: the shortest said three times, and four longer ones. 5 cards."
+ },
+ "cards": [
+  {
+   "n": 1,
+   "img": "dua-salah-ruku-1.jpg",
+   "action": "While bowing, say it three times.",
+   "tit_ar": "أَقْصَرُ مَا تَقُولُهُ فِي الرُّكُوعِ، ثَلَاثَ مَرَّاتٍ.",
+   "dua_ar": "سُبْحَانَ رَبِّيَ الْعَظِيمِ، سُبْحَانَ رَبِّيَ الْعَظِيمِ، سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+   "tl": "Subhana rabbiya al-'azim, subhana rabbiya al-'azim, subhana rabbiya al-'azim",
+   "en": "How perfect is my Lord, the Supreme — said three times.",
+   "src": "Abu Dawud · Ibn Majah · An-Nasa'i · At-Tirmidhi · Ahmad · Sahih (al-Albani, Sahih at-Tirmidhi 1/83)",
+   "benefit_ar": "تَعْظِيمٌ لِلَّهِ فِي أَخْفَضِ مَوْضِعٍ يَضَعُ فِيهِ الْعَبْدُ نَفْسَهُ.",
+   "benefit_en": "It honours Allah in the lowest position a servant puts himself in.",
+   "fawaid": [
+    ["الرُّكُوعُ خُضُوعٌ بِالْجَسَدِ، وَالتَّسْبِيحُ خُضُوعٌ بِاللِّسَانِ، فَيَجْتَمِعَانِ.", "Bowing humbles the body and the tasbih humbles the tongue, so the two come together."],
+    ["الثَّلَاثُ سُنَّةٌ، وَالْإِيتَارُ بِهَا أَفْضَلُ.", "Saying it three times is the Sunnah, and keeping it to an odd number is better."]
+   ]
+  },
+  {
+   "n": 2,
+   "img": "dua-salah-ruku-2.jpg",
+   "action": "Bow, praise Him, and ask Him to forgive you.",
+   "tit_ar": "فِي الرُّكُوعِ: تَنْزِيهٌ وَحَمْدٌ وَاسْتِغْفَارٌ.",
+   "dua_ar": "سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي",
+   "tl": "Subhanaka Allahumma rabbana wa bihamdika, Allahumma ighfir li",
+   "en": "How perfect You are, O Allah, our Lord, and I praise You. O Allah, forgive me.",
+   "src": "Al-Bukhari 1/99 · Muslim 1/350",
+   "benefit_ar": "يَجْمَعُ بَيْنَ التَّسْبِيحِ وَالْحَمْدِ وَطَلَبِ الْمَغْفِرَةِ فِي جُمْلَةٍ وَاحِدَةٍ.",
+   "benefit_en": "It joins glorifying, praising and asking forgiveness in one short line.",
+   "fawaid": [
+    ["كَانَ النَّبِيُّ ﷺ يُكْثِرُ مِنْهُ لَمَّا نَزَلَ قَوْلُهُ تَعَالَى: ﴿فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ﴾.", "The Prophet ﷺ said it often after the verse 'so glorify your Lord with praise and ask His forgiveness' was revealed."],
+    ["«رَبَّنَا» نِدَاءٌ لِلَّهِ بِأَنَّهُ يُرَبِّي عِبَادَهُ.", "'Rabbana' calls on Allah as the One who nurtures His servants."]
+   ]
+  },
+  {
+   "n": 3,
+   "img": "dua-salah-ruku-3.jpg",
+   "action": "Two words: He is perfect, and He is Holy.",
+   "tit_ar": "كَلِمَتَانِ فِي الرُّكُوعِ وَالسُّجُودِ.",
+   "dua_ar": "سُبُّوحٌ قُدُّوسٌ، رَبُّ الْمَلَائِكَةِ وَالرُّوحِ",
+   "tl": "Subbuhun quddusun, rabbu al-mala'ikati wa ar-ruh",
+   "en": "Perfect and Holy is He, Lord of the angels and of the Spirit (Jibril).",
+   "src": "Muslim 1/353 · Abu Dawud 1/230",
+   "benefit_ar": "يُثْبِتُ لِلَّهِ كَمَالَ التَّنْزِيهِ، وَأَنَّهُ رَبُّ الْمَلَائِكَةِ وَجِبْرِيلَ.",
+   "benefit_en": "It affirms that Allah is free of every fault, and that He is Lord of the angels and of Jibril.",
+   "fawaid": [
+    ["«الرُّوحُ» هُنَا جِبْرِيلُ عَلَيْهِ السَّلَامُ.", "'Ar-Ruh' here is Jibril, peace be upon him."],
+    ["كَلِمَتَانِ قَصِيرَتَانِ يَسْهُلُ حِفْظُهُمَا عَلَى الطِّفْلِ.", "Two short words that a child can learn quickly."]
+   ]
+  },
+  {
+   "n": 4,
+   "img": "dua-salah-ruku-4.jpg",
+   "action": "Name every part of you that bows to Him.",
+   "tit_ar": "لَكَ رَكَعْتُ، وَلَكَ أَسْلَمْتُ، وَخَشَعَ لَكَ سَمْعِي وَبَصَرِي.",
+   "dua_ar": "اللَّهُمَّ لَكَ رَكَعْتُ، وَبِكَ آمَنْتُ، وَلَكَ أَسْلَمْتُ، خَشَعَ لَكَ سَمْعِي وَبَصَرِي وَمُخِّي وَعَظْمِي وَعَصَبِي وَمَا اسْتَقَلَّتْ بِهِ قَدَمِي",
+   "tl": "Allahumma laka raka'tu, wa bika amantu, wa laka aslamtu, khasha'a laka sam'i wa basari wa mukh-khi wa 'azmi wa 'asabi wa ma istaqallat bihi qadami",
+   "en": "O Allah, to You I have bowed, in You I have believed, and to You I have submitted. My hearing, my sight, my mind, my bones, my nerves and what my feet stand on are humbled before You.",
+   "src": "Muslim 1/534 · Abu Dawud · An-Nasa'i · At-Tirmidhi",
+   "benefit_ar": "يُعَدِّدُ أَعْضَاءَ الْجَسَدِ وَاحِدًا وَاحِدًا، فَيُذَكِّرُ أَنَّهَا كُلَّهَا خَاضِعَةٌ لِلَّهِ.",
+   "benefit_en": "It names the parts of the body one by one, reminding that all of them are humble before Allah.",
+   "fawaid": [
+    ["يُعَلِّمُ الطِّفْلَ أَنَّ الصَّلَاةَ لَيْسَتْ حَرَكَةً فَقَطْ، بَلِ اسْتِسْلَامٌ.", "It teaches a child that prayer is not only movement, it is submission."],
+    ["فِيهِ إِقْرَارٌ بِالْإِيمَانِ بِاللَّهِ قَبْلَ الرُّكُوعِ لَهُ.", "It states belief in Allah before bowing to Him."]
+   ]
+  },
+  {
+   "n": 5,
+   "img": "dua-salah-ruku-5.jpg",
+   "action": "Four things belong to Him alone.",
+   "tit_ar": "الْجَبَرُوتُ وَالْمَلَكُوتُ وَالْكِبْرِيَاءُ وَالْعَظَمَةُ لِلَّهِ.",
+   "dua_ar": "سُبْحَانَ ذِي الْجَبَرُوتِ وَالْمَلَكُوتِ وَالْكِبْرِيَاءِ وَالْعَظَمَةِ",
+   "tl": "Subhana dhi al-jabaruti wa al-malakuti wa al-kibriya'i wa al-'azamah",
+   "en": "How perfect is He, the Owner of power, of dominion, of majesty and of greatness.",
+   "src": "Abu Dawud 1/230 · An-Nasa'i · Ahmad · Hasan (good chain, as al-Albani notes)",
+   "benefit_ar": "أَرْبَعُ صِفَاتٍ كُلُّهَا لِلَّهِ: الْقُوَّةُ، وَالْمُلْكُ، وَالْمَجْدُ، وَالْعَظَمَةُ.",
+   "benefit_en": "Four attributes, all His: power, dominion, majesty and greatness.",
+   "fawaid": [
+    ["يُقَالُ فِي الرُّكُوعِ وَالسُّجُودِ.", "It is said in bowing and in prostration."],
+    ["فِيهِ تَنْزِيهُ اللَّهِ عَنْ كُلِّ نَقْصٍ مَعَ إِثْبَاتِ كَمَالِهِ.", "It declares Allah free of any shortcoming while affirming His perfection."]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "category": {
+  "slug": "salah-opening",
+  "title_en": "Starting the Prayer",
+  "title_ar": "دُعَاءُ الِاسْتِفْتَاح",
+  "note": "Six openings said after the takbir, from the shortest to the longest. 6 cards."
+ },
+ "cards": [
+  {
+   "n": 1,
+   "img": "dua-salah-opening-1.jpg",
+   "action": "Start your prayer by asking Him to wash you clean.",
+   "tit_ar": "قَبْلَ أَنْ تَقِفَ بَيْنَ يَدَيْهِ، اطْلُبْ أَنْ يُنَقِّيَكَ.",
+   "dua_ar": "اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ نَقِّنِي مِنْ خَطَايَايَ كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، اللَّهُمَّ اغْسِلْنِي مِنْ خَطَايَايَ بِالثَّلْجِ وَالْمَاءِ وَالْبَرَدِ",
+   "tl": "Allahumma ba'id bayni wa bayna khatayaya kama ba'adta bayna al-mashriqi wa al-maghribi, Allahumma naqqini min khatayaya kama yunaqqa ath-thawbu al-abyadu mina ad-danasi, Allahumma ighsilni min khatayaya bi-ath-thalji wa al-ma'i wa al-barad",
+   "en": "O Allah, distance me from my sins just as You have distanced the East from the West. O Allah, purify me of my sins as a white robe is purified of filth. O Allah, cleanse me of my sins with snow, water, and ice.",
+   "src": "Al-Bukhari 1/181 · Muslim 1/419",
+   "benefit_ar": "فِيهِ ثَلَاثُ طَلَبَاتٍ: بُعْدٌ عَنِ الْخَطَايَا، وَنَقَاءٌ كَنَقَاءِ الثَّوْبِ الْأَبْيَضِ، وَغَسْلٌ بِالثَّلْجِ وَالْمَاءِ وَالْبَرَدِ.",
+   "benefit_en": "Three requests in one: distance from sin, a cleanness like a white garment washed clean, and a washing with snow, water and ice.",
+   "fawaid": [
+    ["الْمَشْرِقُ وَالْمَغْرِبُ أَبْعَدُ مَا يَعْرِفُهُ الطِّفْلُ فِي الْأَرْضِ، فَيُطْلَبُ بُعْدٌ مِثْلُهُ عَنِ الذَّنْبِ.", "East and West are the furthest a child knows on earth, so the dua asks for that much distance from sin."],
+    ["الثَّوْبُ الْأَبْيَضُ إِذَا أَصَابَهُ الدَّنَسُ ظَهَرَ، وَالنَّقَاءُ يَعُودُ إِلَيْهِ بِالْغَسْلِ.", "A white garment shows every stain, and washing brings it back clean — the same picture for the heart."]
+   ]
+  },
+  {
+   "n": 2,
+   "img": "dua-salah-opening-2.jpg",
+   "action": "The shortest opening: praise Him, then say there is none but Him.",
+   "tit_ar": "أَقْصَرُ اسْتِفْتَاحٍ تَقُولُهُ فِي صَلَاتِكَ.",
+   "dua_ar": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَى جَدُّكَ، وَلَا إِلَهَ غَيْرُكَ",
+   "tl": "Subhanaka Allahumma wa bihamdika, wa tabaraka ismuka, wa ta'ala jadduka, wa la ilaha ghayruk",
+   "en": "How perfect You are O Allah, and I praise You. Blessed be Your name, and lofty is Your position, and none has the right to be worshipped except You.",
+   "src": "Abu Dawud, Ibn Majah, An-Nasa'i, At-Tirmidhi · Sahih (al-Albani, Sahih at-Tirmidhi 1/77)",
+   "benefit_ar": "أَرْبَعُ جُمَلٍ: تَنْزِيهٌ، وَحَمْدٌ، وَبَرَكَةٌ فِي الِاسْمِ، وَتَوْحِيدٌ فِي آخِرِهَا.",
+   "benefit_en": "Four short statements: declaring Him free of fault, praising Him, blessing His name, and closing with His oneness.",
+   "fawaid": [
+    ["يَبْدَأُ بِـ «سُبْحَانَكَ» فَيُنَزِّهُ اللَّهَ قَبْلَ أَنْ يَسْأَلَ.", "It opens with 'Subhanaka', declaring Allah free of fault before asking anything."],
+    ["يَخْتِمُ بِـ «وَلَا إِلَهَ غَيْرُكَ» وَهِيَ أَسَاسُ الدِّينِ.", "It ends with 'there is no god but You', which is the foundation of the religion."]
+   ]
+  },
+  {
+   "n": 3,
+   "img": "dua-salah-opening-3.jpg",
+   "action": "Turn your whole face to the One who made the heavens.",
+   "tit_ar": "أُوَلُّ مَا يَقِفُ بِهِ الْعَبْدُ: وَجْهُهُ لِلَّهِ.",
+   "dua_ar": "وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ، إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ، لَا شَرِيكَ لَهُ وَبِذَلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ",
+   "tl": "Wajjahtu wajhiya lilladhi fatara as-samawati wa al-arda hanifan wa ma ana mina al-mushrikin, inna salati wa nusuki wa mahyaya wa mamati lillahi rabbi al-'alamin, la sharika lahu wa bidhalika umirtu wa ana mina al-muslimin",
+   "en": "I have turned my face sincerely to the One who brought forth the heavens and the earth, and I am not of those who associate others with Allah. Indeed my prayer, my sacrifice, my life and my death are for Allah, Lord of the worlds, no partner has He. With this I have been commanded, and I am of the Muslims.",
+   "src": "Muslim 1/534",
+   "benefit_ar": "يَجْعَلُ الصَّلَاةَ وَالْحَيَاةَ وَالْمَوْتَ كُلَّهَا لِلَّهِ وَحْدَهُ، لَا شَرِيكَ لَهُ.",
+   "benefit_en": "It puts prayer, life and death all in one place: for Allah alone, with no partner.",
+   "fawaid": [
+    ["«حَنِيفًا» أَيْ مَائِلًا عَنِ الشِّرْكِ إِلَى التَّوْحِيدِ.", "'Hanifan' means turning away from shirk and towards tawhid."],
+    ["فِيهِ أَنَّ الْعِبَادَةَ كُلَّهَا لِلَّهِ: الصَّلَاةُ وَالنُّسُكُ وَالْمَحْيَا وَالْمَمَاتُ.", "It puts all worship in one line: prayer, sacrifice, life and death are for Allah."]
+   ]
+  },
+  {
+   "n": 4,
+   "img": "dua-salah-opening-4.jpg",
+   "action": "Ask the Lord of Jibril and Mikail to guide you to the truth.",
+   "tit_ar": "دُعَاءٌ يَسْأَلُ الْهُدَى عِنْدَ الِاخْتِلَافِ.",
+   "dua_ar": "اللَّهُمَّ رَبَّ جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ، اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ، إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ",
+   "tl": "Allahumma rabba jibra'ila wa mika'ila wa israfila, fatira as-samawati wa al-ardi, 'alima al-ghaybi wa ash-shahadati, anta tahkumu bayna 'ibadika fima kanu fihi yakhtalifun, ihdini lima ikhtulifa fihi mina al-haqqi bi-idhnika, innaka tahdi man tasha'u ila siratin mustaqim",
+   "en": "O Allah, Lord of Jibril, Mikail and Israfil, Creator of the heavens and the earth, Knower of the seen and the unseen, You judge between Your servants in what they differed about. Guide me to the truth in what has been disputed, by Your leave; truly You guide whom You will to a straight path.",
+   "src": "Muslim 1/534",
+   "benefit_ar": "يُذَكِّرُ أَنَّ الْحُكْمَ بَيْنَ النَّاسِ لِلَّهِ، وَأَنَّ طَلَبَ الْحَقِّ يَكُونُ بِإِذْنِهِ.",
+   "benefit_en": "It reminds that judging between people belongs to Allah, and that finding the truth happens by His leave.",
+   "fawaid": [
+    ["يُسَمِّي ثَلَاثَةً مِنَ الْمَلَائِكَةِ: جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ.", "It names three angels: Jibril, Mikail and Israfil."],
+    ["«عَالِمَ الْغَيْبِ وَالشَّهَادَةِ» أَيْ يَعْلَمُ مَا نَرَاهُ وَمَا لَا نَرَاهُ.", "'Knower of the seen and the unseen' means He knows what we see and what we do not."]
+   ]
+  },
+  {
+   "n": 5,
+   "img": "dua-salah-opening-5.jpg",
+   "action": "Make the takbir big, and say it three times.",
+   "tit_ar": "تَكْبِيرٌ ثَلَاثًا، وَحَمْدٌ ثَلَاثًا، وَتَسْبِيحٌ بُكْرَةً وَأَصِيلًا.",
+   "dua_ar": "اللَّهُ أَكْبَرُ كَبِيرًا، اللَّهُ أَكْبَرُ كَبِيرًا، اللَّهُ أَكْبَرُ كَبِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَسُبْحَانَ اللَّهِ بُكْرَةً وَأَصِيلًا. أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ مِنْ نَفْخِهِ وَنَفْثِهِ وَهَمْزِهِ",
+   "tl": "Allahu akbaru kabiran, Allahu akbaru kabiran, Allahu akbaru kabiran, wa al-hamdu lillahi kathiran, wa al-hamdu lillahi kathiran, wa al-hamdu lillahi kathiran, wa subhana Allahi bukratan wa asilan. A'udhu billahi mina ash-shaytani min nafkhihi wa nafthihi wa hamzih",
+   "en": "Allah is Most Great, Allah is Most Great, Allah is Most Great. All praise is for Allah, much praise, all praise is for Allah, much praise, all praise is for Allah, much praise. Glory is to Allah morning and evening. I seek refuge in Allah from the devil: from his pride, his poetry and his madness.",
+   "src": "Abu Dawud 1/203 · Ibn Majah 1/265 · Ahmad 4/85",
+   "benefit_ar": "ثَلَاثُ تَكْبِيرَاتٍ وَثَلَاثُ حَمْدَاتٍ، ثُمَّ تَسْبِيحٌ، ثُمَّ اسْتِعَاذَةٌ مِنَ الشَّيْطَانِ.",
+   "benefit_en": "Three takbirs, three praises, then glorification, then seeking refuge from the devil.",
+   "fawaid": [
+    ["التَّكْرَارُ ثَلَاثًا يُعِينُ الطِّفْلَ عَلَى الْحِفْظِ وَالتَّرْتِيلِ.", "Saying it three times helps a child remember it and say it slowly."],
+    ["الِاسْتِعَاذَةُ فِي آخِرِهِ تَطْرُدُ الشَّيْطَانَ قَبْلَ الْقِرَاءَةِ.", "The seeking of refuge at the end pushes the devil away before recitation."]
+   ]
+  },
+  {
+   "n": 6,
+   "img": "dua-salah-opening-6.jpg",
+   "action": "The longest opening: praise Him as the Light of the heavens.",
+   "tit_ar": "أَطْوَلُ اسْتِفْتَاحٍ، وَأَكْثَرُهُ حَمْدًا.",
+   "dua_ar": "اللَّهُمَّ لَكَ الْحَمْدُ، أَنْتَ نُورُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ رَبُّ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، لَكَ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ مَلِكُ السَّمَاوَاتِ وَالْأَرْضِ، وَلَكَ الْحَمْدُ، أَنْتَ الْحَقُّ، وَوَعْدُكَ الْحَقُّ، وَقَوْلُكَ الْحَقُّ، وَلِقَاؤُكَ الْحَقُّ، وَالْجَنَّةُ حَقٌّ، وَالنَّارُ حَقٌّ، وَالنَّبِيُّونَ حَقٌّ، وَمُحَمَّدٌ ﷺ حَقٌّ، وَالسَّاعَةُ حَقٌّ",
+   "tl": "Allahumma laka al-hamdu, anta nuru as-samawati wa al-ardi wa man fihinna, wa laka al-hamdu, anta qayyimu as-samawati wa al-ardi wa man fihinna, wa laka al-hamdu, anta rabbu as-samawati wa al-ardi wa man fihinna, wa laka al-hamdu, laka mulku as-samawati wa al-ardi wa man fihinna, wa laka al-hamdu, anta maliku as-samawati wa al-ardi, wa laka al-hamdu, anta al-haqqu, wa wa'duka al-haqqu, wa qawluka al-haqqu, wa liqa'uka al-haqqu, wa al-jannatu haqqun, wa an-naru haqqun, wa an-nabiyyuna haqqun, wa Muhammadun sallallahu 'alayhi wa sallam haqqun, wa as-sa'atu haqq",
+   "en": "O Allah, to You belongs all praise: You are the Light of the heavens and the earth and all that is in them. To You belongs all praise: You are the Sustainer of the heavens and the earth and all that is in them. To You belongs all praise: You are the Lord of the heavens and the earth and all that is in them. To You belongs all praise: Yours is the kingdom of the heavens and the earth and all that is in them. To You belongs all praise: You are the King of the heavens and the earth. To You belongs all praise: You are the Truth, Your promise is true, Your word is true, meeting You is true, Paradise is true, the Fire is true, the prophets are true, Muhammad ﷺ is true, and the Hour is true.",
+   "src": "Al-Bukhari, Fath al-Bari 3/3 · Muslim 1/532 (shorter account)",
+   "benefit_ar": "يُعَدِّدُ أَسْمَاءَ اللَّهِ وَصِفَاتِهِ، وَيُثْبِتُ كُلَّ مَا جَاءَ بِهِ النَّبِيُّ ﷺ.",
+   "benefit_en": "It lists Allah's names and attributes, and affirms everything the Prophet ﷺ came with.",
+   "fawaid": [
+    ["فِيهِ خَمْسُ جُمَلٍ تَبْدَأُ كُلُّهَا بِـ «وَلَكَ الْحَمْدُ».", "Five statements in it all begin with 'and to You belongs all praise'."],
+    ["يَذْكُرُ الْجَنَّةَ وَالنَّارَ وَالسَّاعَةَ، فَيُثَبِّتُ الْإِيمَانَ بِالْغَيْبِ.", "It names Paradise, the Fire and the Hour, fixing belief in what is unseen."]
+   ]
+  }
+ ]
+}
