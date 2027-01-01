@@ -25,11 +25,14 @@ def esc(v): return html.escape(v or "", quote=True)
 
 def read_package(src, source=None):
     page = open(source or os.path.join(src, "index.html"), encoding="utf-8").read()
-    m = re.search(r"const PAGES=(\[.*?\])\s*,\s*HITS=(\{.*?\});", page, re.S)
-    if not m:
+    dec = json.JSONDecoder()
+    try:
+        i = page.index("const PAGES=") + len("const PAGES=")
+        pages, _ = dec.raw_decode(page[i:].lstrip())
+        k = page.index("HITS=", i) + len("HITS=")
+        hits, _ = dec.raw_decode(page[k:].lstrip())
+    except ValueError:
         sys.exit("could not find PAGES/HITS in %s/index.html" % src)
-    pages = json.loads(m.group(1))
-    hits = json.loads(m.group(2))
     return pages, hits
 
 

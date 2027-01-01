@@ -34,6 +34,19 @@ def add_pdf_links(pdf_path, links_file):
         pages = raw
     expect = sum(len(v) for v in pages.values())
     reader = PdfReader(pdf_path)
+    # a book PDF that came from the book section may already carry its links;
+    # stamping them twice would double every annotation
+    before = 0
+    for pg in reader.pages:
+        for a in (pg.get("/Annots") or []):
+            try:
+                if a.get_object().get("/A", {}).get("/URI"):
+                    before += 1
+            except Exception:
+                pass
+    if before >= expect:
+        print("PDF links: the source file already carries %d links, left as it is" % before)
+        return before
     writer = PdfWriter()
     writer.append(reader)
     added = 0
