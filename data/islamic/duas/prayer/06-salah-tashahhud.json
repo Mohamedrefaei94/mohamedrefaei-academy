@@ -1,0 +1,76 @@
+{
+ "category": {
+  "slug": "salah-tashahhud",
+  "title_en": "The Tashahhud and the Prayer on the Prophet",
+  "title_ar": "التَّشَهُّدُ وَالصَّلَاةُ عَلَى النَّبِيّ",
+  "note": "The sitting testimony, then the two ways the Prophet ﷺ taught to send prayers on him. 3 cards."
+ },
+ "cards": [
+  {
+   "n": 1,
+   "img": "dua-salah-tashahhud-1.jpg",
+   "action": "Sit and greet Him, then bear witness.",
+   "tit_ar": "التَّحِيَّاتُ لِلَّهِ، وَالصَّلَوَاتُ، وَالطَّيِّبَاتُ.",
+   "dua_ar": "التَّحِيَّاتُ لِلَّهِ، وَالصَّلَواتُ، وَالطَّيِّباتُ، السَّلاَمُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلاَمُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ. أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّداً عَبْدُهُ وَرَسولُهُ",
+   "tl": "At-taḥiyyātu li-llāhi, wa aṣ-ṣalawtu, wa aṭ-ṭayyibtu, as-salāmu ʿalayka ayyuhā an-nabiyyu wa raḥmatu llāhi wa barakātuhu, as-salāmu ʿalaynā wa ʿalā ʿibādi llāhi aṣ-ṣāliḥīn. ashhadu an lā ilāha illā llāhu wa ashhadu anna muḥammadan ʿabduhu wa raswluh",
+   "en": "At-tahiyyat is for Allah. All acts of worship and good deeds are for Him. Peace and the mercy and blessings of Allah be upon you O Prophet. Peace be upon us and all of Allah’s righteous servants. I bear witness that none has the right to be worshipped except Allah and I bear witness that Muhammad is His slave and Messenger.",
+   "src": "Al-Bukhari, Muslim 1/301. See also Al-Asqalani, Fathul-Bal 1/13",
+   "benefit_ar": "أَوَّلُ مَا يُقَالُ فِي التَّشَهُّدِ: تَحِيَّةٌ لِلَّهِ، ثُمَّ سَلَامٌ عَلَى النَّبِيِّ ﷺ، ثُمَّ عَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، ثُمَّ الشَّهَادَتَانِ.",
+   "benefit_en": "The tashahhud opens with greetings to Allah, then peace on the Prophet ﷺ, then on Allah's righteous servants, then the two testimonies.",
+   "fawaid": [
+    [
+     "«التَّحِيَّاتُ» جَمْعُ تَحِيَّةٍ، وَمَعْنَاهَا التَّعْظِيمُ لِلَّهِ وَحْدَهُ.",
+     "'At-tahiyyat' is the plural of greeting: honour given to Allah alone."
+    ],
+    [
+     "«السَّلَامُ عَلَيْنَا» فِيهِ دُعَاءٌ لِلنَّفْسِ وَلِكُلِّ صَالِحٍ.",
+     "'Peace be upon us' prays for oneself and for every righteous servant."
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "img": "dua-salah-salawat-1.jpg",
+   "action": "Ask Him to send prayers on Muhammad ﷺ as He did on Ibrahim.",
+   "tit_ar": "الصَّلَاةُ عَلَى النَّبِيِّ ﷺ بَعْدَ التَّشَهُّدِ.",
+   "dua_ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ، وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيتَ عَلَى إِبْرَاهِيمَ، وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
+   "tl": "Allāhumma ṣalli ʿalā muḥammadin, wa ʿalā āli muḥammadin, kamā ṣallayta ʿalā ibrāhīma, wa ʿalā āli ibrāhīma, innaka ḥamīdun majīdun, allāhumma bārik ʿalā muḥammadin wa ʿalā āli muḥammadin, kamā bārakta ʿalā ibrāhīma wa ʿalā āli ibrāhīma, innaka ḥamīdun majīd",
+   "en": "O Allah, send prayers upon Muhammad and the followers of Muhammad, just as You sent prayers upon Ibraheem and upon the followers of Ibraheem. Verily, You are full of praise and majesty. O Allah, send blessings upon Mohammad and upon the family of Muhammad, just as You sent blessings upon Ibraheem and upon the family of Ibraheem. Verily, You are full of praise and majesty.",
+   "src": "Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 6/408.",
+   "benefit_ar": "يُقَارِنُ النَّبِيَّ ﷺ بِإِبْرَاهِيمَ عَلَيْهِ السَّلَامُ فِي الصَّلَاةِ وَالْبَرَكَةِ، وَيُثْبِتُ لِلَّهِ الْحَمْدَ وَالْمَجْدَ.",
+   "benefit_en": "It asks the same prayer and blessing for Muhammad ﷺ that were given to Ibrahim, and affirms that Allah is full of praise and majesty.",
+   "fawaid": [
+    [
+     "فِيهَا طَلَبُ الصَّلَاةِ وَطَلَبُ الْبَرَكَةِ، وَهُمَا مَعْنَيَانِ مُخْتَلِفَانِ.",
+     "It asks for two things: prayers (salah) and blessing (barakah)."
+    ],
+    [
+     "يَقُولُهَا الْمُصَلِّي بَعْدَ التَّشَهُّدِ قَبْلَ السَّلَامِ.",
+     "It is said after the tashahhud and before the closing salam."
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "img": "dua-salah-salawat-2.jpg",
+   "action": "The same prayer, naming his wives and children.",
+   "tit_ar": "صَلَاةٌ عَلَى النَّبِيِّ ﷺ وَأَزْوَاجِهِ وَذُرِّيَّتِهِ.",
+   "dua_ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى أَزْوَاجِهِ وَذُرِّيَّتِهِ، كَمَا صَلَّيْتَ عَلَى آلِ إِبْرَاهِيمَ. وَبَارِكْ عَلَى مُحَمَّدٍ وَعَلَى أَزْواجِهِ وَذُرِّيَّتِهِ، كَمَا بَارَكْتَ عَلَى آلِ إِبْرَاهِيمَ. إِنَّكَ حَمِيدٌ مَجِيدٌ",
+   "tl": "Allāhumma ṣalli ʿalā muḥammadin wa ʿalā azwājihi wa dhurriyyatihi, kamā ṣallayta ʿalā āli ibrāhīm. wa bārik ʿalā muḥammadin wa ʿalā azwjihi wa dhurriyyatihi, kamā bārakta ʿalā āli ibrāhīm. innaka ḥamīdun majīd",
+   "en": "O Allah, send prayers upon Muhammad and upon the wives and descendants of Muhammad, just as You sent prayers upon the family of Ibraheem, and send blessings upon Muhammad and upon the wives and descendants of Muhammad, just as You sent blessings upon the family of Ibraheem. Verily, You are full of praise and majesty.",
+   "src": "Al-Bukhari, from Al-Asqalani, Fathul-Bari 6/ 407, Muslim 1/306.",
+   "benefit_ar": "صِيغَةٌ أُخْرَى تَذْكُرُ أَزْوَاجَ النَّبِيِّ ﷺ وَذُرِّيَّتَهُ بَدَلَ «آلِ مُحَمَّدٍ».",
+   "benefit_en": "Another wording that names the Prophet's ﷺ wives and descendants instead of 'the family of Muhammad'.",
+   "fawaid": [
+    [
+     "الْمَعْنَى وَاحِدٌ، وَالصِّيغَتَانِ ثَابِتَتَانِ فِي الصَّحِيحِ.",
+     "The meaning is the same, and both wordings are established in the authentic collections."
+    ],
+    [
+     "فِيهِ إِكْرَامُ أَهْلِ بَيْتِ النَّبِيِّ ﷺ.",
+     "It honours the household of the Prophet ﷺ."
+    ]
+   ]
+  }
+ ]
+}

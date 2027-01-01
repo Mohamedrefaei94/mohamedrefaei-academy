@@ -1,0 +1,74 @@
+{
+ "category": {
+  "slug": "salah-sujud",
+  "title_en": "In Prostration",
+  "title_ar": "دُعَاءُ السُّجُود",
+  "note": "Four duas for the prostration. Three more that Hisn al-Muslim lists here are the same words already given in the bowing cards. 4 cards."
+ },
+ "cards": [
+  {
+   "n": 1,
+   "img": "dua-salah-sujud-1.jpg",
+   "action": "In the lowest place, say it three times.",
+   "tit_ar": "أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ.",
+   "dua_ar": "سُبْحَانَ رَبِّيَ الْأَعْلَى، سُبْحَانَ رَبِّيَ الْأَعْلَى، سُبْحَانَ رَبِّيَ الْأَعْلَى",
+   "tl": "Subhana rabbiya al-a'la, subhana rabbiya al-a'la, subhana rabbiya al-a'la",
+   "en": "How perfect is my Lord, the Most High — said three times.",
+   "src": "Abu Dawud · Ibn Majah · An-Nasa'i · At-Tirmidhi · Ahmad · Sahih (al-Albani, Sahih at-Tirmidhi 1/83)",
+   "benefit_ar": "فِي الرُّكُوعِ «الْعَظِيمُ» وَفِي السُّجُودِ «الْأَعْلَى»، وَكِلَاهُمَا تَنْزِيهٌ لِلَّهِ.",
+   "benefit_en": "Bowing says 'the Supreme' and prostration says 'the Most High'; both declare Him free of fault.",
+   "fawaid": [
+    ["السُّجُودُ أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ، فَيُكْثِرُ فِيهِ الدُّعَاءَ.", "Prostration is the closest a servant gets to his Lord, so duas are said often in it."],
+    ["الثَّلَاثُ سُنَّةٌ، وَالْإِيتَارُ بِهَا أَفْضَلُ.", "Three is the Sunnah, and keeping it to an odd number is better."]
+   ]
+  },
+  {
+   "n": 2,
+   "img": "dua-salah-sujud-2.jpg",
+   "action": "Name the One who made your face, hearing and sight.",
+   "tit_ar": "سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ وَصَوَّرَهُ.",
+   "dua_ar": "اللَّهُمَّ لَكَ سَجَدْتُ، وَبِكَ آمَنْتُ، وَلَكَ أَسْلَمْتُ، سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ وَصَوَّرَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ، تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ",
+   "tl": "Allahumma laka sajadtu, wa bika amantu, wa laka aslamtu, sajada wajhiya lilladhi khalaqahu wa sawwarahu, wa shaqqa sam'ahu wa basarahu, tabaraka Allahu ahsanu al-khaliqin",
+   "en": "O Allah, to You I have prostrated, in You I have believed, and to You I have submitted. My face has prostrated to the One who created it, shaped it, and opened its hearing and its sight. Blessed is Allah, the best of creators.",
+   "src": "Muslim 1/534 and others",
+   "benefit_ar": "يَرْبِطُ السُّجُودَ بِالْخَلْقِ: الَّذِي خَلَقَ الْوَجْهَ هُوَ الَّذِي يُسْجَدُ لَهُ.",
+   "benefit_en": "It ties prostration to creation: the One who made the face is the One it prostrates to.",
+   "fawaid": [
+    ["فِيهِ اعْتِرَافٌ بِأَنَّ السَّمْعَ وَالْبَصَرَ مِنْ عَطَاءِ اللَّهِ.", "It acknowledges that hearing and sight are gifts from Allah."],
+    ["«أَحْسَنُ الْخَالِقِينَ» ثَنَاءٌ عَلَى اللَّهِ بِأَحْسَنِ مَا خَلَقَ.", "'Best of creators' praises Allah for the beauty of what He made."]
+   ]
+  },
+  {
+   "n": 3,
+   "img": "dua-salah-sujud-3.jpg",
+   "action": "Ask Him to forgive every sin: small and big.",
+   "tit_ar": "اغْفِرْ لِي ذَنْبِي كُلَّهُ: دِقَّهُ وَجِلَّهُ.",
+   "dua_ar": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ، دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ، وَعَلَانِيَتَهُ وَسِرَّهُ",
+   "tl": "Allahumma ighfir li dhanbi kullahu, diqqahu wa jillahu, wa awwalahu wa akhirahu, wa 'alaniyyatahu wa sirrah",
+   "en": "O Allah, forgive me all my sin: the small and the great, the first and the last, the open and the hidden.",
+   "src": "Muslim 1/350",
+   "benefit_ar": "سِتَّةُ أَقْسَامٍ لِلذَّنْبِ فِي دُعَاءٍ وَاحِدٍ، حَتَّى لَا يَبْقَى مِنْهُ شَيْءٌ.",
+   "benefit_en": "Six kinds of sin named in one dua, so that none of it is left out.",
+   "fawaid": [
+    ["«دِقَّهُ وَجِلَّهُ» أَيِ الصَّغِيرُ وَالْكَبِيرُ.", "'Diqqahu wa jillahu' means the small and the great."],
+    ["فِيهِ أَدَبٌ: لَا يَسْتَثْنِي الْعَبْدُ ذَنْبًا يَظُنُّهُ صَغِيرًا.", "It teaches manners: the servant leaves out no sin, even one he thinks is small."]
+   ]
+  },
+  {
+   "n": 4,
+   "img": "dua-salah-sujud-4.jpg",
+   "action": "Take refuge in His pleasure from His anger.",
+   "tit_ar": "أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ.",
+   "dua_ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ، وَأَعُوذُ بِكَ مِنْكَ، لَا أُحْصِي ثَنَاءً عَلَيْكَ، أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ",
+   "tl": "Allahumma inni a'udhu bi-ridaka min sakhatika, wa bi-mu'afatika min 'uqubatika, wa a'udhu bika minka, la uhsi thana'an 'alayka, anta kama athnayta 'ala nafsik",
+   "en": "O Allah, I seek refuge in Your pleasure from Your anger, and in Your pardon from Your punishment. I seek refuge in You from You. I cannot count Your praise: You are as You have praised Yourself.",
+   "src": "Muslim 1/352",
+   "benefit_ar": "أَدَبٌ عَظِيمٌ: الِاسْتِعَاذَةُ بِاللَّهِ مِنْهُ، وَالِاعْتِرَافُ بِأَنَّ الثَّنَاءَ لَا يُحْصَى.",
+   "benefit_en": "Great manners: seeking refuge in Allah from Allah, and admitting that His praise cannot be counted.",
+   "fawaid": [
+    ["يُقَالُ فِي السُّجُودِ، وَكَانَ النَّبِيُّ ﷺ يَقُولُهُ كَثِيرًا.", "It is said in prostration, and the Prophet ﷺ said it often."],
+    ["«أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ» أَيْ لَا يَبْلُغُ أَحَدٌ كَمَالَ ثَنَائِهِ.", "'You are as You have praised Yourself' means no one reaches the full praise due to Him."]
+   ]
+  }
+ ]
+}
