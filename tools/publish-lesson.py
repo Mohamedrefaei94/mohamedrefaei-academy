@@ -117,6 +117,7 @@ def main():
                            "--title-ar", title_ar, "--title-en", t.get("titleEn", ""),
                            "--crumb", "What a Muslim Child Must Know|/islamic/muslim-child/",
                            "--lesson", str(n),
+                           "--alt-label", "Lesson %d," % n,
                            "--source", os.path.join(pkg, "index.html"),
                            "--out", os.path.join(dest, "index.html")])
 
