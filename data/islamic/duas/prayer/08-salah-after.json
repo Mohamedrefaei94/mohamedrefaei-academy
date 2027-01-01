@@ -1,0 +1,120 @@
+{
+ "category": {
+  "slug": "salah-after",
+  "title_en": "After the Prayer",
+  "title_ar": "أَذْكَارٌ بَعْدَ الصَّلَاة",
+  "note": "Five things said after the salam: seeking forgiveness, the greeting of peace, and three dhikr lines. 5 cards."
+ },
+ "cards": [
+  {
+   "n": 1,
+   "img": "dua-salah-after-1.jpg",
+   "action": "When the prayer ends, ask forgiveness three times.",
+   "tit_ar": "بَعْدَ السَّلَامِ: أَسْتَغْفِرُ اللَّهَ ثَلَاثًا.",
+   "dua_ar": "أَسْتَغْفِرُ اللَّهَ",
+   "tl": "Astaghfiru llāh",
+   "en": "I ask Allah for forgiveness.",
+   "src": "Muslim 1/414.",
+   "benefit_ar": "أَوَّلُ مَا يَبْدَأُ بِهِ الْمُصَلِّي بَعْدَ السَّلَامِ: طَلَبُ الْمَغْفِرَةِ ثَلَاثَ مَرَّاتٍ.",
+   "benefit_en": "The first thing after the salam is asking Allah's forgiveness three times.",
+   "fawaid": [
+    [
+     "يُقَالُ ثَلَاثَ مَرَّاتٍ عَقِبَ السَّلَامِ.",
+     "It is said three times right after the salam."
+    ],
+    [
+     "فِيهِ أَنَّ الْعَبْدَ يَخْتَمُ عِبَادَتَهُ بِالِاسْتِغْفَارِ.",
+     "It teaches that a servant closes his worship with seeking forgiveness."
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "img": "dua-salah-after-2.jpg",
+   "action": "Then greet Him as the Peace, the Source of peace.",
+   "tit_ar": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ.",
+   "dua_ar": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+   "tl": "Lā ilāha illā llāhu waḥdahu lā sharīka lahu, lahu l-mulku walahu l-ḥamdu wahuwa ʿalā kulli shayʾin qadīr",
+   "en": "None has the right to be worshipped except Allah alone, without partner. To Him belong all sovereignty and praise, and He has power over all things.",
+   "src": "Al-Bukhari 1/255, Muslim 1/414.",
+   "benefit_ar": "يُثْبِتُ لِلَّهِ اسْمَ «السَّلَامِ»، وَأَنَّ السَّلَامَةَ كُلَّهَا مِنْهُ، ثُمَّ يُثْنِي عَلَيْهِ بِالْجَلَالِ وَالْإِكْرَامِ.",
+   "benefit_en": "It affirms Allah's name 'As-Salam', that all peace comes from Him, then praises Him as the Owner of majesty and honour.",
+   "fawaid": [
+    [
+     "يُقَالُ بَعْدَ الِاسْتِغْفَارِ عَقِبَ الصَّلَاةِ.",
+     "It is said after the istighfar following the prayer."
+    ],
+    [
+     "«يَا ذَا الْجَلَالِ وَالْإِكْرَامِ» نِدَاءٌ بِأَعْظَمِ صِفَاتِهِ.",
+     "'O Owner of majesty and honour' calls on Him with His greatest attributes."
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "img": "dua-salah-after-3.jpg",
+   "action": "The longest after-prayer dhikr: say it ten times.",
+   "tit_ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ.",
+   "dua_ar": "لَا إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ، لاَ إِلَهَ إِلاَّ اللَّهُ، وَلاَ نَعْبُدُ إِلاَّ إِيَّاهُ, لَهُ النِّعْمَةُ وَلَهُ الْفَضْلُ وَلَهُ الثَّنَاءُ الْحَسَنُ، لَا إِلَهَ إِلاَّ اللَّهُ مُخْلِصِينَ لَهُ الدِّينَ وَلَوْ كَرِهَ الكَافِرُونَ",
+   "tl": "Lā ilāha illā llāhu waḥdahu lā sharīka lahu, lahu l-mulku, walahu l-ḥamdu, wahuwa ʿalā kulli shayʾin qadīr. lā ḥawla walā quwwata illā bi-llāhi, lā ilāha illā llāhu, walā naʿbudu illā iyyāhu, lahu an-niʿmatu walahu l-faḍlu walahu ath-thanāʾu l-ḥasanu, lā ilāha illā llāhu mukhliṣīna lahu ad-dīna walaw kariha l-kāfirūn",
+   "en": "None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise and He is over all things omnipotent. There is no might nor power except with Allah, none has the right to be worshipped except Allah and we worship none except Him. For Him is all favour, grace, and glorious praise. None has the right to be worshipped except Allah and we are sincere in faith and devotion to Him although the disbelievers detest it.",
+   "src": "Muslim 1/415.",
+   "benefit_ar": "تَوْحِيدٌ وَحَمْدٌ وَتَكْبِيرٌ وَتَسْبِيحٌ، ثُمَّ طَلَبُ الْمَغْفِرَةِ بَعْدَ ذِكْرِ اسْمِهِ الْعَظِيمِ.",
+   "benefit_en": "Tawhid, praise, takbir and glorification, then asking forgiveness after naming His great name.",
+   "fawaid": [
+    [
+     "مَنْ قَالَهُ عَشْرَ مَرَّاتٍ بَعْدَ الصَّلَاةِ كُتِبَ لَهُ مِنَ الْأَجْرِ مَا ذُكِرَ فِي الْحَدِيثِ.",
+     "Whoever says it ten times after the prayer gets the reward named in the hadith."
+    ],
+    [
+     "يُقَالُ بَعْدَ صَلَاتَيِ الْمَغْرِبِ وَالْفَجْرِ خَاصَّةً.",
+     "It is said especially after the Maghrib and Fajr prayers."
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "img": "dua-salah-after-4.jpg",
+   "action": "One more tawhid line after the salam.",
+   "tit_ar": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ.",
+   "dua_ar": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+   "tl": "Lā ilāha illā llāhu waḥdahu lā sharīka lahu, lahu l-mulku walahu l-ḥamdu yuḥyī wa yumītu wahuwa ʿalā kulli shayʾin qadīr",
+   "en": "None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise, He gives life and causes death and He is over all things omnipotent.",
+   "src": "At-Tirmidhi 5/515, Ahmad 4/227. See its checking in Ibn Al-Qayyim Al-Jawziyyah's Zddul-Ma'ad 1/300.",
+   "benefit_ar": "تَوْحِيدٌ يُثْبِتُ الْمُلْكَ وَالْحَمْدَ وَالْقُدْرَةَ لِلَّهِ وَحْدَهُ.",
+   "benefit_en": "Tawhid affirming that the kingdom, the praise and all power belong to Allah alone.",
+   "fawaid": [
+    [
+     "يُقَالُ بَعْدَ الصَّلَاةِ، وَفِيهِ تَأْكِيدٌ عَلَى الْقُدْرَةِ الْمُطْلَقَةِ.",
+     "It is said after the prayer and stresses His absolute power."
+    ],
+    [
+     "يُسْتَحَبُّ الْإِتْيَانُ بِهِ فِي أَعْقَابِ الصَّلَوَاتِ.",
+     "It is recommended after every prayer."
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "img": "dua-salah-after-5.jpg",
+   "action": "After Fajr, ask for knowledge, good provision and accepted work.",
+   "tit_ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا.",
+   "dua_ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْماً نافِعاً، وَرِزْقاً طَيِّباً، وَعَمَلاً مُتَقَبَّلاً",
+   "tl": "Allāhumma innī asʾaluka ʿilman nfiʿan, wa rizqan ṭayyiban, wa ʿamalan mutaqabbalā",
+   "en": "O Allah, I ask You for knowledge which is beneficial and sustenance which is good, and deeds which are acceptable.",
+   "src": "Ibn Majah and others. See Sahih Ibn Majah 1/152 and Majma' Az-Zawa'id 10/111",
+   "benefit_ar": "ثَلَاثُ طَلَبَاتٍ لِلطِّفْلِ: عِلْمٌ يَنْفَعُ، وَرِزْقٌ طَيِّبٌ، وَعَمَلٌ يُقْبَلُ.",
+   "benefit_en": "Three requests for a child: knowledge that benefits, good provision, and work that is accepted.",
+   "fawaid": [
+    [
+     "يُقَالُ بَعْدَ سَلَامِ صَلَاةِ الْفَجْرِ.",
+     "It is said after the salam of the Fajr prayer."
+    ],
+    [
+     "يَرْبِطُ الطِّفْلُ الْعِلْمَ بِالْعَمَلِ وَالرِّزْقِ الْحَلَالِ.",
+     "It ties learning to work and to lawful provision."
+    ]
+   ]
+  }
+ ]
+}
