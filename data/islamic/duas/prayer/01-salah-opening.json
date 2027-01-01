@@ -3,7 +3,7 @@
   "slug": "salah-opening",
   "title_en": "Starting the Prayer",
   "title_ar": "دُعَاءُ الِاسْتِفْتَاح",
-  "note": "Six openings said after the takbir, from the shortest to the longest. 6 cards."
+  "note": "Five openings said after the takbir, from the shortest to the longest. 5 cards."
  },
  "cards": [
   {
@@ -18,8 +18,14 @@
    "benefit_ar": "فِيهِ ثَلَاثُ طَلَبَاتٍ: بُعْدٌ عَنِ الْخَطَايَا، وَنَقَاءٌ كَنَقَاءِ الثَّوْبِ الْأَبْيَضِ، وَغَسْلٌ بِالثَّلْجِ وَالْمَاءِ وَالْبَرَدِ.",
    "benefit_en": "Three requests in one: distance from sin, a cleanness like a white garment washed clean, and a washing with snow, water and ice.",
    "fawaid": [
-    ["الْمَشْرِقُ وَالْمَغْرِبُ أَبْعَدُ مَا يَعْرِفُهُ الطِّفْلُ فِي الْأَرْضِ، فَيُطْلَبُ بُعْدٌ مِثْلُهُ عَنِ الذَّنْبِ.", "East and West are the furthest a child knows on earth, so the dua asks for that much distance from sin."],
-    ["الثَّوْبُ الْأَبْيَضُ إِذَا أَصَابَهُ الدَّنَسُ ظَهَرَ، وَالنَّقَاءُ يَعُودُ إِلَيْهِ بِالْغَسْلِ.", "A white garment shows every stain, and washing brings it back clean — the same picture for the heart."]
+    [
+     "الْمَشْرِقُ وَالْمَغْرِبُ أَبْعَدُ مَا يَعْرِفُهُ الطِّفْلُ فِي الْأَرْضِ، فَيُطْلَبُ بُعْدٌ مِثْلُهُ عَنِ الذَّنْبِ.",
+     "East and West are the furthest a child knows on earth, so the dua asks for that much distance from sin."
+    ],
+    [
+     "الثَّوْبُ الْأَبْيَضُ إِذَا أَصَابَهُ الدَّنَسُ ظَهَرَ، وَالنَّقَاءُ يَعُودُ إِلَيْهِ بِالْغَسْلِ.",
+     "A white garment shows every stain, and washing brings it back clean — the same picture for the heart."
+    ]
    ]
   },
   {
@@ -34,8 +40,14 @@
    "benefit_ar": "أَرْبَعُ جُمَلٍ: تَنْزِيهٌ، وَحَمْدٌ، وَبَرَكَةٌ فِي الِاسْمِ، وَتَوْحِيدٌ فِي آخِرِهَا.",
    "benefit_en": "Four short statements: declaring Him free of fault, praising Him, blessing His name, and closing with His oneness.",
    "fawaid": [
-    ["يَبْدَأُ بِـ «سُبْحَانَكَ» فَيُنَزِّهُ اللَّهَ قَبْلَ أَنْ يَسْأَلَ.", "It opens with 'Subhanaka', declaring Allah free of fault before asking anything."],
-    ["يَخْتِمُ بِـ «وَلَا إِلَهَ غَيْرُكَ» وَهِيَ أَسَاسُ الدِّينِ.", "It ends with 'there is no god but You', which is the foundation of the religion."]
+    [
+     "يَبْدَأُ بِـ «سُبْحَانَكَ» فَيُنَزِّهُ اللَّهَ قَبْلَ أَنْ يَسْأَلَ.",
+     "It opens with 'Subhanaka', declaring Allah free of fault before asking anything."
+    ],
+    [
+     "يَخْتِمُ بِـ «وَلَا إِلَهَ غَيْرُكَ» وَهِيَ أَسَاسُ الدِّينِ.",
+     "It ends with 'there is no god but You', which is the foundation of the religion."
+    ]
    ]
   },
   {
@@ -50,8 +62,14 @@
    "benefit_ar": "يَجْعَلُ الصَّلَاةَ وَالْحَيَاةَ وَالْمَوْتَ كُلَّهَا لِلَّهِ وَحْدَهُ، لَا شَرِيكَ لَهُ.",
    "benefit_en": "It puts prayer, life and death all in one place: for Allah alone, with no partner.",
    "fawaid": [
-    ["«حَنِيفًا» أَيْ مَائِلًا عَنِ الشِّرْكِ إِلَى التَّوْحِيدِ.", "'Hanifan' means turning away from shirk and towards tawhid."],
-    ["فِيهِ أَنَّ الْعِبَادَةَ كُلَّهَا لِلَّهِ: الصَّلَاةُ وَالنُّسُكُ وَالْمَحْيَا وَالْمَمَاتُ.", "It puts all worship in one line: prayer, sacrifice, life and death are for Allah."]
+    [
+     "«حَنِيفًا» أَيْ مَائِلًا عَنِ الشِّرْكِ إِلَى التَّوْحِيدِ.",
+     "'Hanifan' means turning away from shirk and towards tawhid."
+    ],
+    [
+     "فِيهِ أَنَّ الْعِبَادَةَ كُلَّهَا لِلَّهِ: الصَّلَاةُ وَالنُّسُكُ وَالْمَحْيَا وَالْمَمَاتُ.",
+     "It puts all worship in one line: prayer, sacrifice, life and death are for Allah."
+    ]
    ]
   },
   {
@@ -66,28 +84,18 @@
    "benefit_ar": "يُذَكِّرُ أَنَّ الْحُكْمَ بَيْنَ النَّاسِ لِلَّهِ، وَأَنَّ طَلَبَ الْحَقِّ يَكُونُ بِإِذْنِهِ.",
    "benefit_en": "It reminds that judging between people belongs to Allah, and that finding the truth happens by His leave.",
    "fawaid": [
-    ["يُسَمِّي ثَلَاثَةً مِنَ الْمَلَائِكَةِ: جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ.", "It names three angels: Jibril, Mikail and Israfil."],
-    ["«عَالِمَ الْغَيْبِ وَالشَّهَادَةِ» أَيْ يَعْلَمُ مَا نَرَاهُ وَمَا لَا نَرَاهُ.", "'Knower of the seen and the unseen' means He knows what we see and what we do not."]
+    [
+     "يُسَمِّي ثَلَاثَةً مِنَ الْمَلَائِكَةِ: جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ.",
+     "It names three angels: Jibril, Mikail and Israfil."
+    ],
+    [
+     "«عَالِمَ الْغَيْبِ وَالشَّهَادَةِ» أَيْ يَعْلَمُ مَا نَرَاهُ وَمَا لَا نَرَاهُ.",
+     "'Knower of the seen and the unseen' means He knows what we see and what we do not."
+    ]
    ]
   },
   {
    "n": 5,
-   "img": "dua-salah-opening-5.jpg",
-   "action": "Make the takbir big, and say it three times.",
-   "tit_ar": "تَكْبِيرٌ ثَلَاثًا، وَحَمْدٌ ثَلَاثًا، وَتَسْبِيحٌ بُكْرَةً وَأَصِيلًا.",
-   "dua_ar": "اللَّهُ أَكْبَرُ كَبِيرًا، اللَّهُ أَكْبَرُ كَبِيرًا، اللَّهُ أَكْبَرُ كَبِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَسُبْحَانَ اللَّهِ بُكْرَةً وَأَصِيلًا. أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ مِنْ نَفْخِهِ وَنَفْثِهِ وَهَمْزِهِ",
-   "tl": "Allahu akbaru kabiran, Allahu akbaru kabiran, Allahu akbaru kabiran, wa al-hamdu lillahi kathiran, wa al-hamdu lillahi kathiran, wa al-hamdu lillahi kathiran, wa subhana Allahi bukratan wa asilan. A'udhu billahi mina ash-shaytani min nafkhihi wa nafthihi wa hamzih",
-   "en": "Allah is Most Great, Allah is Most Great, Allah is Most Great. All praise is for Allah, much praise, all praise is for Allah, much praise, all praise is for Allah, much praise. Glory is to Allah morning and evening. I seek refuge in Allah from the devil: from his pride, his poetry and his madness.",
-   "src": "Abu Dawud 1/203 · Ibn Majah 1/265 · Ahmad 4/85",
-   "benefit_ar": "ثَلَاثُ تَكْبِيرَاتٍ وَثَلَاثُ حَمْدَاتٍ، ثُمَّ تَسْبِيحٌ، ثُمَّ اسْتِعَاذَةٌ مِنَ الشَّيْطَانِ.",
-   "benefit_en": "Three takbirs, three praises, then glorification, then seeking refuge from the devil.",
-   "fawaid": [
-    ["التَّكْرَارُ ثَلَاثًا يُعِينُ الطِّفْلَ عَلَى الْحِفْظِ وَالتَّرْتِيلِ.", "Saying it three times helps a child remember it and say it slowly."],
-    ["الِاسْتِعَاذَةُ فِي آخِرِهِ تَطْرُدُ الشَّيْطَانَ قَبْلَ الْقِرَاءَةِ.", "The seeking of refuge at the end pushes the devil away before recitation."]
-   ]
-  },
-  {
-   "n": 6,
    "img": "dua-salah-opening-6.jpg",
    "action": "The longest opening: praise Him as the Light of the heavens.",
    "tit_ar": "أَطْوَلُ اسْتِفْتَاحٍ، وَأَكْثَرُهُ حَمْدًا.",
@@ -98,8 +106,14 @@
    "benefit_ar": "يُعَدِّدُ أَسْمَاءَ اللَّهِ وَصِفَاتِهِ، وَيُثْبِتُ كُلَّ مَا جَاءَ بِهِ النَّبِيُّ ﷺ.",
    "benefit_en": "It lists Allah's names and attributes, and affirms everything the Prophet ﷺ came with.",
    "fawaid": [
-    ["فِيهِ خَمْسُ جُمَلٍ تَبْدَأُ كُلُّهَا بِـ «وَلَكَ الْحَمْدُ».", "Five statements in it all begin with 'and to You belongs all praise'."],
-    ["يَذْكُرُ الْجَنَّةَ وَالنَّارَ وَالسَّاعَةَ، فَيُثَبِّتُ الْإِيمَانَ بِالْغَيْبِ.", "It names Paradise, the Fire and the Hour, fixing belief in what is unseen."]
+    [
+     "فِيهِ خَمْسُ جُمَلٍ تَبْدَأُ كُلُّهَا بِـ «وَلَكَ الْحَمْدُ».",
+     "Five statements in it all begin with 'and to You belongs all praise'."
+    ],
+    [
+     "يَذْكُرُ الْجَنَّةَ وَالنَّارَ وَالسَّاعَةَ، فَيُثَبِّتُ الْإِيمَانَ بِالْغَيْبِ.",
+     "It names Paradise, the Fire and the Hour, fixing belief in what is unseen."
+    ]
    ]
   }
  ]
