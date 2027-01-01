@@ -267,7 +267,9 @@ def main():
             ("read-write", "Read and write", "اقْرَأْ وَاكْتَبْ",
              "The lesson's words, with a writing practice for each."),
             ("games", "Games", "أَلْعَابٌ", "Games made from this lesson's own questions.")):
-        page = os.path.join(args.src, slug, "index.html")
+        page = os.path.join(os.path.dirname(os.path.abspath(out_path)), slug, "index.html")
+        if not os.path.isfile(page):
+            page = os.path.join(args.src, slug, "index.html")
         if os.path.isfile(page):
             cards.append('<div class="dl-card"><a class="btn gold dl-btn" href="%s/index.html">'
                          '<span class="dl-ico" aria-hidden="true">&#9654;</span>'

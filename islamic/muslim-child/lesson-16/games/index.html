@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Pillars of Islam and of Faith — Games</title>
+<link rel="stylesheet" href="/assets/pages.css">
+<style>@font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
+
+:root{--teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddc9;--ok:#0b6b52;--no:#b4423a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helvetica,sans-serif}
+.book{max-width:900px;margin:0 auto;padding:20px 4% 70px}
+.crumb{font-size:14px;color:#6b7a72;margin:0 0 10px}
+.crumb a{color:var(--ok);text-decoration:none;font-weight:bold}
+h1{font-size:clamp(23px,5vw,30px);color:var(--teal);margin:0 0 2px;unicode-bidi:plaintext}
+h1 .ar{display:block;font-family:"Scheherazade New",serif;font-size:clamp(24px,6vw,32px);color:var(--ok);direction:rtl}
+.hud{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#fffdf6;border:2px solid var(--line);
+  border-radius:14px;padding:10px 14px;margin:14px 0}
+.hud .star{color:var(--gold);font-size:20px}
+.hud .pt{font-weight:bold;color:var(--teal)}
+.hud .badge{margin-inline-start:auto;background:var(--teal);color:var(--gold);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:bold}
+.hud .badge[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.tile{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px;cursor:pointer;text-align:right}
+.tile:hover{border-color:var(--gold)}
+.tile .nm{font-family:"Scheherazade New",serif;font-size:23px;color:var(--teal);direction:rtl;line-height:1.5}
+.tile .en{font-size:13px;color:var(--ink2)}
+.pips{display:flex;gap:6px;margin-top:8px}
+.pip{width:26px;height:8px;border-radius:999px;background:#e6dfc9}
+.pip.on{background:var(--ok)}
+.pip.now{background:var(--gold)}
+.round{display:none}
+.round.on{display:block}
+.topbar{display:flex;align-items:center;gap:10px;margin:0 0 10px;flex-wrap:wrap}
+.back{background:#fff;border:2px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:15px;color:var(--teal);font-weight:bold}
+.dots{display:flex;gap:5px;margin-inline-start:auto}
+.dot{width:10px;height:10px;border-radius:50%;background:#e6dfc9}
+.dot.ok{background:var(--ok)}.dot.now{background:var(--gold)}
+.bubble{display:flex;gap:10px;align-items:flex-start;background:#eef3ee;border-radius:14px;padding:10px 14px;margin:0 0 14px}
+.bubble b{color:var(--teal)}
+.bubble .say{font-size:15px}
+.card{background:#fffdf6;border:2px solid var(--line);border-radius:16px;padding:16px}
+.qar{font-family:"Scheherazade New",serif;font-size:clamp(21px,5vw,26px);line-height:1.9;direction:rtl;text-align:right;margin:0 0 12px}
+input[type=text]{width:100%;font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;padding:10px 12px;
+  border:2px solid var(--line);border-radius:10px;background:#fff;margin:0 0 10px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.opt:hover{border-color:var(--gold)}
+.opt.ok{background:#e7f4ec;border-color:var(--ok)}
+.opt.no{background:#fbeceb;border-color:var(--no)}
+.btn{background:var(--teal);color:var(--gold);border:2px solid var(--teal);border-radius:12px;padding:10px 18px;font-size:16px;font-weight:bold;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--teal)}
+.fb{font-size:16px;font-weight:bold;margin:10px 0 0}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+.fb .en{display:block;font-size:14px;font-weight:normal;color:var(--ink2);margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.bubble .say,.fb,#rname,.build,.chips{unicode-bidi:plaintext}
+.qen{unicode-bidi:isolate;font-size:14px;color:#5f6b64;margin:-6px 0 12px;direction:ltr;text-align:right;font-family:system-ui,sans-serif}
+.blankfill{color:#1f7a4d;border-bottom:2px solid #1f7a4d;padding:0 2px}
+.blankfill.bad{color:#b23b2e;border-bottom-color:#b23b2e}
+.opt .en{display:block;font-size:12px;color:#6b7a72;direction:ltr;text-align:right}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.chip{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;font-family:"Scheherazade New",serif;font-size:20px}
+.chip.used{opacity:.35}
+.build{min-height:52px;border:2px dashed #d8cfae;border-radius:12px;padding:8px 12px;margin:0 0 10px;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right;background:#fff}
+.match{display:flex;gap:16px;flex-wrap:wrap}
+.match ul{list-style:none;margin:0;padding:0;flex:1 1 180px}
+.match li{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;margin:0 0 8px;cursor:pointer;font-size:18px}
+.match li.ar{font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.match li.sel{border-color:var(--gold)}
+.match li.done{background:#e7f4ec;border-color:var(--ok);cursor:default}
+.pop{position:fixed;inset:0;background:rgba(9,43,36,.55);display:none;align-items:center;justify-content:center;padding:20px}
+.pop.on{display:flex}
+.pop .box{background:#fffdf6;border-radius:20px;padding:26px;text-align:center;max-width:420px}
+.pop h3{margin:0 0 6px;color:var(--teal);font-size:22px}
+.pop .big{font-size:40px;color:var(--gold)}
+</style>
+</head>
+<body>
+<main class="book">
+<p class="crumb"><a href="/islamic/muslim-child/">What a Muslim Child Must Know</a> &rsaquo; <a href="/islamic/muslim-child/lesson-16/">The Pillars of Islam and of Faith</a> &rsaquo; Games</p>
+<h1>The Pillars of Islam and of Faith<span class="ar">Games</span></h1>
+<div class="hud"><span class="star">★</span><span class="pt" id="stars">0</span><span>Stars</span><span class="pt" id="pts">0</span><span>Points</span><span class="badge" id="badge" hidden></span></div>
+<div class="bubble"><span>💬</span><span class="say" id="say"></span></div>
+<div class="grid" id="games"></div>
+<div class="round" id="round"><div class="topbar"><button class="back" id="rback">&#8592; All games</button><span id="rname"></span><span class="dots" id="dots"></span></div><div class="card" id="qbox"></div></div>
+<p class="crumb"><a href="/islamic/muslim-child/lesson-16/">&#8592; Back</a></p>
+</main>
+<script>window.GAME_DATA={"games": [{"type": "fill", "items": [{"type": "fill", "level": "hard", "q": "وَمَنْ أَنْكَرَ ______ا مِنْ أَرْكَانِ الْإِيمَانِ فَقَدْ خَرَجَ عَنِ الْإِيمَانِ، لِأَنَّهَا كُلَّهَا حَقٌّ مِنْ عِنْدِ اللَّهِ.", "q_en": "Complete the sentence: Whoever denies one of the ______ of faith has left faith, because all of them are true from Allah.", "answer": "رُكْنً", "answer_en": "pillar", "ans_en": "pillar"}, {"type": "fill", "level": "hard", "q": "قَالَ ﷺ: بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: ______ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ.", "q_en": "Complete the sentence: He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.", "answer": "شَهَادَةِ", "answer_en": "testimony", "ans_en": "testimony"}, {"type": "fill", "level": "hard", "q": "أُخْرِجُ ______ أَوْ أُعْطِي صَدَقَةً مِنْ مَصْرُوفِي، وَأُشَارِكُ فِي إِفْطَارِ صَائِمٍ.", "q_en": "Complete the sentence: I give zakat or ______ from my allowance, and I share in feeding a fasting person.", "answer": "زَكَاةً", "answer_en": "charity", "ans_en": "charity"}, {"type": "fill", "level": "hard", "q": "______ أَنْ تُؤْمِنَ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ خَيْرِهِ وَشَرِّهِ.", "q_en": "Complete the sentence: ______ is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad.", "answer": "الْإِيمَانُ", "answer_en": "faith", "ans_en": "faith"}, {"type": "fill", "level": "hard", "q": "فَ______ أَصْلُهُ فِي الْقَلْبِ، وَالْإِسْلَامُ عَمَلٌ ظَاهِرٌ، وَكُلُّ مُسْلِمٍ مُؤْمِنٌ، وَالْإِيمَانُ يَزِيدُ بِالطَّاعَةِ.", "q_en": "Complete the sentence: ______ is rooted in the heart, while Islam is outward action; every Muslim is a believer, and faith grows with obedience.", "answer": "الْإِيمَانُ", "answer_en": "faith", "ans_en": "faith"}, {"type": "fill", "level": "hard", "q": "______ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ.", "q_en": "Complete the sentence: Belief in Allah, His angels, His books, His messengers, the Last Day, and the decree.", "answer": "الْإِيمَانُ", "answer_en": "faith", "ans_en": "faith"}, {"type": "fill", "level": "hard", "q": "وَ______: كُلُّ مَا يَحْدُثُ بِعِلْمِ اللَّهِ وَمَشِيئَتِهِ، فَلَا يَحْزَنُ الْمُؤْمِنُ حُزْنًا قَاتِلًا وَلَا يَفْرَحُ فَخْرًا.", "q_en": "Complete the sentence: The ______ means everything happens by Allah’s knowledge and will, so the believer does not grieve to despair nor rejoice in pride.", "answer": "الْقَدَرُ", "answer_en": "decree", "ans_en": "decree"}, {"type": "fill", "level": "hard", "q": "أُؤْمِنُ بِقَلْبِي بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ وَ______، وَلَا أُنْكِرُ شَيْئًا مِنْهَا.", "q_en": "Complete the sentence: I believe in my heart in Allah, His angels, His books, His messengers, the Last Day and the ______, and I deny none of them.", "answer": "الْقَدَرِ", "answer_en": "decree", "ans_en": "decree"}]}, {"type": "word", "items": [{"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «pillar»؟", "options": ["رُكْن", "شَهَادَة", "صَلَاة"], "answer": "رُكْن", "ans_en": "pillar", "q_en": "Which word means «pillar»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «testimony»؟", "options": ["شَهَادَة", "صَلَاة", "زَكَاة"], "answer": "شَهَادَة", "ans_en": "testimony", "q_en": "Which word means «testimony»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «prayer»؟", "options": ["صَلَاة", "زَكَاة", "صِيَام"], "answer": "صَلَاة", "ans_en": "prayer", "q_en": "Which word means «prayer»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «charity»؟", "options": ["زَكَاة", "صِيَام", "حَجّ"], "answer": "زَكَاة", "ans_en": "charity", "q_en": "Which word means «charity»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «fasting»؟", "options": ["صِيَام", "حَجّ", "إِيمَان"], "answer": "صِيَام", "ans_en": "fasting", "q_en": "Which word means «fasting»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «pilgrimage»؟", "options": ["حَجّ", "إِيمَان", "قَدَر"], "answer": "حَجّ", "ans_en": "pilgrimage", "q_en": "Which word means «pilgrimage»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «faith»؟", "options": ["إِيمَان", "قَدَر", "رُكْن"], "answer": "إِيمَان", "ans_en": "faith", "q_en": "Which word means «faith»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «decree»؟", "options": ["قَدَر", "رُكْن", "شَهَادَة"], "answer": "قَدَر", "ans_en": "decree", "q_en": "Which word means «decree»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: وَمَنْ أَنْكَرَ ______ا مِنْ أَرْكَانِ الْإِيمَانِ فَقَدْ خَرَجَ عَنِ الْإِيمَانِ، لِأَنَّهَا كُلَّهَا حَقٌّ مِنْ عِنْدِ اللَّهِ.", "options": ["رُكْن", "شَهَادَة", "صَلَاة"], "answer": "رُكْن", "ans_en": "pillar", "q_en": "Which word means «pillar»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: قَالَ ﷺ: بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: ______ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ.", "options": ["شَهَادَة", "صَلَاة", "زَكَاة"], "answer": "شَهَادَة", "ans_en": "testimony", "q_en": "Which word means «testimony»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: أُخْرِجُ ______ أَوْ أُعْطِي صَدَقَةً مِنْ مَصْرُوفِي، وَأُشَارِكُ فِي إِفْطَارِ صَائِمٍ.", "options": ["زَكَاة", "صِيَام", "حَجّ"], "answer": "زَكَاة", "ans_en": "charity", "q_en": "Which word means «charity»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: ______ أَنْ تُؤْمِنَ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ خَيْرِهِ وَشَرِّهِ.", "options": ["إِيمَان", "قَدَر", "رُكْن"], "answer": "إِيمَان", "ans_en": "faith", "q_en": "Which word means «faith»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: وَ______: كُلُّ مَا يَحْدُثُ بِعِلْمِ اللَّهِ وَمَشِيئَتِهِ، فَلَا يَحْزَنُ الْمُؤْمِنُ حُزْنًا قَاتِلًا وَلَا يَفْرَحُ فَخْرًا.", "options": ["قَدَر", "رُكْن", "شَهَادَة"], "answer": "قَدَر", "ans_en": "decree", "q_en": "Which word means «decree»?"}, {"type": "word", "level": "hard", "q": "كَمْ أَرْكَانُ الْإِسْلَامِ؟", "options": ["خَمْسَةٌ.", "الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ.", "سِتَّةٌ."], "answer": "خَمْسَةٌ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَا هِيَ أَرْكَانُ الْإِسْلَامِ؟", "options": ["الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ.", "خَمْسَةٌ.", "سِتَّةٌ."], "answer": "الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "كَمْ أَرْكَانُ الْإِيمَانِ؟", "options": ["سِتَّةٌ.", "خَمْسَةٌ.", "الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ."], "answer": "سِتَّةٌ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَا هِيَ أَرْكَانُ الْإِيمَانِ؟", "options": ["الْإِيمَانُ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ.", "خَمْسَةٌ.", "الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ."], "answer": "الْإِيمَانُ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَا الْفَرْقُ بَيْنَ الْإِسْلَامِ وَالْإِيمَانِ؟", "options": ["الْإِسْلَامُ عَمَلٌ ظَاهِرٌ، وَالْإِيمَانُ أَصْلُهُ فِي الْقَلْبِ، وَالدِّينُ قَلْبٌ وَعَمَلٌ.", "خَمْسَةٌ.", "الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ."], "answer": "الْإِسْلَامُ عَمَلٌ ظَاهِرٌ، وَالْإِيمَانُ أَصْلُهُ فِي الْقَلْبِ، وَالدِّينُ قَلْبٌ وَعَمَلٌ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَتَى نُخْرِجُ الزَّكَاةَ؟", "options": ["فِي كُلِّ عَامٍ لِمَنِ اسْتَطَاعَ، وَهِيَ لِلْفُقَرَاءِ.", "خَمْسَةٌ.", "الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ."], "answer": "فِي كُلِّ عَامٍ لِمَنِ اسْتَطَاعَ، وَهِيَ لِلْفُقَرَاءِ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَتَى نَصُومُ؟", "options": ["فِي شَهْرِ رَمَضَانَ.", "خَمْسَةٌ.", "الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ."], "answer": "فِي شَهْرِ رَمَضَانَ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «رُكْن»؟", "q_en": "What is the meaning of «⁨رُكْن⁩»?", "options": ["pillar", "testimony", "prayer"], "answer": "pillar", "ans_en": "pillar"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «شَهَادَة»؟", "q_en": "What is the meaning of «⁨شَهَادَة⁩»?", "options": ["testimony", "prayer", "charity"], "answer": "testimony", "ans_en": "testimony"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «صَلَاة»؟", "q_en": "What is the meaning of «⁨صَلَاة⁩»?", "options": ["prayer", "charity", "fasting"], "answer": "prayer", "ans_en": "prayer"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «زَكَاة»؟", "q_en": "What is the meaning of «⁨زَكَاة⁩»?", "options": ["charity", "fasting", "pilgrimage"], "answer": "charity", "ans_en": "charity"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «صِيَام»؟", "q_en": "What is the meaning of «⁨صِيَام⁩»?", "options": ["fasting", "pilgrimage", "faith"], "answer": "fasting", "ans_en": "fasting"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «حَجّ»؟", "q_en": "What is the meaning of «⁨حَجّ⁩»?", "options": ["pilgrimage", "faith", "decree"], "answer": "pilgrimage", "ans_en": "pilgrimage"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «إِيمَان»؟", "q_en": "What is the meaning of «⁨إِيمَان⁩»?", "options": ["faith", "decree", "pillar"], "answer": "faith", "ans_en": "faith"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «قَدَر»؟", "q_en": "What is the meaning of «⁨قَدَر⁩»?", "options": ["decree", "pillar", "testimony"], "answer": "decree", "ans_en": "decree"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «رُكْن»؟", "q_en": "What is the meaning of «⁨رُكْن⁩»?", "options": ["pillar", "testimony", "prayer"], "answer": "pillar", "ans_en": "pillar"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «شَهَادَة»؟", "q_en": "What is the meaning of «⁨شَهَادَة⁩»?", "options": ["testimony", "prayer", "charity"], "answer": "testimony", "ans_en": "testimony"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «زَكَاة»؟", "q_en": "What is the meaning of «⁨زَكَاة⁩»?", "options": ["charity", "fasting", "pilgrimage"], "answer": "charity", "ans_en": "charity"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «إِيمَان»؟", "q_en": "What is the meaning of «⁨إِيمَان⁩»?", "options": ["faith", "decree", "pillar"], "answer": "faith", "ans_en": "faith"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «قَدَر»؟", "q_en": "What is the meaning of «⁨قَدَر⁩»?", "options": ["decree", "pillar", "testimony"], "answer": "decree", "ans_en": "decree"}]}, {"type": "meaning", "items": [{"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «رُكْن»؟", "options": ["pillar", "testimony", "prayer"], "answer": "pillar", "ans_en": "", "q_en": "What is the meaning of «⁨رُكْن⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «شَهَادَة»؟", "options": ["testimony", "prayer", "charity"], "answer": "testimony", "ans_en": "", "q_en": "What is the meaning of «⁨شَهَادَة⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «صَلَاة»؟", "options": ["prayer", "charity", "fasting"], "answer": "prayer", "ans_en": "", "q_en": "What is the meaning of «⁨صَلَاة⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «زَكَاة»؟", "options": ["charity", "fasting", "pilgrimage"], "answer": "charity", "ans_en": "", "q_en": "What is the meaning of «⁨زَكَاة⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «صِيَام»؟", "options": ["fasting", "pilgrimage", "faith"], "answer": "fasting", "ans_en": "", "q_en": "What is the meaning of «⁨صِيَام⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «حَجّ»؟", "options": ["pilgrimage", "faith", "decree"], "answer": "pilgrimage", "ans_en": "", "q_en": "What is the meaning of «⁨حَجّ⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «إِيمَان»؟", "options": ["faith", "decree", "pillar"], "answer": "faith", "ans_en": "", "q_en": "What is the meaning of «⁨إِيمَان⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «قَدَر»؟", "options": ["decree", "pillar", "testimony"], "answer": "decree", "ans_en": "", "q_en": "What is the meaning of «⁨قَدَر⁩»?"}]}, {"type": "first", "items": [{"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «رُكْن»؟", "options": ["ر", "ش", "ص"], "answer": "ر", "ans_en": "", "q_en": "Which letter does «⁨رُكْن⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «شَهَادَة»؟", "options": ["ش", "ص", "ز"], "answer": "ش", "ans_en": "", "q_en": "Which letter does «⁨شَهَادَة⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «زَكَاة»؟", "options": ["ز", "ص", "ح"], "answer": "ز", "ans_en": "", "q_en": "Which letter does «⁨زَكَاة⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «صِيَام»؟", "options": ["ص", "ح", "إ"], "answer": "ص", "ans_en": "", "q_en": "Which letter does «⁨صِيَام⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «حَجّ»؟", "options": ["ح", "إ", "ق"], "answer": "ح", "ans_en": "", "q_en": "Which letter does «⁨حَجّ⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «إِيمَان»؟", "options": ["إ", "ق", "ر"], "answer": "إ", "ans_en": "", "q_en": "Which letter does «⁨إِيمَان⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «قَدَر»؟", "options": ["ق", "ر", "ش"], "answer": "ق", "ans_en": "", "q_en": "Which letter does «⁨قَدَر⁩» begin with?"}]}, {"type": "last", "items": [{"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «زَكَاة»؟", "options": ["ة", "م", "ج"], "answer": "ة", "ans_en": "", "q_en": "Which letter does «⁨زَكَاة⁩» end with?"}, {"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «صِيَام»؟", "options": ["م", "ج", "ن"], "answer": "م", "ans_en": "", "q_en": "Which letter does «⁨صِيَام⁩» end with?"}, {"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «حَجّ»؟", "options": ["ج", "ن", "ر"], "answer": "ج", "ans_en": "", "q_en": "Which letter does «⁨حَجّ⁩» end with?"}, {"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «قَدَر»؟", "options": ["ر", "ن", "ة"], "answer": "ر", "ans_en": "", "q_en": "Which letter does «⁨قَدَر⁩» end with?"}]}, {"type": "count", "items": [{"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «رُكْن»؟", "options": ["3", "4", "5"], "answer": "3", "ans_en": "", "q_en": "How many letters are in «⁨رُكْن⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «زَكَاة»؟", "options": ["4", "2", "5"], "answer": "4", "ans_en": "", "q_en": "How many letters are in «⁨زَكَاة⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «صِيَام»؟", "options": ["4", "2", "3"], "answer": "4", "ans_en": "", "q_en": "How many letters are in «⁨صِيَام⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «حَجّ»؟", "options": ["2", "3", "5"], "answer": "2", "ans_en": "", "q_en": "How many letters are in «⁨حَجّ⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «قَدَر»؟", "options": ["3", "4", "5"], "answer": "3", "ans_en": "", "q_en": "How many letters are in «⁨قَدَر⁩»?"}]}, {"type": "match", "items": [{"type": "match", "level": "easy", "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).", "pairs": [["رُكْن", "pillar"], ["شَهَادَة", "testimony"], ["صَلَاة", "prayer"], ["زَكَاة", "charity"], ["صِيَام", "fasting"]], "q_en": "Match the word with its meaning."}, {"type": "match", "level": "hard", "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).", "pairs": [["حَجّ", "pilgrimage"], ["إِيمَان", "faith"], ["قَدَر", "decree"]], "q_en": "Match the word with its meaning."}]}, {"type": "order", "items": [{"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: أَرْكَانِ / مِنْ / رُكْنًا / أَنْكَرَ / وَمَنْ", "q_en": "Put the words in order to make this sentence: Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.", "answer": "وَمَنْ أَنْكَرَ رُكْنًا مِنْ أَرْكَانِ", "answer_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.", "ans_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْإِيمَانِ / أَرْكَانِ / مِنْ / رُكْنًا / أَنْكَرَ", "q_en": "Put the words in order to make this sentence: Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.", "answer": "أَنْكَرَ رُكْنًا مِنْ أَرْكَانِ الْإِيمَانِ", "answer_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.", "ans_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَقَدْ / الْإِيمَانِ / أَرْكَانِ / مِنْ / رُكْنًا", "q_en": "Put the words in order to make this sentence: Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.", "answer": "رُكْنًا مِنْ أَرْكَانِ الْإِيمَانِ فَقَدْ", "answer_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.", "ans_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … لَا / أَنْ / شَهَادَةِ / خَمْسٍ: / عَلَى", "q_en": "Put the words in order to make this sentence: He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.", "answer": "عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا", "answer_en": "He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.", "ans_en": "He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … إِلَهَ / لَا / أَنْ / شَهَادَةِ / خَمْسٍ:", "q_en": "Put the words in order to make this sentence: He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.", "answer": "خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ", "answer_en": "He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.", "ans_en": "He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … أَنْ / شَهَادَةِ / خَمْسٍ: / عَلَى / الْإِسْلَامُ", "q_en": "Put the words in order to make this sentence: He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.", "answer": "الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ", "answer_en": "He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.", "ans_en": "He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … إِلَّا / إِلَهَ / لَا / أَنْ / شَهَادَةِ", "q_en": "Put the words in order to make this sentence: He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.", "answer": "شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا", "answer_en": "He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.", "ans_en": "He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … شَهَادَةِ / خَمْسٍ: / عَلَى / الْإِسْلَامُ / بُنِيَ", "q_en": "Put the words in order to make this sentence: He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.", "answer": "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ", "answer_en": "He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.", "ans_en": "He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: صَدَقَةً / أُعْطِي / أَوْ / زَكَاةً / أُخْرِجُ", "q_en": "Put the words in order to make this sentence: I give zakat or charity from my allowance, and I share in feeding a fasting person.", "answer": "أُخْرِجُ زَكَاةً أَوْ أُعْطِي صَدَقَةً", "answer_en": "I give zakat or charity from my allowance, and I share in feeding a fasting person.", "ans_en": "I give zakat or charity from my allowance, and I share in feeding a fasting person."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … مِنْ / صَدَقَةً / أُعْطِي / أَوْ / زَكَاةً", "q_en": "Put the words in order to make this sentence: I give zakat or charity from my allowance, and I share in feeding a fasting person.", "answer": "زَكَاةً أَوْ أُعْطِي صَدَقَةً مِنْ", "answer_en": "I give zakat or charity from my allowance, and I share in feeding a fasting person.", "ans_en": "I give zakat or charity from my allowance, and I share in feeding a fasting person."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَمَلَائِكَتِهِ / بِاللَّهِ، / تُؤْمِنَ / أَنْ / الْإِيمَانُ", "q_en": "Put the words in order to make this sentence: Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad.", "answer": "الْإِيمَانُ أَنْ تُؤْمِنَ بِاللَّهِ، وَمَلَائِكَتِهِ", "answer_en": "Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad.", "ans_en": "Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَالْإِسْلَامُ / الْقَلْبِ، / فِي / أَصْلُهُ / فَالْإِيمَانُ", "q_en": "Put the words in order to make this sentence: Faith is rooted in the heart, while Islam is outward action; every Muslim is a believer, and faith grows with obedience.", "answer": "فَالْإِيمَانُ أَصْلُهُ فِي الْقَلْبِ، وَالْإِسْلَامُ", "answer_en": "Faith is rooted in the heart, while Islam is outward action; every Muslim is a believer, and faith grows with obedience.", "ans_en": "Faith is rooted in the heart, while Islam is outward action; every Muslim is a believer, and faith grows with obedience."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … خَرَجَ / فَقَدْ / الْإِيمَانِ / أَرْكَانِ / مِنْ", "q_en": "Put the words in order to make this sentence: Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.", "answer": "مِنْ أَرْكَانِ الْإِيمَانِ فَقَدْ خَرَجَ", "answer_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.", "ans_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … عَنِ / خَرَجَ / فَقَدْ / الْإِيمَانِ / أَرْكَانِ", "q_en": "Put the words in order to make this sentence: Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.", "answer": "أَرْكَانِ الْإِيمَانِ فَقَدْ خَرَجَ عَنِ", "answer_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.", "ans_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْإِيمَانِ / عَنِ / خَرَجَ / فَقَدْ / الْإِيمَانِ", "q_en": "Put the words in order to make this sentence: Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.", "answer": "الْإِيمَانِ فَقَدْ خَرَجَ عَنِ الْإِيمَانِ", "answer_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.", "ans_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَشَرِّهِ / خَيْرِهِ / وَالْقَدَرِ / الْآخِرِ، / وَالْيَوْمِ", "q_en": "Put the words in order to make this sentence: Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad.", "answer": "وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ خَيْرِهِ وَشَرِّهِ", "answer_en": "Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad.", "ans_en": "Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … خَيْرِهِ / وَالْقَدَرِ / الْآخِرِ، / وَالْيَوْمِ / وَرُسُلِهِ،", "q_en": "Put the words in order to make this sentence: Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad.", "answer": "وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ خَيْرِهِ", "answer_en": "Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad.", "ans_en": "Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَالْقَدَرِ / الْآخِرِ، / وَالْيَوْمِ / وَرُسُلِهِ، / وَكُتُبِهِ،", "q_en": "Put the words in order to make this sentence: Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad.", "answer": "وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ", "answer_en": "Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad.", "ans_en": "Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad."}]}, {"type": "letters", "items": [{"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …كْن  (pillar)", "answer": "ر", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? pillar"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رُ…ن  (pillar)", "answer": "ك", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? pillar"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رُكْ…  (pillar)", "answer": "ن", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? pillar"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لَاة  (prayer)", "answer": "ص", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? prayer"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَ…اة  (prayer)", "answer": "ل", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? prayer"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَلَ…ة  (prayer)", "answer": "ا", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? prayer"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَلَا…  (prayer)", "answer": "ة", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? prayer"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …كَاة  (charity)", "answer": "ز", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? charity"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ زَ…اة  (charity)", "answer": "ك", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? charity"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ زَكَ…ة  (charity)", "answer": "ا", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? charity"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ زَكَا…  (charity)", "answer": "ة", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? charity"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …يَام  (fasting)", "answer": "ص", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? fasting"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ صِ…ام  (fasting)", "answer": "ي", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? fasting"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ صِيَ…م  (fasting)", "answer": "ا", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? fasting"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ صِيَا…  (fasting)", "answer": "م", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? fasting"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …جّ  (pilgrimage)", "answer": "ح", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? pilgrimage"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ حَ…  (pilgrimage)", "answer": "ج", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? pilgrimage"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …دَر  (decree)", "answer": "ق", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? decree"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ قَ…ر  (decree)", "answer": "د", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? decree"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ قَدَ…  (decree)", "answer": "ر", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? decree"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …هَادَة  (testimony)", "answer": "ش", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? testimony"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَ…ادَة  (testimony)", "answer": "ه", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? testimony"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَهَ…دَة  (testimony)", "answer": "ا", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? testimony"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَهَا…ة  (testimony)", "answer": "د", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? testimony"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَهَادَ…  (testimony)", "answer": "ة", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? testimony"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …يمَان  (faith)", "answer": "إ", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? faith"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِ…مَان  (faith)", "answer": "ي", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? faith"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِي…ان  (faith)", "answer": "م", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? faith"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِيمَ…ن  (faith)", "answer": "ا", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? faith"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِيمَا…  (faith)", "answer": "ن", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? faith"}]}, {"type": "odd", "items": [{"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رُكْن / شَهَادَة / صَلَاة / عِبَادَة)", "options": ["رُكْن", "شَهَادَة", "صَلَاة", "عِبَادَة"], "answer": "عِبَادَة", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (شَهَادَة / صَلَاة / زَكَاة / خَلَقَ)", "options": ["شَهَادَة", "صَلَاة", "زَكَاة", "خَلَقَ"], "answer": "خَلَقَ", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (صَلَاة / زَكَاة / صِيَام / غَايَة)", "options": ["صَلَاة", "زَكَاة", "صِيَام", "غَايَة"], "answer": "غَايَة", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (زَكَاة / صِيَام / حَجّ / نِيَّة)", "options": ["زَكَاة", "صِيَام", "حَجّ", "نِيَّة"], "answer": "نِيَّة", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (صِيَام / حَجّ / إِيمَان / قَلْب)", "options": ["صِيَام", "حَجّ", "إِيمَان", "قَلْب"], "answer": "قَلْب", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (حَجّ / إِيمَان / قَدَر / لِسَان)", "options": ["حَجّ", "إِيمَان", "قَدَر", "لِسَان"], "answer": "لِسَان", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (إِيمَان / قَدَر / رُكْن / جَوَارِح)", "options": ["إِيمَان", "قَدَر", "رُكْن", "جَوَارِح"], "answer": "جَوَارِح", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (قَدَر / رُكْن / شَهَادَة / بِسْمَة)", "options": ["قَدَر", "رُكْن", "شَهَادَة", "بِسْمَة"], "answer": "بِسْمَة", "ans_en": "", "q_en": "Which word is not from this lesson?"}]}, {"type": "tf", "items": [{"type": "tf", "level": "easy", "q": "مَعْنَى «رُكْن» هُوَ pillar", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «رُكْن» هُوَ testimony", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «شَهَادَة» هُوَ testimony", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «شَهَادَة» هُوَ prayer", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «صَلَاة» هُوَ prayer", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «صَلَاة» هُوَ charity", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «زَكَاة» هُوَ charity", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «زَكَاة» هُوَ fasting", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «صِيَام» هُوَ fasting", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «صِيَام» هُوَ pilgrimage", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «حَجّ» هُوَ pilgrimage", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «حَجّ» هُوَ faith", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «إِيمَان» هُوَ faith", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «إِيمَان» هُوَ decree", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «قَدَر» هُوَ decree", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «قَدَر» هُوَ pillar", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «رُكْن» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «شَهَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «صَلَاة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «زَكَاة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «صِيَام» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «حَجّ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «إِيمَان» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «قَدَر» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "صَحّ أَمْ خَطَأٌ: أُخْرِجُ صِيَامً أَوْ أُعْطِي صَدَقَةً مِنْ مَصْرُوفِي، وَأُشَارِكُ فِي إِفْطَارِ صَائِمٍ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "صَحّ أَمْ خَطَأٌ: الْإِيمَانُ أَنْ تُؤْمِنَ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْرُكْنِ خَيْرِهِ وَشَرِّهِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}]}], "labels": {"fill": ["أَكْمِلِ الْفَرَاغَ", "Fill the blank"], "word": ["اخْتَرِ الْكَلِمَةَ", "Choose the word"], "meaning": ["مَعْنَى الْكَلِمَة", "Word meaning"], "first": ["الْحَرْفُ الْأَوَّل", "First letter"], "last": ["الْحَرْفُ الْأَخِير", "Last letter"], "count": ["عَدَدُ الْحُرُوف", "How many letters"], "match": ["صِلِ الْكَلِمَةَ بِمَعْنَاهَا", "Match"], "order": ["رَتِّبِ الْجُمْلَةَ", "Put it in order"], "letters": ["الْحَرْفُ النَّاقِصُ", "The missing letter"], "odd": ["الْكَلِمَةُ الدَّخِيلَةُ", "The odd one out"], "tf": ["صَحّ أَمْ خَطَأ", "True or false"]}, "levels": ["سَهْل", "مُتَوَسِّط", "صَعِيب"], "chars": ["Muhammad", "Mariam", "Grandpa", "Grandma"], "words": ["رُكْن", "شَهَادَة", "صَلَاة", "زَكَاة", "صِيَام", "حَجّ", "إِيمَان", "قَدَر"], "gloss": {"ركن": "pillar", "شهادة": "testimony", "صلاة": "prayer", "زكاة": "charity", "صيام": "fasting", "حج": "pilgrimage", "إيمان": "faith", "قدر": "decree"}, "audio": "/assets/arabic/audio/"};</script>
+<script>
+(function(){
+  var D=window.GAME_DATA;
+  var root=document.getElementById("games"), roundBox=document.getElementById("round");
+  var starsEl=document.getElementById("stars"), ptEl=document.getElementById("pts"), badgeEl=document.getElementById("badge");
+  var state={stars:0,pts:0,done:{},seen:{}}, cur=null;
+  var LV={easy:"Easy", hard:"Harder"};
+  var PICT={"worship":"\uD83D\uDD4C","created":"\uD83C\uDF0D","purpose":"\uD83C\uDFAF","intention":"\uD83D\uDCAD","heart":"\u2764\uFE0F","tongue":"\uD83D\uDC45","limbs":"\uD83D\uDD90","smile":"\uD83D\uDE0A","lord":"\uD83E\uDD32","creator":"\u2728"};
+  function norm(s){return (s||"").toString().toLowerCase().replace(/[\u064B-\u0652\u0670\u0640]/g,"")
+    .replace(/[\u0623\u0625\u0622]/g,"\u0627").replace(/\u0649/g,"\u064A").replace(/\u0629/g,"\u0647")
+    .replace(/[\u060C\u061B\u061F.,!?:]/g,"").replace(/\s+/g," ").trim();}
+  function bare(s){return (s||"").replace(/[\u064B-\u0652\u0670\u0640]/g,"");}
+  function stripAl(s){return norm(s).replace(/^ال/,"");}
+  function same(a,b){return norm(a)===norm(b)||stripAl(a)===stripAl(b);}
+  function right(a,q){return same(a,q.answer)||(q.ans_en&&norm(a)===norm(q.ans_en));}
+  function say(who,txt){document.getElementById("say").innerHTML="<b>"+who+"</b> says: "+txt;}
+  function upd(){
+    starsEl.textContent=state.stars; ptEl.textContent=state.pts;
+    var total=0, got=0;
+    D.games.forEach(function(g){total+=keysOf(g).length; got+=Object.keys(state.done[g.type]||{}).length;});
+    if(total&&got>=total){badgeEl.hidden=false; badgeEl.textContent="All games finished";}
+  }
+  function shuffled(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function glossOf(w){var k=bare(w||""); return D.gloss[k]||D.gloss[k.replace(/^ال/,"")]||"";}
+  function pict(q){var s=(q||"");for(var k in PICT){if(new RegExp("\\b"+k+"\\b","i").test(s))return PICT[k];}return "";}
+  function poolOf(g,k){return g.items.filter(function(it){return (it.level||"easy")===k;});}
+  function keysOf(g){var ks=[];["easy","hard"].forEach(function(k){if(poolOf(g,k).length)ks.push(k);});return ks;}
+  function qkey(q){return norm(q.q||"")+"|"+norm(q.answer||"");}
+  function roundFor(g,key){
+    var all=poolOf(g,key), sk=g.type+"|"+key, seen=state.seen[sk]||(state.seen[sk]={});
+    var fresh=all.filter(function(it){return !seen[qkey(it)];});
+    if(!fresh.length) return {qs:[],done:true};
+    var pick=shuffled(fresh).slice(0,6);
+    pick.forEach(function(it){seen[qkey(it)]=1;});
+    return {qs:pick,done:false,left:fresh.length-pick.length};
+  }
+  function choices(q,n){
+    var ans=q.answer, pool=(q.options||[]).filter(function(o){return norm(o)!==norm(ans);});
+    if(!pool.length) pool=(D.words||[]).filter(function(w){return norm(w)!==norm(ans);});
+    pool=shuffled(pool).slice(0,Math.max(0,n-1));
+    return shuffled([ans].concat(pool));
+  }
+  function optBtn(o){var g=glossOf(o);return '<button class="opt" data-v="'+String(o).replace(/"/g,"&quot;")+'">'+o+(g?'<span class="en">'+g+'</span>':'')+'</button>';}
+  function tile(g){
+    var ks=keysOf(g), done=state.done[g.type]||{}, pips="";
+    for(var l=0;l<ks.length;l++){pips+='<span class="pip '+(done[ks[l]]?"on":"")+'"></span>';}
+    var lab=D.labels[g.type];
+    var el=document.createElement("div");
+    el.className="tile";
+    el.innerHTML='<div class="nm">'+lab[1]+'</div><div class="pips">'+pips+'</div>';
+    el.onclick=function(){ start(g,0); };
+    return el;
+  }
+  function grid(){
+    root.innerHTML=""; roundBox.className="round"; root.style.display="";
+    D.games.forEach(function(g){ root.appendChild(tile(g)); });
+    say("Mariam","Pick a game and let's play.");
+  }
+  function start(g,idx){
+    var ks=keysOf(g); if(!ks.length) return;
+    idx=Math.min(idx,ks.length-1); var key=ks[idx];
+    var r=roundFor(g,key);
+    cur={g:g,idx:idx,key:key,easy:(key==="easy"),keys:ks,i:0,qs:r.qs,typing:false};
+    root.style.display="none"; roundBox.className="round on";
+    document.getElementById("rname").textContent=D.labels[g.type][1]+" · "+LV[key];
+    if(r.done){ levelDone(); return; }
+    draw();
+  }
+  function dots(){
+    var d=document.getElementById("dots"); d.innerHTML="";
+    cur.qs.forEach(function(_,i){var s=document.createElement("span");
+      s.className="dot "+(i<cur.i?"ok":(i===cur.i?"now":""));d.appendChild(s);});
+  }
+  function draw(){
+    dots();
+    var box=document.getElementById("qbox");
+    if(cur.i>=cur.qs.length){ finish(); return; }
+    var q=cur.qs[cur.i], t=cur.g.type, h="", pic=cur.easy?pict((q.q||"")+" "+(q.q_en||"")):"";
+    var qen=q.q_en?'<p class="qen">'+q.q_en+'</p>':"";
+    if(t==="fill"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar" id="sent">'+(q.q||"")+'</p>'+qen;
+      if(cur.typing){
+        h+='<input id="ans" type="text" autocomplete="off" aria-label="answer">'+
+           '<button class="btn" id="go">Check</button> <button class="btn ghost" id="hint">Hint</button>';
+      } else {
+        h+='<div class="opts">';
+        choices(q,cur.easy?3:4).forEach(function(o){h+=optBtn(o);});
+        h+='</div>';
+        if(!cur.easy) h+='<p style="margin:12px 0 0"><button class="btn ghost" id="typemode">Type the answer</button></p>';
+      }
+    } else if(t==="letters"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      var lans=q.answer, lo=shuffled(cur.g.items.map(function(i){return i.answer;}).filter(function(x){return norm(x)!==norm(lans);}));
+      var lo2=shuffled([lans].concat(lo.slice(0,cur.easy?2:3)));
+      h+='<div class="opts">'; lo2.forEach(function(o){h+='<button class="opt" data-v="'+o+'">'+o+'</button>';}); h+='</div>';
+    } else if(t==="word"||t==="odd"||t==="listen"||t==="meaning"||t==="first"||t==="last"||t==="count"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      if(t==="listen"){h+='<button class="btn ghost" id="play">Play the sound</button><div style="height:10px"></div>';}
+      var os=(t==="listen")?(q.options||[]):choices(q,cur.easy?3:4);
+      h+='<div class="opts">'; os.forEach(function(o){h+=optBtn(o);}); h+='</div>';
+    } else if(t==="tf"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen+
+        '<div class="opts"><button class="opt" data-v="\u0635\u062D">True</button>'+
+        '<button class="opt" data-v="\u062E\u0637\u0623">False</button></div>';
+    } else if(t==="order"){
+      var instr=(q.q||""), cut=instr.indexOf(":"), tail=instr;
+      if(cut>0){ tail=instr.slice(cut+1); }
+      var words=(tail.indexOf("/")>=0)? tail.split("/").map(function(w){return w.trim();}).filter(Boolean)
+                                       : (q.answer||"").split(/\s+/).filter(Boolean);
+      h='<p class="qar">Put the words in order to make a sentence:</p>'+qen+'<div class="build" id="build"></div><div class="chips">';
+      shuffled(words).forEach(function(w){h+='<span class="chip" data-w="'+w+'">'+w+'</span>';});
+      h+='</div>';
+    } else if(t==="match"){
+      var pairs=(q.pairs||[]).slice();
+      if(cur.easy) pairs=pairs.slice(0,3);
+      h='<p class="qar">'+(q.prompt_ar||"")+'</p>'+(q.q_en?'<p class="qen">'+q.q_en+'</p>':'')+'<div class="match"><ul>';
+      pairs.forEach(function(p,i){h+='<li class="ar" data-side="a" data-pair="'+i+'">'+p[0]+'</li>';});
+      h+='</ul><ul>';
+      shuffled(pairs.map(function(p,i){return {en:p[1],i:i};})).forEach(function(p){h+='<li data-side="b" data-pair="'+p.i+'">'+p.en+'</li>';});
+      h+='</ul></div>';
+    }
+    h+='<p class="fb" id="fb"></p>';
+    box.innerHTML=h;
+    bind(q,t);
+    say(D.chars[cur.i%D.chars.length], cur.easy?"Choose the right answer.":"Think, then choose.");
+  }
+  function reveal(q,ok){
+    var s=document.getElementById("sent");
+    if(s&&q&&q.q){ s.innerHTML=(q.q||"").replace(/_{3,}/,'<b class="blankfill'+(ok?"":" bad")+'">'+(q.answer||"")+'</b>'); }
+    var b=document.getElementById("build");
+    if(b&&cur&&cur.g.type==="order"&&q&&q.answer){ b.innerHTML='<b class="blankfill'+(ok?"":" bad")+'">'+q.answer+'</b>'; }
+  }
+  function good(msg,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb ok"; fb.innerHTML="Mashallah! "+(msg||"")+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,true);
+    state.stars++; state.pts+=10; upd();
+    setTimeout(next,3600);
+  }
+  function bad(r2,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb no"; fb.innerHTML="Correct: "+r2+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,false);
+    setTimeout(next,4200);
+  }
+  function next(){ cur.i++; draw(); }
+  function bind(q,t){
+    var go=document.getElementById("go");
+    if(go) go.onclick=function(){
+      var v=document.getElementById("ans").value;
+      right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+    };
+    var hint=document.getElementById("hint");
+    if(hint) hint.onclick=function(){ say("Grandpa","First letter: "+bare(q.answer).charAt(0)); };
+    var tm=document.getElementById("typemode");
+    if(tm) tm.onclick=function(){ cur.typing=true; draw(); };
+    var play=document.getElementById("play");
+    if(play) play.onclick=function(){ if(!q.audio){say("Grandpa","No recording yet.");return;}
+      var a=new Audio(D.audio+q.audio); a.play().catch(function(){say("Grandpa","No recording yet.");}); };
+    [].forEach.call(document.querySelectorAll(".opt"),function(b){
+      b.onclick=function(){
+        if(b.classList.contains("done")) return;
+        var v=b.dataset.v||b.childNodes[0].nodeValue||b.textContent;
+        if(t==="tf"){ same(v,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); return; }
+        right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+      };
+    });
+    var build=document.getElementById("build");
+    var total=(q.answer||"").split(/\s+/).filter(Boolean).length;
+    [].forEach.call(document.querySelectorAll(".chip"),function(c){
+      c.onclick=function(){ if(c.classList.contains("used"))return; c.classList.add("used");
+        build.textContent=(build.textContent+" "+c.dataset.w).trim();
+        if(build.textContent.split(/\s+/).filter(Boolean).length>=total){
+          setTimeout(function(){ same(build.textContent,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); },150);
+        }
+      };
+    });
+    var selA=null, selB=null;
+    [].forEach.call(document.querySelectorAll(".match li"),function(li){
+      li.onclick=function(){
+        if(li.classList.contains("done"))return;
+        if(!li.classList.contains("sel")){ li.classList.add("sel");
+          if(li.dataset.side==="a"){ if(selA)selA.classList.remove("sel"); selA=li; } else { if(selB)selB.classList.remove("sel"); selB=li; }
+        } else { li.classList.remove("sel"); if(li.dataset.side==="a")selA=null; else selB=null; return; }
+        if(selA&&selB){
+          if(selA.dataset.pair===selB.dataset.pair){ selA.classList.add("done"); selB.classList.add("done");
+            selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            if(document.querySelectorAll(".match li:not(.done)").length===0) good("",""); }
+          else { selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            var fb=document.getElementById("fb"); fb.className="fb no"; fb.textContent="Try again."; }
+        }
+      };
+    });
+  }
+  function levelDone(){
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">You have answered every question in this level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ state.seen[cur.g.type+"|"+cur.key]={}; start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    say("Muhammad","You finished this level. Try another game.");
+  }
+  function finish(){
+    var key=cur.g.type; state.done[key]=state.done[key]||{}; state.done[key][cur.key]=1;
+    upd();
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">Well done! You finished the level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    if(cur.idx+1<cur.keys.length){ box.innerHTML+='<p class="fb ok">A new level has opened: '+LV[cur.keys[cur.idx+1]]+'</p>'; }
+    say("Muhammad","Mashallah!");
+  }
+  document.getElementById("rback").onclick=grid;
+  grid(); upd();
+})();
+</script>
+</body></html>

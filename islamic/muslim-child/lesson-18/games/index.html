@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repentance and Seeking Forgiveness — Games</title>
+<link rel="stylesheet" href="/assets/pages.css">
+<style>@font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
+
+:root{--teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddc9;--ok:#0b6b52;--no:#b4423a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helvetica,sans-serif}
+.book{max-width:900px;margin:0 auto;padding:20px 4% 70px}
+.crumb{font-size:14px;color:#6b7a72;margin:0 0 10px}
+.crumb a{color:var(--ok);text-decoration:none;font-weight:bold}
+h1{font-size:clamp(23px,5vw,30px);color:var(--teal);margin:0 0 2px;unicode-bidi:plaintext}
+h1 .ar{display:block;font-family:"Scheherazade New",serif;font-size:clamp(24px,6vw,32px);color:var(--ok);direction:rtl}
+.hud{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#fffdf6;border:2px solid var(--line);
+  border-radius:14px;padding:10px 14px;margin:14px 0}
+.hud .star{color:var(--gold);font-size:20px}
+.hud .pt{font-weight:bold;color:var(--teal)}
+.hud .badge{margin-inline-start:auto;background:var(--teal);color:var(--gold);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:bold}
+.hud .badge[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.tile{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px;cursor:pointer;text-align:right}
+.tile:hover{border-color:var(--gold)}
+.tile .nm{font-family:"Scheherazade New",serif;font-size:23px;color:var(--teal);direction:rtl;line-height:1.5}
+.tile .en{font-size:13px;color:var(--ink2)}
+.pips{display:flex;gap:6px;margin-top:8px}
+.pip{width:26px;height:8px;border-radius:999px;background:#e6dfc9}
+.pip.on{background:var(--ok)}
+.pip.now{background:var(--gold)}
+.round{display:none}
+.round.on{display:block}
+.topbar{display:flex;align-items:center;gap:10px;margin:0 0 10px;flex-wrap:wrap}
+.back{background:#fff;border:2px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:15px;color:var(--teal);font-weight:bold}
+.dots{display:flex;gap:5px;margin-inline-start:auto}
+.dot{width:10px;height:10px;border-radius:50%;background:#e6dfc9}
+.dot.ok{background:var(--ok)}.dot.now{background:var(--gold)}
+.bubble{display:flex;gap:10px;align-items:flex-start;background:#eef3ee;border-radius:14px;padding:10px 14px;margin:0 0 14px}
+.bubble b{color:var(--teal)}
+.bubble .say{font-size:15px}
+.card{background:#fffdf6;border:2px solid var(--line);border-radius:16px;padding:16px}
+.qar{font-family:"Scheherazade New",serif;font-size:clamp(21px,5vw,26px);line-height:1.9;direction:rtl;text-align:right;margin:0 0 12px}
+input[type=text]{width:100%;font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;padding:10px 12px;
+  border:2px solid var(--line);border-radius:10px;background:#fff;margin:0 0 10px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.opt:hover{border-color:var(--gold)}
+.opt.ok{background:#e7f4ec;border-color:var(--ok)}
+.opt.no{background:#fbeceb;border-color:var(--no)}
+.btn{background:var(--teal);color:var(--gold);border:2px solid var(--teal);border-radius:12px;padding:10px 18px;font-size:16px;font-weight:bold;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--teal)}
+.fb{font-size:16px;font-weight:bold;margin:10px 0 0}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+.fb .en{display:block;font-size:14px;font-weight:normal;color:var(--ink2);margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.bubble .say,.fb,#rname,.build,.chips{unicode-bidi:plaintext}
+.qen{unicode-bidi:isolate;font-size:14px;color:#5f6b64;margin:-6px 0 12px;direction:ltr;text-align:right;font-family:system-ui,sans-serif}
+.blankfill{color:#1f7a4d;border-bottom:2px solid #1f7a4d;padding:0 2px}
+.blankfill.bad{color:#b23b2e;border-bottom-color:#b23b2e}
+.opt .en{display:block;font-size:12px;color:#6b7a72;direction:ltr;text-align:right}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.chip{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;font-family:"Scheherazade New",serif;font-size:20px}
+.chip.used{opacity:.35}
+.build{min-height:52px;border:2px dashed #d8cfae;border-radius:12px;padding:8px 12px;margin:0 0 10px;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right;background:#fff}
+.match{display:flex;gap:16px;flex-wrap:wrap}
+.match ul{list-style:none;margin:0;padding:0;flex:1 1 180px}
+.match li{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;margin:0 0 8px;cursor:pointer;font-size:18px}
+.match li.ar{font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.match li.sel{border-color:var(--gold)}
+.match li.done{background:#e7f4ec;border-color:var(--ok);cursor:default}
+.pop{position:fixed;inset:0;background:rgba(9,43,36,.55);display:none;align-items:center;justify-content:center;padding:20px}
+.pop.on{display:flex}
+.pop .box{background:#fffdf6;border-radius:20px;padding:26px;text-align:center;max-width:420px}
+.pop h3{margin:0 0 6px;color:var(--teal);font-size:22px}
+.pop .big{font-size:40px;color:var(--gold)}
+</style>
+</head>
+<body>
+<main class="book">
+<p class="crumb"><a href="/islamic/muslim-child/">What a Muslim Child Must Know</a> &rsaquo; <a href="/islamic/muslim-child/lesson-18/">Repentance and Seeking Forgiveness</a> &rsaquo; Games</p>
+<h1>Repentance and Seeking Forgiveness<span class="ar">Games</span></h1>
+<div class="hud"><span class="star">★</span><span class="pt" id="stars">0</span><span>Stars</span><span class="pt" id="pts">0</span><span>Points</span><span class="badge" id="badge" hidden></span></div>
+<div class="bubble"><span>💬</span><span class="say" id="say"></span></div>
+<div class="grid" id="games"></div>
+<div class="round" id="round"><div class="topbar"><button class="back" id="rback">&#8592; All games</button><span id="rname"></span><span class="dots" id="dots"></span></div><div class="card" id="qbox"></div></div>
+<p class="crumb"><a href="/islamic/muslim-child/lesson-18/">&#8592; Back</a></p>
+</main>
+<script>window.GAME_DATA={"games": [{"type": "fill", "items": [{"type": "fill", "level": "hard", "q": "وَاللَّهُ يَقْبَلُ ______ عِبَادِهِ مَا لَمْ تَطْلُعِ الشَّمْسُ مِنْ مَغْرِبِهَا، وَمَا لَمْ يُغَرْغِرِ الْعَبْدُ.", "q_en": "Complete the sentence: Allah accepts His servants’ ______ until the sun rises from the west, and until a person’s soul reaches his throat.", "answer": "تَوْبَةَ", "answer_en": "repentance", "ans_en": "repentance"}, {"type": "fill", "level": "hard", "q": "وَالنَّدَمُ أَوَّلُ التَّوْبَةِ، قَالَ ﷺ: النَّدَمُ ______، فَمَنْ نَدِمَ فَقَدْ رَجَعَ.", "q_en": "Complete the sentence: Regret is the beginning of ______; the Prophet ﷺ said: regret is repentance, so whoever regrets has returned.", "answer": "تَوْبَةٌ", "answer_en": "repentance", "ans_en": "repentance"}, {"type": "fill", "level": "hard", "q": "أَنْ أَتْرُكَ الذَّنْبَ فَوْرًا، فَلَا ______ مَعَ الْإِصْرَارِ.", "q_en": "Complete the sentence: To leave the sin at once, for there is no ______ while persisting.", "answer": "تَوْبَةَ", "answer_en": "repentance", "ans_en": "repentance"}, {"type": "fill", "level": "hard", "q": "الِ______ طَلَبُ الْمَغْفِرَةِ بِاللِّسَانِ مَعَ صِدْقِ الْقَلْبِ، وَأَقْصَرُهُ: أَسْتَغْفِرُ اللَّهَ.", "q_en": "Complete the sentence: ______ is asking it with the tongue while the heart is sincere; the shortest form is: I seek Allah’s forgiveness.", "answer": "اسْتِغْفَارُ", "answer_en": "seeking forgiveness", "ans_en": "seeking forgiveness"}, {"type": "fill", "level": "hard", "q": "وَأُكْثِرُ مِنَ الِ______ فِي يَوْمِي، فَهُوَ بَابُ الرِّزْقِ وَالْفَرَجِ، وَقَدْ أَمَرَنَا اللَّهُ بِهِ.", "q_en": "Complete the sentence: I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it.", "answer": "اسْتِغْفَارِ", "answer_en": "seeking forgiveness", "ans_en": "seeking forgiveness"}, {"type": "fill", "level": "hard", "q": "لَا، التَّوْبَةُ تَرْكُ الذَّنْبِ، وَالِ______ مَعَ الْإِصْرَارِ لَا يَنْفَعُ.", "q_en": "Complete the sentence: No; repentance is leaving the sin, and ______ while persisting does not help.", "answer": "اسْتِغْفَارُ", "answer_en": "seeking forgiveness", "ans_en": "seeking forgiveness"}, {"type": "fill", "level": "hard", "q": "التَّوْبَةُ ______ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ، وَتَرْكُ الْخَطَأِ لَا خَوْفًا مِنَ النَّاسِ بَلْ حُبًّا لِلَّهِ.", "q_en": "Complete the sentence: Repentance is ______ from sin to obeying Allah, leaving the wrong not out of fear of people but out of love for Allah.", "answer": "رُجُوعٌ", "answer_en": "return", "ans_en": "return"}, {"type": "fill", "level": "hard", "q": "وَلَا نَقُولُ: ______ي كَبِيرٌ لَا يُغْفَرُ، فَاللَّهُ يَغْفِرُ الذُّنُوبَ جَمِيعًا لِمَنْ تَابَ.", "q_en": "Complete the sentence: We do not say: my ______ is too big to be forgiven, for Allah forgives all sins for whoever repents.", "answer": "ذَنْبِ", "answer_en": "sin", "ans_en": "sin"}, {"type": "fill", "level": "hard", "q": "وَلَا أَعُودُ إِلَى الذَّنْبِ ثَانِيَةً، وَإِنْ عُدْتُ أَتُوبُ مَرَّةً أُخْرَى وَلَا أَيْأَسُ مِنْ ______ اللَّهِ.", "q_en": "Complete the sentence: I do not return to the sin again; and if I do, I repent once more and never despair of Allah’s ______.", "answer": "رَحْمَةِ", "answer_en": "mercy", "ans_en": "mercy"}]}, {"type": "word", "items": [{"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «repentance»؟", "options": ["تَوْبَة", "اسْتِغْفَار", "نَدَم"], "answer": "تَوْبَة", "ans_en": "repentance", "q_en": "Which word means «repentance»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «seeking forgiveness»؟", "options": ["اسْتِغْفَار", "نَدَم", "إِقْلَاع"], "answer": "اسْتِغْفَار", "ans_en": "seeking forgiveness", "q_en": "Which word means «seeking forgiveness»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «regret»؟", "options": ["نَدَم", "إِقْلَاع", "رُجُوع"], "answer": "نَدَم", "ans_en": "regret", "q_en": "Which word means «regret»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «desisting»؟", "options": ["إِقْلَاع", "رُجُوع", "ذَنْب"], "answer": "إِقْلَاع", "ans_en": "desisting", "q_en": "Which word means «desisting»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «return»؟", "options": ["رُجُوع", "ذَنْب", "رَحْمَة"], "answer": "رُجُوع", "ans_en": "return", "q_en": "Which word means «return»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «sin»؟", "options": ["ذَنْب", "رَحْمَة", "غُفْرَان"], "answer": "ذَنْب", "ans_en": "sin", "q_en": "Which word means «sin»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «mercy»؟", "options": ["رَحْمَة", "غُفْرَان", "تَوْبَة"], "answer": "رَحْمَة", "ans_en": "mercy", "q_en": "Which word means «mercy»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «forgiveness»؟", "options": ["غُفْرَان", "تَوْبَة", "اسْتِغْفَار"], "answer": "غُفْرَان", "ans_en": "forgiveness", "q_en": "Which word means «forgiveness»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: وَاللَّهُ يَقْبَلُ ______ عِبَادِهِ مَا لَمْ تَطْلُعِ الشَّمْسُ مِنْ مَغْرِبِهَا، وَمَا لَمْ يُغَرْغِرِ الْعَبْدُ.", "options": ["تَوْبَة", "اسْتِغْفَار", "نَدَم"], "answer": "تَوْبَة", "ans_en": "repentance", "q_en": "Which word means «repentance»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: الِ______ طَلَبُ الْمَغْفِرَةِ بِاللِّسَانِ مَعَ صِدْقِ الْقَلْبِ، وَأَقْصَرُهُ: أَسْتَغْفِرُ اللَّهَ.", "options": ["اسْتِغْفَار", "نَدَم", "إِقْلَاع"], "answer": "اسْتِغْفَار", "ans_en": "seeking forgiveness", "q_en": "Which word means «seeking forgiveness»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: التَّوْبَةُ ______ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ، وَتَرْكُ الْخَطَأِ لَا خَوْفًا مِنَ النَّاسِ بَلْ حُبًّا لِلَّهِ.", "options": ["رُجُوع", "ذَنْب", "رَحْمَة"], "answer": "رُجُوع", "ans_en": "return", "q_en": "Which word means «return»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: وَلَا نَقُولُ: ______ي كَبِيرٌ لَا يُغْفَرُ، فَاللَّهُ يَغْفِرُ الذُّنُوبَ جَمِيعًا لِمَنْ تَابَ.", "options": ["ذَنْب", "رَحْمَة", "غُفْرَان"], "answer": "ذَنْب", "ans_en": "sin", "q_en": "Which word means «sin»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: وَلَا أَعُودُ إِلَى الذَّنْبِ ثَانِيَةً، وَإِنْ عُدْتُ أَتُوبُ مَرَّةً أُخْرَى وَلَا أَيْأَسُ مِنْ ______ اللَّهِ.", "options": ["رَحْمَة", "غُفْرَان", "تَوْبَة"], "answer": "رَحْمَة", "ans_en": "mercy", "q_en": "Which word means «mercy»?"}, {"type": "word", "level": "hard", "q": "مَا هِيَ التَّوْبَةُ؟", "options": ["الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ.", "النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ.", "تَرْكُ الذَّنْبِ، وَالنَّدَمُ، وَالْعَزْمُ عَلَى عَدَمِ الْعَوْدِ، وَرَدُّ الْحُقُوقِ."], "answer": "الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَا أَوَّلُ التَّوْبَةِ؟", "options": ["النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ.", "الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ.", "تَرْكُ الذَّنْبِ، وَالنَّدَمُ، وَالْعَزْمُ عَلَى عَدَمِ الْعَوْدِ، وَرَدُّ الْحُقُوقِ."], "answer": "النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَا شُرُوطُ التَّوْبَةِ؟", "options": ["تَرْكُ الذَّنْبِ، وَالنَّدَمُ، وَالْعَزْمُ عَلَى عَدَمِ الْعَوْدِ، وَرَدُّ الْحُقُوقِ.", "الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ.", "النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ."], "answer": "تَرْكُ الذَّنْبِ، وَالنَّدَمُ، وَالْعَزْمُ عَلَى عَدَمِ الْعَوْدِ، وَرَدُّ الْحُقُوقِ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَا مَعْنَى الِاسْتِغْفَارِ؟", "options": ["طَلَبُ الْمَغْفِرَةِ مِنَ اللَّهِ بِاللِّسَانِ مَعَ صِدْقِ الْقَلْبِ.", "الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ.", "النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ."], "answer": "طَلَبُ الْمَغْفِرَةِ مِنَ اللَّهِ بِاللِّسَانِ مَعَ صِدْقِ الْقَلْبِ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَا أَفْضَلُ أَوْقَاتِ الِاسْتِغْفَارِ؟", "options": ["السَّحَرُ قَبْلَ الْفَجْرِ، وَبَعْدَ الْخَطَأِ فَوْرًا، وَبَعْدَ الْمَجْلِسِ.", "الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ.", "النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ."], "answer": "السَّحَرُ قَبْلَ الْفَجْرِ، وَبَعْدَ الْخَطَأِ فَوْرًا، وَبَعْدَ الْمَجْلِسِ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "هَلْ يُقْبَلُ الِاسْتِغْفَارُ مَعَ الْإِصْرَارِ عَلَى الذَّنْبِ؟", "options": ["لَا، التَّوْبَةُ تَرْكُ الذَّنْبِ، وَالِاسْتِغْفَارُ مَعَ الْإِصْرَارِ لَا يَنْفَعُ.", "الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ.", "النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ."], "answer": "لَا، التَّوْبَةُ تَرْكُ الذَّنْبِ، وَالِاسْتِغْفَارُ مَعَ الْإِصْرَارِ لَا يَنْفَعُ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَاذَا نَقُولُ إِذَا كَانَ الذَّنْبُ فِي حَقِّ إِنْسَانٍ؟", "options": ["نَرُدُّ حَقَّهُ وَنَعْتَذِرُ إِلَيْهِ، ثُمَّ نَسْتَغْفِرُ اللَّهَ.", "الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ.", "النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ."], "answer": "نَرُدُّ حَقَّهُ وَنَعْتَذِرُ إِلَيْهِ، ثُمَّ نَسْتَغْفِرُ اللَّهَ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «تَوْبَة»؟", "q_en": "What is the meaning of «⁨تَوْبَة⁩»?", "options": ["repentance", "seeking forgiveness", "regret"], "answer": "repentance", "ans_en": "repentance"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «اسْتِغْفَار»؟", "q_en": "What is the meaning of «⁨اسْتِغْفَار⁩»?", "options": ["seeking forgiveness", "regret", "desisting"], "answer": "seeking forgiveness", "ans_en": "seeking forgiveness"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «نَدَم»؟", "q_en": "What is the meaning of «⁨نَدَم⁩»?", "options": ["regret", "desisting", "return"], "answer": "regret", "ans_en": "regret"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «إِقْلَاع»؟", "q_en": "What is the meaning of «⁨إِقْلَاع⁩»?", "options": ["desisting", "return", "sin"], "answer": "desisting", "ans_en": "desisting"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «رُجُوع»؟", "q_en": "What is the meaning of «⁨رُجُوع⁩»?", "options": ["return", "sin", "mercy"], "answer": "return", "ans_en": "return"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «ذَنْب»؟", "q_en": "What is the meaning of «⁨ذَنْب⁩»?", "options": ["sin", "mercy", "forgiveness"], "answer": "sin", "ans_en": "sin"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «رَحْمَة»؟", "q_en": "What is the meaning of «⁨رَحْمَة⁩»?", "options": ["mercy", "forgiveness", "repentance"], "answer": "mercy", "ans_en": "mercy"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «غُفْرَان»؟", "q_en": "What is the meaning of «⁨غُفْرَان⁩»?", "options": ["forgiveness", "repentance", "seeking forgiveness"], "answer": "forgiveness", "ans_en": "forgiveness"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «تَوْبَة»؟", "q_en": "What is the meaning of «⁨تَوْبَة⁩»?", "options": ["repentance", "seeking forgiveness", "regret"], "answer": "repentance", "ans_en": "repentance"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «اسْتِغْفَار»؟", "q_en": "What is the meaning of «⁨اسْتِغْفَار⁩»?", "options": ["seeking forgiveness", "regret", "desisting"], "answer": "seeking forgiveness", "ans_en": "seeking forgiveness"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «رُجُوع»؟", "q_en": "What is the meaning of «⁨رُجُوع⁩»?", "options": ["return", "sin", "mercy"], "answer": "return", "ans_en": "return"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «ذَنْب»؟", "q_en": "What is the meaning of «⁨ذَنْب⁩»?", "options": ["sin", "mercy", "forgiveness"], "answer": "sin", "ans_en": "sin"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «رَحْمَة»؟", "q_en": "What is the meaning of «⁨رَحْمَة⁩»?", "options": ["mercy", "forgiveness", "repentance"], "answer": "mercy", "ans_en": "mercy"}]}, {"type": "meaning", "items": [{"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «تَوْبَة»؟", "options": ["repentance", "seeking forgiveness", "regret"], "answer": "repentance", "ans_en": "", "q_en": "What is the meaning of «⁨تَوْبَة⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «اسْتِغْفَار»؟", "options": ["seeking forgiveness", "regret", "desisting"], "answer": "seeking forgiveness", "ans_en": "", "q_en": "What is the meaning of «⁨اسْتِغْفَار⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «نَدَم»؟", "options": ["regret", "desisting", "return"], "answer": "regret", "ans_en": "", "q_en": "What is the meaning of «⁨نَدَم⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «إِقْلَاع»؟", "options": ["desisting", "return", "sin"], "answer": "desisting", "ans_en": "", "q_en": "What is the meaning of «⁨إِقْلَاع⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «رُجُوع»؟", "options": ["return", "sin", "mercy"], "answer": "return", "ans_en": "", "q_en": "What is the meaning of «⁨رُجُوع⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «ذَنْب»؟", "options": ["sin", "mercy", "forgiveness"], "answer": "sin", "ans_en": "", "q_en": "What is the meaning of «⁨ذَنْب⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «رَحْمَة»؟", "options": ["mercy", "forgiveness", "repentance"], "answer": "mercy", "ans_en": "", "q_en": "What is the meaning of «⁨رَحْمَة⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «غُفْرَان»؟", "options": ["forgiveness", "repentance", "seeking forgiveness"], "answer": "forgiveness", "ans_en": "", "q_en": "What is the meaning of «⁨غُفْرَان⁩»?"}]}, {"type": "first", "items": [{"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «تَوْبَة»؟", "options": ["ت", "ا", "ن"], "answer": "ت", "ans_en": "", "q_en": "Which letter does «⁨تَوْبَة⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «اسْتِغْفَار»؟", "options": ["ا", "ن", "إ"], "answer": "ا", "ans_en": "", "q_en": "Which letter does «⁨اسْتِغْفَار⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نَدَم»؟", "options": ["ن", "إ", "ر"], "answer": "ن", "ans_en": "", "q_en": "Which letter does «⁨نَدَم⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «إِقْلَاع»؟", "options": ["إ", "ر", "ذ"], "answer": "إ", "ans_en": "", "q_en": "Which letter does «⁨إِقْلَاع⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «ذَنْب»؟", "options": ["ذ", "ر", "غ"], "answer": "ذ", "ans_en": "", "q_en": "Which letter does «⁨ذَنْب⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «رَحْمَة»؟", "options": ["ر", "غ", "ت"], "answer": "ر", "ans_en": "", "q_en": "Which letter does «⁨رَحْمَة⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «غُفْرَان»؟", "options": ["غ", "ت", "ا"], "answer": "غ", "ans_en": "", "q_en": "Which letter does «⁨غُفْرَان⁩» begin with?"}]}, {"type": "last", "items": [{"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «تَوْبَة»؟", "options": ["ة", "ر", "م"], "answer": "ة", "ans_en": "", "q_en": "Which letter does «⁨تَوْبَة⁩» end with?"}, {"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «اسْتِغْفَار»؟", "options": ["ر", "م", "ع"], "answer": "ر", "ans_en": "", "q_en": "Which letter does «⁨اسْتِغْفَار⁩» end with?"}, {"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «رُجُوع»؟", "options": ["ع", "ب", "ة"], "answer": "ع", "ans_en": "", "q_en": "Which letter does «⁨رُجُوع⁩» end with?"}, {"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «ذَنْب»؟", "options": ["ب", "ة", "ن"], "answer": "ب", "ans_en": "", "q_en": "Which letter does «⁨ذَنْب⁩» end with?"}, {"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «غُفْرَان»؟", "options": ["ن", "ة", "ر"], "answer": "ن", "ans_en": "", "q_en": "Which letter does «⁨غُفْرَان⁩» end with?"}]}, {"type": "count", "items": [{"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «تَوْبَة»؟", "options": ["4", "3", "5"], "answer": "4", "ans_en": "", "q_en": "How many letters are in «⁨تَوْبَة⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «اسْتِغْفَار»؟", "options": ["7", "3", "4"], "answer": "7", "ans_en": "", "q_en": "How many letters are in «⁨اسْتِغْفَار⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «نَدَم»؟", "options": ["3", "4", "5"], "answer": "3", "ans_en": "", "q_en": "How many letters are in «⁨نَدَم⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «إِقْلَاع»؟", "options": ["5", "3", "4"], "answer": "5", "ans_en": "", "q_en": "How many letters are in «⁨إِقْلَاع⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «رُجُوع»؟", "options": ["4", "3", "5"], "answer": "4", "ans_en": "", "q_en": "How many letters are in «⁨رُجُوع⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «ذَنْب»؟", "options": ["3", "4", "5"], "answer": "3", "ans_en": "", "q_en": "How many letters are in «⁨ذَنْب⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «رَحْمَة»؟", "options": ["4", "5", "7"], "answer": "4", "ans_en": "", "q_en": "How many letters are in «⁨رَحْمَة⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «غُفْرَان»؟", "options": ["5", "3", "4"], "answer": "5", "ans_en": "", "q_en": "How many letters are in «⁨غُفْرَان⁩»?"}]}, {"type": "match", "items": [{"type": "match", "level": "easy", "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).", "pairs": [["تَوْبَة", "repentance"], ["اسْتِغْفَار", "seeking forgiveness"], ["نَدَم", "regret"], ["إِقْلَاع", "desisting"], ["رُجُوع", "return"]], "q_en": "Match the word with its meaning."}, {"type": "match", "level": "hard", "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).", "pairs": [["ذَنْب", "sin"], ["رَحْمَة", "mercy"], ["غُفْرَان", "forgiveness"]], "q_en": "Match the word with its meaning."}]}, {"type": "order", "items": [{"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: مَا / عِبَادِهِ / تَوْبَةَ / يَقْبَلُ / وَاللَّهُ", "q_en": "Put the words in order to make this sentence: Allah accepts His servants’ repentance until the sun rises from the west, and until a person’s soul reaches his throat.", "answer": "وَاللَّهُ يَقْبَلُ تَوْبَةَ عِبَادِهِ مَا", "answer_en": "Allah accepts His servants’ repentance until the sun rises from the west, and until a person’s soul reaches his throat.", "ans_en": "Allah accepts His servants’ repentance until the sun rises from the west, and until a person’s soul reaches his throat."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … لَمْ / مَا / عِبَادِهِ / تَوْبَةَ / يَقْبَلُ", "q_en": "Put the words in order to make this sentence: Allah accepts His servants’ repentance until the sun rises from the west, and until a person’s soul reaches his throat.", "answer": "يَقْبَلُ تَوْبَةَ عِبَادِهِ مَا لَمْ", "answer_en": "Allah accepts His servants’ repentance until the sun rises from the west, and until a person’s soul reaches his throat.", "ans_en": "Allah accepts His servants’ repentance until the sun rises from the west, and until a person’s soul reaches his throat."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … تَطْلُعِ / لَمْ / مَا / عِبَادِهِ / تَوْبَةَ", "q_en": "Put the words in order to make this sentence: Allah accepts His servants’ repentance until the sun rises from the west, and until a person’s soul reaches his throat.", "answer": "تَوْبَةَ عِبَادِهِ مَا لَمْ تَطْلُعِ", "answer_en": "Allah accepts His servants’ repentance until the sun rises from the west, and until a person’s soul reaches his throat.", "ans_en": "Allah accepts His servants’ repentance until the sun rises from the west, and until a person’s soul reaches his throat."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: مَعَ / بِاللِّسَانِ / الْمَغْفِرَةِ / طَلَبُ / الِاسْتِغْفَارُ", "q_en": "Put the words in order to make this sentence: Seeking forgiveness is asking it with the tongue while the heart is sincere; the shortest form is: I seek Allah’s forgiveness.", "answer": "الِاسْتِغْفَارُ طَلَبُ الْمَغْفِرَةِ بِاللِّسَانِ مَعَ", "answer_en": "Seeking forgiveness is asking it with the tongue while the heart is sincere; the shortest form is: I seek Allah’s forgiveness.", "ans_en": "Seeking forgiveness is asking it with the tongue while the heart is sincere; the shortest form is: I seek Allah’s forgiveness."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: يَوْمِي / فِي / الِاسْتِغْفَارِ / مِنَ / وَأُكْثِرُ", "q_en": "Put the words in order to make this sentence: I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it.", "answer": "وَأُكْثِرُ مِنَ الِاسْتِغْفَارِ فِي يَوْمِي", "answer_en": "I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it.", "ans_en": "I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَهُوَ / يَوْمِي، / فِي / الِاسْتِغْفَارِ / مِنَ", "q_en": "Put the words in order to make this sentence: I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it.", "answer": "مِنَ الِاسْتِغْفَارِ فِي يَوْمِي، فَهُوَ", "answer_en": "I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it.", "ans_en": "I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … بَابُ / فَهُوَ / يَوْمِي، / فِي / الِاسْتِغْفَارِ", "q_en": "Put the words in order to make this sentence: I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it.", "answer": "الِاسْتِغْفَارِ فِي يَوْمِي، فَهُوَ بَابُ", "answer_en": "I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it.", "ans_en": "I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: إِلَى / الذَّنْبِ / مِنَ / رُجُوعٌ / التَّوْبَةُ", "q_en": "Put the words in order to make this sentence: Repentance is returning from sin to obeying Allah, leaving the wrong not out of fear of people but out of love for Allah.", "answer": "التَّوْبَةُ رُجُوعٌ مِنَ الذَّنْبِ إِلَى", "answer_en": "Repentance is returning from sin to obeying Allah, leaving the wrong not out of fear of people but out of love for Allah.", "ans_en": "Repentance is returning from sin to obeying Allah, leaving the wrong not out of fear of people but out of love for Allah."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … طَاعَةِ / إِلَى / الذَّنْبِ / مِنَ / رُجُوعٌ", "q_en": "Put the words in order to make this sentence: Repentance is returning from sin to obeying Allah, leaving the wrong not out of fear of people but out of love for Allah.", "answer": "رُجُوعٌ مِنَ الذَّنْبِ إِلَى طَاعَةِ", "answer_en": "Repentance is returning from sin to obeying Allah, leaving the wrong not out of fear of people but out of love for Allah.", "ans_en": "Repentance is returning from sin to obeying Allah, leaving the wrong not out of fear of people but out of love for Allah."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: لَا / كَبِيرٌ / ذَنْبِي / نَقُولُ: / وَلَا", "q_en": "Put the words in order to make this sentence: We do not say: my sin is too big to be forgiven, for Allah forgives all sins for whoever repents.", "answer": "وَلَا نَقُولُ: ذَنْبِي كَبِيرٌ لَا", "answer_en": "We do not say: my sin is too big to be forgiven, for Allah forgives all sins for whoever repents.", "ans_en": "We do not say: my sin is too big to be forgiven, for Allah forgives all sins for whoever repents."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يُغْفَرُ / لَا / كَبِيرٌ / ذَنْبِي / نَقُولُ:", "q_en": "Put the words in order to make this sentence: We do not say: my sin is too big to be forgiven, for Allah forgives all sins for whoever repents.", "answer": "نَقُولُ: ذَنْبِي كَبِيرٌ لَا يُغْفَرُ", "answer_en": "We do not say: my sin is too big to be forgiven, for Allah forgives all sins for whoever repents.", "ans_en": "We do not say: my sin is too big to be forgiven, for Allah forgives all sins for whoever repents."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَاللَّهُ / يُغْفَرُ، / لَا / كَبِيرٌ / ذَنْبِي", "q_en": "Put the words in order to make this sentence: We do not say: my sin is too big to be forgiven, for Allah forgives all sins for whoever repents.", "answer": "ذَنْبِي كَبِيرٌ لَا يُغْفَرُ، فَاللَّهُ", "answer_en": "We do not say: my sin is too big to be forgiven, for Allah forgives all sins for whoever repents.", "ans_en": "We do not say: my sin is too big to be forgiven, for Allah forgives all sins for whoever repents."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … اللَّهِ / رَحْمَةِ / مِنْ / أَيْأَسُ / وَلَا", "q_en": "Put the words in order to make this sentence: I do not return to the sin again; and if I do, I repent once more and never despair of Allah’s mercy.", "answer": "وَلَا أَيْأَسُ مِنْ رَحْمَةِ اللَّهِ", "answer_en": "I do not return to the sin again; and if I do, I repent once more and never despair of Allah’s mercy.", "ans_en": "I do not return to the sin again; and if I do, I repent once more and never despair of Allah’s mercy."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … رَحْمَةِ / مِنْ / أَيْأَسُ / وَلَا / أُخْرَى", "q_en": "Put the words in order to make this sentence: I do not return to the sin again; and if I do, I repent once more and never despair of Allah’s mercy.", "answer": "أُخْرَى وَلَا أَيْأَسُ مِنْ رَحْمَةِ", "answer_en": "I do not return to the sin again; and if I do, I repent once more and never despair of Allah’s mercy.", "ans_en": "I do not return to the sin again; and if I do, I repent once more and never despair of Allah’s mercy."}]}, {"type": "letters", "items": [{"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …وْبَة  (repentance)", "answer": "ت", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? repentance"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَ…بَة  (repentance)", "answer": "و", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? repentance"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَوْ…ة  (repentance)", "answer": "ب", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? repentance"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَوْبَ…  (repentance)", "answer": "ة", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? repentance"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …دَم  (regret)", "answer": "ن", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? regret"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَ…م  (regret)", "answer": "د", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? regret"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَدَ…  (regret)", "answer": "م", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? regret"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …جُوع  (return)", "answer": "ر", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? return"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رُ…وع  (return)", "answer": "ج", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? return"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رُجُ…ع  (return)", "answer": "و", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? return"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رُجُو…  (return)", "answer": "ع", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? return"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …نْب  (sin)", "answer": "ذ", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? sin"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ ذَ…ب  (sin)", "answer": "ن", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? sin"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ ذَنْ…  (sin)", "answer": "ب", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? sin"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …حْمَة  (mercy)", "answer": "ر", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَ…مَة  (mercy)", "answer": "ح", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحْ…ة  (mercy)", "answer": "م", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحْمَ…  (mercy)", "answer": "ة", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? mercy"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …سْتِغْفَار  (seeking forgiveness)", "answer": "ا", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? seeking forgiveness"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ ا…تِغْفَار  (seeking forgiveness)", "answer": "س", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? seeking forgiveness"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ اسْتِ…فَار  (seeking forgiveness)", "answer": "غ", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? seeking forgiveness"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ اسْتِغْفَا…  (seeking forgiveness)", "answer": "ر", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? seeking forgiveness"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …قْلَاع  (desisting)", "answer": "إ", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? desisting"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِ…لَاع  (desisting)", "answer": "ق", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? desisting"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِقْ…اع  (desisting)", "answer": "ل", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? desisting"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِقْلَ…ع  (desisting)", "answer": "ا", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? desisting"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِقْلَا…  (desisting)", "answer": "ع", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? desisting"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …فْرَان  (forgiveness)", "answer": "غ", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? forgiveness"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ غُ…رَان  (forgiveness)", "answer": "ف", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? forgiveness"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ غُفْ…ان  (forgiveness)", "answer": "ر", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? forgiveness"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ غُفْرَ…ن  (forgiveness)", "answer": "ا", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? forgiveness"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ غُفْرَا…  (forgiveness)", "answer": "ن", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? forgiveness"}]}, {"type": "odd", "items": [{"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (تَوْبَة / اسْتِغْفَار / نَدَم / عِبَادَة)", "options": ["تَوْبَة", "اسْتِغْفَار", "نَدَم", "عِبَادَة"], "answer": "عِبَادَة", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (اسْتِغْفَار / نَدَم / إِقْلَاع / خَلَقَ)", "options": ["اسْتِغْفَار", "نَدَم", "إِقْلَاع", "خَلَقَ"], "answer": "خَلَقَ", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نَدَم / إِقْلَاع / رُجُوع / غَايَة)", "options": ["نَدَم", "إِقْلَاع", "رُجُوع", "غَايَة"], "answer": "غَايَة", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (إِقْلَاع / رُجُوع / ذَنْب / نِيَّة)", "options": ["إِقْلَاع", "رُجُوع", "ذَنْب", "نِيَّة"], "answer": "نِيَّة", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رُجُوع / ذَنْب / رَحْمَة / قَلْب)", "options": ["رُجُوع", "ذَنْب", "رَحْمَة", "قَلْب"], "answer": "قَلْب", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (ذَنْب / رَحْمَة / غُفْرَان / لِسَان)", "options": ["ذَنْب", "رَحْمَة", "غُفْرَان", "لِسَان"], "answer": "لِسَان", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رَحْمَة / غُفْرَان / تَوْبَة / جَوَارِح)", "options": ["رَحْمَة", "غُفْرَان", "تَوْبَة", "جَوَارِح"], "answer": "جَوَارِح", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (غُفْرَان / تَوْبَة / اسْتِغْفَار / بِسْمَة)", "options": ["غُفْرَان", "تَوْبَة", "اسْتِغْفَار", "بِسْمَة"], "answer": "بِسْمَة", "ans_en": "", "q_en": "Which word is not from this lesson?"}]}, {"type": "tf", "items": [{"type": "tf", "level": "easy", "q": "مَعْنَى «تَوْبَة» هُوَ repentance", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «تَوْبَة» هُوَ seeking forgiveness", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «اسْتِغْفَار» هُوَ seeking forgiveness", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «اسْتِغْفَار» هُوَ regret", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «نَدَم» هُوَ regret", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «نَدَم» هُوَ desisting", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «إِقْلَاع» هُوَ desisting", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «إِقْلَاع» هُوَ return", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «رُجُوع» هُوَ return", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «رُجُوع» هُوَ sin", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «ذَنْب» هُوَ sin", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «ذَنْب» هُوَ mercy", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «رَحْمَة» هُوَ mercy", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «رَحْمَة» هُوَ forgiveness", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «غُفْرَان» هُوَ forgiveness", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «غُفْرَان» هُوَ repentance", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «تَوْبَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «اسْتِغْفَار» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «نَدَم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «إِقْلَاع» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «رُجُوع» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «ذَنْب» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «رَحْمَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «غُفْرَان» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "صَحّ أَمْ خَطَأٌ: أَنْ أَتْرُكَ الذَّنْبَ فَوْرًا، فَلَا اسْتِغْفَارَ مَعَ الْإِصْرَارِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "صَحّ أَمْ خَطَأٌ: لَا، التَّوْبَةُ تَرْكُ الذَّنْبِ، وَالِنَدَمُ مَعَ الْإِصْرَارِ لَا يَنْفَعُ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "صَحّ أَمْ خَطَأٌ: وَلَا نَقُولُ: رَحْمَةِي كَبِيرٌ لَا يُغْفَرُ، فَاللَّهُ يَغْفِرُ الذُّنُوبَ جَمِيعًا لِمَنْ تَابَ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}]}], "labels": {"fill": ["أَكْمِلِ الْفَرَاغَ", "Fill the blank"], "word": ["اخْتَرِ الْكَلِمَةَ", "Choose the word"], "meaning": ["مَعْنَى الْكَلِمَة", "Word meaning"], "first": ["الْحَرْفُ الْأَوَّل", "First letter"], "last": ["الْحَرْفُ الْأَخِير", "Last letter"], "count": ["عَدَدُ الْحُرُوف", "How many letters"], "match": ["صِلِ الْكَلِمَةَ بِمَعْنَاهَا", "Match"], "order": ["رَتِّبِ الْجُمْلَةَ", "Put it in order"], "letters": ["الْحَرْفُ النَّاقِصُ", "The missing letter"], "odd": ["الْكَلِمَةُ الدَّخِيلَةُ", "The odd one out"], "tf": ["صَحّ أَمْ خَطَأ", "True or false"]}, "levels": ["سَهْل", "مُتَوَسِّط", "صَعِيب"], "chars": ["Muhammad", "Mariam", "Grandpa", "Grandma"], "words": ["تَوْبَة", "اسْتِغْفَار", "نَدَم", "إِقْلَاع", "رُجُوع", "ذَنْب", "رَحْمَة", "غُفْرَان"], "gloss": {"توبة": "repentance", "استغفار": "seeking forgiveness", "ندم": "regret", "إقلاع": "desisting", "رجوع": "return", "ذنب": "sin", "رحمة": "mercy", "غفران": "forgiveness"}, "audio": "/assets/arabic/audio/"};</script>
+<script>
+(function(){
+  var D=window.GAME_DATA;
+  var root=document.getElementById("games"), roundBox=document.getElementById("round");
+  var starsEl=document.getElementById("stars"), ptEl=document.getElementById("pts"), badgeEl=document.getElementById("badge");
+  var state={stars:0,pts:0,done:{},seen:{}}, cur=null;
+  var LV={easy:"Easy", hard:"Harder"};
+  var PICT={"worship":"\uD83D\uDD4C","created":"\uD83C\uDF0D","purpose":"\uD83C\uDFAF","intention":"\uD83D\uDCAD","heart":"\u2764\uFE0F","tongue":"\uD83D\uDC45","limbs":"\uD83D\uDD90","smile":"\uD83D\uDE0A","lord":"\uD83E\uDD32","creator":"\u2728"};
+  function norm(s){return (s||"").toString().toLowerCase().replace(/[\u064B-\u0652\u0670\u0640]/g,"")
+    .replace(/[\u0623\u0625\u0622]/g,"\u0627").replace(/\u0649/g,"\u064A").replace(/\u0629/g,"\u0647")
+    .replace(/[\u060C\u061B\u061F.,!?:]/g,"").replace(/\s+/g," ").trim();}
+  function bare(s){return (s||"").replace(/[\u064B-\u0652\u0670\u0640]/g,"");}
+  function stripAl(s){return norm(s).replace(/^ال/,"");}
+  function same(a,b){return norm(a)===norm(b)||stripAl(a)===stripAl(b);}
+  function right(a,q){return same(a,q.answer)||(q.ans_en&&norm(a)===norm(q.ans_en));}
+  function say(who,txt){document.getElementById("say").innerHTML="<b>"+who+"</b> says: "+txt;}
+  function upd(){
+    starsEl.textContent=state.stars; ptEl.textContent=state.pts;
+    var total=0, got=0;
+    D.games.forEach(function(g){total+=keysOf(g).length; got+=Object.keys(state.done[g.type]||{}).length;});
+    if(total&&got>=total){badgeEl.hidden=false; badgeEl.textContent="All games finished";}
+  }
+  function shuffled(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function glossOf(w){var k=bare(w||""); return D.gloss[k]||D.gloss[k.replace(/^ال/,"")]||"";}
+  function pict(q){var s=(q||"");for(var k in PICT){if(new RegExp("\\b"+k+"\\b","i").test(s))return PICT[k];}return "";}
+  function poolOf(g,k){return g.items.filter(function(it){return (it.level||"easy")===k;});}
+  function keysOf(g){var ks=[];["easy","hard"].forEach(function(k){if(poolOf(g,k).length)ks.push(k);});return ks;}
+  function qkey(q){return norm(q.q||"")+"|"+norm(q.answer||"");}
+  function roundFor(g,key){
+    var all=poolOf(g,key), sk=g.type+"|"+key, seen=state.seen[sk]||(state.seen[sk]={});
+    var fresh=all.filter(function(it){return !seen[qkey(it)];});
+    if(!fresh.length) return {qs:[],done:true};
+    var pick=shuffled(fresh).slice(0,6);
+    pick.forEach(function(it){seen[qkey(it)]=1;});
+    return {qs:pick,done:false,left:fresh.length-pick.length};
+  }
+  function choices(q,n){
+    var ans=q.answer, pool=(q.options||[]).filter(function(o){return norm(o)!==norm(ans);});
+    if(!pool.length) pool=(D.words||[]).filter(function(w){return norm(w)!==norm(ans);});
+    pool=shuffled(pool).slice(0,Math.max(0,n-1));
+    return shuffled([ans].concat(pool));
+  }
+  function optBtn(o){var g=glossOf(o);return '<button class="opt" data-v="'+String(o).replace(/"/g,"&quot;")+'">'+o+(g?'<span class="en">'+g+'</span>':'')+'</button>';}
+  function tile(g){
+    var ks=keysOf(g), done=state.done[g.type]||{}, pips="";
+    for(var l=0;l<ks.length;l++){pips+='<span class="pip '+(done[ks[l]]?"on":"")+'"></span>';}
+    var lab=D.labels[g.type];
+    var el=document.createElement("div");
+    el.className="tile";
+    el.innerHTML='<div class="nm">'+lab[1]+'</div><div class="pips">'+pips+'</div>';
+    el.onclick=function(){ start(g,0); };
+    return el;
+  }
+  function grid(){
+    root.innerHTML=""; roundBox.className="round"; root.style.display="";
+    D.games.forEach(function(g){ root.appendChild(tile(g)); });
+    say("Mariam","Pick a game and let's play.");
+  }
+  function start(g,idx){
+    var ks=keysOf(g); if(!ks.length) return;
+    idx=Math.min(idx,ks.length-1); var key=ks[idx];
+    var r=roundFor(g,key);
+    cur={g:g,idx:idx,key:key,easy:(key==="easy"),keys:ks,i:0,qs:r.qs,typing:false};
+    root.style.display="none"; roundBox.className="round on";
+    document.getElementById("rname").textContent=D.labels[g.type][1]+" · "+LV[key];
+    if(r.done){ levelDone(); return; }
+    draw();
+  }
+  function dots(){
+    var d=document.getElementById("dots"); d.innerHTML="";
+    cur.qs.forEach(function(_,i){var s=document.createElement("span");
+      s.className="dot "+(i<cur.i?"ok":(i===cur.i?"now":""));d.appendChild(s);});
+  }
+  function draw(){
+    dots();
+    var box=document.getElementById("qbox");
+    if(cur.i>=cur.qs.length){ finish(); return; }
+    var q=cur.qs[cur.i], t=cur.g.type, h="", pic=cur.easy?pict((q.q||"")+" "+(q.q_en||"")):"";
+    var qen=q.q_en?'<p class="qen">'+q.q_en+'</p>':"";
+    if(t==="fill"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar" id="sent">'+(q.q||"")+'</p>'+qen;
+      if(cur.typing){
+        h+='<input id="ans" type="text" autocomplete="off" aria-label="answer">'+
+           '<button class="btn" id="go">Check</button> <button class="btn ghost" id="hint">Hint</button>';
+      } else {
+        h+='<div class="opts">';
+        choices(q,cur.easy?3:4).forEach(function(o){h+=optBtn(o);});
+        h+='</div>';
+        if(!cur.easy) h+='<p style="margin:12px 0 0"><button class="btn ghost" id="typemode">Type the answer</button></p>';
+      }
+    } else if(t==="letters"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      var lans=q.answer, lo=shuffled(cur.g.items.map(function(i){return i.answer;}).filter(function(x){return norm(x)!==norm(lans);}));
+      var lo2=shuffled([lans].concat(lo.slice(0,cur.easy?2:3)));
+      h+='<div class="opts">'; lo2.forEach(function(o){h+='<button class="opt" data-v="'+o+'">'+o+'</button>';}); h+='</div>';
+    } else if(t==="word"||t==="odd"||t==="listen"||t==="meaning"||t==="first"||t==="last"||t==="count"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      if(t==="listen"){h+='<button class="btn ghost" id="play">Play the sound</button><div style="height:10px"></div>';}
+      var os=(t==="listen")?(q.options||[]):choices(q,cur.easy?3:4);
+      h+='<div class="opts">'; os.forEach(function(o){h+=optBtn(o);}); h+='</div>';
+    } else if(t==="tf"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen+
+        '<div class="opts"><button class="opt" data-v="\u0635\u062D">True</button>'+
+        '<button class="opt" data-v="\u062E\u0637\u0623">False</button></div>';
+    } else if(t==="order"){
+      var instr=(q.q||""), cut=instr.indexOf(":"), tail=instr;
+      if(cut>0){ tail=instr.slice(cut+1); }
+      var words=(tail.indexOf("/")>=0)? tail.split("/").map(function(w){return w.trim();}).filter(Boolean)
+                                       : (q.answer||"").split(/\s+/).filter(Boolean);
+      h='<p class="qar">Put the words in order to make a sentence:</p>'+qen+'<div class="build" id="build"></div><div class="chips">';
+      shuffled(words).forEach(function(w){h+='<span class="chip" data-w="'+w+'">'+w+'</span>';});
+      h+='</div>';
+    } else if(t==="match"){
+      var pairs=(q.pairs||[]).slice();
+      if(cur.easy) pairs=pairs.slice(0,3);
+      h='<p class="qar">'+(q.prompt_ar||"")+'</p>'+(q.q_en?'<p class="qen">'+q.q_en+'</p>':'')+'<div class="match"><ul>';
+      pairs.forEach(function(p,i){h+='<li class="ar" data-side="a" data-pair="'+i+'">'+p[0]+'</li>';});
+      h+='</ul><ul>';
+      shuffled(pairs.map(function(p,i){return {en:p[1],i:i};})).forEach(function(p){h+='<li data-side="b" data-pair="'+p.i+'">'+p.en+'</li>';});
+      h+='</ul></div>';
+    }
+    h+='<p class="fb" id="fb"></p>';
+    box.innerHTML=h;
+    bind(q,t);
+    say(D.chars[cur.i%D.chars.length], cur.easy?"Choose the right answer.":"Think, then choose.");
+  }
+  function reveal(q,ok){
+    var s=document.getElementById("sent");
+    if(s&&q&&q.q){ s.innerHTML=(q.q||"").replace(/_{3,}/,'<b class="blankfill'+(ok?"":" bad")+'">'+(q.answer||"")+'</b>'); }
+    var b=document.getElementById("build");
+    if(b&&cur&&cur.g.type==="order"&&q&&q.answer){ b.innerHTML='<b class="blankfill'+(ok?"":" bad")+'">'+q.answer+'</b>'; }
+  }
+  function good(msg,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb ok"; fb.innerHTML="Mashallah! "+(msg||"")+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,true);
+    state.stars++; state.pts+=10; upd();
+    setTimeout(next,3600);
+  }
+  function bad(r2,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb no"; fb.innerHTML="Correct: "+r2+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,false);
+    setTimeout(next,4200);
+  }
+  function next(){ cur.i++; draw(); }
+  function bind(q,t){
+    var go=document.getElementById("go");
+    if(go) go.onclick=function(){
+      var v=document.getElementById("ans").value;
+      right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+    };
+    var hint=document.getElementById("hint");
+    if(hint) hint.onclick=function(){ say("Grandpa","First letter: "+bare(q.answer).charAt(0)); };
+    var tm=document.getElementById("typemode");
+    if(tm) tm.onclick=function(){ cur.typing=true; draw(); };
+    var play=document.getElementById("play");
+    if(play) play.onclick=function(){ if(!q.audio){say("Grandpa","No recording yet.");return;}
+      var a=new Audio(D.audio+q.audio); a.play().catch(function(){say("Grandpa","No recording yet.");}); };
+    [].forEach.call(document.querySelectorAll(".opt"),function(b){
+      b.onclick=function(){
+        if(b.classList.contains("done")) return;
+        var v=b.dataset.v||b.childNodes[0].nodeValue||b.textContent;
+        if(t==="tf"){ same(v,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); return; }
+        right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+      };
+    });
+    var build=document.getElementById("build");
+    var total=(q.answer||"").split(/\s+/).filter(Boolean).length;
+    [].forEach.call(document.querySelectorAll(".chip"),function(c){
+      c.onclick=function(){ if(c.classList.contains("used"))return; c.classList.add("used");
+        build.textContent=(build.textContent+" "+c.dataset.w).trim();
+        if(build.textContent.split(/\s+/).filter(Boolean).length>=total){
+          setTimeout(function(){ same(build.textContent,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); },150);
+        }
+      };
+    });
+    var selA=null, selB=null;
+    [].forEach.call(document.querySelectorAll(".match li"),function(li){
+      li.onclick=function(){
+        if(li.classList.contains("done"))return;
+        if(!li.classList.contains("sel")){ li.classList.add("sel");
+          if(li.dataset.side==="a"){ if(selA)selA.classList.remove("sel"); selA=li; } else { if(selB)selB.classList.remove("sel"); selB=li; }
+        } else { li.classList.remove("sel"); if(li.dataset.side==="a")selA=null; else selB=null; return; }
+        if(selA&&selB){
+          if(selA.dataset.pair===selB.dataset.pair){ selA.classList.add("done"); selB.classList.add("done");
+            selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            if(document.querySelectorAll(".match li:not(.done)").length===0) good("",""); }
+          else { selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            var fb=document.getElementById("fb"); fb.className="fb no"; fb.textContent="Try again."; }
+        }
+      };
+    });
+  }
+  function levelDone(){
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">You have answered every question in this level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ state.seen[cur.g.type+"|"+cur.key]={}; start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    say("Muhammad","You finished this level. Try another game.");
+  }
+  function finish(){
+    var key=cur.g.type; state.done[key]=state.done[key]||{}; state.done[key][cur.key]=1;
+    upd();
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">Well done! You finished the level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    if(cur.idx+1<cur.keys.length){ box.innerHTML+='<p class="fb ok">A new level has opened: '+LV[cur.keys[cur.idx+1]]+'</p>'; }
+    say("Muhammad","Mashallah!");
+  }
+  document.getElementById("rback").onclick=grid;
+  grid(); upd();
+})();
+</script>
+</body></html>
