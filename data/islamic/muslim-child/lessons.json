@@ -1,66 +1,70 @@
 {
- "1": {
-  "titleEn": "Why Did Allah Create Me?",
-  "titleAr": "لِمَاذَا خَلَقَنِيَ اللَّهُ؟"
- },
- "2": {
-  "titleEn": "Allah Is My Lord and My Creator",
-  "titleAr": "اللَّهُ رَبِّي وَخَالِقِي"
- },
- "3": {
-  "titleEn": "Allah Is One, With No Partner",
-  "titleAr": "اللَّهُ وَاحِدٌ لَا شَرِيكَ لَهُ"
- },
- "4": {
-  "titleEn": "Allah's Names: The Most Merciful, the Bestower of Mercy",
-  "titleAr": "أَسْمَاءُ اللَّهِ: الرَّحْمَنُ الرَّحِيمُ"
- },
- "5": {
-  "titleEn": "Allah's Names: The All-Hearing, the All-Seeing",
-  "titleAr": "أَسْمَاءُ اللَّهِ: السَّمِيعُ الْبَصِيرُ"
- },
- "6": {
-  "titleEn": "Allah's Names: The All-Knowing, the All-Wise",
-  "titleAr": "أَسْمَاءُ اللَّهِ: الْعَلِيمُ الْحَكِيمُ"
- },
- "13": {
-  "titleEn": "The Forgiving, the Generous",
-  "titleAr": "أَسْمَاءُ اللَّهِ: الْغَفُورُ الْكَرِيمُ"
- },
- "14": {
-  "titleEn": "The Creator, the Provider",
-  "titleAr": "أَسْمَاءُ اللَّهِ: الْخَالِقُ الرَّزَّاقُ"
- },
- "15": {
-  "titleEn": "Muhammad ﷺ, the Last of the Prophets",
-  "titleAr": "مُحَمَّدٌ ﷺ خَاتَمُ النَّبِيِّينَ"
- },
- "16": {
-  "titleEn": "The Pillars of Islam and of Faith",
-  "titleAr": "أَرْكَانُ الْإِسْلَامِ وَالْإِيمَانِ"
- },
- "17": {
-  "titleEn": "Living Before Allah: Watchfulness and Excellence",
-  "titleAr": "مُرَاقَبَةُ اللَّهِ وَالْإِحْسَانُ"
- },
- "18": {
-  "titleEn": "Repentance and Seeking Forgiveness",
-  "titleAr": "التَّوْبَةُ وَالِاسْتِغْفَارُ"
- },
- "19": {
-  "titleEn": "Death and the Life of the Grave",
-  "titleAr": "الْمَوْتُ وَالْبَرْزَخُ"
- },
- "20": {
-  "titleEn": "The Resurrection and the Reckoning",
-  "titleAr": "الْبَعْثُ وَالْحِسَابُ"
- },
- "21": {
-  "titleEn": "Purity: Why Do We Purify Ourselves?",
-  "titleAr": "الطَّهَارَةُ: لِمَاذَا نَتَطَهَّرُ؟"
- },
- "22": {
-  "titleEn": "Wudu, Step by Step",
-  "titleAr": "الْوُضُوءُ خُطْوَةً بِخُطْوَةٍ"
- }
+  "1": {
+    "titleEn": "Why Did Allah Create Me?",
+    "titleAr": "لِمَاذَا خَلَقَنِيَ اللَّهُ؟"
+  },
+  "2": {
+    "titleEn": "Allah Is My Lord and My Creator",
+    "titleAr": "اللَّهُ رَبِّي وَخَالِقِي"
+  },
+  "3": {
+    "titleEn": "Allah Is One, With No Partner",
+    "titleAr": "اللَّهُ وَاحِدٌ لَا شَرِيكَ لَهُ"
+  },
+  "4": {
+    "titleEn": "Allah's Names: The Most Merciful, the Bestower of Mercy",
+    "titleAr": "أَسْمَاءُ اللَّهِ: الرَّحْمَنُ الرَّحِيمُ"
+  },
+  "5": {
+    "titleEn": "Allah's Names: The All-Hearing, the All-Seeing",
+    "titleAr": "أَسْمَاءُ اللَّهِ: السَّمِيعُ الْبَصِيرُ"
+  },
+  "6": {
+    "titleEn": "Allah's Names: The All-Knowing, the All-Wise",
+    "titleAr": "أَسْمَاءُ اللَّهِ: الْعَلِيمُ الْحَكِيمُ"
+  },
+  "13": {
+    "titleEn": "The Forgiving, the Generous",
+    "titleAr": "أَسْمَاءُ اللَّهِ: الْغَفُورُ الْكَرِيمُ"
+  },
+  "14": {
+    "titleEn": "The Creator, the Provider",
+    "titleAr": "أَسْمَاءُ اللَّهِ: الْخَالِقُ الرَّزَّاقُ"
+  },
+  "15": {
+    "titleEn": "Muhammad ﷺ, the Last of the Prophets",
+    "titleAr": "مُحَمَّدٌ ﷺ خَاتَمُ النَّبِيِّينَ"
+  },
+  "16": {
+    "titleEn": "The Pillars of Islam and of Faith",
+    "titleAr": "أَرْكَانُ الْإِسْلَامِ وَالْإِيمَانِ"
+  },
+  "17": {
+    "titleEn": "Living Before Allah: Watchfulness and Excellence",
+    "titleAr": "مُرَاقَبَةُ اللَّهِ وَالْإِحْسَانُ"
+  },
+  "18": {
+    "titleEn": "Repentance and Seeking Forgiveness",
+    "titleAr": "التَّوْبَةُ وَالِاسْتِغْفَارُ"
+  },
+  "19": {
+    "titleEn": "Death and the Life of the Grave",
+    "titleAr": "الْمَوْتُ وَالْبَرْزَخُ"
+  },
+  "20": {
+    "titleEn": "The Resurrection and the Reckoning",
+    "titleAr": "الْبَعْثُ وَالْحِسَابُ"
+  },
+  "21": {
+    "titleEn": "Purity: Why Do We Purify Ourselves?",
+    "titleAr": "الطَّهَارَةُ: لِمَاذَا نَتَطَهَّرُ؟"
+  },
+  "22": {
+    "titleEn": "Wudu, Step by Step",
+    "titleAr": "الْوُضُوءُ خُطْوَةً بِخُطْوَةٍ"
+  },
+  "12": {
+    "titleEn": "How I Keep My Tawhid: Shirk and Showing Off",
+    "titleAr": "كَيْفَ أَحْفَظُ تَوْحِيدِي: الشِّرْكُ وَالرِّيَاءُ"
+  }
 }
