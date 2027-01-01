@@ -1,0 +1,42 @@
+{
+ "category": {
+  "slug": "salah-sitting",
+  "title_en": "Sitting Between Prostrations",
+  "title_ar": "دُعَاءُ الْجِلْسَةِ بَيْنَ السَّجْدَتَيْن",
+  "note": "Two short duas said while sitting between the two prostrations. 2 cards."
+ },
+ "cards": [
+  {
+   "n": 1,
+   "img": "dua-salah-sitting-1.jpg",
+   "action": "Between the two prostrations, ask twice.",
+   "tit_ar": "بَيْنَ السَّجْدَتَيْنِ: رَبِّ اغْفِرْ لِي مَرَّتَيْنِ.",
+   "dua_ar": "رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي",
+   "tl": "Rabbi ighfir li, rabbi ighfir li",
+   "en": "My Lord, forgive me. My Lord, forgive me.",
+   "src": "Abu Dawud 1/231 · Sahih (al-Albani, Sahih Ibn Majah 1/148)",
+   "benefit_ar": "أَقْصَرُ دُعَاءٍ فِي الصَّلَاةِ، وَأَكْثَرُهُ تَكْرَارًا فِي كُلِّ رَكْعَةٍ.",
+   "benefit_en": "The shortest dua in the prayer, and the one repeated most in every unit.",
+   "fawaid": [
+    ["يُقَالُ فِي الْجِلْسَةِ بَيْنَ السَّجْدَتَيْنِ.", "It is said while sitting between the two prostrations."],
+    ["طَلَبُ الْمَغْفِرَةِ يَتَكَرَّرُ فِي كُلِّ رَكْعَةٍ، فَيَتَعَلَّمُ الطِّفْلُ الِاسْتِغْفَارَ.", "Asking forgiveness comes in every unit, so a child learns to keep asking."]
+   ]
+  },
+  {
+   "n": 2,
+   "img": "dua-salah-sitting-2.jpg",
+   "action": "Seven things to ask Him in one line.",
+   "tit_ar": "سَبْعُ طَلَبَاتٍ فِي دُعَاءٍ وَاحِدٍ.",
+   "dua_ar": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَاجْبُرْنِي، وَعَافِنِي، وَارْزُقْنِي، وَارْفَعْنِي",
+   "tl": "Allahumma ighfir li, wa irhamni, wa ihdini, wa ijburni, wa 'afini, wa irzuqni, wa irfa'ni",
+   "en": "O Allah, forgive me, have mercy on me, guide me, mend me, give me health, provide for me, and raise me.",
+   "src": "Abu Dawud · Ibn Majah · At-Tirmidhi · Sahih (al-Albani, Sahih at-Tirmidhi 1/90)",
+   "benefit_ar": "سَبْعُ طَلَبَاتٍ تَجْمَعُ الدِّينَ وَالدُّنْيَا: مَغْفِرَةٌ، رَحْمَةٌ، هِدَايَةٌ، جَبْرٌ، عَافِيَةٌ، رِزْقٌ، رِفْعَةٌ.",
+   "benefit_en": "Seven requests joining this life and the next: forgiveness, mercy, guidance, mending, health, provision, and being raised.",
+   "fawaid": [
+    ["«وَاجْبُرْنِي» أَيْ أَصْلِحْ مَا كَسَرَهُ الْفَقْرُ أَوِ الضَّعْفُ.", "'Ijburni' means mend what poverty or weakness has broken."],
+    ["يَجْمَعُ بَيْنَ طَلَبِ الْعَافِيَةِ وَالرِّزْقِ، وَهُمَا مَا يَحْتَاجُهُ كُلُّ يَوْمٍ.", "It joins asking for health and provision, the two things needed every day."]
+   ]
+  }
+ ]
+}
