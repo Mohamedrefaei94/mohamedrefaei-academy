@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Purity: Why Do We Purify Ourselves? — Games</title>
+<link rel="stylesheet" href="/assets/pages.css">
+<style>@font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
+
+:root{--teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddc9;--ok:#0b6b52;--no:#b4423a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helvetica,sans-serif}
+.book{max-width:900px;margin:0 auto;padding:20px 4% 70px}
+.crumb{font-size:14px;color:#6b7a72;margin:0 0 10px}
+.crumb a{color:var(--ok);text-decoration:none;font-weight:bold}
+h1{font-size:clamp(23px,5vw,30px);color:var(--teal);margin:0 0 2px;unicode-bidi:plaintext}
+h1 .ar{display:block;font-family:"Scheherazade New",serif;font-size:clamp(24px,6vw,32px);color:var(--ok);direction:rtl}
+.hud{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#fffdf6;border:2px solid var(--line);
+  border-radius:14px;padding:10px 14px;margin:14px 0}
+.hud .star{color:var(--gold);font-size:20px}
+.hud .pt{font-weight:bold;color:var(--teal)}
+.hud .badge{margin-inline-start:auto;background:var(--teal);color:var(--gold);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:bold}
+.hud .badge[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.tile{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px;cursor:pointer;text-align:right}
+.tile:hover{border-color:var(--gold)}
+.tile .nm{font-family:"Scheherazade New",serif;font-size:23px;color:var(--teal);direction:rtl;line-height:1.5}
+.tile .en{font-size:13px;color:var(--ink2)}
+.pips{display:flex;gap:6px;margin-top:8px}
+.pip{width:26px;height:8px;border-radius:999px;background:#e6dfc9}
+.pip.on{background:var(--ok)}
+.pip.now{background:var(--gold)}
+.round{display:none}
+.round.on{display:block}
+.topbar{display:flex;align-items:center;gap:10px;margin:0 0 10px;flex-wrap:wrap}
+.back{background:#fff;border:2px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:15px;color:var(--teal);font-weight:bold}
+.dots{display:flex;gap:5px;margin-inline-start:auto}
+.dot{width:10px;height:10px;border-radius:50%;background:#e6dfc9}
+.dot.ok{background:var(--ok)}.dot.now{background:var(--gold)}
+.bubble{display:flex;gap:10px;align-items:flex-start;background:#eef3ee;border-radius:14px;padding:10px 14px;margin:0 0 14px}
+.bubble b{color:var(--teal)}
+.bubble .say{font-size:15px}
+.card{background:#fffdf6;border:2px solid var(--line);border-radius:16px;padding:16px}
+.qar{font-family:"Scheherazade New",serif;font-size:clamp(21px,5vw,26px);line-height:1.9;direction:rtl;text-align:right;margin:0 0 12px}
+input[type=text]{width:100%;font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;padding:10px 12px;
+  border:2px solid var(--line);border-radius:10px;background:#fff;margin:0 0 10px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.opt:hover{border-color:var(--gold)}
+.opt.ok{background:#e7f4ec;border-color:var(--ok)}
+.opt.no{background:#fbeceb;border-color:var(--no)}
+.btn{background:var(--teal);color:var(--gold);border:2px solid var(--teal);border-radius:12px;padding:10px 18px;font-size:16px;font-weight:bold;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--teal)}
+.fb{font-size:16px;font-weight:bold;margin:10px 0 0}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+.fb .en{display:block;font-size:14px;font-weight:normal;color:var(--ink2);margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.bubble .say,.fb,#rname,.build,.chips{unicode-bidi:plaintext}
+.qen{unicode-bidi:isolate;font-size:14px;color:#5f6b64;margin:-6px 0 12px;direction:ltr;text-align:right;font-family:system-ui,sans-serif}
+.blankfill{color:#1f7a4d;border-bottom:2px solid #1f7a4d;padding:0 2px}
+.blankfill.bad{color:#b23b2e;border-bottom-color:#b23b2e}
+.opt .en{display:block;font-size:12px;color:#6b7a72;direction:ltr;text-align:right}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.chip{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;font-family:"Scheherazade New",serif;font-size:20px}
+.chip.used{opacity:.35}
+.build{min-height:52px;border:2px dashed #d8cfae;border-radius:12px;padding:8px 12px;margin:0 0 10px;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right;background:#fff}
+.match{display:flex;gap:16px;flex-wrap:wrap}
+.match ul{list-style:none;margin:0;padding:0;flex:1 1 180px}
+.match li{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;margin:0 0 8px;cursor:pointer;font-size:18px}
+.match li.ar{font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.match li.sel{border-color:var(--gold)}
+.match li.done{background:#e7f4ec;border-color:var(--ok);cursor:default}
+.pop{position:fixed;inset:0;background:rgba(9,43,36,.55);display:none;align-items:center;justify-content:center;padding:20px}
+.pop.on{display:flex}
+.pop .box{background:#fffdf6;border-radius:20px;padding:26px;text-align:center;max-width:420px}
+.pop h3{margin:0 0 6px;color:var(--teal);font-size:22px}
+.pop .big{font-size:40px;color:var(--gold)}
+</style>
+</head>
+<body>
+<main class="book">
+<p class="crumb"><a href="/islamic/muslim-child/">What a Muslim Child Must Know</a> &rsaquo; <a href="/islamic/muslim-child/lesson-21/">Purity: Why Do We Purify Ourselves?</a> &rsaquo; Games</p>
+<h1>Purity: Why Do We Purify Ourselves?<span class="ar">Games</span></h1>
+<div class="hud"><span class="star">★</span><span class="pt" id="stars">0</span><span>Stars</span><span class="pt" id="pts">0</span><span>Points</span><span class="badge" id="badge" hidden></span></div>
+<div class="bubble"><span>💬</span><span class="say" id="say"></span></div>
+<div class="grid" id="games"></div>
+<div class="round" id="round"><div class="topbar"><button class="back" id="rback">&#8592; All games</button><span id="rname"></span><span class="dots" id="dots"></span></div><div class="card" id="qbox"></div></div>
+<p class="crumb"><a href="/islamic/muslim-child/lesson-21/">&#8592; Back</a></p>
+</main>
+<script>window.GAME_DATA={"games": [{"type": "fill", "items": [{"type": "fill", "level": "easy", "q": "إِذَا وَجَبَ ______، وَيَوْمَ الْجُمُعَةِ، وَقَبْلَ الْعِيدِ.", "q_en": "Complete the sentence: When bathing is due, on Friday, and before the Eid.", "answer": "الْغُسْلُ", "answer_en": "ghusl", "ans_en": "ghusl"}, {"type": "fill", "level": "hard", "q": "أُحَافِظُ عَلَى ______ أَسْنَانِي وَأَظَافِرِي وَشَعْرِي، فَأَنَا أَحَبُّ النَّظَافَةَ لِلَّهِ.", "q_en": "Complete the sentence: I keep my teeth, nails and hair clean, for I love ______ for Allah’s sake.", "answer": "نَظَافَةِ", "answer_en": "cleanliness", "ans_en": "cleanliness"}, {"type": "fill", "level": "hard", "q": "وَالْإِسْرَافُ فِي ______ مَنْهِيٌّ عَنْهُ، فَنَتَطَهَّرُ بِقَدْرِ الْحَاجَةِ وَلَا نُبَدِّدُ الْمَاءَ.", "q_en": "Complete the sentence: Wasting ______ is forbidden: we purify with what is needed and do not waste water.", "answer": "الْمَاءِ", "answer_en": "water", "ans_en": "water"}, {"type": "fill", "level": "hard", "q": "أَسْتَنْجِي بَعْدَ قَضَاءِ الْحَاجَةِ بِ______، وَأَغْسِلُ يَدَيَّ بَعْدَهَا.", "q_en": "Complete the sentence: I clean myself with ______ after relieving myself, and I wash my hands afterwards.", "answer": "الْمَاءِ", "answer_en": "water", "ans_en": "water"}, {"type": "fill", "level": "hard", "q": "وَالطَّهَارَةُ شَرْطٌ لِصِحَّةِ الصَّلَاةِ، فَلَا ______ بِغَيْرِ طُهُورٍ، وَلَا يَدْخُلُ الْجُنُبُ الْمَسْجِدَ.", "q_en": "Complete the sentence: Purity is a condition for a valid ______: no prayer without purification, and one in a state of major impurity does not enter the mosque.", "answer": "صَلَاةَ", "answer_en": "prayer", "ans_en": "prayer"}, {"type": "fill", "level": "hard", "q": "أَتَوَضَّأُ قَبْلَ كُلِّ ______، وَأَبْدَأُ بِالنِّيَّةِ ثُمَّ غَسْلِ الْيَدَيْنِ.", "q_en": "Complete the sentence: I make wudu before every ______, starting with the intention and then washing my hands.", "answer": "صَلَاةٍ", "answer_en": "prayer", "ans_en": "prayer"}, {"type": "fill", "level": "hard", "q": "أَغْتَسِلُ إِذَا وَجَبَ ______، وَأَغْتَسِلُ يَوْمَ الْجُمُعَةِ وَقَبْلَ الْعِيدِ.", "q_en": "Complete the sentence: I bathe when bathing is due, and I bathe on Friday and before the Eid.", "answer": "الْغُسْلُ", "answer_en": "ghusl", "ans_en": "ghusl"}]}, {"type": "word", "items": [{"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «purity»؟", "options": ["طَهَارَة", "وُضُوء", "نَظَافَة"], "answer": "طَهَارَة", "ans_en": "purity", "q_en": "Which word means «purity»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «wudu»؟", "options": ["وُضُوء", "نَظَافَة", "مَاء"], "answer": "وُضُوء", "ans_en": "wudu", "q_en": "Which word means «wudu»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «cleanliness»؟", "options": ["نَظَافَة", "مَاء", "صَلَاة"], "answer": "نَظَافَة", "ans_en": "cleanliness", "q_en": "Which word means «cleanliness»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «water»؟", "options": ["مَاء", "صَلَاة", "سِوَاك"], "answer": "مَاء", "ans_en": "water", "q_en": "Which word means «water»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «prayer»؟", "options": ["صَلَاة", "سِوَاك", "نَجَاسَة"], "answer": "صَلَاة", "ans_en": "prayer", "q_en": "Which word means «prayer»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «siwak»؟", "options": ["سِوَاك", "نَجَاسَة", "غُسْل"], "answer": "سِوَاك", "ans_en": "siwak", "q_en": "Which word means «siwak»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «impurity»؟", "options": ["نَجَاسَة", "غُسْل", "طَهَارَة"], "answer": "نَجَاسَة", "ans_en": "impurity", "q_en": "Which word means «impurity»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «ghusl»؟", "options": ["غُسْل", "طَهَارَة", "وُضُوء"], "answer": "غُسْل", "ans_en": "ghusl", "q_en": "Which word means «ghusl»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: أُحَافِظُ عَلَى ______ أَسْنَانِي وَأَظَافِرِي وَشَعْرِي، فَأَنَا أَحَبُّ النَّظَافَةَ لِلَّهِ.", "options": ["نَظَافَة", "مَاء", "صَلَاة"], "answer": "نَظَافَة", "ans_en": "cleanliness", "q_en": "Which word means «cleanliness»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: وَالْإِسْرَافُ فِي ______ مَنْهِيٌّ عَنْهُ، فَنَتَطَهَّرُ بِقَدْرِ الْحَاجَةِ وَلَا نُبَدِّدُ الْمَاءَ.", "options": ["مَاء", "صَلَاة", "سِوَاك"], "answer": "مَاء", "ans_en": "water", "q_en": "Which word means «water»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: وَالطَّهَارَةُ شَرْطٌ لِصِحَّةِ الصَّلَاةِ، فَلَا ______ بِغَيْرِ طُهُورٍ، وَلَا يَدْخُلُ الْجُنُبُ الْمَسْجِدَ.", "options": ["صَلَاة", "سِوَاك", "نَجَاسَة"], "answer": "صَلَاة", "ans_en": "prayer", "q_en": "Which word means «prayer»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: أَغْتَسِلُ إِذَا وَجَبَ ______، وَأَغْتَسِلُ يَوْمَ الْجُمُعَةِ وَقَبْلَ الْعِيدِ.", "options": ["غُسْل", "طَهَارَة", "وُضُوء"], "answer": "غُسْل", "ans_en": "ghusl", "q_en": "Which word means «ghusl»?"}, {"type": "word", "level": "hard", "q": "مَا مَعْنَى «الطُّهُورُ شَطْرُ الْإِيمَانِ»؟", "options": ["أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ.", "التَّوَّابِينَ وَالْمُتَطَهِّرِينَ.", "الطَّهَارَةُ."], "answer": "أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَنْ يُحِبُّ اللَّهُ مِنَ النَّاسِ؟", "options": ["التَّوَّابِينَ وَالْمُتَطَهِّرِينَ.", "أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ.", "الطَّهَارَةُ."], "answer": "التَّوَّابِينَ وَالْمُتَطَهِّرِينَ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَا شَرْطُ صِحَّةِ الصَّلَاةِ؟", "options": ["الطَّهَارَةُ.", "أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ.", "التَّوَّابِينَ وَالْمُتَطَهِّرِينَ."], "answer": "الطَّهَارَةُ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَا النِّيَّةُ عِنْدَ الْوُضُوءِ؟", "options": ["أَنْ أَتَوَضَّأَ لِلصَّلَاةِ لِلَّهِ تَعَالَى.", "أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ.", "التَّوَّابِينَ وَالْمُتَطَهِّرِينَ."], "answer": "أَنْ أَتَوَضَّأَ لِلصَّلَاةِ لِلَّهِ تَعَالَى.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "هَلْ نُسْرِفُ فِي مَاءِ الْوُضُوءِ؟", "options": ["لَا، نَتَطَهَّرُ بِقَدْرِ الْحَاجَةِ.", "أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ.", "التَّوَّابِينَ وَالْمُتَطَهِّرِينَ."], "answer": "لَا، نَتَطَهَّرُ بِقَدْرِ الْحَاجَةِ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَا الَّذِي يَشْمَلُهُ الطُّهُورُ؟", "options": ["الْبَدَنَ وَالثَّوْبَ وَالْمَكَانَ.", "أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ.", "التَّوَّابِينَ وَالْمُتَطَهِّرِينَ."], "answer": "الْبَدَنَ وَالثَّوْبَ وَالْمَكَانَ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَتَى أَغْتَسِلُ؟", "options": ["إِذَا وَجَبَ الْغُسْلُ، وَيَوْمَ الْجُمُعَةِ، وَقَبْلَ الْعِيدِ.", "أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ.", "التَّوَّابِينَ وَالْمُتَطَهِّرِينَ."], "answer": "إِذَا وَجَبَ الْغُسْلُ، وَيَوْمَ الْجُمُعَةِ، وَقَبْلَ الْعِيدِ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «طَهَارَة»؟", "q_en": "What is the meaning of «⁨طَهَارَة⁩»?", "options": ["purity", "wudu", "cleanliness"], "answer": "purity", "ans_en": "purity"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «وُضُوء»؟", "q_en": "What is the meaning of «⁨وُضُوء⁩»?", "options": ["wudu", "cleanliness", "water"], "answer": "wudu", "ans_en": "wudu"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «نَظَافَة»؟", "q_en": "What is the meaning of «⁨نَظَافَة⁩»?", "options": ["cleanliness", "water", "prayer"], "answer": "cleanliness", "ans_en": "cleanliness"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «مَاء»؟", "q_en": "What is the meaning of «⁨مَاء⁩»?", "options": ["water", "prayer", "siwak"], "answer": "water", "ans_en": "water"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «صَلَاة»؟", "q_en": "What is the meaning of «⁨صَلَاة⁩»?", "options": ["prayer", "siwak", "impurity"], "answer": "prayer", "ans_en": "prayer"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «سِوَاك»؟", "q_en": "What is the meaning of «⁨سِوَاك⁩»?", "options": ["siwak", "impurity", "ghusl"], "answer": "siwak", "ans_en": "siwak"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «نَجَاسَة»؟", "q_en": "What is the meaning of «⁨نَجَاسَة⁩»?", "options": ["impurity", "ghusl", "purity"], "answer": "impurity", "ans_en": "impurity"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «غُسْل»؟", "q_en": "What is the meaning of «⁨غُسْل⁩»?", "options": ["ghusl", "purity", "wudu"], "answer": "ghusl", "ans_en": "ghusl"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «نَظَافَة»؟", "q_en": "What is the meaning of «⁨نَظَافَة⁩»?", "options": ["cleanliness", "water", "prayer"], "answer": "cleanliness", "ans_en": "cleanliness"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «مَاء»؟", "q_en": "What is the meaning of «⁨مَاء⁩»?", "options": ["water", "prayer", "siwak"], "answer": "water", "ans_en": "water"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «صَلَاة»؟", "q_en": "What is the meaning of «⁨صَلَاة⁩»?", "options": ["prayer", "siwak", "impurity"], "answer": "prayer", "ans_en": "prayer"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «غُسْل»؟", "q_en": "What is the meaning of «⁨غُسْل⁩»?", "options": ["ghusl", "purity", "wudu"], "answer": "ghusl", "ans_en": "ghusl"}]}, {"type": "meaning", "items": [{"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «طَهَارَة»؟", "options": ["purity", "wudu", "cleanliness"], "answer": "purity", "ans_en": "", "q_en": "What is the meaning of «⁨طَهَارَة⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «وُضُوء»؟", "options": ["wudu", "cleanliness", "water"], "answer": "wudu", "ans_en": "", "q_en": "What is the meaning of «⁨وُضُوء⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «نَظَافَة»؟", "options": ["cleanliness", "water", "prayer"], "answer": "cleanliness", "ans_en": "", "q_en": "What is the meaning of «⁨نَظَافَة⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «مَاء»؟", "options": ["water", "prayer", "siwak"], "answer": "water", "ans_en": "", "q_en": "What is the meaning of «⁨مَاء⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «صَلَاة»؟", "options": ["prayer", "siwak", "impurity"], "answer": "prayer", "ans_en": "", "q_en": "What is the meaning of «⁨صَلَاة⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «سِوَاك»؟", "options": ["siwak", "impurity", "ghusl"], "answer": "siwak", "ans_en": "", "q_en": "What is the meaning of «⁨سِوَاك⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «نَجَاسَة»؟", "options": ["impurity", "ghusl", "purity"], "answer": "impurity", "ans_en": "", "q_en": "What is the meaning of «⁨نَجَاسَة⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «غُسْل»؟", "options": ["ghusl", "purity", "wudu"], "answer": "ghusl", "ans_en": "", "q_en": "What is the meaning of «⁨غُسْل⁩»?"}]}, {"type": "first", "items": [{"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «طَهَارَة»؟", "options": ["ط", "و", "ن"], "answer": "ط", "ans_en": "", "q_en": "Which letter does «⁨طَهَارَة⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «وُضُوء»؟", "options": ["و", "ن", "م"], "answer": "و", "ans_en": "", "q_en": "Which letter does «⁨وُضُوء⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نَظَافَة»؟", "options": ["ن", "م", "ص"], "answer": "ن", "ans_en": "", "q_en": "Which letter does «⁨نَظَافَة⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مَاء»؟", "options": ["م", "ص", "س"], "answer": "م", "ans_en": "", "q_en": "Which letter does «⁨مَاء⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «صَلَاة»؟", "options": ["ص", "س", "ن"], "answer": "ص", "ans_en": "", "q_en": "Which letter does «⁨صَلَاة⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «سِوَاك»؟", "options": ["س", "ن", "غ"], "answer": "س", "ans_en": "", "q_en": "Which letter does «⁨سِوَاك⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نَجَاسَة»؟", "options": ["ن", "غ", "ط"], "answer": "ن", "ans_en": "", "q_en": "Which letter does «⁨نَجَاسَة⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «غُسْل»؟", "options": ["غ", "ط", "و"], "answer": "غ", "ans_en": "", "q_en": "Which letter does «⁨غُسْل⁩» begin with?"}]}, {"type": "last", "items": [{"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «مَاء»؟", "options": ["ء", "ة", "ك"], "answer": "ء", "ans_en": "", "q_en": "Which letter does «⁨مَاء⁩» end with?"}, {"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «سِوَاك»؟", "options": ["ك", "ة", "ل"], "answer": "ك", "ans_en": "", "q_en": "Which letter does «⁨سِوَاك⁩» end with?"}, {"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «غُسْل»؟", "options": ["ل", "ة", "ء"], "answer": "ل", "ans_en": "", "q_en": "Which letter does «⁨غُسْل⁩» end with?"}]}, {"type": "count", "items": [{"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «طَهَارَة»؟", "options": ["5", "3", "4"], "answer": "5", "ans_en": "", "q_en": "How many letters are in «⁨طَهَارَة⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «وُضُوء»؟", "options": ["4", "3", "5"], "answer": "4", "ans_en": "", "q_en": "How many letters are in «⁨وُضُوء⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «نَظَافَة»؟", "options": ["5", "3", "4"], "answer": "5", "ans_en": "", "q_en": "How many letters are in «⁨نَظَافَة⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «مَاء»؟", "options": ["3", "4", "5"], "answer": "3", "ans_en": "", "q_en": "How many letters are in «⁨مَاء⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «صَلَاة»؟", "options": ["4", "3", "5"], "answer": "4", "ans_en": "", "q_en": "How many letters are in «⁨صَلَاة⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «سِوَاك»؟", "options": ["4", "3", "5"], "answer": "4", "ans_en": "", "q_en": "How many letters are in «⁨سِوَاك⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «نَجَاسَة»؟", "options": ["5", "3", "4"], "answer": "5", "ans_en": "", "q_en": "How many letters are in «⁨نَجَاسَة⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «غُسْل»؟", "options": ["3", "4", "5"], "answer": "3", "ans_en": "", "q_en": "How many letters are in «⁨غُسْل⁩»?"}]}, {"type": "match", "items": [{"type": "match", "level": "easy", "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).", "pairs": [["طَهَارَة", "purity"], ["وُضُوء", "wudu"], ["نَظَافَة", "cleanliness"], ["مَاء", "water"], ["صَلَاة", "prayer"]], "q_en": "Match the word with its meaning."}, {"type": "match", "level": "hard", "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).", "pairs": [["سِوَاك", "siwak"], ["نَجَاسَة", "impurity"], ["غُسْل", "ghusl"]], "q_en": "Match the word with its meaning."}]}, {"type": "order", "items": [{"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَأَظَافِرِي / أَسْنَانِي / نَظَافَةِ / عَلَى / أُحَافِظُ", "q_en": "Put the words in order to make this sentence: I keep my teeth, nails and hair clean, for I love cleanliness for Allah’s sake.", "answer": "أُحَافِظُ عَلَى نَظَافَةِ أَسْنَانِي وَأَظَافِرِي", "answer_en": "I keep my teeth, nails and hair clean, for I love cleanliness for Allah’s sake.", "ans_en": "I keep my teeth, nails and hair clean, for I love cleanliness for Allah’s sake."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَشَعْرِي / وَأَظَافِرِي / أَسْنَانِي / نَظَافَةِ / عَلَى", "q_en": "Put the words in order to make this sentence: I keep my teeth, nails and hair clean, for I love cleanliness for Allah’s sake.", "answer": "عَلَى نَظَافَةِ أَسْنَانِي وَأَظَافِرِي وَشَعْرِي", "answer_en": "I keep my teeth, nails and hair clean, for I love cleanliness for Allah’s sake.", "ans_en": "I keep my teeth, nails and hair clean, for I love cleanliness for Allah’s sake."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَأَنَا / وَشَعْرِي، / وَأَظَافِرِي / أَسْنَانِي / نَظَافَةِ", "q_en": "Put the words in order to make this sentence: I keep my teeth, nails and hair clean, for I love cleanliness for Allah’s sake.", "answer": "نَظَافَةِ أَسْنَانِي وَأَظَافِرِي وَشَعْرِي، فَأَنَا", "answer_en": "I keep my teeth, nails and hair clean, for I love cleanliness for Allah’s sake.", "ans_en": "I keep my teeth, nails and hair clean, for I love cleanliness for Allah’s sake."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: عَنْهُ / مَنْهِيٌّ / الْمَاءِ / فِي / وَالْإِسْرَافُ", "q_en": "Put the words in order to make this sentence: Wasting water is forbidden: we purify with what is needed and do not waste water.", "answer": "وَالْإِسْرَافُ فِي الْمَاءِ مَنْهِيٌّ عَنْهُ", "answer_en": "Wasting water is forbidden: we purify with what is needed and do not waste water.", "ans_en": "Wasting water is forbidden: we purify with what is needed and do not waste water."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَنَتَطَهَّرُ / عَنْهُ، / مَنْهِيٌّ / الْمَاءِ / فِي", "q_en": "Put the words in order to make this sentence: Wasting water is forbidden: we purify with what is needed and do not waste water.", "answer": "فِي الْمَاءِ مَنْهِيٌّ عَنْهُ، فَنَتَطَهَّرُ", "answer_en": "Wasting water is forbidden: we purify with what is needed and do not waste water.", "ans_en": "Wasting water is forbidden: we purify with what is needed and do not waste water."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … بِقَدْرِ / فَنَتَطَهَّرُ / عَنْهُ، / مَنْهِيٌّ / الْمَاءِ", "q_en": "Put the words in order to make this sentence: Wasting water is forbidden: we purify with what is needed and do not waste water.", "answer": "الْمَاءِ مَنْهِيٌّ عَنْهُ، فَنَتَطَهَّرُ بِقَدْرِ", "answer_en": "Wasting water is forbidden: we purify with what is needed and do not waste water.", "ans_en": "Wasting water is forbidden: we purify with what is needed and do not waste water."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … طُهُورٍ / بِغَيْرِ / صَلَاةَ / فَلَا / الصَّلَاةِ،", "q_en": "Put the words in order to make this sentence: Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque.", "answer": "الصَّلَاةِ، فَلَا صَلَاةَ بِغَيْرِ طُهُورٍ", "answer_en": "Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque.", "ans_en": "Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَلَا / طُهُورٍ، / بِغَيْرِ / صَلَاةَ / فَلَا", "q_en": "Put the words in order to make this sentence: Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque.", "answer": "فَلَا صَلَاةَ بِغَيْرِ طُهُورٍ، وَلَا", "answer_en": "Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque.", "ans_en": "Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … بِغَيْرِ / صَلَاةَ / فَلَا / الصَّلَاةِ، / لِصِحَّةِ", "q_en": "Put the words in order to make this sentence: Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque.", "answer": "لِصِحَّةِ الصَّلَاةِ، فَلَا صَلَاةَ بِغَيْرِ", "answer_en": "Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque.", "ans_en": "Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يَدْخُلُ / وَلَا / طُهُورٍ، / بِغَيْرِ / صَلَاةَ", "q_en": "Put the words in order to make this sentence: Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque.", "answer": "صَلَاةَ بِغَيْرِ طُهُورٍ، وَلَا يَدْخُلُ", "answer_en": "Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque.", "ans_en": "Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … صَلَاةَ / فَلَا / الصَّلَاةِ، / لِصِحَّةِ / شَرْطٌ", "q_en": "Put the words in order to make this sentence: Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque.", "answer": "شَرْطٌ لِصِحَّةِ الصَّلَاةِ، فَلَا صَلَاةَ", "answer_en": "Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque.", "ans_en": "Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يَوْمَ / وَأَغْتَسِلُ / الْغُسْلُ، / وَجَبَ / إِذَا", "q_en": "Put the words in order to make this sentence: I bathe when bathing is due, and I bathe on Friday and before the Eid.", "answer": "إِذَا وَجَبَ الْغُسْلُ، وَأَغْتَسِلُ يَوْمَ", "answer_en": "I bathe when bathing is due, and I bathe on Friday and before the Eid.", "ans_en": "I bathe when bathing is due, and I bathe on Friday and before the Eid."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْجُمُعَةِ / يَوْمَ / وَأَغْتَسِلُ / الْغُسْلُ، / وَجَبَ", "q_en": "Put the words in order to make this sentence: I bathe when bathing is due, and I bathe on Friday and before the Eid.", "answer": "وَجَبَ الْغُسْلُ، وَأَغْتَسِلُ يَوْمَ الْجُمُعَةِ", "answer_en": "I bathe when bathing is due, and I bathe on Friday and before the Eid.", "ans_en": "I bathe when bathing is due, and I bathe on Friday and before the Eid."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَأَغْتَسِلُ / الْغُسْلُ، / وَجَبَ / إِذَا / أَغْتَسِلُ", "q_en": "Put the words in order to make this sentence: I bathe when bathing is due, and I bathe on Friday and before the Eid.", "answer": "أَغْتَسِلُ إِذَا وَجَبَ الْغُسْلُ، وَأَغْتَسِلُ", "answer_en": "I bathe when bathing is due, and I bathe on Friday and before the Eid.", "ans_en": "I bathe when bathing is due, and I bathe on Friday and before the Eid."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَقَبْلَ / الْجُمُعَةِ / يَوْمَ / وَأَغْتَسِلُ / الْغُسْلُ،", "q_en": "Put the words in order to make this sentence: I bathe when bathing is due, and I bathe on Friday and before the Eid.", "answer": "الْغُسْلُ، وَأَغْتَسِلُ يَوْمَ الْجُمُعَةِ وَقَبْلَ", "answer_en": "I bathe when bathing is due, and I bathe on Friday and before the Eid.", "ans_en": "I bathe when bathing is due, and I bathe on Friday and before the Eid."}]}, {"type": "letters", "items": [{"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ضُوء  (wudu)", "answer": "و", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? wudu"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ وُ…وء  (wudu)", "answer": "ض", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? wudu"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ وُضُ…ء  (wudu)", "answer": "و", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? wudu"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ وُضُو…  (wudu)", "answer": "ء", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? wudu"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …اء  (water)", "answer": "م", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? water"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَ…ء  (water)", "answer": "ا", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? water"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَا…  (water)", "answer": "ء", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? water"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لَاة  (prayer)", "answer": "ص", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? prayer"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَ…اة  (prayer)", "answer": "ل", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? prayer"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَلَ…ة  (prayer)", "answer": "ا", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? prayer"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَلَا…  (prayer)", "answer": "ة", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? prayer"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …وَاك  (siwak)", "answer": "س", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? siwak"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ سِ…اك  (siwak)", "answer": "و", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? siwak"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ سِوَ…ك  (siwak)", "answer": "ا", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? siwak"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ سِوَا…  (siwak)", "answer": "ك", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? siwak"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …سْل  (ghusl)", "answer": "غ", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? ghusl"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ غُ…ل  (ghusl)", "answer": "س", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? ghusl"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ غُسْ…  (ghusl)", "answer": "ل", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? ghusl"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …هَارَة  (purity)", "answer": "ط", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? purity"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ طَ…ارَة  (purity)", "answer": "ه", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? purity"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ طَهَ…رَة  (purity)", "answer": "ا", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? purity"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ طَهَا…ة  (purity)", "answer": "ر", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? purity"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ طَهَارَ…  (purity)", "answer": "ة", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? purity"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ظَافَة  (cleanliness)", "answer": "ن", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? cleanliness"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَ…افَة  (cleanliness)", "answer": "ظ", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? cleanliness"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَظَ…فَة  (cleanliness)", "answer": "ا", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? cleanliness"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَظَا…ة  (cleanliness)", "answer": "ف", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? cleanliness"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَظَافَ…  (cleanliness)", "answer": "ة", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? cleanliness"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …جَاسَة  (impurity)", "answer": "ن", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? impurity"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَ…اسَة  (impurity)", "answer": "ج", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? impurity"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَجَ…سَة  (impurity)", "answer": "ا", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? impurity"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَجَا…ة  (impurity)", "answer": "س", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? impurity"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَجَاسَ…  (impurity)", "answer": "ة", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? impurity"}]}, {"type": "odd", "items": [{"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (طَهَارَة / وُضُوء / نَظَافَة / عِبَادَة)", "options": ["طَهَارَة", "وُضُوء", "نَظَافَة", "عِبَادَة"], "answer": "عِبَادَة", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (وُضُوء / نَظَافَة / مَاء / خَلَقَ)", "options": ["وُضُوء", "نَظَافَة", "مَاء", "خَلَقَ"], "answer": "خَلَقَ", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نَظَافَة / مَاء / صَلَاة / غَايَة)", "options": ["نَظَافَة", "مَاء", "صَلَاة", "غَايَة"], "answer": "غَايَة", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مَاء / صَلَاة / سِوَاك / نِيَّة)", "options": ["مَاء", "صَلَاة", "سِوَاك", "نِيَّة"], "answer": "نِيَّة", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (صَلَاة / سِوَاك / نَجَاسَة / قَلْب)", "options": ["صَلَاة", "سِوَاك", "نَجَاسَة", "قَلْب"], "answer": "قَلْب", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (سِوَاك / نَجَاسَة / غُسْل / لِسَان)", "options": ["سِوَاك", "نَجَاسَة", "غُسْل", "لِسَان"], "answer": "لِسَان", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نَجَاسَة / غُسْل / طَهَارَة / جَوَارِح)", "options": ["نَجَاسَة", "غُسْل", "طَهَارَة", "جَوَارِح"], "answer": "جَوَارِح", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (غُسْل / طَهَارَة / وُضُوء / بِسْمَة)", "options": ["غُسْل", "طَهَارَة", "وُضُوء", "بِسْمَة"], "answer": "بِسْمَة", "ans_en": "", "q_en": "Which word is not from this lesson?"}]}, {"type": "tf", "items": [{"type": "tf", "level": "easy", "q": "مَعْنَى «طَهَارَة» هُوَ purity", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «طَهَارَة» هُوَ wudu", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «وُضُوء» هُوَ wudu", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «وُضُوء» هُوَ cleanliness", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «نَظَافَة» هُوَ cleanliness", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «نَظَافَة» هُوَ water", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «مَاء» هُوَ water", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «مَاء» هُوَ prayer", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «صَلَاة» هُوَ prayer", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «صَلَاة» هُوَ siwak", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «سِوَاك» هُوَ siwak", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «سِوَاك» هُوَ impurity", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «نَجَاسَة» هُوَ impurity", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «نَجَاسَة» هُوَ ghusl", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «غُسْل» هُوَ ghusl", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «غُسْل» هُوَ purity", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «طَهَارَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «وُضُوء» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «نَظَافَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «مَاء» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «صَلَاة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «سِوَاك» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «نَجَاسَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «غُسْل» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "صَحّ أَمْ خَطَأٌ: أُحَافِظُ عَلَى مَاءِ أَسْنَانِي وَأَظَافِرِي وَشَعْرِي، فَأَنَا أَحَبُّ النَّظَافَةَ لِلَّهِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "صَحّ أَمْ خَطَأٌ: أَسْتَنْجِي بَعْدَ قَضَاءِ الْحَاجَةِ بِالْصَلَاةِ، وَأَغْسِلُ يَدَيَّ بَعْدَهَا.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "صَحّ أَمْ خَطَأٌ: أَتَوَضَّأُ قَبْلَ كُلِّ سِوَاكٍ، وَأَبْدَأُ بِالنِّيَّةِ ثُمَّ غَسْلِ الْيَدَيْنِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "صَحّ أَمْ خَطَأٌ: أَغْتَسِلُ إِذَا وَجَبَ الْطَهَارَةُ، وَأَغْتَسِلُ يَوْمَ الْجُمُعَةِ وَقَبْلَ الْعِيدِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}]}], "labels": {"fill": ["أَكْمِلِ الْفَرَاغَ", "Fill the blank"], "word": ["اخْتَرِ الْكَلِمَةَ", "Choose the word"], "meaning": ["مَعْنَى الْكَلِمَة", "Word meaning"], "first": ["الْحَرْفُ الْأَوَّل", "First letter"], "last": ["الْحَرْفُ الْأَخِير", "Last letter"], "count": ["عَدَدُ الْحُرُوف", "How many letters"], "match": ["صِلِ الْكَلِمَةَ بِمَعْنَاهَا", "Match"], "order": ["رَتِّبِ الْجُمْلَةَ", "Put it in order"], "letters": ["الْحَرْفُ النَّاقِصُ", "The missing letter"], "odd": ["الْكَلِمَةُ الدَّخِيلَةُ", "The odd one out"], "tf": ["صَحّ أَمْ خَطَأ", "True or false"]}, "levels": ["سَهْل", "مُتَوَسِّط", "صَعِيب"], "chars": ["Muhammad", "Mariam", "Grandpa", "Grandma"], "words": ["طَهَارَة", "وُضُوء", "نَظَافَة", "مَاء", "صَلَاة", "سِوَاك", "نَجَاسَة", "غُسْل"], "gloss": {"طهارة": "purity", "وضوء": "wudu", "نظافة": "cleanliness", "ماء": "water", "صلاة": "prayer", "سواك": "siwak", "نجاسة": "impurity", "غسل": "ghusl"}, "audio": "/assets/arabic/audio/"};</script>
+<script>
+(function(){
+  var D=window.GAME_DATA;
+  var root=document.getElementById("games"), roundBox=document.getElementById("round");
+  var starsEl=document.getElementById("stars"), ptEl=document.getElementById("pts"), badgeEl=document.getElementById("badge");
+  var state={stars:0,pts:0,done:{},seen:{}}, cur=null;
+  var LV={easy:"Easy", hard:"Harder"};
+  var PICT={"worship":"\uD83D\uDD4C","created":"\uD83C\uDF0D","purpose":"\uD83C\uDFAF","intention":"\uD83D\uDCAD","heart":"\u2764\uFE0F","tongue":"\uD83D\uDC45","limbs":"\uD83D\uDD90","smile":"\uD83D\uDE0A","lord":"\uD83E\uDD32","creator":"\u2728"};
+  function norm(s){return (s||"").toString().toLowerCase().replace(/[\u064B-\u0652\u0670\u0640]/g,"")
+    .replace(/[\u0623\u0625\u0622]/g,"\u0627").replace(/\u0649/g,"\u064A").replace(/\u0629/g,"\u0647")
+    .replace(/[\u060C\u061B\u061F.,!?:]/g,"").replace(/\s+/g," ").trim();}
+  function bare(s){return (s||"").replace(/[\u064B-\u0652\u0670\u0640]/g,"");}
+  function stripAl(s){return norm(s).replace(/^ال/,"");}
+  function same(a,b){return norm(a)===norm(b)||stripAl(a)===stripAl(b);}
+  function right(a,q){return same(a,q.answer)||(q.ans_en&&norm(a)===norm(q.ans_en));}
+  function say(who,txt){document.getElementById("say").innerHTML="<b>"+who+"</b> says: "+txt;}
+  function upd(){
+    starsEl.textContent=state.stars; ptEl.textContent=state.pts;
+    var total=0, got=0;
+    D.games.forEach(function(g){total+=keysOf(g).length; got+=Object.keys(state.done[g.type]||{}).length;});
+    if(total&&got>=total){badgeEl.hidden=false; badgeEl.textContent="All games finished";}
+  }
+  function shuffled(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function glossOf(w){var k=bare(w||""); return D.gloss[k]||D.gloss[k.replace(/^ال/,"")]||"";}
+  function pict(q){var s=(q||"");for(var k in PICT){if(new RegExp("\\b"+k+"\\b","i").test(s))return PICT[k];}return "";}
+  function poolOf(g,k){return g.items.filter(function(it){return (it.level||"easy")===k;});}
+  function keysOf(g){var ks=[];["easy","hard"].forEach(function(k){if(poolOf(g,k).length)ks.push(k);});return ks;}
+  function qkey(q){return norm(q.q||"")+"|"+norm(q.answer||"");}
+  function roundFor(g,key){
+    var all=poolOf(g,key), sk=g.type+"|"+key, seen=state.seen[sk]||(state.seen[sk]={});
+    var fresh=all.filter(function(it){return !seen[qkey(it)];});
+    if(!fresh.length) return {qs:[],done:true};
+    var pick=shuffled(fresh).slice(0,6);
+    pick.forEach(function(it){seen[qkey(it)]=1;});
+    return {qs:pick,done:false,left:fresh.length-pick.length};
+  }
+  function choices(q,n){
+    var ans=q.answer, pool=(q.options||[]).filter(function(o){return norm(o)!==norm(ans);});
+    if(!pool.length) pool=(D.words||[]).filter(function(w){return norm(w)!==norm(ans);});
+    pool=shuffled(pool).slice(0,Math.max(0,n-1));
+    return shuffled([ans].concat(pool));
+  }
+  function optBtn(o){var g=glossOf(o);return '<button class="opt" data-v="'+String(o).replace(/"/g,"&quot;")+'">'+o+(g?'<span class="en">'+g+'</span>':'')+'</button>';}
+  function tile(g){
+    var ks=keysOf(g), done=state.done[g.type]||{}, pips="";
+    for(var l=0;l<ks.length;l++){pips+='<span class="pip '+(done[ks[l]]?"on":"")+'"></span>';}
+    var lab=D.labels[g.type];
+    var el=document.createElement("div");
+    el.className="tile";
+    el.innerHTML='<div class="nm">'+lab[1]+'</div><div class="pips">'+pips+'</div>';
+    el.onclick=function(){ start(g,0); };
+    return el;
+  }
+  function grid(){
+    root.innerHTML=""; roundBox.className="round"; root.style.display="";
+    D.games.forEach(function(g){ root.appendChild(tile(g)); });
+    say("Mariam","Pick a game and let's play.");
+  }
+  function start(g,idx){
+    var ks=keysOf(g); if(!ks.length) return;
+    idx=Math.min(idx,ks.length-1); var key=ks[idx];
+    var r=roundFor(g,key);
+    cur={g:g,idx:idx,key:key,easy:(key==="easy"),keys:ks,i:0,qs:r.qs,typing:false};
+    root.style.display="none"; roundBox.className="round on";
+    document.getElementById("rname").textContent=D.labels[g.type][1]+" · "+LV[key];
+    if(r.done){ levelDone(); return; }
+    draw();
+  }
+  function dots(){
+    var d=document.getElementById("dots"); d.innerHTML="";
+    cur.qs.forEach(function(_,i){var s=document.createElement("span");
+      s.className="dot "+(i<cur.i?"ok":(i===cur.i?"now":""));d.appendChild(s);});
+  }
+  function draw(){
+    dots();
+    var box=document.getElementById("qbox");
+    if(cur.i>=cur.qs.length){ finish(); return; }
+    var q=cur.qs[cur.i], t=cur.g.type, h="", pic=cur.easy?pict((q.q||"")+" "+(q.q_en||"")):"";
+    var qen=q.q_en?'<p class="qen">'+q.q_en+'</p>':"";
+    if(t==="fill"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar" id="sent">'+(q.q||"")+'</p>'+qen;
+      if(cur.typing){
+        h+='<input id="ans" type="text" autocomplete="off" aria-label="answer">'+
+           '<button class="btn" id="go">Check</button> <button class="btn ghost" id="hint">Hint</button>';
+      } else {
+        h+='<div class="opts">';
+        choices(q,cur.easy?3:4).forEach(function(o){h+=optBtn(o);});
+        h+='</div>';
+        if(!cur.easy) h+='<p style="margin:12px 0 0"><button class="btn ghost" id="typemode">Type the answer</button></p>';
+      }
+    } else if(t==="letters"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      var lans=q.answer, lo=shuffled(cur.g.items.map(function(i){return i.answer;}).filter(function(x){return norm(x)!==norm(lans);}));
+      var lo2=shuffled([lans].concat(lo.slice(0,cur.easy?2:3)));
+      h+='<div class="opts">'; lo2.forEach(function(o){h+='<button class="opt" data-v="'+o+'">'+o+'</button>';}); h+='</div>';
+    } else if(t==="word"||t==="odd"||t==="listen"||t==="meaning"||t==="first"||t==="last"||t==="count"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      if(t==="listen"){h+='<button class="btn ghost" id="play">Play the sound</button><div style="height:10px"></div>';}
+      var os=(t==="listen")?(q.options||[]):choices(q,cur.easy?3:4);
+      h+='<div class="opts">'; os.forEach(function(o){h+=optBtn(o);}); h+='</div>';
+    } else if(t==="tf"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen+
+        '<div class="opts"><button class="opt" data-v="\u0635\u062D">True</button>'+
+        '<button class="opt" data-v="\u062E\u0637\u0623">False</button></div>';
+    } else if(t==="order"){
+      var instr=(q.q||""), cut=instr.indexOf(":"), tail=instr;
+      if(cut>0){ tail=instr.slice(cut+1); }
+      var words=(tail.indexOf("/")>=0)? tail.split("/").map(function(w){return w.trim();}).filter(Boolean)
+                                       : (q.answer||"").split(/\s+/).filter(Boolean);
+      h='<p class="qar">Put the words in order to make a sentence:</p>'+qen+'<div class="build" id="build"></div><div class="chips">';
+      shuffled(words).forEach(function(w){h+='<span class="chip" data-w="'+w+'">'+w+'</span>';});
+      h+='</div>';
+    } else if(t==="match"){
+      var pairs=(q.pairs||[]).slice();
+      if(cur.easy) pairs=pairs.slice(0,3);
+      h='<p class="qar">'+(q.prompt_ar||"")+'</p>'+(q.q_en?'<p class="qen">'+q.q_en+'</p>':'')+'<div class="match"><ul>';
+      pairs.forEach(function(p,i){h+='<li class="ar" data-side="a" data-pair="'+i+'">'+p[0]+'</li>';});
+      h+='</ul><ul>';
+      shuffled(pairs.map(function(p,i){return {en:p[1],i:i};})).forEach(function(p){h+='<li data-side="b" data-pair="'+p.i+'">'+p.en+'</li>';});
+      h+='</ul></div>';
+    }
+    h+='<p class="fb" id="fb"></p>';
+    box.innerHTML=h;
+    bind(q,t);
+    say(D.chars[cur.i%D.chars.length], cur.easy?"Choose the right answer.":"Think, then choose.");
+  }
+  function reveal(q,ok){
+    var s=document.getElementById("sent");
+    if(s&&q&&q.q){ s.innerHTML=(q.q||"").replace(/_{3,}/,'<b class="blankfill'+(ok?"":" bad")+'">'+(q.answer||"")+'</b>'); }
+    var b=document.getElementById("build");
+    if(b&&cur&&cur.g.type==="order"&&q&&q.answer){ b.innerHTML='<b class="blankfill'+(ok?"":" bad")+'">'+q.answer+'</b>'; }
+  }
+  function good(msg,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb ok"; fb.innerHTML="Mashallah! "+(msg||"")+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,true);
+    state.stars++; state.pts+=10; upd();
+    setTimeout(next,3600);
+  }
+  function bad(r2,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb no"; fb.innerHTML="Correct: "+r2+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,false);
+    setTimeout(next,4200);
+  }
+  function next(){ cur.i++; draw(); }
+  function bind(q,t){
+    var go=document.getElementById("go");
+    if(go) go.onclick=function(){
+      var v=document.getElementById("ans").value;
+      right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+    };
+    var hint=document.getElementById("hint");
+    if(hint) hint.onclick=function(){ say("Grandpa","First letter: "+bare(q.answer).charAt(0)); };
+    var tm=document.getElementById("typemode");
+    if(tm) tm.onclick=function(){ cur.typing=true; draw(); };
+    var play=document.getElementById("play");
+    if(play) play.onclick=function(){ if(!q.audio){say("Grandpa","No recording yet.");return;}
+      var a=new Audio(D.audio+q.audio); a.play().catch(function(){say("Grandpa","No recording yet.");}); };
+    [].forEach.call(document.querySelectorAll(".opt"),function(b){
+      b.onclick=function(){
+        if(b.classList.contains("done")) return;
+        var v=b.dataset.v||b.childNodes[0].nodeValue||b.textContent;
+        if(t==="tf"){ same(v,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); return; }
+        right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+      };
+    });
+    var build=document.getElementById("build");
+    var total=(q.answer||"").split(/\s+/).filter(Boolean).length;
+    [].forEach.call(document.querySelectorAll(".chip"),function(c){
+      c.onclick=function(){ if(c.classList.contains("used"))return; c.classList.add("used");
+        build.textContent=(build.textContent+" "+c.dataset.w).trim();
+        if(build.textContent.split(/\s+/).filter(Boolean).length>=total){
+          setTimeout(function(){ same(build.textContent,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); },150);
+        }
+      };
+    });
+    var selA=null, selB=null;
+    [].forEach.call(document.querySelectorAll(".match li"),function(li){
+      li.onclick=function(){
+        if(li.classList.contains("done"))return;
+        if(!li.classList.contains("sel")){ li.classList.add("sel");
+          if(li.dataset.side==="a"){ if(selA)selA.classList.remove("sel"); selA=li; } else { if(selB)selB.classList.remove("sel"); selB=li; }
+        } else { li.classList.remove("sel"); if(li.dataset.side==="a")selA=null; else selB=null; return; }
+        if(selA&&selB){
+          if(selA.dataset.pair===selB.dataset.pair){ selA.classList.add("done"); selB.classList.add("done");
+            selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            if(document.querySelectorAll(".match li:not(.done)").length===0) good("",""); }
+          else { selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            var fb=document.getElementById("fb"); fb.className="fb no"; fb.textContent="Try again."; }
+        }
+      };
+    });
+  }
+  function levelDone(){
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">You have answered every question in this level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ state.seen[cur.g.type+"|"+cur.key]={}; start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    say("Muhammad","You finished this level. Try another game.");
+  }
+  function finish(){
+    var key=cur.g.type; state.done[key]=state.done[key]||{}; state.done[key][cur.key]=1;
+    upd();
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">Well done! You finished the level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    if(cur.idx+1<cur.keys.length){ box.innerHTML+='<p class="fb ok">A new level has opened: '+LV[cur.keys[cur.idx+1]]+'</p>'; }
+    say("Muhammad","Mashallah!");
+  }
+  document.getElementById("rback").onclick=grid;
+  grid(); upd();
+})();
+</script>
+</body></html>

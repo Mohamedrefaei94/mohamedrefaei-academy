@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Resurrection and the Reckoning — Games</title>
+<link rel="stylesheet" href="/assets/pages.css">
+<style>@font-face{font-family:"Scheherazade New";src:url("/assets/fonts/scheherazade-new-400.woff2") format("woff2");font-weight:400;font-display:swap}
+
+:root{--teal:#092b24;--gold:#d6ad58;--paper:#faf8f1;--ink:#14211d;--ink2:#4a5a54;--line:#e3ddc9;--ok:#0b6b52;--no:#b4423a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 Arial,Helvetica,sans-serif}
+.book{max-width:900px;margin:0 auto;padding:20px 4% 70px}
+.crumb{font-size:14px;color:#6b7a72;margin:0 0 10px}
+.crumb a{color:var(--ok);text-decoration:none;font-weight:bold}
+h1{font-size:clamp(23px,5vw,30px);color:var(--teal);margin:0 0 2px;unicode-bidi:plaintext}
+h1 .ar{display:block;font-family:"Scheherazade New",serif;font-size:clamp(24px,6vw,32px);color:var(--ok);direction:rtl}
+.hud{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#fffdf6;border:2px solid var(--line);
+  border-radius:14px;padding:10px 14px;margin:14px 0}
+.hud .star{color:var(--gold);font-size:20px}
+.hud .pt{font-weight:bold;color:var(--teal)}
+.hud .badge{margin-inline-start:auto;background:var(--teal);color:var(--gold);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:bold}
+.hud .badge[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.tile{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px;cursor:pointer;text-align:right}
+.tile:hover{border-color:var(--gold)}
+.tile .nm{font-family:"Scheherazade New",serif;font-size:23px;color:var(--teal);direction:rtl;line-height:1.5}
+.tile .en{font-size:13px;color:var(--ink2)}
+.pips{display:flex;gap:6px;margin-top:8px}
+.pip{width:26px;height:8px;border-radius:999px;background:#e6dfc9}
+.pip.on{background:var(--ok)}
+.pip.now{background:var(--gold)}
+.round{display:none}
+.round.on{display:block}
+.topbar{display:flex;align-items:center;gap:10px;margin:0 0 10px;flex-wrap:wrap}
+.back{background:#fff;border:2px solid var(--line);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:15px;color:var(--teal);font-weight:bold}
+.dots{display:flex;gap:5px;margin-inline-start:auto}
+.dot{width:10px;height:10px;border-radius:50%;background:#e6dfc9}
+.dot.ok{background:var(--ok)}.dot.now{background:var(--gold)}
+.bubble{display:flex;gap:10px;align-items:flex-start;background:#eef3ee;border-radius:14px;padding:10px 14px;margin:0 0 14px}
+.bubble b{color:var(--teal)}
+.bubble .say{font-size:15px}
+.card{background:#fffdf6;border:2px solid var(--line);border-radius:16px;padding:16px}
+.qar{font-family:"Scheherazade New",serif;font-size:clamp(21px,5vw,26px);line-height:1.9;direction:rtl;text-align:right;margin:0 0 12px}
+input[type=text]{width:100%;font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;padding:10px 12px;
+  border:2px solid var(--line);border-radius:10px;background:#fff;margin:0 0 10px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.opt:hover{border-color:var(--gold)}
+.opt.ok{background:#e7f4ec;border-color:var(--ok)}
+.opt.no{background:#fbeceb;border-color:var(--no)}
+.btn{background:var(--teal);color:var(--gold);border:2px solid var(--teal);border-radius:12px;padding:10px 18px;font-size:16px;font-weight:bold;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--teal)}
+.fb{font-size:16px;font-weight:bold;margin:10px 0 0}
+.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+.fb .en{display:block;font-size:14px;font-weight:normal;color:var(--ink2);margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.bubble .say,.fb,#rname,.build,.chips{unicode-bidi:plaintext}
+.qen{unicode-bidi:isolate;font-size:14px;color:#5f6b64;margin:-6px 0 12px;direction:ltr;text-align:right;font-family:system-ui,sans-serif}
+.blankfill{color:#1f7a4d;border-bottom:2px solid #1f7a4d;padding:0 2px}
+.blankfill.bad{color:#b23b2e;border-bottom-color:#b23b2e}
+.opt .en{display:block;font-size:12px;color:#6b7a72;direction:ltr;text-align:right}
+.pict{font-size:46px;line-height:1;text-align:center;margin:0 0 6px}
+.chip{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;font-family:"Scheherazade New",serif;font-size:20px}
+.chip.used{opacity:.35}
+.build{min-height:52px;border:2px dashed #d8cfae;border-radius:12px;padding:8px 12px;margin:0 0 10px;
+  font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right;background:#fff}
+.match{display:flex;gap:16px;flex-wrap:wrap}
+.match ul{list-style:none;margin:0;padding:0;flex:1 1 180px}
+.match li{background:#fff;border:2px solid var(--line);border-radius:10px;padding:8px 12px;margin:0 0 8px;cursor:pointer;font-size:18px}
+.match li.ar{font-family:"Scheherazade New",serif;font-size:22px;direction:rtl;text-align:right}
+.match li.sel{border-color:var(--gold)}
+.match li.done{background:#e7f4ec;border-color:var(--ok);cursor:default}
+.pop{position:fixed;inset:0;background:rgba(9,43,36,.55);display:none;align-items:center;justify-content:center;padding:20px}
+.pop.on{display:flex}
+.pop .box{background:#fffdf6;border-radius:20px;padding:26px;text-align:center;max-width:420px}
+.pop h3{margin:0 0 6px;color:var(--teal);font-size:22px}
+.pop .big{font-size:40px;color:var(--gold)}
+</style>
+</head>
+<body>
+<main class="book">
+<p class="crumb"><a href="/islamic/muslim-child/">What a Muslim Child Must Know</a> &rsaquo; <a href="/islamic/muslim-child/lesson-20/">The Resurrection and the Reckoning</a> &rsaquo; Games</p>
+<h1>The Resurrection and the Reckoning<span class="ar">Games</span></h1>
+<div class="hud"><span class="star">★</span><span class="pt" id="stars">0</span><span>Stars</span><span class="pt" id="pts">0</span><span>Points</span><span class="badge" id="badge" hidden></span></div>
+<div class="bubble"><span>💬</span><span class="say" id="say"></span></div>
+<div class="grid" id="games"></div>
+<div class="round" id="round"><div class="topbar"><button class="back" id="rback">&#8592; All games</button><span id="rname"></span><span class="dots" id="dots"></span></div><div class="card" id="qbox"></div></div>
+<p class="crumb"><a href="/islamic/muslim-child/lesson-20/">&#8592; Back</a></p>
+</main>
+<script>window.GAME_DATA={"games": [{"type": "fill", "items": [{"type": "fill", "level": "hard", "q": "وَ______ حَقٌّ لَا شَكَّ فِيهِ، وَقَدْ أَخْبَرَ اللَّهُ بِهِ فِي كِتَابِهِ، وَأَخْبَرَ بِهِ نَبِيُّهُ ﷺ.", "q_en": "Complete the sentence: The ______ is certain truth; Allah told us of it in His book and His Prophet ﷺ told us of it.", "answer": "الْبَعْثُ", "answer_en": "resurrection", "ans_en": "resurrection"}, {"type": "fill", "level": "hard", "q": "وَيُوضَعُ ______ فَلَا تُظْلَمُ نَفْسٌ شَيْئًا، وَالْحَسَنَةُ تُضَاعَفُ، وَالسَّيِّئَةُ لَا تُضَاعَفُ.", "q_en": "Complete the sentence: The ______ is set and no soul is wronged at all; a good deed is multiplied and a bad deed is not multiplied.", "answer": "الْمِيزَانُ", "answer_en": "scale", "ans_en": "scale"}, {"type": "fill", "level": "hard", "q": "______ دَارُ الْكَرَامَةِ أَعَدَّهَا اللَّهُ لِلْمُطِيعِينَ، فِيهَا مَا لَا عَيْنٌ رَأَتْ وَلَا أُذُنٌ سَمِعَتْ.", "q_en": "Complete the sentence: ______ is the home of honour Allah prepared for the obedient; in it is what no eye has seen and no ear has heard.", "answer": "الْجَنَّةُ", "answer_en": "Paradise", "ans_en": "Paradise"}, {"type": "fill", "level": "hard", "q": "وَنَدْعُو اللَّهَ أَنْ يُدْخِلَنَا ______ وَيُعِيذَنَا مِنَ النَّارِ، وَنُحِبُّ الْجَنَّةَ وَنَعْمَلُ لَهَا.", "q_en": "Complete the sentence: We ask Allah to admit us to ______ and protect us from the Fire; we love Paradise and work for it.", "answer": "الْجَنَّةَ", "answer_en": "Paradise", "ans_en": "Paradise"}, {"type": "fill", "level": "hard", "q": "أَسْأَلُ اللَّهَ ______ فِي كُلِّ صَلَاةٍ، وَأَسْتَعِيذُهُ مِنَ النَّارِ، وَأُحِبُّ لِقَاءَهُ.", "q_en": "Complete the sentence: In every prayer I ask Allah for ______ and seek His protection from the Fire, and I love to meet Him.", "answer": "الْجَنَّةَ", "answer_en": "Paradise", "ans_en": "Paradise"}]}, {"type": "word", "items": [{"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «resurrection»؟", "options": ["بَعْث", "حِسَاب", "مِيزَان"], "answer": "بَعْث", "ans_en": "resurrection", "q_en": "Which word means «resurrection»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «reckoning»؟", "options": ["حِسَاب", "مِيزَان", "صَحِيفَة"], "answer": "حِسَاب", "ans_en": "reckoning", "q_en": "Which word means «reckoning»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «scale»؟", "options": ["مِيزَان", "صَحِيفَة", "جَنَّة"], "answer": "مِيزَان", "ans_en": "scale", "q_en": "Which word means «scale»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «record»؟", "options": ["صَحِيفَة", "جَنَّة", "نَار"], "answer": "صَحِيفَة", "ans_en": "record", "q_en": "Which word means «record»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Paradise»؟", "options": ["جَنَّة", "نَار", "نُور"], "answer": "جَنَّة", "ans_en": "Paradise", "q_en": "Which word means «Paradise»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Fire»؟", "options": ["نَار", "نُور", "شَفَاعَة"], "answer": "نَار", "ans_en": "Fire", "q_en": "Which word means «Fire»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «light»؟", "options": ["نُور", "شَفَاعَة", "بَعْث"], "answer": "نُور", "ans_en": "light", "q_en": "Which word means «light»?"}, {"type": "word", "level": "easy", "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «intercession»؟", "options": ["شَفَاعَة", "بَعْث", "حِسَاب"], "answer": "شَفَاعَة", "ans_en": "intercession", "q_en": "Which word means «intercession»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: وَ______ حَقٌّ لَا شَكَّ فِيهِ، وَقَدْ أَخْبَرَ اللَّهُ بِهِ فِي كِتَابِهِ، وَأَخْبَرَ بِهِ نَبِيُّهُ ﷺ.", "options": ["بَعْث", "حِسَاب", "مِيزَان"], "answer": "بَعْث", "ans_en": "resurrection", "q_en": "Which word means «resurrection»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: وَيُوضَعُ ______ فَلَا تُظْلَمُ نَفْسٌ شَيْئًا، وَالْحَسَنَةُ تُضَاعَفُ، وَالسَّيِّئَةُ لَا تُضَاعَفُ.", "options": ["مِيزَان", "صَحِيفَة", "جَنَّة"], "answer": "مِيزَان", "ans_en": "scale", "q_en": "Which word means «scale»?"}, {"type": "word", "level": "hard", "q": "أَكْمِلْ: ______ دَارُ الْكَرَامَةِ أَعَدَّهَا اللَّهُ لِلْمُطِيعِينَ، فِيهَا مَا لَا عَيْنٌ رَأَتْ وَلَا أُذُنٌ سَمِعَتْ.", "options": ["جَنَّة", "نَار", "نُور"], "answer": "جَنَّة", "ans_en": "Paradise", "q_en": "Which word means «Paradise»?"}, {"type": "word", "level": "hard", "q": "هَلْ سَيُبْعَثُ النَّاسُ بَعْدَ الْمَوْتِ؟", "options": ["نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ.", "عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ.", "كِتَابٌ فِيهِ كُلُّ مَا عَمِلَ الْإِنْسَانُ."], "answer": "نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "عَلَامَ يُحَاسِبُ اللَّهُ الْعِبَادَ؟", "options": ["عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ.", "نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ.", "كِتَابٌ فِيهِ كُلُّ مَا عَمِلَ الْإِنْسَانُ."], "answer": "عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَا الْكِتَابُ الَّذِي يُقْرَأُ يَوْمَ الْقِيَامَةِ؟", "options": ["كِتَابٌ فِيهِ كُلُّ مَا عَمِلَ الْإِنْسَانُ.", "نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ.", "عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ."], "answer": "كِتَابٌ فِيهِ كُلُّ مَا عَمِلَ الْإِنْسَانُ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "لِمَنْ أَعَدَّ اللَّهُ الْجَنَّةَ؟", "options": ["لِلْمُطِيعِينَ الَّذِينَ يُؤْمِنُونَ وَيَعْمَلُونَ الصَّالِحَاتِ.", "نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ.", "عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ."], "answer": "لِلْمُطِيعِينَ الَّذِينَ يُؤْمِنُونَ وَيَعْمَلُونَ الصَّالِحَاتِ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "هَلْ نَحْكُمُ عَلَى فُلَانٍ مُعَيَّنٍ بِالنَّارِ؟", "options": ["لَا، اللَّهُ وَحْدَهُ يَعْلَمُ الْقُلُوبَ.", "نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ.", "عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ."], "answer": "لَا، اللَّهُ وَحْدَهُ يَعْلَمُ الْقُلُوبَ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "كَيْفَ نَسْتَعِدُّ لِيَوْمِ الْحِسَابِ؟", "options": ["بِالْعَمَلِ الصَّالِحِ، وَالْمُحَاسَبَةِ، وَالِاسْتِغْفَارِ، وَالدُّعَاءِ بِالْجَنَّةِ.", "نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ.", "عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ."], "answer": "بِالْعَمَلِ الصَّالِحِ، وَالْمُحَاسَبَةِ، وَالِاسْتِغْفَارِ، وَالدُّعَاءِ بِالْجَنَّةِ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "hard", "q": "مَا مَعْنَى مِثْقَالِ ذَرَّةٍ؟", "options": ["أَقَلُّ شَيْءٍ، فَلَا تُهْمَلُ حَسَنَةٌ وَلَا سَيِّئَةٌ.", "نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ.", "عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ."], "answer": "أَقَلُّ شَيْءٍ، فَلَا تُهْمَلُ حَسَنَةٌ وَلَا سَيِّئَةٌ.", "ans_en": "", "q_en": "Which word means «»?"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «بَعْث»؟", "q_en": "What is the meaning of «⁨بَعْث⁩»?", "options": ["resurrection", "reckoning", "scale"], "answer": "resurrection", "ans_en": "resurrection"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «حِسَاب»؟", "q_en": "What is the meaning of «⁨حِسَاب⁩»?", "options": ["reckoning", "scale", "record"], "answer": "reckoning", "ans_en": "reckoning"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «مِيزَان»؟", "q_en": "What is the meaning of «⁨مِيزَان⁩»?", "options": ["scale", "record", "Paradise"], "answer": "scale", "ans_en": "scale"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «صَحِيفَة»؟", "q_en": "What is the meaning of «⁨صَحِيفَة⁩»?", "options": ["record", "Paradise", "Fire"], "answer": "record", "ans_en": "record"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «جَنَّة»؟", "q_en": "What is the meaning of «⁨جَنَّة⁩»?", "options": ["Paradise", "Fire", "light"], "answer": "Paradise", "ans_en": "Paradise"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «نَار»؟", "q_en": "What is the meaning of «⁨نَار⁩»?", "options": ["Fire", "light", "intercession"], "answer": "Fire", "ans_en": "Fire"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «نُور»؟", "q_en": "What is the meaning of «⁨نُور⁩»?", "options": ["light", "intercession", "resurrection"], "answer": "light", "ans_en": "light"}, {"type": "word", "level": "easy", "dir": "ar2en", "q": "مَا مَعْنَى «شَفَاعَة»؟", "q_en": "What is the meaning of «⁨شَفَاعَة⁩»?", "options": ["intercession", "resurrection", "reckoning"], "answer": "intercession", "ans_en": "intercession"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «بَعْث»؟", "q_en": "What is the meaning of «⁨بَعْث⁩»?", "options": ["resurrection", "reckoning", "scale"], "answer": "resurrection", "ans_en": "resurrection"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «مِيزَان»؟", "q_en": "What is the meaning of «⁨مِيزَان⁩»?", "options": ["scale", "record", "Paradise"], "answer": "scale", "ans_en": "scale"}, {"type": "word", "level": "hard", "dir": "ar2en", "q": "مَا مَعْنَى «جَنَّة»؟", "q_en": "What is the meaning of «⁨جَنَّة⁩»?", "options": ["Paradise", "Fire", "light"], "answer": "Paradise", "ans_en": "Paradise"}]}, {"type": "meaning", "items": [{"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «بَعْث»؟", "options": ["resurrection", "reckoning", "scale"], "answer": "resurrection", "ans_en": "", "q_en": "What is the meaning of «⁨بَعْث⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «حِسَاب»؟", "options": ["reckoning", "scale", "record"], "answer": "reckoning", "ans_en": "", "q_en": "What is the meaning of «⁨حِسَاب⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «مِيزَان»؟", "options": ["scale", "record", "Paradise"], "answer": "scale", "ans_en": "", "q_en": "What is the meaning of «⁨مِيزَان⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «صَحِيفَة»؟", "options": ["record", "Paradise", "Fire"], "answer": "record", "ans_en": "", "q_en": "What is the meaning of «⁨صَحِيفَة⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «جَنَّة»؟", "options": ["Paradise", "Fire", "light"], "answer": "Paradise", "ans_en": "", "q_en": "What is the meaning of «⁨جَنَّة⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «نَار»؟", "options": ["Fire", "light", "intercession"], "answer": "Fire", "ans_en": "", "q_en": "What is the meaning of «⁨نَار⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «نُور»؟", "options": ["light", "intercession", "resurrection"], "answer": "light", "ans_en": "", "q_en": "What is the meaning of «⁨نُور⁩»?"}, {"type": "meaning", "level": "easy", "q": "مَا مَعْنَى «شَفَاعَة»؟", "options": ["intercession", "resurrection", "reckoning"], "answer": "intercession", "ans_en": "", "q_en": "What is the meaning of «⁨شَفَاعَة⁩»?"}]}, {"type": "first", "items": [{"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «بَعْث»؟", "options": ["ب", "ح", "م"], "answer": "ب", "ans_en": "", "q_en": "Which letter does «⁨بَعْث⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «حِسَاب»؟", "options": ["ح", "م", "ص"], "answer": "ح", "ans_en": "", "q_en": "Which letter does «⁨حِسَاب⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مِيزَان»؟", "options": ["م", "ص", "ج"], "answer": "م", "ans_en": "", "q_en": "Which letter does «⁨مِيزَان⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «صَحِيفَة»؟", "options": ["ص", "ج", "ن"], "answer": "ص", "ans_en": "", "q_en": "Which letter does «⁨صَحِيفَة⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «جَنَّة»؟", "options": ["ج", "ن", "ن"], "answer": "ج", "ans_en": "", "q_en": "Which letter does «⁨جَنَّة⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نُور»؟", "options": ["ن", "ش", "ب"], "answer": "ن", "ans_en": "", "q_en": "Which letter does «⁨نُور⁩» begin with?"}, {"type": "first", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «شَفَاعَة»؟", "options": ["ش", "ب", "ح"], "answer": "ش", "ans_en": "", "q_en": "Which letter does «⁨شَفَاعَة⁩» begin with?"}]}, {"type": "last", "items": [{"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «بَعْث»؟", "options": ["ث", "ب", "ن"], "answer": "ث", "ans_en": "", "q_en": "Which letter does «⁨بَعْث⁩» end with?"}, {"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «حِسَاب»؟", "options": ["ب", "ن", "ة"], "answer": "ب", "ans_en": "", "q_en": "Which letter does «⁨حِسَاب⁩» end with?"}, {"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «نُور»؟", "options": ["ر", "ة", "ث"], "answer": "ر", "ans_en": "", "q_en": "Which letter does «⁨نُور⁩» end with?"}, {"type": "last", "level": "easy", "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «شَفَاعَة»؟", "options": ["ة", "ث", "ب"], "answer": "ة", "ans_en": "", "q_en": "Which letter does «⁨شَفَاعَة⁩» end with?"}]}, {"type": "count", "items": [{"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «بَعْث»؟", "options": ["3", "4", "5"], "answer": "3", "ans_en": "", "q_en": "How many letters are in «⁨بَعْث⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «حِسَاب»؟", "options": ["4", "3", "5"], "answer": "4", "ans_en": "", "q_en": "How many letters are in «⁨حِسَاب⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «نُور»؟", "options": ["3", "4", "5"], "answer": "3", "ans_en": "", "q_en": "How many letters are in «⁨نُور⁩»?"}, {"type": "count", "level": "easy", "q": "كَمْ حَرْفًا فِي كَلِمَةِ «شَفَاعَة»؟", "options": ["5", "3", "4"], "answer": "5", "ans_en": "", "q_en": "How many letters are in «⁨شَفَاعَة⁩»?"}]}, {"type": "match", "items": [{"type": "match", "level": "easy", "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).", "pairs": [["بَعْث", "resurrection"], ["حِسَاب", "reckoning"], ["مِيزَان", "scale"], ["صَحِيفَة", "record"], ["جَنَّة", "Paradise"]], "q_en": "Match the word with its meaning."}, {"type": "match", "level": "hard", "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).", "pairs": [["نَار", "Fire"], ["نُور", "light"], ["شَفَاعَة", "intercession"]], "q_en": "Match the word with its meaning."}]}, {"type": "order", "items": [{"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: فِيهِ / شَكَّ / لَا / حَقٌّ / وَالْبَعْثُ", "q_en": "Put the words in order to make this sentence: The resurrection is certain truth; Allah told us of it in His book and His Prophet ﷺ told us of it.", "answer": "وَالْبَعْثُ حَقٌّ لَا شَكَّ فِيهِ", "answer_en": "The resurrection is certain truth; Allah told us of it in His book and His Prophet ﷺ told us of it.", "ans_en": "The resurrection is certain truth; Allah told us of it in His book and His Prophet ﷺ told us of it."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: نَفْسٌ / تُظْلَمُ / فَلَا / الْمِيزَانُ / وَيُوضَعُ", "q_en": "Put the words in order to make this sentence: The scale is set and no soul is wronged at all; a good deed is multiplied and a bad deed is not multiplied.", "answer": "وَيُوضَعُ الْمِيزَانُ فَلَا تُظْلَمُ نَفْسٌ", "answer_en": "The scale is set and no soul is wronged at all; a good deed is multiplied and a bad deed is not multiplied.", "ans_en": "The scale is set and no soul is wronged at all; a good deed is multiplied and a bad deed is not multiplied."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … شَيْئًا / نَفْسٌ / تُظْلَمُ / فَلَا / الْمِيزَانُ", "q_en": "Put the words in order to make this sentence: The scale is set and no soul is wronged at all; a good deed is multiplied and a bad deed is not multiplied.", "answer": "الْمِيزَانُ فَلَا تُظْلَمُ نَفْسٌ شَيْئًا", "answer_en": "The scale is set and no soul is wronged at all; a good deed is multiplied and a bad deed is not multiplied.", "ans_en": "The scale is set and no soul is wronged at all; a good deed is multiplied and a bad deed is not multiplied."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: اللَّهُ / أَعَدَّهَا / الْكَرَامَةِ / دَارُ / الْجَنَّةُ", "q_en": "Put the words in order to make this sentence: Paradise is the home of honour Allah prepared for the obedient; in it is what no eye has seen and no ear has heard.", "answer": "الْجَنَّةُ دَارُ الْكَرَامَةِ أَعَدَّهَا اللَّهُ", "answer_en": "Paradise is the home of honour Allah prepared for the obedient; in it is what no eye has seen and no ear has heard.", "ans_en": "Paradise is the home of honour Allah prepared for the obedient; in it is what no eye has seen and no ear has heard."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … مِنَ / وَيُعِيذَنَا / الْجَنَّةَ / يُدْخِلَنَا / أَنْ", "q_en": "Put the words in order to make this sentence: We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it.", "answer": "أَنْ يُدْخِلَنَا الْجَنَّةَ وَيُعِيذَنَا مِنَ", "answer_en": "We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it.", "ans_en": "We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … النَّارِ / مِنَ / وَيُعِيذَنَا / الْجَنَّةَ / يُدْخِلَنَا", "q_en": "Put the words in order to make this sentence: We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it.", "answer": "يُدْخِلَنَا الْجَنَّةَ وَيُعِيذَنَا مِنَ النَّارِ", "answer_en": "We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it.", "ans_en": "We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَيُعِيذَنَا / الْجَنَّةَ / يُدْخِلَنَا / أَنْ / اللَّهَ", "q_en": "Put the words in order to make this sentence: We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it.", "answer": "اللَّهَ أَنْ يُدْخِلَنَا الْجَنَّةَ وَيُعِيذَنَا", "answer_en": "We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it.", "ans_en": "We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَنُحِبُّ / النَّارِ، / مِنَ / وَيُعِيذَنَا / الْجَنَّةَ", "q_en": "Put the words in order to make this sentence: We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it.", "answer": "الْجَنَّةَ وَيُعِيذَنَا مِنَ النَّارِ، وَنُحِبُّ", "answer_en": "We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it.", "ans_en": "We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it."}, {"type": "order", "level": "hard", "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: الْجَنَّةَ / يُدْخِلَنَا / أَنْ / اللَّهَ / وَنَدْعُو", "q_en": "Put the words in order to make this sentence: We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it.", "answer": "وَنَدْعُو اللَّهَ أَنْ يُدْخِلَنَا الْجَنَّةَ", "answer_en": "We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it.", "ans_en": "We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it."}]}, {"type": "letters", "items": [{"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …عْث  (resurrection)", "answer": "ب", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? resurrection"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ بَ…ث  (resurrection)", "answer": "ع", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? resurrection"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ بَعْ…  (resurrection)", "answer": "ث", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? resurrection"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …سَاب  (reckoning)", "answer": "ح", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? reckoning"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ حِ…اب  (reckoning)", "answer": "س", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? reckoning"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ حِسَ…ب  (reckoning)", "answer": "ا", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? reckoning"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ حِسَا…  (reckoning)", "answer": "ب", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? reckoning"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …نَّة  (Paradise)", "answer": "ج", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? Paradise"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ جَ…ة  (Paradise)", "answer": "ن", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? Paradise"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ جَنَّ…  (Paradise)", "answer": "ة", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? Paradise"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ار  (Fire)", "answer": "ن", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? Fire"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَ…ر  (Fire)", "answer": "ا", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? Fire"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَا…  (Fire)", "answer": "ر", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? Fire"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ور  (light)", "answer": "ن", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? light"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ نُ…ر  (light)", "answer": "و", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? light"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ نُو…  (light)", "answer": "ر", "level": "easy", "ans_en": "", "q_en": "Which letter is missing? light"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …يزَان  (scale)", "answer": "م", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? scale"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ مِ…زَان  (scale)", "answer": "ي", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? scale"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ مِي…ان  (scale)", "answer": "ز", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? scale"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ مِيزَ…ن  (scale)", "answer": "ا", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? scale"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ مِيزَا…  (scale)", "answer": "ن", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? scale"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …حِيفَة  (record)", "answer": "ص", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? record"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَ…يفَة  (record)", "answer": "ح", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? record"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَحِ…فَة  (record)", "answer": "ي", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? record"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَحِي…ة  (record)", "answer": "ف", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? record"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَحِيفَ…  (record)", "answer": "ة", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? record"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ …فَاعَة  (intercession)", "answer": "ش", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? intercession"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَ…اعَة  (intercession)", "answer": "ف", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? intercession"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَفَ…عَة  (intercession)", "answer": "ا", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? intercession"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَفَا…ة  (intercession)", "answer": "ع", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? intercession"}, {"type": "letters", "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَفَاعَ…  (intercession)", "answer": "ة", "level": "hard", "ans_en": "", "q_en": "Which letter is missing? intercession"}]}, {"type": "odd", "items": [{"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (بَعْث / حِسَاب / مِيزَان / عِبَادَة)", "options": ["بَعْث", "حِسَاب", "مِيزَان", "عِبَادَة"], "answer": "عِبَادَة", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (حِسَاب / مِيزَان / صَحِيفَة / خَلَقَ)", "options": ["حِسَاب", "مِيزَان", "صَحِيفَة", "خَلَقَ"], "answer": "خَلَقَ", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مِيزَان / صَحِيفَة / جَنَّة / غَايَة)", "options": ["مِيزَان", "صَحِيفَة", "جَنَّة", "غَايَة"], "answer": "غَايَة", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (صَحِيفَة / جَنَّة / نَار / نِيَّة)", "options": ["صَحِيفَة", "جَنَّة", "نَار", "نِيَّة"], "answer": "نِيَّة", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (جَنَّة / نَار / نُور / قَلْب)", "options": ["جَنَّة", "نَار", "نُور", "قَلْب"], "answer": "قَلْب", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نَار / نُور / شَفَاعَة / لِسَان)", "options": ["نَار", "نُور", "شَفَاعَة", "لِسَان"], "answer": "لِسَان", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نُور / شَفَاعَة / بَعْث / جَوَارِح)", "options": ["نُور", "شَفَاعَة", "بَعْث", "جَوَارِح"], "answer": "جَوَارِح", "ans_en": "", "q_en": "Which word is not from this lesson?"}, {"type": "odd", "level": "easy", "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (شَفَاعَة / بَعْث / حِسَاب / بِسْمَة)", "options": ["شَفَاعَة", "بَعْث", "حِسَاب", "بِسْمَة"], "answer": "بِسْمَة", "ans_en": "", "q_en": "Which word is not from this lesson?"}]}, {"type": "tf", "items": [{"type": "tf", "level": "easy", "q": "مَعْنَى «بَعْث» هُوَ resurrection", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «بَعْث» هُوَ reckoning", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «حِسَاب» هُوَ reckoning", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «حِسَاب» هُوَ scale", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «مِيزَان» هُوَ scale", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «مِيزَان» هُوَ record", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «صَحِيفَة» هُوَ record", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «صَحِيفَة» هُوَ Paradise", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «جَنَّة» هُوَ Paradise", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «جَنَّة» هُوَ Fire", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «نَار» هُوَ Fire", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «نَار» هُوَ light", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «نُور» هُوَ light", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «نُور» هُوَ intercession", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «شَفَاعَة» هُوَ intercession", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "مَعْنَى «شَفَاعَة» هُوَ resurrection", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «بَعْث» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «حِسَاب» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «مِيزَان» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «صَحِيفَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «جَنَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «نَار» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «نُور» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "easy", "q": "كَلِمَةُ «شَفَاعَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "صَحّ", "ans_en": "true", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "صَحّ أَمْ خَطَأٌ: وَيُوضَعُ الْصَحِيفَةُ فَلَا تُظْلَمُ نَفْسٌ شَيْئًا، وَالْحَسَنَةُ تُضَاعَفُ، وَالسَّيِّئَةُ لَا تُضَاعَفُ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}, {"type": "tf", "level": "hard", "q": "صَحّ أَمْ خَطَأٌ: بِالْعَمَلِ الصَّالِحِ، وَالْمُحَاسَبَةِ، وَالِاسْتِغْفَارِ، وَالدُّعَاءِ بِالْنَارِ.", "answer": "خَطَأ", "ans_en": "false", "q_en": "Is this meaning correct?"}]}], "labels": {"fill": ["أَكْمِلِ الْفَرَاغَ", "Fill the blank"], "word": ["اخْتَرِ الْكَلِمَةَ", "Choose the word"], "meaning": ["مَعْنَى الْكَلِمَة", "Word meaning"], "first": ["الْحَرْفُ الْأَوَّل", "First letter"], "last": ["الْحَرْفُ الْأَخِير", "Last letter"], "count": ["عَدَدُ الْحُرُوف", "How many letters"], "match": ["صِلِ الْكَلِمَةَ بِمَعْنَاهَا", "Match"], "order": ["رَتِّبِ الْجُمْلَةَ", "Put it in order"], "letters": ["الْحَرْفُ النَّاقِصُ", "The missing letter"], "odd": ["الْكَلِمَةُ الدَّخِيلَةُ", "The odd one out"], "tf": ["صَحّ أَمْ خَطَأ", "True or false"]}, "levels": ["سَهْل", "مُتَوَسِّط", "صَعِيب"], "chars": ["Muhammad", "Mariam", "Grandpa", "Grandma"], "words": ["بَعْث", "حِسَاب", "مِيزَان", "صَحِيفَة", "جَنَّة", "نَار", "نُور", "شَفَاعَة"], "gloss": {"بعث": "resurrection", "حساب": "reckoning", "ميزان": "scale", "صحيفة": "record", "جنة": "Paradise", "نار": "Fire", "نور": "light", "شفاعة": "intercession"}, "audio": "/assets/arabic/audio/"};</script>
+<script>
+(function(){
+  var D=window.GAME_DATA;
+  var root=document.getElementById("games"), roundBox=document.getElementById("round");
+  var starsEl=document.getElementById("stars"), ptEl=document.getElementById("pts"), badgeEl=document.getElementById("badge");
+  var state={stars:0,pts:0,done:{},seen:{}}, cur=null;
+  var LV={easy:"Easy", hard:"Harder"};
+  var PICT={"worship":"\uD83D\uDD4C","created":"\uD83C\uDF0D","purpose":"\uD83C\uDFAF","intention":"\uD83D\uDCAD","heart":"\u2764\uFE0F","tongue":"\uD83D\uDC45","limbs":"\uD83D\uDD90","smile":"\uD83D\uDE0A","lord":"\uD83E\uDD32","creator":"\u2728"};
+  function norm(s){return (s||"").toString().toLowerCase().replace(/[\u064B-\u0652\u0670\u0640]/g,"")
+    .replace(/[\u0623\u0625\u0622]/g,"\u0627").replace(/\u0649/g,"\u064A").replace(/\u0629/g,"\u0647")
+    .replace(/[\u060C\u061B\u061F.,!?:]/g,"").replace(/\s+/g," ").trim();}
+  function bare(s){return (s||"").replace(/[\u064B-\u0652\u0670\u0640]/g,"");}
+  function stripAl(s){return norm(s).replace(/^ال/,"");}
+  function same(a,b){return norm(a)===norm(b)||stripAl(a)===stripAl(b);}
+  function right(a,q){return same(a,q.answer)||(q.ans_en&&norm(a)===norm(q.ans_en));}
+  function say(who,txt){document.getElementById("say").innerHTML="<b>"+who+"</b> says: "+txt;}
+  function upd(){
+    starsEl.textContent=state.stars; ptEl.textContent=state.pts;
+    var total=0, got=0;
+    D.games.forEach(function(g){total+=keysOf(g).length; got+=Object.keys(state.done[g.type]||{}).length;});
+    if(total&&got>=total){badgeEl.hidden=false; badgeEl.textContent="All games finished";}
+  }
+  function shuffled(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function glossOf(w){var k=bare(w||""); return D.gloss[k]||D.gloss[k.replace(/^ال/,"")]||"";}
+  function pict(q){var s=(q||"");for(var k in PICT){if(new RegExp("\\b"+k+"\\b","i").test(s))return PICT[k];}return "";}
+  function poolOf(g,k){return g.items.filter(function(it){return (it.level||"easy")===k;});}
+  function keysOf(g){var ks=[];["easy","hard"].forEach(function(k){if(poolOf(g,k).length)ks.push(k);});return ks;}
+  function qkey(q){return norm(q.q||"")+"|"+norm(q.answer||"");}
+  function roundFor(g,key){
+    var all=poolOf(g,key), sk=g.type+"|"+key, seen=state.seen[sk]||(state.seen[sk]={});
+    var fresh=all.filter(function(it){return !seen[qkey(it)];});
+    if(!fresh.length) return {qs:[],done:true};
+    var pick=shuffled(fresh).slice(0,6);
+    pick.forEach(function(it){seen[qkey(it)]=1;});
+    return {qs:pick,done:false,left:fresh.length-pick.length};
+  }
+  function choices(q,n){
+    var ans=q.answer, pool=(q.options||[]).filter(function(o){return norm(o)!==norm(ans);});
+    if(!pool.length) pool=(D.words||[]).filter(function(w){return norm(w)!==norm(ans);});
+    pool=shuffled(pool).slice(0,Math.max(0,n-1));
+    return shuffled([ans].concat(pool));
+  }
+  function optBtn(o){var g=glossOf(o);return '<button class="opt" data-v="'+String(o).replace(/"/g,"&quot;")+'">'+o+(g?'<span class="en">'+g+'</span>':'')+'</button>';}
+  function tile(g){
+    var ks=keysOf(g), done=state.done[g.type]||{}, pips="";
+    for(var l=0;l<ks.length;l++){pips+='<span class="pip '+(done[ks[l]]?"on":"")+'"></span>';}
+    var lab=D.labels[g.type];
+    var el=document.createElement("div");
+    el.className="tile";
+    el.innerHTML='<div class="nm">'+lab[1]+'</div><div class="pips">'+pips+'</div>';
+    el.onclick=function(){ start(g,0); };
+    return el;
+  }
+  function grid(){
+    root.innerHTML=""; roundBox.className="round"; root.style.display="";
+    D.games.forEach(function(g){ root.appendChild(tile(g)); });
+    say("Mariam","Pick a game and let's play.");
+  }
+  function start(g,idx){
+    var ks=keysOf(g); if(!ks.length) return;
+    idx=Math.min(idx,ks.length-1); var key=ks[idx];
+    var r=roundFor(g,key);
+    cur={g:g,idx:idx,key:key,easy:(key==="easy"),keys:ks,i:0,qs:r.qs,typing:false};
+    root.style.display="none"; roundBox.className="round on";
+    document.getElementById("rname").textContent=D.labels[g.type][1]+" · "+LV[key];
+    if(r.done){ levelDone(); return; }
+    draw();
+  }
+  function dots(){
+    var d=document.getElementById("dots"); d.innerHTML="";
+    cur.qs.forEach(function(_,i){var s=document.createElement("span");
+      s.className="dot "+(i<cur.i?"ok":(i===cur.i?"now":""));d.appendChild(s);});
+  }
+  function draw(){
+    dots();
+    var box=document.getElementById("qbox");
+    if(cur.i>=cur.qs.length){ finish(); return; }
+    var q=cur.qs[cur.i], t=cur.g.type, h="", pic=cur.easy?pict((q.q||"")+" "+(q.q_en||"")):"";
+    var qen=q.q_en?'<p class="qen">'+q.q_en+'</p>':"";
+    if(t==="fill"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar" id="sent">'+(q.q||"")+'</p>'+qen;
+      if(cur.typing){
+        h+='<input id="ans" type="text" autocomplete="off" aria-label="answer">'+
+           '<button class="btn" id="go">Check</button> <button class="btn ghost" id="hint">Hint</button>';
+      } else {
+        h+='<div class="opts">';
+        choices(q,cur.easy?3:4).forEach(function(o){h+=optBtn(o);});
+        h+='</div>';
+        if(!cur.easy) h+='<p style="margin:12px 0 0"><button class="btn ghost" id="typemode">Type the answer</button></p>';
+      }
+    } else if(t==="letters"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      var lans=q.answer, lo=shuffled(cur.g.items.map(function(i){return i.answer;}).filter(function(x){return norm(x)!==norm(lans);}));
+      var lo2=shuffled([lans].concat(lo.slice(0,cur.easy?2:3)));
+      h+='<div class="opts">'; lo2.forEach(function(o){h+='<button class="opt" data-v="'+o+'">'+o+'</button>';}); h+='</div>';
+    } else if(t==="word"||t==="odd"||t==="listen"||t==="meaning"||t==="first"||t==="last"||t==="count"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen;
+      if(t==="listen"){h+='<button class="btn ghost" id="play">Play the sound</button><div style="height:10px"></div>';}
+      var os=(t==="listen")?(q.options||[]):choices(q,cur.easy?3:4);
+      h+='<div class="opts">'; os.forEach(function(o){h+=optBtn(o);}); h+='</div>';
+    } else if(t==="tf"){
+      h=(pic?'<div class="pict">'+pic+'</div>':"")+'<p class="qar">'+(q.q||"")+'</p>'+qen+
+        '<div class="opts"><button class="opt" data-v="\u0635\u062D">True</button>'+
+        '<button class="opt" data-v="\u062E\u0637\u0623">False</button></div>';
+    } else if(t==="order"){
+      var instr=(q.q||""), cut=instr.indexOf(":"), tail=instr;
+      if(cut>0){ tail=instr.slice(cut+1); }
+      var words=(tail.indexOf("/")>=0)? tail.split("/").map(function(w){return w.trim();}).filter(Boolean)
+                                       : (q.answer||"").split(/\s+/).filter(Boolean);
+      h='<p class="qar">Put the words in order to make a sentence:</p>'+qen+'<div class="build" id="build"></div><div class="chips">';
+      shuffled(words).forEach(function(w){h+='<span class="chip" data-w="'+w+'">'+w+'</span>';});
+      h+='</div>';
+    } else if(t==="match"){
+      var pairs=(q.pairs||[]).slice();
+      if(cur.easy) pairs=pairs.slice(0,3);
+      h='<p class="qar">'+(q.prompt_ar||"")+'</p>'+(q.q_en?'<p class="qen">'+q.q_en+'</p>':'')+'<div class="match"><ul>';
+      pairs.forEach(function(p,i){h+='<li class="ar" data-side="a" data-pair="'+i+'">'+p[0]+'</li>';});
+      h+='</ul><ul>';
+      shuffled(pairs.map(function(p,i){return {en:p[1],i:i};})).forEach(function(p){h+='<li data-side="b" data-pair="'+p.i+'">'+p.en+'</li>';});
+      h+='</ul></div>';
+    }
+    h+='<p class="fb" id="fb"></p>';
+    box.innerHTML=h;
+    bind(q,t);
+    say(D.chars[cur.i%D.chars.length], cur.easy?"Choose the right answer.":"Think, then choose.");
+  }
+  function reveal(q,ok){
+    var s=document.getElementById("sent");
+    if(s&&q&&q.q){ s.innerHTML=(q.q||"").replace(/_{3,}/,'<b class="blankfill'+(ok?"":" bad")+'">'+(q.answer||"")+'</b>'); }
+    var b=document.getElementById("build");
+    if(b&&cur&&cur.g.type==="order"&&q&&q.answer){ b.innerHTML='<b class="blankfill'+(ok?"":" bad")+'">'+q.answer+'</b>'; }
+  }
+  function good(msg,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb ok"; fb.innerHTML="Mashallah! "+(msg||"")+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,true);
+    state.stars++; state.pts+=10; upd();
+    setTimeout(next,3600);
+  }
+  function bad(r2,en){
+    var q=cur.qs[cur.i], fb=document.getElementById("fb");
+    fb.className="fb no"; fb.innerHTML="Correct: "+r2+(en?'<span class="en">'+en+'</span>':"");
+    reveal(q,false);
+    setTimeout(next,4200);
+  }
+  function next(){ cur.i++; draw(); }
+  function bind(q,t){
+    var go=document.getElementById("go");
+    if(go) go.onclick=function(){
+      var v=document.getElementById("ans").value;
+      right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+    };
+    var hint=document.getElementById("hint");
+    if(hint) hint.onclick=function(){ say("Grandpa","First letter: "+bare(q.answer).charAt(0)); };
+    var tm=document.getElementById("typemode");
+    if(tm) tm.onclick=function(){ cur.typing=true; draw(); };
+    var play=document.getElementById("play");
+    if(play) play.onclick=function(){ if(!q.audio){say("Grandpa","No recording yet.");return;}
+      var a=new Audio(D.audio+q.audio); a.play().catch(function(){say("Grandpa","No recording yet.");}); };
+    [].forEach.call(document.querySelectorAll(".opt"),function(b){
+      b.onclick=function(){
+        if(b.classList.contains("done")) return;
+        var v=b.dataset.v||b.childNodes[0].nodeValue||b.textContent;
+        if(t==="tf"){ same(v,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); return; }
+        right(v,q)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en);
+      };
+    });
+    var build=document.getElementById("build");
+    var total=(q.answer||"").split(/\s+/).filter(Boolean).length;
+    [].forEach.call(document.querySelectorAll(".chip"),function(c){
+      c.onclick=function(){ if(c.classList.contains("used"))return; c.classList.add("used");
+        build.textContent=(build.textContent+" "+c.dataset.w).trim();
+        if(build.textContent.split(/\s+/).filter(Boolean).length>=total){
+          setTimeout(function(){ same(build.textContent,q.answer)?good(q.answer,q.ans_en):bad(q.answer,q.ans_en); },150);
+        }
+      };
+    });
+    var selA=null, selB=null;
+    [].forEach.call(document.querySelectorAll(".match li"),function(li){
+      li.onclick=function(){
+        if(li.classList.contains("done"))return;
+        if(!li.classList.contains("sel")){ li.classList.add("sel");
+          if(li.dataset.side==="a"){ if(selA)selA.classList.remove("sel"); selA=li; } else { if(selB)selB.classList.remove("sel"); selB=li; }
+        } else { li.classList.remove("sel"); if(li.dataset.side==="a")selA=null; else selB=null; return; }
+        if(selA&&selB){
+          if(selA.dataset.pair===selB.dataset.pair){ selA.classList.add("done"); selB.classList.add("done");
+            selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            if(document.querySelectorAll(".match li:not(.done)").length===0) good("",""); }
+          else { selA.classList.remove("sel"); selB.classList.remove("sel"); selA=null; selB=null;
+            var fb=document.getElementById("fb"); fb.className="fb no"; fb.textContent="Try again."; }
+        }
+      };
+    });
+  }
+  function levelDone(){
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">You have answered every question in this level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ state.seen[cur.g.type+"|"+cur.key]={}; start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    say("Muhammad","You finished this level. Try another game.");
+  }
+  function finish(){
+    var key=cur.g.type; state.done[key]=state.done[key]||{}; state.done[key][cur.key]=1;
+    upd();
+    var box=document.getElementById("qbox");
+    box.innerHTML='<p class="qar">Well done! You finished the level.</p>'+
+      '<button class="btn" id="again">Play again</button> <button class="btn ghost" id="back">All games</button>';
+    document.getElementById("again").onclick=function(){ start(cur.g,cur.idx); };
+    document.getElementById("back").onclick=grid;
+    if(cur.idx+1<cur.keys.length){ box.innerHTML+='<p class="fb ok">A new level has opened: '+LV[cur.keys[cur.idx+1]]+'</p>'; }
+    say("Muhammad","Mashallah!");
+  }
+  document.getElementById("rback").onclick=grid;
+  grid(); upd();
+})();
+</script>
+</body></html>
