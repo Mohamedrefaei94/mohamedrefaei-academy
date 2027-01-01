@@ -1,0 +1,1161 @@
+{
+ "lesson": 11,
+ "title_ar": "الْإِيمَانُ بِالْقَدَرِ",
+ "title_en": "Belief in Divine Decree",
+ "words": [
+  {
+   "ar": "قَدَر",
+   "en": "decree"
+  },
+  {
+   "ar": "عِلْم",
+   "en": "knowledge"
+  },
+  {
+   "ar": "كِتَابَة",
+   "en": "writing"
+  },
+  {
+   "ar": "مَشِيئَة",
+   "en": "will"
+  },
+  {
+   "ar": "خَلْق",
+   "en": "creation"
+  },
+  {
+   "ar": "خَيْر",
+   "en": "good"
+  },
+  {
+   "ar": "شَرّ",
+   "en": "evil"
+  },
+  {
+   "ar": "رِضَا",
+   "en": "contentment"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «decree»؟",
+   "options": [
+    "قَدَر",
+    "عِلْم",
+    "كِتَابَة"
+   ],
+   "answer": "قَدَر"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «knowledge»؟",
+   "options": [
+    "عِلْم",
+    "كِتَابَة",
+    "مَشِيئَة"
+   ],
+   "answer": "عِلْم"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «writing»؟",
+   "options": [
+    "كِتَابَة",
+    "مَشِيئَة",
+    "خَلْق"
+   ],
+   "answer": "كِتَابَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «will»؟",
+   "options": [
+    "مَشِيئَة",
+    "خَلْق",
+    "خَيْر"
+   ],
+   "answer": "مَشِيئَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «creation»؟",
+   "options": [
+    "خَلْق",
+    "خَيْر",
+    "شَرّ"
+   ],
+   "answer": "خَلْق"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «good»؟",
+   "options": [
+    "خَيْر",
+    "شَرّ",
+    "رِضَا"
+   ],
+   "answer": "خَيْر"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «evil»؟",
+   "options": [
+    "شَرّ",
+    "رِضَا",
+    "قَدَر"
+   ],
+   "answer": "شَرّ"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «contentment»؟",
+   "options": [
+    "رِضَا",
+    "قَدَر",
+    "عِلْم"
+   ],
+   "answer": "رِضَا"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «قَدَر» هُوَ decree",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «قَدَر» هُوَ knowledge",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «عِلْم» هُوَ knowledge",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «عِلْم» هُوَ writing",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «كِتَابَة» هُوَ writing",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «كِتَابَة» هُوَ will",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَشِيئَة» هُوَ will",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَشِيئَة» هُوَ creation",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَلْق» هُوَ creation",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَلْق» هُوَ good",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَيْر» هُوَ good",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَيْر» هُوَ evil",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «شَرّ» هُوَ evil",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «شَرّ» هُوَ contentment",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رِضَا» هُوَ contentment",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رِضَا» هُوَ decree",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …دَر  (decree)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ قَ…ر  (decree)",
+   "answer": "د",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ قَدَ…  (decree)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لْم  (knowledge)",
+   "answer": "ع",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عِ…م  (knowledge)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عِلْ…  (knowledge)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لْق  (creation)",
+   "answer": "خ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَ…ق  (creation)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَلْ…  (creation)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …يْر  (good)",
+   "answer": "خ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَ…ر  (good)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَيْ…  (good)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …رّ  (evil)",
+   "answer": "ش",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَ…  (evil)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ضَا  (contentment)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رِ…ا  (contentment)",
+   "answer": "ض",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رِضَ…  (contentment)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «قَدَر»؟",
+   "options": [
+    "decree",
+    "knowledge",
+    "writing"
+   ],
+   "answer": "decree"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «عِلْم»؟",
+   "options": [
+    "knowledge",
+    "writing",
+    "will"
+   ],
+   "answer": "knowledge"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «كِتَابَة»؟",
+   "options": [
+    "writing",
+    "will",
+    "creation"
+   ],
+   "answer": "writing"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «مَشِيئَة»؟",
+   "options": [
+    "will",
+    "creation",
+    "good"
+   ],
+   "answer": "will"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «خَلْق»؟",
+   "options": [
+    "creation",
+    "good",
+    "evil"
+   ],
+   "answer": "creation"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «خَيْر»؟",
+   "options": [
+    "good",
+    "evil",
+    "contentment"
+   ],
+   "answer": "good"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «شَرّ»؟",
+   "options": [
+    "evil",
+    "contentment",
+    "decree"
+   ],
+   "answer": "evil"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رِضَا»؟",
+   "options": [
+    "contentment",
+    "decree",
+    "knowledge"
+   ],
+   "answer": "contentment"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «قَدَر»؟",
+   "options": [
+    "ق",
+    "ع",
+    "ك"
+   ],
+   "answer": "ق"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «عِلْم»؟",
+   "options": [
+    "ع",
+    "ك",
+    "م"
+   ],
+   "answer": "ع"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «كِتَابَة»؟",
+   "options": [
+    "ك",
+    "م",
+    "خ"
+   ],
+   "answer": "ك"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مَشِيئَة»؟",
+   "options": [
+    "م",
+    "خ",
+    "خ"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «خَيْر»؟",
+   "options": [
+    "خ",
+    "ش",
+    "ر"
+   ],
+   "answer": "خ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «شَرّ»؟",
+   "options": [
+    "ش",
+    "ر",
+    "ق"
+   ],
+   "answer": "ش"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «رِضَا»؟",
+   "options": [
+    "ر",
+    "ق",
+    "ع"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «قَدَر»؟",
+   "options": [
+    "ر",
+    "م",
+    "ة"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «مَشِيئَة»؟",
+   "options": [
+    "ة",
+    "ق",
+    "ر"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «مَشِيئَة»؟",
+   "options": [
+    "5",
+    "2",
+    "3"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «رِضَا»؟",
+   "options": [
+    "ا",
+    "ر",
+    "م"
+   ],
+   "answer": "ا"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «قَدَر» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «عِلْم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «كِتَابَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «مَشِيئَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «خَلْق» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «خَيْر» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «شَرّ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رِضَا» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "fill",
+   "level": "easy",
+   "q": "______، وَالْكِتَابَةُ، وَالْمَشِيئَةُ، وَالْخَلْقُ.",
+   "q_en": "Complete the sentence: ______, writing, will and creation.",
+   "answer": "الْعِلْمُ",
+   "answer_en": "knowledge"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (قَدَر / عِلْم / كِتَابَة / عِبَادَة)",
+   "options": [
+    "قَدَر",
+    "عِلْم",
+    "كِتَابَة",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (عِلْم / كِتَابَة / مَشِيئَة / خَلَقَ)",
+   "options": [
+    "عِلْم",
+    "كِتَابَة",
+    "مَشِيئَة",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (كِتَابَة / مَشِيئَة / خَلْق / غَايَة)",
+   "options": [
+    "كِتَابَة",
+    "مَشِيئَة",
+    "خَلْق",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مَشِيئَة / خَلْق / خَيْر / نِيَّة)",
+   "options": [
+    "مَشِيئَة",
+    "خَلْق",
+    "خَيْر",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (خَلْق / خَيْر / شَرّ / قَلْب)",
+   "options": [
+    "خَلْق",
+    "خَيْر",
+    "شَرّ",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (خَيْر / شَرّ / رِضَا / لِسَان)",
+   "options": [
+    "خَيْر",
+    "شَرّ",
+    "رِضَا",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (شَرّ / رِضَا / قَدَر / جَوَارِح)",
+   "options": [
+    "شَرّ",
+    "رِضَا",
+    "قَدَر",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رِضَا / قَدَر / عِلْم / بِسْمَة)",
+   "options": [
+    "رِضَا",
+    "قَدَر",
+    "عِلْم",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "قَدَر",
+     "decree"
+    ],
+    [
+     "عِلْم",
+     "knowledge"
+    ],
+    [
+     "كِتَابَة",
+     "writing"
+    ],
+    [
+     "مَشِيئَة",
+     "will"
+    ],
+    [
+     "خَلْق",
+     "creation"
+    ]
+   ]
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …تَابَة  (writing)",
+   "answer": "ك",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ كِ…ابَة  (writing)",
+   "answer": "ت",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ كِتَ…بَة  (writing)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ كِتَا…ة  (writing)",
+   "answer": "ب",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ كِتَابَ…  (writing)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …شِيئَة  (will)",
+   "answer": "م",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَ…يئَة  (will)",
+   "answer": "ش",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَشِ…ئَة  (will)",
+   "answer": "ي",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَشِي…ة  (will)",
+   "answer": "ئ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَشِيئَ…  (will)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______ أَنَّ اللَّهَ عَلِمَ كُلَّ شَيْءٍ قَبْلَ أَنْ يَكُونَ، وَكَتَبَهُ، وَأَرَادَهُ، وَخَلَقَهُ.",
+   "q_en": "Complete the sentence: Divine ______ means Allah knew everything before it existed, wrote it, willed it and created it.",
+   "answer": "الْقَدَرُ",
+   "answer_en": "decree"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَالْإِيمَانُ بِ______ رُكْنٌ مِنْ أَرْكَانِ الْإِيمَانِ السِّتَّةِ، وَمَنْ أَنْكَرَهُ لَمْ يَكْمُلْ إِيمَانُهُ.",
+   "q_en": "Complete the sentence: Belief in divine ______ is one of the six pillars of faith. Whoever denies it has an incomplete faith.",
+   "answer": "الْقَدَرِ",
+   "answer_en": "decree"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "إِذَا أَصَابَنِي شَيْءٌ صَعْبٌ لَمْ أَقُلْ: لِمَاذَا أَنَا؟ بَلْ أَقُولُ: هَذَا ______ اللَّهِ، وَلَهُ الْحَمْدُ، وَلِيَ الْأَجْرُ.",
+   "q_en": "Complete the sentence: When something hard happens I do not say: why me? I say: this is Allah's ______, praise be to Him, and I will be rewarded.",
+   "answer": "قَدَرُ",
+   "answer_en": "decree"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "فَلَا يَحْدُثُ فِي الْكَوْنِ شَيْءٌ إِلَّا بِ______هِ وَإِذْنِهِ: الْخَيْرُ وَالشَّرُّ، وَالْفَرَحُ وَالْحُزْنُ، وَالصِّحَّةُ وَالْمَرَضُ.",
+   "q_en": "Complete the sentence: Nothing in the universe happens except by His ______ and permission: good and bad, joy and sorrow, health and illness.",
+   "answer": "عِلْمِ",
+   "answer_en": "knowledge"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______: اللَّهُ يَعْلَمُ كُلَّ شَيْءٍ قَبْلَ وُقُوعِهِ، وَلَا يَخْفَى عَلَيْهِ مَا سَيَحْدُثُ.",
+   "q_en": "Complete the sentence: ______: Allah knows everything before it happens, and what will happen is not hidden from Him.",
+   "answer": "الْعِلْمُ",
+   "answer_en": "knowledge"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______: كَتَبَ كُلَّ شَيْءٍ فِي اللَّوْحِ الْمَحْفُوظِ، فَلَا يَزِيدُ فِيهِ شَيْءٌ وَلَا يَنْقُصُ.",
+   "q_en": "Complete the sentence: ______: He wrote everything in the Preserved Tablet. Nothing is added to it and nothing is removed.",
+   "answer": "الْكِتَابَةُ",
+   "answer_en": "writing"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______: لَا يَحْدُثُ شَيْءٌ إِلَّا بِإِرَادَتِهِ، وَمَا شَاءَ كَانَ وَمَا لَمْ يَشَأْ لَمْ يَكُنْ.",
+   "q_en": "Complete the sentence: ______: nothing happens except by His will. What He wills happens, and what He does not will does not happen.",
+   "answer": "الْمَشِيئَةُ",
+   "answer_en": "will"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______: اللَّهُ خَالِقُ كُلِّ شَيْءٍ، حَتَّى الْعَمَلُ الَّذِي نَفْعَلُهُ خَلَقَهُ اللَّهُ، وَنَحْنُ نَخْتَارُهُ.",
+   "q_en": "Complete the sentence: ______: Allah is the creator of everything. Even the deeds we do are created by Allah, while we choose them.",
+   "answer": "الْخَلْقُ",
+   "answer_en": "creation"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______ أَنَّ اللَّهَ عَلِمَ كُلَّ شَيْءٍ قَبْلَ أَنْ يَكُونَ، وَكَتَبَهُ، وَأَرَادَهُ، وَخَلَقَهُ.",
+   "options": [
+    "قَدَر",
+    "عِلْم",
+    "كِتَابَة"
+   ],
+   "answer": "قَدَر"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: فَلَا يَحْدُثُ فِي الْكَوْنِ شَيْءٌ إِلَّا بِ______هِ وَإِذْنِهِ: الْخَيْرُ وَالشَّرُّ، وَالْفَرَحُ وَالْحُزْنُ، وَالصِّحَّةُ وَالْمَرَضُ.",
+   "options": [
+    "عِلْم",
+    "كِتَابَة",
+    "مَشِيئَة"
+   ],
+   "answer": "عِلْم"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______: كَتَبَ كُلَّ شَيْءٍ فِي اللَّوْحِ الْمَحْفُوظِ، فَلَا يَزِيدُ فِيهِ شَيْءٌ وَلَا يَنْقُصُ.",
+   "options": [
+    "كِتَابَة",
+    "مَشِيئَة",
+    "خَلْق"
+   ],
+   "answer": "كِتَابَة"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______: لَا يَحْدُثُ شَيْءٌ إِلَّا بِإِرَادَتِهِ، وَمَا شَاءَ كَانَ وَمَا لَمْ يَشَأْ لَمْ يَكُنْ.",
+   "options": [
+    "مَشِيئَة",
+    "خَلْق",
+    "خَيْر"
+   ],
+   "answer": "مَشِيئَة"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______: اللَّهُ خَالِقُ كُلِّ شَيْءٍ، حَتَّى الْعَمَلُ الَّذِي نَفْعَلُهُ خَلَقَهُ اللَّهُ، وَنَحْنُ نَخْتَارُهُ.",
+   "options": [
+    "خَلْق",
+    "خَيْر",
+    "شَرّ"
+   ],
+   "answer": "خَلْق"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: كُلَّ / عَلِمَ / اللَّهَ / أَنَّ / الْقَدَرُ",
+   "q_en": "Put the words in order to make this sentence: Divine decree means Allah knew everything before it existed, wrote it, willed it and created it.",
+   "answer": "الْقَدَرُ أَنَّ اللَّهَ عَلِمَ كُلَّ",
+   "answer_en": "Divine decree means Allah knew everything before it existed, wrote it, willed it and created it."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: أَرْكَانِ / مِنْ / رُكْنٌ / بِالْقَدَرِ / وَالْإِيمَانُ",
+   "q_en": "Put the words in order to make this sentence: Belief in divine decree is one of the six pillars of faith. Whoever denies it has an incomplete faith.",
+   "answer": "وَالْإِيمَانُ بِالْقَدَرِ رُكْنٌ مِنْ أَرْكَانِ",
+   "answer_en": "Belief in divine decree is one of the six pillars of faith. Whoever denies it has an incomplete faith."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْإِيمَانِ / أَرْكَانِ / مِنْ / رُكْنٌ / بِالْقَدَرِ",
+   "q_en": "Put the words in order to make this sentence: Belief in divine decree is one of the six pillars of faith. Whoever denies it has an incomplete faith.",
+   "answer": "بِالْقَدَرِ رُكْنٌ مِنْ أَرْكَانِ الْإِيمَانِ",
+   "answer_en": "Belief in divine decree is one of the six pillars of faith. Whoever denies it has an incomplete faith."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْخَيْرُ / وَإِذْنِهِ: / بِعِلْمِهِ / إِلَّا / شَيْءٌ",
+   "q_en": "Put the words in order to make this sentence: Nothing in the universe happens except by His knowledge and permission: good and bad, joy and sorrow, health and illness.",
+   "answer": "شَيْءٌ إِلَّا بِعِلْمِهِ وَإِذْنِهِ: الْخَيْرُ",
+   "answer_en": "Nothing in the universe happens except by His knowledge and permission: good and bad, joy and sorrow, health and illness."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَالشَّرُّ / الْخَيْرُ / وَإِذْنِهِ: / بِعِلْمِهِ / إِلَّا",
+   "q_en": "Put the words in order to make this sentence: Nothing in the universe happens except by His knowledge and permission: good and bad, joy and sorrow, health and illness.",
+   "answer": "إِلَّا بِعِلْمِهِ وَإِذْنِهِ: الْخَيْرُ وَالشَّرُّ",
+   "answer_en": "Nothing in the universe happens except by His knowledge and permission: good and bad, joy and sorrow, health and illness."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَإِذْنِهِ: / بِعِلْمِهِ / إِلَّا / شَيْءٌ / الْكَوْنِ",
+   "q_en": "Put the words in order to make this sentence: Nothing in the universe happens except by His knowledge and permission: good and bad, joy and sorrow, health and illness.",
+   "answer": "الْكَوْنِ شَيْءٌ إِلَّا بِعِلْمِهِ وَإِذْنِهِ:",
+   "answer_en": "Nothing in the universe happens except by His knowledge and permission: good and bad, joy and sorrow, health and illness."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَالْفَرَحُ / وَالشَّرُّ، / الْخَيْرُ / وَإِذْنِهِ: / بِعِلْمِهِ",
+   "q_en": "Put the words in order to make this sentence: Nothing in the universe happens except by His knowledge and permission: good and bad, joy and sorrow, health and illness.",
+   "answer": "بِعِلْمِهِ وَإِذْنِهِ: الْخَيْرُ وَالشَّرُّ، وَالْفَرَحُ",
+   "answer_en": "Nothing in the universe happens except by His knowledge and permission: good and bad, joy and sorrow, health and illness."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … بِعِلْمِهِ / إِلَّا / شَيْءٌ / الْكَوْنِ / فِي",
+   "q_en": "Put the words in order to make this sentence: Nothing in the universe happens except by His knowledge and permission: good and bad, joy and sorrow, health and illness.",
+   "answer": "فِي الْكَوْنِ شَيْءٌ إِلَّا بِعِلْمِهِ",
+   "answer_en": "Nothing in the universe happens except by His knowledge and permission: good and bad, joy and sorrow, health and illness."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: فِي / شَيْءٍ / كُلَّ / كَتَبَ / الْكِتَابَةُ:",
+   "q_en": "Put the words in order to make this sentence: Writing: He wrote everything in the Preserved Tablet. Nothing is added to it and nothing is removed.",
+   "answer": "الْكِتَابَةُ: كَتَبَ كُلَّ شَيْءٍ فِي",
+   "answer_en": "Writing: He wrote everything in the Preserved Tablet. Nothing is added to it and nothing is removed."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَالْخَلْقُ / وَالْمَشِيئَةُ، / وَالْكِتَابَةُ، / الْعِلْمُ،",
+   "q_en": "Put the words in order to make this sentence: Knowledge, writing, will and creation.",
+   "answer": "الْعِلْمُ، وَالْكِتَابَةُ، وَالْمَشِيئَةُ، وَالْخَلْقُ",
+   "answer_en": "Knowledge, writing, will and creation."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: إِلَّا / شَيْءٌ / يَحْدُثُ / لَا / الْمَشِيئَةُ:",
+   "q_en": "Put the words in order to make this sentence: Will: nothing happens except by His will. What He wills happens, and what He does not will does not happen.",
+   "answer": "الْمَشِيئَةُ: لَا يَحْدُثُ شَيْءٌ إِلَّا",
+   "answer_en": "Will: nothing happens except by His will. What He wills happens, and what He does not will does not happen."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: شَيْءٍ / كُلِّ / خَالِقُ / اللَّهُ / الْخَلْقُ:",
+   "q_en": "Put the words in order to make this sentence: Creation: Allah is the creator of everything. Even the deeds we do are created by Allah, while we choose them.",
+   "answer": "الْخَلْقُ: اللَّهُ خَالِقُ كُلِّ شَيْءٍ",
+   "answer_en": "Creation: Allah is the creator of everything. Even the deeds we do are created by Allah, while we choose them."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَالْحُزْنُ / وَالْفَرَحُ / وَالشَّرُّ، / الْخَيْرُ / وَإِذْنِهِ:",
+   "q_en": "Put the words in order to make this sentence: Nothing in the universe happens except by His knowledge and permission: good and bad, joy and sorrow, health and illness.",
+   "answer": "وَإِذْنِهِ: الْخَيْرُ وَالشَّرُّ، وَالْفَرَحُ وَالْحُزْنُ",
+   "answer_en": "Nothing in the universe happens except by His knowledge and permission: good and bad, joy and sorrow, health and illness."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَالصِّحَّةُ / وَالْحُزْنُ، / وَالْفَرَحُ / وَالشَّرُّ، / الْخَيْرُ",
+   "q_en": "Put the words in order to make this sentence: Nothing in the universe happens except by His knowledge and permission: good and bad, joy and sorrow, health and illness.",
+   "answer": "الْخَيْرُ وَالشَّرُّ، وَالْفَرَحُ وَالْحُزْنُ، وَالصِّحَّةُ",
+   "answer_en": "Nothing in the universe happens except by His knowledge and permission: good and bad, joy and sorrow, health and illness."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: عِلْمُ اللَّهِ وَلَهُ الْحَمْدُ، وَنَحْتَسِبُ الْأَجْرَ عِنْدَهُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: الْمَشِيئَةُ: كَتَبَ كُلَّ شَيْءٍ فِي اللَّوْحِ الْمَحْفُوظِ، فَلَا يَزِيدُ فِيهِ شَيْءٌ وَلَا يَنْقُصُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: الْخَلْقُ: لَا يَحْدُثُ شَيْءٌ إِلَّا بِإِرَادَتِهِ، وَمَا شَاءَ كَانَ وَمَا لَمْ يَشَأْ لَمْ يَكُنْ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: الْخَيْرُ: اللَّهُ خَالِقُ كُلِّ شَيْءٍ، حَتَّى الْعَمَلُ الَّذِي نَفْعَلُهُ خَلَقَهُ اللَّهُ، وَنَحْنُ نَخْتَارُهُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: فَلَا يَحْدُثُ فِي الْكَوْنِ شَيْءٌ إِلَّا بِعِلْمِهِ وَإِذْنِهِ: الْشَرُّ وَالشَّرُّ، وَالْفَرَحُ وَالْحُزْنُ، وَالصِّحَّةُ وَالْمَرَضُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى الْقَدَرِ؟",
+   "options": [
+    "أَنَّ اللَّهَ عَلِمَ كُلَّ شَيْءٍ وَكَتَبَهُ وَأَرَادَهُ وَخَلَقَهُ.",
+    "الْعِلْمُ، وَالْكِتَابَةُ، وَالْمَشِيئَةُ، وَالْخَلْقُ.",
+    "لَا، كُلُّ شَيْءٍ بِإِذْنِهِ."
+   ],
+   "answer": "أَنَّ اللَّهَ عَلِمَ كُلَّ شَيْءٍ وَكَتَبَهُ وَأَرَادَهُ وَخَلَقَهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا أَرْكَانُ الْقَدَرِ؟",
+   "options": [
+    "الْعِلْمُ، وَالْكِتَابَةُ، وَالْمَشِيئَةُ، وَالْخَلْقُ.",
+    "أَنَّ اللَّهَ عَلِمَ كُلَّ شَيْءٍ وَكَتَبَهُ وَأَرَادَهُ وَخَلَقَهُ.",
+    "لَا، كُلُّ شَيْءٍ بِإِذْنِهِ."
+   ],
+   "answer": "الْعِلْمُ، وَالْكِتَابَةُ، وَالْمَشِيئَةُ، وَالْخَلْقُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ يَحْدُثُ شَيْءٌ بِدُونِ إِذْنِ اللَّهِ؟",
+   "options": [
+    "لَا، كُلُّ شَيْءٍ بِإِذْنِهِ.",
+    "أَنَّ اللَّهَ عَلِمَ كُلَّ شَيْءٍ وَكَتَبَهُ وَأَرَادَهُ وَخَلَقَهُ.",
+    "الْعِلْمُ، وَالْكِتَابَةُ، وَالْمَشِيئَةُ، وَالْخَلْقُ."
+   ],
+   "answer": "لَا، كُلُّ شَيْءٍ بِإِذْنِهِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلِ الْقَدَرُ عُذْرٌ لِلتَّكَاسُلِ؟",
+   "options": [
+    "لَا، نَجْتَهِدُ فِي الْعَمَلِ ثُمَّ نَرْضَى بِالنَّتِيجَةِ.",
+    "أَنَّ اللَّهَ عَلِمَ كُلَّ شَيْءٍ وَكَتَبَهُ وَأَرَادَهُ وَخَلَقَهُ.",
+    "الْعِلْمُ، وَالْكِتَابَةُ، وَالْمَشِيئَةُ، وَالْخَلْقُ."
+   ],
+   "answer": "لَا، نَجْتَهِدُ فِي الْعَمَلِ ثُمَّ نَرْضَى بِالنَّتِيجَةِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَاذَا نَقُولُ إِذَا أَصَابَتْنَا مُصِيبَةٌ؟",
+   "options": [
+    "قَدَرُ اللَّهِ وَلَهُ الْحَمْدُ، وَنَحْتَسِبُ الْأَجْرَ عِنْدَهُ.",
+    "أَنَّ اللَّهَ عَلِمَ كُلَّ شَيْءٍ وَكَتَبَهُ وَأَرَادَهُ وَخَلَقَهُ.",
+    "الْعِلْمُ، وَالْكِتَابَةُ، وَالْمَشِيئَةُ، وَالْخَلْقُ."
+   ],
+   "answer": "قَدَرُ اللَّهِ وَلَهُ الْحَمْدُ، وَنَحْتَسِبُ الْأَجْرَ عِنْدَهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "لِمَاذَا لَا نَحْسُدُ النَّاسَ؟",
+   "options": [
+    "لِأَنَّ اللَّهَ هُوَ الَّذِي قَسَّمَ الرِّزْقَ بَيْنَهُمْ.",
+    "أَنَّ اللَّهَ عَلِمَ كُلَّ شَيْءٍ وَكَتَبَهُ وَأَرَادَهُ وَخَلَقَهُ.",
+    "الْعِلْمُ، وَالْكِتَابَةُ، وَالْمَشِيئَةُ، وَالْخَلْقُ."
+   ],
+   "answer": "لِأَنَّ اللَّهَ هُوَ الَّذِي قَسَّمَ الرِّزْقَ بَيْنَهُمْ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا فَائِدَةُ الْإِيمَانِ بِالْقَدَرِ لِلْقَلْبِ؟",
+   "options": [
+    "الطُّمَأْنِينَةُ وَالرِّضَا وَتَرْكُ النَّدَمِ عَلَى الْمَاضِي.",
+    "أَنَّ اللَّهَ عَلِمَ كُلَّ شَيْءٍ وَكَتَبَهُ وَأَرَادَهُ وَخَلَقَهُ.",
+    "الْعِلْمُ، وَالْكِتَابَةُ، وَالْمَشِيئَةُ، وَالْخَلْقُ."
+   ],
+   "answer": "الطُّمَأْنِينَةُ وَالرِّضَا وَتَرْكُ النَّدَمِ عَلَى الْمَاضِي."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "خَيْر",
+     "good"
+    ],
+    [
+     "شَرّ",
+     "evil"
+    ],
+    [
+     "رِضَا",
+     "contentment"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 78,
+  "hard": 54,
+  "total": 132
+ }
+}

@@ -1,0 +1,1273 @@
+{
+ "lesson": 8,
+ "title_ar": "الْإِيمَانُ بِالْكُتُبِ",
+ "title_en": "Belief in the Books",
+ "words": [
+  {
+   "ar": "كِتَاب",
+   "en": "book"
+  },
+  {
+   "ar": "قُرْآن",
+   "en": "Quran"
+  },
+  {
+   "ar": "تَوْرَاة",
+   "en": "Torah"
+  },
+  {
+   "ar": "إِنْجِيل",
+   "en": "Gospel"
+  },
+  {
+   "ar": "زَبُور",
+   "en": "Psalms"
+  },
+  {
+   "ar": "صُحُف",
+   "en": "sheets"
+  },
+  {
+   "ar": "تِلَاوَة",
+   "en": "recitation"
+  },
+  {
+   "ar": "يَعْمَلُ",
+   "en": "acts"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «book»؟",
+   "options": [
+    "كِتَاب",
+    "قُرْآن",
+    "تَوْرَاة"
+   ],
+   "answer": "كِتَاب"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Quran»؟",
+   "options": [
+    "قُرْآن",
+    "تَوْرَاة",
+    "إِنْجِيل"
+   ],
+   "answer": "قُرْآن"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Torah»؟",
+   "options": [
+    "تَوْرَاة",
+    "إِنْجِيل",
+    "زَبُور"
+   ],
+   "answer": "تَوْرَاة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Gospel»؟",
+   "options": [
+    "إِنْجِيل",
+    "زَبُور",
+    "صُحُف"
+   ],
+   "answer": "إِنْجِيل"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Psalms»؟",
+   "options": [
+    "زَبُور",
+    "صُحُف",
+    "تِلَاوَة"
+   ],
+   "answer": "زَبُور"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «sheets»؟",
+   "options": [
+    "صُحُف",
+    "تِلَاوَة",
+    "يَعْمَلُ"
+   ],
+   "answer": "صُحُف"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «recitation»؟",
+   "options": [
+    "تِلَاوَة",
+    "يَعْمَلُ",
+    "كِتَاب"
+   ],
+   "answer": "تِلَاوَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «acts»؟",
+   "options": [
+    "يَعْمَلُ",
+    "كِتَاب",
+    "قُرْآن"
+   ],
+   "answer": "يَعْمَلُ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «كِتَاب» هُوَ book",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «كِتَاب» هُوَ Quran",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «قُرْآن» هُوَ Quran",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «قُرْآن» هُوَ Torah",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «تَوْرَاة» هُوَ Torah",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «تَوْرَاة» هُوَ Gospel",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِنْجِيل» هُوَ Gospel",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِنْجِيل» هُوَ Psalms",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «زَبُور» هُوَ Psalms",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «زَبُور» هُوَ sheets",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صُحُف» هُوَ sheets",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صُحُف» هُوَ recitation",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «تِلَاوَة» هُوَ recitation",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «تِلَاوَة» هُوَ acts",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «يَعْمَلُ» هُوَ acts",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «يَعْمَلُ» هُوَ book",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …تَاب  (book)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ كِ…اب  (book)",
+   "answer": "ت",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ كِتَ…ب  (book)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ كِتَا…  (book)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …رْآن  (Quran)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ قُ…آن  (Quran)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ قُرْ…ن  (Quran)",
+   "answer": "آ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ قُرْآ…  (Quran)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …بُور  (Psalms)",
+   "answer": "ز",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ زَ…ور  (Psalms)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ زَبُ…ر  (Psalms)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ زَبُو…  (Psalms)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …حُف  (sheets)",
+   "answer": "ص",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صُ…ف  (sheets)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صُحُ…  (sheets)",
+   "answer": "ف",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …عْمَلُ  (acts)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَ…مَلُ  (acts)",
+   "answer": "ع",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَعْ…لُ  (acts)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَعْمَ…  (acts)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «كِتَاب»؟",
+   "options": [
+    "book",
+    "Quran",
+    "Torah"
+   ],
+   "answer": "book"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «قُرْآن»؟",
+   "options": [
+    "Quran",
+    "Torah",
+    "Gospel"
+   ],
+   "answer": "Quran"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «تَوْرَاة»؟",
+   "options": [
+    "Torah",
+    "Gospel",
+    "Psalms"
+   ],
+   "answer": "Torah"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «إِنْجِيل»؟",
+   "options": [
+    "Gospel",
+    "Psalms",
+    "sheets"
+   ],
+   "answer": "Gospel"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «زَبُور»؟",
+   "options": [
+    "Psalms",
+    "sheets",
+    "recitation"
+   ],
+   "answer": "Psalms"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «صُحُف»؟",
+   "options": [
+    "sheets",
+    "recitation",
+    "acts"
+   ],
+   "answer": "sheets"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «تِلَاوَة»؟",
+   "options": [
+    "recitation",
+    "acts",
+    "book"
+   ],
+   "answer": "recitation"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «يَعْمَلُ»؟",
+   "options": [
+    "acts",
+    "book",
+    "Quran"
+   ],
+   "answer": "acts"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «كِتَاب»؟",
+   "options": [
+    "ك",
+    "ق",
+    "ت"
+   ],
+   "answer": "ك"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «قُرْآن»؟",
+   "options": [
+    "ق",
+    "ت",
+    "إ"
+   ],
+   "answer": "ق"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «تَوْرَاة»؟",
+   "options": [
+    "ت",
+    "إ",
+    "ز"
+   ],
+   "answer": "ت"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «إِنْجِيل»؟",
+   "options": [
+    "إ",
+    "ز",
+    "ص"
+   ],
+   "answer": "إ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «زَبُور»؟",
+   "options": [
+    "ز",
+    "ص",
+    "ت"
+   ],
+   "answer": "ز"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «صُحُف»؟",
+   "options": [
+    "ص",
+    "ت",
+    "ي"
+   ],
+   "answer": "ص"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «تِلَاوَة»؟",
+   "options": [
+    "ت",
+    "ي",
+    "ك"
+   ],
+   "answer": "ت"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «يَعْمَلُ»؟",
+   "options": [
+    "ي",
+    "ك",
+    "ق"
+   ],
+   "answer": "ي"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «كِتَاب»؟",
+   "options": [
+    "ب",
+    "ن",
+    "ة"
+   ],
+   "answer": "ب"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «قُرْآن»؟",
+   "options": [
+    "ن",
+    "ة",
+    "ل"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «تَوْرَاة»؟",
+   "options": [
+    "ة",
+    "ل",
+    "ر"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «تَوْرَاة»؟",
+   "options": [
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «إِنْجِيل»؟",
+   "options": [
+    "ل",
+    "ر",
+    "ف"
+   ],
+   "answer": "ل"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «إِنْجِيل»؟",
+   "options": [
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «زَبُور»؟",
+   "options": [
+    "ر",
+    "ف",
+    "ة"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «زَبُور»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «صُحُف»؟",
+   "options": [
+    "ف",
+    "ة",
+    "ل"
+   ],
+   "answer": "ف"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «صُحُف»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «تِلَاوَة»؟",
+   "options": [
+    "ة",
+    "ل",
+    "ب"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «يَعْمَلُ»؟",
+   "options": [
+    "ل",
+    "ب",
+    "ن"
+   ],
+   "answer": "ل"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «كِتَاب» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «قُرْآن» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «تَوْرَاة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «إِنْجِيل» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «زَبُور» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «صُحُف» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «تِلَاوَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «يَعْمَلُ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "fill",
+   "level": "easy",
+   "q": "صُحُفُ إِبْرَاهِيمَ، وَالتَّوْرَاةُ، وَالزَّبُورُ، وَ______، وَالْقُرْآنُ.",
+   "q_en": "Complete the sentence: The scrolls of Ibrahim, the Tawrah, the Zabur, the Injil, and the Quran.",
+   "answer": "الْإِنْجِيلُ",
+   "answer_en": "Gospel"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَكْمِلْ: ______ إِبْرَاهِيمَ، وَالتَّوْرَاةُ، وَالزَّبُورُ، وَالْإِنْجِيلُ، وَالْقُرْآنُ.",
+   "options": [
+    "صُحُف",
+    "تِلَاوَة",
+    "يَعْمَلُ"
+   ],
+   "answer": "صُحُف"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (كِتَاب / قُرْآن / تَوْرَاة / عِبَادَة)",
+   "options": [
+    "كِتَاب",
+    "قُرْآن",
+    "تَوْرَاة",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (قُرْآن / تَوْرَاة / إِنْجِيل / خَلَقَ)",
+   "options": [
+    "قُرْآن",
+    "تَوْرَاة",
+    "إِنْجِيل",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (تَوْرَاة / إِنْجِيل / زَبُور / غَايَة)",
+   "options": [
+    "تَوْرَاة",
+    "إِنْجِيل",
+    "زَبُور",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (إِنْجِيل / زَبُور / صُحُف / نِيَّة)",
+   "options": [
+    "إِنْجِيل",
+    "زَبُور",
+    "صُحُف",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (زَبُور / صُحُف / تِلَاوَة / قَلْب)",
+   "options": [
+    "زَبُور",
+    "صُحُف",
+    "تِلَاوَة",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (صُحُف / تِلَاوَة / يَعْمَلُ / لِسَان)",
+   "options": [
+    "صُحُف",
+    "تِلَاوَة",
+    "يَعْمَلُ",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (تِلَاوَة / يَعْمَلُ / كِتَاب / جَوَارِح)",
+   "options": [
+    "تِلَاوَة",
+    "يَعْمَلُ",
+    "كِتَاب",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (يَعْمَلُ / كِتَاب / قُرْآن / بِسْمَة)",
+   "options": [
+    "يَعْمَلُ",
+    "كِتَاب",
+    "قُرْآن",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "كِتَاب",
+     "book"
+    ],
+    [
+     "قُرْآن",
+     "Quran"
+    ],
+    [
+     "تَوْرَاة",
+     "Torah"
+    ],
+    [
+     "إِنْجِيل",
+     "Gospel"
+    ],
+    [
+     "زَبُور",
+     "Psalms"
+    ]
+   ]
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …وْرَاة  (Torah)",
+   "answer": "ت",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَ…رَاة  (Torah)",
+   "answer": "و",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَوْ…اة  (Torah)",
+   "answer": "ر",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَوْرَ…ة  (Torah)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَوْرَا…  (Torah)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …نْجِيل  (Gospel)",
+   "answer": "إ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِ…جِيل  (Gospel)",
+   "answer": "ن",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِنْ…يل  (Gospel)",
+   "answer": "ج",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِنْجِ…ل  (Gospel)",
+   "answer": "ي",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِنْجِي…  (Gospel)",
+   "answer": "ل",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لَاوَة  (recitation)",
+   "answer": "ت",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تِ…اوَة  (recitation)",
+   "answer": "ل",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تِلَ…وَة  (recitation)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تِلَا…ة  (recitation)",
+   "answer": "و",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تِلَاوَ…  (recitation)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَ______ كَلَامُ اللَّهِ، لَيْسَ كَلَامَ بَشَرٍ، وَلَا يَأْتِيهِ الْبَاطِلُ، وَلَا يَتَغَيَّرُ حُكْمُهُ.",
+   "q_en": "Complete the sentence: A ______ is Allah's speech, not the speech of a human. Falsehood does not come to it, and its rulings do not change.",
+   "answer": "الْكِتَابُ",
+   "answer_en": "book"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَمَعَ كُلِّ ______ أَرْسَلَ اللَّهُ رَسُولًا يُبَيِّنُهُ لِلنَّاسِ، فَالْكِتَابُ يَهْدِي وَالرَّسُولُ يُعَلِّمُ.",
+   "q_en": "Complete the sentence: With every ______ Allah sent a messenger to explain it to people. The book guides and the messenger teaches.",
+   "answer": "كِتَابٍ",
+   "answer_en": "book"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَنَحْنُ نُؤْمِنُ أَنَّ التَّوْرَاةَ وَالْإِنْجِيلَ ______ اللَّهِ، وَلَكِنَّ النَّاسَ غَيَّرُوا فِيهِمَا، فَجَاءَ الْقُرْآنُ يُصَحِّحُ وَيَحْكُمُ.",
+   "q_en": "Complete the sentence: We believe the Tawrah and the Injil were Allah's ______, but people changed them, so the Quran came to correct and to judge.",
+   "answer": "كِتَابُ",
+   "answer_en": "book"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "ثُمَّ أَنْزَلَ ______ عَلَى مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَهُوَ آخِرُ الْكُتُبِ، وَحُكْمُهُ يَبْقَى إِلَى يَوْمِ الْقِيَامَةِ.",
+   "q_en": "Complete the sentence: Then He sent the ______ to Muhammad, peace be upon him. It is the last of the books, and its ruling remains until the Day of Resurrection.",
+   "answer": "الْقُرْآنَ",
+   "answer_en": "Quran"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَ______ مَحْفُوظٌ لَمْ يُغَيَّرْ حَرْفٌ مِنْهُ، لِأَنَّ اللَّهَ تَعَهَّدَ بِحِفْظِهِ: ﴿إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ﴾.",
+   "q_en": "Complete the sentence: The ______ is preserved; not a single letter of it has been changed, because Allah promised to protect it.",
+   "answer": "الْقُرْآنُ",
+   "answer_en": "Quran"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَقْرَأُ ______ كُلَّ يَوْمٍ وَلَوْ آيَةً، وَأَتَعَلَّمُ مَعْنَاهُ، ثُمَّ أَعْمَلُ بِهِ، فَالْعَمَلُ هُوَ الْغَايَةُ.",
+   "q_en": "Complete the sentence: I read the ______ every day, even one verse. I learn its meaning and then act on it, because acting is the goal.",
+   "answer": "الْقُرْآنَ",
+   "answer_en": "Quran"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَنْزَلَ اللَّهُ صُحُفًا عَلَى إِبْرَاهِيمَ، وَالتَّوْرَاةَ عَلَى مُوسَى، وَالزَّبُورَ عَلَى دَاوُدَ، وَ______ عَلَى عِيسَى عَلَيْهِمُ السَّلَامُ.",
+   "q_en": "Complete the sentence: Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them.",
+   "answer": "الْإِنْجِيلَ",
+   "answer_en": "Gospel"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَ______ كَلَامُ اللَّهِ، لَيْسَ كَلَامَ بَشَرٍ، وَلَا يَأْتِيهِ الْبَاطِلُ، وَلَا يَتَغَيَّرُ حُكْمُهُ.",
+   "options": [
+    "كِتَاب",
+    "قُرْآن",
+    "تَوْرَاة"
+   ],
+   "answer": "كِتَاب"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ثُمَّ أَنْزَلَ ______ عَلَى مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَهُوَ آخِرُ الْكُتُبِ، وَحُكْمُهُ يَبْقَى إِلَى يَوْمِ الْقِيَامَةِ.",
+   "options": [
+    "قُرْآن",
+    "تَوْرَاة",
+    "إِنْجِيل"
+   ],
+   "answer": "قُرْآن"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: أَنْزَلَ اللَّهُ صُحُفًا عَلَى إِبْرَاهِيمَ، وَالتَّوْرَاةَ عَلَى مُوسَى، وَالزَّبُورَ عَلَى دَاوُدَ، وَ______ عَلَى عِيسَى عَلَيْهِمُ السَّلَامُ.",
+   "options": [
+    "إِنْجِيل",
+    "زَبُور",
+    "صُحُف"
+   ],
+   "answer": "إِنْجِيل"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: كَلَامَ / لَيْسَ / اللَّهِ، / كَلَامُ / وَالْكِتَابُ",
+   "q_en": "Put the words in order to make this sentence: A book is Allah's speech, not the speech of a human. Falsehood does not come to it, and its rulings do not change.",
+   "answer": "وَالْكِتَابُ كَلَامُ اللَّهِ، لَيْسَ كَلَامَ",
+   "answer_en": "A book is Allah's speech, not the speech of a human. Falsehood does not come to it, and its rulings do not change."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: اللَّهُ / أَرْسَلَ / كِتَابٍ / كُلِّ / وَمَعَ",
+   "q_en": "Put the words in order to make this sentence: With every book Allah sent a messenger to explain it to people. The book guides and the messenger teaches.",
+   "answer": "وَمَعَ كُلِّ كِتَابٍ أَرْسَلَ اللَّهُ",
+   "answer_en": "With every book Allah sent a messenger to explain it to people. The book guides and the messenger teaches."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … رَسُولًا / اللَّهُ / أَرْسَلَ / كِتَابٍ / كُلِّ",
+   "q_en": "Put the words in order to make this sentence: With every book Allah sent a messenger to explain it to people. The book guides and the messenger teaches.",
+   "answer": "كُلِّ كِتَابٍ أَرْسَلَ اللَّهُ رَسُولًا",
+   "answer_en": "With every book Allah sent a messenger to explain it to people. The book guides and the messenger teaches."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يُبَيِّنُهُ / رَسُولًا / اللَّهُ / أَرْسَلَ / كِتَابٍ",
+   "q_en": "Put the words in order to make this sentence: With every book Allah sent a messenger to explain it to people. The book guides and the messenger teaches.",
+   "answer": "كِتَابٍ أَرْسَلَ اللَّهُ رَسُولًا يُبَيِّنُهُ",
+   "answer_en": "With every book Allah sent a messenger to explain it to people. The book guides and the messenger teaches."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: مُحَمَّدٍ / عَلَى / الْقُرْآنَ / أَنْزَلَ / ثُمَّ",
+   "q_en": "Put the words in order to make this sentence: Then He sent the Quran to Muhammad, peace be upon him. It is the last of the books, and its ruling remains until the Day of Resurrection.",
+   "answer": "ثُمَّ أَنْزَلَ الْقُرْآنَ عَلَى مُحَمَّدٍ",
+   "answer_en": "Then He sent the Quran to Muhammad, peace be upon him. It is the last of the books, and its ruling remains until the Day of Resurrection."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … صَلَّى / مُحَمَّدٍ / عَلَى / الْقُرْآنَ / أَنْزَلَ",
+   "q_en": "Put the words in order to make this sentence: Then He sent the Quran to Muhammad, peace be upon him. It is the last of the books, and its ruling remains until the Day of Resurrection.",
+   "answer": "أَنْزَلَ الْقُرْآنَ عَلَى مُحَمَّدٍ صَلَّى",
+   "answer_en": "Then He sent the Quran to Muhammad, peace be upon him. It is the last of the books, and its ruling remains until the Day of Resurrection."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … اللَّهُ / صَلَّى / مُحَمَّدٍ / عَلَى / الْقُرْآنَ",
+   "q_en": "Put the words in order to make this sentence: Then He sent the Quran to Muhammad, peace be upon him. It is the last of the books, and its ruling remains until the Day of Resurrection.",
+   "answer": "الْقُرْآنَ عَلَى مُحَمَّدٍ صَلَّى اللَّهُ",
+   "answer_en": "Then He sent the Quran to Muhammad, peace be upon him. It is the last of the books, and its ruling remains until the Day of Resurrection."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … عِيسَى / عَلَى / وَالْإِنْجِيلَ / دَاوُدَ، / عَلَى",
+   "q_en": "Put the words in order to make this sentence: Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them.",
+   "answer": "عَلَى دَاوُدَ، وَالْإِنْجِيلَ عَلَى عِيسَى",
+   "answer_en": "Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … عَلَيْهِمُ / عِيسَى / عَلَى / وَالْإِنْجِيلَ / دَاوُدَ،",
+   "q_en": "Put the words in order to make this sentence: Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them.",
+   "answer": "دَاوُدَ، وَالْإِنْجِيلَ عَلَى عِيسَى عَلَيْهِمُ",
+   "answer_en": "Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … عَلَى / وَالْإِنْجِيلَ / دَاوُدَ، / عَلَى / وَالزَّبُورَ",
+   "q_en": "Put the words in order to make this sentence: Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them.",
+   "answer": "وَالزَّبُورَ عَلَى دَاوُدَ، وَالْإِنْجِيلَ عَلَى",
+   "answer_en": "Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … السَّلَامُ / عَلَيْهِمُ / عِيسَى / عَلَى / وَالْإِنْجِيلَ",
+   "q_en": "Put the words in order to make this sentence: Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them.",
+   "answer": "وَالْإِنْجِيلَ عَلَى عِيسَى عَلَيْهِمُ السَّلَامُ",
+   "answer_en": "Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَالْإِنْجِيلَ / دَاوُدَ، / عَلَى / وَالزَّبُورَ / مُوسَى،",
+   "q_en": "Put the words in order to make this sentence: Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them.",
+   "answer": "مُوسَى، وَالزَّبُورَ عَلَى دَاوُدَ، وَالْإِنْجِيلَ",
+   "answer_en": "Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: إِبْرَاهِيمَ / عَلَى / صُحُفًا / اللَّهُ / أَنْزَلَ",
+   "q_en": "Put the words in order to make this sentence: Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them.",
+   "answer": "أَنْزَلَ اللَّهُ صُحُفًا عَلَى إِبْرَاهِيمَ",
+   "answer_en": "Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَالتَّوْرَاةَ / إِبْرَاهِيمَ، / عَلَى / صُحُفًا / اللَّهُ",
+   "q_en": "Put the words in order to make this sentence: Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them.",
+   "answer": "اللَّهُ صُحُفًا عَلَى إِبْرَاهِيمَ، وَالتَّوْرَاةَ",
+   "answer_en": "Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … عَلَى / وَالتَّوْرَاةَ / إِبْرَاهِيمَ، / عَلَى / صُحُفًا",
+   "q_en": "Put the words in order to make this sentence: Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them.",
+   "answer": "صُحُفًا عَلَى إِبْرَاهِيمَ، وَالتَّوْرَاةَ عَلَى",
+   "answer_en": "Allah sent scrolls to Ibrahim, the Tawrah to Musa, the Zabur to Dawud, and the Injil to Isa, peace be upon them."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: وَالْقُرْآنُ كَلَامُ اللَّهِ، لَيْسَ كَلَامَ بَشَرٍ، وَلَا يَأْتِيهِ الْبَاطِلُ، وَلَا يَتَغَيَّرُ حُكْمُهُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: صُحُفُ إِبْرَاهِيمَ، وَالتَّوْرَاةُ، وَالزَّبُورُ، وَالْإِنْجِيلُ، وَالْتَوْرَاةُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَنْ أَنْزَلَ الْكُتُبَ؟",
+   "options": [
+    "اللَّهُ وَحْدَهُ، لِتَهْدِيَ النَّاسَ.",
+    "صُحُفُ إِبْرَاهِيمَ، وَالتَّوْرَاةُ، وَالزَّبُورُ، وَالْإِنْجِيلُ، وَالْقُرْآنُ.",
+    "الْقُرْآنُ الْكَرِيمُ."
+   ],
+   "answer": "اللَّهُ وَحْدَهُ، لِتَهْدِيَ النَّاسَ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا هِيَ الْكُتُبُ الَّتِي نَعْرِفُهَا؟",
+   "options": [
+    "صُحُفُ إِبْرَاهِيمَ، وَالتَّوْرَاةُ، وَالزَّبُورُ، وَالْإِنْجِيلُ، وَالْقُرْآنُ.",
+    "اللَّهُ وَحْدَهُ، لِتَهْدِيَ النَّاسَ.",
+    "الْقُرْآنُ الْكَرِيمُ."
+   ],
+   "answer": "صُحُفُ إِبْرَاهِيمَ، وَالتَّوْرَاةُ، وَالزَّبُورُ، وَالْإِنْجِيلُ، وَالْقُرْآنُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا الْكِتَابُ الَّذِي أُنْزِلَ عَلَى مُحَمَّدٍ ﷺ؟",
+   "options": [
+    "الْقُرْآنُ الْكَرِيمُ.",
+    "اللَّهُ وَحْدَهُ، لِتَهْدِيَ النَّاسَ.",
+    "صُحُفُ إِبْرَاهِيمَ، وَالتَّوْرَاةُ، وَالزَّبُورُ، وَالْإِنْجِيلُ، وَالْقُرْآنُ."
+   ],
+   "answer": "الْقُرْآنُ الْكَرِيمُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ يَتَغَيَّرُ الْقُرْآنُ؟",
+   "options": [
+    "لَا، هُوَ مَحْفُوظٌ إِلَى يَوْمِ الْقِيَامَةِ.",
+    "اللَّهُ وَحْدَهُ، لِتَهْدِيَ النَّاسَ.",
+    "صُحُفُ إِبْرَاهِيمَ، وَالتَّوْرَاةُ، وَالزَّبُورُ، وَالْإِنْجِيلُ، وَالْقُرْآنُ."
+   ],
+   "answer": "لَا، هُوَ مَحْفُوظٌ إِلَى يَوْمِ الْقِيَامَةِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا وَاجِبُنَا نَحْوَ الْقُرْآنِ؟",
+   "options": [
+    "أَنْ نَقْرَأَهُ وَنَحْفَظَهُ وَنَعْمَلَ بِهِ وَنُعَلِّمَهُ.",
+    "اللَّهُ وَحْدَهُ، لِتَهْدِيَ النَّاسَ.",
+    "صُحُفُ إِبْرَاهِيمَ، وَالتَّوْرَاةُ، وَالزَّبُورُ، وَالْإِنْجِيلُ، وَالْقُرْآنُ."
+   ],
+   "answer": "أَنْ نَقْرَأَهُ وَنَحْفَظَهُ وَنَعْمَلَ بِهِ وَنُعَلِّمَهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَنْ خَيْرُ النَّاسِ فِي حَدِيثِ النَّبِيِّ ﷺ؟",
+   "options": [
+    "مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ.",
+    "اللَّهُ وَحْدَهُ، لِتَهْدِيَ النَّاسَ.",
+    "صُحُفُ إِبْرَاهِيمَ، وَالتَّوْرَاةُ، وَالزَّبُورُ، وَالْإِنْجِيلُ، وَالْقُرْآنُ."
+   ],
+   "answer": "مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَيْفَ نُعْظِمُ الْمُصْحَفَ؟",
+   "options": [
+    "نَضَعُهُ فِي مَكَانٍ عَالٍ نَظِيفٍ، وَلَا نَمَسُّهُ إِلَّا بِوُضُوءٍ.",
+    "اللَّهُ وَحْدَهُ، لِتَهْدِيَ النَّاسَ.",
+    "صُحُفُ إِبْرَاهِيمَ، وَالتَّوْرَاةُ، وَالزَّبُورُ، وَالْإِنْجِيلُ، وَالْقُرْآنُ."
+   ],
+   "answer": "نَضَعُهُ فِي مَكَانٍ عَالٍ نَظِيفٍ، وَلَا نَمَسُّهُ إِلَّا بِوُضُوءٍ."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "صُحُف",
+     "sheets"
+    ],
+    [
+     "تِلَاوَة",
+     "recitation"
+    ],
+    [
+     "يَعْمَلُ",
+     "acts"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 90,
+  "hard": 54,
+  "total": 144
+ }
+}

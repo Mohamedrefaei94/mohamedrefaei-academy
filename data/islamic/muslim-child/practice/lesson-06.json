@@ -1,0 +1,1221 @@
+{
+ "lesson": 6,
+ "title_ar": "أَسْمَاءُ اللَّهِ: الْعَلِيمُ الْحَكِيمُ",
+ "title_en": "Allah's Names: The All-Knowing, the All-Wise",
+ "words": [
+  {
+   "ar": "عَلِيم",
+   "en": "the All-Knowing"
+  },
+  {
+   "ar": "حَكِيم",
+   "en": "the All-Wise"
+  },
+  {
+   "ar": "عِلْم",
+   "en": "knowledge"
+  },
+  {
+   "ar": "حِكْمَة",
+   "en": "wisdom"
+  },
+  {
+   "ar": "غَيْب",
+   "en": "the unseen"
+  },
+  {
+   "ar": "قَلْب",
+   "en": "heart"
+  },
+  {
+   "ar": "طَرِيق",
+   "en": "path"
+  },
+  {
+   "ar": "حُكْم",
+   "en": "judgement"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «the All-Knowing»؟",
+   "options": [
+    "عَلِيم",
+    "حَكِيم",
+    "عِلْم"
+   ],
+   "answer": "عَلِيم"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «the All-Wise»؟",
+   "options": [
+    "حَكِيم",
+    "عِلْم",
+    "حِكْمَة"
+   ],
+   "answer": "حَكِيم"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «knowledge»؟",
+   "options": [
+    "عِلْم",
+    "حِكْمَة",
+    "غَيْب"
+   ],
+   "answer": "عِلْم"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «wisdom»؟",
+   "options": [
+    "حِكْمَة",
+    "غَيْب",
+    "قَلْب"
+   ],
+   "answer": "حِكْمَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «the unseen»؟",
+   "options": [
+    "غَيْب",
+    "قَلْب",
+    "طَرِيق"
+   ],
+   "answer": "غَيْب"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «heart»؟",
+   "options": [
+    "قَلْب",
+    "طَرِيق",
+    "حُكْم"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «path»؟",
+   "options": [
+    "طَرِيق",
+    "حُكْم",
+    "عَلِيم"
+   ],
+   "answer": "طَرِيق"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «judgement»؟",
+   "options": [
+    "حُكْم",
+    "عَلِيم",
+    "حَكِيم"
+   ],
+   "answer": "حُكْم"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «عَلِيم» هُوَ the All-Knowing",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «عَلِيم» هُوَ the All-Wise",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «حَكِيم» هُوَ the All-Wise",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «حَكِيم» هُوَ knowledge",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «عِلْم» هُوَ knowledge",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «عِلْم» هُوَ wisdom",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «حِكْمَة» هُوَ wisdom",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «حِكْمَة» هُوَ the unseen",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «غَيْب» هُوَ the unseen",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «غَيْب» هُوَ heart",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «قَلْب» هُوَ heart",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «قَلْب» هُوَ path",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «طَرِيق» هُوَ path",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «طَرِيق» هُوَ judgement",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «حُكْم» هُوَ judgement",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «حُكْم» هُوَ the All-Knowing",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لِيم  (the All-Knowing)",
+   "answer": "ع",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عَ…يم  (the All-Knowing)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عَلِ…م  (the All-Knowing)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عَلِي…  (the All-Knowing)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …كِيم  (the All-Wise)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ حَ…يم  (the All-Wise)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ حَكِ…م  (the All-Wise)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ حَكِي…  (the All-Wise)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لْم  (knowledge)",
+   "answer": "ع",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عِ…م  (knowledge)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عِلْ…  (knowledge)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …كْمَة  (wisdom)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ حِ…مَة  (wisdom)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ حِكْ…ة  (wisdom)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ حِكْمَ…  (wisdom)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …يْب  (the unseen)",
+   "answer": "غ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ غَ…ب  (the unseen)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ غَيْ…  (the unseen)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لْب  (heart)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ قَ…ب  (heart)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ قَلْ…  (heart)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …رِيق  (path)",
+   "answer": "ط",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ طَ…يق  (path)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ طَرِ…ق  (path)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ طَرِي…  (path)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …كْم  (judgement)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ حُ…م  (judgement)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ حُكْ…  (judgement)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «عَلِيم»؟",
+   "options": [
+    "the All-Knowing",
+    "the All-Wise",
+    "knowledge"
+   ],
+   "answer": "the All-Knowing"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «حَكِيم»؟",
+   "options": [
+    "the All-Wise",
+    "knowledge",
+    "wisdom"
+   ],
+   "answer": "the All-Wise"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «عِلْم»؟",
+   "options": [
+    "knowledge",
+    "wisdom",
+    "the unseen"
+   ],
+   "answer": "knowledge"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «حِكْمَة»؟",
+   "options": [
+    "wisdom",
+    "the unseen",
+    "heart"
+   ],
+   "answer": "wisdom"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «غَيْب»؟",
+   "options": [
+    "the unseen",
+    "heart",
+    "path"
+   ],
+   "answer": "the unseen"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «قَلْب»؟",
+   "options": [
+    "heart",
+    "path",
+    "judgement"
+   ],
+   "answer": "heart"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «طَرِيق»؟",
+   "options": [
+    "path",
+    "judgement",
+    "the All-Knowing"
+   ],
+   "answer": "path"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «حُكْم»؟",
+   "options": [
+    "judgement",
+    "the All-Knowing",
+    "the All-Wise"
+   ],
+   "answer": "judgement"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «عِلْم»؟",
+   "options": [
+    "ع",
+    "ح",
+    "غ"
+   ],
+   "answer": "ع"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «حِكْمَة»؟",
+   "options": [
+    "ح",
+    "غ",
+    "ق"
+   ],
+   "answer": "ح"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «غَيْب»؟",
+   "options": [
+    "غ",
+    "ق",
+    "ط"
+   ],
+   "answer": "غ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «قَلْب»؟",
+   "options": [
+    "ق",
+    "ط",
+    "ح"
+   ],
+   "answer": "ق"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «طَرِيق»؟",
+   "options": [
+    "ط",
+    "ح",
+    "ع"
+   ],
+   "answer": "ط"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «عِلْم»؟",
+   "options": [
+    "م",
+    "ة",
+    "ب"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «قَلْب»؟",
+   "options": [
+    "ب",
+    "ق",
+    "م"
+   ],
+   "answer": "ب"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «عَلِيم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «حَكِيم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «عِلْم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «حِكْمَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «غَيْب» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «قَلْب» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «طَرِيق» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «حُكْم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "fill",
+   "level": "easy",
+   "q": "سَهَّلَ اللَّهُ لَهُ ______ا إِلَى الْجَنَّةِ.",
+   "q_en": "Complete the sentence: Allah makes a ______ to Paradise easy for him.",
+   "answer": "طَرِيقً",
+   "answer_en": "path"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَكْمِلْ: سَهَّلَ اللَّهُ لَهُ ______ا إِلَى الْجَنَّةِ.",
+   "options": [
+    "طَرِيق",
+    "حُكْم",
+    "عَلِيم"
+   ],
+   "answer": "طَرِيق"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (عَلِيم / حَكِيم / عِلْم / عِبَادَة)",
+   "options": [
+    "عَلِيم",
+    "حَكِيم",
+    "عِلْم",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (حَكِيم / عِلْم / حِكْمَة / خَلَقَ)",
+   "options": [
+    "حَكِيم",
+    "عِلْم",
+    "حِكْمَة",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (عِلْم / حِكْمَة / غَيْب / غَايَة)",
+   "options": [
+    "عِلْم",
+    "حِكْمَة",
+    "غَيْب",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (حِكْمَة / غَيْب / قَلْب / نِيَّة)",
+   "options": [
+    "حِكْمَة",
+    "غَيْب",
+    "قَلْب",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (قَلْب / طَرِيق / حُكْم / لِسَان)",
+   "options": [
+    "قَلْب",
+    "طَرِيق",
+    "حُكْم",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (طَرِيق / حُكْم / عَلِيم / جَوَارِح)",
+   "options": [
+    "طَرِيق",
+    "حُكْم",
+    "عَلِيم",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (حُكْم / عَلِيم / حَكِيم / بِسْمَة)",
+   "options": [
+    "حُكْم",
+    "عَلِيم",
+    "حَكِيم",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "عَلِيم",
+     "the All-Knowing"
+    ],
+    [
+     "حَكِيم",
+     "the All-Wise"
+    ],
+    [
+     "عِلْم",
+     "knowledge"
+    ],
+    [
+     "حِكْمَة",
+     "wisdom"
+    ],
+    [
+     "غَيْب",
+     "the unseen"
+    ]
+   ]
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______: الَّذِي يَعْلَمُ كُلَّ شَيْءٍ، مَا كَانَ وَمَا سَيَكُونُ، وَمَا لَمْ يَكُنْ لَوْ كَانَ كَيْفَ يَكُونُ.",
+   "q_en": "Complete the sentence: ______ knows everything: what was, what will be, and what would be if it happened.",
+   "answer": "الْعَلِيمُ",
+   "answer_en": "the All-Knowing"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَطْلُبُ الْعِلْمَ لِأَنَّ رَبِّي ______ يُحِبُّ الْعِلْمَ، وَقَدْ وَعَدَ مَنْ يَطْلُبُهُ طَرِيقًا إِلَى الْجَنَّةِ.",
+   "q_en": "Complete the sentence: I seek knowledge because my Lord, ______, loves knowledge, and He promised the seeker a path to Paradise.",
+   "answer": "الْعَلِيمُ",
+   "answer_en": "the All-Knowing"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______: الَّذِي يَضَعُ كُلَّ شَيْءٍ فِي مَوْضِعِهِ، وَلَا يَخْلُقُ شَيْئًا عَبَثًا، وَلَا يَأْمُرُ إِلَّا بِخَيْرٍ.",
+   "q_en": "Complete the sentence: ______ places everything in its right place. He creates nothing for nothing and commands nothing but good.",
+   "answer": "الْحَكِيمُ",
+   "answer_en": "the All-Wise"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَتَعَلَّمُ الْقُرْآنَ أَوَّلًا، ثُمَّ ______ الَّذِي يَنْفَعُ النَّاسَ: الطِّبَّ، وَالْحِسَابَ، وَاللُّغَةَ، وَالصِّنَاعَةَ.",
+   "q_en": "Complete the sentence: I learn the Quran first, then ______ that helps people: medicine, mathematics, language and craft.",
+   "answer": "الْعِلْمَ",
+   "answer_en": "knowledge"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَأَسْتَعْمِلُ ______ بِحِكْمَةٍ: أَعْرِفُ مَتَى أَتَكَلَّمُ وَمَتَى أَسْكُتُ، وَمَتَى أُسَاعِدُ وَمَتَى أَنْتَظِرُ.",
+   "q_en": "Complete the sentence: I use ______ with wisdom: I know when to speak and when to be silent, when to help and when to wait.",
+   "answer": "الْعِلْمَ",
+   "answer_en": "knowledge"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَ______ أَنْ أَضَعَ الشَّيْءَ فِي مَوْضِعِهِ، كَمَا يَفْعَلُ رَبِّي فِي كَوْنِهِ.",
+   "q_en": "Complete the sentence: ______ is putting a thing in its right place, just as my Lord does in His universe.",
+   "answer": "الْحِكْمَةُ",
+   "answer_en": "wisdom"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَمَفَاتِحُ ______ عِنْدَهُ وَحْدَهُ: لَا يَعْلَمُ الْغَدَ إِلَّا هُوَ، وَلَا تَعْلَمُ النَّفْسُ مَاذَا تَكْسِبُ غَدًا.",
+   "q_en": "Complete the sentence: The keys of ______ are with Him alone. Only He knows tomorrow, and no soul knows what it will earn tomorrow.",
+   "answer": "الْغَيْبِ",
+   "answer_en": "the unseen"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَلِذَلِكَ لَا نَعْتَرِضُ عَلَى ______هِ، بَلْ نَقُولُ: سَمِعْنَا وَأَطَعْنَا، وَنَحْنُ نَعْلَمُ أَنَّهُ أَحْكَمُ الْحَاكِمِينَ.",
+   "q_en": "Complete the sentence: So we do not object to His command. We say: we hear and we obey, knowing He is the wisest of judges.",
+   "answer": "حُكْمِ",
+   "answer_en": "judgement"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______: الَّذِي يَعْلَمُ كُلَّ شَيْءٍ، مَا كَانَ وَمَا سَيَكُونُ، وَمَا لَمْ يَكُنْ لَوْ كَانَ كَيْفَ يَكُونُ.",
+   "options": [
+    "عَلِيم",
+    "حَكِيم",
+    "عِلْم"
+   ],
+   "answer": "عَلِيم"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______: الَّذِي يَضَعُ كُلَّ شَيْءٍ فِي مَوْضِعِهِ، وَلَا يَخْلُقُ شَيْئًا عَبَثًا، وَلَا يَأْمُرُ إِلَّا بِخَيْرٍ.",
+   "options": [
+    "حَكِيم",
+    "عِلْم",
+    "حِكْمَة"
+   ],
+   "answer": "حَكِيم"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: أَطْلُبُ ______ لِأَنَّ رَبِّي الْعَلِيمُ يُحِبُّ الْعِلْمَ، وَقَدْ وَعَدَ مَنْ يَطْلُبُهُ طَرِيقًا إِلَى الْجَنَّةِ.",
+   "options": [
+    "عِلْم",
+    "حِكْمَة",
+    "غَيْب"
+   ],
+   "answer": "عِلْم"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَأَسْتَعْمِلُ الْعِلْمَ بِ______: أَعْرِفُ مَتَى أَتَكَلَّمُ وَمَتَى أَسْكُتُ، وَمَتَى أُسَاعِدُ وَمَتَى أَنْتَظِرُ.",
+   "options": [
+    "حِكْمَة",
+    "غَيْب",
+    "قَلْب"
+   ],
+   "answer": "حِكْمَة"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَمَفَاتِحُ ______ عِنْدَهُ وَحْدَهُ: لَا يَعْلَمُ الْغَدَ إِلَّا هُوَ، وَلَا تَعْلَمُ النَّفْسُ مَاذَا تَكْسِبُ غَدًا.",
+   "options": [
+    "غَيْب",
+    "قَلْب",
+    "طَرِيق"
+   ],
+   "answer": "غَيْب"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَلِذَلِكَ لَا نَعْتَرِضُ عَلَى ______هِ، بَلْ نَقُولُ: سَمِعْنَا وَأَطَعْنَا، وَنَحْنُ نَعْلَمُ أَنَّهُ أَحْكَمُ الْحَاكِمِينَ.",
+   "options": [
+    "حُكْم",
+    "عَلِيم",
+    "حَكِيم"
+   ],
+   "answer": "حُكْم"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: شَيْءٍ / كُلَّ / يَعْلَمُ / الَّذِي / الْعَلِيمُ:",
+   "q_en": "Put the words in order to make this sentence: The All-Knowing knows everything: what was, what will be, and what would be if it happened.",
+   "answer": "الْعَلِيمُ: الَّذِي يَعْلَمُ كُلَّ شَيْءٍ",
+   "answer_en": "The All-Knowing knows everything: what was, what will be, and what would be if it happened."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْعِلْمَ / يُحِبُّ / الْعَلِيمُ / رَبِّي / لِأَنَّ",
+   "q_en": "Put the words in order to make this sentence: I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise.",
+   "answer": "لِأَنَّ رَبِّي الْعَلِيمُ يُحِبُّ الْعِلْمَ",
+   "answer_en": "I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَقَدْ / الْعِلْمَ، / يُحِبُّ / الْعَلِيمُ / رَبِّي",
+   "q_en": "Put the words in order to make this sentence: I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise.",
+   "answer": "رَبِّي الْعَلِيمُ يُحِبُّ الْعِلْمَ، وَقَدْ",
+   "answer_en": "I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يُحِبُّ / الْعَلِيمُ / رَبِّي / لِأَنَّ / الْعِلْمَ",
+   "q_en": "Put the words in order to make this sentence: I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise.",
+   "answer": "الْعِلْمَ لِأَنَّ رَبِّي الْعَلِيمُ يُحِبُّ",
+   "answer_en": "I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَعَدَ / وَقَدْ / الْعِلْمَ، / يُحِبُّ / الْعَلِيمُ",
+   "q_en": "Put the words in order to make this sentence: I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise.",
+   "answer": "الْعَلِيمُ يُحِبُّ الْعِلْمَ، وَقَدْ وَعَدَ",
+   "answer_en": "I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: الْعَلِيمُ / رَبِّي / لِأَنَّ / الْعِلْمَ / أَطْلُبُ",
+   "q_en": "Put the words in order to make this sentence: I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise.",
+   "answer": "أَطْلُبُ الْعِلْمَ لِأَنَّ رَبِّي الْعَلِيمُ",
+   "answer_en": "I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: شَيْءٍ / كُلَّ / يَضَعُ / الَّذِي / الْحَكِيمُ:",
+   "q_en": "Put the words in order to make this sentence: The All-Wise places everything in its right place. He creates nothing for nothing and commands nothing but good.",
+   "answer": "الْحَكِيمُ: الَّذِي يَضَعُ كُلَّ شَيْءٍ",
+   "answer_en": "The All-Wise places everything in its right place. He creates nothing for nothing and commands nothing but good."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يَنْفَعُ / الَّذِي / الْعِلْمَ / ثُمَّ / أَوَّلًا،",
+   "q_en": "Put the words in order to make this sentence: I learn the Quran first, then knowledge that helps people: medicine, mathematics, language and craft.",
+   "answer": "أَوَّلًا، ثُمَّ الْعِلْمَ الَّذِي يَنْفَعُ",
+   "answer_en": "I learn the Quran first, then knowledge that helps people: medicine, mathematics, language and craft."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … النَّاسَ: / يَنْفَعُ / الَّذِي / الْعِلْمَ / ثُمَّ",
+   "q_en": "Put the words in order to make this sentence: I learn the Quran first, then knowledge that helps people: medicine, mathematics, language and craft.",
+   "answer": "ثُمَّ الْعِلْمَ الَّذِي يَنْفَعُ النَّاسَ:",
+   "answer_en": "I learn the Quran first, then knowledge that helps people: medicine, mathematics, language and craft."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الَّذِي / الْعِلْمَ / ثُمَّ / أَوَّلًا، / الْقُرْآنَ",
+   "q_en": "Put the words in order to make this sentence: I learn the Quran first, then knowledge that helps people: medicine, mathematics, language and craft.",
+   "answer": "الْقُرْآنَ أَوَّلًا، ثُمَّ الْعِلْمَ الَّذِي",
+   "answer_en": "I learn the Quran first, then knowledge that helps people: medicine, mathematics, language and craft."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الطِّبَّ / النَّاسَ: / يَنْفَعُ / الَّذِي / الْعِلْمَ",
+   "q_en": "Put the words in order to make this sentence: I learn the Quran first, then knowledge that helps people: medicine, mathematics, language and craft.",
+   "answer": "الْعِلْمَ الَّذِي يَنْفَعُ النَّاسَ: الطِّبَّ",
+   "answer_en": "I learn the Quran first, then knowledge that helps people: medicine, mathematics, language and craft."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: الْعِلْمَ / ثُمَّ / أَوَّلًا، / الْقُرْآنَ / أَتَعَلَّمُ",
+   "q_en": "Put the words in order to make this sentence: I learn the Quran first, then knowledge that helps people: medicine, mathematics, language and craft.",
+   "answer": "أَتَعَلَّمُ الْقُرْآنَ أَوَّلًا، ثُمَّ الْعِلْمَ",
+   "answer_en": "I learn the Quran first, then knowledge that helps people: medicine, mathematics, language and craft."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: مَتَى / أَعْرِفُ / بِحِكْمَةٍ: / الْعِلْمَ / وَأَسْتَعْمِلُ",
+   "q_en": "Put the words in order to make this sentence: I use knowledge with wisdom: I know when to speak and when to be silent, when to help and when to wait.",
+   "answer": "وَأَسْتَعْمِلُ الْعِلْمَ بِحِكْمَةٍ: أَعْرِفُ مَتَى",
+   "answer_en": "I use knowledge with wisdom: I know when to speak and when to be silent, when to help and when to wait."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … أَتَكَلَّمُ / مَتَى / أَعْرِفُ / بِحِكْمَةٍ: / الْعِلْمَ",
+   "q_en": "Put the words in order to make this sentence: I use knowledge with wisdom: I know when to speak and when to be silent, when to help and when to wait.",
+   "answer": "الْعِلْمَ بِحِكْمَةٍ: أَعْرِفُ مَتَى أَتَكَلَّمُ",
+   "answer_en": "I use knowledge with wisdom: I know when to speak and when to be silent, when to help and when to wait."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَمَتَى / أَتَكَلَّمُ / مَتَى / أَعْرِفُ / بِحِكْمَةٍ:",
+   "q_en": "Put the words in order to make this sentence: I use knowledge with wisdom: I know when to speak and when to be silent, when to help and when to wait.",
+   "answer": "بِحِكْمَةٍ: أَعْرِفُ مَتَى أَتَكَلَّمُ وَمَتَى",
+   "answer_en": "I use knowledge with wisdom: I know when to speak and when to be silent, when to help and when to wait."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: لَا / وَحْدَهُ: / عِنْدَهُ / الْغَيْبِ / وَمَفَاتِحُ",
+   "q_en": "Put the words in order to make this sentence: The keys of the unseen are with Him alone. Only He knows tomorrow, and no soul knows what it will earn tomorrow.",
+   "answer": "وَمَفَاتِحُ الْغَيْبِ عِنْدَهُ وَحْدَهُ: لَا",
+   "answer_en": "The keys of the unseen are with Him alone. Only He knows tomorrow, and no soul knows what it will earn tomorrow."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يَعْلَمُ / لَا / وَحْدَهُ: / عِنْدَهُ / الْغَيْبِ",
+   "q_en": "Put the words in order to make this sentence: The keys of the unseen are with Him alone. Only He knows tomorrow, and no soul knows what it will earn tomorrow.",
+   "answer": "الْغَيْبِ عِنْدَهُ وَحْدَهُ: لَا يَعْلَمُ",
+   "answer_en": "The keys of the unseen are with Him alone. Only He knows tomorrow, and no soul knows what it will earn tomorrow."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْجَنَّةِ / إِلَى / طَرِيقًا / يَطْلُبُهُ / مَنْ",
+   "q_en": "Put the words in order to make this sentence: I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise.",
+   "answer": "مَنْ يَطْلُبُهُ طَرِيقًا إِلَى الْجَنَّةِ",
+   "answer_en": "I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … إِلَى / طَرِيقًا / يَطْلُبُهُ / مَنْ / وَعَدَ",
+   "q_en": "Put the words in order to make this sentence: I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise.",
+   "answer": "وَعَدَ مَنْ يَطْلُبُهُ طَرِيقًا إِلَى",
+   "answer_en": "I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … طَرِيقًا / يَطْلُبُهُ / مَنْ / وَعَدَ / وَقَدْ",
+   "q_en": "Put the words in order to make this sentence: I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise.",
+   "answer": "وَقَدْ وَعَدَ مَنْ يَطْلُبُهُ طَرِيقًا",
+   "answer_en": "I seek knowledge because my Lord, the All-Knowing, loves knowledge, and He promised the seeker a path to Paradise."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … نَقُولُ: / بَلْ / حُكْمِهِ، / عَلَى / نَعْتَرِضُ",
+   "q_en": "Put the words in order to make this sentence: So we do not object to His command. We say: we hear and we obey, knowing He is the wisest of judges.",
+   "answer": "نَعْتَرِضُ عَلَى حُكْمِهِ، بَلْ نَقُولُ:",
+   "answer_en": "So we do not object to His command. We say: we hear and we obey, knowing He is the wisest of judges."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … سَمِعْنَا / نَقُولُ: / بَلْ / حُكْمِهِ، / عَلَى",
+   "q_en": "Put the words in order to make this sentence: So we do not object to His command. We say: we hear and we obey, knowing He is the wisest of judges.",
+   "answer": "عَلَى حُكْمِهِ، بَلْ نَقُولُ: سَمِعْنَا",
+   "answer_en": "So we do not object to His command. We say: we hear and we obey, knowing He is the wisest of judges."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … بَلْ / حُكْمِهِ، / عَلَى / نَعْتَرِضُ / لَا",
+   "q_en": "Put the words in order to make this sentence: So we do not object to His command. We say: we hear and we obey, knowing He is the wisest of judges.",
+   "answer": "لَا نَعْتَرِضُ عَلَى حُكْمِهِ، بَلْ",
+   "answer_en": "So we do not object to His command. We say: we hear and we obey, knowing He is the wisest of judges."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَأَطَعْنَا / سَمِعْنَا / نَقُولُ: / بَلْ / حُكْمِهِ،",
+   "q_en": "Put the words in order to make this sentence: So we do not object to His command. We say: we hear and we obey, knowing He is the wisest of judges.",
+   "answer": "حُكْمِهِ، بَلْ نَقُولُ: سَمِعْنَا وَأَطَعْنَا",
+   "answer_en": "So we do not object to His command. We say: we hear and we obey, knowing He is the wisest of judges."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: حُكْمِهِ / عَلَى / نَعْتَرِضُ / لَا / وَلِذَلِكَ",
+   "q_en": "Put the words in order to make this sentence: So we do not object to His command. We say: we hear and we obey, knowing He is the wisest of judges.",
+   "answer": "وَلِذَلِكَ لَا نَعْتَرِضُ عَلَى حُكْمِهِ",
+   "answer_en": "So we do not object to His command. We say: we hear and we obey, knowing He is the wisest of judges."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: أَطْلُبُ الْعِلْمَ لِأَنَّ رَبِّي الْحَكِيمُ يُحِبُّ الْعِلْمَ، وَقَدْ وَعَدَ مَنْ يَطْلُبُهُ طَرِيقًا إِلَى الْجَنَّةِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: أَتَعَلَّمُ الْقُرْآنَ أَوَّلًا، ثُمَّ الْحِكْمَةَ الَّذِي يَنْفَعُ النَّاسَ: الطِّبَّ، وَالْحِسَابَ، وَاللُّغَةَ، وَالصِّنَاعَةَ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: وَأَسْتَعْمِلُ الْعِلْمَ بِغَيْبٍ: أَعْرِفُ مَتَى أَتَكَلَّمُ وَمَتَى أَسْكُتُ، وَمَتَى أُسَاعِدُ وَمَتَى أَنْتَظِرُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: سَهَّلَ اللَّهُ لَهُ حُكْمًا إِلَى الْجَنَّةِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: وَلِذَلِكَ لَا نَعْتَرِضُ عَلَى عَلِيمِهِ، بَلْ نَقُولُ: سَمِعْنَا وَأَطَعْنَا، وَنَحْنُ نَعْلَمُ أَنَّهُ أَحْكَمُ الْحَاكِمِينَ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى الْعَلِيمِ؟",
+   "options": [
+    "الَّذِي يَعْلَمُ كُلَّ شَيْءٍ، مَا كَانَ وَمَا سَيَكُونُ.",
+    "اللَّهُ وَحْدَهُ، لَا يَعْلَمُهُ غَيْرُهُ.",
+    "الَّذِي يَضَعُ كُلَّ شَيْءٍ فِي مَوْضِعِهِ وَلَا يَخْلُقُ شَيْئًا عَبَثًا."
+   ],
+   "answer": "الَّذِي يَعْلَمُ كُلَّ شَيْءٍ، مَا كَانَ وَمَا سَيَكُونُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَنْ يَعْلَمُ الْغَيْبَ؟",
+   "options": [
+    "اللَّهُ وَحْدَهُ، لَا يَعْلَمُهُ غَيْرُهُ.",
+    "الَّذِي يَعْلَمُ كُلَّ شَيْءٍ، مَا كَانَ وَمَا سَيَكُونُ.",
+    "الَّذِي يَضَعُ كُلَّ شَيْءٍ فِي مَوْضِعِهِ وَلَا يَخْلُقُ شَيْئًا عَبَثًا."
+   ],
+   "answer": "اللَّهُ وَحْدَهُ، لَا يَعْلَمُهُ غَيْرُهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى الْحَكِيمِ؟",
+   "options": [
+    "الَّذِي يَضَعُ كُلَّ شَيْءٍ فِي مَوْضِعِهِ وَلَا يَخْلُقُ شَيْئًا عَبَثًا.",
+    "الَّذِي يَعْلَمُ كُلَّ شَيْءٍ، مَا كَانَ وَمَا سَيَكُونُ.",
+    "اللَّهُ وَحْدَهُ، لَا يَعْلَمُهُ غَيْرُهُ."
+   ],
+   "answer": "الَّذِي يَضَعُ كُلَّ شَيْءٍ فِي مَوْضِعِهِ وَلَا يَخْلُقُ شَيْئًا عَبَثًا."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ يَعْلَمُ اللَّهُ مَا فِي قَلْبِي؟",
+   "options": [
+    "نَعَمْ، يَعْلَمُ سِرِّي وَعَلَانِيَتِي.",
+    "الَّذِي يَعْلَمُ كُلَّ شَيْءٍ، مَا كَانَ وَمَا سَيَكُونُ.",
+    "اللَّهُ وَحْدَهُ، لَا يَعْلَمُهُ غَيْرُهُ."
+   ],
+   "answer": "نَعَمْ، يَعْلَمُ سِرِّي وَعَلَانِيَتِي."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا جَزَاءُ مَنْ طَلَبَ الْعِلْمَ؟",
+   "options": [
+    "سَهَّلَ اللَّهُ لَهُ طَرِيقًا إِلَى الْجَنَّةِ.",
+    "الَّذِي يَعْلَمُ كُلَّ شَيْءٍ، مَا كَانَ وَمَا سَيَكُونُ.",
+    "اللَّهُ وَحْدَهُ، لَا يَعْلَمُهُ غَيْرُهُ."
+   ],
+   "answer": "سَهَّلَ اللَّهُ لَهُ طَرِيقًا إِلَى الْجَنَّةِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا الْحِكْمَةُ فِي خَلْقِ اللَّيْلِ وَالنَّهَارِ؟",
+   "options": [
+    "اللَّيْلُ لِلنَّوْمِ وَالرَّاحَةِ، وَالنَّهَارُ لِلْعَمَلِ وَطَلَبِ الرِّزْقِ.",
+    "الَّذِي يَعْلَمُ كُلَّ شَيْءٍ، مَا كَانَ وَمَا سَيَكُونُ.",
+    "اللَّهُ وَحْدَهُ، لَا يَعْلَمُهُ غَيْرُهُ."
+   ],
+   "answer": "اللَّيْلُ لِلنَّوْمِ وَالرَّاحَةِ، وَالنَّهَارُ لِلْعَمَلِ وَطَلَبِ الرِّزْقِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَاذَا نَقُولُ إِذَا أَتَانَا أَمْرٌ لَا نُحِبُّهُ؟",
+   "options": [
+    "سَمِعْنَا وَأَطَعْنَا، وَهُوَ أَحْكَمُ الْحَاكِمِينَ.",
+    "الَّذِي يَعْلَمُ كُلَّ شَيْءٍ، مَا كَانَ وَمَا سَيَكُونُ.",
+    "اللَّهُ وَحْدَهُ، لَا يَعْلَمُهُ غَيْرُهُ."
+   ],
+   "answer": "سَمِعْنَا وَأَطَعْنَا، وَهُوَ أَحْكَمُ الْحَاكِمِينَ."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "قَلْب",
+     "heart"
+    ],
+    [
+     "طَرِيق",
+     "path"
+    ],
+    [
+     "حُكْم",
+     "judgement"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 85,
+  "hard": 56,
+  "total": 141
+ }
+}

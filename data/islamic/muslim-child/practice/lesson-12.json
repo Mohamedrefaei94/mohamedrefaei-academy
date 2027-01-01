@@ -1,0 +1,1065 @@
+{
+ "lesson": 12,
+ "title_ar": "كَيْفَ أَحْفَظُ تَوْحِيدِي: الشِّرْكُ وَالرِّيَاءُ",
+ "title_en": "How I Keep My Tawhid: Shirk and Showing Off",
+ "words": [
+  {
+   "ar": "شِرْك",
+   "en": "polytheism"
+  },
+  {
+   "ar": "رِيَاء",
+   "en": "showing off"
+  },
+  {
+   "ar": "إِخْلَاص",
+   "en": "sincerity"
+  },
+  {
+   "ar": "قَلْب",
+   "en": "heart"
+  },
+  {
+   "ar": "نِيَّة",
+   "en": "intention"
+  },
+  {
+   "ar": "ذَنْب",
+   "en": "sin"
+  },
+  {
+   "ar": "تَوْحِيد",
+   "en": "tawhid"
+  },
+  {
+   "ar": "رَبّ",
+   "en": "Lord"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «polytheism»؟",
+   "options": [
+    "شِرْك",
+    "رِيَاء",
+    "إِخْلَاص"
+   ],
+   "answer": "شِرْك"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «showing off»؟",
+   "options": [
+    "رِيَاء",
+    "إِخْلَاص",
+    "قَلْب"
+   ],
+   "answer": "رِيَاء"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «sincerity»؟",
+   "options": [
+    "إِخْلَاص",
+    "قَلْب",
+    "نِيَّة"
+   ],
+   "answer": "إِخْلَاص"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «heart»؟",
+   "options": [
+    "قَلْب",
+    "نِيَّة",
+    "ذَنْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «intention»؟",
+   "options": [
+    "نِيَّة",
+    "ذَنْب",
+    "تَوْحِيد"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «sin»؟",
+   "options": [
+    "ذَنْب",
+    "تَوْحِيد",
+    "رَبّ"
+   ],
+   "answer": "ذَنْب"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «tawhid»؟",
+   "options": [
+    "تَوْحِيد",
+    "رَبّ",
+    "شِرْك"
+   ],
+   "answer": "تَوْحِيد"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Lord»؟",
+   "options": [
+    "رَبّ",
+    "شِرْك",
+    "رِيَاء"
+   ],
+   "answer": "رَبّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «شِرْك» هُوَ polytheism",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «شِرْك» هُوَ showing off",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رِيَاء» هُوَ showing off",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رِيَاء» هُوَ sincerity",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِخْلَاص» هُوَ sincerity",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِخْلَاص» هُوَ heart",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «قَلْب» هُوَ heart",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «قَلْب» هُوَ intention",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نِيَّة» هُوَ intention",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نِيَّة» هُوَ sin",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «ذَنْب» هُوَ sin",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «ذَنْب» هُوَ tawhid",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «تَوْحِيد» هُوَ tawhid",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «تَوْحِيد» هُوَ Lord",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَبّ» هُوَ Lord",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَبّ» هُوَ polytheism",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …رْك  (polytheism)",
+   "answer": "ش",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شِ…ك  (polytheism)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شِرْ…  (polytheism)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …يَاء  (showing off)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رِ…اء  (showing off)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رِيَ…ء  (showing off)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رِيَا…  (showing off)",
+   "answer": "ء",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لْب  (heart)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ قَ…ب  (heart)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ قَلْ…  (heart)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …يَّة  (intention)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نِ…ة  (intention)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نِيَّ…  (intention)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …نْب  (sin)",
+   "answer": "ذ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ ذَ…ب  (sin)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ ذَنْ…  (sin)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …بّ  (Lord)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَ…  (Lord)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «شِرْك»؟",
+   "options": [
+    "polytheism",
+    "showing off",
+    "sincerity"
+   ],
+   "answer": "polytheism"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رِيَاء»؟",
+   "options": [
+    "showing off",
+    "sincerity",
+    "heart"
+   ],
+   "answer": "showing off"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «إِخْلَاص»؟",
+   "options": [
+    "sincerity",
+    "heart",
+    "intention"
+   ],
+   "answer": "sincerity"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «قَلْب»؟",
+   "options": [
+    "heart",
+    "intention",
+    "sin"
+   ],
+   "answer": "heart"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «نِيَّة»؟",
+   "options": [
+    "intention",
+    "sin",
+    "tawhid"
+   ],
+   "answer": "intention"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «ذَنْب»؟",
+   "options": [
+    "sin",
+    "tawhid",
+    "Lord"
+   ],
+   "answer": "sin"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «تَوْحِيد»؟",
+   "options": [
+    "tawhid",
+    "Lord",
+    "polytheism"
+   ],
+   "answer": "tawhid"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رَبّ»؟",
+   "options": [
+    "Lord",
+    "polytheism",
+    "showing off"
+   ],
+   "answer": "Lord"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «شِرْك»؟",
+   "options": [
+    "ش",
+    "ر",
+    "إ"
+   ],
+   "answer": "ش"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «رِيَاء»؟",
+   "options": [
+    "ر",
+    "إ",
+    "ق"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «إِخْلَاص»؟",
+   "options": [
+    "إ",
+    "ق",
+    "ن"
+   ],
+   "answer": "إ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «قَلْب»؟",
+   "options": [
+    "ق",
+    "ن",
+    "ذ"
+   ],
+   "answer": "ق"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نِيَّة»؟",
+   "options": [
+    "ن",
+    "ذ",
+    "ت"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «ذَنْب»؟",
+   "options": [
+    "ذ",
+    "ت",
+    "ر"
+   ],
+   "answer": "ذ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «تَوْحِيد»؟",
+   "options": [
+    "ت",
+    "ر",
+    "ش"
+   ],
+   "answer": "ت"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «شِرْك»؟",
+   "options": [
+    "ك",
+    "ء",
+    "ص"
+   ],
+   "answer": "ك"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «شِرْك»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «رِيَاء»؟",
+   "options": [
+    "ء",
+    "ص",
+    "ب"
+   ],
+   "answer": "ء"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «رِيَاء»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «إِخْلَاص»؟",
+   "options": [
+    "ص",
+    "ب",
+    "ة"
+   ],
+   "answer": "ص"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «نِيَّة»؟",
+   "options": [
+    "ة",
+    "ب",
+    "د"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «نِيَّة»؟",
+   "options": [
+    "3",
+    "2",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «ذَنْب»؟",
+   "options": [
+    "3",
+    "2",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «تَوْحِيد»؟",
+   "options": [
+    "د",
+    "ب",
+    "ك"
+   ],
+   "answer": "د"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «تَوْحِيد»؟",
+   "options": [
+    "5",
+    "2",
+    "3"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «رَبّ»؟",
+   "options": [
+    "ب",
+    "ك",
+    "ء"
+   ],
+   "answer": "ب"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «رَبّ»؟",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "2"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «شِرْك» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رِيَاء» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «إِخْلَاص» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «قَلْب» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «ذَنْب» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «تَوْحِيد» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رَبّ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (شِرْك / رِيَاء / إِخْلَاص / عِبَادَة)",
+   "options": [
+    "شِرْك",
+    "رِيَاء",
+    "إِخْلَاص",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رِيَاء / إِخْلَاص / قَلْب / خَلَقَ)",
+   "options": [
+    "رِيَاء",
+    "إِخْلَاص",
+    "قَلْب",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (إِخْلَاص / قَلْب / نِيَّة / غَايَة)",
+   "options": [
+    "إِخْلَاص",
+    "قَلْب",
+    "نِيَّة",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نِيَّة / ذَنْب / تَوْحِيد / قَلْب)",
+   "options": [
+    "نِيَّة",
+    "ذَنْب",
+    "تَوْحِيد",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (ذَنْب / تَوْحِيد / رَبّ / لِسَان)",
+   "options": [
+    "ذَنْب",
+    "تَوْحِيد",
+    "رَبّ",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (تَوْحِيد / رَبّ / شِرْك / جَوَارِح)",
+   "options": [
+    "تَوْحِيد",
+    "رَبّ",
+    "شِرْك",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رَبّ / شِرْك / رِيَاء / بِسْمَة)",
+   "options": [
+    "رَبّ",
+    "شِرْك",
+    "رِيَاء",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "شِرْك",
+     "polytheism"
+    ],
+    [
+     "رِيَاء",
+     "showing off"
+    ],
+    [
+     "إِخْلَاص",
+     "sincerity"
+    ],
+    [
+     "قَلْب",
+     "heart"
+    ],
+    [
+     "نِيَّة",
+     "intention"
+    ]
+   ]
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …خْلَاص  (sincerity)",
+   "answer": "إ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِ…لَاص  (sincerity)",
+   "answer": "خ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِخْ…اص  (sincerity)",
+   "answer": "ل",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِخْلَ…ص  (sincerity)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِخْلَا…  (sincerity)",
+   "answer": "ص",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …وْحِيد  (tawhid)",
+   "answer": "ت",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَ…حِيد  (tawhid)",
+   "answer": "و",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَوْ…يد  (tawhid)",
+   "answer": "ح",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَوْحِ…د  (tawhid)",
+   "answer": "ي",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَوْحِي…  (tawhid)",
+   "answer": "د",
+   "level": "hard"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أُخْفِي بَعْضَ عَمَلِي الصَّالِحِ لَا يَعْلَمُهُ أَحَدٌ إِلَّا اللَّهُ، حَتَّى يَصِيرَ قَلْبِي أَلْيَنَ لِلْ______.",
+   "q_en": "Complete the sentence: I keep some good deeds hidden, known only to Allah, so my heart grows softer in ______.",
+   "answer": "إِخْلَاصِ",
+   "answer_en": "sincerity"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَالشِّرْكُ لَا يَدْخُلُ ______ مَنْ عَرَفَ اللَّهَ حَقًّا، فَإِنَّ مَنْ عَلِمَ أَنَّ اللَّهَ وَحْدَهُ النَّافِعُ الضَّارُّ لَمْ يَتَعَلَّقْ بِغَيْرِهِ.",
+   "q_en": "Complete the sentence: Shirk does not enter the ______ of one who truly knows Allah. Whoever knows that only Allah helps and harms does not cling to anything else.",
+   "answer": "قَلْبَ",
+   "answer_en": "heart"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَالْفَرْقُ بَيْنَ الْعَمَلِ لِلَّهِ وَالْعَمَلِ لِلنَّاسِ فِي النِّيَّةِ، وَاللَّهُ يَعْلَمُ مَا فِي ______كَ وَإِنْ لَمْ يَعْلَمْ أَحَدٌ.",
+   "q_en": "Complete the sentence: The difference between a deed for Allah and a deed for people is in the intention. Allah knows what is in your ______ even if no one else does.",
+   "answer": "قَلْبِ",
+   "answer_en": "heart"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: أُخْفِي بَعْضَ عَمَلِي الصَّالِحِ لَا يَعْلَمُهُ أَحَدٌ إِلَّا اللَّهُ، حَتَّى يَصِيرَ قَلْبِي أَلْيَنَ لِلْ______.",
+   "options": [
+    "إِخْلَاص",
+    "قَلْب",
+    "نِيَّة"
+   ],
+   "answer": "إِخْلَاص"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَالشِّرْكُ لَا يَدْخُلُ ______ مَنْ عَرَفَ اللَّهَ حَقًّا، فَإِنَّ مَنْ عَلِمَ أَنَّ اللَّهَ وَحْدَهُ النَّافِعُ الضَّارُّ لَمْ يَتَعَلَّقْ بِغَيْرِهِ.",
+   "options": [
+    "قَلْب",
+    "نِيَّة",
+    "ذَنْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … لِلْإِخْلَاصِ / أَلْيَنَ / قَلْبِي / يَصِيرَ / حَتَّى",
+   "q_en": "Put the words in order to make this sentence: I keep some good deeds hidden, known only to Allah, so my heart grows softer in sincerity.",
+   "answer": "حَتَّى يَصِيرَ قَلْبِي أَلْيَنَ لِلْإِخْلَاصِ",
+   "answer_en": "I keep some good deeds hidden, known only to Allah, so my heart grows softer in sincerity."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … عَرَفَ / مَنْ / قَلْبَ / يَدْخُلُ / لَا",
+   "q_en": "Put the words in order to make this sentence: Shirk does not enter the heart of one who truly knows Allah. Whoever knows that only Allah helps and harms does not cling to anything else.",
+   "answer": "لَا يَدْخُلُ قَلْبَ مَنْ عَرَفَ",
+   "answer_en": "Shirk does not enter the heart of one who truly knows Allah. Whoever knows that only Allah helps and harms does not cling to anything else."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … اللَّهَ / عَرَفَ / مَنْ / قَلْبَ / يَدْخُلُ",
+   "q_en": "Put the words in order to make this sentence: Shirk does not enter the heart of one who truly knows Allah. Whoever knows that only Allah helps and harms does not cling to anything else.",
+   "answer": "يَدْخُلُ قَلْبَ مَنْ عَرَفَ اللَّهَ",
+   "answer_en": "Shirk does not enter the heart of one who truly knows Allah. Whoever knows that only Allah helps and harms does not cling to anything else."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: مَنْ / قَلْبَ / يَدْخُلُ / لَا / وَالشِّرْكُ",
+   "q_en": "Put the words in order to make this sentence: Shirk does not enter the heart of one who truly knows Allah. Whoever knows that only Allah helps and harms does not cling to anything else.",
+   "answer": "وَالشِّرْكُ لَا يَدْخُلُ قَلْبَ مَنْ",
+   "answer_en": "Shirk does not enter the heart of one who truly knows Allah. Whoever knows that only Allah helps and harms does not cling to anything else."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … حَقًّا / اللَّهَ / عَرَفَ / مَنْ / قَلْبَ",
+   "q_en": "Put the words in order to make this sentence: Shirk does not enter the heart of one who truly knows Allah. Whoever knows that only Allah helps and harms does not cling to anything else.",
+   "answer": "قَلْبَ مَنْ عَرَفَ اللَّهَ حَقًّا",
+   "answer_en": "Shirk does not enter the heart of one who truly knows Allah. Whoever knows that only Allah helps and harms does not cling to anything else."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا هُوَ الشِّرْكُ؟",
+   "options": [
+    "أَنْ نَجْعَلَ لِلَّهِ شَرِيكًا فِي الرُّبُوبِيَّةِ أَوِ الْعِبَادَةِ.",
+    "الشِّرْكُ بِاللَّهِ.",
+    "لَا، إِلَّا إِذَا تَابَ قَبْلَ الْمَوْتِ."
+   ],
+   "answer": "أَنْ نَجْعَلَ لِلَّهِ شَرِيكًا فِي الرُّبُوبِيَّةِ أَوِ الْعِبَادَةِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا أَعْظَمُ الذُّنُوبِ؟",
+   "options": [
+    "الشِّرْكُ بِاللَّهِ.",
+    "أَنْ نَجْعَلَ لِلَّهِ شَرِيكًا فِي الرُّبُوبِيَّةِ أَوِ الْعِبَادَةِ.",
+    "لَا، إِلَّا إِذَا تَابَ قَبْلَ الْمَوْتِ."
+   ],
+   "answer": "الشِّرْكُ بِاللَّهِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ يَغْفِرُ اللَّهُ الشِّرْكَ لِمَنْ مَاتَ عَلَيْهِ؟",
+   "options": [
+    "لَا، إِلَّا إِذَا تَابَ قَبْلَ الْمَوْتِ.",
+    "أَنْ نَجْعَلَ لِلَّهِ شَرِيكًا فِي الرُّبُوبِيَّةِ أَوِ الْعِبَادَةِ.",
+    "الشِّرْكُ بِاللَّهِ."
+   ],
+   "answer": "لَا، إِلَّا إِذَا تَابَ قَبْلَ الْمَوْتِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا هُوَ الرِّيَاءُ؟",
+   "options": [
+    "أَنْ نَعْمَلَ الصَّالِحَ لِيَمْدَحَنَا النَّاسُ لَا لِلَّهِ.",
+    "أَنْ نَجْعَلَ لِلَّهِ شَرِيكًا فِي الرُّبُوبِيَّةِ أَوِ الْعِبَادَةِ.",
+    "الشِّرْكُ بِاللَّهِ."
+   ],
+   "answer": "أَنْ نَعْمَلَ الصَّالِحَ لِيَمْدَحَنَا النَّاسُ لَا لِلَّهِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "لِمَاذَا الرِّيَاءُ خَطِيرٌ؟",
+   "options": [
+    "لِأَنَّهُ يُذْهِبُ أَجْرَ الْعَمَلِ.",
+    "أَنْ نَجْعَلَ لِلَّهِ شَرِيكًا فِي الرُّبُوبِيَّةِ أَوِ الْعِبَادَةِ.",
+    "الشِّرْكُ بِاللَّهِ."
+   ],
+   "answer": "لِأَنَّهُ يُذْهِبُ أَجْرَ الْعَمَلِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَيْفَ أَحْمِي نِيَّتِي؟",
+   "options": [
+    "أُجَدِّدُهَا قَبْلَ كُلِّ عَمَلٍ، وَأُخْفِي بَعْضَ عَمَلِي الصَّالِحِ.",
+    "أَنْ نَجْعَلَ لِلَّهِ شَرِيكًا فِي الرُّبُوبِيَّةِ أَوِ الْعِبَادَةِ.",
+    "الشِّرْكُ بِاللَّهِ."
+   ],
+   "answer": "أُجَدِّدُهَا قَبْلَ كُلِّ عَمَلٍ، وَأُخْفِي بَعْضَ عَمَلِي الصَّالِحِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا الدُّعَاءُ الَّذِي نَقُولُهُ لِحِمَايَةِ التَّوْحِيدِ؟",
+   "options": [
+    "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ.",
+    "أَنْ نَجْعَلَ لِلَّهِ شَرِيكًا فِي الرُّبُوبِيَّةِ أَوِ الْعِبَادَةِ.",
+    "الشِّرْكُ بِاللَّهِ."
+   ],
+   "answer": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ نَحْكُمُ عَلَى نِيَّاتِ النَّاسِ؟",
+   "options": [
+    "لَا، النِّيَّةُ بَيْنَ الْعَبْدِ وَرَبِّهِ.",
+    "أَنْ نَجْعَلَ لِلَّهِ شَرِيكًا فِي الرُّبُوبِيَّةِ أَوِ الْعِبَادَةِ.",
+    "الشِّرْكُ بِاللَّهِ."
+   ],
+   "answer": "لَا، النِّيَّةُ بَيْنَ الْعَبْدِ وَرَبِّهِ."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "ذَنْب",
+     "sin"
+    ],
+    [
+     "تَوْحِيد",
+     "tawhid"
+    ],
+    [
+     "رَبّ",
+     "Lord"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 85,
+  "hard": 32,
+  "total": 117
+ }
+}

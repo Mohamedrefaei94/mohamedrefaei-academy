@@ -1,0 +1,1368 @@
+{
+ "lesson": 3,
+ "title_ar": "اللَّهُ وَاحِدٌ لَا شَرِيكَ لَهُ",
+ "title_en": "Allah Is One, With No Partner",
+ "words": [
+  {
+   "ar": "وَاحِد",
+   "en": "One"
+  },
+  {
+   "ar": "شَرِيك",
+   "en": "partner"
+  },
+  {
+   "ar": "تَوْحِيد",
+   "en": "tawhid, worshipping Allah alone"
+  },
+  {
+   "ar": "غَيْب",
+   "en": "the unseen"
+  },
+  {
+   "ar": "نَبِيّ",
+   "en": "prophet"
+  },
+  {
+   "ar": "مَثِيل",
+   "en": "equal"
+  },
+  {
+   "ar": "وَلَد",
+   "en": "child"
+  },
+  {
+   "ar": "إِخْلَاص",
+   "en": "sincerity"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «One»؟",
+   "options": [
+    "وَاحِد",
+    "شَرِيك",
+    "تَوْحِيد"
+   ],
+   "answer": "وَاحِد"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «partner»؟",
+   "options": [
+    "شَرِيك",
+    "تَوْحِيد",
+    "غَيْب"
+   ],
+   "answer": "شَرِيك"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «tawhid, worshipping Allah alone»؟",
+   "options": [
+    "تَوْحِيد",
+    "غَيْب",
+    "نَبِيّ"
+   ],
+   "answer": "تَوْحِيد"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «the unseen»؟",
+   "options": [
+    "غَيْب",
+    "نَبِيّ",
+    "مَثِيل"
+   ],
+   "answer": "غَيْب"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «prophet»؟",
+   "options": [
+    "نَبِيّ",
+    "مَثِيل",
+    "وَلَد"
+   ],
+   "answer": "نَبِيّ"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «equal»؟",
+   "options": [
+    "مَثِيل",
+    "وَلَد",
+    "إِخْلَاص"
+   ],
+   "answer": "مَثِيل"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «child»؟",
+   "options": [
+    "وَلَد",
+    "إِخْلَاص",
+    "وَاحِد"
+   ],
+   "answer": "وَلَد"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «sincerity»؟",
+   "options": [
+    "إِخْلَاص",
+    "وَاحِد",
+    "شَرِيك"
+   ],
+   "answer": "إِخْلَاص"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «وَاحِد» هُوَ One",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «وَاحِد» هُوَ partner",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «شَرِيك» هُوَ partner",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «شَرِيك» هُوَ tawhid, worshipping Allah alone",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «تَوْحِيد» هُوَ tawhid, worshipping Allah alone",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «تَوْحِيد» هُوَ the unseen",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «غَيْب» هُوَ the unseen",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «غَيْب» هُوَ prophet",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَبِيّ» هُوَ prophet",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَبِيّ» هُوَ equal",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَثِيل» هُوَ equal",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَثِيل» هُوَ child",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «وَلَد» هُوَ child",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «وَلَد» هُوَ sincerity",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِخْلَاص» هُوَ sincerity",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِخْلَاص» هُوَ One",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …احِد  (One)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ وَ…حِد  (One)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ وَا…د  (One)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ وَاحِ…  (One)",
+   "answer": "د",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …رِيك  (partner)",
+   "answer": "ش",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَ…يك  (partner)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَرِ…ك  (partner)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَرِي…  (partner)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …يْب  (the unseen)",
+   "answer": "غ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ غَ…ب  (the unseen)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ غَيْ…  (the unseen)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …بِيّ  (prophet)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَ…يّ  (prophet)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَبِ…  (prophet)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ثِيل  (equal)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَ…يل  (equal)",
+   "answer": "ث",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَثِ…ل  (equal)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَثِي…  (equal)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لَد  (child)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ وَ…د  (child)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ وَلَ…  (child)",
+   "answer": "د",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «وَاحِد»؟",
+   "options": [
+    "One",
+    "partner",
+    "tawhid, worshipping Allah alone"
+   ],
+   "answer": "One"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «شَرِيك»؟",
+   "options": [
+    "partner",
+    "tawhid, worshipping Allah alone",
+    "the unseen"
+   ],
+   "answer": "partner"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «تَوْحِيد»؟",
+   "options": [
+    "tawhid, worshipping Allah alone",
+    "the unseen",
+    "prophet"
+   ],
+   "answer": "tawhid, worshipping Allah alone"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «غَيْب»؟",
+   "options": [
+    "the unseen",
+    "prophet",
+    "equal"
+   ],
+   "answer": "the unseen"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «نَبِيّ»؟",
+   "options": [
+    "prophet",
+    "equal",
+    "child"
+   ],
+   "answer": "prophet"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «مَثِيل»؟",
+   "options": [
+    "equal",
+    "child",
+    "sincerity"
+   ],
+   "answer": "equal"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «وَلَد»؟",
+   "options": [
+    "child",
+    "sincerity",
+    "One"
+   ],
+   "answer": "child"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «إِخْلَاص»؟",
+   "options": [
+    "sincerity",
+    "One",
+    "partner"
+   ],
+   "answer": "sincerity"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «وَاحِد»؟",
+   "options": [
+    "و",
+    "ش",
+    "ت"
+   ],
+   "answer": "و"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «شَرِيك»؟",
+   "options": [
+    "ش",
+    "ت",
+    "غ"
+   ],
+   "answer": "ش"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «تَوْحِيد»؟",
+   "options": [
+    "ت",
+    "غ",
+    "ن"
+   ],
+   "answer": "ت"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «غَيْب»؟",
+   "options": [
+    "غ",
+    "ن",
+    "م"
+   ],
+   "answer": "غ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نَبِيّ»؟",
+   "options": [
+    "ن",
+    "م",
+    "و"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مَثِيل»؟",
+   "options": [
+    "م",
+    "و",
+    "إ"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «إِخْلَاص»؟",
+   "options": [
+    "إ",
+    "و",
+    "ش"
+   ],
+   "answer": "إ"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «وَاحِد»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «شَرِيك»؟",
+   "options": [
+    "ك",
+    "د",
+    "ب"
+   ],
+   "answer": "ك"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «شَرِيك»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «تَوْحِيد»؟",
+   "options": [
+    "د",
+    "ب",
+    "ي"
+   ],
+   "answer": "د"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «تَوْحِيد»؟",
+   "options": [
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «غَيْب»؟",
+   "options": [
+    "ب",
+    "ي",
+    "ل"
+   ],
+   "answer": "ب"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «نَبِيّ»؟",
+   "options": [
+    "ي",
+    "ل",
+    "د"
+   ],
+   "answer": "ي"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «نَبِيّ»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «مَثِيل»؟",
+   "options": [
+    "ل",
+    "د",
+    "ص"
+   ],
+   "answer": "ل"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «مَثِيل»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «وَلَد»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «إِخْلَاص»؟",
+   "options": [
+    "ص",
+    "د",
+    "ك"
+   ],
+   "answer": "ص"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «وَاحِد» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «شَرِيك» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «تَوْحِيد» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «غَيْب» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «نَبِيّ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «مَثِيل» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «وَلَد» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «إِخْلَاص» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "fill",
+   "level": "easy",
+   "q": "______ اللَّهِ وَتَرْكُ عِبَادَةِ مَا سِوَاهُ.",
+   "q_en": "Complete the sentence: ______ and leaving everything else.",
+   "answer": "تَوْحِيدُ",
+   "answer_en": "tawhid, worshipping Allah alone"
+  },
+  {
+   "type": "fill",
+   "level": "easy",
+   "q": "لَا، ______ لِلَّهِ وَحْدَهُ.",
+   "q_en": "Complete the sentence: No. ______ belongs to Allah alone.",
+   "answer": "الْغَيْبُ",
+   "answer_en": "the unseen"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (وَاحِد / شَرِيك / تَوْحِيد / عِبَادَة)",
+   "options": [
+    "وَاحِد",
+    "شَرِيك",
+    "تَوْحِيد",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (شَرِيك / تَوْحِيد / غَيْب / خَلَقَ)",
+   "options": [
+    "شَرِيك",
+    "تَوْحِيد",
+    "غَيْب",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (تَوْحِيد / غَيْب / نَبِيّ / غَايَة)",
+   "options": [
+    "تَوْحِيد",
+    "غَيْب",
+    "نَبِيّ",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (غَيْب / نَبِيّ / مَثِيل / نِيَّة)",
+   "options": [
+    "غَيْب",
+    "نَبِيّ",
+    "مَثِيل",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نَبِيّ / مَثِيل / وَلَد / قَلْب)",
+   "options": [
+    "نَبِيّ",
+    "مَثِيل",
+    "وَلَد",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مَثِيل / وَلَد / إِخْلَاص / لِسَان)",
+   "options": [
+    "مَثِيل",
+    "وَلَد",
+    "إِخْلَاص",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (وَلَد / إِخْلَاص / وَاحِد / جَوَارِح)",
+   "options": [
+    "وَلَد",
+    "إِخْلَاص",
+    "وَاحِد",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (إِخْلَاص / وَاحِد / شَرِيك / بِسْمَة)",
+   "options": [
+    "إِخْلَاص",
+    "وَاحِد",
+    "شَرِيك",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "وَاحِد",
+     "One"
+    ],
+    [
+     "شَرِيك",
+     "partner"
+    ],
+    [
+     "تَوْحِيد",
+     "tawhid, worshipping Allah alone"
+    ],
+    [
+     "غَيْب",
+     "the unseen"
+    ],
+    [
+     "نَبِيّ",
+     "prophet"
+    ]
+   ]
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …وْحِيد  (tawhid, worshipping Allah alone)",
+   "answer": "ت",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَ…حِيد  (tawhid, worshipping Allah alone)",
+   "answer": "و",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَوْ…يد  (tawhid, worshipping Allah alone)",
+   "answer": "ح",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَوْحِ…د  (tawhid, worshipping Allah alone)",
+   "answer": "ي",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَوْحِي…  (tawhid, worshipping Allah alone)",
+   "answer": "د",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …خْلَاص  (sincerity)",
+   "answer": "إ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِ…لَاص  (sincerity)",
+   "answer": "خ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِخْ…اص  (sincerity)",
+   "answer": "ل",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِخْلَ…ص  (sincerity)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِخْلَا…  (sincerity)",
+   "answer": "ص",
+   "level": "hard"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "اللَّهُ ______، لَيْسَ لَهُ شَرِيكٌ وَلَا مَثِيلٌ وَلَا وَلَدٌ، وَلَا شَيْءَ يُشْبِهُهُ مِنْ خَلْقِهِ.",
+   "q_en": "Complete the sentence: Allah is ______. He has no partner, no equal and no child, and nothing He created is like Him.",
+   "answer": "وَاحِدٌ",
+   "answer_en": "One"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَهَذَا هُوَ أَوَّلُ مَا دَعَا إِلَيْهِ كُلُّ نَبِيٍّ: أَنَّ اللَّهَ ______، فَاعْبُدُوهُ وَاتْرُكُوا مَا سِوَاهُ.",
+   "q_en": "Complete the sentence: This is the first thing every prophet called to: Allah is ______, so worship Him and leave what is besides Him.",
+   "answer": "وَاحِدٌ",
+   "answer_en": "One"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "اِنْظُرْ إِلَى الْكَوْنِ: شَمْسٌ ______ةٌ، وَنِظَامٌ وَاحِدٌ، وَلَا يَتَصَادَمُ شَيْءٌ؛ هَذَا يَدُلُّ عَلَى مُدَبِّرٍ وَاحِدٍ.",
+   "q_en": "Complete the sentence: Look at the universe: ______ sun, one order, nothing crashing into another. This shows one Manager behind it all.",
+   "answer": "وَاحِدَ",
+   "answer_en": "One"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَنَّهُ لَا ______ لَهُ وَلَا مَثِيلَ وَلَا وَلَدَ، وَهُوَ وَحْدَهُ الْخَالِقُ.",
+   "q_en": "Complete the sentence: He has no ______, no equal and no child. He alone is the Creator.",
+   "answer": "شَرِيكَ",
+   "answer_en": "partner"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَحْفَظُ ______ي بِأَنْ أَجْعَلَ الدُّعَاءَ كُلَّهُ لِلَّهِ: فِي الْفَرَحِ وَالْخَوْفِ وَالْمَرَضِ وَالْخَيْرِ.",
+   "q_en": "Complete the sentence: I keep my ______ by making all my prayer to Allah: in joy, in fear, in illness and in good times.",
+   "answer": "تَوْحِيدِ",
+   "answer_en": "tawhid, worshipping Allah alone"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "فَلَا أَقُولُ: هَذَا الْحَجَرُ يَشْفِينِي، وَلَا: هَذِهِ الْقُبَّةُ تَرْزُقُنِي، وَلَا: هَذَا الْوَلِيُّ يَعْلَمُ ______.",
+   "q_en": "Complete the sentence: So I never say: this stone heals me, or this dome gives me provision, or this man knows ______.",
+   "answer": "الْغَيْبَ",
+   "answer_en": "the unseen"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَالْعَقْلُ يَقُولُ: خَالِقٌ وَاحِدٌ أَحْسَنُ مِنْ شُرَكَاءَ يَتَخَاصَمُونَ، وَهَذَا مَا نَطَقَ بِهِ الْقُرْآنُ فِي سُورَةِ ______.",
+   "q_en": "Complete the sentence: Reason says: one Creator is better than partners who disagree, and this is what the Quran says in Surat al-Ikhlas.",
+   "answer": "الْإِخْلَاصِ",
+   "answer_en": "sincerity"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: اللَّهُ ______، لَيْسَ لَهُ شَرِيكٌ وَلَا مَثِيلٌ وَلَا وَلَدٌ، وَلَا شَيْءَ يُشْبِهُهُ مِنْ خَلْقِهِ.",
+   "options": [
+    "وَاحِد",
+    "شَرِيك",
+    "تَوْحِيد"
+   ],
+   "answer": "وَاحِد"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: أَنَّهُ لَا ______ لَهُ وَلَا مَثِيلَ وَلَا وَلَدَ، وَهُوَ وَحْدَهُ الْخَالِقُ.",
+   "options": [
+    "شَرِيك",
+    "تَوْحِيد",
+    "غَيْب"
+   ],
+   "answer": "شَرِيك"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: أَحْفَظُ ______ي بِأَنْ أَجْعَلَ الدُّعَاءَ كُلَّهُ لِلَّهِ: فِي الْفَرَحِ وَالْخَوْفِ وَالْمَرَضِ وَالْخَيْرِ.",
+   "options": [
+    "تَوْحِيد",
+    "غَيْب",
+    "نَبِيّ"
+   ],
+   "answer": "تَوْحِيد"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: فَلَا أَقُولُ: هَذَا الْحَجَرُ يَشْفِينِي، وَلَا: هَذِهِ الْقُبَّةُ تَرْزُقُنِي، وَلَا: هَذَا الْوَلِيُّ يَعْلَمُ ______.",
+   "options": [
+    "غَيْب",
+    "نَبِيّ",
+    "مَثِيل"
+   ],
+   "answer": "غَيْب"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَالْعَقْلُ يَقُولُ: خَالِقٌ وَاحِدٌ أَحْسَنُ مِنْ شُرَكَاءَ يَتَخَاصَمُونَ، وَهَذَا مَا نَطَقَ بِهِ الْقُرْآنُ فِي سُورَةِ ______.",
+   "options": [
+    "إِخْلَاص",
+    "وَاحِد",
+    "شَرِيك"
+   ],
+   "answer": "إِخْلَاص"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: شَرِيكٌ / لَهُ / لَيْسَ / وَاحِدٌ، / اللَّهُ",
+   "q_en": "Put the words in order to make this sentence: Allah is One. He has no partner, no equal and no child, and nothing He created is like Him.",
+   "answer": "اللَّهُ وَاحِدٌ، لَيْسَ لَهُ شَرِيكٌ",
+   "answer_en": "Allah is One. He has no partner, no equal and no child, and nothing He created is like Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَلَا / شَرِيكٌ / لَهُ / لَيْسَ / وَاحِدٌ،",
+   "q_en": "Put the words in order to make this sentence: Allah is One. He has no partner, no equal and no child, and nothing He created is like Him.",
+   "answer": "وَاحِدٌ، لَيْسَ لَهُ شَرِيكٌ وَلَا",
+   "answer_en": "Allah is One. He has no partner, no equal and no child, and nothing He created is like Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَاتْرُكُوا / فَاعْبُدُوهُ / وَاحِدٌ، / اللَّهَ / أَنَّ",
+   "q_en": "Put the words in order to make this sentence: This is the first thing every prophet called to: Allah is One, so worship Him and leave what is besides Him.",
+   "answer": "أَنَّ اللَّهَ وَاحِدٌ، فَاعْبُدُوهُ وَاتْرُكُوا",
+   "answer_en": "This is the first thing every prophet called to: Allah is One, so worship Him and leave what is besides Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … مَا / وَاتْرُكُوا / فَاعْبُدُوهُ / وَاحِدٌ، / اللَّهَ",
+   "q_en": "Put the words in order to make this sentence: This is the first thing every prophet called to: Allah is One, so worship Him and leave what is besides Him.",
+   "answer": "اللَّهَ وَاحِدٌ، فَاعْبُدُوهُ وَاتْرُكُوا مَا",
+   "answer_en": "This is the first thing every prophet called to: Allah is One, so worship Him and leave what is besides Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَاعْبُدُوهُ / وَاحِدٌ، / اللَّهَ / أَنَّ / نَبِيٍّ:",
+   "q_en": "Put the words in order to make this sentence: This is the first thing every prophet called to: Allah is One, so worship Him and leave what is besides Him.",
+   "answer": "نَبِيٍّ: أَنَّ اللَّهَ وَاحِدٌ، فَاعْبُدُوهُ",
+   "answer_en": "This is the first thing every prophet called to: Allah is One, so worship Him and leave what is besides Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … سِوَاهُ / مَا / وَاتْرُكُوا / فَاعْبُدُوهُ / وَاحِدٌ،",
+   "q_en": "Put the words in order to make this sentence: This is the first thing every prophet called to: Allah is One, so worship Him and leave what is besides Him.",
+   "answer": "وَاحِدٌ، فَاعْبُدُوهُ وَاتْرُكُوا مَا سِوَاهُ",
+   "answer_en": "This is the first thing every prophet called to: Allah is One, so worship Him and leave what is besides Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَاحِدٌ / اللَّهَ / أَنَّ / نَبِيٍّ: / كُلُّ",
+   "q_en": "Put the words in order to make this sentence: This is the first thing every prophet called to: Allah is One, so worship Him and leave what is besides Him.",
+   "answer": "كُلُّ نَبِيٍّ: أَنَّ اللَّهَ وَاحِدٌ",
+   "answer_en": "This is the first thing every prophet called to: Allah is One, so worship Him and leave what is besides Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … مَثِيلٌ / وَلَا / شَرِيكٌ / لَهُ / لَيْسَ",
+   "q_en": "Put the words in order to make this sentence: Allah is One. He has no partner, no equal and no child, and nothing He created is like Him.",
+   "answer": "لَيْسَ لَهُ شَرِيكٌ وَلَا مَثِيلٌ",
+   "answer_en": "Allah is One. He has no partner, no equal and no child, and nothing He created is like Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَلَا / مَثِيلٌ / وَلَا / شَرِيكٌ / لَهُ",
+   "q_en": "Put the words in order to make this sentence: Allah is One. He has no partner, no equal and no child, and nothing He created is like Him.",
+   "answer": "لَهُ شَرِيكٌ وَلَا مَثِيلٌ وَلَا",
+   "answer_en": "Allah is One. He has no partner, no equal and no child, and nothing He created is like Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَلَدٌ / وَلَا / مَثِيلٌ / وَلَا / شَرِيكٌ",
+   "q_en": "Put the words in order to make this sentence: Allah is One. He has no partner, no equal and no child, and nothing He created is like Him.",
+   "answer": "شَرِيكٌ وَلَا مَثِيلٌ وَلَا وَلَدٌ",
+   "answer_en": "Allah is One. He has no partner, no equal and no child, and nothing He created is like Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: الدُّعَاءَ / أَجْعَلَ / بِأَنْ / تَوْحِيدِي / أَحْفَظُ",
+   "q_en": "Put the words in order to make this sentence: I keep my tawhid by making all my prayer to Allah: in joy, in fear, in illness and in good times.",
+   "answer": "أَحْفَظُ تَوْحِيدِي بِأَنْ أَجْعَلَ الدُّعَاءَ",
+   "answer_en": "I keep my tawhid by making all my prayer to Allah: in joy, in fear, in illness and in good times."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … كُلَّهُ / الدُّعَاءَ / أَجْعَلَ / بِأَنْ / تَوْحِيدِي",
+   "q_en": "Put the words in order to make this sentence: I keep my tawhid by making all my prayer to Allah: in joy, in fear, in illness and in good times.",
+   "answer": "تَوْحِيدِي بِأَنْ أَجْعَلَ الدُّعَاءَ كُلَّهُ",
+   "answer_en": "I keep my tawhid by making all my prayer to Allah: in joy, in fear, in illness and in good times."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: مَا / عِبَادَةِ / وَتَرْكُ / اللَّهِ / تَوْحِيدُ",
+   "q_en": "Put the words in order to make this sentence: Worshipping Allah alone and leaving everything else.",
+   "answer": "تَوْحِيدُ اللَّهِ وَتَرْكُ عِبَادَةِ مَا",
+   "answer_en": "Worshipping Allah alone and leaving everything else."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْغَيْبَ / يَعْلَمُ / الْوَلِيُّ / هَذَا / وَلَا:",
+   "q_en": "Put the words in order to make this sentence: So I never say: this stone heals me, or this dome gives me provision, or this man knows the unseen.",
+   "answer": "وَلَا: هَذَا الْوَلِيُّ يَعْلَمُ الْغَيْبَ",
+   "answer_en": "So I never say: this stone heals me, or this dome gives me provision, or this man knows the unseen."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَحْدَهُ / لِلَّهِ / الْغَيْبُ / لَا،",
+   "q_en": "Put the words in order to make this sentence: No. The unseen belongs to Allah alone.",
+   "answer": "لَا، الْغَيْبُ لِلَّهِ وَحْدَهُ",
+   "answer_en": "No. The unseen belongs to Allah alone."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَلَا / وَلَدٌ، / وَلَا / مَثِيلٌ / وَلَا",
+   "q_en": "Put the words in order to make this sentence: Allah is One. He has no partner, no equal and no child, and nothing He created is like Him.",
+   "answer": "وَلَا مَثِيلٌ وَلَا وَلَدٌ، وَلَا",
+   "answer_en": "Allah is One. He has no partner, no equal and no child, and nothing He created is like Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … شَيْءَ / وَلَا / وَلَدٌ، / وَلَا / مَثِيلٌ",
+   "q_en": "Put the words in order to make this sentence: Allah is One. He has no partner, no equal and no child, and nothing He created is like Him.",
+   "answer": "مَثِيلٌ وَلَا وَلَدٌ، وَلَا شَيْءَ",
+   "answer_en": "Allah is One. He has no partner, no equal and no child, and nothing He created is like Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَلَدَ / وَلَا / مَثِيلَ / وَلَا / لَهُ",
+   "q_en": "Put the words in order to make this sentence: He has no partner, no equal and no child. He alone is the Creator.",
+   "answer": "لَهُ وَلَا مَثِيلَ وَلَا وَلَدَ",
+   "answer_en": "He has no partner, no equal and no child. He alone is the Creator."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَهُوَ / وَلَدَ، / وَلَا / مَثِيلَ / وَلَا",
+   "q_en": "Put the words in order to make this sentence: He has no partner, no equal and no child. He alone is the Creator.",
+   "answer": "وَلَا مَثِيلَ وَلَا وَلَدَ، وَهُوَ",
+   "answer_en": "He has no partner, no equal and no child. He alone is the Creator."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَلَا / مَثِيلَ / وَلَا / لَهُ / شَرِيكَ",
+   "q_en": "Put the words in order to make this sentence: He has no partner, no equal and no child. He alone is the Creator.",
+   "answer": "شَرِيكَ لَهُ وَلَا مَثِيلَ وَلَا",
+   "answer_en": "He has no partner, no equal and no child. He alone is the Creator."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَحْدَهُ / وَهُوَ / وَلَدَ، / وَلَا / مَثِيلَ",
+   "q_en": "Put the words in order to make this sentence: He has no partner, no equal and no child. He alone is the Creator.",
+   "answer": "مَثِيلَ وَلَا وَلَدَ، وَهُوَ وَحْدَهُ",
+   "answer_en": "He has no partner, no equal and no child. He alone is the Creator."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … مَثِيلَ / وَلَا / لَهُ / شَرِيكَ / لَا",
+   "q_en": "Put the words in order to make this sentence: He has no partner, no equal and no child. He alone is the Creator.",
+   "answer": "لَا شَرِيكَ لَهُ وَلَا مَثِيلَ",
+   "answer_en": "He has no partner, no equal and no child. He alone is the Creator."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يُشْبِهُهُ / شَيْءَ / وَلَا / وَلَدٌ، / وَلَا",
+   "q_en": "Put the words in order to make this sentence: Allah is One. He has no partner, no equal and no child, and nothing He created is like Him.",
+   "answer": "وَلَا وَلَدٌ، وَلَا شَيْءَ يُشْبِهُهُ",
+   "answer_en": "Allah is One. He has no partner, no equal and no child, and nothing He created is like Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … مِنْ / يُشْبِهُهُ / شَيْءَ / وَلَا / وَلَدٌ،",
+   "q_en": "Put the words in order to make this sentence: Allah is One. He has no partner, no equal and no child, and nothing He created is like Him.",
+   "answer": "وَلَدٌ، وَلَا شَيْءَ يُشْبِهُهُ مِنْ",
+   "answer_en": "Allah is One. He has no partner, no equal and no child, and nothing He created is like Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْخَالِقُ / وَحْدَهُ / وَهُوَ / وَلَدَ، / وَلَا",
+   "q_en": "Put the words in order to make this sentence: He has no partner, no equal and no child. He alone is the Creator.",
+   "answer": "وَلَا وَلَدَ، وَهُوَ وَحْدَهُ الْخَالِقُ",
+   "answer_en": "He has no partner, no equal and no child. He alone is the Creator."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْإِخْلَاصِ / سُورَةِ / فِي / الْقُرْآنُ / بِهِ",
+   "q_en": "Put the words in order to make this sentence: Reason says: one Creator is better than partners who disagree, and this is what the Quran says in Surat al-Ikhlas.",
+   "answer": "بِهِ الْقُرْآنُ فِي سُورَةِ الْإِخْلَاصِ",
+   "answer_en": "Reason says: one Creator is better than partners who disagree, and this is what the Quran says in Surat al-Ikhlas."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: أَنَّهُ لَا تَوْحِيدَ لَهُ وَلَا مَثِيلَ وَلَا وَلَدَ، وَهُوَ وَحْدَهُ الْخَالِقُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: غَيْبُ اللَّهِ وَتَرْكُ عِبَادَةِ مَا سِوَاهُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: لَا، الْنَبِيُّ لِلَّهِ وَحْدَهُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى أَنَّ اللَّهَ وَاحِدٌ؟",
+   "options": [
+    "أَنَّهُ لَا شَرِيكَ لَهُ وَلَا مَثِيلَ وَلَا وَلَدَ، وَهُوَ وَحْدَهُ الْخَالِقُ.",
+    "إِفْرَادُ اللَّهِ بِالرُّبُوبِيَّةِ وَالْعِبَادَةِ وَالْأَسْمَاءِ وَالصِّفَاتِ.",
+    "لَا، الْغَيْبُ لِلَّهِ وَحْدَهُ."
+   ],
+   "answer": "أَنَّهُ لَا شَرِيكَ لَهُ وَلَا مَثِيلَ وَلَا وَلَدَ، وَهُوَ وَحْدَهُ الْخَالِقُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى التَّوْحِيدِ؟",
+   "options": [
+    "إِفْرَادُ اللَّهِ بِالرُّبُوبِيَّةِ وَالْعِبَادَةِ وَالْأَسْمَاءِ وَالصِّفَاتِ.",
+    "أَنَّهُ لَا شَرِيكَ لَهُ وَلَا مَثِيلَ وَلَا وَلَدَ، وَهُوَ وَحْدَهُ الْخَالِقُ.",
+    "لَا، الْغَيْبُ لِلَّهِ وَحْدَهُ."
+   ],
+   "answer": "إِفْرَادُ اللَّهِ بِالرُّبُوبِيَّةِ وَالْعِبَادَةِ وَالْأَسْمَاءِ وَالصِّفَاتِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ يَعْلَمُ أَحَدٌ الْغَيْبَ غَيْرُ اللَّهِ؟",
+   "options": [
+    "لَا، الْغَيْبُ لِلَّهِ وَحْدَهُ.",
+    "أَنَّهُ لَا شَرِيكَ لَهُ وَلَا مَثِيلَ وَلَا وَلَدَ، وَهُوَ وَحْدَهُ الْخَالِقُ.",
+    "إِفْرَادُ اللَّهِ بِالرُّبُوبِيَّةِ وَالْعِبَادَةِ وَالْأَسْمَاءِ وَالصِّفَاتِ."
+   ],
+   "answer": "لَا، الْغَيْبُ لِلَّهِ وَحْدَهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "لِمَاذَا لَا نَدْعُو غَيْرَ اللَّهِ؟",
+   "options": [
+    "لِأَنَّهُ وَحْدَهُ يَسْمَعُ وَيَرْزُقُ وَيَشْفِي، وَغَيْرُهُ لَا يَمْلِكُ لِنَفْسِهِ شَيْئًا.",
+    "أَنَّهُ لَا شَرِيكَ لَهُ وَلَا مَثِيلَ وَلَا وَلَدَ، وَهُوَ وَحْدَهُ الْخَالِقُ.",
+    "إِفْرَادُ اللَّهِ بِالرُّبُوبِيَّةِ وَالْعِبَادَةِ وَالْأَسْمَاءِ وَالصِّفَاتِ."
+   ],
+   "answer": "لِأَنَّهُ وَحْدَهُ يَسْمَعُ وَيَرْزُقُ وَيَشْفِي، وَغَيْرُهُ لَا يَمْلِكُ لِنَفْسِهِ شَيْئًا."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا أَوَّلُ مَا دَعَا إِلَيْهِ الْأَنْبِيَاءُ؟",
+   "options": [
+    "تَوْحِيدُ اللَّهِ وَتَرْكُ عِبَادَةِ مَا سِوَاهُ.",
+    "أَنَّهُ لَا شَرِيكَ لَهُ وَلَا مَثِيلَ وَلَا وَلَدَ، وَهُوَ وَحْدَهُ الْخَالِقُ.",
+    "إِفْرَادُ اللَّهِ بِالرُّبُوبِيَّةِ وَالْعِبَادَةِ وَالْأَسْمَاءِ وَالصِّفَاتِ."
+   ],
+   "answer": "تَوْحِيدُ اللَّهِ وَتَرْكُ عِبَادَةِ مَا سِوَاهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "اذْكُرْ مَعْنَى سُورَةِ الْإِخْلَاصِ.",
+   "options": [
+    "أَنَّ اللَّهَ أَحَدٌ صَمَدٌ لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ.",
+    "أَنَّهُ لَا شَرِيكَ لَهُ وَلَا مَثِيلَ وَلَا وَلَدَ، وَهُوَ وَحْدَهُ الْخَالِقُ.",
+    "إِفْرَادُ اللَّهِ بِالرُّبُوبِيَّةِ وَالْعِبَادَةِ وَالْأَسْمَاءِ وَالصِّفَاتِ."
+   ],
+   "answer": "أَنَّ اللَّهَ أَحَدٌ صَمَدٌ لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى «لَا إِلَهَ إِلَّا اللَّهُ»؟",
+   "options": [
+    "لَا مَعْبُودَ بِحَقٍّ إِلَّا اللَّهُ.",
+    "أَنَّهُ لَا شَرِيكَ لَهُ وَلَا مَثِيلَ وَلَا وَلَدَ، وَهُوَ وَحْدَهُ الْخَالِقُ.",
+    "إِفْرَادُ اللَّهِ بِالرُّبُوبِيَّةِ وَالْعِبَادَةِ وَالْأَسْمَاءِ وَالصِّفَاتِ."
+   ],
+   "answer": "لَا مَعْبُودَ بِحَقٍّ إِلَّا اللَّهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ نُطِيعُ النَّاسَ فِي الْمَعْصِيَةِ؟",
+   "options": [
+    "لَا، لَا طَاعَةَ لِمَخْلُوقٍ فِي مَعْصِيَةِ الْخَالِقِ.",
+    "أَنَّهُ لَا شَرِيكَ لَهُ وَلَا مَثِيلَ وَلَا وَلَدَ، وَهُوَ وَحْدَهُ الْخَالِقُ.",
+    "إِفْرَادُ اللَّهِ بِالرُّبُوبِيَّةِ وَالْعِبَادَةِ وَالْأَسْمَاءِ وَالصِّفَاتِ."
+   ],
+   "answer": "لَا، لَا طَاعَةَ لِمَخْلُوقٍ فِي مَعْصِيَةِ الْخَالِقِ."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "مَثِيل",
+     "equal"
+    ],
+    [
+     "وَلَد",
+     "child"
+    ],
+    [
+     "إِخْلَاص",
+     "sincerity"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 91,
+  "hard": 64,
+  "total": 155
+ }
+}

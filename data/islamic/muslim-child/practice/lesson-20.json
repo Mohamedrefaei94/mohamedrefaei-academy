@@ -1,0 +1,1117 @@
+{
+ "lesson": 20,
+ "title_ar": "الْبَعْثُ وَالْحِسَابُ",
+ "title_en": "The Resurrection and the Reckoning",
+ "words": [
+  {
+   "ar": "بَعْث",
+   "en": "resurrection"
+  },
+  {
+   "ar": "حِسَاب",
+   "en": "reckoning"
+  },
+  {
+   "ar": "مِيزَان",
+   "en": "scale"
+  },
+  {
+   "ar": "صَحِيفَة",
+   "en": "record"
+  },
+  {
+   "ar": "جَنَّة",
+   "en": "Paradise"
+  },
+  {
+   "ar": "نَار",
+   "en": "Fire"
+  },
+  {
+   "ar": "نُور",
+   "en": "light"
+  },
+  {
+   "ar": "شَفَاعَة",
+   "en": "intercession"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «resurrection»؟",
+   "options": [
+    "بَعْث",
+    "حِسَاب",
+    "مِيزَان"
+   ],
+   "answer": "بَعْث"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «reckoning»؟",
+   "options": [
+    "حِسَاب",
+    "مِيزَان",
+    "صَحِيفَة"
+   ],
+   "answer": "حِسَاب"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «scale»؟",
+   "options": [
+    "مِيزَان",
+    "صَحِيفَة",
+    "جَنَّة"
+   ],
+   "answer": "مِيزَان"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «record»؟",
+   "options": [
+    "صَحِيفَة",
+    "جَنَّة",
+    "نَار"
+   ],
+   "answer": "صَحِيفَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Paradise»؟",
+   "options": [
+    "جَنَّة",
+    "نَار",
+    "نُور"
+   ],
+   "answer": "جَنَّة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Fire»؟",
+   "options": [
+    "نَار",
+    "نُور",
+    "شَفَاعَة"
+   ],
+   "answer": "نَار"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «light»؟",
+   "options": [
+    "نُور",
+    "شَفَاعَة",
+    "بَعْث"
+   ],
+   "answer": "نُور"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «intercession»؟",
+   "options": [
+    "شَفَاعَة",
+    "بَعْث",
+    "حِسَاب"
+   ],
+   "answer": "شَفَاعَة"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «بَعْث» هُوَ resurrection",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «بَعْث» هُوَ reckoning",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «حِسَاب» هُوَ reckoning",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «حِسَاب» هُوَ scale",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مِيزَان» هُوَ scale",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مِيزَان» هُوَ record",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صَحِيفَة» هُوَ record",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صَحِيفَة» هُوَ Paradise",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «جَنَّة» هُوَ Paradise",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «جَنَّة» هُوَ Fire",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَار» هُوَ Fire",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَار» هُوَ light",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نُور» هُوَ light",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نُور» هُوَ intercession",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «شَفَاعَة» هُوَ intercession",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «شَفَاعَة» هُوَ resurrection",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …عْث  (resurrection)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ بَ…ث  (resurrection)",
+   "answer": "ع",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ بَعْ…  (resurrection)",
+   "answer": "ث",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …سَاب  (reckoning)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ حِ…اب  (reckoning)",
+   "answer": "س",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ حِسَ…ب  (reckoning)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ حِسَا…  (reckoning)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …نَّة  (Paradise)",
+   "answer": "ج",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ جَ…ة  (Paradise)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ جَنَّ…  (Paradise)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ار  (Fire)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَ…ر  (Fire)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَا…  (Fire)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ور  (light)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نُ…ر  (light)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نُو…  (light)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «بَعْث»؟",
+   "options": [
+    "resurrection",
+    "reckoning",
+    "scale"
+   ],
+   "answer": "resurrection"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «حِسَاب»؟",
+   "options": [
+    "reckoning",
+    "scale",
+    "record"
+   ],
+   "answer": "reckoning"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «مِيزَان»؟",
+   "options": [
+    "scale",
+    "record",
+    "Paradise"
+   ],
+   "answer": "scale"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «صَحِيفَة»؟",
+   "options": [
+    "record",
+    "Paradise",
+    "Fire"
+   ],
+   "answer": "record"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «جَنَّة»؟",
+   "options": [
+    "Paradise",
+    "Fire",
+    "light"
+   ],
+   "answer": "Paradise"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «نَار»؟",
+   "options": [
+    "Fire",
+    "light",
+    "intercession"
+   ],
+   "answer": "Fire"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «نُور»؟",
+   "options": [
+    "light",
+    "intercession",
+    "resurrection"
+   ],
+   "answer": "light"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «شَفَاعَة»؟",
+   "options": [
+    "intercession",
+    "resurrection",
+    "reckoning"
+   ],
+   "answer": "intercession"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «بَعْث»؟",
+   "options": [
+    "ب",
+    "ح",
+    "م"
+   ],
+   "answer": "ب"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «حِسَاب»؟",
+   "options": [
+    "ح",
+    "م",
+    "ص"
+   ],
+   "answer": "ح"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مِيزَان»؟",
+   "options": [
+    "م",
+    "ص",
+    "ج"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «صَحِيفَة»؟",
+   "options": [
+    "ص",
+    "ج",
+    "ن"
+   ],
+   "answer": "ص"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «جَنَّة»؟",
+   "options": [
+    "ج",
+    "ن",
+    "ن"
+   ],
+   "answer": "ج"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نُور»؟",
+   "options": [
+    "ن",
+    "ش",
+    "ب"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «شَفَاعَة»؟",
+   "options": [
+    "ش",
+    "ب",
+    "ح"
+   ],
+   "answer": "ش"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «بَعْث»؟",
+   "options": [
+    "ث",
+    "ب",
+    "ن"
+   ],
+   "answer": "ث"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «بَعْث»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «حِسَاب»؟",
+   "options": [
+    "ب",
+    "ن",
+    "ة"
+   ],
+   "answer": "ب"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «حِسَاب»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «نُور»؟",
+   "options": [
+    "ر",
+    "ة",
+    "ث"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «نُور»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «شَفَاعَة»؟",
+   "options": [
+    "ة",
+    "ث",
+    "ب"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «شَفَاعَة»؟",
+   "options": [
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «بَعْث» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «حِسَاب» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «مِيزَان» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «صَحِيفَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «جَنَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «نَار» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «نُور» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «شَفَاعَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (بَعْث / حِسَاب / مِيزَان / عِبَادَة)",
+   "options": [
+    "بَعْث",
+    "حِسَاب",
+    "مِيزَان",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (حِسَاب / مِيزَان / صَحِيفَة / خَلَقَ)",
+   "options": [
+    "حِسَاب",
+    "مِيزَان",
+    "صَحِيفَة",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مِيزَان / صَحِيفَة / جَنَّة / غَايَة)",
+   "options": [
+    "مِيزَان",
+    "صَحِيفَة",
+    "جَنَّة",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (صَحِيفَة / جَنَّة / نَار / نِيَّة)",
+   "options": [
+    "صَحِيفَة",
+    "جَنَّة",
+    "نَار",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (جَنَّة / نَار / نُور / قَلْب)",
+   "options": [
+    "جَنَّة",
+    "نَار",
+    "نُور",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نَار / نُور / شَفَاعَة / لِسَان)",
+   "options": [
+    "نَار",
+    "نُور",
+    "شَفَاعَة",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نُور / شَفَاعَة / بَعْث / جَوَارِح)",
+   "options": [
+    "نُور",
+    "شَفَاعَة",
+    "بَعْث",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (شَفَاعَة / بَعْث / حِسَاب / بِسْمَة)",
+   "options": [
+    "شَفَاعَة",
+    "بَعْث",
+    "حِسَاب",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "بَعْث",
+     "resurrection"
+    ],
+    [
+     "حِسَاب",
+     "reckoning"
+    ],
+    [
+     "مِيزَان",
+     "scale"
+    ],
+    [
+     "صَحِيفَة",
+     "record"
+    ],
+    [
+     "جَنَّة",
+     "Paradise"
+    ]
+   ]
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …يزَان  (scale)",
+   "answer": "م",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مِ…زَان  (scale)",
+   "answer": "ي",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مِي…ان  (scale)",
+   "answer": "ز",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مِيزَ…ن  (scale)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مِيزَا…  (scale)",
+   "answer": "ن",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …حِيفَة  (record)",
+   "answer": "ص",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَ…يفَة  (record)",
+   "answer": "ح",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَحِ…فَة  (record)",
+   "answer": "ي",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَحِي…ة  (record)",
+   "answer": "ف",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَحِيفَ…  (record)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …فَاعَة  (intercession)",
+   "answer": "ش",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَ…اعَة  (intercession)",
+   "answer": "ف",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَفَ…عَة  (intercession)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَفَا…ة  (intercession)",
+   "answer": "ع",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَفَاعَ…  (intercession)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَ______ حَقٌّ لَا شَكَّ فِيهِ، وَقَدْ أَخْبَرَ اللَّهُ بِهِ فِي كِتَابِهِ، وَأَخْبَرَ بِهِ نَبِيُّهُ ﷺ.",
+   "q_en": "Complete the sentence: The ______ is certain truth; Allah told us of it in His book and His Prophet ﷺ told us of it.",
+   "answer": "الْبَعْثُ",
+   "answer_en": "resurrection"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَيُوضَعُ ______ فَلَا تُظْلَمُ نَفْسٌ شَيْئًا، وَالْحَسَنَةُ تُضَاعَفُ، وَالسَّيِّئَةُ لَا تُضَاعَفُ.",
+   "q_en": "Complete the sentence: The ______ is set and no soul is wronged at all; a good deed is multiplied and a bad deed is not multiplied.",
+   "answer": "الْمِيزَانُ",
+   "answer_en": "scale"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______ دَارُ الْكَرَامَةِ أَعَدَّهَا اللَّهُ لِلْمُطِيعِينَ، فِيهَا مَا لَا عَيْنٌ رَأَتْ وَلَا أُذُنٌ سَمِعَتْ.",
+   "q_en": "Complete the sentence: ______ is the home of honour Allah prepared for the obedient; in it is what no eye has seen and no ear has heard.",
+   "answer": "الْجَنَّةُ",
+   "answer_en": "Paradise"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَنَدْعُو اللَّهَ أَنْ يُدْخِلَنَا ______ وَيُعِيذَنَا مِنَ النَّارِ، وَنُحِبُّ الْجَنَّةَ وَنَعْمَلُ لَهَا.",
+   "q_en": "Complete the sentence: We ask Allah to admit us to ______ and protect us from the Fire; we love Paradise and work for it.",
+   "answer": "الْجَنَّةَ",
+   "answer_en": "Paradise"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَسْأَلُ اللَّهَ ______ فِي كُلِّ صَلَاةٍ، وَأَسْتَعِيذُهُ مِنَ النَّارِ، وَأُحِبُّ لِقَاءَهُ.",
+   "q_en": "Complete the sentence: In every prayer I ask Allah for ______ and seek His protection from the Fire, and I love to meet Him.",
+   "answer": "الْجَنَّةَ",
+   "answer_en": "Paradise"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَ______ حَقٌّ لَا شَكَّ فِيهِ، وَقَدْ أَخْبَرَ اللَّهُ بِهِ فِي كِتَابِهِ، وَأَخْبَرَ بِهِ نَبِيُّهُ ﷺ.",
+   "options": [
+    "بَعْث",
+    "حِسَاب",
+    "مِيزَان"
+   ],
+   "answer": "بَعْث"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَيُوضَعُ ______ فَلَا تُظْلَمُ نَفْسٌ شَيْئًا، وَالْحَسَنَةُ تُضَاعَفُ، وَالسَّيِّئَةُ لَا تُضَاعَفُ.",
+   "options": [
+    "مِيزَان",
+    "صَحِيفَة",
+    "جَنَّة"
+   ],
+   "answer": "مِيزَان"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______ دَارُ الْكَرَامَةِ أَعَدَّهَا اللَّهُ لِلْمُطِيعِينَ، فِيهَا مَا لَا عَيْنٌ رَأَتْ وَلَا أُذُنٌ سَمِعَتْ.",
+   "options": [
+    "جَنَّة",
+    "نَار",
+    "نُور"
+   ],
+   "answer": "جَنَّة"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: فِيهِ / شَكَّ / لَا / حَقٌّ / وَالْبَعْثُ",
+   "q_en": "Put the words in order to make this sentence: The resurrection is certain truth; Allah told us of it in His book and His Prophet ﷺ told us of it.",
+   "answer": "وَالْبَعْثُ حَقٌّ لَا شَكَّ فِيهِ",
+   "answer_en": "The resurrection is certain truth; Allah told us of it in His book and His Prophet ﷺ told us of it."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: نَفْسٌ / تُظْلَمُ / فَلَا / الْمِيزَانُ / وَيُوضَعُ",
+   "q_en": "Put the words in order to make this sentence: The scale is set and no soul is wronged at all; a good deed is multiplied and a bad deed is not multiplied.",
+   "answer": "وَيُوضَعُ الْمِيزَانُ فَلَا تُظْلَمُ نَفْسٌ",
+   "answer_en": "The scale is set and no soul is wronged at all; a good deed is multiplied and a bad deed is not multiplied."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … شَيْئًا / نَفْسٌ / تُظْلَمُ / فَلَا / الْمِيزَانُ",
+   "q_en": "Put the words in order to make this sentence: The scale is set and no soul is wronged at all; a good deed is multiplied and a bad deed is not multiplied.",
+   "answer": "الْمِيزَانُ فَلَا تُظْلَمُ نَفْسٌ شَيْئًا",
+   "answer_en": "The scale is set and no soul is wronged at all; a good deed is multiplied and a bad deed is not multiplied."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: اللَّهُ / أَعَدَّهَا / الْكَرَامَةِ / دَارُ / الْجَنَّةُ",
+   "q_en": "Put the words in order to make this sentence: Paradise is the home of honour Allah prepared for the obedient; in it is what no eye has seen and no ear has heard.",
+   "answer": "الْجَنَّةُ دَارُ الْكَرَامَةِ أَعَدَّهَا اللَّهُ",
+   "answer_en": "Paradise is the home of honour Allah prepared for the obedient; in it is what no eye has seen and no ear has heard."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … مِنَ / وَيُعِيذَنَا / الْجَنَّةَ / يُدْخِلَنَا / أَنْ",
+   "q_en": "Put the words in order to make this sentence: We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it.",
+   "answer": "أَنْ يُدْخِلَنَا الْجَنَّةَ وَيُعِيذَنَا مِنَ",
+   "answer_en": "We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … النَّارِ / مِنَ / وَيُعِيذَنَا / الْجَنَّةَ / يُدْخِلَنَا",
+   "q_en": "Put the words in order to make this sentence: We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it.",
+   "answer": "يُدْخِلَنَا الْجَنَّةَ وَيُعِيذَنَا مِنَ النَّارِ",
+   "answer_en": "We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَيُعِيذَنَا / الْجَنَّةَ / يُدْخِلَنَا / أَنْ / اللَّهَ",
+   "q_en": "Put the words in order to make this sentence: We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it.",
+   "answer": "اللَّهَ أَنْ يُدْخِلَنَا الْجَنَّةَ وَيُعِيذَنَا",
+   "answer_en": "We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَنُحِبُّ / النَّارِ، / مِنَ / وَيُعِيذَنَا / الْجَنَّةَ",
+   "q_en": "Put the words in order to make this sentence: We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it.",
+   "answer": "الْجَنَّةَ وَيُعِيذَنَا مِنَ النَّارِ، وَنُحِبُّ",
+   "answer_en": "We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: الْجَنَّةَ / يُدْخِلَنَا / أَنْ / اللَّهَ / وَنَدْعُو",
+   "q_en": "Put the words in order to make this sentence: We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it.",
+   "answer": "وَنَدْعُو اللَّهَ أَنْ يُدْخِلَنَا الْجَنَّةَ",
+   "answer_en": "We ask Allah to admit us to Paradise and protect us from the Fire; we love Paradise and work for it."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: وَيُوضَعُ الْصَحِيفَةُ فَلَا تُظْلَمُ نَفْسٌ شَيْئًا، وَالْحَسَنَةُ تُضَاعَفُ، وَالسَّيِّئَةُ لَا تُضَاعَفُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: بِالْعَمَلِ الصَّالِحِ، وَالْمُحَاسَبَةِ، وَالِاسْتِغْفَارِ، وَالدُّعَاءِ بِالْنَارِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ سَيُبْعَثُ النَّاسُ بَعْدَ الْمَوْتِ؟",
+   "options": [
+    "نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ.",
+    "عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ.",
+    "كِتَابٌ فِيهِ كُلُّ مَا عَمِلَ الْإِنْسَانُ."
+   ],
+   "answer": "نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "عَلَامَ يُحَاسِبُ اللَّهُ الْعِبَادَ؟",
+   "options": [
+    "عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ.",
+    "نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ.",
+    "كِتَابٌ فِيهِ كُلُّ مَا عَمِلَ الْإِنْسَانُ."
+   ],
+   "answer": "عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا الْكِتَابُ الَّذِي يُقْرَأُ يَوْمَ الْقِيَامَةِ؟",
+   "options": [
+    "كِتَابٌ فِيهِ كُلُّ مَا عَمِلَ الْإِنْسَانُ.",
+    "نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ.",
+    "عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ."
+   ],
+   "answer": "كِتَابٌ فِيهِ كُلُّ مَا عَمِلَ الْإِنْسَانُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "لِمَنْ أَعَدَّ اللَّهُ الْجَنَّةَ؟",
+   "options": [
+    "لِلْمُطِيعِينَ الَّذِينَ يُؤْمِنُونَ وَيَعْمَلُونَ الصَّالِحَاتِ.",
+    "نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ.",
+    "عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ."
+   ],
+   "answer": "لِلْمُطِيعِينَ الَّذِينَ يُؤْمِنُونَ وَيَعْمَلُونَ الصَّالِحَاتِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ نَحْكُمُ عَلَى فُلَانٍ مُعَيَّنٍ بِالنَّارِ؟",
+   "options": [
+    "لَا، اللَّهُ وَحْدَهُ يَعْلَمُ الْقُلُوبَ.",
+    "نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ.",
+    "عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ."
+   ],
+   "answer": "لَا، اللَّهُ وَحْدَهُ يَعْلَمُ الْقُلُوبَ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَيْفَ نَسْتَعِدُّ لِيَوْمِ الْحِسَابِ؟",
+   "options": [
+    "بِالْعَمَلِ الصَّالِحِ، وَالْمُحَاسَبَةِ، وَالِاسْتِغْفَارِ، وَالدُّعَاءِ بِالْجَنَّةِ.",
+    "نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ.",
+    "عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ."
+   ],
+   "answer": "بِالْعَمَلِ الصَّالِحِ، وَالْمُحَاسَبَةِ، وَالِاسْتِغْفَارِ، وَالدُّعَاءِ بِالْجَنَّةِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى مِثْقَالِ ذَرَّةٍ؟",
+   "options": [
+    "أَقَلُّ شَيْءٍ، فَلَا تُهْمَلُ حَسَنَةٌ وَلَا سَيِّئَةٌ.",
+    "نَعَمْ، يَبْعَثُهُمُ اللَّهُ جَمِيعًا يَوْمَ الْقِيَامَةِ.",
+    "عَلَى كُلِّ عَمَلٍ: خَيْرِهِ وَشَرِّهِ، صَغِيرِهِ وَكَبِيرِهِ."
+   ],
+   "answer": "أَقَلُّ شَيْءٍ، فَلَا تُهْمَلُ حَسَنَةٌ وَلَا سَيِّئَةٌ."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "نَار",
+     "Fire"
+    ],
+    [
+     "نُور",
+     "light"
+    ],
+    [
+     "شَفَاعَة",
+     "intercession"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 80,
+  "hard": 46,
+  "total": 126
+ }
+}

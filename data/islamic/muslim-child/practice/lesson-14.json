@@ -1,0 +1,1208 @@
+{
+ "lesson": 14,
+ "title_ar": "أَسْمَاءُ اللَّهِ: الْخَالِقُ الرَّزَّاقُ",
+ "title_en": "Allah's Names: The Creator, the Provider",
+ "words": [
+  {
+   "ar": "خَالِق",
+   "en": "Creator"
+  },
+  {
+   "ar": "رَزَّاق",
+   "en": "Provider"
+  },
+  {
+   "ar": "خَلْق",
+   "en": "creation"
+  },
+  {
+   "ar": "رِزْق",
+   "en": "provision"
+  },
+  {
+   "ar": "مَاء",
+   "en": "water"
+  },
+  {
+   "ar": "طَعَام",
+   "en": "food"
+  },
+  {
+   "ar": "شُكْر",
+   "en": "gratitude"
+  },
+  {
+   "ar": "صُنْع",
+   "en": "making"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Creator»؟",
+   "options": [
+    "خَالِق",
+    "رَزَّاق",
+    "خَلْق"
+   ],
+   "answer": "خَالِق"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Provider»؟",
+   "options": [
+    "رَزَّاق",
+    "خَلْق",
+    "رِزْق"
+   ],
+   "answer": "رَزَّاق"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «creation»؟",
+   "options": [
+    "خَلْق",
+    "رِزْق",
+    "مَاء"
+   ],
+   "answer": "خَلْق"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «provision»؟",
+   "options": [
+    "رِزْق",
+    "مَاء",
+    "طَعَام"
+   ],
+   "answer": "رِزْق"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «water»؟",
+   "options": [
+    "مَاء",
+    "طَعَام",
+    "شُكْر"
+   ],
+   "answer": "مَاء"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «food»؟",
+   "options": [
+    "طَعَام",
+    "شُكْر",
+    "صُنْع"
+   ],
+   "answer": "طَعَام"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «gratitude»؟",
+   "options": [
+    "شُكْر",
+    "صُنْع",
+    "خَالِق"
+   ],
+   "answer": "شُكْر"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «making»؟",
+   "options": [
+    "صُنْع",
+    "خَالِق",
+    "رَزَّاق"
+   ],
+   "answer": "صُنْع"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَالِق» هُوَ Creator",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَالِق» هُوَ Provider",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَزَّاق» هُوَ Provider",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَزَّاق» هُوَ creation",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَلْق» هُوَ creation",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَلْق» هُوَ provision",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رِزْق» هُوَ provision",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رِزْق» هُوَ water",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَاء» هُوَ water",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَاء» هُوَ food",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «طَعَام» هُوَ food",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «طَعَام» هُوَ gratitude",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «شُكْر» هُوَ gratitude",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «شُكْر» هُوَ making",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صُنْع» هُوَ making",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صُنْع» هُوَ Creator",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …الِق  (Creator)",
+   "answer": "خ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَ…لِق  (Creator)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَا…ق  (Creator)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَالِ…  (Creator)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …زَّاق  (Provider)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَ…اق  (Provider)",
+   "answer": "ز",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَزَّ…ق  (Provider)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَزَّا…  (Provider)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لْق  (creation)",
+   "answer": "خ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَ…ق  (creation)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَلْ…  (creation)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …زْق  (provision)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رِ…ق  (provision)",
+   "answer": "ز",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رِزْ…  (provision)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …اء  (water)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَ…ء  (water)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَا…  (water)",
+   "answer": "ء",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …عَام  (food)",
+   "answer": "ط",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ طَ…ام  (food)",
+   "answer": "ع",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ طَعَ…م  (food)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ طَعَا…  (food)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …كْر  (gratitude)",
+   "answer": "ش",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شُ…ر  (gratitude)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شُكْ…  (gratitude)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …نْع  (making)",
+   "answer": "ص",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صُ…ع  (making)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صُنْ…  (making)",
+   "answer": "ع",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «خَالِق»؟",
+   "options": [
+    "Creator",
+    "Provider",
+    "creation"
+   ],
+   "answer": "Creator"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رَزَّاق»؟",
+   "options": [
+    "Provider",
+    "creation",
+    "provision"
+   ],
+   "answer": "Provider"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «خَلْق»؟",
+   "options": [
+    "creation",
+    "provision",
+    "water"
+   ],
+   "answer": "creation"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رِزْق»؟",
+   "options": [
+    "provision",
+    "water",
+    "food"
+   ],
+   "answer": "provision"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «مَاء»؟",
+   "options": [
+    "water",
+    "food",
+    "gratitude"
+   ],
+   "answer": "water"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «طَعَام»؟",
+   "options": [
+    "food",
+    "gratitude",
+    "making"
+   ],
+   "answer": "food"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «شُكْر»؟",
+   "options": [
+    "gratitude",
+    "making",
+    "Creator"
+   ],
+   "answer": "gratitude"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «صُنْع»؟",
+   "options": [
+    "making",
+    "Creator",
+    "Provider"
+   ],
+   "answer": "making"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «خَلْق»؟",
+   "options": [
+    "خ",
+    "ر",
+    "م"
+   ],
+   "answer": "خ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «رِزْق»؟",
+   "options": [
+    "ر",
+    "م",
+    "ط"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مَاء»؟",
+   "options": [
+    "م",
+    "ط",
+    "ش"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «طَعَام»؟",
+   "options": [
+    "ط",
+    "ش",
+    "ص"
+   ],
+   "answer": "ط"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «شُكْر»؟",
+   "options": [
+    "ش",
+    "ص",
+    "خ"
+   ],
+   "answer": "ش"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «صُنْع»؟",
+   "options": [
+    "ص",
+    "خ",
+    "ر"
+   ],
+   "answer": "ص"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «رِزْق»؟",
+   "options": [
+    "ق",
+    "ء",
+    "م"
+   ],
+   "answer": "ق"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «مَاء»؟",
+   "options": [
+    "ء",
+    "م",
+    "ر"
+   ],
+   "answer": "ء"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «طَعَام»؟",
+   "options": [
+    "م",
+    "ر",
+    "ع"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «شُكْر»؟",
+   "options": [
+    "ر",
+    "ع",
+    "ق"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «خَالِق» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رَزَّاق» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «خَلْق» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رِزْق» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «مَاء» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «طَعَام» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «شُكْر» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «صُنْع» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (خَالِق / رَزَّاق / خَلْق / عِبَادَة)",
+   "options": [
+    "خَالِق",
+    "رَزَّاق",
+    "خَلْق",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رَزَّاق / خَلْق / رِزْق / خَلَقَ)",
+   "options": [
+    "رَزَّاق",
+    "خَلْق",
+    "رِزْق",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (خَلْق / رِزْق / مَاء / غَايَة)",
+   "options": [
+    "خَلْق",
+    "رِزْق",
+    "مَاء",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رِزْق / مَاء / طَعَام / نِيَّة)",
+   "options": [
+    "رِزْق",
+    "مَاء",
+    "طَعَام",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مَاء / طَعَام / شُكْر / قَلْب)",
+   "options": [
+    "مَاء",
+    "طَعَام",
+    "شُكْر",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (طَعَام / شُكْر / صُنْع / لِسَان)",
+   "options": [
+    "طَعَام",
+    "شُكْر",
+    "صُنْع",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (شُكْر / صُنْع / خَالِق / جَوَارِح)",
+   "options": [
+    "شُكْر",
+    "صُنْع",
+    "خَالِق",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (صُنْع / خَالِق / رَزَّاق / بِسْمَة)",
+   "options": [
+    "صُنْع",
+    "خَالِق",
+    "رَزَّاق",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "خَالِق",
+     "Creator"
+    ],
+    [
+     "رَزَّاق",
+     "Provider"
+    ],
+    [
+     "خَلْق",
+     "creation"
+    ],
+    [
+     "رِزْق",
+     "provision"
+    ],
+    [
+     "مَاء",
+     "water"
+    ]
+   ]
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______: الَّذِي أَوْجَدَ كُلَّ شَيْءٍ مِنْ عَدَمٍ، وَصَوَّرَهُ وَأَتْقَنَ صُنْعَهُ، فَلَا خَالِقَ غَيْرُهُ.",
+   "q_en": "Complete the sentence: The ______ is the One who brought everything into being from nothing, shaped it and perfected its making; there is no creator but Him.",
+   "answer": "الْخَالِقُ",
+   "answer_en": "Creator"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَالْخَلْقُ يَدُلُّ عَلَى عِلْمِهِ وَقُدْرَتِهِ، فَمَنْ رَأَى الْمَخْلُوقَ عَرَفَ ______.",
+   "q_en": "Complete the sentence: Creation points to His knowledge and power: whoever sees the created thing comes to know the ______.",
+   "answer": "الْخَالِقَ",
+   "answer_en": "Creator"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "الَّذِي أَوْجَدَ كُلَّ شَيْءٍ مِنْ عَدَمٍ وَأَتْقَنَ صُنْعَهُ، وَلَا ______ غَيْرُهُ.",
+   "q_en": "Complete the sentence: The One who brought everything into being from nothing and perfected it; there is no ______ but Him.",
+   "answer": "خَالِقَ",
+   "answer_en": "Creator"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "كُلُّ مَا فِي السَّمَاءِ وَالْأَرْضِ ______هُ: النَّجْمُ وَالْجَبَلُ وَالْبَحْرُ وَالنَّمْلَةُ وَالْإِنْسَانُ.",
+   "q_en": "Complete the sentence: Everything in the heavens and the earth is His ______: the star, the mountain, the sea, the ant and the human being.",
+   "answer": "خَلْقُ",
+   "answer_en": "creation"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَتَفَكَّرُ فِي ______هِ فَأَزْدَادُ إِيمَانًا، وَأَقُولُ: رَبِّ زِدْنِي عِلْمًا وَرِزْقًا حَلَالًا.",
+   "q_en": "Complete the sentence: I reflect on His ______ and my faith grows, and I say: my Lord, increase me in knowledge and lawful provision.",
+   "answer": "خَلْقِ",
+   "answer_en": "creation"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَأَعْظَمُ الرِّزْقِ ______ الْقَلْبِ: الْإِيمَانُ وَالْعِلْمُ، فَنَسْأَلُ اللَّهَ إِيَّاهُمَا كُلَّ يَوْمٍ.",
+   "q_en": "Complete the sentence: The greatest ______ is the provision of the heart: faith and knowledge, so we ask Allah for them every day.",
+   "answer": "رِزْقُ",
+   "answer_en": "provision"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَشْكُرُهُ عَلَى كُلِّ ______، وَلَا أَحْتَقِرُ نِعْمَةً صَغِيرَةً، فَالْمَاءُ الْبَارِدُ نِعْمَةٌ عَظِيمَةٌ.",
+   "q_en": "Complete the sentence: I thank Him for every ______ and never belittle a small blessing; cool water is a great blessing.",
+   "answer": "رِزْقٍ",
+   "answer_en": "provision"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "لَا أَقُولُ: ______ي قَلِيلٌ، بَلْ أَقُولُ: الْحَمْدُ لِلَّهِ، وَأَسْعَى فِيمَا يَنْفَعُنِي.",
+   "q_en": "Complete the sentence: I do not say my ______ is little; I say praise be to Allah, and I work at what benefits me.",
+   "answer": "رِزْقِ",
+   "answer_en": "provision"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَيَرْزُقُ الطَّائِرَ فِي السَّ______ وَالنَّمْلَةَ فِي الْأَرْضِ وَالْحُوتَ فِي الْبَحْرِ، وَلَا يَنْسَى أَحَدًا.",
+   "q_en": "Complete the sentence: He provides for the bird in the sky, the ant in the earth and the fish in the sea, and He forgets no one.",
+   "answer": "مَاءِ",
+   "answer_en": "water"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أُحَافِظُ عَلَى نِعَمِهِ: لَا أُسْرِفُ فِي الطَّعَامِ، وَلَا أُبَدِّدُ ______، وَلَا أُرْمِي نِعْمَةً.",
+   "q_en": "Complete the sentence: I guard His gifts: I do not waste food, I do not waste ______, and I do not throw away a blessing.",
+   "answer": "الْمَاءَ",
+   "answer_en": "water"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______: الَّذِي أَوْجَدَ كُلَّ شَيْءٍ مِنْ عَدَمٍ، وَصَوَّرَهُ وَأَتْقَنَ صُنْعَهُ، فَلَا خَالِقَ غَيْرُهُ.",
+   "options": [
+    "خَالِق",
+    "رَزَّاق",
+    "خَلْق"
+   ],
+   "answer": "خَالِق"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: كُلُّ مَا فِي السَّمَاءِ وَالْأَرْضِ ______هُ: النَّجْمُ وَالْجَبَلُ وَالْبَحْرُ وَالنَّمْلَةُ وَالْإِنْسَانُ.",
+   "options": [
+    "خَلْق",
+    "رِزْق",
+    "مَاء"
+   ],
+   "answer": "خَلْق"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَأَعْظَمُ الرِّزْقِ ______ الْقَلْبِ: الْإِيمَانُ وَالْعِلْمُ، فَنَسْأَلُ اللَّهَ إِيَّاهُمَا كُلَّ يَوْمٍ.",
+   "options": [
+    "رِزْق",
+    "مَاء",
+    "طَعَام"
+   ],
+   "answer": "رِزْق"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَيَرْزُقُ الطَّائِرَ فِي السَّ______ وَالنَّمْلَةَ فِي الْأَرْضِ وَالْحُوتَ فِي الْبَحْرِ، وَلَا يَنْسَى أَحَدًا.",
+   "options": [
+    "مَاء",
+    "طَعَام",
+    "شُكْر"
+   ],
+   "answer": "مَاء"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: الَّذِي أَوْجَدَ كُلَّ شَيْءٍ مِنْ عَدَمٍ وَأَتْقَنَ ______هُ، وَلَا خَالِقَ غَيْرُهُ.",
+   "options": [
+    "صُنْع",
+    "خَالِق",
+    "رَزَّاق"
+   ],
+   "answer": "صُنْع"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: شَيْءٍ / كُلَّ / أَوْجَدَ / الَّذِي / الْخَالِقُ:",
+   "q_en": "Put the words in order to make this sentence: The Creator is the One who brought everything into being from nothing, shaped it and perfected its making; there is no creator but Him.",
+   "answer": "الْخَالِقُ: الَّذِي أَوْجَدَ كُلَّ شَيْءٍ",
+   "answer_en": "The Creator is the One who brought everything into being from nothing, shaped it and perfected its making; there is no creator but Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْخَالِقَ / عَرَفَ / الْمَخْلُوقَ / رَأَى / فَمَنْ",
+   "q_en": "Put the words in order to make this sentence: Creation points to His knowledge and power: whoever sees the created thing comes to know the Creator.",
+   "answer": "فَمَنْ رَأَى الْمَخْلُوقَ عَرَفَ الْخَالِقَ",
+   "answer_en": "Creation points to His knowledge and power: whoever sees the created thing comes to know the Creator."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … غَيْرُهُ / خَالِقَ / وَلَا / صُنْعَهُ، / وَأَتْقَنَ",
+   "q_en": "Put the words in order to make this sentence: The One who brought everything into being from nothing and perfected it; there is no creator but Him.",
+   "answer": "وَأَتْقَنَ صُنْعَهُ، وَلَا خَالِقَ غَيْرُهُ",
+   "answer_en": "The One who brought everything into being from nothing and perfected it; there is no creator but Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … خَالِقَ / وَلَا / صُنْعَهُ، / وَأَتْقَنَ / عَدَمٍ",
+   "q_en": "Put the words in order to make this sentence: The One who brought everything into being from nothing and perfected it; there is no creator but Him.",
+   "answer": "عَدَمٍ وَأَتْقَنَ صُنْعَهُ، وَلَا خَالِقَ",
+   "answer_en": "The One who brought everything into being from nothing and perfected it; there is no creator but Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَالْجَبَلُ / النَّجْمُ / خَلْقُهُ: / وَالْأَرْضِ / السَّمَاءِ",
+   "q_en": "Put the words in order to make this sentence: Everything in the heavens and the earth is His creation: the star, the mountain, the sea, the ant and the human being.",
+   "answer": "السَّمَاءِ وَالْأَرْضِ خَلْقُهُ: النَّجْمُ وَالْجَبَلُ",
+   "answer_en": "Everything in the heavens and the earth is His creation: the star, the mountain, the sea, the ant and the human being."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَالْبَحْرُ / وَالْجَبَلُ / النَّجْمُ / خَلْقُهُ: / وَالْأَرْضِ",
+   "q_en": "Put the words in order to make this sentence: Everything in the heavens and the earth is His creation: the star, the mountain, the sea, the ant and the human being.",
+   "answer": "وَالْأَرْضِ خَلْقُهُ: النَّجْمُ وَالْجَبَلُ وَالْبَحْرُ",
+   "answer_en": "Everything in the heavens and the earth is His creation: the star, the mountain, the sea, the ant and the human being."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … النَّجْمُ / خَلْقُهُ: / وَالْأَرْضِ / السَّمَاءِ / فِي",
+   "q_en": "Put the words in order to make this sentence: Everything in the heavens and the earth is His creation: the star, the mountain, the sea, the ant and the human being.",
+   "answer": "فِي السَّمَاءِ وَالْأَرْضِ خَلْقُهُ: النَّجْمُ",
+   "answer_en": "Everything in the heavens and the earth is His creation: the star, the mountain, the sea, the ant and the human being."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَالنَّمْلَةُ / وَالْبَحْرُ / وَالْجَبَلُ / النَّجْمُ / خَلْقُهُ:",
+   "q_en": "Put the words in order to make this sentence: Everything in the heavens and the earth is His creation: the star, the mountain, the sea, the ant and the human being.",
+   "answer": "خَلْقُهُ: النَّجْمُ وَالْجَبَلُ وَالْبَحْرُ وَالنَّمْلَةُ",
+   "answer_en": "Everything in the heavens and the earth is His creation: the star, the mountain, the sea, the ant and the human being."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … خَلْقُهُ: / وَالْأَرْضِ / السَّمَاءِ / فِي / مَا",
+   "q_en": "Put the words in order to make this sentence: Everything in the heavens and the earth is His creation: the star, the mountain, the sea, the ant and the human being.",
+   "answer": "مَا فِي السَّمَاءِ وَالْأَرْضِ خَلْقُهُ:",
+   "answer_en": "Everything in the heavens and the earth is His creation: the star, the mountain, the sea, the ant and the human being."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: الْإِيمَانُ / الْقَلْبِ: / رِزْقُ / الرِّزْقِ / وَأَعْظَمُ",
+   "q_en": "Put the words in order to make this sentence: The greatest provision is the provision of the heart: faith and knowledge, so we ask Allah for them every day.",
+   "answer": "وَأَعْظَمُ الرِّزْقِ رِزْقُ الْقَلْبِ: الْإِيمَانُ",
+   "answer_en": "The greatest provision is the provision of the heart: faith and knowledge, so we ask Allah for them every day."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَالْعِلْمُ / الْإِيمَانُ / الْقَلْبِ: / رِزْقُ / الرِّزْقِ",
+   "q_en": "Put the words in order to make this sentence: The greatest provision is the provision of the heart: faith and knowledge, so we ask Allah for them every day.",
+   "answer": "الرِّزْقِ رِزْقُ الْقَلْبِ: الْإِيمَانُ وَالْعِلْمُ",
+   "answer_en": "The greatest provision is the provision of the heart: faith and knowledge, so we ask Allah for them every day."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَنَسْأَلُ / وَالْعِلْمُ، / الْإِيمَانُ / الْقَلْبِ: / رِزْقُ",
+   "q_en": "Put the words in order to make this sentence: The greatest provision is the provision of the heart: faith and knowledge, so we ask Allah for them every day.",
+   "answer": "رِزْقُ الْقَلْبِ: الْإِيمَانُ وَالْعِلْمُ، فَنَسْأَلُ",
+   "answer_en": "The greatest provision is the provision of the heart: faith and knowledge, so we ask Allah for them every day."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَالْأَرْضِ / السَّمَاءِ / فِي / مَا / كُلُّ",
+   "q_en": "Put the words in order to make this sentence: Everything in the heavens and the earth is His creation: the star, the mountain, the sea, the ant and the human being.",
+   "answer": "كُلُّ مَا فِي السَّمَاءِ وَالْأَرْضِ",
+   "answer_en": "Everything in the heavens and the earth is His creation: the star, the mountain, the sea, the ant and the human being."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فِي / وَالنَّمْلَةَ / السَّمَاءِ / فِي / الطَّائِرَ",
+   "q_en": "Put the words in order to make this sentence: He provides for the bird in the sky, the ant in the earth and the fish in the sea, and He forgets no one.",
+   "answer": "الطَّائِرَ فِي السَّمَاءِ وَالنَّمْلَةَ فِي",
+   "answer_en": "He provides for the bird in the sky, the ant in the earth and the fish in the sea, and He forgets no one."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْأَرْضِ / فِي / وَالنَّمْلَةَ / السَّمَاءِ / فِي",
+   "q_en": "Put the words in order to make this sentence: He provides for the bird in the sky, the ant in the earth and the fish in the sea, and He forgets no one.",
+   "answer": "فِي السَّمَاءِ وَالنَّمْلَةَ فِي الْأَرْضِ",
+   "answer_en": "He provides for the bird in the sky, the ant in the earth and the fish in the sea, and He forgets no one."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَالنَّمْلَةَ / السَّمَاءِ / فِي / الطَّائِرَ / وَيَرْزُقُ",
+   "q_en": "Put the words in order to make this sentence: He provides for the bird in the sky, the ant in the earth and the fish in the sea, and He forgets no one.",
+   "answer": "وَيَرْزُقُ الطَّائِرَ فِي السَّمَاءِ وَالنَّمْلَةَ",
+   "answer_en": "He provides for the bird in the sky, the ant in the earth and the fish in the sea, and He forgets no one."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَالْحُوتَ / الْأَرْضِ / فِي / وَالنَّمْلَةَ / السَّمَاءِ",
+   "q_en": "Put the words in order to make this sentence: He provides for the bird in the sky, the ant in the earth and the fish in the sea, and He forgets no one.",
+   "answer": "السَّمَاءِ وَالنَّمْلَةَ فِي الْأَرْضِ وَالْحُوتَ",
+   "answer_en": "He provides for the bird in the sky, the ant in the earth and the fish in the sea, and He forgets no one."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … خَالِقَ / فَلَا / صُنْعَهُ، / وَأَتْقَنَ / وَصَوَّرَهُ",
+   "q_en": "Put the words in order to make this sentence: The Creator is the One who brought everything into being from nothing, shaped it and perfected its making; there is no creator but Him.",
+   "answer": "وَصَوَّرَهُ وَأَتْقَنَ صُنْعَهُ، فَلَا خَالِقَ",
+   "answer_en": "The Creator is the One who brought everything into being from nothing, shaped it and perfected its making; there is no creator but Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … غَيْرُهُ / خَالِقَ / فَلَا / صُنْعَهُ، / وَأَتْقَنَ",
+   "q_en": "Put the words in order to make this sentence: The Creator is the One who brought everything into being from nothing, shaped it and perfected its making; there is no creator but Him.",
+   "answer": "وَأَتْقَنَ صُنْعَهُ، فَلَا خَالِقَ غَيْرُهُ",
+   "answer_en": "The Creator is the One who brought everything into being from nothing, shaped it and perfected its making; there is no creator but Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَلَا / صُنْعَهُ، / وَأَتْقَنَ / وَصَوَّرَهُ / عَدَمٍ،",
+   "q_en": "Put the words in order to make this sentence: The Creator is the One who brought everything into being from nothing, shaped it and perfected its making; there is no creator but Him.",
+   "answer": "عَدَمٍ، وَصَوَّرَهُ وَأَتْقَنَ صُنْعَهُ، فَلَا",
+   "answer_en": "The Creator is the One who brought everything into being from nothing, shaped it and perfected its making; there is no creator but Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … صُنْعَهُ / وَأَتْقَنَ / وَصَوَّرَهُ / عَدَمٍ، / مِنْ",
+   "q_en": "Put the words in order to make this sentence: The Creator is the One who brought everything into being from nothing, shaped it and perfected its making; there is no creator but Him.",
+   "answer": "مِنْ عَدَمٍ، وَصَوَّرَهُ وَأَتْقَنَ صُنْعَهُ",
+   "answer_en": "The Creator is the One who brought everything into being from nothing, shaped it and perfected its making; there is no creator but Him."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: لَا، اللَّهُ رَزَّاقُ كُلِّ شَيْءٍ وَحْدَهُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: كُلُّ مَا فِي السَّمَاءِ وَالْأَرْضِ رِزْقُهُ: النَّجْمُ وَالْجَبَلُ وَالْبَحْرُ وَالنَّمْلَةُ وَالْإِنْسَانُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: مَاءُ الْقَلْبِ: الْإِيمَانُ وَالْعِلْمُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: وَيَرْزُقُ الطَّائِرَ فِي السَّطَعَامِ وَالنَّمْلَةَ فِي الْأَرْضِ وَالْحُوتَ فِي الْبَحْرِ، وَلَا يَنْسَى أَحَدًا.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى الْخَالِقِ؟",
+   "options": [
+    "الَّذِي أَوْجَدَ كُلَّ شَيْءٍ مِنْ عَدَمٍ وَأَتْقَنَ صُنْعَهُ، وَلَا خَالِقَ غَيْرُهُ.",
+    "الَّذِي يَرْزُقُ كُلَّ حَيٍّ: الطَّعَامَ وَالشَّرَابَ وَالْهَوَاءَ وَالْعَقْلَ.",
+    "لَا، اللَّهُ خَالِقُ كُلِّ شَيْءٍ وَحْدَهُ."
+   ],
+   "answer": "الَّذِي أَوْجَدَ كُلَّ شَيْءٍ مِنْ عَدَمٍ وَأَتْقَنَ صُنْعَهُ، وَلَا خَالِقَ غَيْرُهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى الرَّزَّاقِ؟",
+   "options": [
+    "الَّذِي يَرْزُقُ كُلَّ حَيٍّ: الطَّعَامَ وَالشَّرَابَ وَالْهَوَاءَ وَالْعَقْلَ.",
+    "الَّذِي أَوْجَدَ كُلَّ شَيْءٍ مِنْ عَدَمٍ وَأَتْقَنَ صُنْعَهُ، وَلَا خَالِقَ غَيْرُهُ.",
+    "لَا، اللَّهُ خَالِقُ كُلِّ شَيْءٍ وَحْدَهُ."
+   ],
+   "answer": "الَّذِي يَرْزُقُ كُلَّ حَيٍّ: الطَّعَامَ وَالشَّرَابَ وَالْهَوَاءَ وَالْعَقْلَ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ لِلَّهِ شَرِيكٌ فِي الْخَلْقِ؟",
+   "options": [
+    "لَا، اللَّهُ خَالِقُ كُلِّ شَيْءٍ وَحْدَهُ.",
+    "الَّذِي أَوْجَدَ كُلَّ شَيْءٍ مِنْ عَدَمٍ وَأَتْقَنَ صُنْعَهُ، وَلَا خَالِقَ غَيْرُهُ.",
+    "الَّذِي يَرْزُقُ كُلَّ حَيٍّ: الطَّعَامَ وَالشَّرَابَ وَالْهَوَاءَ وَالْعَقْلَ."
+   ],
+   "answer": "لَا، اللَّهُ خَالِقُ كُلِّ شَيْءٍ وَحْدَهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا أَعْظَمُ الرِّزْقِ؟",
+   "options": [
+    "رِزْقُ الْقَلْبِ: الْإِيمَانُ وَالْعِلْمُ.",
+    "الَّذِي أَوْجَدَ كُلَّ شَيْءٍ مِنْ عَدَمٍ وَأَتْقَنَ صُنْعَهُ، وَلَا خَالِقَ غَيْرُهُ.",
+    "الَّذِي يَرْزُقُ كُلَّ حَيٍّ: الطَّعَامَ وَالشَّرَابَ وَالْهَوَاءَ وَالْعَقْلَ."
+   ],
+   "answer": "رِزْقُ الْقَلْبِ: الْإِيمَانُ وَالْعِلْمُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَيْفَ نَشْكُرُ اللَّهَ عَلَى الرِّزْقِ؟",
+   "options": [
+    "بِالْحَمْدِ، وَعَدَمِ الْإِسْرَافِ، وَاسْتِعْمَالِ النِّعْمَةِ فِي الطَّاعَةِ.",
+    "الَّذِي أَوْجَدَ كُلَّ شَيْءٍ مِنْ عَدَمٍ وَأَتْقَنَ صُنْعَهُ، وَلَا خَالِقَ غَيْرُهُ.",
+    "الَّذِي يَرْزُقُ كُلَّ حَيٍّ: الطَّعَامَ وَالشَّرَابَ وَالْهَوَاءَ وَالْعَقْلَ."
+   ],
+   "answer": "بِالْحَمْدِ، وَعَدَمِ الْإِسْرَافِ، وَاسْتِعْمَالِ النِّعْمَةِ فِي الطَّاعَةِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلِ الرِّزْقُ يَأْتِي بِلَا عَمَلٍ؟",
+   "options": [
+    "لَا، نَأْخُذُ بِالْأَسْبَابِ وَنَدْعُو، فَالْعَمَلُ طَرِيقُ الرِّزْقِ.",
+    "الَّذِي أَوْجَدَ كُلَّ شَيْءٍ مِنْ عَدَمٍ وَأَتْقَنَ صُنْعَهُ، وَلَا خَالِقَ غَيْرُهُ.",
+    "الَّذِي يَرْزُقُ كُلَّ حَيٍّ: الطَّعَامَ وَالشَّرَابَ وَالْهَوَاءَ وَالْعَقْلَ."
+   ],
+   "answer": "لَا، نَأْخُذُ بِالْأَسْبَابِ وَنَدْعُو، فَالْعَمَلُ طَرِيقُ الرِّزْقِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَاذَا نَقُولُ عِنْدَمَا نَرَى نِعْمَةً؟",
+   "options": [
+    "الْحَمْدُ لِلَّهِ، وَنَسْأَلُ اللَّهَ أَنْ يُبَارِكَ فِيهَا.",
+    "الَّذِي أَوْجَدَ كُلَّ شَيْءٍ مِنْ عَدَمٍ وَأَتْقَنَ صُنْعَهُ، وَلَا خَالِقَ غَيْرُهُ.",
+    "الَّذِي يَرْزُقُ كُلَّ حَيٍّ: الطَّعَامَ وَالشَّرَابَ وَالْهَوَاءَ وَالْعَقْلَ."
+   ],
+   "answer": "الْحَمْدُ لِلَّهِ، وَنَسْأَلُ اللَّهَ أَنْ يُبَارِكَ فِيهَا."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "طَعَام",
+     "food"
+    ],
+    [
+     "شُكْر",
+     "gratitude"
+    ],
+    [
+     "صُنْع",
+     "making"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 86,
+  "hard": 52,
+  "total": 138
+ }
+}

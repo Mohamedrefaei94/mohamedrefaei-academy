@@ -1,0 +1,1260 @@
+{
+ "lesson": 21,
+ "title_ar": "الطَّهَارَةُ: لِمَاذَا نَتَطَهَّرُ؟",
+ "title_en": "Purity: Why Do We Purify Ourselves?",
+ "words": [
+  {
+   "ar": "طَهَارَة",
+   "en": "purity"
+  },
+  {
+   "ar": "وُضُوء",
+   "en": "wudu"
+  },
+  {
+   "ar": "نَظَافَة",
+   "en": "cleanliness"
+  },
+  {
+   "ar": "مَاء",
+   "en": "water"
+  },
+  {
+   "ar": "صَلَاة",
+   "en": "prayer"
+  },
+  {
+   "ar": "سِوَاك",
+   "en": "siwak"
+  },
+  {
+   "ar": "نَجَاسَة",
+   "en": "impurity"
+  },
+  {
+   "ar": "غُسْل",
+   "en": "ghusl"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «purity»؟",
+   "options": [
+    "طَهَارَة",
+    "وُضُوء",
+    "نَظَافَة"
+   ],
+   "answer": "طَهَارَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «wudu»؟",
+   "options": [
+    "وُضُوء",
+    "نَظَافَة",
+    "مَاء"
+   ],
+   "answer": "وُضُوء"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «cleanliness»؟",
+   "options": [
+    "نَظَافَة",
+    "مَاء",
+    "صَلَاة"
+   ],
+   "answer": "نَظَافَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «water»؟",
+   "options": [
+    "مَاء",
+    "صَلَاة",
+    "سِوَاك"
+   ],
+   "answer": "مَاء"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «prayer»؟",
+   "options": [
+    "صَلَاة",
+    "سِوَاك",
+    "نَجَاسَة"
+   ],
+   "answer": "صَلَاة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «siwak»؟",
+   "options": [
+    "سِوَاك",
+    "نَجَاسَة",
+    "غُسْل"
+   ],
+   "answer": "سِوَاك"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «impurity»؟",
+   "options": [
+    "نَجَاسَة",
+    "غُسْل",
+    "طَهَارَة"
+   ],
+   "answer": "نَجَاسَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «ghusl»؟",
+   "options": [
+    "غُسْل",
+    "طَهَارَة",
+    "وُضُوء"
+   ],
+   "answer": "غُسْل"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «طَهَارَة» هُوَ purity",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «طَهَارَة» هُوَ wudu",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «وُضُوء» هُوَ wudu",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «وُضُوء» هُوَ cleanliness",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَظَافَة» هُوَ cleanliness",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَظَافَة» هُوَ water",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَاء» هُوَ water",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَاء» هُوَ prayer",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صَلَاة» هُوَ prayer",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صَلَاة» هُوَ siwak",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «سِوَاك» هُوَ siwak",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «سِوَاك» هُوَ impurity",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَجَاسَة» هُوَ impurity",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَجَاسَة» هُوَ ghusl",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «غُسْل» هُوَ ghusl",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «غُسْل» هُوَ purity",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ضُوء  (wudu)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ وُ…وء  (wudu)",
+   "answer": "ض",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ وُضُ…ء  (wudu)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ وُضُو…  (wudu)",
+   "answer": "ء",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …اء  (water)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَ…ء  (water)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَا…  (water)",
+   "answer": "ء",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لَاة  (prayer)",
+   "answer": "ص",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَ…اة  (prayer)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَلَ…ة  (prayer)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَلَا…  (prayer)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …وَاك  (siwak)",
+   "answer": "س",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ سِ…اك  (siwak)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ سِوَ…ك  (siwak)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ سِوَا…  (siwak)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …سْل  (ghusl)",
+   "answer": "غ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ غُ…ل  (ghusl)",
+   "answer": "س",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ غُسْ…  (ghusl)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «طَهَارَة»؟",
+   "options": [
+    "purity",
+    "wudu",
+    "cleanliness"
+   ],
+   "answer": "purity"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «وُضُوء»؟",
+   "options": [
+    "wudu",
+    "cleanliness",
+    "water"
+   ],
+   "answer": "wudu"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «نَظَافَة»؟",
+   "options": [
+    "cleanliness",
+    "water",
+    "prayer"
+   ],
+   "answer": "cleanliness"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «مَاء»؟",
+   "options": [
+    "water",
+    "prayer",
+    "siwak"
+   ],
+   "answer": "water"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «صَلَاة»؟",
+   "options": [
+    "prayer",
+    "siwak",
+    "impurity"
+   ],
+   "answer": "prayer"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «سِوَاك»؟",
+   "options": [
+    "siwak",
+    "impurity",
+    "ghusl"
+   ],
+   "answer": "siwak"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «نَجَاسَة»؟",
+   "options": [
+    "impurity",
+    "ghusl",
+    "purity"
+   ],
+   "answer": "impurity"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «غُسْل»؟",
+   "options": [
+    "ghusl",
+    "purity",
+    "wudu"
+   ],
+   "answer": "ghusl"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «طَهَارَة»؟",
+   "options": [
+    "ط",
+    "و",
+    "ن"
+   ],
+   "answer": "ط"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «وُضُوء»؟",
+   "options": [
+    "و",
+    "ن",
+    "م"
+   ],
+   "answer": "و"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نَظَافَة»؟",
+   "options": [
+    "ن",
+    "م",
+    "ص"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مَاء»؟",
+   "options": [
+    "م",
+    "ص",
+    "س"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «صَلَاة»؟",
+   "options": [
+    "ص",
+    "س",
+    "ن"
+   ],
+   "answer": "ص"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «سِوَاك»؟",
+   "options": [
+    "س",
+    "ن",
+    "غ"
+   ],
+   "answer": "س"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نَجَاسَة»؟",
+   "options": [
+    "ن",
+    "غ",
+    "ط"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «غُسْل»؟",
+   "options": [
+    "غ",
+    "ط",
+    "و"
+   ],
+   "answer": "غ"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «طَهَارَة»؟",
+   "options": [
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «وُضُوء»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «نَظَافَة»؟",
+   "options": [
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «مَاء»؟",
+   "options": [
+    "ء",
+    "ة",
+    "ك"
+   ],
+   "answer": "ء"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «مَاء»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «صَلَاة»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «سِوَاك»؟",
+   "options": [
+    "ك",
+    "ة",
+    "ل"
+   ],
+   "answer": "ك"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «سِوَاك»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «نَجَاسَة»؟",
+   "options": [
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «غُسْل»؟",
+   "options": [
+    "ل",
+    "ة",
+    "ء"
+   ],
+   "answer": "ل"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «غُسْل»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «طَهَارَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «وُضُوء» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «نَظَافَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «مَاء» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «صَلَاة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «سِوَاك» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «نَجَاسَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «غُسْل» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "fill",
+   "level": "easy",
+   "q": "إِذَا وَجَبَ ______، وَيَوْمَ الْجُمُعَةِ، وَقَبْلَ الْعِيدِ.",
+   "q_en": "Complete the sentence: When bathing is due, on Friday, and before the Eid.",
+   "answer": "الْغُسْلُ",
+   "answer_en": "ghusl"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (طَهَارَة / وُضُوء / نَظَافَة / عِبَادَة)",
+   "options": [
+    "طَهَارَة",
+    "وُضُوء",
+    "نَظَافَة",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (وُضُوء / نَظَافَة / مَاء / خَلَقَ)",
+   "options": [
+    "وُضُوء",
+    "نَظَافَة",
+    "مَاء",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نَظَافَة / مَاء / صَلَاة / غَايَة)",
+   "options": [
+    "نَظَافَة",
+    "مَاء",
+    "صَلَاة",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مَاء / صَلَاة / سِوَاك / نِيَّة)",
+   "options": [
+    "مَاء",
+    "صَلَاة",
+    "سِوَاك",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (صَلَاة / سِوَاك / نَجَاسَة / قَلْب)",
+   "options": [
+    "صَلَاة",
+    "سِوَاك",
+    "نَجَاسَة",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (سِوَاك / نَجَاسَة / غُسْل / لِسَان)",
+   "options": [
+    "سِوَاك",
+    "نَجَاسَة",
+    "غُسْل",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نَجَاسَة / غُسْل / طَهَارَة / جَوَارِح)",
+   "options": [
+    "نَجَاسَة",
+    "غُسْل",
+    "طَهَارَة",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (غُسْل / طَهَارَة / وُضُوء / بِسْمَة)",
+   "options": [
+    "غُسْل",
+    "طَهَارَة",
+    "وُضُوء",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "طَهَارَة",
+     "purity"
+    ],
+    [
+     "وُضُوء",
+     "wudu"
+    ],
+    [
+     "نَظَافَة",
+     "cleanliness"
+    ],
+    [
+     "مَاء",
+     "water"
+    ],
+    [
+     "صَلَاة",
+     "prayer"
+    ]
+   ]
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …هَارَة  (purity)",
+   "answer": "ط",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ طَ…ارَة  (purity)",
+   "answer": "ه",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ طَهَ…رَة  (purity)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ طَهَا…ة  (purity)",
+   "answer": "ر",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ طَهَارَ…  (purity)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ظَافَة  (cleanliness)",
+   "answer": "ن",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَ…افَة  (cleanliness)",
+   "answer": "ظ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَظَ…فَة  (cleanliness)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَظَا…ة  (cleanliness)",
+   "answer": "ف",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَظَافَ…  (cleanliness)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …جَاسَة  (impurity)",
+   "answer": "ن",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَ…اسَة  (impurity)",
+   "answer": "ج",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَجَ…سَة  (impurity)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَجَا…ة  (impurity)",
+   "answer": "س",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَجَاسَ…  (impurity)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أُحَافِظُ عَلَى ______ أَسْنَانِي وَأَظَافِرِي وَشَعْرِي، فَأَنَا أَحَبُّ النَّظَافَةَ لِلَّهِ.",
+   "q_en": "Complete the sentence: I keep my teeth, nails and hair clean, for I love ______ for Allah’s sake.",
+   "answer": "نَظَافَةِ",
+   "answer_en": "cleanliness"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَالْإِسْرَافُ فِي ______ مَنْهِيٌّ عَنْهُ، فَنَتَطَهَّرُ بِقَدْرِ الْحَاجَةِ وَلَا نُبَدِّدُ الْمَاءَ.",
+   "q_en": "Complete the sentence: Wasting ______ is forbidden: we purify with what is needed and do not waste water.",
+   "answer": "الْمَاءِ",
+   "answer_en": "water"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَسْتَنْجِي بَعْدَ قَضَاءِ الْحَاجَةِ بِ______، وَأَغْسِلُ يَدَيَّ بَعْدَهَا.",
+   "q_en": "Complete the sentence: I clean myself with ______ after relieving myself, and I wash my hands afterwards.",
+   "answer": "الْمَاءِ",
+   "answer_en": "water"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَالطَّهَارَةُ شَرْطٌ لِصِحَّةِ الصَّلَاةِ، فَلَا ______ بِغَيْرِ طُهُورٍ، وَلَا يَدْخُلُ الْجُنُبُ الْمَسْجِدَ.",
+   "q_en": "Complete the sentence: Purity is a condition for a valid ______: no prayer without purification, and one in a state of major impurity does not enter the mosque.",
+   "answer": "صَلَاةَ",
+   "answer_en": "prayer"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَتَوَضَّأُ قَبْلَ كُلِّ ______، وَأَبْدَأُ بِالنِّيَّةِ ثُمَّ غَسْلِ الْيَدَيْنِ.",
+   "q_en": "Complete the sentence: I make wudu before every ______, starting with the intention and then washing my hands.",
+   "answer": "صَلَاةٍ",
+   "answer_en": "prayer"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَغْتَسِلُ إِذَا وَجَبَ ______، وَأَغْتَسِلُ يَوْمَ الْجُمُعَةِ وَقَبْلَ الْعِيدِ.",
+   "q_en": "Complete the sentence: I bathe when bathing is due, and I bathe on Friday and before the Eid.",
+   "answer": "الْغُسْلُ",
+   "answer_en": "ghusl"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: أُحَافِظُ عَلَى ______ أَسْنَانِي وَأَظَافِرِي وَشَعْرِي، فَأَنَا أَحَبُّ النَّظَافَةَ لِلَّهِ.",
+   "options": [
+    "نَظَافَة",
+    "مَاء",
+    "صَلَاة"
+   ],
+   "answer": "نَظَافَة"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَالْإِسْرَافُ فِي ______ مَنْهِيٌّ عَنْهُ، فَنَتَطَهَّرُ بِقَدْرِ الْحَاجَةِ وَلَا نُبَدِّدُ الْمَاءَ.",
+   "options": [
+    "مَاء",
+    "صَلَاة",
+    "سِوَاك"
+   ],
+   "answer": "مَاء"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَالطَّهَارَةُ شَرْطٌ لِصِحَّةِ الصَّلَاةِ، فَلَا ______ بِغَيْرِ طُهُورٍ، وَلَا يَدْخُلُ الْجُنُبُ الْمَسْجِدَ.",
+   "options": [
+    "صَلَاة",
+    "سِوَاك",
+    "نَجَاسَة"
+   ],
+   "answer": "صَلَاة"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: أَغْتَسِلُ إِذَا وَجَبَ ______، وَأَغْتَسِلُ يَوْمَ الْجُمُعَةِ وَقَبْلَ الْعِيدِ.",
+   "options": [
+    "غُسْل",
+    "طَهَارَة",
+    "وُضُوء"
+   ],
+   "answer": "غُسْل"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَأَظَافِرِي / أَسْنَانِي / نَظَافَةِ / عَلَى / أُحَافِظُ",
+   "q_en": "Put the words in order to make this sentence: I keep my teeth, nails and hair clean, for I love cleanliness for Allah’s sake.",
+   "answer": "أُحَافِظُ عَلَى نَظَافَةِ أَسْنَانِي وَأَظَافِرِي",
+   "answer_en": "I keep my teeth, nails and hair clean, for I love cleanliness for Allah’s sake."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَشَعْرِي / وَأَظَافِرِي / أَسْنَانِي / نَظَافَةِ / عَلَى",
+   "q_en": "Put the words in order to make this sentence: I keep my teeth, nails and hair clean, for I love cleanliness for Allah’s sake.",
+   "answer": "عَلَى نَظَافَةِ أَسْنَانِي وَأَظَافِرِي وَشَعْرِي",
+   "answer_en": "I keep my teeth, nails and hair clean, for I love cleanliness for Allah’s sake."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَأَنَا / وَشَعْرِي، / وَأَظَافِرِي / أَسْنَانِي / نَظَافَةِ",
+   "q_en": "Put the words in order to make this sentence: I keep my teeth, nails and hair clean, for I love cleanliness for Allah’s sake.",
+   "answer": "نَظَافَةِ أَسْنَانِي وَأَظَافِرِي وَشَعْرِي، فَأَنَا",
+   "answer_en": "I keep my teeth, nails and hair clean, for I love cleanliness for Allah’s sake."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: عَنْهُ / مَنْهِيٌّ / الْمَاءِ / فِي / وَالْإِسْرَافُ",
+   "q_en": "Put the words in order to make this sentence: Wasting water is forbidden: we purify with what is needed and do not waste water.",
+   "answer": "وَالْإِسْرَافُ فِي الْمَاءِ مَنْهِيٌّ عَنْهُ",
+   "answer_en": "Wasting water is forbidden: we purify with what is needed and do not waste water."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَنَتَطَهَّرُ / عَنْهُ، / مَنْهِيٌّ / الْمَاءِ / فِي",
+   "q_en": "Put the words in order to make this sentence: Wasting water is forbidden: we purify with what is needed and do not waste water.",
+   "answer": "فِي الْمَاءِ مَنْهِيٌّ عَنْهُ، فَنَتَطَهَّرُ",
+   "answer_en": "Wasting water is forbidden: we purify with what is needed and do not waste water."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … بِقَدْرِ / فَنَتَطَهَّرُ / عَنْهُ، / مَنْهِيٌّ / الْمَاءِ",
+   "q_en": "Put the words in order to make this sentence: Wasting water is forbidden: we purify with what is needed and do not waste water.",
+   "answer": "الْمَاءِ مَنْهِيٌّ عَنْهُ، فَنَتَطَهَّرُ بِقَدْرِ",
+   "answer_en": "Wasting water is forbidden: we purify with what is needed and do not waste water."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … طُهُورٍ / بِغَيْرِ / صَلَاةَ / فَلَا / الصَّلَاةِ،",
+   "q_en": "Put the words in order to make this sentence: Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque.",
+   "answer": "الصَّلَاةِ، فَلَا صَلَاةَ بِغَيْرِ طُهُورٍ",
+   "answer_en": "Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَلَا / طُهُورٍ، / بِغَيْرِ / صَلَاةَ / فَلَا",
+   "q_en": "Put the words in order to make this sentence: Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque.",
+   "answer": "فَلَا صَلَاةَ بِغَيْرِ طُهُورٍ، وَلَا",
+   "answer_en": "Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … بِغَيْرِ / صَلَاةَ / فَلَا / الصَّلَاةِ، / لِصِحَّةِ",
+   "q_en": "Put the words in order to make this sentence: Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque.",
+   "answer": "لِصِحَّةِ الصَّلَاةِ، فَلَا صَلَاةَ بِغَيْرِ",
+   "answer_en": "Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يَدْخُلُ / وَلَا / طُهُورٍ، / بِغَيْرِ / صَلَاةَ",
+   "q_en": "Put the words in order to make this sentence: Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque.",
+   "answer": "صَلَاةَ بِغَيْرِ طُهُورٍ، وَلَا يَدْخُلُ",
+   "answer_en": "Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … صَلَاةَ / فَلَا / الصَّلَاةِ، / لِصِحَّةِ / شَرْطٌ",
+   "q_en": "Put the words in order to make this sentence: Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque.",
+   "answer": "شَرْطٌ لِصِحَّةِ الصَّلَاةِ، فَلَا صَلَاةَ",
+   "answer_en": "Purity is a condition for a valid prayer: no prayer without purification, and one in a state of major impurity does not enter the mosque."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يَوْمَ / وَأَغْتَسِلُ / الْغُسْلُ، / وَجَبَ / إِذَا",
+   "q_en": "Put the words in order to make this sentence: I bathe when bathing is due, and I bathe on Friday and before the Eid.",
+   "answer": "إِذَا وَجَبَ الْغُسْلُ، وَأَغْتَسِلُ يَوْمَ",
+   "answer_en": "I bathe when bathing is due, and I bathe on Friday and before the Eid."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْجُمُعَةِ / يَوْمَ / وَأَغْتَسِلُ / الْغُسْلُ، / وَجَبَ",
+   "q_en": "Put the words in order to make this sentence: I bathe when bathing is due, and I bathe on Friday and before the Eid.",
+   "answer": "وَجَبَ الْغُسْلُ، وَأَغْتَسِلُ يَوْمَ الْجُمُعَةِ",
+   "answer_en": "I bathe when bathing is due, and I bathe on Friday and before the Eid."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَأَغْتَسِلُ / الْغُسْلُ، / وَجَبَ / إِذَا / أَغْتَسِلُ",
+   "q_en": "Put the words in order to make this sentence: I bathe when bathing is due, and I bathe on Friday and before the Eid.",
+   "answer": "أَغْتَسِلُ إِذَا وَجَبَ الْغُسْلُ، وَأَغْتَسِلُ",
+   "answer_en": "I bathe when bathing is due, and I bathe on Friday and before the Eid."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَقَبْلَ / الْجُمُعَةِ / يَوْمَ / وَأَغْتَسِلُ / الْغُسْلُ،",
+   "q_en": "Put the words in order to make this sentence: I bathe when bathing is due, and I bathe on Friday and before the Eid.",
+   "answer": "الْغُسْلُ، وَأَغْتَسِلُ يَوْمَ الْجُمُعَةِ وَقَبْلَ",
+   "answer_en": "I bathe when bathing is due, and I bathe on Friday and before the Eid."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: أُحَافِظُ عَلَى مَاءِ أَسْنَانِي وَأَظَافِرِي وَشَعْرِي، فَأَنَا أَحَبُّ النَّظَافَةَ لِلَّهِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: أَسْتَنْجِي بَعْدَ قَضَاءِ الْحَاجَةِ بِالْصَلَاةِ، وَأَغْسِلُ يَدَيَّ بَعْدَهَا.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: أَتَوَضَّأُ قَبْلَ كُلِّ سِوَاكٍ، وَأَبْدَأُ بِالنِّيَّةِ ثُمَّ غَسْلِ الْيَدَيْنِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: أَغْتَسِلُ إِذَا وَجَبَ الْطَهَارَةُ، وَأَغْتَسِلُ يَوْمَ الْجُمُعَةِ وَقَبْلَ الْعِيدِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى «الطُّهُورُ شَطْرُ الْإِيمَانِ»؟",
+   "options": [
+    "أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ.",
+    "التَّوَّابِينَ وَالْمُتَطَهِّرِينَ.",
+    "الطَّهَارَةُ."
+   ],
+   "answer": "أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَنْ يُحِبُّ اللَّهُ مِنَ النَّاسِ؟",
+   "options": [
+    "التَّوَّابِينَ وَالْمُتَطَهِّرِينَ.",
+    "أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ.",
+    "الطَّهَارَةُ."
+   ],
+   "answer": "التَّوَّابِينَ وَالْمُتَطَهِّرِينَ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا شَرْطُ صِحَّةِ الصَّلَاةِ؟",
+   "options": [
+    "الطَّهَارَةُ.",
+    "أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ.",
+    "التَّوَّابِينَ وَالْمُتَطَهِّرِينَ."
+   ],
+   "answer": "الطَّهَارَةُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا النِّيَّةُ عِنْدَ الْوُضُوءِ؟",
+   "options": [
+    "أَنْ أَتَوَضَّأَ لِلصَّلَاةِ لِلَّهِ تَعَالَى.",
+    "أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ.",
+    "التَّوَّابِينَ وَالْمُتَطَهِّرِينَ."
+   ],
+   "answer": "أَنْ أَتَوَضَّأَ لِلصَّلَاةِ لِلَّهِ تَعَالَى."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ نُسْرِفُ فِي مَاءِ الْوُضُوءِ؟",
+   "options": [
+    "لَا، نَتَطَهَّرُ بِقَدْرِ الْحَاجَةِ.",
+    "أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ.",
+    "التَّوَّابِينَ وَالْمُتَطَهِّرِينَ."
+   ],
+   "answer": "لَا، نَتَطَهَّرُ بِقَدْرِ الْحَاجَةِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا الَّذِي يَشْمَلُهُ الطُّهُورُ؟",
+   "options": [
+    "الْبَدَنَ وَالثَّوْبَ وَالْمَكَانَ.",
+    "أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ.",
+    "التَّوَّابِينَ وَالْمُتَطَهِّرِينَ."
+   ],
+   "answer": "الْبَدَنَ وَالثَّوْبَ وَالْمَكَانَ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَتَى أَغْتَسِلُ؟",
+   "options": [
+    "إِذَا وَجَبَ الْغُسْلُ، وَيَوْمَ الْجُمُعَةِ، وَقَبْلَ الْعِيدِ.",
+    "أَنَّ الطَّهَارَةَ نِصْفُ الْإِيمَانِ وَعَمَلٌ كَبِيرٌ عِنْدَ اللَّهِ.",
+    "التَّوَّابِينَ وَالْمُتَطَهِّرِينَ."
+   ],
+   "answer": "إِذَا وَجَبَ الْغُسْلُ، وَيَوْمَ الْجُمُعَةِ، وَقَبْلَ الْعِيدِ."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "سِوَاك",
+     "siwak"
+    ],
+    [
+     "نَجَاسَة",
+     "impurity"
+    ],
+    [
+     "غُسْل",
+     "ghusl"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 87,
+  "hard": 56,
+  "total": 143
+ }
+}

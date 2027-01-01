@@ -1,0 +1,1077 @@
+{
+ "lesson": 2,
+ "title_ar": "اللَّهُ رَبِّي وَخَالِقِي",
+ "title_en": "Allah Is My Lord and My Creator",
+ "words": [
+  {
+   "ar": "رَبّ",
+   "en": "Lord"
+  },
+  {
+   "ar": "خَالِق",
+   "en": "Creator"
+  },
+  {
+   "ar": "مَالِك",
+   "en": "Owner"
+  },
+  {
+   "ar": "مُدَبِّر",
+   "en": "Manager of all affairs"
+  },
+  {
+   "ar": "رِزْق",
+   "en": "provision"
+  },
+  {
+   "ar": "نِعْمَة",
+   "en": "blessing"
+  },
+  {
+   "ar": "شُكْر",
+   "en": "gratitude"
+  },
+  {
+   "ar": "دُعَاء",
+   "en": "supplication"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Lord»؟",
+   "options": [
+    "رَبّ",
+    "خَالِق",
+    "مَالِك"
+   ],
+   "answer": "رَبّ"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Creator»؟",
+   "options": [
+    "خَالِق",
+    "مَالِك",
+    "مُدَبِّر"
+   ],
+   "answer": "خَالِق"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Owner»؟",
+   "options": [
+    "مَالِك",
+    "مُدَبِّر",
+    "رِزْق"
+   ],
+   "answer": "مَالِك"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Manager of all affairs»؟",
+   "options": [
+    "مُدَبِّر",
+    "رِزْق",
+    "نِعْمَة"
+   ],
+   "answer": "مُدَبِّر"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «provision»؟",
+   "options": [
+    "رِزْق",
+    "نِعْمَة",
+    "شُكْر"
+   ],
+   "answer": "رِزْق"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «blessing»؟",
+   "options": [
+    "نِعْمَة",
+    "شُكْر",
+    "دُعَاء"
+   ],
+   "answer": "نِعْمَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «gratitude»؟",
+   "options": [
+    "شُكْر",
+    "دُعَاء",
+    "رَبّ"
+   ],
+   "answer": "شُكْر"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «supplication»؟",
+   "options": [
+    "دُعَاء",
+    "رَبّ",
+    "خَالِق"
+   ],
+   "answer": "دُعَاء"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَبّ» هُوَ Lord",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَبّ» هُوَ Creator",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَالِق» هُوَ Creator",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَالِق» هُوَ Owner",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَالِك» هُوَ Owner",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَالِك» هُوَ Manager of all affairs",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مُدَبِّر» هُوَ Manager of all affairs",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مُدَبِّر» هُوَ provision",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رِزْق» هُوَ provision",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رِزْق» هُوَ blessing",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نِعْمَة» هُوَ blessing",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نِعْمَة» هُوَ gratitude",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «شُكْر» هُوَ gratitude",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «شُكْر» هُوَ supplication",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «دُعَاء» هُوَ supplication",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «دُعَاء» هُوَ Lord",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …بّ  (Lord)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَ…  (Lord)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …الِق  (Creator)",
+   "answer": "خ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَ…لِق  (Creator)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَا…ق  (Creator)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَالِ…  (Creator)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …الِك  (Owner)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَ…لِك  (Owner)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَا…ك  (Owner)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَالِ…  (Owner)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …دَبِّر  (Manager of all affairs)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مُ…بِّر  (Manager of all affairs)",
+   "answer": "د",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مُدَ…ر  (Manager of all affairs)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مُدَبِّ…  (Manager of all affairs)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …زْق  (provision)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رِ…ق  (provision)",
+   "answer": "ز",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رِزْ…  (provision)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …عْمَة  (blessing)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نِ…مَة  (blessing)",
+   "answer": "ع",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نِعْ…ة  (blessing)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نِعْمَ…  (blessing)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …كْر  (gratitude)",
+   "answer": "ش",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شُ…ر  (gratitude)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شُكْ…  (gratitude)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …عَاء  (supplication)",
+   "answer": "د",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ دُ…اء  (supplication)",
+   "answer": "ع",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ دُعَ…ء  (supplication)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ دُعَا…  (supplication)",
+   "answer": "ء",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رَبّ»؟",
+   "options": [
+    "Lord",
+    "Creator",
+    "Owner"
+   ],
+   "answer": "Lord"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «خَالِق»؟",
+   "options": [
+    "Creator",
+    "Owner",
+    "Manager of all affairs"
+   ],
+   "answer": "Creator"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «مَالِك»؟",
+   "options": [
+    "Owner",
+    "Manager of all affairs",
+    "provision"
+   ],
+   "answer": "Owner"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «مُدَبِّر»؟",
+   "options": [
+    "Manager of all affairs",
+    "provision",
+    "blessing"
+   ],
+   "answer": "Manager of all affairs"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رِزْق»؟",
+   "options": [
+    "provision",
+    "blessing",
+    "gratitude"
+   ],
+   "answer": "provision"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «نِعْمَة»؟",
+   "options": [
+    "blessing",
+    "gratitude",
+    "supplication"
+   ],
+   "answer": "blessing"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «شُكْر»؟",
+   "options": [
+    "gratitude",
+    "supplication",
+    "Lord"
+   ],
+   "answer": "gratitude"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «دُعَاء»؟",
+   "options": [
+    "supplication",
+    "Lord",
+    "Creator"
+   ],
+   "answer": "supplication"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «رَبّ»؟",
+   "options": [
+    "ر",
+    "خ",
+    "م"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «خَالِق»؟",
+   "options": [
+    "خ",
+    "م",
+    "م"
+   ],
+   "answer": "خ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مُدَبِّر»؟",
+   "options": [
+    "م",
+    "ر",
+    "ن"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «رِزْق»؟",
+   "options": [
+    "ر",
+    "ن",
+    "ش"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نِعْمَة»؟",
+   "options": [
+    "ن",
+    "ش",
+    "د"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «شُكْر»؟",
+   "options": [
+    "ش",
+    "د",
+    "ر"
+   ],
+   "answer": "ش"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «دُعَاء»؟",
+   "options": [
+    "د",
+    "ر",
+    "خ"
+   ],
+   "answer": "د"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «رَبّ»؟",
+   "options": [
+    "ب",
+    "ق",
+    "ك"
+   ],
+   "answer": "ب"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «خَالِق»؟",
+   "options": [
+    "ق",
+    "ك",
+    "ر"
+   ],
+   "answer": "ق"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «مَالِك»؟",
+   "options": [
+    "ك",
+    "ر",
+    "ق"
+   ],
+   "answer": "ك"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «مُدَبِّر»؟",
+   "options": [
+    "ر",
+    "ق",
+    "ة"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «رِزْق»؟",
+   "options": [
+    "ق",
+    "ة",
+    "ر"
+   ],
+   "answer": "ق"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «نِعْمَة»؟",
+   "options": [
+    "ة",
+    "ر",
+    "ء"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «نِعْمَة»؟",
+   "options": [
+    "4",
+    "2",
+    "3"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «شُكْر»؟",
+   "options": [
+    "ر",
+    "ء",
+    "ب"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «شُكْر»؟",
+   "options": [
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «دُعَاء»؟",
+   "options": [
+    "ء",
+    "ب",
+    "ق"
+   ],
+   "answer": "ء"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رَبّ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «خَالِق» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «مَالِك» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «مُدَبِّر» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رِزْق» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «نِعْمَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «شُكْر» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «دُعَاء» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "fill",
+   "level": "easy",
+   "q": "______ الْمَالِكُ الْمُدَبِّرُ الَّذِي يَرْزُقُ وَيَحْفَظُ.",
+   "q_en": "Complete the sentence: The One who creates, owns and manages, who gives and protects.",
+   "answer": "الْخَالِقُ",
+   "answer_en": "Creator"
+  },
+  {
+   "type": "fill",
+   "level": "easy",
+   "q": "لَا، اللَّهُ وَحْدَهُ ______.",
+   "q_en": "Complete the sentence: No. Allah alone is the ______.",
+   "answer": "الْخَالِقُ",
+   "answer_en": "Creator"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَكْمِلْ: الْخَالِقُ ______ الْمُدَبِّرُ الَّذِي يَرْزُقُ وَيَحْفَظُ.",
+   "options": [
+    "مَالِك",
+    "مُدَبِّر",
+    "رِزْق"
+   ],
+   "answer": "مَالِك"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رَبّ / خَالِق / مَالِك / عِبَادَة)",
+   "options": [
+    "رَبّ",
+    "خَالِق",
+    "مَالِك",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (خَالِق / مَالِك / مُدَبِّر / خَلَقَ)",
+   "options": [
+    "خَالِق",
+    "مَالِك",
+    "مُدَبِّر",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مَالِك / مُدَبِّر / رِزْق / غَايَة)",
+   "options": [
+    "مَالِك",
+    "مُدَبِّر",
+    "رِزْق",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مُدَبِّر / رِزْق / نِعْمَة / نِيَّة)",
+   "options": [
+    "مُدَبِّر",
+    "رِزْق",
+    "نِعْمَة",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رِزْق / نِعْمَة / شُكْر / قَلْب)",
+   "options": [
+    "رِزْق",
+    "نِعْمَة",
+    "شُكْر",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نِعْمَة / شُكْر / دُعَاء / لِسَان)",
+   "options": [
+    "نِعْمَة",
+    "شُكْر",
+    "دُعَاء",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (شُكْر / دُعَاء / رَبّ / جَوَارِح)",
+   "options": [
+    "شُكْر",
+    "دُعَاء",
+    "رَبّ",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (دُعَاء / رَبّ / خَالِق / بِسْمَة)",
+   "options": [
+    "دُعَاء",
+    "رَبّ",
+    "خَالِق",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "رَبّ",
+     "Lord"
+    ],
+    [
+     "خَالِق",
+     "Creator"
+    ],
+    [
+     "مَالِك",
+     "Owner"
+    ],
+    [
+     "مُدَبِّر",
+     "Manager of all affairs"
+    ],
+    [
+     "رِزْق",
+     "provision"
+    ]
+   ]
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "فَالرَّبُّ هُوَ ______ الْمَالِكُ الْمُدَبِّرُ، الَّذِي يَرْزُقُ وَيَشْفِي وَيَحْفَظُ، وَلَا يَشْرَكُهُ فِي ذَلِكَ أَحَدٌ.",
+   "q_en": "Complete the sentence: The Lord is the One who creates, owns and manages. He gives, heals and protects, and no one shares this with Him.",
+   "answer": "الْخَالِقُ",
+   "answer_en": "Creator"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: فَالرَّبُّ هُوَ ______ الْمَالِكُ الْمُدَبِّرُ، الَّذِي يَرْزُقُ وَيَشْفِي وَيَحْفَظُ، وَلَا يَشْرَكُهُ فِي ذَلِكَ أَحَدٌ.",
+   "options": [
+    "خَالِق",
+    "مَالِك",
+    "مُدَبِّر"
+   ],
+   "answer": "خَالِق"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: الْمُدَبِّرُ / الْمَالِكُ / الْخَالِقُ / هُوَ / فَالرَّبُّ",
+   "q_en": "Put the words in order to make this sentence: The Lord is the One who creates, owns and manages. He gives, heals and protects, and no one shares this with Him.",
+   "answer": "فَالرَّبُّ هُوَ الْخَالِقُ الْمَالِكُ الْمُدَبِّرُ",
+   "answer_en": "The Lord is the One who creates, owns and manages. He gives, heals and protects, and no one shares this with Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الَّذِي / الْمُدَبِّرُ، / الْمَالِكُ / الْخَالِقُ / هُوَ",
+   "q_en": "Put the words in order to make this sentence: The Lord is the One who creates, owns and manages. He gives, heals and protects, and no one shares this with Him.",
+   "answer": "هُوَ الْخَالِقُ الْمَالِكُ الْمُدَبِّرُ، الَّذِي",
+   "answer_en": "The Lord is the One who creates, owns and manages. He gives, heals and protects, and no one shares this with Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يَرْزُقُ / الَّذِي / الْمُدَبِّرُ، / الْمَالِكُ / الْخَالِقُ",
+   "q_en": "Put the words in order to make this sentence: The Lord is the One who creates, owns and manages. He gives, heals and protects, and no one shares this with Him.",
+   "answer": "الْخَالِقُ الْمَالِكُ الْمُدَبِّرُ، الَّذِي يَرْزُقُ",
+   "answer_en": "The Lord is the One who creates, owns and manages. He gives, heals and protects, and no one shares this with Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَيَشْفِي / يَرْزُقُ / الَّذِي / الْمُدَبِّرُ، / الْمَالِكُ",
+   "q_en": "Put the words in order to make this sentence: The Lord is the One who creates, owns and manages. He gives, heals and protects, and no one shares this with Him.",
+   "answer": "الْمَالِكُ الْمُدَبِّرُ، الَّذِي يَرْزُقُ وَيَشْفِي",
+   "answer_en": "The Lord is the One who creates, owns and manages. He gives, heals and protects, and no one shares this with Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: يَرْزُقُ / الَّذِي / الْمُدَبِّرُ / الْمَالِكُ / الْخَالِقُ",
+   "q_en": "Put the words in order to make this sentence: The One who creates, owns and manages, who gives and protects.",
+   "answer": "الْخَالِقُ الْمَالِكُ الْمُدَبِّرُ الَّذِي يَرْزُقُ",
+   "answer_en": "The One who creates, owns and manages, who gives and protects."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَيَحْفَظُ / يَرْزُقُ / الَّذِي / الْمُدَبِّرُ / الْمَالِكُ",
+   "q_en": "Put the words in order to make this sentence: The One who creates, owns and manages, who gives and protects.",
+   "answer": "الْمَالِكُ الْمُدَبِّرُ الَّذِي يَرْزُقُ وَيَحْفَظُ",
+   "answer_en": "The One who creates, owns and manages, who gives and protects."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَيَحْفَظُ / وَيَشْفِي / يَرْزُقُ / الَّذِي / الْمُدَبِّرُ،",
+   "q_en": "Put the words in order to make this sentence: The Lord is the One who creates, owns and manages. He gives, heals and protects, and no one shares this with Him.",
+   "answer": "الْمُدَبِّرُ، الَّذِي يَرْزُقُ وَيَشْفِي وَيَحْفَظُ",
+   "answer_en": "The Lord is the One who creates, owns and manages. He gives, heals and protects, and no one shares this with Him."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَنْ رَبُّكَ؟",
+   "options": [
+    "رَبِّيَ اللَّهُ الَّذِي خَلَقَنِي وَخَلَقَ كُلَّ شَيْءٍ.",
+    "الْخَالِقُ الْمَالِكُ الْمُدَبِّرُ الَّذِي يَرْزُقُ وَيَحْفَظُ.",
+    "بِخَلْقِهِ، وَبِكِتَابِهِ الْقُرْآنِ، وَبِأَنْبِيَائِهِ."
+   ],
+   "answer": "رَبِّيَ اللَّهُ الَّذِي خَلَقَنِي وَخَلَقَ كُلَّ شَيْءٍ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى الرَّبِّ؟",
+   "options": [
+    "الْخَالِقُ الْمَالِكُ الْمُدَبِّرُ الَّذِي يَرْزُقُ وَيَحْفَظُ.",
+    "رَبِّيَ اللَّهُ الَّذِي خَلَقَنِي وَخَلَقَ كُلَّ شَيْءٍ.",
+    "بِخَلْقِهِ، وَبِكِتَابِهِ الْقُرْآنِ، وَبِأَنْبِيَائِهِ."
+   ],
+   "answer": "الْخَالِقُ الْمَالِكُ الْمُدَبِّرُ الَّذِي يَرْزُقُ وَيَحْفَظُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "اذْكُرْ ثَلَاثَةَ أَشْيَاءَ أَعْرِفُ بِهَا رَبِّي.",
+   "options": [
+    "بِخَلْقِهِ، وَبِكِتَابِهِ الْقُرْآنِ، وَبِأَنْبِيَائِهِ.",
+    "رَبِّيَ اللَّهُ الَّذِي خَلَقَنِي وَخَلَقَ كُلَّ شَيْءٍ.",
+    "الْخَالِقُ الْمَالِكُ الْمُدَبِّرُ الَّذِي يَرْزُقُ وَيَحْفَظُ."
+   ],
+   "answer": "بِخَلْقِهِ، وَبِكِتَابِهِ الْقُرْآنِ، وَبِأَنْبِيَائِهِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ يَخْلُقُ أَحَدٌ غَيْرُ اللَّهِ؟",
+   "options": [
+    "لَا، اللَّهُ وَحْدَهُ الْخَالِقُ.",
+    "رَبِّيَ اللَّهُ الَّذِي خَلَقَنِي وَخَلَقَ كُلَّ شَيْءٍ.",
+    "الْخَالِقُ الْمَالِكُ الْمُدَبِّرُ الَّذِي يَرْزُقُ وَيَحْفَظُ."
+   ],
+   "answer": "لَا، اللَّهُ وَحْدَهُ الْخَالِقُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "لِمَاذَا لَا نَسْأَلُ غَيْرَ اللَّهِ فِي حَاجَاتِنَا؟",
+   "options": [
+    "لِأَنَّهُ وَحْدَهُ الَّذِي يَرْزُقُ وَيَشْفِي وَيَحْفَظُ.",
+    "رَبِّيَ اللَّهُ الَّذِي خَلَقَنِي وَخَلَقَ كُلَّ شَيْءٍ.",
+    "الْخَالِقُ الْمَالِكُ الْمُدَبِّرُ الَّذِي يَرْزُقُ وَيَحْفَظُ."
+   ],
+   "answer": "لِأَنَّهُ وَحْدَهُ الَّذِي يَرْزُقُ وَيَشْفِي وَيَحْفَظُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا الَّذِي نَفْعَلُهُ إِذَا أَنْعَمَ اللَّهُ عَلَيْنَا بِنِعْمَةٍ؟",
+   "options": [
+    "نَشْكُرُهُ، فَيَزِيدُنَا.",
+    "رَبِّيَ اللَّهُ الَّذِي خَلَقَنِي وَخَلَقَ كُلَّ شَيْءٍ.",
+    "الْخَالِقُ الْمَالِكُ الْمُدَبِّرُ الَّذِي يَرْزُقُ وَيَحْفَظُ."
+   ],
+   "answer": "نَشْكُرُهُ، فَيَزِيدُنَا."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا أَعْظَمُ شَيْءٍ نَفْعَلُهُ لِأَجْلِ رَبِّنَا؟",
+   "options": [
+    "أَنْ نَعْبُدَهُ وَلَا نُشْرِكَ بِهِ شَيْئًا.",
+    "رَبِّيَ اللَّهُ الَّذِي خَلَقَنِي وَخَلَقَ كُلَّ شَيْءٍ.",
+    "الْخَالِقُ الْمَالِكُ الْمُدَبِّرُ الَّذِي يَرْزُقُ وَيَحْفَظُ."
+   ],
+   "answer": "أَنْ نَعْبُدَهُ وَلَا نُشْرِكَ بِهِ شَيْئًا."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا الذِّكْرُ الَّذِي نَقُولُهُ فِي الصَّبَاحِ لِنُظْهِرَ رِضَانَا بِرَبِّنَا؟",
+   "options": [
+    "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ نَبِيًّا.",
+    "رَبِّيَ اللَّهُ الَّذِي خَلَقَنِي وَخَلَقَ كُلَّ شَيْءٍ.",
+    "الْخَالِقُ الْمَالِكُ الْمُدَبِّرُ الَّذِي يَرْزُقُ وَيَحْفَظُ."
+   ],
+   "answer": "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ نَبِيًّا."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "نِعْمَة",
+     "blessing"
+    ],
+    [
+     "شُكْر",
+     "gratitude"
+    ],
+    [
+     "دُعَاء",
+     "supplication"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 97,
+  "hard": 22,
+  "total": 119
+ }
+}

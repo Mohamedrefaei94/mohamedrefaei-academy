@@ -1,0 +1,1108 @@
+{
+ "lesson": 10,
+ "title_ar": "الْإِيمَانُ بِالْيَوْمِ الْآخِرِ: الْجَنَّةُ وَالنَّارُ",
+ "title_en": "Belief in the Last Day: Paradise and the Fire",
+ "words": [
+  {
+   "ar": "يَوْم",
+   "en": "day"
+  },
+  {
+   "ar": "بَعْث",
+   "en": "resurrection"
+  },
+  {
+   "ar": "حِسَاب",
+   "en": "reckoning"
+  },
+  {
+   "ar": "مِيزَان",
+   "en": "scale"
+  },
+  {
+   "ar": "جَنَّة",
+   "en": "Paradise"
+  },
+  {
+   "ar": "نَار",
+   "en": "Fire"
+  },
+  {
+   "ar": "صِرَاط",
+   "en": "path"
+  },
+  {
+   "ar": "أَجْر",
+   "en": "reward"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «day»؟",
+   "options": [
+    "يَوْم",
+    "بَعْث",
+    "حِسَاب"
+   ],
+   "answer": "يَوْم"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «resurrection»؟",
+   "options": [
+    "بَعْث",
+    "حِسَاب",
+    "مِيزَان"
+   ],
+   "answer": "بَعْث"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «reckoning»؟",
+   "options": [
+    "حِسَاب",
+    "مِيزَان",
+    "جَنَّة"
+   ],
+   "answer": "حِسَاب"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «scale»؟",
+   "options": [
+    "مِيزَان",
+    "جَنَّة",
+    "نَار"
+   ],
+   "answer": "مِيزَان"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Paradise»؟",
+   "options": [
+    "جَنَّة",
+    "نَار",
+    "صِرَاط"
+   ],
+   "answer": "جَنَّة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Fire»؟",
+   "options": [
+    "نَار",
+    "صِرَاط",
+    "أَجْر"
+   ],
+   "answer": "نَار"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «path»؟",
+   "options": [
+    "صِرَاط",
+    "أَجْر",
+    "يَوْم"
+   ],
+   "answer": "صِرَاط"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «reward»؟",
+   "options": [
+    "أَجْر",
+    "يَوْم",
+    "بَعْث"
+   ],
+   "answer": "أَجْر"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «يَوْم» هُوَ day",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «يَوْم» هُوَ resurrection",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «بَعْث» هُوَ resurrection",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «بَعْث» هُوَ reckoning",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «حِسَاب» هُوَ reckoning",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «حِسَاب» هُوَ scale",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مِيزَان» هُوَ scale",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مِيزَان» هُوَ Paradise",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «جَنَّة» هُوَ Paradise",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «جَنَّة» هُوَ Fire",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَار» هُوَ Fire",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَار» هُوَ path",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صِرَاط» هُوَ path",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صِرَاط» هُوَ reward",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «أَجْر» هُوَ reward",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «أَجْر» هُوَ day",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …وْم  (day)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَ…م  (day)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَوْ…  (day)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …عْث  (resurrection)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ بَ…ث  (resurrection)",
+   "answer": "ع",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ بَعْ…  (resurrection)",
+   "answer": "ث",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …سَاب  (reckoning)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ حِ…اب  (reckoning)",
+   "answer": "س",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ حِسَ…ب  (reckoning)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ حِسَا…  (reckoning)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …نَّة  (Paradise)",
+   "answer": "ج",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ جَ…ة  (Paradise)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ جَنَّ…  (Paradise)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ار  (Fire)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَ…ر  (Fire)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَا…  (Fire)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …رَاط  (path)",
+   "answer": "ص",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صِ…اط  (path)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صِرَ…ط  (path)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صِرَا…  (path)",
+   "answer": "ط",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …جْر  (reward)",
+   "answer": "أ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أَ…ر  (reward)",
+   "answer": "ج",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أَجْ…  (reward)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «يَوْم»؟",
+   "options": [
+    "day",
+    "resurrection",
+    "reckoning"
+   ],
+   "answer": "day"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «بَعْث»؟",
+   "options": [
+    "resurrection",
+    "reckoning",
+    "scale"
+   ],
+   "answer": "resurrection"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «حِسَاب»؟",
+   "options": [
+    "reckoning",
+    "scale",
+    "Paradise"
+   ],
+   "answer": "reckoning"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «مِيزَان»؟",
+   "options": [
+    "scale",
+    "Paradise",
+    "Fire"
+   ],
+   "answer": "scale"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «جَنَّة»؟",
+   "options": [
+    "Paradise",
+    "Fire",
+    "path"
+   ],
+   "answer": "Paradise"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «نَار»؟",
+   "options": [
+    "Fire",
+    "path",
+    "reward"
+   ],
+   "answer": "Fire"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «صِرَاط»؟",
+   "options": [
+    "path",
+    "reward",
+    "day"
+   ],
+   "answer": "path"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «أَجْر»؟",
+   "options": [
+    "reward",
+    "day",
+    "resurrection"
+   ],
+   "answer": "reward"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «يَوْم»؟",
+   "options": [
+    "ي",
+    "ب",
+    "ح"
+   ],
+   "answer": "ي"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «بَعْث»؟",
+   "options": [
+    "ب",
+    "ح",
+    "م"
+   ],
+   "answer": "ب"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «حِسَاب»؟",
+   "options": [
+    "ح",
+    "م",
+    "ج"
+   ],
+   "answer": "ح"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مِيزَان»؟",
+   "options": [
+    "م",
+    "ج",
+    "ن"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «جَنَّة»؟",
+   "options": [
+    "ج",
+    "ن",
+    "ص"
+   ],
+   "answer": "ج"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نَار»؟",
+   "options": [
+    "ن",
+    "ص",
+    "أ"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «صِرَاط»؟",
+   "options": [
+    "ص",
+    "أ",
+    "ي"
+   ],
+   "answer": "ص"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «أَجْر»؟",
+   "options": [
+    "أ",
+    "ي",
+    "ب"
+   ],
+   "answer": "أ"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «يَوْم»؟",
+   "options": [
+    "م",
+    "ث",
+    "ب"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «يَوْم»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «بَعْث»؟",
+   "options": [
+    "ث",
+    "ب",
+    "ن"
+   ],
+   "answer": "ث"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «بَعْث»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «حِسَاب»؟",
+   "options": [
+    "ب",
+    "ن",
+    "ة"
+   ],
+   "answer": "ب"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «حِسَاب»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «مِيزَان»؟",
+   "options": [
+    "ن",
+    "ة",
+    "ر"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «مِيزَان»؟",
+   "options": [
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «جَنَّة»؟",
+   "options": [
+    "ة",
+    "ر",
+    "ط"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «صِرَاط»؟",
+   "options": [
+    "ط",
+    "ر",
+    "م"
+   ],
+   "answer": "ط"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «أَجْر»؟",
+   "options": [
+    "ر",
+    "م",
+    "ث"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «يَوْم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «بَعْث» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «حِسَاب» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «مِيزَان» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «جَنَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «نَار» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «صِرَاط» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «أَجْر» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "fill",
+   "level": "easy",
+   "q": "______ الْقِيَامَةِ، يَبْعَثُ اللَّهُ فِيهِ النَّاسَ لِيُحَاسِبَهُمْ.",
+   "q_en": "Complete the sentence: The ______ of Resurrection, when Allah raises people to hold them to account.",
+   "answer": "يَوْمُ",
+   "answer_en": "day"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (يَوْم / بَعْث / حِسَاب / عِبَادَة)",
+   "options": [
+    "يَوْم",
+    "بَعْث",
+    "حِسَاب",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (بَعْث / حِسَاب / مِيزَان / خَلَقَ)",
+   "options": [
+    "بَعْث",
+    "حِسَاب",
+    "مِيزَان",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (حِسَاب / مِيزَان / جَنَّة / غَايَة)",
+   "options": [
+    "حِسَاب",
+    "مِيزَان",
+    "جَنَّة",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مِيزَان / جَنَّة / نَار / نِيَّة)",
+   "options": [
+    "مِيزَان",
+    "جَنَّة",
+    "نَار",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (جَنَّة / نَار / صِرَاط / قَلْب)",
+   "options": [
+    "جَنَّة",
+    "نَار",
+    "صِرَاط",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نَار / صِرَاط / أَجْر / لِسَان)",
+   "options": [
+    "نَار",
+    "صِرَاط",
+    "أَجْر",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (صِرَاط / أَجْر / يَوْم / جَوَارِح)",
+   "options": [
+    "صِرَاط",
+    "أَجْر",
+    "يَوْم",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (أَجْر / يَوْم / بَعْث / بِسْمَة)",
+   "options": [
+    "أَجْر",
+    "يَوْم",
+    "بَعْث",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "يَوْم",
+     "day"
+    ],
+    [
+     "بَعْث",
+     "resurrection"
+    ],
+    [
+     "حِسَاب",
+     "reckoning"
+    ],
+    [
+     "مِيزَان",
+     "scale"
+    ],
+    [
+     "جَنَّة",
+     "Paradise"
+    ]
+   ]
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …يزَان  (scale)",
+   "answer": "م",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مِ…زَان  (scale)",
+   "answer": "ي",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مِي…ان  (scale)",
+   "answer": "ز",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مِيزَ…ن  (scale)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مِيزَا…  (scale)",
+   "answer": "ن",
+   "level": "hard"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______ الْآخِرُ هُوَ يَوْمُ الْقِيَامَةِ، يَبْعَثُ اللَّهُ فِيهِ النَّاسَ بَعْدَ الْمَوْتِ لِيُحَاسِبَهُمْ عَلَى أَعْمَالِهِمْ.",
+   "q_en": "Complete the sentence: The Last ______ is the Day of Resurrection. Allah will raise people after death to hold them to account for their deeds.",
+   "answer": "الْيَوْمُ",
+   "answer_en": "day"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَالْإِيمَانُ بِ______ الْآخِرِ رُكْنٌ مِنْ أَرْكَانِ الْإِيمَانِ، وَهُوَ الَّذِي يَجْعَلُ الْعَمَلَ الصَّغِيرَ عَظِيمًا عِنْدَ اللَّهِ.",
+   "q_en": "Complete the sentence: Belief in the Last ______ is a pillar of faith. It is what makes a small deed great with Allah.",
+   "answer": "الْيَوْمِ",
+   "answer_en": "day"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______ دَارٌ أَعَدَّهَا اللَّهُ لِلْمُتَّقِينَ، فِيهَا أَنْهَارٌ مِنْ مَاءٍ وَعَسَلٍ وَلَبَنٍ وَخَمْرٍ لَا يُسْكِرُ.",
+   "q_en": "Complete the sentence: ______ is a home Allah prepared for the righteous. In it are rivers of water, honey, milk and a drink that does not intoxicate.",
+   "answer": "الْجَنَّةُ",
+   "answer_en": "Paradise"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَأَهْلُ ______ فِيهَا خَالِدُونَ، لَا يَمْرَضُونَ وَلَا يَكْبُرُونَ وَلَا يَحْزَنُونَ، وَأَعْظَمُ نَعِيمِهَا النَّظَرُ إِلَى اللَّهِ.",
+   "q_en": "Complete the sentence: Its people live forever: they do not fall ill, grow old or grieve, and the greatest joy there is looking at Allah.",
+   "answer": "الْجَنَّةِ",
+   "answer_en": "Paradise"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______ الْآخِرُ هُوَ يَوْمُ الْقِيَامَةِ، يَبْعَثُ اللَّهُ فِيهِ النَّاسَ بَعْدَ الْمَوْتِ لِيُحَاسِبَهُمْ عَلَى أَعْمَالِهِمْ.",
+   "options": [
+    "يَوْم",
+    "بَعْث",
+    "حِسَاب"
+   ],
+   "answer": "يَوْم"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______ دَارٌ أَعَدَّهَا اللَّهُ لِلْمُتَّقِينَ، فِيهَا أَنْهَارٌ مِنْ مَاءٍ وَعَسَلٍ وَلَبَنٍ وَخَمْرٍ لَا يُسْكِرُ.",
+   "options": [
+    "جَنَّة",
+    "نَار",
+    "صِرَاط"
+   ],
+   "answer": "جَنَّة"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: الْقِيَامَةِ / يَوْمُ / هُوَ / الْآخِرُ / الْيَوْمُ",
+   "q_en": "Put the words in order to make this sentence: The Last Day is the Day of Resurrection. Allah will raise people after death to hold them to account for their deeds.",
+   "answer": "الْيَوْمُ الْآخِرُ هُوَ يَوْمُ الْقِيَامَةِ",
+   "answer_en": "The Last Day is the Day of Resurrection. Allah will raise people after death to hold them to account for their deeds."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: مِنْ / رُكْنٌ / الْآخِرِ / بِالْيَوْمِ / وَالْإِيمَانُ",
+   "q_en": "Put the words in order to make this sentence: Belief in the Last Day is a pillar of faith. It is what makes a small deed great with Allah.",
+   "answer": "وَالْإِيمَانُ بِالْيَوْمِ الْآخِرِ رُكْنٌ مِنْ",
+   "answer_en": "Belief in the Last Day is a pillar of faith. It is what makes a small deed great with Allah."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … أَرْكَانِ / مِنْ / رُكْنٌ / الْآخِرِ / بِالْيَوْمِ",
+   "q_en": "Put the words in order to make this sentence: Belief in the Last Day is a pillar of faith. It is what makes a small deed great with Allah.",
+   "answer": "بِالْيَوْمِ الْآخِرِ رُكْنٌ مِنْ أَرْكَانِ",
+   "answer_en": "Belief in the Last Day is a pillar of faith. It is what makes a small deed great with Allah."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: لِلْمُتَّقِينَ / اللَّهُ / أَعَدَّهَا / دَارٌ / الْجَنَّةُ",
+   "q_en": "Put the words in order to make this sentence: Paradise is a home Allah prepared for the righteous. In it are rivers of water, honey, milk and a drink that does not intoxicate.",
+   "answer": "الْجَنَّةُ دَارٌ أَعَدَّهَا اللَّهُ لِلْمُتَّقِينَ",
+   "answer_en": "Paradise is a home Allah prepared for the righteous. In it are rivers of water, honey, milk and a drink that does not intoxicate."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: لَا / خَالِدُونَ، / فِيهَا / الْجَنَّةِ / وَأَهْلُ",
+   "q_en": "Put the words in order to make this sentence: Its people live forever: they do not fall ill, grow old or grieve, and the greatest joy there is looking at Allah.",
+   "answer": "وَأَهْلُ الْجَنَّةِ فِيهَا خَالِدُونَ، لَا",
+   "answer_en": "Its people live forever: they do not fall ill, grow old or grieve, and the greatest joy there is looking at Allah."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يَمْرَضُونَ / لَا / خَالِدُونَ، / فِيهَا / الْجَنَّةِ",
+   "q_en": "Put the words in order to make this sentence: Its people live forever: they do not fall ill, grow old or grieve, and the greatest joy there is looking at Allah.",
+   "answer": "الْجَنَّةِ فِيهَا خَالِدُونَ، لَا يَمْرَضُونَ",
+   "answer_en": "Its people live forever: they do not fall ill, grow old or grieve, and the greatest joy there is looking at Allah."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: بَعْثُ الْقِيَامَةِ، يَبْعَثُ اللَّهُ فِيهِ النَّاسَ لِيُحَاسِبَهُمْ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: الْنَارُ دَارٌ أَعَدَّهَا اللَّهُ لِلْمُتَّقِينَ، فِيهَا أَنْهَارٌ مِنْ مَاءٍ وَعَسَلٍ وَلَبَنٍ وَخَمْرٍ لَا يُسْكِرُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا هُوَ الْيَوْمُ الْآخِرُ؟",
+   "options": [
+    "يَوْمُ الْقِيَامَةِ، يَبْعَثُ اللَّهُ فِيهِ النَّاسَ لِيُحَاسِبَهُمْ.",
+    "اللَّهُ وَحْدَهُ.",
+    "لِلْمُتَّقِينَ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ."
+   ],
+   "answer": "يَوْمُ الْقِيَامَةِ، يَبْعَثُ اللَّهُ فِيهِ النَّاسَ لِيُحَاسِبَهُمْ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَنْ يَعْلَمُ وَقْتَ السَّاعَةِ؟",
+   "options": [
+    "اللَّهُ وَحْدَهُ.",
+    "يَوْمُ الْقِيَامَةِ، يَبْعَثُ اللَّهُ فِيهِ النَّاسَ لِيُحَاسِبَهُمْ.",
+    "لِلْمُتَّقِينَ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ."
+   ],
+   "answer": "اللَّهُ وَحْدَهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "لِمَنْ أَعَدَّ اللَّهُ الْجَنَّةَ؟",
+   "options": [
+    "لِلْمُتَّقِينَ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ.",
+    "يَوْمُ الْقِيَامَةِ، يَبْعَثُ اللَّهُ فِيهِ النَّاسَ لِيُحَاسِبَهُمْ.",
+    "اللَّهُ وَحْدَهُ."
+   ],
+   "answer": "لِلْمُتَّقِينَ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا فِي الْجَنَّةِ؟",
+   "options": [
+    "مَا لَا عَيْنٌ رَأَتْ وَلَا أُذُنٌ سَمِعَتْ، وَأَعْظَمُهُ النَّظَرُ إِلَى اللَّهِ.",
+    "يَوْمُ الْقِيَامَةِ، يَبْعَثُ اللَّهُ فِيهِ النَّاسَ لِيُحَاسِبَهُمْ.",
+    "اللَّهُ وَحْدَهُ."
+   ],
+   "answer": "مَا لَا عَيْنٌ رَأَتْ وَلَا أُذُنٌ سَمِعَتْ، وَأَعْظَمُهُ النَّظَرُ إِلَى اللَّهِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَيْفَ نَنْجُو مِنَ النَّارِ؟",
+   "options": [
+    "بِتَوْحِيدِ اللَّهِ وَالْعَمَلِ الصَّالِحِ وَالتَّوْبَةِ.",
+    "يَوْمُ الْقِيَامَةِ، يَبْعَثُ اللَّهُ فِيهِ النَّاسَ لِيُحَاسِبَهُمْ.",
+    "اللَّهُ وَحْدَهُ."
+   ],
+   "answer": "بِتَوْحِيدِ اللَّهِ وَالْعَمَلِ الصَّالِحِ وَالتَّوْبَةِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ نَقُولُ لِأَحَدٍ إِنَّهُ مِنْ أَهْلِ النَّارِ؟",
+   "options": [
+    "لَا، الْحُكْمُ لِلَّهِ وَحْدَهُ.",
+    "يَوْمُ الْقِيَامَةِ، يَبْعَثُ اللَّهُ فِيهِ النَّاسَ لِيُحَاسِبَهُمْ.",
+    "اللَّهُ وَحْدَهُ."
+   ],
+   "answer": "لَا، الْحُكْمُ لِلَّهِ وَحْدَهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا الْعَمَلُ الصَّغِيرُ الَّذِي يُنْجِينَا؟",
+   "options": [
+    "الصَّدَقَةُ، وَبِرُّ الْوَالِدَيْنِ، وَإِمَاطَةُ الْأَذَى، وَالْكَلِمَةُ الطَّيِّبَةُ.",
+    "يَوْمُ الْقِيَامَةِ، يَبْعَثُ اللَّهُ فِيهِ النَّاسَ لِيُحَاسِبَهُمْ.",
+    "اللَّهُ وَحْدَهُ."
+   ],
+   "answer": "الصَّدَقَةُ، وَبِرُّ الْوَالِدَيْنِ، وَإِمَاطَةُ الْأَذَى، وَالْكَلِمَةُ الطَّيِّبَةُ."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "نَار",
+     "Fire"
+    ],
+    [
+     "صِرَاط",
+     "path"
+    ],
+    [
+     "أَجْر",
+     "reward"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 92,
+  "hard": 31,
+  "total": 123
+ }
+}

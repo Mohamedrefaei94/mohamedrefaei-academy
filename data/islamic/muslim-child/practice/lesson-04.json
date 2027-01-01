@@ -1,0 +1,1087 @@
+{
+ "lesson": 4,
+ "title_ar": "أَسْمَاءُ اللَّهِ: الرَّحْمَنُ الرَّحِيمُ",
+ "title_en": "Allah's Names: The Most Merciful, the Bestower of Mercy",
+ "words": [
+  {
+   "ar": "رَحْمَن",
+   "en": "the Most Merciful"
+  },
+  {
+   "ar": "رَحِيم",
+   "en": "the Bestower of mercy"
+  },
+  {
+   "ar": "رَحْمَة",
+   "en": "mercy"
+  },
+  {
+   "ar": "يَرْحَم",
+   "en": "has mercy"
+  },
+  {
+   "ar": "رَاحِم",
+   "en": "one who shows mercy"
+  },
+  {
+   "ar": "أُمّ",
+   "en": "mother"
+  },
+  {
+   "ar": "دَابَّة",
+   "en": "animal"
+  },
+  {
+   "ar": "هِرَّة",
+   "en": "cat"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «the Most Merciful»؟",
+   "options": [
+    "رَحْمَن",
+    "رَحِيم",
+    "رَحْمَة"
+   ],
+   "answer": "رَحْمَن"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «the Bestower of mercy»؟",
+   "options": [
+    "رَحِيم",
+    "رَحْمَة",
+    "يَرْحَم"
+   ],
+   "answer": "رَحِيم"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «mercy»؟",
+   "options": [
+    "رَحْمَة",
+    "يَرْحَم",
+    "رَاحِم"
+   ],
+   "answer": "رَحْمَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «has mercy»؟",
+   "options": [
+    "يَرْحَم",
+    "رَاحِم",
+    "أُمّ"
+   ],
+   "answer": "يَرْحَم"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «one who shows mercy»؟",
+   "options": [
+    "رَاحِم",
+    "أُمّ",
+    "دَابَّة"
+   ],
+   "answer": "رَاحِم"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «mother»؟",
+   "options": [
+    "أُمّ",
+    "دَابَّة",
+    "هِرَّة"
+   ],
+   "answer": "أُمّ"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «animal»؟",
+   "options": [
+    "دَابَّة",
+    "هِرَّة",
+    "رَحْمَن"
+   ],
+   "answer": "دَابَّة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «cat»؟",
+   "options": [
+    "هِرَّة",
+    "رَحْمَن",
+    "رَحِيم"
+   ],
+   "answer": "هِرَّة"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَحْمَن» هُوَ the Most Merciful",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَحْمَن» هُوَ the Bestower of mercy",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَحِيم» هُوَ the Bestower of mercy",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَحِيم» هُوَ mercy",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَحْمَة» هُوَ mercy",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَحْمَة» هُوَ has mercy",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «يَرْحَم» هُوَ has mercy",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «يَرْحَم» هُوَ one who shows mercy",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَاحِم» هُوَ one who shows mercy",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَاحِم» هُوَ mother",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «أُمّ» هُوَ mother",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «أُمّ» هُوَ animal",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «دَابَّة» هُوَ animal",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «دَابَّة» هُوَ cat",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «هِرَّة» هُوَ cat",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «هِرَّة» هُوَ the Most Merciful",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …حْمَن  (the Most Merciful)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَ…مَن  (the Most Merciful)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحْ…ن  (the Most Merciful)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحْمَ…  (the Most Merciful)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …حِيم  (the Bestower of mercy)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَ…يم  (the Bestower of mercy)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحِ…م  (the Bestower of mercy)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحِي…  (the Bestower of mercy)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …حْمَة  (mercy)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَ…مَة  (mercy)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحْ…ة  (mercy)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحْمَ…  (mercy)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …رْحَم  (has mercy)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَ…حَم  (has mercy)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَرْ…م  (has mercy)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَرْحَ…  (has mercy)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …احِم  (one who shows mercy)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَ…حِم  (one who shows mercy)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَا…م  (one who shows mercy)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَاحِ…  (one who shows mercy)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …مّ  (mother)",
+   "answer": "أ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أُ…  (mother)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ابَّة  (animal)",
+   "answer": "د",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ دَ…بَّة  (animal)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ دَا…ة  (animal)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ دَابَّ…  (animal)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …رَّة  (cat)",
+   "answer": "ه",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ هِ…ة  (cat)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ هِرَّ…  (cat)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رَحْمَن»؟",
+   "options": [
+    "the Most Merciful",
+    "the Bestower of mercy",
+    "mercy"
+   ],
+   "answer": "the Most Merciful"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رَحِيم»؟",
+   "options": [
+    "the Bestower of mercy",
+    "mercy",
+    "has mercy"
+   ],
+   "answer": "the Bestower of mercy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رَحْمَة»؟",
+   "options": [
+    "mercy",
+    "has mercy",
+    "one who shows mercy"
+   ],
+   "answer": "mercy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «يَرْحَم»؟",
+   "options": [
+    "has mercy",
+    "one who shows mercy",
+    "mother"
+   ],
+   "answer": "has mercy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رَاحِم»؟",
+   "options": [
+    "one who shows mercy",
+    "mother",
+    "animal"
+   ],
+   "answer": "one who shows mercy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «أُمّ»؟",
+   "options": [
+    "mother",
+    "animal",
+    "cat"
+   ],
+   "answer": "mother"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «دَابَّة»؟",
+   "options": [
+    "animal",
+    "cat",
+    "the Most Merciful"
+   ],
+   "answer": "animal"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «هِرَّة»؟",
+   "options": [
+    "cat",
+    "the Most Merciful",
+    "the Bestower of mercy"
+   ],
+   "answer": "cat"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «يَرْحَم»؟",
+   "options": [
+    "ي",
+    "ر",
+    "أ"
+   ],
+   "answer": "ي"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «رَاحِم»؟",
+   "options": [
+    "ر",
+    "أ",
+    "د"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «أُمّ»؟",
+   "options": [
+    "أ",
+    "د",
+    "ه"
+   ],
+   "answer": "أ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «دَابَّة»؟",
+   "options": [
+    "د",
+    "ه",
+    "ر"
+   ],
+   "answer": "د"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «هِرَّة»؟",
+   "options": [
+    "ه",
+    "ر",
+    "ر"
+   ],
+   "answer": "ه"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «رَحْمَن»؟",
+   "options": [
+    "ن",
+    "م",
+    "ة"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «رَاحِم»؟",
+   "options": [
+    "4",
+    "2",
+    "3"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «أُمّ»؟",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "2"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «هِرَّة»؟",
+   "options": [
+    "ة",
+    "ن",
+    "م"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رَحْمَن» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رَحِيم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رَحْمَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «يَرْحَم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رَاحِم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «أُمّ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «دَابَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «هِرَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رَحْمَن / رَحِيم / رَحْمَة / عِبَادَة)",
+   "options": [
+    "رَحْمَن",
+    "رَحِيم",
+    "رَحْمَة",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رَحِيم / رَحْمَة / يَرْحَم / خَلَقَ)",
+   "options": [
+    "رَحِيم",
+    "رَحْمَة",
+    "يَرْحَم",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رَحْمَة / يَرْحَم / رَاحِم / غَايَة)",
+   "options": [
+    "رَحْمَة",
+    "يَرْحَم",
+    "رَاحِم",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (يَرْحَم / رَاحِم / أُمّ / نِيَّة)",
+   "options": [
+    "يَرْحَم",
+    "رَاحِم",
+    "أُمّ",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رَاحِم / أُمّ / دَابَّة / قَلْب)",
+   "options": [
+    "رَاحِم",
+    "أُمّ",
+    "دَابَّة",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (أُمّ / دَابَّة / هِرَّة / لِسَان)",
+   "options": [
+    "أُمّ",
+    "دَابَّة",
+    "هِرَّة",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (دَابَّة / هِرَّة / رَحْمَن / جَوَارِح)",
+   "options": [
+    "دَابَّة",
+    "هِرَّة",
+    "رَحْمَن",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (هِرَّة / رَحْمَن / رَحِيم / بِسْمَة)",
+   "options": [
+    "هِرَّة",
+    "رَحْمَن",
+    "رَحِيم",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "رَحْمَن",
+     "the Most Merciful"
+    ],
+    [
+     "رَحِيم",
+     "the Bestower of mercy"
+    ],
+    [
+     "رَحْمَة",
+     "mercy"
+    ],
+    [
+     "يَرْحَم",
+     "has mercy"
+    ],
+    [
+     "رَاحِم",
+     "one who shows mercy"
+    ]
+   ]
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَ______ اللَّهِ لَيْسَتْ كَرَحْمَةِ النَّاسِ، فَرَحْمَةُ النَّاسِ تَنْقَطِعُ غَدًا، وَرَحْمَتُهُ لَا تَنْقَطِعُ أَبَدًا.",
+   "q_en": "Complete the sentence: Allah's ______ is not like people's mercy. People's mercy may end tomorrow, but His mercy never ends.",
+   "answer": "رَحْمَةُ",
+   "answer_en": "mercy"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ لِلَّهِ مِائَةَ ______، أَنْزَلَ مِنْهَا رَحْمَةً وَاحِدَةً فِي الْأَرْضِ، يَتَرَاحَمُ بِهَا الْخَلْقُ.",
+   "q_en": "Complete the sentence: The Prophet, peace be upon him, said: Allah has a hundred mercies. He sent one of them down to the earth, and by it His creatures are kind to one another.",
+   "answer": "رَحْمَةٍ",
+   "answer_en": "mercy"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَنْ تَسْتَيْقِظَ صَبَاحًا وَأَنْتَ تَتَنَفَّسُ: هَذِهِ ______. وَأَنْ تَجِدَ طَعَامًا: رَحْمَةٌ. وَأَنْ يَكُونَ مَعَكَ أَبٌ وَأُمٌّ: رَحْمَةٌ.",
+   "q_en": "Complete the sentence: To wake up breathing is ______. To find food is mercy. To have a father and a mother is mercy.",
+   "answer": "رَحْمَةٌ",
+   "answer_en": "mercy"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَهُوَ ______ الْمُؤْمِنَ وَالْكَافِرَ فِي الدُّنْيَا: يَرْزُقُهُمَا، وَيَشْفِيهِمَا، وَيُمْهِلُهُمَا لِلتَّوْبَةِ.",
+   "q_en": "Complete the sentence: In this life He shows mercy to the believer and the unbeliever: He gives them, heals them and gives them time to return to Him.",
+   "answer": "يَرْحَمُ",
+   "answer_en": "has mercy"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "فَبِهَذِهِ الرَّحْمَةِ الْوَاحِدَةِ تَرْحَمُ الْأُمُّ وَلَدَهَا، وَتَحْنُو الدَّابَّةُ عَلَى وَلَدِهَا، وَ______ الصَّغِيرُ الْكَبِيرَ.",
+   "q_en": "Complete the sentence: By this single mercy a mother loves her child, an animal cares for its young, and the young are kind to the old.",
+   "answer": "يَرْحَمُ",
+   "answer_en": "has mercy"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَاللَّهُ ______نَا حِينَ نُخْطِئُ، فَيَسْتُرُنَا وَلَا يَفْضَحُنَا، وَيَقْبَلُ تَوْبَتَنَا إِذَا رَجَعْنَا إِلَيْهِ.",
+   "q_en": "Complete the sentence: Allah is merciful when we do wrong: He covers us and does not expose us, and He accepts our return when we come back to Him.",
+   "answer": "يَرْحَمُ",
+   "answer_en": "has mercy"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَلَا أَضْرِبُ قِطًّا وَلَا طَيْرًا وَلَا نَمْلَةً، فَالنَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَخْبَرَ أَنَّ امْرَأَةً عُذِّبَتْ فِي ______ حَبَسَتْهَا.",
+   "q_en": "Complete the sentence: I do not hit a ______, a bird or an ant. The Prophet told us that a woman was punished because of a cat she kept locked up.",
+   "answer": "هِرَّةٍ",
+   "answer_en": "cat"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَ______ اللَّهِ لَيْسَتْ كَرَحْمَةِ النَّاسِ، فَرَحْمَةُ النَّاسِ تَنْقَطِعُ غَدًا، وَرَحْمَتُهُ لَا تَنْقَطِعُ أَبَدًا.",
+   "options": [
+    "رَحْمَة",
+    "يَرْحَم",
+    "رَاحِم"
+   ],
+   "answer": "رَحْمَة"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَهُوَ ______ الْمُؤْمِنَ وَالْكَافِرَ فِي الدُّنْيَا: يَرْزُقُهُمَا، وَيَشْفِيهِمَا، وَيُمْهِلُهُمَا لِلتَّوْبَةِ.",
+   "options": [
+    "يَرْحَم",
+    "رَاحِم",
+    "أُمّ"
+   ],
+   "answer": "يَرْحَم"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَلَا أَضْرِبُ قِطًّا وَلَا طَيْرًا وَلَا نَمْلَةً، فَالنَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَخْبَرَ أَنَّ امْرَأَةً عُذِّبَتْ فِي ______ حَبَسَتْهَا.",
+   "options": [
+    "هِرَّة",
+    "رَحْمَن",
+    "رَحِيم"
+   ],
+   "answer": "هِرَّة"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: النَّاسِ / كَرَحْمَةِ / لَيْسَتْ / اللَّهِ / وَرَحْمَةُ",
+   "q_en": "Put the words in order to make this sentence: Allah's mercy is not like people's mercy. People's mercy may end tomorrow, but His mercy never ends.",
+   "answer": "وَرَحْمَةُ اللَّهِ لَيْسَتْ كَرَحْمَةِ النَّاسِ",
+   "answer_en": "Allah's mercy is not like people's mercy. People's mercy may end tomorrow, but His mercy never ends."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … مِنْهَا / أَنْزَلَ / رَحْمَةٍ، / مِائَةَ / لِلَّهِ",
+   "q_en": "Put the words in order to make this sentence: The Prophet, peace be upon him, said: Allah has a hundred mercies. He sent one of them down to the earth, and by it His creatures are kind to one another.",
+   "answer": "لِلَّهِ مِائَةَ رَحْمَةٍ، أَنْزَلَ مِنْهَا",
+   "answer_en": "The Prophet, peace be upon him, said: Allah has a hundred mercies. He sent one of them down to the earth, and by it His creatures are kind to one another."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … رَحْمَةً / مِنْهَا / أَنْزَلَ / رَحْمَةٍ، / مِائَةَ",
+   "q_en": "Put the words in order to make this sentence: The Prophet, peace be upon him, said: Allah has a hundred mercies. He sent one of them down to the earth, and by it His creatures are kind to one another.",
+   "answer": "مِائَةَ رَحْمَةٍ، أَنْزَلَ مِنْهَا رَحْمَةً",
+   "answer_en": "The Prophet, peace be upon him, said: Allah has a hundred mercies. He sent one of them down to the earth, and by it His creatures are kind to one another."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … أَنْزَلَ / رَحْمَةٍ، / مِائَةَ / لِلَّهِ / إِنَّ",
+   "q_en": "Put the words in order to make this sentence: The Prophet, peace be upon him, said: Allah has a hundred mercies. He sent one of them down to the earth, and by it His creatures are kind to one another.",
+   "answer": "إِنَّ لِلَّهِ مِائَةَ رَحْمَةٍ، أَنْزَلَ",
+   "answer_en": "The Prophet, peace be upon him, said: Allah has a hundred mercies. He sent one of them down to the earth, and by it His creatures are kind to one another."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَاحِدَةً / رَحْمَةً / مِنْهَا / أَنْزَلَ / رَحْمَةٍ،",
+   "q_en": "Put the words in order to make this sentence: The Prophet, peace be upon him, said: Allah has a hundred mercies. He sent one of them down to the earth, and by it His creatures are kind to one another.",
+   "answer": "رَحْمَةٍ، أَنْزَلَ مِنْهَا رَحْمَةً وَاحِدَةً",
+   "answer_en": "The Prophet, peace be upon him, said: Allah has a hundred mercies. He sent one of them down to the earth, and by it His creatures are kind to one another."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … رَحْمَةٍ / مِائَةَ / لِلَّهِ / إِنَّ / وَسَلَّمَ:",
+   "q_en": "Put the words in order to make this sentence: The Prophet, peace be upon him, said: Allah has a hundred mercies. He sent one of them down to the earth, and by it His creatures are kind to one another.",
+   "answer": "وَسَلَّمَ: إِنَّ لِلَّهِ مِائَةَ رَحْمَةٍ",
+   "answer_en": "The Prophet, peace be upon him, said: Allah has a hundred mercies. He sent one of them down to the earth, and by it His creatures are kind to one another."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: فِي / وَالْكَافِرَ / الْمُؤْمِنَ / يَرْحَمُ / وَهُوَ",
+   "q_en": "Put the words in order to make this sentence: In this life He shows mercy to the believer and the unbeliever: He gives them, heals them and gives them time to return to Him.",
+   "answer": "وَهُوَ يَرْحَمُ الْمُؤْمِنَ وَالْكَافِرَ فِي",
+   "answer_en": "In this life He shows mercy to the believer and the unbeliever: He gives them, heals them and gives them time to return to Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الدُّنْيَا: / فِي / وَالْكَافِرَ / الْمُؤْمِنَ / يَرْحَمُ",
+   "q_en": "Put the words in order to make this sentence: In this life He shows mercy to the believer and the unbeliever: He gives them, heals them and gives them time to return to Him.",
+   "answer": "يَرْحَمُ الْمُؤْمِنَ وَالْكَافِرَ فِي الدُّنْيَا:",
+   "answer_en": "In this life He shows mercy to the believer and the unbeliever: He gives them, heals them and gives them time to return to Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْكَبِيرَ / الصَّغِيرُ / وَيَرْحَمُ / وَلَدِهَا، / عَلَى",
+   "q_en": "Put the words in order to make this sentence: By this single mercy a mother loves her child, an animal cares for its young, and the young are kind to the old.",
+   "answer": "عَلَى وَلَدِهَا، وَيَرْحَمُ الصَّغِيرُ الْكَبِيرَ",
+   "answer_en": "By this single mercy a mother loves her child, an animal cares for its young, and the young are kind to the old."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الصَّغِيرُ / وَيَرْحَمُ / وَلَدِهَا، / عَلَى / الدَّابَّةُ",
+   "q_en": "Put the words in order to make this sentence: By this single mercy a mother loves her child, an animal cares for its young, and the young are kind to the old.",
+   "answer": "الدَّابَّةُ عَلَى وَلَدِهَا، وَيَرْحَمُ الصَّغِيرُ",
+   "answer_en": "By this single mercy a mother loves her child, an animal cares for its young, and the young are kind to the old."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَيَرْحَمُ / وَلَدِهَا، / عَلَى / الدَّابَّةُ / وَتَحْنُو",
+   "q_en": "Put the words in order to make this sentence: By this single mercy a mother loves her child, an animal cares for its young, and the young are kind to the old.",
+   "answer": "وَتَحْنُو الدَّابَّةُ عَلَى وَلَدِهَا، وَيَرْحَمُ",
+   "answer_en": "By this single mercy a mother loves her child, an animal cares for its young, and the young are kind to the old."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … حَبَسَتْهَا / هِرَّةٍ / فِي / عُذِّبَتْ / امْرَأَةً",
+   "q_en": "Put the words in order to make this sentence: I do not hit a cat, a bird or an ant. The Prophet told us that a woman was punished because of a cat she kept locked up.",
+   "answer": "امْرَأَةً عُذِّبَتْ فِي هِرَّةٍ حَبَسَتْهَا",
+   "answer_en": "I do not hit a cat, a bird or an ant. The Prophet told us that a woman was punished because of a cat she kept locked up."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … هِرَّةٍ / فِي / عُذِّبَتْ / امْرَأَةً / أَنَّ",
+   "q_en": "Put the words in order to make this sentence: I do not hit a cat, a bird or an ant. The Prophet told us that a woman was punished because of a cat she kept locked up.",
+   "answer": "أَنَّ امْرَأَةً عُذِّبَتْ فِي هِرَّةٍ",
+   "answer_en": "I do not hit a cat, a bird or an ant. The Prophet told us that a woman was punished because of a cat she kept locked up."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: مِائَةُ يَرْحَمٍ، أَنْزَلَ مِنْهَا وَاحِدَةً فِي الْأَرْضِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: وَهُوَ رَاحِمُ الْمُؤْمِنَ وَالْكَافِرَ فِي الدُّنْيَا: يَرْزُقُهُمَا، وَيَشْفِيهِمَا، وَيُمْهِلُهُمَا لِلتَّوْبَةِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى الرَّحْمَنِ الرَّحِيمِ؟",
+   "options": [
+    "أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ.",
+    "لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ.",
+    "مِائَةُ رَحْمَةٍ، أَنْزَلَ مِنْهَا وَاحِدَةً فِي الْأَرْضِ."
+   ],
+   "answer": "أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ رَحْمَةُ اللَّهِ مِثْلُ رَحْمَةِ النَّاسِ؟",
+   "options": [
+    "لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ.",
+    "أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ.",
+    "مِائَةُ رَحْمَةٍ، أَنْزَلَ مِنْهَا وَاحِدَةً فِي الْأَرْضِ."
+   ],
+   "answer": "لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَمْ رَحْمَةً لِلَّهِ؟",
+   "options": [
+    "مِائَةُ رَحْمَةٍ، أَنْزَلَ مِنْهَا وَاحِدَةً فِي الْأَرْضِ.",
+    "أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ.",
+    "لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ."
+   ],
+   "answer": "مِائَةُ رَحْمَةٍ، أَنْزَلَ مِنْهَا وَاحِدَةً فِي الْأَرْضِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "اذْكُرْ ثَلَاثَ رَحَمَاتٍ فِي يَوْمِكَ.",
+   "options": [
+    "الصِّحَّةُ، وَالطَّعَامُ، وَالْأُمُّ وَالْأَبُ.",
+    "أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ.",
+    "لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ."
+   ],
+   "answer": "الصِّحَّةُ، وَالطَّعَامُ، وَالْأُمُّ وَالْأَبُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَيْفَ أَكُونُ رَحِيمًا بِالْحَيَوَانِ؟",
+   "options": [
+    "أُطْعِمُهُ وَلَا أَضْرِبُهُ وَلَا أُؤْذِيهِ.",
+    "أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ.",
+    "لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ."
+   ],
+   "answer": "أُطْعِمُهُ وَلَا أَضْرِبُهُ وَلَا أُؤْذِيهِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا جَزَاءُ الرَّاحِمِينَ؟",
+   "options": [
+    "أَنْ يَرْحَمَهُمُ الرَّحْمَنُ.",
+    "أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ.",
+    "لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ."
+   ],
+   "answer": "أَنْ يَرْحَمَهُمُ الرَّحْمَنُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلِ الرَّحْمَةُ تَعْنِي السُّكُوتَ عَنِ الْخَطَأِ؟",
+   "options": [
+    "لَا، بَلْ نُصَحِّحُ الْخَطَأَ بِلُطْفٍ.",
+    "أَنَّ اللَّهَ وَاسِعُ الرَّحْمَةِ، لَا يَنْقَطِعُ خَيْرُهُ.",
+    "لَا، رَحْمَتُهُ أَعْظَمُ وَلَا تَنْقَطِعُ."
+   ],
+   "answer": "لَا، بَلْ نُصَحِّحُ الْخَطَأَ بِلُطْفٍ."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "أُمّ",
+     "mother"
+    ],
+    [
+     "دَابَّة",
+     "animal"
+    ],
+    [
+     "هِرَّة",
+     "cat"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 87,
+  "hard": 37,
+  "total": 124
+ }
+}

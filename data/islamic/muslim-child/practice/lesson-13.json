@@ -1,0 +1,1224 @@
+{
+ "lesson": 13,
+ "title_ar": "أَسْمَاءُ اللَّهِ: الْغَفُورُ الْكَرِيمُ",
+ "title_en": "Allah's Names: The Forgiving, the Generous",
+ "words": [
+  {
+   "ar": "غَفُور",
+   "en": "Forgiving"
+  },
+  {
+   "ar": "كَرِيم",
+   "en": "Generous"
+  },
+  {
+   "ar": "مَغْفِرَة",
+   "en": "forgiveness"
+  },
+  {
+   "ar": "عَفْو",
+   "en": "pardon"
+  },
+  {
+   "ar": "سَتْر",
+   "en": "concealment"
+  },
+  {
+   "ar": "كَرَم",
+   "en": "generosity"
+  },
+  {
+   "ar": "تَوْبَة",
+   "en": "repentance"
+  },
+  {
+   "ar": "عَطَاء",
+   "en": "giving"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Forgiving»؟",
+   "options": [
+    "غَفُور",
+    "كَرِيم",
+    "مَغْفِرَة"
+   ],
+   "answer": "غَفُور"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Generous»؟",
+   "options": [
+    "كَرِيم",
+    "مَغْفِرَة",
+    "عَفْو"
+   ],
+   "answer": "كَرِيم"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «forgiveness»؟",
+   "options": [
+    "مَغْفِرَة",
+    "عَفْو",
+    "سَتْر"
+   ],
+   "answer": "مَغْفِرَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «pardon»؟",
+   "options": [
+    "عَفْو",
+    "سَتْر",
+    "كَرَم"
+   ],
+   "answer": "عَفْو"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «concealment»؟",
+   "options": [
+    "سَتْر",
+    "كَرَم",
+    "تَوْبَة"
+   ],
+   "answer": "سَتْر"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «generosity»؟",
+   "options": [
+    "كَرَم",
+    "تَوْبَة",
+    "عَطَاء"
+   ],
+   "answer": "كَرَم"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «repentance»؟",
+   "options": [
+    "تَوْبَة",
+    "عَطَاء",
+    "غَفُور"
+   ],
+   "answer": "تَوْبَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «giving»؟",
+   "options": [
+    "عَطَاء",
+    "غَفُور",
+    "كَرِيم"
+   ],
+   "answer": "عَطَاء"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «غَفُور» هُوَ Forgiving",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «غَفُور» هُوَ Generous",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «كَرِيم» هُوَ Generous",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «كَرِيم» هُوَ forgiveness",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَغْفِرَة» هُوَ forgiveness",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَغْفِرَة» هُوَ pardon",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «عَفْو» هُوَ pardon",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «عَفْو» هُوَ concealment",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «سَتْر» هُوَ concealment",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «سَتْر» هُوَ generosity",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «كَرَم» هُوَ generosity",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «كَرَم» هُوَ repentance",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «تَوْبَة» هُوَ repentance",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «تَوْبَة» هُوَ giving",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «عَطَاء» هُوَ giving",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «عَطَاء» هُوَ Forgiving",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …فُور  (Forgiving)",
+   "answer": "غ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ غَ…ور  (Forgiving)",
+   "answer": "ف",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ غَفُ…ر  (Forgiving)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ غَفُو…  (Forgiving)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …رِيم  (Generous)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ كَ…يم  (Generous)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ كَرِ…م  (Generous)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ كَرِي…  (Generous)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …فْو  (pardon)",
+   "answer": "ع",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عَ…و  (pardon)",
+   "answer": "ف",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عَفْ…  (pardon)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …تْر  (concealment)",
+   "answer": "س",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ سَ…ر  (concealment)",
+   "answer": "ت",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ سَتْ…  (concealment)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …رَم  (generosity)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ كَ…م  (generosity)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ كَرَ…  (generosity)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …وْبَة  (repentance)",
+   "answer": "ت",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَ…بَة  (repentance)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَوْ…ة  (repentance)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَوْبَ…  (repentance)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …طَاء  (giving)",
+   "answer": "ع",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عَ…اء  (giving)",
+   "answer": "ط",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عَطَ…ء  (giving)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عَطَا…  (giving)",
+   "answer": "ء",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «غَفُور»؟",
+   "options": [
+    "Forgiving",
+    "Generous",
+    "forgiveness"
+   ],
+   "answer": "Forgiving"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «كَرِيم»؟",
+   "options": [
+    "Generous",
+    "forgiveness",
+    "pardon"
+   ],
+   "answer": "Generous"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «مَغْفِرَة»؟",
+   "options": [
+    "forgiveness",
+    "pardon",
+    "concealment"
+   ],
+   "answer": "forgiveness"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «عَفْو»؟",
+   "options": [
+    "pardon",
+    "concealment",
+    "generosity"
+   ],
+   "answer": "pardon"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «سَتْر»؟",
+   "options": [
+    "concealment",
+    "generosity",
+    "repentance"
+   ],
+   "answer": "concealment"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «كَرَم»؟",
+   "options": [
+    "generosity",
+    "repentance",
+    "giving"
+   ],
+   "answer": "generosity"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «تَوْبَة»؟",
+   "options": [
+    "repentance",
+    "giving",
+    "Forgiving"
+   ],
+   "answer": "repentance"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «عَطَاء»؟",
+   "options": [
+    "giving",
+    "Forgiving",
+    "Generous"
+   ],
+   "answer": "giving"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «غَفُور»؟",
+   "options": [
+    "غ",
+    "ك",
+    "م"
+   ],
+   "answer": "غ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «كَرِيم»؟",
+   "options": [
+    "ك",
+    "م",
+    "ع"
+   ],
+   "answer": "ك"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مَغْفِرَة»؟",
+   "options": [
+    "م",
+    "ع",
+    "س"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «عَفْو»؟",
+   "options": [
+    "ع",
+    "س",
+    "ك"
+   ],
+   "answer": "ع"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «سَتْر»؟",
+   "options": [
+    "س",
+    "ك",
+    "ت"
+   ],
+   "answer": "س"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «كَرَم»؟",
+   "options": [
+    "ك",
+    "ت",
+    "ع"
+   ],
+   "answer": "ك"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «تَوْبَة»؟",
+   "options": [
+    "ت",
+    "ع",
+    "غ"
+   ],
+   "answer": "ت"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «عَطَاء»؟",
+   "options": [
+    "ع",
+    "غ",
+    "ك"
+   ],
+   "answer": "ع"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «غَفُور»؟",
+   "options": [
+    "ر",
+    "م",
+    "ة"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «غَفُور»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «كَرِيم»؟",
+   "options": [
+    "م",
+    "ة",
+    "و"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «كَرِيم»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «مَغْفِرَة»؟",
+   "options": [
+    "ة",
+    "و",
+    "ر"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «عَفْو»؟",
+   "options": [
+    "و",
+    "ر",
+    "م"
+   ],
+   "answer": "و"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «سَتْر»؟",
+   "options": [
+    "ر",
+    "م",
+    "ة"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «كَرَم»؟",
+   "options": [
+    "م",
+    "ة",
+    "ء"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «تَوْبَة»؟",
+   "options": [
+    "ة",
+    "ء",
+    "ر"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «عَطَاء»؟",
+   "options": [
+    "ء",
+    "ر",
+    "م"
+   ],
+   "answer": "ء"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «غَفُور» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «كَرِيم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «مَغْفِرَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «عَفْو» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «سَتْر» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «كَرَم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «تَوْبَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «عَطَاء» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "fill",
+   "level": "easy",
+   "q": "الَّذِي يُعْطِي كَثِيرًا وَلَا يَنْقُصُهُ ______.",
+   "q_en": "Complete the sentence: The One who gives much and ______ never diminishes Him.",
+   "answer": "الْعَطَاءُ",
+   "answer_en": "giving"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَكْمِلْ: الَّذِي يُعْطِي كَثِيرًا وَلَا يَنْقُصُهُ ______.",
+   "options": [
+    "عَطَاء",
+    "غَفُور",
+    "كَرِيم"
+   ],
+   "answer": "عَطَاء"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (غَفُور / كَرِيم / مَغْفِرَة / عِبَادَة)",
+   "options": [
+    "غَفُور",
+    "كَرِيم",
+    "مَغْفِرَة",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (كَرِيم / مَغْفِرَة / عَفْو / خَلَقَ)",
+   "options": [
+    "كَرِيم",
+    "مَغْفِرَة",
+    "عَفْو",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مَغْفِرَة / عَفْو / سَتْر / غَايَة)",
+   "options": [
+    "مَغْفِرَة",
+    "عَفْو",
+    "سَتْر",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (عَفْو / سَتْر / كَرَم / نِيَّة)",
+   "options": [
+    "عَفْو",
+    "سَتْر",
+    "كَرَم",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (سَتْر / كَرَم / تَوْبَة / قَلْب)",
+   "options": [
+    "سَتْر",
+    "كَرَم",
+    "تَوْبَة",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (كَرَم / تَوْبَة / عَطَاء / لِسَان)",
+   "options": [
+    "كَرَم",
+    "تَوْبَة",
+    "عَطَاء",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (تَوْبَة / عَطَاء / غَفُور / جَوَارِح)",
+   "options": [
+    "تَوْبَة",
+    "عَطَاء",
+    "غَفُور",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (عَطَاء / غَفُور / كَرِيم / بِسْمَة)",
+   "options": [
+    "عَطَاء",
+    "غَفُور",
+    "كَرِيم",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "غَفُور",
+     "Forgiving"
+    ],
+    [
+     "كَرِيم",
+     "Generous"
+    ],
+    [
+     "مَغْفِرَة",
+     "forgiveness"
+    ],
+    [
+     "عَفْو",
+     "pardon"
+    ],
+    [
+     "سَتْر",
+     "concealment"
+    ]
+   ]
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …غْفِرَة  (forgiveness)",
+   "answer": "م",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَ…فِرَة  (forgiveness)",
+   "answer": "غ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَغْ…رَة  (forgiveness)",
+   "answer": "ف",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَغْفِ…ة  (forgiveness)",
+   "answer": "ر",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَغْفِرَ…  (forgiveness)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______: الَّذِي يَغْفِرُ الذُّنُوبَ كُلَّهَا لِمَنْ تَابَ، وَلَا يَتَعَاظَمُ عَلَيْهِ ذَنْبٌ وَلَوْ كَانَ كَالْجِبَالِ.",
+   "q_en": "Complete the sentence: The ______ is the One who forgives all sins for whoever repents; no sin is too great for Him, even if it were like mountains.",
+   "answer": "الْغَفُورُ",
+   "answer_en": "Forgiving"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______: الَّذِي يُعْطِي كَثِيرًا وَلَا يَنْقُصُهُ الْعَطَاءُ، يُعْطِي وَلَا يَسْأَلُهُ أَحَدٌ.",
+   "q_en": "Complete the sentence: The ______ is the One who gives much and giving never diminishes Him; He gives even when no one asks Him.",
+   "answer": "الْكَرِيمُ",
+   "answer_en": "Generous"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَالْغُفْرَانُ ______ مَعَ مَحْوٍ: يَسْتُرُ عَيْبَكَ وَلَا يُعَاقِبُكَ عَلَيْهِ، وَيَمْحُو الذَّنْبَ كَأَنَّهُ لَمْ يَكُنْ.",
+   "q_en": "Complete the sentence: Forgiveness is covering with erasing: He covers your fault, does not punish you for it, and erases the sin as if it never was.",
+   "answer": "سَتْرٌ",
+   "answer_en": "concealment"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَمِنْ ______هِ أَنَّهُ يَقْبَلُ الْعَمَلَ الْقَلِيلَ وَيُضَاعِفُهُ، فَالْحَسَنَةُ بِعَشْرِ أَمْثَالِهَا إِلَى سَبْعِ مِائَةِ ضِعْفٍ.",
+   "q_en": "Complete the sentence: Part of His ______ is that He accepts a little deed and multiplies it: one good deed is tenfold, up to seven hundredfold.",
+   "answer": "كَرَمِ",
+   "answer_en": "generosity"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَ______هُ يَظْهَرُ فِي الرِّزْقِ وَالسَّتْرِ وَالْعَافِيَةِ، وَفِي أَنَّهُ يَسْتُرُنَا وَنَحْنُ نُخْطِئُ فِي كُلِّ يَوْمٍ.",
+   "q_en": "Complete the sentence: His ______ shows in provision, in covering, in health, and in that He covers us while we err every day.",
+   "answer": "كَرَمُ",
+   "answer_en": "generosity"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَ______ يَدْعُونَا أَنْ نَكُونَ كُرَمَاءَ مَعَ النَّاسِ: نُعْطِي وَنَسْتُرُ وَنَعْفُو.",
+   "q_en": "Complete the sentence: His ______ calls us to be generous with people: to give, to cover faults and to forgive.",
+   "answer": "الْكَرَمُ",
+   "answer_en": "generosity"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______: الَّذِي يَغْفِرُ الذُّنُوبَ كُلَّهَا لِمَنْ تَابَ، وَلَا يَتَعَاظَمُ عَلَيْهِ ذَنْبٌ وَلَوْ كَانَ كَالْجِبَالِ.",
+   "options": [
+    "غَفُور",
+    "كَرِيم",
+    "مَغْفِرَة"
+   ],
+   "answer": "غَفُور"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______: الَّذِي يُعْطِي كَثِيرًا وَلَا يَنْقُصُهُ الْعَطَاءُ، يُعْطِي وَلَا يَسْأَلُهُ أَحَدٌ.",
+   "options": [
+    "كَرِيم",
+    "مَغْفِرَة",
+    "عَفْو"
+   ],
+   "answer": "كَرِيم"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَالْغُفْرَانُ ______ مَعَ مَحْوٍ: يَسْتُرُ عَيْبَكَ وَلَا يُعَاقِبُكَ عَلَيْهِ، وَيَمْحُو الذَّنْبَ كَأَنَّهُ لَمْ يَكُنْ.",
+   "options": [
+    "سَتْر",
+    "كَرَم",
+    "تَوْبَة"
+   ],
+   "answer": "سَتْر"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَمِنْ ______هِ أَنَّهُ يَقْبَلُ الْعَمَلَ الْقَلِيلَ وَيُضَاعِفُهُ، فَالْحَسَنَةُ بِعَشْرِ أَمْثَالِهَا إِلَى سَبْعِ مِائَةِ ضِعْفٍ.",
+   "options": [
+    "كَرَم",
+    "تَوْبَة",
+    "عَطَاء"
+   ],
+   "answer": "كَرَم"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: كُلَّهَا / الذُّنُوبَ / يَغْفِرُ / الَّذِي / الْغَفُورُ:",
+   "q_en": "Put the words in order to make this sentence: The Forgiving is the One who forgives all sins for whoever repents; no sin is too great for Him, even if it were like mountains.",
+   "answer": "الْغَفُورُ: الَّذِي يَغْفِرُ الذُّنُوبَ كُلَّهَا",
+   "answer_en": "The Forgiving is the One who forgives all sins for whoever repents; no sin is too great for Him, even if it were like mountains."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَلَا / كَثِيرًا / يُعْطِي / الَّذِي / الْكَرِيمُ:",
+   "q_en": "Put the words in order to make this sentence: The Generous is the One who gives much and giving never diminishes Him; He gives even when no one asks Him.",
+   "answer": "الْكَرِيمُ: الَّذِي يُعْطِي كَثِيرًا وَلَا",
+   "answer_en": "The Generous is the One who gives much and giving never diminishes Him; He gives even when no one asks Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: يَسْتُرُ / مَحْوٍ: / مَعَ / سَتْرٌ / وَالْغُفْرَانُ",
+   "q_en": "Put the words in order to make this sentence: Forgiveness is covering with erasing: He covers your fault, does not punish you for it, and erases the sin as if it never was.",
+   "answer": "وَالْغُفْرَانُ سَتْرٌ مَعَ مَحْوٍ: يَسْتُرُ",
+   "answer_en": "Forgiveness is covering with erasing: He covers your fault, does not punish you for it, and erases the sin as if it never was."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … عَيْبَكَ / يَسْتُرُ / مَحْوٍ: / مَعَ / سَتْرٌ",
+   "q_en": "Put the words in order to make this sentence: Forgiveness is covering with erasing: He covers your fault, does not punish you for it, and erases the sin as if it never was.",
+   "answer": "سَتْرٌ مَعَ مَحْوٍ: يَسْتُرُ عَيْبَكَ",
+   "answer_en": "Forgiveness is covering with erasing: He covers your fault, does not punish you for it, and erases the sin as if it never was."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: الْعَمَلَ / يَقْبَلُ / أَنَّهُ / كَرَمِهِ / وَمِنْ",
+   "q_en": "Put the words in order to make this sentence: Part of His generosity is that He accepts a little deed and multiplies it: one good deed is tenfold, up to seven hundredfold.",
+   "answer": "وَمِنْ كَرَمِهِ أَنَّهُ يَقْبَلُ الْعَمَلَ",
+   "answer_en": "Part of His generosity is that He accepts a little deed and multiplies it: one good deed is tenfold, up to seven hundredfold."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْقَلِيلَ / الْعَمَلَ / يَقْبَلُ / أَنَّهُ / كَرَمِهِ",
+   "q_en": "Put the words in order to make this sentence: Part of His generosity is that He accepts a little deed and multiplies it: one good deed is tenfold, up to seven hundredfold.",
+   "answer": "كَرَمِهِ أَنَّهُ يَقْبَلُ الْعَمَلَ الْقَلِيلَ",
+   "answer_en": "Part of His generosity is that He accepts a little deed and multiplies it: one good deed is tenfold, up to seven hundredfold."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَالسَّتْرِ / الرِّزْقِ / فِي / يَظْهَرُ / وَكَرَمُهُ",
+   "q_en": "Put the words in order to make this sentence: His generosity shows in provision, in covering, in health, and in that He covers us while we err every day.",
+   "answer": "وَكَرَمُهُ يَظْهَرُ فِي الرِّزْقِ وَالسَّتْرِ",
+   "answer_en": "His generosity shows in provision, in covering, in health, and in that He covers us while we err every day."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَلَا / يُعْطِي / الْعَطَاءُ، / يَنْقُصُهُ / وَلَا",
+   "q_en": "Put the words in order to make this sentence: The Generous is the One who gives much and giving never diminishes Him; He gives even when no one asks Him.",
+   "answer": "وَلَا يَنْقُصُهُ الْعَطَاءُ، يُعْطِي وَلَا",
+   "answer_en": "The Generous is the One who gives much and giving never diminishes Him; He gives even when no one asks Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يَسْأَلُهُ / وَلَا / يُعْطِي / الْعَطَاءُ، / يَنْقُصُهُ",
+   "q_en": "Put the words in order to make this sentence: The Generous is the One who gives much and giving never diminishes Him; He gives even when no one asks Him.",
+   "answer": "يَنْقُصُهُ الْعَطَاءُ، يُعْطِي وَلَا يَسْأَلُهُ",
+   "answer_en": "The Generous is the One who gives much and giving never diminishes Him; He gives even when no one asks Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يُعْطِي / الْعَطَاءُ، / يَنْقُصُهُ / وَلَا / كَثِيرًا",
+   "q_en": "Put the words in order to make this sentence: The Generous is the One who gives much and giving never diminishes Him; He gives even when no one asks Him.",
+   "answer": "كَثِيرًا وَلَا يَنْقُصُهُ الْعَطَاءُ، يُعْطِي",
+   "answer_en": "The Generous is the One who gives much and giving never diminishes Him; He gives even when no one asks Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … أَحَدٌ / يَسْأَلُهُ / وَلَا / يُعْطِي / الْعَطَاءُ،",
+   "q_en": "Put the words in order to make this sentence: The Generous is the One who gives much and giving never diminishes Him; He gives even when no one asks Him.",
+   "answer": "الْعَطَاءُ، يُعْطِي وَلَا يَسْأَلُهُ أَحَدٌ",
+   "answer_en": "The Generous is the One who gives much and giving never diminishes Him; He gives even when no one asks Him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْعَطَاءُ / يَنْقُصُهُ / وَلَا / كَثِيرًا / يُعْطِي",
+   "q_en": "Put the words in order to make this sentence: The Generous is the One who gives much and giving never diminishes Him; He gives even when no one asks Him.",
+   "answer": "يُعْطِي كَثِيرًا وَلَا يَنْقُصُهُ الْعَطَاءُ",
+   "answer_en": "The Generous is the One who gives much and giving never diminishes Him; He gives even when no one asks Him."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: الْكَرِيمُ: الَّذِي يَغْفِرُ الذُّنُوبَ كُلَّهَا لِمَنْ تَابَ، وَلَا يَتَعَاظَمُ عَلَيْهِ ذَنْبٌ وَلَوْ كَانَ كَالْجِبَالِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: الْمَغْفِرَةُ: الَّذِي يُعْطِي كَثِيرًا وَلَا يَنْقُصُهُ الْعَطَاءُ، يُعْطِي وَلَا يَسْأَلُهُ أَحَدٌ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: وَالْغُفْرَانُ كَرَمٌ مَعَ مَحْوٍ: يَسْتُرُ عَيْبَكَ وَلَا يُعَاقِبُكَ عَلَيْهِ، وَيَمْحُو الذَّنْبَ كَأَنَّهُ لَمْ يَكُنْ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: وَمِنْ تَوْبَةِهِ أَنَّهُ يَقْبَلُ الْعَمَلَ الْقَلِيلَ وَيُضَاعِفُهُ، فَالْحَسَنَةُ بِعَشْرِ أَمْثَالِهَا إِلَى سَبْعِ مِائَةِ ضِعْفٍ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: الَّذِي يُعْطِي كَثِيرًا وَلَا يَنْقُصُهُ الْغَفُورُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى الْغَفُورِ؟",
+   "options": [
+    "الَّذِي يَغْفِرُ الذُّنُوبَ كُلَّهَا لِمَنْ تَابَ وَلَا يَتَعَاظَمُ عَلَيْهِ ذَنْبٌ.",
+    "الَّذِي يُعْطِي كَثِيرًا وَلَا يَنْقُصُهُ الْعَطَاءُ.",
+    "لَا، لَا يَيْأَسُ مِنْ رَحْمَةِ اللَّهِ إِلَّا مَنْ جَهِلَهُ."
+   ],
+   "answer": "الَّذِي يَغْفِرُ الذُّنُوبَ كُلَّهَا لِمَنْ تَابَ وَلَا يَتَعَاظَمُ عَلَيْهِ ذَنْبٌ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى الْكَرِيمِ؟",
+   "options": [
+    "الَّذِي يُعْطِي كَثِيرًا وَلَا يَنْقُصُهُ الْعَطَاءُ.",
+    "الَّذِي يَغْفِرُ الذُّنُوبَ كُلَّهَا لِمَنْ تَابَ وَلَا يَتَعَاظَمُ عَلَيْهِ ذَنْبٌ.",
+    "لَا، لَا يَيْأَسُ مِنْ رَحْمَةِ اللَّهِ إِلَّا مَنْ جَهِلَهُ."
+   ],
+   "answer": "الَّذِي يُعْطِي كَثِيرًا وَلَا يَنْقُصُهُ الْعَطَاءُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ يَيْأَسُ الْمُسْلِمُ مِنْ رَحْمَةِ اللَّهِ؟",
+   "options": [
+    "لَا، لَا يَيْأَسُ مِنْ رَحْمَةِ اللَّهِ إِلَّا مَنْ جَهِلَهُ.",
+    "الَّذِي يَغْفِرُ الذُّنُوبَ كُلَّهَا لِمَنْ تَابَ وَلَا يَتَعَاظَمُ عَلَيْهِ ذَنْبٌ.",
+    "الَّذِي يُعْطِي كَثِيرًا وَلَا يَنْقُصُهُ الْعَطَاءُ."
+   ],
+   "answer": "لَا، لَا يَيْأَسُ مِنْ رَحْمَةِ اللَّهِ إِلَّا مَنْ جَهِلَهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَاذَا نَقُولُ إِذَا أَخْطَأْنَا؟",
+   "options": [
+    "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ.",
+    "الَّذِي يَغْفِرُ الذُّنُوبَ كُلَّهَا لِمَنْ تَابَ وَلَا يَتَعَاظَمُ عَلَيْهِ ذَنْبٌ.",
+    "الَّذِي يُعْطِي كَثِيرًا وَلَا يَنْقُصُهُ الْعَطَاءُ."
+   ],
+   "answer": "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَيْفَ نَكُونُ كُرَمَاءَ مِثْلَ رَبِّنَا؟",
+   "options": [
+    "نُعْطِي وَنَسْتُرُ وَنَعْفُو عَمَّنْ أَخْطَأَ فِينَا.",
+    "الَّذِي يَغْفِرُ الذُّنُوبَ كُلَّهَا لِمَنْ تَابَ وَلَا يَتَعَاظَمُ عَلَيْهِ ذَنْبٌ.",
+    "الَّذِي يُعْطِي كَثِيرًا وَلَا يَنْقُصُهُ الْعَطَاءُ."
+   ],
+   "answer": "نُعْطِي وَنَسْتُرُ وَنَعْفُو عَمَّنْ أَخْطَأَ فِينَا."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "لِمَاذَا نَسْتُرُ عُيُوبَ النَّاسِ؟",
+   "options": [
+    "لِأَنَّ اللَّهَ يَسْتُرُنَا وَلَا يَفْضَحُنَا، وَمَنْ سَتَرَ مُسْلِمًا سَتَرَهُ اللَّهُ.",
+    "الَّذِي يَغْفِرُ الذُّنُوبَ كُلَّهَا لِمَنْ تَابَ وَلَا يَتَعَاظَمُ عَلَيْهِ ذَنْبٌ.",
+    "الَّذِي يُعْطِي كَثِيرًا وَلَا يَنْقُصُهُ الْعَطَاءُ."
+   ],
+   "answer": "لِأَنَّ اللَّهَ يَسْتُرُنَا وَلَا يَفْضَحُنَا، وَمَنْ سَتَرَ مُسْلِمًا سَتَرَهُ اللَّهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "لِمَاذَا لَا نُؤَجِّلُ التَّوْبَةَ؟",
+   "options": [
+    "لِأَنَّ التَّأْجِيلَ يُقَسِّي الْقَلْبَ، وَلَا نَعْلَمُ مَتَى تَنْتَهِي أَعْمَارُنَا.",
+    "الَّذِي يَغْفِرُ الذُّنُوبَ كُلَّهَا لِمَنْ تَابَ وَلَا يَتَعَاظَمُ عَلَيْهِ ذَنْبٌ.",
+    "الَّذِي يُعْطِي كَثِيرًا وَلَا يَنْقُصُهُ الْعَطَاءُ."
+   ],
+   "answer": "لِأَنَّ التَّأْجِيلَ يُقَسِّي الْقَلْبَ، وَلَا نَعْلَمُ مَتَى تَنْتَهِي أَعْمَارُنَا."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "كَرَم",
+     "generosity"
+    ],
+    [
+     "تَوْبَة",
+     "repentance"
+    ],
+    [
+     "عَطَاء",
+     "giving"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 94,
+  "hard": 44,
+  "total": 138
+ }
+}

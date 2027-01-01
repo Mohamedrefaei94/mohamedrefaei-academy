@@ -1,0 +1,1348 @@
+{
+ "lesson": 7,
+ "title_ar": "الْإِيمَانُ بِالْمَلَائِكَةِ",
+ "title_en": "Belief in the Angels",
+ "words": [
+  {
+   "ar": "مَلَك",
+   "en": "angel"
+  },
+  {
+   "ar": "مَلَائِكَة",
+   "en": "angels"
+  },
+  {
+   "ar": "نُور",
+   "en": "light"
+  },
+  {
+   "ar": "وَحْي",
+   "en": "revelation"
+  },
+  {
+   "ar": "جِبْرِيل",
+   "en": "Jibril"
+  },
+  {
+   "ar": "إِسْرَافِيل",
+   "en": "Israfil"
+  },
+  {
+   "ar": "يَكْتُبُ",
+   "en": "writes"
+  },
+  {
+   "ar": "يُسَبِّحُ",
+   "en": "glorifies"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «angel»؟",
+   "options": [
+    "مَلَك",
+    "مَلَائِكَة",
+    "نُور"
+   ],
+   "answer": "مَلَك"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «angels»؟",
+   "options": [
+    "مَلَائِكَة",
+    "نُور",
+    "وَحْي"
+   ],
+   "answer": "مَلَائِكَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «light»؟",
+   "options": [
+    "نُور",
+    "وَحْي",
+    "جِبْرِيل"
+   ],
+   "answer": "نُور"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «revelation»؟",
+   "options": [
+    "وَحْي",
+    "جِبْرِيل",
+    "إِسْرَافِيل"
+   ],
+   "answer": "وَحْي"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Jibril»؟",
+   "options": [
+    "جِبْرِيل",
+    "إِسْرَافِيل",
+    "يَكْتُبُ"
+   ],
+   "answer": "جِبْرِيل"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Israfil»؟",
+   "options": [
+    "إِسْرَافِيل",
+    "يَكْتُبُ",
+    "يُسَبِّحُ"
+   ],
+   "answer": "إِسْرَافِيل"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «writes»؟",
+   "options": [
+    "يَكْتُبُ",
+    "يُسَبِّحُ",
+    "مَلَك"
+   ],
+   "answer": "يَكْتُبُ"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «glorifies»؟",
+   "options": [
+    "يُسَبِّحُ",
+    "مَلَك",
+    "مَلَائِكَة"
+   ],
+   "answer": "يُسَبِّحُ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَلَك» هُوَ angel",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَلَك» هُوَ angels",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَلَائِكَة» هُوَ angels",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَلَائِكَة» هُوَ light",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نُور» هُوَ light",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نُور» هُوَ revelation",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «وَحْي» هُوَ revelation",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «وَحْي» هُوَ Jibril",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «جِبْرِيل» هُوَ Jibril",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «جِبْرِيل» هُوَ Israfil",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِسْرَافِيل» هُوَ Israfil",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِسْرَافِيل» هُوَ writes",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «يَكْتُبُ» هُوَ writes",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «يَكْتُبُ» هُوَ glorifies",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «يُسَبِّحُ» هُوَ glorifies",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «يُسَبِّحُ» هُوَ angel",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لَك  (angel)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَ…ك  (angel)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَلَ…  (angel)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ور  (light)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نُ…ر  (light)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نُو…  (light)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …حْي  (revelation)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ وَ…ي  (revelation)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ وَحْ…  (revelation)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …كْتُبُ  (writes)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَ…تُبُ  (writes)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَكْ…بُ  (writes)",
+   "answer": "ت",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَكْتُ…  (writes)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …سَبِّحُ  (glorifies)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يُ…بِّحُ  (glorifies)",
+   "answer": "س",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يُسَ…حُ  (glorifies)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يُسَبِّ…  (glorifies)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «مَلَك»؟",
+   "options": [
+    "angel",
+    "angels",
+    "light"
+   ],
+   "answer": "angel"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «مَلَائِكَة»؟",
+   "options": [
+    "angels",
+    "light",
+    "revelation"
+   ],
+   "answer": "angels"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «نُور»؟",
+   "options": [
+    "light",
+    "revelation",
+    "Jibril"
+   ],
+   "answer": "light"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «وَحْي»؟",
+   "options": [
+    "revelation",
+    "Jibril",
+    "Israfil"
+   ],
+   "answer": "revelation"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «جِبْرِيل»؟",
+   "options": [
+    "Jibril",
+    "Israfil",
+    "writes"
+   ],
+   "answer": "Jibril"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «إِسْرَافِيل»؟",
+   "options": [
+    "Israfil",
+    "writes",
+    "glorifies"
+   ],
+   "answer": "Israfil"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «يَكْتُبُ»؟",
+   "options": [
+    "writes",
+    "glorifies",
+    "angel"
+   ],
+   "answer": "writes"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «يُسَبِّحُ»؟",
+   "options": [
+    "glorifies",
+    "angel",
+    "angels"
+   ],
+   "answer": "glorifies"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مَلَائِكَة»؟",
+   "options": [
+    "م",
+    "ن",
+    "و"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نُور»؟",
+   "options": [
+    "ن",
+    "و",
+    "ج"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «وَحْي»؟",
+   "options": [
+    "و",
+    "ج",
+    "إ"
+   ],
+   "answer": "و"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «جِبْرِيل»؟",
+   "options": [
+    "ج",
+    "إ",
+    "ي"
+   ],
+   "answer": "ج"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «إِسْرَافِيل»؟",
+   "options": [
+    "إ",
+    "ي",
+    "ي"
+   ],
+   "answer": "إ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «يُسَبِّحُ»؟",
+   "options": [
+    "ي",
+    "م",
+    "م"
+   ],
+   "answer": "ي"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «مَلَك»؟",
+   "options": [
+    "ك",
+    "ة",
+    "ر"
+   ],
+   "answer": "ك"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «مَلَائِكَة»؟",
+   "options": [
+    "ة",
+    "ر",
+    "ي"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «مَلَائِكَة»؟",
+   "options": [
+    "6",
+    "3",
+    "5"
+   ],
+   "answer": "6"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «نُور»؟",
+   "options": [
+    "ر",
+    "ي",
+    "ل"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «نُور»؟",
+   "options": [
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «وَحْي»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «جِبْرِيل»؟",
+   "options": [
+    "5",
+    "4",
+    "7"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «إِسْرَافِيل»؟",
+   "options": [
+    "ل",
+    "ب",
+    "ح"
+   ],
+   "answer": "ل"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «إِسْرَافِيل»؟",
+   "options": [
+    "7",
+    "3",
+    "4"
+   ],
+   "answer": "7"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «يَكْتُبُ»؟",
+   "options": [
+    "ب",
+    "ح",
+    "ك"
+   ],
+   "answer": "ب"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «يَكْتُبُ»؟",
+   "options": [
+    "4",
+    "3",
+    "6"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «يُسَبِّحُ»؟",
+   "options": [
+    "ح",
+    "ك",
+    "ة"
+   ],
+   "answer": "ح"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «يُسَبِّحُ»؟",
+   "options": [
+    "4",
+    "3",
+    "6"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «مَلَك» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «مَلَائِكَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «نُور» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «وَحْي» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «جِبْرِيل» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «إِسْرَافِيل» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «يَكْتُبُ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «يُسَبِّحُ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "fill",
+   "level": "easy",
+   "q": "خَلَقَهُمْ مِنْ ______.",
+   "q_en": "Complete the sentence: He created them from ______.",
+   "answer": "نُورٍ",
+   "answer_en": "light"
+  },
+  {
+   "type": "fill",
+   "level": "easy",
+   "q": "______ عَلَيْهِ السَّلَامُ.",
+   "q_en": "Complete the sentence: ______, peace be upon him.",
+   "answer": "جِبْرِيلُ",
+   "answer_en": "Jibril"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَكْمِلْ: خَلَقَهُمْ مِنْ ______.",
+   "options": [
+    "نُور",
+    "وَحْي",
+    "جِبْرِيل"
+   ],
+   "answer": "نُور"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَكْمِلْ: ______ عَلَيْهِ السَّلَامُ.",
+   "options": [
+    "جِبْرِيل",
+    "إِسْرَافِيل",
+    "يَكْتُبُ"
+   ],
+   "answer": "جِبْرِيل"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مَلَك / مَلَائِكَة / نُور / عِبَادَة)",
+   "options": [
+    "مَلَك",
+    "مَلَائِكَة",
+    "نُور",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مَلَائِكَة / نُور / وَحْي / خَلَقَ)",
+   "options": [
+    "مَلَائِكَة",
+    "نُور",
+    "وَحْي",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نُور / وَحْي / جِبْرِيل / غَايَة)",
+   "options": [
+    "نُور",
+    "وَحْي",
+    "جِبْرِيل",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (وَحْي / جِبْرِيل / إِسْرَافِيل / نِيَّة)",
+   "options": [
+    "وَحْي",
+    "جِبْرِيل",
+    "إِسْرَافِيل",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (جِبْرِيل / إِسْرَافِيل / يَكْتُبُ / قَلْب)",
+   "options": [
+    "جِبْرِيل",
+    "إِسْرَافِيل",
+    "يَكْتُبُ",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (إِسْرَافِيل / يَكْتُبُ / يُسَبِّحُ / لِسَان)",
+   "options": [
+    "إِسْرَافِيل",
+    "يَكْتُبُ",
+    "يُسَبِّحُ",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (يَكْتُبُ / يُسَبِّحُ / مَلَك / جَوَارِح)",
+   "options": [
+    "يَكْتُبُ",
+    "يُسَبِّحُ",
+    "مَلَك",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (يُسَبِّحُ / مَلَك / مَلَائِكَة / بِسْمَة)",
+   "options": [
+    "يُسَبِّحُ",
+    "مَلَك",
+    "مَلَائِكَة",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "مَلَك",
+     "angel"
+    ],
+    [
+     "مَلَائِكَة",
+     "angels"
+    ],
+    [
+     "نُور",
+     "light"
+    ],
+    [
+     "وَحْي",
+     "revelation"
+    ],
+    [
+     "جِبْرِيل",
+     "Jibril"
+    ]
+   ]
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لَائِكَة  (angels)",
+   "answer": "م",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَ…ائِكَة  (angels)",
+   "answer": "ل",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَلَا…كَة  (angels)",
+   "answer": "ئ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَلَائِكَ…  (angels)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …بْرِيل  (Jibril)",
+   "answer": "ج",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ جِ…رِيل  (Jibril)",
+   "answer": "ب",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ جِبْ…يل  (Jibril)",
+   "answer": "ر",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ جِبْرِ…ل  (Jibril)",
+   "answer": "ي",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ جِبْرِي…  (Jibril)",
+   "answer": "ل",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …سْرَافِيل  (Israfil)",
+   "answer": "إ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِ…رَافِيل  (Israfil)",
+   "answer": "س",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِسْرَ…فِيل  (Israfil)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِسْرَافِي…  (Israfil)",
+   "answer": "ل",
+   "level": "hard"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَ______ الْمَوْتِ يَقْبِضُ الْأَرْوَاحَ بِإِذْنِ اللَّهِ، وَإِسْرَافِيلُ يَنْفُخُ فِي الصُّورِ يَوْمَ الْقِيَامَةِ.",
+   "q_en": "Complete the sentence: The ______ of death takes souls by Allah's permission, and Israfil blows the horn on the Day of Resurrection.",
+   "answer": "مَلَكُ",
+   "answer_en": "angel"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَعْلَمُ أَنَّ ______يْنِ يَكْتُبَانِ كُلَّ كَلِمَةٍ أَقُولُهَا، فَأَحْفَظُ لِسَانِي مِنَ الْكَذِبِ وَالْغِيبَةِ.",
+   "q_en": "Complete the sentence: I know two ______ write every word I say, so I guard my tongue from lying and from speaking badly about people.",
+   "answer": "مَلَكَ",
+   "answer_en": "angel"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______ خَلْقٌ مِنْ خَلْقِ اللَّهِ، خَلَقَهُمْ مِنْ نُورٍ، لَا يَأْكُلُونَ وَلَا يَشْرَبُونَ وَلَا يَنَامُونَ.",
+   "q_en": "Complete the sentence: The ______ are creatures of Allah. He created them from light. They do not eat, drink or sleep.",
+   "answer": "الْمَلَائِكَةُ",
+   "answer_en": "angels"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَ______ يَكْتُبُونَ أَعْمَالَنَا: عَنْ يَمِينِهِ الْحَسَنَاتُ، وَعَنْ شِمَالِهِ السَّيِّئَاتُ، لَا يَتْرُكُونَ صَغِيرًا وَلَا كَبِيرًا.",
+   "q_en": "Complete the sentence: ______ write our deeds: the good on the right and the bad on the left. They leave nothing out, small or great.",
+   "answer": "مَلَائِكَةٌ",
+   "answer_en": "angels"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَلَا أَدْعُو ______ وَلَا أَسْأَلُهُمْ، فَالدُّعَاءُ لِلَّهِ وَحْدَهُ، وَهُمْ عِبَادٌ مِثْلُنَا لَا يَمْلِكُونَ لِأَنْفُسِهِمْ شَيْئًا.",
+   "q_en": "Complete the sentence: I do not call on the ______ or ask them for anything. Prayer is for Allah alone. They are servants like us and own nothing for themselves.",
+   "answer": "الْمَلَائِكَةَ",
+   "answer_en": "angels"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "جِبْرِيلُ عَلَيْهِ السَّلَامُ: أَمِينُ ______، نَزَلَ بِالْقُرْآنِ عَلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+   "q_en": "Complete the sentence: Jibril, peace be upon him, is the keeper of ______. He brought the Quran down to the Prophet, peace be upon him.",
+   "answer": "الْوَحْيِ",
+   "answer_en": "revelation"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَ______ الْمَوْتِ يَقْبِضُ الْأَرْوَاحَ بِإِذْنِ اللَّهِ، وَإِسْرَافِيلُ يَنْفُخُ فِي الصُّورِ يَوْمَ الْقِيَامَةِ.",
+   "options": [
+    "مَلَك",
+    "مَلَائِكَة",
+    "نُور"
+   ],
+   "answer": "مَلَك"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______ خَلْقٌ مِنْ خَلْقِ اللَّهِ، خَلَقَهُمْ مِنْ نُورٍ، لَا يَأْكُلُونَ وَلَا يَشْرَبُونَ وَلَا يَنَامُونَ.",
+   "options": [
+    "مَلَائِكَة",
+    "نُور",
+    "وَحْي"
+   ],
+   "answer": "مَلَائِكَة"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: جِبْرِيلُ عَلَيْهِ السَّلَامُ: أَمِينُ ______، نَزَلَ بِالْقُرْآنِ عَلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+   "options": [
+    "وَحْي",
+    "جِبْرِيل",
+    "إِسْرَافِيل"
+   ],
+   "answer": "وَحْي"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَمَلَائِكَةٌ ______ونَ أَعْمَالَنَا: عَنْ يَمِينِهِ الْحَسَنَاتُ، وَعَنْ شِمَالِهِ السَّيِّئَاتُ، لَا يَتْرُكُونَ صَغِيرًا وَلَا كَبِيرًا.",
+   "options": [
+    "يَكْتُبُ",
+    "يُسَبِّحُ",
+    "مَلَك"
+   ],
+   "answer": "يَكْتُبُ"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: بِإِذْنِ / الْأَرْوَاحَ / يَقْبِضُ / الْمَوْتِ / وَمَلَكُ",
+   "q_en": "Put the words in order to make this sentence: The angel of death takes souls by Allah's permission, and Israfil blows the horn on the Day of Resurrection.",
+   "answer": "وَمَلَكُ الْمَوْتِ يَقْبِضُ الْأَرْوَاحَ بِإِذْنِ",
+   "answer_en": "The angel of death takes souls by Allah's permission, and Israfil blows the horn on the Day of Resurrection."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: كُلَّ / يَكْتُبَانِ / مَلَكَيْنِ / أَنَّ / أَعْلَمُ",
+   "q_en": "Put the words in order to make this sentence: I know two angels write every word I say, so I guard my tongue from lying and from speaking badly about people.",
+   "answer": "أَعْلَمُ أَنَّ مَلَكَيْنِ يَكْتُبَانِ كُلَّ",
+   "answer_en": "I know two angels write every word I say, so I guard my tongue from lying and from speaking badly about people."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … كَلِمَةٍ / كُلَّ / يَكْتُبَانِ / مَلَكَيْنِ / أَنَّ",
+   "q_en": "Put the words in order to make this sentence: I know two angels write every word I say, so I guard my tongue from lying and from speaking badly about people.",
+   "answer": "أَنَّ مَلَكَيْنِ يَكْتُبَانِ كُلَّ كَلِمَةٍ",
+   "answer_en": "I know two angels write every word I say, so I guard my tongue from lying and from speaking badly about people."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … أَقُولُهَا / كَلِمَةٍ / كُلَّ / يَكْتُبَانِ / مَلَكَيْنِ",
+   "q_en": "Put the words in order to make this sentence: I know two angels write every word I say, so I guard my tongue from lying and from speaking badly about people.",
+   "answer": "مَلَكَيْنِ يَكْتُبَانِ كُلَّ كَلِمَةٍ أَقُولُهَا",
+   "answer_en": "I know two angels write every word I say, so I guard my tongue from lying and from speaking badly about people."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: اللَّهِ / خَلْقِ / مِنْ / خَلْقٌ / الْمَلَائِكَةُ",
+   "q_en": "Put the words in order to make this sentence: The angels are creatures of Allah. He created them from light. They do not eat, drink or sleep.",
+   "answer": "الْمَلَائِكَةُ خَلْقٌ مِنْ خَلْقِ اللَّهِ",
+   "answer_en": "The angels are creatures of Allah. He created them from light. They do not eat, drink or sleep."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: يَمِينِهِ / عَنْ / أَعْمَالَنَا: / يَكْتُبُونَ / وَمَلَائِكَةٌ",
+   "q_en": "Put the words in order to make this sentence: Angels write our deeds: the good on the right and the bad on the left. They leave nothing out, small or great.",
+   "answer": "وَمَلَائِكَةٌ يَكْتُبُونَ أَعْمَالَنَا: عَنْ يَمِينِهِ",
+   "answer_en": "Angels write our deeds: the good on the right and the bad on the left. They leave nothing out, small or great."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: أَسْأَلُهُمْ / وَلَا / الْمَلَائِكَةَ / أَدْعُو / وَلَا",
+   "q_en": "Put the words in order to make this sentence: I do not call on the angels or ask them for anything. Prayer is for Allah alone. They are servants like us and own nothing for themselves.",
+   "answer": "وَلَا أَدْعُو الْمَلَائِكَةَ وَلَا أَسْأَلُهُمْ",
+   "answer_en": "I do not call on the angels or ask them for anything. Prayer is for Allah alone. They are servants like us and own nothing for themselves."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَالدُّعَاءُ / أَسْأَلُهُمْ، / وَلَا / الْمَلَائِكَةَ / أَدْعُو",
+   "q_en": "Put the words in order to make this sentence: I do not call on the angels or ask them for anything. Prayer is for Allah alone. They are servants like us and own nothing for themselves.",
+   "answer": "أَدْعُو الْمَلَائِكَةَ وَلَا أَسْأَلُهُمْ، فَالدُّعَاءُ",
+   "answer_en": "I do not call on the angels or ask them for anything. Prayer is for Allah alone. They are servants like us and own nothing for themselves."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … لِلَّهِ / فَالدُّعَاءُ / أَسْأَلُهُمْ، / وَلَا / الْمَلَائِكَةَ",
+   "q_en": "Put the words in order to make this sentence: I do not call on the angels or ask them for anything. Prayer is for Allah alone. They are servants like us and own nothing for themselves.",
+   "answer": "الْمَلَائِكَةَ وَلَا أَسْأَلُهُمْ، فَالدُّعَاءُ لِلَّهِ",
+   "answer_en": "I do not call on the angels or ask them for anything. Prayer is for Allah alone. They are servants like us and own nothing for themselves."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يَأْكُلُونَ / لَا / نُورٍ، / مِنْ / خَلَقَهُمْ",
+   "q_en": "Put the words in order to make this sentence: The angels are creatures of Allah. He created them from light. They do not eat, drink or sleep.",
+   "answer": "خَلَقَهُمْ مِنْ نُورٍ، لَا يَأْكُلُونَ",
+   "answer_en": "The angels are creatures of Allah. He created them from light. They do not eat, drink or sleep."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَلَا / يَأْكُلُونَ / لَا / نُورٍ، / مِنْ",
+   "q_en": "Put the words in order to make this sentence: The angels are creatures of Allah. He created them from light. They do not eat, drink or sleep.",
+   "answer": "مِنْ نُورٍ، لَا يَأْكُلُونَ وَلَا",
+   "answer_en": "The angels are creatures of Allah. He created them from light. They do not eat, drink or sleep."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … لَا / نُورٍ، / مِنْ / خَلَقَهُمْ / اللَّهِ،",
+   "q_en": "Put the words in order to make this sentence: The angels are creatures of Allah. He created them from light. They do not eat, drink or sleep.",
+   "answer": "اللَّهِ، خَلَقَهُمْ مِنْ نُورٍ، لَا",
+   "answer_en": "The angels are creatures of Allah. He created them from light. They do not eat, drink or sleep."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يَشْرَبُونَ / وَلَا / يَأْكُلُونَ / لَا / نُورٍ،",
+   "q_en": "Put the words in order to make this sentence: The angels are creatures of Allah. He created them from light. They do not eat, drink or sleep.",
+   "answer": "نُورٍ، لَا يَأْكُلُونَ وَلَا يَشْرَبُونَ",
+   "answer_en": "The angels are creatures of Allah. He created them from light. They do not eat, drink or sleep."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … نُورٍ / مِنْ / خَلَقَهُمْ / اللَّهِ، / خَلْقِ",
+   "q_en": "Put the words in order to make this sentence: The angels are creatures of Allah. He created them from light. They do not eat, drink or sleep.",
+   "answer": "خَلْقِ اللَّهِ، خَلَقَهُمْ مِنْ نُورٍ",
+   "answer_en": "The angels are creatures of Allah. He created them from light. They do not eat, drink or sleep."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … بِالْقُرْآنِ / نَزَلَ / الْوَحْيِ، / أَمِينُ / السَّلَامُ:",
+   "q_en": "Put the words in order to make this sentence: Jibril, peace be upon him, is the keeper of revelation. He brought the Quran down to the Prophet, peace be upon him.",
+   "answer": "السَّلَامُ: أَمِينُ الْوَحْيِ، نَزَلَ بِالْقُرْآنِ",
+   "answer_en": "Jibril, peace be upon him, is the keeper of revelation. He brought the Quran down to the Prophet, peace be upon him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … عَلَى / بِالْقُرْآنِ / نَزَلَ / الْوَحْيِ، / أَمِينُ",
+   "q_en": "Put the words in order to make this sentence: Jibril, peace be upon him, is the keeper of revelation. He brought the Quran down to the Prophet, peace be upon him.",
+   "answer": "أَمِينُ الْوَحْيِ، نَزَلَ بِالْقُرْآنِ عَلَى",
+   "answer_en": "Jibril, peace be upon him, is the keeper of revelation. He brought the Quran down to the Prophet, peace be upon him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … نَزَلَ / الْوَحْيِ، / أَمِينُ / السَّلَامُ: / عَلَيْهِ",
+   "q_en": "Put the words in order to make this sentence: Jibril, peace be upon him, is the keeper of revelation. He brought the Quran down to the Prophet, peace be upon him.",
+   "answer": "عَلَيْهِ السَّلَامُ: أَمِينُ الْوَحْيِ، نَزَلَ",
+   "answer_en": "Jibril, peace be upon him, is the keeper of revelation. He brought the Quran down to the Prophet, peace be upon him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … النَّبِيِّ / عَلَى / بِالْقُرْآنِ / نَزَلَ / الْوَحْيِ،",
+   "q_en": "Put the words in order to make this sentence: Jibril, peace be upon him, is the keeper of revelation. He brought the Quran down to the Prophet, peace be upon him.",
+   "answer": "الْوَحْيِ، نَزَلَ بِالْقُرْآنِ عَلَى النَّبِيِّ",
+   "answer_en": "Jibril, peace be upon him, is the keeper of revelation. He brought the Quran down to the Prophet, peace be upon him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: الْوَحْيِ / أَمِينُ / السَّلَامُ: / عَلَيْهِ / جِبْرِيلُ",
+   "q_en": "Put the words in order to make this sentence: Jibril, peace be upon him, is the keeper of revelation. He brought the Quran down to the Prophet, peace be upon him.",
+   "answer": "جِبْرِيلُ عَلَيْهِ السَّلَامُ: أَمِينُ الْوَحْيِ",
+   "answer_en": "Jibril, peace be upon him, is the keeper of revelation. He brought the Quran down to the Prophet, peace be upon him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: السَّلَامُ / عَلَيْهِ / جِبْرِيلُ",
+   "q_en": "Put the words in order to make this sentence: Jibril, peace be upon him.",
+   "answer": "جِبْرِيلُ عَلَيْهِ السَّلَامُ",
+   "answer_en": "Jibril, peace be upon him."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فِي / يَنْفُخُ / وَإِسْرَافِيلُ / اللَّهِ، / بِإِذْنِ",
+   "q_en": "Put the words in order to make this sentence: The angel of death takes souls by Allah's permission, and Israfil blows the horn on the Day of Resurrection.",
+   "answer": "بِإِذْنِ اللَّهِ، وَإِسْرَافِيلُ يَنْفُخُ فِي",
+   "answer_en": "The angel of death takes souls by Allah's permission, and Israfil blows the horn on the Day of Resurrection."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الصُّورِ / فِي / يَنْفُخُ / وَإِسْرَافِيلُ / اللَّهِ،",
+   "q_en": "Put the words in order to make this sentence: The angel of death takes souls by Allah's permission, and Israfil blows the horn on the Day of Resurrection.",
+   "answer": "اللَّهِ، وَإِسْرَافِيلُ يَنْفُخُ فِي الصُّورِ",
+   "answer_en": "The angel of death takes souls by Allah's permission, and Israfil blows the horn on the Day of Resurrection."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يَنْفُخُ / وَإِسْرَافِيلُ / اللَّهِ، / بِإِذْنِ / الْأَرْوَاحَ",
+   "q_en": "Put the words in order to make this sentence: The angel of death takes souls by Allah's permission, and Israfil blows the horn on the Day of Resurrection.",
+   "answer": "الْأَرْوَاحَ بِإِذْنِ اللَّهِ، وَإِسْرَافِيلُ يَنْفُخُ",
+   "answer_en": "The angel of death takes souls by Allah's permission, and Israfil blows the horn on the Day of Resurrection."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يَوْمَ / الصُّورِ / فِي / يَنْفُخُ / وَإِسْرَافِيلُ",
+   "q_en": "Put the words in order to make this sentence: The angel of death takes souls by Allah's permission, and Israfil blows the horn on the Day of Resurrection.",
+   "answer": "وَإِسْرَافِيلُ يَنْفُخُ فِي الصُّورِ يَوْمَ",
+   "answer_en": "The angel of death takes souls by Allah's permission, and Israfil blows the horn on the Day of Resurrection."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَإِسْرَافِيلُ / اللَّهِ، / بِإِذْنِ / الْأَرْوَاحَ / يَقْبِضُ",
+   "q_en": "Put the words in order to make this sentence: The angel of death takes souls by Allah's permission, and Israfil blows the horn on the Day of Resurrection.",
+   "answer": "يَقْبِضُ الْأَرْوَاحَ بِإِذْنِ اللَّهِ، وَإِسْرَافِيلُ",
+   "answer_en": "The angel of death takes souls by Allah's permission, and Israfil blows the horn on the Day of Resurrection."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْحَسَنَاتُ / يَمِينِهِ / عَنْ / أَعْمَالَنَا: / يَكْتُبُونَ",
+   "q_en": "Put the words in order to make this sentence: Angels write our deeds: the good on the right and the bad on the left. They leave nothing out, small or great.",
+   "answer": "يَكْتُبُونَ أَعْمَالَنَا: عَنْ يَمِينِهِ الْحَسَنَاتُ",
+   "answer_en": "Angels write our deeds: the good on the right and the bad on the left. They leave nothing out, small or great."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: وَمَلَائِكَةُ الْمَوْتِ يَقْبِضُ الْأَرْوَاحَ بِإِذْنِ اللَّهِ، وَإِسْرَافِيلُ يَنْفُخُ فِي الصُّورِ يَوْمَ الْقِيَامَةِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: وَمَلَائِكَةٌ يُسَبِّحُونَ أَعْمَالَنَا: عَنْ يَمِينِهِ الْحَسَنَاتُ، وَعَنْ شِمَالِهِ السَّيِّئَاتُ، لَا يَتْرُكُونَ صَغِيرًا وَلَا كَبِيرًا.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مِمَّ خَلَقَ اللَّهُ الْمَلَائِكَةَ؟",
+   "options": [
+    "خَلَقَهُمْ مِنْ نُورٍ.",
+    "لَا، لَا نَرَاهُمْ فِي الدُّنْيَا، وَنُؤْمِنُ بِهِمْ لِأَنَّ اللَّهَ أَخْبَرَنَا.",
+    "جِبْرِيلُ عَلَيْهِ السَّلَامُ."
+   ],
+   "answer": "خَلَقَهُمْ مِنْ نُورٍ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ نَرَى الْمَلَائِكَةَ؟",
+   "options": [
+    "لَا، لَا نَرَاهُمْ فِي الدُّنْيَا، وَنُؤْمِنُ بِهِمْ لِأَنَّ اللَّهَ أَخْبَرَنَا.",
+    "خَلَقَهُمْ مِنْ نُورٍ.",
+    "جِبْرِيلُ عَلَيْهِ السَّلَامُ."
+   ],
+   "answer": "لَا، لَا نَرَاهُمْ فِي الدُّنْيَا، وَنُؤْمِنُ بِهِمْ لِأَنَّ اللَّهَ أَخْبَرَنَا."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَنْ أَمِينُ الْوَحْيِ؟",
+   "options": [
+    "جِبْرِيلُ عَلَيْهِ السَّلَامُ.",
+    "خَلَقَهُمْ مِنْ نُورٍ.",
+    "لَا، لَا نَرَاهُمْ فِي الدُّنْيَا، وَنُؤْمِنُ بِهِمْ لِأَنَّ اللَّهَ أَخْبَرَنَا."
+   ],
+   "answer": "جِبْرِيلُ عَلَيْهِ السَّلَامُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا عَمَلُ الْمَلَكَيْنِ اللَّذَيْنِ مَعَنَا؟",
+   "options": [
+    "يَكْتُبَانِ الْحَسَنَاتِ وَالسَّيِّئَاتِ.",
+    "خَلَقَهُمْ مِنْ نُورٍ.",
+    "لَا، لَا نَرَاهُمْ فِي الدُّنْيَا، وَنُؤْمِنُ بِهِمْ لِأَنَّ اللَّهَ أَخْبَرَنَا."
+   ],
+   "answer": "يَكْتُبَانِ الْحَسَنَاتِ وَالسَّيِّئَاتِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ يَجُوزُ أَنْ نَدْعُوَ الْمَلَائِكَةَ؟",
+   "options": [
+    "لَا، الدُّعَاءُ لِلَّهِ وَحْدَهُ.",
+    "خَلَقَهُمْ مِنْ نُورٍ.",
+    "لَا، لَا نَرَاهُمْ فِي الدُّنْيَا، وَنُؤْمِنُ بِهِمْ لِأَنَّ اللَّهَ أَخْبَرَنَا."
+   ],
+   "answer": "لَا، الدُّعَاءُ لِلَّهِ وَحْدَهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلِ الْإِيمَانُ بِالْمَلَائِكَةِ رُكْنٌ مِنْ أَرْكَانِ الْإِيمَانِ؟",
+   "options": [
+    "نَعَمْ، هُوَ رُكْنٌ مِنْ أَرْكَانِ الْإِيمَانِ السِّتَّةِ.",
+    "خَلَقَهُمْ مِنْ نُورٍ.",
+    "لَا، لَا نَرَاهُمْ فِي الدُّنْيَا، وَنُؤْمِنُ بِهِمْ لِأَنَّ اللَّهَ أَخْبَرَنَا."
+   ],
+   "answer": "نَعَمْ، هُوَ رُكْنٌ مِنْ أَرْكَانِ الْإِيمَانِ السِّتَّةِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَيْفَ يَتَغَيَّرُ كَلَامُنَا إِذَا عَلِمْنَا أَنَّ الْمَلَائِكَةَ تَكْتُبُ؟",
+   "options": [
+    "نَحْفَظُ أَلْسِنَتَنَا مِنَ الْكَذِبِ وَالْغِيبَةِ.",
+    "خَلَقَهُمْ مِنْ نُورٍ.",
+    "لَا، لَا نَرَاهُمْ فِي الدُّنْيَا، وَنُؤْمِنُ بِهِمْ لِأَنَّ اللَّهَ أَخْبَرَنَا."
+   ],
+   "answer": "نَحْفَظُ أَلْسِنَتَنَا مِنَ الْكَذِبِ وَالْغِيبَةِ."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "إِسْرَافِيل",
+     "Israfil"
+    ],
+    [
+     "يَكْتُبُ",
+     "writes"
+    ],
+    [
+     "يُسَبِّحُ",
+     "glorifies"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 89,
+  "hard": 63,
+  "total": 152
+ }
+}

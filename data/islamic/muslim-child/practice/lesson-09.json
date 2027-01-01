@@ -1,0 +1,1168 @@
+{
+ "lesson": 9,
+ "title_ar": "الْإِيمَانُ بِالرُّسُلِ",
+ "title_en": "Belief in the Messengers",
+ "words": [
+  {
+   "ar": "رَسُول",
+   "en": "messenger"
+  },
+  {
+   "ar": "نَبِيّ",
+   "en": "prophet"
+  },
+  {
+   "ar": "دَعْوَة",
+   "en": "call"
+  },
+  {
+   "ar": "مُعْجِزَة",
+   "en": "miracle"
+  },
+  {
+   "ar": "أَمَانَة",
+   "en": "trust"
+  },
+  {
+   "ar": "آدَم",
+   "en": "Adam"
+  },
+  {
+   "ar": "نُوح",
+   "en": "Nuh"
+  },
+  {
+   "ar": "خَاتَم",
+   "en": "seal"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «messenger»؟",
+   "options": [
+    "رَسُول",
+    "نَبِيّ",
+    "دَعْوَة"
+   ],
+   "answer": "رَسُول"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «prophet»؟",
+   "options": [
+    "نَبِيّ",
+    "دَعْوَة",
+    "مُعْجِزَة"
+   ],
+   "answer": "نَبِيّ"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «call»؟",
+   "options": [
+    "دَعْوَة",
+    "مُعْجِزَة",
+    "أَمَانَة"
+   ],
+   "answer": "دَعْوَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «miracle»؟",
+   "options": [
+    "مُعْجِزَة",
+    "أَمَانَة",
+    "آدَم"
+   ],
+   "answer": "مُعْجِزَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «trust»؟",
+   "options": [
+    "أَمَانَة",
+    "آدَم",
+    "نُوح"
+   ],
+   "answer": "أَمَانَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Adam»؟",
+   "options": [
+    "آدَم",
+    "نُوح",
+    "خَاتَم"
+   ],
+   "answer": "آدَم"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Nuh»؟",
+   "options": [
+    "نُوح",
+    "خَاتَم",
+    "رَسُول"
+   ],
+   "answer": "نُوح"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «seal»؟",
+   "options": [
+    "خَاتَم",
+    "رَسُول",
+    "نَبِيّ"
+   ],
+   "answer": "خَاتَم"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَسُول» هُوَ messenger",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَسُول» هُوَ prophet",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَبِيّ» هُوَ prophet",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَبِيّ» هُوَ call",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «دَعْوَة» هُوَ call",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «دَعْوَة» هُوَ miracle",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مُعْجِزَة» هُوَ miracle",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مُعْجِزَة» هُوَ trust",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «أَمَانَة» هُوَ trust",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «أَمَانَة» هُوَ Adam",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «آدَم» هُوَ Adam",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «آدَم» هُوَ Nuh",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نُوح» هُوَ Nuh",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نُوح» هُوَ seal",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَاتَم» هُوَ seal",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَاتَم» هُوَ messenger",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …سُول  (messenger)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَ…ول  (messenger)",
+   "answer": "س",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَسُ…ل  (messenger)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَسُو…  (messenger)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …بِيّ  (prophet)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَ…يّ  (prophet)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَبِ…  (prophet)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …عْوَة  (call)",
+   "answer": "د",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ دَ…وَة  (call)",
+   "answer": "ع",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ دَعْ…ة  (call)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ دَعْوَ…  (call)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …دَم  (Adam)",
+   "answer": "آ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ آ…م  (Adam)",
+   "answer": "د",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ آدَ…  (Adam)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …وح  (Nuh)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نُ…ح  (Nuh)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نُو…  (Nuh)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …اتَم  (seal)",
+   "answer": "خ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَ…تَم  (seal)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَا…م  (seal)",
+   "answer": "ت",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَاتَ…  (seal)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رَسُول»؟",
+   "options": [
+    "messenger",
+    "prophet",
+    "call"
+   ],
+   "answer": "messenger"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «نَبِيّ»؟",
+   "options": [
+    "prophet",
+    "call",
+    "miracle"
+   ],
+   "answer": "prophet"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «دَعْوَة»؟",
+   "options": [
+    "call",
+    "miracle",
+    "trust"
+   ],
+   "answer": "call"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «مُعْجِزَة»؟",
+   "options": [
+    "miracle",
+    "trust",
+    "Adam"
+   ],
+   "answer": "miracle"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «أَمَانَة»؟",
+   "options": [
+    "trust",
+    "Adam",
+    "Nuh"
+   ],
+   "answer": "trust"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «آدَم»؟",
+   "options": [
+    "Adam",
+    "Nuh",
+    "seal"
+   ],
+   "answer": "Adam"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «نُوح»؟",
+   "options": [
+    "Nuh",
+    "seal",
+    "messenger"
+   ],
+   "answer": "Nuh"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «خَاتَم»؟",
+   "options": [
+    "seal",
+    "messenger",
+    "prophet"
+   ],
+   "answer": "seal"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «رَسُول»؟",
+   "options": [
+    "ر",
+    "ن",
+    "د"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نَبِيّ»؟",
+   "options": [
+    "ن",
+    "د",
+    "م"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «دَعْوَة»؟",
+   "options": [
+    "د",
+    "م",
+    "أ"
+   ],
+   "answer": "د"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مُعْجِزَة»؟",
+   "options": [
+    "م",
+    "أ",
+    "آ"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «أَمَانَة»؟",
+   "options": [
+    "أ",
+    "آ",
+    "ن"
+   ],
+   "answer": "أ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «آدَم»؟",
+   "options": [
+    "آ",
+    "ن",
+    "خ"
+   ],
+   "answer": "آ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نُوح»؟",
+   "options": [
+    "ن",
+    "خ",
+    "ر"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «خَاتَم»؟",
+   "options": [
+    "خ",
+    "ر",
+    "ن"
+   ],
+   "answer": "خ"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «رَسُول»؟",
+   "options": [
+    "ل",
+    "ي",
+    "ة"
+   ],
+   "answer": "ل"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «رَسُول»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «نَبِيّ»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «دَعْوَة»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «أَمَانَة»؟",
+   "options": [
+    "ة",
+    "م",
+    "ح"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «أَمَانَة»؟",
+   "options": [
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «نُوح»؟",
+   "options": [
+    "ح",
+    "م",
+    "ل"
+   ],
+   "answer": "ح"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «خَاتَم»؟",
+   "options": [
+    "م",
+    "ل",
+    "ي"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رَسُول» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «نَبِيّ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «دَعْوَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «مُعْجِزَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «أَمَانَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «آدَم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «نُوح» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «خَاتَم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "fill",
+   "level": "easy",
+   "q": "______ عَلَيْهِ السَّلَامُ.",
+   "q_en": "Complete the sentence: ______, peace be upon him.",
+   "answer": "آدَمُ",
+   "answer_en": "Adam"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَكْمِلْ: ______ عَلَيْهِ السَّلَامُ.",
+   "options": [
+    "آدَم",
+    "نُوح",
+    "خَاتَم"
+   ],
+   "answer": "آدَم"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رَسُول / نَبِيّ / دَعْوَة / عِبَادَة)",
+   "options": [
+    "رَسُول",
+    "نَبِيّ",
+    "دَعْوَة",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نَبِيّ / دَعْوَة / مُعْجِزَة / خَلَقَ)",
+   "options": [
+    "نَبِيّ",
+    "دَعْوَة",
+    "مُعْجِزَة",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (دَعْوَة / مُعْجِزَة / أَمَانَة / غَايَة)",
+   "options": [
+    "دَعْوَة",
+    "مُعْجِزَة",
+    "أَمَانَة",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مُعْجِزَة / أَمَانَة / آدَم / نِيَّة)",
+   "options": [
+    "مُعْجِزَة",
+    "أَمَانَة",
+    "آدَم",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (أَمَانَة / آدَم / نُوح / قَلْب)",
+   "options": [
+    "أَمَانَة",
+    "آدَم",
+    "نُوح",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (آدَم / نُوح / خَاتَم / لِسَان)",
+   "options": [
+    "آدَم",
+    "نُوح",
+    "خَاتَم",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نُوح / خَاتَم / رَسُول / جَوَارِح)",
+   "options": [
+    "نُوح",
+    "خَاتَم",
+    "رَسُول",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (خَاتَم / رَسُول / نَبِيّ / بِسْمَة)",
+   "options": [
+    "خَاتَم",
+    "رَسُول",
+    "نَبِيّ",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "رَسُول",
+     "messenger"
+    ],
+    [
+     "نَبِيّ",
+     "prophet"
+    ],
+    [
+     "دَعْوَة",
+     "call"
+    ],
+    [
+     "مُعْجِزَة",
+     "miracle"
+    ],
+    [
+     "أَمَانَة",
+     "trust"
+    ]
+   ]
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …عْجِزَة  (miracle)",
+   "answer": "م",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مُ…جِزَة  (miracle)",
+   "answer": "ع",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مُعْ…زَة  (miracle)",
+   "answer": "ج",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مُعْجِ…ة  (miracle)",
+   "answer": "ز",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مُعْجِزَ…  (miracle)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …مَانَة  (trust)",
+   "answer": "أ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أَ…انَة  (trust)",
+   "answer": "م",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أَمَ…نَة  (trust)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أَمَا…ة  (trust)",
+   "answer": "ن",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أَمَانَ…  (trust)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَوَّلُهُمْ آدَمُ عَلَيْهِ السَّلَامُ، وَآخِرُهُمْ مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَبَعْدَهُ لَا نَبِيَّ وَلَا ______.",
+   "q_en": "Complete the sentence: The first of them is Adam, peace be upon him, and the last is Muhammad, peace be upon him. After him there is no prophet and no ______.",
+   "answer": "رَسُولَ",
+   "answer_en": "messenger"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَلِيَكُونَ لِلنَّاسِ حُجَّةٌ عَلَى اللَّهِ، فَلَا يَقُولَ أَحَدٌ يَوْمَ الْقِيَامَةِ: مَا جَاءَنِي ______.",
+   "q_en": "Complete the sentence: He sent them so that people would have no excuse before Allah, and no one could say on the Day of Resurrection: no ______ came to me.",
+   "answer": "رَسُولٌ",
+   "answer_en": "messenger"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَلَا أُصَوِّرُ النَّبِيَّ ﷺ وَلَا أَرْفَعُهُ فَوْقَ مَنْزِلَتِهِ، فَهُوَ عَبْدُ اللَّهِ وَ______هُ، لَا يُعْبَدُ وَلَا يُقَدَّسُ.",
+   "q_en": "Complete the sentence: I do not make pictures of the Prophet and I do not raise him above his rank. He is Allah's servant and ______: he is not worshipped and not treated as divine.",
+   "answer": "رَسُولُ",
+   "answer_en": "messenger"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَلِيُعَلِّمُونَا الْأَخْلَاقَ: الصِّدْقَ وَ______ وَالرَّحْمَةَ، فَكَانَ النَّبِيُّ ﷺ يَقُولُ: إِنَّمَا بُعِثْتُ لِأُتَمِّمَ مَكَارِمَ الْأَخْلَاقِ.",
+   "q_en": "Complete the sentence: He sent them to teach us good manners: truthfulness, ______ and mercy. The Prophet said: I was sent only to perfect noble manners.",
+   "answer": "الْأَمَانَةَ",
+   "answer_en": "trust"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: أَوَّلُهُمْ آدَمُ عَلَيْهِ السَّلَامُ، وَآخِرُهُمْ مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَبَعْدَهُ لَا نَبِيَّ وَلَا ______.",
+   "options": [
+    "رَسُول",
+    "نَبِيّ",
+    "دَعْوَة"
+   ],
+   "answer": "رَسُول"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَلِيُعَلِّمُونَا الْأَخْلَاقَ: الصِّدْقَ وَ______ وَالرَّحْمَةَ، فَكَانَ النَّبِيُّ ﷺ يَقُولُ: إِنَّمَا بُعِثْتُ لِأُتَمِّمَ مَكَارِمَ الْأَخْلَاقِ.",
+   "options": [
+    "أَمَانَة",
+    "آدَم",
+    "نُوح"
+   ],
+   "answer": "أَمَانَة"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … رَسُولَ / وَلَا / نَبِيَّ / لَا / وَبَعْدَهُ",
+   "q_en": "Put the words in order to make this sentence: The first of them is Adam, peace be upon him, and the last is Muhammad, peace be upon him. After him there is no prophet and no messenger.",
+   "answer": "وَبَعْدَهُ لَا نَبِيَّ وَلَا رَسُولَ",
+   "answer_en": "The first of them is Adam, peace be upon him, and the last is Muhammad, peace be upon him. After him there is no prophet and no messenger."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … رَسُولٌ / جَاءَنِي / مَا / الْقِيَامَةِ: / يَوْمَ",
+   "q_en": "Put the words in order to make this sentence: He sent them so that people would have no excuse before Allah, and no one could say on the Day of Resurrection: no messenger came to me.",
+   "answer": "يَوْمَ الْقِيَامَةِ: مَا جَاءَنِي رَسُولٌ",
+   "answer_en": "He sent them so that people would have no excuse before Allah, and no one could say on the Day of Resurrection: no messenger came to me."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يُعْبَدُ / لَا / وَرَسُولُهُ، / اللَّهِ / عَبْدُ",
+   "q_en": "Put the words in order to make this sentence: I do not make pictures of the Prophet and I do not raise him above his rank. He is Allah's servant and messenger: he is not worshipped and not treated as divine.",
+   "answer": "عَبْدُ اللَّهِ وَرَسُولُهُ، لَا يُعْبَدُ",
+   "answer_en": "I do not make pictures of the Prophet and I do not raise him above his rank. He is Allah's servant and messenger: he is not worshipped and not treated as divine."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَلَا / يُعْبَدُ / لَا / وَرَسُولُهُ، / اللَّهِ",
+   "q_en": "Put the words in order to make this sentence: I do not make pictures of the Prophet and I do not raise him above his rank. He is Allah's servant and messenger: he is not worshipped and not treated as divine.",
+   "answer": "اللَّهِ وَرَسُولُهُ، لَا يُعْبَدُ وَلَا",
+   "answer_en": "I do not make pictures of the Prophet and I do not raise him above his rank. He is Allah's servant and messenger: he is not worshipped and not treated as divine."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … لَا / وَرَسُولُهُ، / اللَّهِ / عَبْدُ / فَهُوَ",
+   "q_en": "Put the words in order to make this sentence: I do not make pictures of the Prophet and I do not raise him above his rank. He is Allah's servant and messenger: he is not worshipped and not treated as divine.",
+   "answer": "فَهُوَ عَبْدُ اللَّهِ وَرَسُولُهُ، لَا",
+   "answer_en": "I do not make pictures of the Prophet and I do not raise him above his rank. He is Allah's servant and messenger: he is not worshipped and not treated as divine."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يُقَدَّسُ / وَلَا / يُعْبَدُ / لَا / وَرَسُولُهُ،",
+   "q_en": "Put the words in order to make this sentence: I do not make pictures of the Prophet and I do not raise him above his rank. He is Allah's servant and messenger: he is not worshipped and not treated as divine.",
+   "answer": "وَرَسُولُهُ، لَا يُعْبَدُ وَلَا يُقَدَّسُ",
+   "answer_en": "I do not make pictures of the Prophet and I do not raise him above his rank. He is Allah's servant and messenger: he is not worshipped and not treated as divine."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَرَسُولُهُ / اللَّهِ / عَبْدُ / فَهُوَ / مَنْزِلَتِهِ،",
+   "q_en": "Put the words in order to make this sentence: I do not make pictures of the Prophet and I do not raise him above his rank. He is Allah's servant and messenger: he is not worshipped and not treated as divine.",
+   "answer": "مَنْزِلَتِهِ، فَهُوَ عَبْدُ اللَّهِ وَرَسُولُهُ",
+   "answer_en": "I do not make pictures of the Prophet and I do not raise him above his rank. He is Allah's servant and messenger: he is not worshipped and not treated as divine."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَكَانَ / وَالرَّحْمَةَ، / وَالْأَمَانَةَ / الصِّدْقَ / الْأَخْلَاقَ:",
+   "q_en": "Put the words in order to make this sentence: He sent them to teach us good manners: truthfulness, trust and mercy. The Prophet said: I was sent only to perfect noble manners.",
+   "answer": "الْأَخْلَاقَ: الصِّدْقَ وَالْأَمَانَةَ وَالرَّحْمَةَ، فَكَانَ",
+   "answer_en": "He sent them to teach us good manners: truthfulness, trust and mercy. The Prophet said: I was sent only to perfect noble manners."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … النَّبِيُّ / فَكَانَ / وَالرَّحْمَةَ، / وَالْأَمَانَةَ / الصِّدْقَ",
+   "q_en": "Put the words in order to make this sentence: He sent them to teach us good manners: truthfulness, trust and mercy. The Prophet said: I was sent only to perfect noble manners.",
+   "answer": "الصِّدْقَ وَالْأَمَانَةَ وَالرَّحْمَةَ، فَكَانَ النَّبِيُّ",
+   "answer_en": "He sent them to teach us good manners: truthfulness, trust and mercy. The Prophet said: I was sent only to perfect noble manners."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَالرَّحْمَةَ / وَالْأَمَانَةَ / الصِّدْقَ / الْأَخْلَاقَ: / وَلِيُعَلِّمُونَا",
+   "q_en": "Put the words in order to make this sentence: He sent them to teach us good manners: truthfulness, trust and mercy. The Prophet said: I was sent only to perfect noble manners.",
+   "answer": "وَلِيُعَلِّمُونَا الْأَخْلَاقَ: الصِّدْقَ وَالْأَمَانَةَ وَالرَّحْمَةَ",
+   "answer_en": "He sent them to teach us good manners: truthfulness, trust and mercy. The Prophet said: I was sent only to perfect noble manners."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … ﷺ / النَّبِيُّ / فَكَانَ / وَالرَّحْمَةَ، / وَالْأَمَانَةَ",
+   "q_en": "Put the words in order to make this sentence: He sent them to teach us good manners: truthfulness, trust and mercy. The Prophet said: I was sent only to perfect noble manners.",
+   "answer": "وَالْأَمَانَةَ وَالرَّحْمَةَ، فَكَانَ النَّبِيُّ ﷺ",
+   "answer_en": "He sent them to teach us good manners: truthfulness, trust and mercy. The Prophet said: I was sent only to perfect noble manners."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَآخِرُهُمْ / السَّلَامُ، / عَلَيْهِ / آدَمُ / أَوَّلُهُمْ",
+   "q_en": "Put the words in order to make this sentence: The first of them is Adam, peace be upon him, and the last is Muhammad, peace be upon him. After him there is no prophet and no messenger.",
+   "answer": "أَوَّلُهُمْ آدَمُ عَلَيْهِ السَّلَامُ، وَآخِرُهُمْ",
+   "answer_en": "The first of them is Adam, peace be upon him, and the last is Muhammad, peace be upon him. After him there is no prophet and no messenger."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … مُحَمَّدٌ / وَآخِرُهُمْ / السَّلَامُ، / عَلَيْهِ / آدَمُ",
+   "q_en": "Put the words in order to make this sentence: The first of them is Adam, peace be upon him, and the last is Muhammad, peace be upon him. After him there is no prophet and no messenger.",
+   "answer": "آدَمُ عَلَيْهِ السَّلَامُ، وَآخِرُهُمْ مُحَمَّدٌ",
+   "answer_en": "The first of them is Adam, peace be upon him, and the last is Muhammad, peace be upon him. After him there is no prophet and no messenger."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: السَّلَامُ / عَلَيْهِ / آدَمُ",
+   "q_en": "Put the words in order to make this sentence: Adam, peace be upon him.",
+   "answer": "آدَمُ عَلَيْهِ السَّلَامُ",
+   "answer_en": "Adam, peace be upon him."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: لَا، وَلَا نَرْفَعُهُ فَوْقَ مَنْزِلَتِهِ، فَهُوَ عَبْدُ اللَّهِ وَنَبِيُّهُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: وَلِيُعَلِّمُونَا الْأَخْلَاقَ: الصِّدْقَ وَالْآدَمَ وَالرَّحْمَةَ، فَكَانَ النَّبِيُّ ﷺ يَقُولُ: إِنَّمَا بُعِثْتُ لِأُتَمِّمَ مَكَارِمَ الْأَخْلَاقِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَنْ أَوَّلُ الرُّسُلِ؟",
+   "options": [
+    "آدَمُ عَلَيْهِ السَّلَامُ.",
+    "مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+    "لِيَدْعُوَا النَّاسَ إِلَى عِبَادَةِ اللَّهِ وَحْدَهُ وَتَرْكِ مَا سِوَاهُ."
+   ],
+   "answer": "آدَمُ عَلَيْهِ السَّلَامُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَنْ آخِرُ الرُّسُلِ؟",
+   "options": [
+    "مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+    "آدَمُ عَلَيْهِ السَّلَامُ.",
+    "لِيَدْعُوَا النَّاسَ إِلَى عِبَادَةِ اللَّهِ وَحْدَهُ وَتَرْكِ مَا سِوَاهُ."
+   ],
+   "answer": "مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "لِمَاذَا أَرْسَلَ اللَّهُ الرُّسُلَ؟",
+   "options": [
+    "لِيَدْعُوَا النَّاسَ إِلَى عِبَادَةِ اللَّهِ وَحْدَهُ وَتَرْكِ مَا سِوَاهُ.",
+    "آدَمُ عَلَيْهِ السَّلَامُ.",
+    "مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ."
+   ],
+   "answer": "لِيَدْعُوَا النَّاسَ إِلَى عِبَادَةِ اللَّهِ وَحْدَهُ وَتَرْكِ مَا سِوَاهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَمْ رَسُولًا نَعْرِفُ بِاسْمِهِ؟",
+   "options": [
+    "خَمْسَةً وَعِشْرِينَ.",
+    "آدَمُ عَلَيْهِ السَّلَامُ.",
+    "مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ."
+   ],
+   "answer": "خَمْسَةً وَعِشْرِينَ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلِ الرُّسُلُ بَشَرٌ؟",
+   "options": [
+    "نَعَمْ، يَأْكُلُونَ وَيَنَامُونَ، لَكِنَّهُمْ مَعْصُومُونَ.",
+    "آدَمُ عَلَيْهِ السَّلَامُ.",
+    "مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ."
+   ],
+   "answer": "نَعَمْ، يَأْكُلُونَ وَيَنَامُونَ، لَكِنَّهُمْ مَعْصُومُونَ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَيْفَ نُحِبُّ النَّبِيَّ ﷺ؟",
+   "options": [
+    "بِاتِّبَاعِ سُنَّتِهِ وَالصَّلَاةِ عَلَيْهِ وَمَعْرِفَةِ سِيرَتِهِ.",
+    "آدَمُ عَلَيْهِ السَّلَامُ.",
+    "مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ."
+   ],
+   "answer": "بِاتِّبَاعِ سُنَّتِهِ وَالصَّلَاةِ عَلَيْهِ وَمَعْرِفَةِ سِيرَتِهِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ نُصَوِّرُ النَّبِيَّ ﷺ؟",
+   "options": [
+    "لَا، وَلَا نَرْفَعُهُ فَوْقَ مَنْزِلَتِهِ، فَهُوَ عَبْدُ اللَّهِ وَرَسُولُهُ.",
+    "آدَمُ عَلَيْهِ السَّلَامُ.",
+    "مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ."
+   ],
+   "answer": "لَا، وَلَا نَرْفَعُهُ فَوْقَ مَنْزِلَتِهِ، فَهُوَ عَبْدُ اللَّهِ وَرَسُولُهُ."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "آدَم",
+     "Adam"
+    ],
+    [
+     "نُوح",
+     "Nuh"
+    ],
+    [
+     "خَاتَم",
+     "seal"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 88,
+  "hard": 44,
+  "total": 132
+ }
+}

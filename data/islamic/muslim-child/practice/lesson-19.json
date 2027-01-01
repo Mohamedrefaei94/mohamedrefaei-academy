@@ -1,0 +1,1152 @@
+{
+ "lesson": 19,
+ "title_ar": "الْمَوْتُ وَالْبَرْزَخُ",
+ "title_en": "Death and the Life of the Grave",
+ "words": [
+  {
+   "ar": "مَوْت",
+   "en": "death"
+  },
+  {
+   "ar": "بَرْزَخ",
+   "en": "barzakh"
+  },
+  {
+   "ar": "قَبْر",
+   "en": "grave"
+  },
+  {
+   "ar": "مَلَك",
+   "en": "angel"
+  },
+  {
+   "ar": "سُؤَال",
+   "en": "question"
+  },
+  {
+   "ar": "رُوح",
+   "en": "soul"
+  },
+  {
+   "ar": "لِقَاء",
+   "en": "meeting"
+  },
+  {
+   "ar": "اسْتِعْدَاد",
+   "en": "preparation"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «death»؟",
+   "options": [
+    "مَوْت",
+    "بَرْزَخ",
+    "قَبْر"
+   ],
+   "answer": "مَوْت"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «barzakh»؟",
+   "options": [
+    "بَرْزَخ",
+    "قَبْر",
+    "مَلَك"
+   ],
+   "answer": "بَرْزَخ"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «grave»؟",
+   "options": [
+    "قَبْر",
+    "مَلَك",
+    "سُؤَال"
+   ],
+   "answer": "قَبْر"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «angel»؟",
+   "options": [
+    "مَلَك",
+    "سُؤَال",
+    "رُوح"
+   ],
+   "answer": "مَلَك"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «question»؟",
+   "options": [
+    "سُؤَال",
+    "رُوح",
+    "لِقَاء"
+   ],
+   "answer": "سُؤَال"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «soul»؟",
+   "options": [
+    "رُوح",
+    "لِقَاء",
+    "اسْتِعْدَاد"
+   ],
+   "answer": "رُوح"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «meeting»؟",
+   "options": [
+    "لِقَاء",
+    "اسْتِعْدَاد",
+    "مَوْت"
+   ],
+   "answer": "لِقَاء"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «preparation»؟",
+   "options": [
+    "اسْتِعْدَاد",
+    "مَوْت",
+    "بَرْزَخ"
+   ],
+   "answer": "اسْتِعْدَاد"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَوْت» هُوَ death",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَوْت» هُوَ barzakh",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «بَرْزَخ» هُوَ barzakh",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «بَرْزَخ» هُوَ grave",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «قَبْر» هُوَ grave",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «قَبْر» هُوَ angel",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَلَك» هُوَ angel",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مَلَك» هُوَ question",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «سُؤَال» هُوَ question",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «سُؤَال» هُوَ soul",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رُوح» هُوَ soul",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رُوح» هُوَ meeting",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «لِقَاء» هُوَ meeting",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «لِقَاء» هُوَ preparation",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «اسْتِعْدَاد» هُوَ preparation",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «اسْتِعْدَاد» هُوَ death",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …وْت  (death)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَ…ت  (death)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَوْ…  (death)",
+   "answer": "ت",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …رْزَخ  (barzakh)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ بَ…زَخ  (barzakh)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ بَرْ…خ  (barzakh)",
+   "answer": "ز",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ بَرْزَ…  (barzakh)",
+   "answer": "خ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …بْر  (grave)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ قَ…ر  (grave)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ قَبْ…  (grave)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لَك  (angel)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَ…ك  (angel)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مَلَ…  (angel)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ؤَال  (question)",
+   "answer": "س",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ سُ…ال  (question)",
+   "answer": "ؤ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ سُؤَ…ل  (question)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ سُؤَا…  (question)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …وح  (soul)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رُ…ح  (soul)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رُو…  (soul)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …قَاء  (meeting)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ لِ…اء  (meeting)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ لِقَ…ء  (meeting)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ لِقَا…  (meeting)",
+   "answer": "ء",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «مَوْت»؟",
+   "options": [
+    "death",
+    "barzakh",
+    "grave"
+   ],
+   "answer": "death"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «بَرْزَخ»؟",
+   "options": [
+    "barzakh",
+    "grave",
+    "angel"
+   ],
+   "answer": "barzakh"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «قَبْر»؟",
+   "options": [
+    "grave",
+    "angel",
+    "question"
+   ],
+   "answer": "grave"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «مَلَك»؟",
+   "options": [
+    "angel",
+    "question",
+    "soul"
+   ],
+   "answer": "angel"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «سُؤَال»؟",
+   "options": [
+    "question",
+    "soul",
+    "meeting"
+   ],
+   "answer": "question"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رُوح»؟",
+   "options": [
+    "soul",
+    "meeting",
+    "preparation"
+   ],
+   "answer": "soul"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «لِقَاء»؟",
+   "options": [
+    "meeting",
+    "preparation",
+    "death"
+   ],
+   "answer": "meeting"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «اسْتِعْدَاد»؟",
+   "options": [
+    "preparation",
+    "death",
+    "barzakh"
+   ],
+   "answer": "preparation"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مَوْت»؟",
+   "options": [
+    "م",
+    "ب",
+    "ق"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «بَرْزَخ»؟",
+   "options": [
+    "ب",
+    "ق",
+    "م"
+   ],
+   "answer": "ب"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «قَبْر»؟",
+   "options": [
+    "ق",
+    "م",
+    "س"
+   ],
+   "answer": "ق"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مَلَك»؟",
+   "options": [
+    "م",
+    "س",
+    "ر"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «سُؤَال»؟",
+   "options": [
+    "س",
+    "ر",
+    "ل"
+   ],
+   "answer": "س"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «رُوح»؟",
+   "options": [
+    "ر",
+    "ل",
+    "ا"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «لِقَاء»؟",
+   "options": [
+    "ل",
+    "ا",
+    "م"
+   ],
+   "answer": "ل"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «اسْتِعْدَاد»؟",
+   "options": [
+    "ا",
+    "م",
+    "ب"
+   ],
+   "answer": "ا"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «مَوْت»؟",
+   "options": [
+    "ت",
+    "خ",
+    "ر"
+   ],
+   "answer": "ت"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «بَرْزَخ»؟",
+   "options": [
+    "خ",
+    "ر",
+    "ك"
+   ],
+   "answer": "خ"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «قَبْر»؟",
+   "options": [
+    "ر",
+    "ك",
+    "ل"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «مَلَك»؟",
+   "options": [
+    "ك",
+    "ل",
+    "ح"
+   ],
+   "answer": "ك"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «سُؤَال»؟",
+   "options": [
+    "ل",
+    "ح",
+    "ء"
+   ],
+   "answer": "ل"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «سُؤَال»؟",
+   "options": [
+    "4",
+    "3",
+    "7"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «رُوح»؟",
+   "options": [
+    "ح",
+    "ء",
+    "د"
+   ],
+   "answer": "ح"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «رُوح»؟",
+   "options": [
+    "3",
+    "4",
+    "7"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «لِقَاء»؟",
+   "options": [
+    "ء",
+    "د",
+    "ت"
+   ],
+   "answer": "ء"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «لِقَاء»؟",
+   "options": [
+    "4",
+    "3",
+    "7"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «اسْتِعْدَاد»؟",
+   "options": [
+    "د",
+    "ت",
+    "خ"
+   ],
+   "answer": "د"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «اسْتِعْدَاد»؟",
+   "options": [
+    "7",
+    "3",
+    "4"
+   ],
+   "answer": "7"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «مَوْت» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «بَرْزَخ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «قَبْر» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «مَلَك» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «سُؤَال» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رُوح» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «لِقَاء» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «اسْتِعْدَاد» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "fill",
+   "level": "easy",
+   "q": "مَنْ أَحَبَّ ______ اللَّهِ.",
+   "q_en": "Complete the sentence: Whoever loves to meet Allah.",
+   "answer": "لِقَاءَ",
+   "answer_en": "meeting"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مَوْت / بَرْزَخ / قَبْر / عِبَادَة)",
+   "options": [
+    "مَوْت",
+    "بَرْزَخ",
+    "قَبْر",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (بَرْزَخ / قَبْر / مَلَك / خَلَقَ)",
+   "options": [
+    "بَرْزَخ",
+    "قَبْر",
+    "مَلَك",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (قَبْر / مَلَك / سُؤَال / غَايَة)",
+   "options": [
+    "قَبْر",
+    "مَلَك",
+    "سُؤَال",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مَلَك / سُؤَال / رُوح / نِيَّة)",
+   "options": [
+    "مَلَك",
+    "سُؤَال",
+    "رُوح",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (سُؤَال / رُوح / لِقَاء / قَلْب)",
+   "options": [
+    "سُؤَال",
+    "رُوح",
+    "لِقَاء",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رُوح / لِقَاء / اسْتِعْدَاد / لِسَان)",
+   "options": [
+    "رُوح",
+    "لِقَاء",
+    "اسْتِعْدَاد",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (لِقَاء / اسْتِعْدَاد / مَوْت / جَوَارِح)",
+   "options": [
+    "لِقَاء",
+    "اسْتِعْدَاد",
+    "مَوْت",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (اسْتِعْدَاد / مَوْت / بَرْزَخ / بِسْمَة)",
+   "options": [
+    "اسْتِعْدَاد",
+    "مَوْت",
+    "بَرْزَخ",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "مَوْت",
+     "death"
+    ],
+    [
+     "بَرْزَخ",
+     "barzakh"
+    ],
+    [
+     "قَبْر",
+     "grave"
+    ],
+    [
+     "مَلَك",
+     "angel"
+    ],
+    [
+     "سُؤَال",
+     "question"
+    ]
+   ]
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …سْتِعْدَاد  (preparation)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ ا…تِعْدَاد  (preparation)",
+   "answer": "س",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ اسْتِ…دَاد  (preparation)",
+   "answer": "ع",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ اسْتِعْدَا…  (preparation)",
+   "answer": "د",
+   "level": "hard"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "كُلُّ نَفْسٍ سَتَذُوقُ ______، وَالْمَوْتُ انْتِقَالٌ مِنْ دَارِ التَّعَبِ إِلَى دَارِ الْجَزَاءِ، لَا فَنَاءٌ وَلَا ضَيَاعٌ.",
+   "q_en": "Complete the sentence: Every soul will taste ______; death is a move from the house of effort to the house of recompense, not an end and not a loss.",
+   "answer": "الْمَوْتَ",
+   "answer_en": "death"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَلَا نَتَمَنَّى ______ وَلَا نَجْزَعُ مِنْهُ، بَلْ نُحْسِنُ الْعَمَلَ وَنَطْلُبُ مِنَ اللَّهِ حُسْنَ الْخَاتِمَةِ.",
+   "q_en": "Complete the sentence: We do not wish for ______ nor panic at it; rather we do good deeds and ask Allah for a good ending.",
+   "answer": "الْمَوْتَ",
+   "answer_en": "death"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "الْبَرْزَخُ هُوَ الْحَاجِزُ بَيْنَ الدُّنْيَا وَالْآخِرَةِ، يَبْدَأُ بَعْدَ ______ وَيَنْتَهِي بِيَوْمِ الْبَعْثِ.",
+   "q_en": "Complete the sentence: The barzakh is the barrier between this world and the next; it begins after ______ and ends on the Day of Resurrection.",
+   "answer": "الْمَوْتِ",
+   "answer_en": "death"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَمَنْ أَحَبَّ ______ اللَّهِ أَحَبَّ اللَّهُ لِقَاءَهُ، فَالْمَحَبَّةُ تَجْعَلُ الِانْتِقَالَ خَفِيفًا.",
+   "q_en": "Complete the sentence: Whoever loves to meet Allah, Allah loves to meet him; love makes the crossing light.",
+   "answer": "لِقَاءَ",
+   "answer_en": "meeting"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: كُلُّ نَفْسٍ سَتَذُوقُ ______، وَالْمَوْتُ انْتِقَالٌ مِنْ دَارِ التَّعَبِ إِلَى دَارِ الْجَزَاءِ، لَا فَنَاءٌ وَلَا ضَيَاعٌ.",
+   "options": [
+    "مَوْت",
+    "بَرْزَخ",
+    "قَبْر"
+   ],
+   "answer": "مَوْت"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______ هُوَ الْحَاجِزُ بَيْنَ الدُّنْيَا وَالْآخِرَةِ، يَبْدَأُ بَعْدَ الْمَوْتِ وَيَنْتَهِي بِيَوْمِ الْبَعْثِ.",
+   "options": [
+    "بَرْزَخ",
+    "قَبْر",
+    "مَلَك"
+   ],
+   "answer": "بَرْزَخ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَمَنْ أَحَبَّ ______ اللَّهِ أَحَبَّ اللَّهُ لِقَاءَهُ، فَالْمَحَبَّةُ تَجْعَلُ الِانْتِقَالَ خَفِيفًا.",
+   "options": [
+    "لِقَاء",
+    "اسْتِعْدَاد",
+    "مَوْت"
+   ],
+   "answer": "لِقَاء"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … انْتِقَالٌ / وَالْمَوْتُ / الْمَوْتَ، / سَتَذُوقُ / نَفْسٍ",
+   "q_en": "Put the words in order to make this sentence: Every soul will taste death; death is a move from the house of effort to the house of recompense, not an end and not a loss.",
+   "answer": "نَفْسٍ سَتَذُوقُ الْمَوْتَ، وَالْمَوْتُ انْتِقَالٌ",
+   "answer_en": "Every soul will taste death; death is a move from the house of effort to the house of recompense, not an end and not a loss."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … مِنْ / انْتِقَالٌ / وَالْمَوْتُ / الْمَوْتَ، / سَتَذُوقُ",
+   "q_en": "Put the words in order to make this sentence: Every soul will taste death; death is a move from the house of effort to the house of recompense, not an end and not a loss.",
+   "answer": "سَتَذُوقُ الْمَوْتَ، وَالْمَوْتُ انْتِقَالٌ مِنْ",
+   "answer_en": "Every soul will taste death; death is a move from the house of effort to the house of recompense, not an end and not a loss."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَالْمَوْتُ / الْمَوْتَ، / سَتَذُوقُ / نَفْسٍ / كُلُّ",
+   "q_en": "Put the words in order to make this sentence: Every soul will taste death; death is a move from the house of effort to the house of recompense, not an end and not a loss.",
+   "answer": "كُلُّ نَفْسٍ سَتَذُوقُ الْمَوْتَ، وَالْمَوْتُ",
+   "answer_en": "Every soul will taste death; death is a move from the house of effort to the house of recompense, not an end and not a loss."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … دَارِ / مِنْ / انْتِقَالٌ / وَالْمَوْتُ / الْمَوْتَ،",
+   "q_en": "Put the words in order to make this sentence: Every soul will taste death; death is a move from the house of effort to the house of recompense, not an end and not a loss.",
+   "answer": "الْمَوْتَ، وَالْمَوْتُ انْتِقَالٌ مِنْ دَارِ",
+   "answer_en": "Every soul will taste death; death is a move from the house of effort to the house of recompense, not an end and not a loss."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: الدُّنْيَا / بَيْنَ / الْحَاجِزُ / هُوَ / الْبَرْزَخُ",
+   "q_en": "Put the words in order to make this sentence: The barzakh is the barrier between this world and the next; it begins after death and ends on the Day of Resurrection.",
+   "answer": "الْبَرْزَخُ هُوَ الْحَاجِزُ بَيْنَ الدُّنْيَا",
+   "answer_en": "The barzakh is the barrier between this world and the next; it begins after death and ends on the Day of Resurrection."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: أَحَبَّ / اللَّهِ / لِقَاءَ / أَحَبَّ / وَمَنْ",
+   "q_en": "Put the words in order to make this sentence: Whoever loves to meet Allah, Allah loves to meet him; love makes the crossing light.",
+   "answer": "وَمَنْ أَحَبَّ لِقَاءَ اللَّهِ أَحَبَّ",
+   "answer_en": "Whoever loves to meet Allah, Allah loves to meet him; love makes the crossing light."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … اللَّهُ / أَحَبَّ / اللَّهِ / لِقَاءَ / أَحَبَّ",
+   "q_en": "Put the words in order to make this sentence: Whoever loves to meet Allah, Allah loves to meet him; love makes the crossing light.",
+   "answer": "أَحَبَّ لِقَاءَ اللَّهِ أَحَبَّ اللَّهُ",
+   "answer_en": "Whoever loves to meet Allah, Allah loves to meet him; love makes the crossing light."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … لِقَاءَهُ / اللَّهُ / أَحَبَّ / اللَّهِ / لِقَاءَ",
+   "q_en": "Put the words in order to make this sentence: Whoever loves to meet Allah, Allah loves to meet him; love makes the crossing light.",
+   "answer": "لِقَاءَ اللَّهِ أَحَبَّ اللَّهُ لِقَاءَهُ",
+   "answer_en": "Whoever loves to meet Allah, Allah loves to meet him; love makes the crossing light."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: الْحَاجِزُ بَيْنَ الدُّنْيَا وَالْآخِرَةِ، يَبْدَأُ بَعْدَ الْبَرْزَخِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: الْقَبْرُ هُوَ الْحَاجِزُ بَيْنَ الدُّنْيَا وَالْآخِرَةِ، يَبْدَأُ بَعْدَ الْمَوْتِ وَيَنْتَهِي بِيَوْمِ الْبَعْثِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: مَنْ أَحَبَّ اسْتِعْدَادَ اللَّهِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلِ الْمَوْتُ نِهَايَةٌ؟",
+   "options": [
+    "لَا، هُوَ انْتِقَالٌ إِلَى دَارِ الْجَزَاءِ وَرُجُوعٌ إِلَى اللَّهِ.",
+    "الْحَاجِزُ بَيْنَ الدُّنْيَا وَالْآخِرَةِ، يَبْدَأُ بَعْدَ الْمَوْتِ.",
+    "مَنْ أَحَبَّ لِقَاءَ اللَّهِ."
+   ],
+   "answer": "لَا، هُوَ انْتِقَالٌ إِلَى دَارِ الْجَزَاءِ وَرُجُوعٌ إِلَى اللَّهِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى الْبَرْزَخِ؟",
+   "options": [
+    "الْحَاجِزُ بَيْنَ الدُّنْيَا وَالْآخِرَةِ، يَبْدَأُ بَعْدَ الْمَوْتِ.",
+    "لَا، هُوَ انْتِقَالٌ إِلَى دَارِ الْجَزَاءِ وَرُجُوعٌ إِلَى اللَّهِ.",
+    "مَنْ أَحَبَّ لِقَاءَ اللَّهِ."
+   ],
+   "answer": "الْحَاجِزُ بَيْنَ الدُّنْيَا وَالْآخِرَةِ، يَبْدَأُ بَعْدَ الْمَوْتِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَنْ يُحِبُّ اللَّهُ لِقَاءَهُ؟",
+   "options": [
+    "مَنْ أَحَبَّ لِقَاءَ اللَّهِ.",
+    "لَا، هُوَ انْتِقَالٌ إِلَى دَارِ الْجَزَاءِ وَرُجُوعٌ إِلَى اللَّهِ.",
+    "الْحَاجِزُ بَيْنَ الدُّنْيَا وَالْآخِرَةِ، يَبْدَأُ بَعْدَ الْمَوْتِ."
+   ],
+   "answer": "مَنْ أَحَبَّ لِقَاءَ اللَّهِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا الْأَعْمَالُ الَّتِي تَبْقَى بَعْدَ الْمَوْتِ؟",
+   "options": [
+    "عِلْمٌ يُنْتَفَعُ بِهِ، وَصَدَقَةٌ جَارِيَةٌ، وَوَلَدٌ صَالِحٌ يَدْعُو.",
+    "لَا، هُوَ انْتِقَالٌ إِلَى دَارِ الْجَزَاءِ وَرُجُوعٌ إِلَى اللَّهِ.",
+    "الْحَاجِزُ بَيْنَ الدُّنْيَا وَالْآخِرَةِ، يَبْدَأُ بَعْدَ الْمَوْتِ."
+   ],
+   "answer": "عِلْمٌ يُنْتَفَعُ بِهِ، وَصَدَقَةٌ جَارِيَةٌ، وَوَلَدٌ صَالِحٌ يَدْعُو."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ نَتَمَنَّى الْمَوْتَ أَوْ نَخَافُ مِنْهُ؟",
+   "options": [
+    "لَا نَتَمَنَّاهُ وَلَا نَجْزَعُ مِنْهُ، بَلْ نُحْسِنُ الْعَمَلَ وَنَرْجُو رَحْمَةَ اللَّهِ.",
+    "لَا، هُوَ انْتِقَالٌ إِلَى دَارِ الْجَزَاءِ وَرُجُوعٌ إِلَى اللَّهِ.",
+    "الْحَاجِزُ بَيْنَ الدُّنْيَا وَالْآخِرَةِ، يَبْدَأُ بَعْدَ الْمَوْتِ."
+   ],
+   "answer": "لَا نَتَمَنَّاهُ وَلَا نَجْزَعُ مِنْهُ، بَلْ نُحْسِنُ الْعَمَلَ وَنَرْجُو رَحْمَةَ اللَّهِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَيْفَ نَسْتَعِدُّ لِلِقَاءِ اللَّهِ؟",
+   "options": [
+    "بِالْعَمَلِ الصَّالِحِ، وَالتَّوْبَةِ، وَبِرِّ الْوَالِدَيْنِ، وَالصَّدَقَةِ.",
+    "لَا، هُوَ انْتِقَالٌ إِلَى دَارِ الْجَزَاءِ وَرُجُوعٌ إِلَى اللَّهِ.",
+    "الْحَاجِزُ بَيْنَ الدُّنْيَا وَالْآخِرَةِ، يَبْدَأُ بَعْدَ الْمَوْتِ."
+   ],
+   "answer": "بِالْعَمَلِ الصَّالِحِ، وَالتَّوْبَةِ، وَبِرِّ الْوَالِدَيْنِ، وَالصَّدَقَةِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَاذَا نَقُولُ عِنْدَ زِيَارَةِ الْقُبُورِ؟",
+   "options": [
+    "السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ، وَندْعُو لَهُمْ بِالرَّحْمَةِ.",
+    "لَا، هُوَ انْتِقَالٌ إِلَى دَارِ الْجَزَاءِ وَرُجُوعٌ إِلَى اللَّهِ.",
+    "الْحَاجِزُ بَيْنَ الدُّنْيَا وَالْآخِرَةِ، يَبْدَأُ بَعْدَ الْمَوْتِ."
+   ],
+   "answer": "السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ، وَندْعُو لَهُمْ بِالرَّحْمَةِ."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "رُوح",
+     "soul"
+    ],
+    [
+     "لِقَاء",
+     "meeting"
+    ],
+    [
+     "اسْتِعْدَاد",
+     "preparation"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 94,
+  "hard": 34,
+  "total": 128
+ }
+}

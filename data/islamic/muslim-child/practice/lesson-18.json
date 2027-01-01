@@ -1,0 +1,1278 @@
+{
+ "lesson": 18,
+ "title_ar": "التَّوْبَةُ وَالِاسْتِغْفَارُ",
+ "title_en": "Repentance and Seeking Forgiveness",
+ "words": [
+  {
+   "ar": "تَوْبَة",
+   "en": "repentance"
+  },
+  {
+   "ar": "اسْتِغْفَار",
+   "en": "seeking forgiveness"
+  },
+  {
+   "ar": "نَدَم",
+   "en": "regret"
+  },
+  {
+   "ar": "إِقْلَاع",
+   "en": "desisting"
+  },
+  {
+   "ar": "رُجُوع",
+   "en": "return"
+  },
+  {
+   "ar": "ذَنْب",
+   "en": "sin"
+  },
+  {
+   "ar": "رَحْمَة",
+   "en": "mercy"
+  },
+  {
+   "ar": "غُفْرَان",
+   "en": "forgiveness"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «repentance»؟",
+   "options": [
+    "تَوْبَة",
+    "اسْتِغْفَار",
+    "نَدَم"
+   ],
+   "answer": "تَوْبَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «seeking forgiveness»؟",
+   "options": [
+    "اسْتِغْفَار",
+    "نَدَم",
+    "إِقْلَاع"
+   ],
+   "answer": "اسْتِغْفَار"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «regret»؟",
+   "options": [
+    "نَدَم",
+    "إِقْلَاع",
+    "رُجُوع"
+   ],
+   "answer": "نَدَم"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «desisting»؟",
+   "options": [
+    "إِقْلَاع",
+    "رُجُوع",
+    "ذَنْب"
+   ],
+   "answer": "إِقْلَاع"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «return»؟",
+   "options": [
+    "رُجُوع",
+    "ذَنْب",
+    "رَحْمَة"
+   ],
+   "answer": "رُجُوع"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «sin»؟",
+   "options": [
+    "ذَنْب",
+    "رَحْمَة",
+    "غُفْرَان"
+   ],
+   "answer": "ذَنْب"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «mercy»؟",
+   "options": [
+    "رَحْمَة",
+    "غُفْرَان",
+    "تَوْبَة"
+   ],
+   "answer": "رَحْمَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «forgiveness»؟",
+   "options": [
+    "غُفْرَان",
+    "تَوْبَة",
+    "اسْتِغْفَار"
+   ],
+   "answer": "غُفْرَان"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «تَوْبَة» هُوَ repentance",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «تَوْبَة» هُوَ seeking forgiveness",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «اسْتِغْفَار» هُوَ seeking forgiveness",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «اسْتِغْفَار» هُوَ regret",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَدَم» هُوَ regret",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَدَم» هُوَ desisting",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِقْلَاع» هُوَ desisting",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِقْلَاع» هُوَ return",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رُجُوع» هُوَ return",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رُجُوع» هُوَ sin",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «ذَنْب» هُوَ sin",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «ذَنْب» هُوَ mercy",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَحْمَة» هُوَ mercy",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَحْمَة» هُوَ forgiveness",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «غُفْرَان» هُوَ forgiveness",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «غُفْرَان» هُوَ repentance",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …وْبَة  (repentance)",
+   "answer": "ت",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَ…بَة  (repentance)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَوْ…ة  (repentance)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ تَوْبَ…  (repentance)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …دَم  (regret)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَ…م  (regret)",
+   "answer": "د",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَدَ…  (regret)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …جُوع  (return)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رُ…وع  (return)",
+   "answer": "ج",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رُجُ…ع  (return)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رُجُو…  (return)",
+   "answer": "ع",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …نْب  (sin)",
+   "answer": "ذ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ ذَ…ب  (sin)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ ذَنْ…  (sin)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …حْمَة  (mercy)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَ…مَة  (mercy)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحْ…ة  (mercy)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَحْمَ…  (mercy)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «تَوْبَة»؟",
+   "options": [
+    "repentance",
+    "seeking forgiveness",
+    "regret"
+   ],
+   "answer": "repentance"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «اسْتِغْفَار»؟",
+   "options": [
+    "seeking forgiveness",
+    "regret",
+    "desisting"
+   ],
+   "answer": "seeking forgiveness"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «نَدَم»؟",
+   "options": [
+    "regret",
+    "desisting",
+    "return"
+   ],
+   "answer": "regret"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «إِقْلَاع»؟",
+   "options": [
+    "desisting",
+    "return",
+    "sin"
+   ],
+   "answer": "desisting"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رُجُوع»؟",
+   "options": [
+    "return",
+    "sin",
+    "mercy"
+   ],
+   "answer": "return"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «ذَنْب»؟",
+   "options": [
+    "sin",
+    "mercy",
+    "forgiveness"
+   ],
+   "answer": "sin"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رَحْمَة»؟",
+   "options": [
+    "mercy",
+    "forgiveness",
+    "repentance"
+   ],
+   "answer": "mercy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «غُفْرَان»؟",
+   "options": [
+    "forgiveness",
+    "repentance",
+    "seeking forgiveness"
+   ],
+   "answer": "forgiveness"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «تَوْبَة»؟",
+   "options": [
+    "ت",
+    "ا",
+    "ن"
+   ],
+   "answer": "ت"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «اسْتِغْفَار»؟",
+   "options": [
+    "ا",
+    "ن",
+    "إ"
+   ],
+   "answer": "ا"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نَدَم»؟",
+   "options": [
+    "ن",
+    "إ",
+    "ر"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «إِقْلَاع»؟",
+   "options": [
+    "إ",
+    "ر",
+    "ذ"
+   ],
+   "answer": "إ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «ذَنْب»؟",
+   "options": [
+    "ذ",
+    "ر",
+    "غ"
+   ],
+   "answer": "ذ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «رَحْمَة»؟",
+   "options": [
+    "ر",
+    "غ",
+    "ت"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «غُفْرَان»؟",
+   "options": [
+    "غ",
+    "ت",
+    "ا"
+   ],
+   "answer": "غ"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «تَوْبَة»؟",
+   "options": [
+    "ة",
+    "ر",
+    "م"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «تَوْبَة»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «اسْتِغْفَار»؟",
+   "options": [
+    "ر",
+    "م",
+    "ع"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «اسْتِغْفَار»؟",
+   "options": [
+    "7",
+    "3",
+    "4"
+   ],
+   "answer": "7"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «نَدَم»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «إِقْلَاع»؟",
+   "options": [
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «رُجُوع»؟",
+   "options": [
+    "ع",
+    "ب",
+    "ة"
+   ],
+   "answer": "ع"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «رُجُوع»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «ذَنْب»؟",
+   "options": [
+    "ب",
+    "ة",
+    "ن"
+   ],
+   "answer": "ب"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «ذَنْب»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «رَحْمَة»؟",
+   "options": [
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «غُفْرَان»؟",
+   "options": [
+    "ن",
+    "ة",
+    "ر"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «غُفْرَان»؟",
+   "options": [
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «تَوْبَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «اسْتِغْفَار» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «نَدَم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «إِقْلَاع» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رُجُوع» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «ذَنْب» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رَحْمَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «غُفْرَان» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (تَوْبَة / اسْتِغْفَار / نَدَم / عِبَادَة)",
+   "options": [
+    "تَوْبَة",
+    "اسْتِغْفَار",
+    "نَدَم",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (اسْتِغْفَار / نَدَم / إِقْلَاع / خَلَقَ)",
+   "options": [
+    "اسْتِغْفَار",
+    "نَدَم",
+    "إِقْلَاع",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نَدَم / إِقْلَاع / رُجُوع / غَايَة)",
+   "options": [
+    "نَدَم",
+    "إِقْلَاع",
+    "رُجُوع",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (إِقْلَاع / رُجُوع / ذَنْب / نِيَّة)",
+   "options": [
+    "إِقْلَاع",
+    "رُجُوع",
+    "ذَنْب",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رُجُوع / ذَنْب / رَحْمَة / قَلْب)",
+   "options": [
+    "رُجُوع",
+    "ذَنْب",
+    "رَحْمَة",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (ذَنْب / رَحْمَة / غُفْرَان / لِسَان)",
+   "options": [
+    "ذَنْب",
+    "رَحْمَة",
+    "غُفْرَان",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رَحْمَة / غُفْرَان / تَوْبَة / جَوَارِح)",
+   "options": [
+    "رَحْمَة",
+    "غُفْرَان",
+    "تَوْبَة",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (غُفْرَان / تَوْبَة / اسْتِغْفَار / بِسْمَة)",
+   "options": [
+    "غُفْرَان",
+    "تَوْبَة",
+    "اسْتِغْفَار",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "تَوْبَة",
+     "repentance"
+    ],
+    [
+     "اسْتِغْفَار",
+     "seeking forgiveness"
+    ],
+    [
+     "نَدَم",
+     "regret"
+    ],
+    [
+     "إِقْلَاع",
+     "desisting"
+    ],
+    [
+     "رُجُوع",
+     "return"
+    ]
+   ]
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …سْتِغْفَار  (seeking forgiveness)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ ا…تِغْفَار  (seeking forgiveness)",
+   "answer": "س",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ اسْتِ…فَار  (seeking forgiveness)",
+   "answer": "غ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ اسْتِغْفَا…  (seeking forgiveness)",
+   "answer": "ر",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …قْلَاع  (desisting)",
+   "answer": "إ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِ…لَاع  (desisting)",
+   "answer": "ق",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِقْ…اع  (desisting)",
+   "answer": "ل",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِقْلَ…ع  (desisting)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِقْلَا…  (desisting)",
+   "answer": "ع",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …فْرَان  (forgiveness)",
+   "answer": "غ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ غُ…رَان  (forgiveness)",
+   "answer": "ف",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ غُفْ…ان  (forgiveness)",
+   "answer": "ر",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ غُفْرَ…ن  (forgiveness)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ غُفْرَا…  (forgiveness)",
+   "answer": "ن",
+   "level": "hard"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَاللَّهُ يَقْبَلُ ______ عِبَادِهِ مَا لَمْ تَطْلُعِ الشَّمْسُ مِنْ مَغْرِبِهَا، وَمَا لَمْ يُغَرْغِرِ الْعَبْدُ.",
+   "q_en": "Complete the sentence: Allah accepts His servants’ ______ until the sun rises from the west, and until a person’s soul reaches his throat.",
+   "answer": "تَوْبَةَ",
+   "answer_en": "repentance"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَالنَّدَمُ أَوَّلُ التَّوْبَةِ، قَالَ ﷺ: النَّدَمُ ______، فَمَنْ نَدِمَ فَقَدْ رَجَعَ.",
+   "q_en": "Complete the sentence: Regret is the beginning of ______; the Prophet ﷺ said: regret is repentance, so whoever regrets has returned.",
+   "answer": "تَوْبَةٌ",
+   "answer_en": "repentance"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَنْ أَتْرُكَ الذَّنْبَ فَوْرًا، فَلَا ______ مَعَ الْإِصْرَارِ.",
+   "q_en": "Complete the sentence: To leave the sin at once, for there is no ______ while persisting.",
+   "answer": "تَوْبَةَ",
+   "answer_en": "repentance"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "الِ______ طَلَبُ الْمَغْفِرَةِ بِاللِّسَانِ مَعَ صِدْقِ الْقَلْبِ، وَأَقْصَرُهُ: أَسْتَغْفِرُ اللَّهَ.",
+   "q_en": "Complete the sentence: ______ is asking it with the tongue while the heart is sincere; the shortest form is: I seek Allah’s forgiveness.",
+   "answer": "اسْتِغْفَارُ",
+   "answer_en": "seeking forgiveness"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَأُكْثِرُ مِنَ الِ______ فِي يَوْمِي، فَهُوَ بَابُ الرِّزْقِ وَالْفَرَجِ، وَقَدْ أَمَرَنَا اللَّهُ بِهِ.",
+   "q_en": "Complete the sentence: I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it.",
+   "answer": "اسْتِغْفَارِ",
+   "answer_en": "seeking forgiveness"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "لَا، التَّوْبَةُ تَرْكُ الذَّنْبِ، وَالِ______ مَعَ الْإِصْرَارِ لَا يَنْفَعُ.",
+   "q_en": "Complete the sentence: No; repentance is leaving the sin, and ______ while persisting does not help.",
+   "answer": "اسْتِغْفَارُ",
+   "answer_en": "seeking forgiveness"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "التَّوْبَةُ ______ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ، وَتَرْكُ الْخَطَأِ لَا خَوْفًا مِنَ النَّاسِ بَلْ حُبًّا لِلَّهِ.",
+   "q_en": "Complete the sentence: Repentance is ______ from sin to obeying Allah, leaving the wrong not out of fear of people but out of love for Allah.",
+   "answer": "رُجُوعٌ",
+   "answer_en": "return"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَلَا نَقُولُ: ______ي كَبِيرٌ لَا يُغْفَرُ، فَاللَّهُ يَغْفِرُ الذُّنُوبَ جَمِيعًا لِمَنْ تَابَ.",
+   "q_en": "Complete the sentence: We do not say: my ______ is too big to be forgiven, for Allah forgives all sins for whoever repents.",
+   "answer": "ذَنْبِ",
+   "answer_en": "sin"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَلَا أَعُودُ إِلَى الذَّنْبِ ثَانِيَةً، وَإِنْ عُدْتُ أَتُوبُ مَرَّةً أُخْرَى وَلَا أَيْأَسُ مِنْ ______ اللَّهِ.",
+   "q_en": "Complete the sentence: I do not return to the sin again; and if I do, I repent once more and never despair of Allah’s ______.",
+   "answer": "رَحْمَةِ",
+   "answer_en": "mercy"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَاللَّهُ يَقْبَلُ ______ عِبَادِهِ مَا لَمْ تَطْلُعِ الشَّمْسُ مِنْ مَغْرِبِهَا، وَمَا لَمْ يُغَرْغِرِ الْعَبْدُ.",
+   "options": [
+    "تَوْبَة",
+    "اسْتِغْفَار",
+    "نَدَم"
+   ],
+   "answer": "تَوْبَة"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: الِ______ طَلَبُ الْمَغْفِرَةِ بِاللِّسَانِ مَعَ صِدْقِ الْقَلْبِ، وَأَقْصَرُهُ: أَسْتَغْفِرُ اللَّهَ.",
+   "options": [
+    "اسْتِغْفَار",
+    "نَدَم",
+    "إِقْلَاع"
+   ],
+   "answer": "اسْتِغْفَار"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: التَّوْبَةُ ______ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ، وَتَرْكُ الْخَطَأِ لَا خَوْفًا مِنَ النَّاسِ بَلْ حُبًّا لِلَّهِ.",
+   "options": [
+    "رُجُوع",
+    "ذَنْب",
+    "رَحْمَة"
+   ],
+   "answer": "رُجُوع"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَلَا نَقُولُ: ______ي كَبِيرٌ لَا يُغْفَرُ، فَاللَّهُ يَغْفِرُ الذُّنُوبَ جَمِيعًا لِمَنْ تَابَ.",
+   "options": [
+    "ذَنْب",
+    "رَحْمَة",
+    "غُفْرَان"
+   ],
+   "answer": "ذَنْب"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَلَا أَعُودُ إِلَى الذَّنْبِ ثَانِيَةً، وَإِنْ عُدْتُ أَتُوبُ مَرَّةً أُخْرَى وَلَا أَيْأَسُ مِنْ ______ اللَّهِ.",
+   "options": [
+    "رَحْمَة",
+    "غُفْرَان",
+    "تَوْبَة"
+   ],
+   "answer": "رَحْمَة"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: مَا / عِبَادِهِ / تَوْبَةَ / يَقْبَلُ / وَاللَّهُ",
+   "q_en": "Put the words in order to make this sentence: Allah accepts His servants’ repentance until the sun rises from the west, and until a person’s soul reaches his throat.",
+   "answer": "وَاللَّهُ يَقْبَلُ تَوْبَةَ عِبَادِهِ مَا",
+   "answer_en": "Allah accepts His servants’ repentance until the sun rises from the west, and until a person’s soul reaches his throat."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … لَمْ / مَا / عِبَادِهِ / تَوْبَةَ / يَقْبَلُ",
+   "q_en": "Put the words in order to make this sentence: Allah accepts His servants’ repentance until the sun rises from the west, and until a person’s soul reaches his throat.",
+   "answer": "يَقْبَلُ تَوْبَةَ عِبَادِهِ مَا لَمْ",
+   "answer_en": "Allah accepts His servants’ repentance until the sun rises from the west, and until a person’s soul reaches his throat."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … تَطْلُعِ / لَمْ / مَا / عِبَادِهِ / تَوْبَةَ",
+   "q_en": "Put the words in order to make this sentence: Allah accepts His servants’ repentance until the sun rises from the west, and until a person’s soul reaches his throat.",
+   "answer": "تَوْبَةَ عِبَادِهِ مَا لَمْ تَطْلُعِ",
+   "answer_en": "Allah accepts His servants’ repentance until the sun rises from the west, and until a person’s soul reaches his throat."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: مَعَ / بِاللِّسَانِ / الْمَغْفِرَةِ / طَلَبُ / الِاسْتِغْفَارُ",
+   "q_en": "Put the words in order to make this sentence: Seeking forgiveness is asking it with the tongue while the heart is sincere; the shortest form is: I seek Allah’s forgiveness.",
+   "answer": "الِاسْتِغْفَارُ طَلَبُ الْمَغْفِرَةِ بِاللِّسَانِ مَعَ",
+   "answer_en": "Seeking forgiveness is asking it with the tongue while the heart is sincere; the shortest form is: I seek Allah’s forgiveness."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: يَوْمِي / فِي / الِاسْتِغْفَارِ / مِنَ / وَأُكْثِرُ",
+   "q_en": "Put the words in order to make this sentence: I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it.",
+   "answer": "وَأُكْثِرُ مِنَ الِاسْتِغْفَارِ فِي يَوْمِي",
+   "answer_en": "I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَهُوَ / يَوْمِي، / فِي / الِاسْتِغْفَارِ / مِنَ",
+   "q_en": "Put the words in order to make this sentence: I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it.",
+   "answer": "مِنَ الِاسْتِغْفَارِ فِي يَوْمِي، فَهُوَ",
+   "answer_en": "I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … بَابُ / فَهُوَ / يَوْمِي، / فِي / الِاسْتِغْفَارِ",
+   "q_en": "Put the words in order to make this sentence: I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it.",
+   "answer": "الِاسْتِغْفَارِ فِي يَوْمِي، فَهُوَ بَابُ",
+   "answer_en": "I seek forgiveness often through my day; it is a door to provision and relief, and Allah has commanded us to do it."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: إِلَى / الذَّنْبِ / مِنَ / رُجُوعٌ / التَّوْبَةُ",
+   "q_en": "Put the words in order to make this sentence: Repentance is returning from sin to obeying Allah, leaving the wrong not out of fear of people but out of love for Allah.",
+   "answer": "التَّوْبَةُ رُجُوعٌ مِنَ الذَّنْبِ إِلَى",
+   "answer_en": "Repentance is returning from sin to obeying Allah, leaving the wrong not out of fear of people but out of love for Allah."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … طَاعَةِ / إِلَى / الذَّنْبِ / مِنَ / رُجُوعٌ",
+   "q_en": "Put the words in order to make this sentence: Repentance is returning from sin to obeying Allah, leaving the wrong not out of fear of people but out of love for Allah.",
+   "answer": "رُجُوعٌ مِنَ الذَّنْبِ إِلَى طَاعَةِ",
+   "answer_en": "Repentance is returning from sin to obeying Allah, leaving the wrong not out of fear of people but out of love for Allah."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: لَا / كَبِيرٌ / ذَنْبِي / نَقُولُ: / وَلَا",
+   "q_en": "Put the words in order to make this sentence: We do not say: my sin is too big to be forgiven, for Allah forgives all sins for whoever repents.",
+   "answer": "وَلَا نَقُولُ: ذَنْبِي كَبِيرٌ لَا",
+   "answer_en": "We do not say: my sin is too big to be forgiven, for Allah forgives all sins for whoever repents."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … يُغْفَرُ / لَا / كَبِيرٌ / ذَنْبِي / نَقُولُ:",
+   "q_en": "Put the words in order to make this sentence: We do not say: my sin is too big to be forgiven, for Allah forgives all sins for whoever repents.",
+   "answer": "نَقُولُ: ذَنْبِي كَبِيرٌ لَا يُغْفَرُ",
+   "answer_en": "We do not say: my sin is too big to be forgiven, for Allah forgives all sins for whoever repents."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَاللَّهُ / يُغْفَرُ، / لَا / كَبِيرٌ / ذَنْبِي",
+   "q_en": "Put the words in order to make this sentence: We do not say: my sin is too big to be forgiven, for Allah forgives all sins for whoever repents.",
+   "answer": "ذَنْبِي كَبِيرٌ لَا يُغْفَرُ، فَاللَّهُ",
+   "answer_en": "We do not say: my sin is too big to be forgiven, for Allah forgives all sins for whoever repents."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … اللَّهِ / رَحْمَةِ / مِنْ / أَيْأَسُ / وَلَا",
+   "q_en": "Put the words in order to make this sentence: I do not return to the sin again; and if I do, I repent once more and never despair of Allah’s mercy.",
+   "answer": "وَلَا أَيْأَسُ مِنْ رَحْمَةِ اللَّهِ",
+   "answer_en": "I do not return to the sin again; and if I do, I repent once more and never despair of Allah’s mercy."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … رَحْمَةِ / مِنْ / أَيْأَسُ / وَلَا / أُخْرَى",
+   "q_en": "Put the words in order to make this sentence: I do not return to the sin again; and if I do, I repent once more and never despair of Allah’s mercy.",
+   "answer": "أُخْرَى وَلَا أَيْأَسُ مِنْ رَحْمَةِ",
+   "answer_en": "I do not return to the sin again; and if I do, I repent once more and never despair of Allah’s mercy."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: أَنْ أَتْرُكَ الذَّنْبَ فَوْرًا، فَلَا اسْتِغْفَارَ مَعَ الْإِصْرَارِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: لَا، التَّوْبَةُ تَرْكُ الذَّنْبِ، وَالِنَدَمُ مَعَ الْإِصْرَارِ لَا يَنْفَعُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: وَلَا نَقُولُ: رَحْمَةِي كَبِيرٌ لَا يُغْفَرُ، فَاللَّهُ يَغْفِرُ الذُّنُوبَ جَمِيعًا لِمَنْ تَابَ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا هِيَ التَّوْبَةُ؟",
+   "options": [
+    "الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ.",
+    "النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ.",
+    "تَرْكُ الذَّنْبِ، وَالنَّدَمُ، وَالْعَزْمُ عَلَى عَدَمِ الْعَوْدِ، وَرَدُّ الْحُقُوقِ."
+   ],
+   "answer": "الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا أَوَّلُ التَّوْبَةِ؟",
+   "options": [
+    "النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ.",
+    "الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ.",
+    "تَرْكُ الذَّنْبِ، وَالنَّدَمُ، وَالْعَزْمُ عَلَى عَدَمِ الْعَوْدِ، وَرَدُّ الْحُقُوقِ."
+   ],
+   "answer": "النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا شُرُوطُ التَّوْبَةِ؟",
+   "options": [
+    "تَرْكُ الذَّنْبِ، وَالنَّدَمُ، وَالْعَزْمُ عَلَى عَدَمِ الْعَوْدِ، وَرَدُّ الْحُقُوقِ.",
+    "الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ.",
+    "النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ."
+   ],
+   "answer": "تَرْكُ الذَّنْبِ، وَالنَّدَمُ، وَالْعَزْمُ عَلَى عَدَمِ الْعَوْدِ، وَرَدُّ الْحُقُوقِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى الِاسْتِغْفَارِ؟",
+   "options": [
+    "طَلَبُ الْمَغْفِرَةِ مِنَ اللَّهِ بِاللِّسَانِ مَعَ صِدْقِ الْقَلْبِ.",
+    "الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ.",
+    "النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ."
+   ],
+   "answer": "طَلَبُ الْمَغْفِرَةِ مِنَ اللَّهِ بِاللِّسَانِ مَعَ صِدْقِ الْقَلْبِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا أَفْضَلُ أَوْقَاتِ الِاسْتِغْفَارِ؟",
+   "options": [
+    "السَّحَرُ قَبْلَ الْفَجْرِ، وَبَعْدَ الْخَطَأِ فَوْرًا، وَبَعْدَ الْمَجْلِسِ.",
+    "الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ.",
+    "النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ."
+   ],
+   "answer": "السَّحَرُ قَبْلَ الْفَجْرِ، وَبَعْدَ الْخَطَأِ فَوْرًا، وَبَعْدَ الْمَجْلِسِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ يُقْبَلُ الِاسْتِغْفَارُ مَعَ الْإِصْرَارِ عَلَى الذَّنْبِ؟",
+   "options": [
+    "لَا، التَّوْبَةُ تَرْكُ الذَّنْبِ، وَالِاسْتِغْفَارُ مَعَ الْإِصْرَارِ لَا يَنْفَعُ.",
+    "الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ.",
+    "النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ."
+   ],
+   "answer": "لَا، التَّوْبَةُ تَرْكُ الذَّنْبِ، وَالِاسْتِغْفَارُ مَعَ الْإِصْرَارِ لَا يَنْفَعُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَاذَا نَقُولُ إِذَا كَانَ الذَّنْبُ فِي حَقِّ إِنْسَانٍ؟",
+   "options": [
+    "نَرُدُّ حَقَّهُ وَنَعْتَذِرُ إِلَيْهِ، ثُمَّ نَسْتَغْفِرُ اللَّهَ.",
+    "الرُّجُوعُ مِنَ الذَّنْبِ إِلَى طَاعَةِ اللَّهِ.",
+    "النَّدَمُ، قَالَ ﷺ: النَّدَمُ تَوْبَةٌ."
+   ],
+   "answer": "نَرُدُّ حَقَّهُ وَنَعْتَذِرُ إِلَيْهِ، ثُمَّ نَسْتَغْفِرُ اللَّهَ."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "ذَنْب",
+     "sin"
+    ],
+    [
+     "رَحْمَة",
+     "mercy"
+    ],
+    [
+     "غُفْرَان",
+     "forgiveness"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 87,
+  "hard": 57,
+  "total": 144
+ }
+}

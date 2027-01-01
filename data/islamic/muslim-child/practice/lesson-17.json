@@ -1,0 +1,1312 @@
+{
+ "lesson": 17,
+ "title_ar": "مُرَاقَبَةُ اللَّهِ وَالْإِحْسَانُ",
+ "title_en": "Living Before Allah: Watchfulness and Excellence",
+ "words": [
+  {
+   "ar": "مُرَاقَبَة",
+   "en": "watchfulness"
+  },
+  {
+   "ar": "إِحْسَان",
+   "en": "excellence"
+  },
+  {
+   "ar": "يَرَى",
+   "en": "sees"
+  },
+  {
+   "ar": "خَلْوَة",
+   "en": "privacy"
+  },
+  {
+   "ar": "إِخْلَاص",
+   "en": "sincerity"
+  },
+  {
+   "ar": "عِبَادَة",
+   "en": "worship"
+  },
+  {
+   "ar": "خَوْف",
+   "en": "fear"
+  },
+  {
+   "ar": "أَمَانَة",
+   "en": "trust"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «watchfulness»؟",
+   "options": [
+    "مُرَاقَبَة",
+    "إِحْسَان",
+    "يَرَى"
+   ],
+   "answer": "مُرَاقَبَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «excellence»؟",
+   "options": [
+    "إِحْسَان",
+    "يَرَى",
+    "خَلْوَة"
+   ],
+   "answer": "إِحْسَان"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «sees»؟",
+   "options": [
+    "يَرَى",
+    "خَلْوَة",
+    "إِخْلَاص"
+   ],
+   "answer": "يَرَى"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «privacy»؟",
+   "options": [
+    "خَلْوَة",
+    "إِخْلَاص",
+    "عِبَادَة"
+   ],
+   "answer": "خَلْوَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «sincerity»؟",
+   "options": [
+    "إِخْلَاص",
+    "عِبَادَة",
+    "خَوْف"
+   ],
+   "answer": "إِخْلَاص"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «worship»؟",
+   "options": [
+    "عِبَادَة",
+    "خَوْف",
+    "أَمَانَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «fear»؟",
+   "options": [
+    "خَوْف",
+    "أَمَانَة",
+    "مُرَاقَبَة"
+   ],
+   "answer": "خَوْف"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «trust»؟",
+   "options": [
+    "أَمَانَة",
+    "مُرَاقَبَة",
+    "إِحْسَان"
+   ],
+   "answer": "أَمَانَة"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مُرَاقَبَة» هُوَ watchfulness",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «مُرَاقَبَة» هُوَ excellence",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِحْسَان» هُوَ excellence",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِحْسَان» هُوَ sees",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «يَرَى» هُوَ sees",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «يَرَى» هُوَ privacy",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَلْوَة» هُوَ privacy",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَلْوَة» هُوَ sincerity",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِخْلَاص» هُوَ sincerity",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِخْلَاص» هُوَ worship",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «عِبَادَة» هُوَ worship",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «عِبَادَة» هُوَ fear",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَوْف» هُوَ fear",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَوْف» هُوَ trust",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «أَمَانَة» هُوَ trust",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «أَمَانَة» هُوَ watchfulness",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …رَى  (sees)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَ…ى  (sees)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ يَرَ…  (sees)",
+   "answer": "ى",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لْوَة  (privacy)",
+   "answer": "خ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَ…وَة  (privacy)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَلْ…ة  (privacy)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَلْوَ…  (privacy)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …وْف  (fear)",
+   "answer": "خ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَ…ف  (fear)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَوْ…  (fear)",
+   "answer": "ف",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «مُرَاقَبَة»؟",
+   "options": [
+    "watchfulness",
+    "excellence",
+    "sees"
+   ],
+   "answer": "watchfulness"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «إِحْسَان»؟",
+   "options": [
+    "excellence",
+    "sees",
+    "privacy"
+   ],
+   "answer": "excellence"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «يَرَى»؟",
+   "options": [
+    "sees",
+    "privacy",
+    "sincerity"
+   ],
+   "answer": "sees"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «خَلْوَة»؟",
+   "options": [
+    "privacy",
+    "sincerity",
+    "worship"
+   ],
+   "answer": "privacy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «إِخْلَاص»؟",
+   "options": [
+    "sincerity",
+    "worship",
+    "fear"
+   ],
+   "answer": "sincerity"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «عِبَادَة»؟",
+   "options": [
+    "worship",
+    "fear",
+    "trust"
+   ],
+   "answer": "worship"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «خَوْف»؟",
+   "options": [
+    "fear",
+    "trust",
+    "watchfulness"
+   ],
+   "answer": "fear"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «أَمَانَة»؟",
+   "options": [
+    "trust",
+    "watchfulness",
+    "excellence"
+   ],
+   "answer": "trust"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مُرَاقَبَة»؟",
+   "options": [
+    "م",
+    "إ",
+    "ي"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «إِحْسَان»؟",
+   "options": [
+    "إ",
+    "ي",
+    "خ"
+   ],
+   "answer": "إ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «يَرَى»؟",
+   "options": [
+    "ي",
+    "خ",
+    "إ"
+   ],
+   "answer": "ي"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «خَلْوَة»؟",
+   "options": [
+    "خ",
+    "إ",
+    "ع"
+   ],
+   "answer": "خ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «إِخْلَاص»؟",
+   "options": [
+    "إ",
+    "ع",
+    "خ"
+   ],
+   "answer": "إ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «عِبَادَة»؟",
+   "options": [
+    "ع",
+    "خ",
+    "أ"
+   ],
+   "answer": "ع"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «خَوْف»؟",
+   "options": [
+    "خ",
+    "أ",
+    "م"
+   ],
+   "answer": "خ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «أَمَانَة»؟",
+   "options": [
+    "أ",
+    "م",
+    "إ"
+   ],
+   "answer": "أ"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «مُرَاقَبَة»؟",
+   "options": [
+    "ة",
+    "ن",
+    "ى"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «مُرَاقَبَة»؟",
+   "options": [
+    "6",
+    "3",
+    "4"
+   ],
+   "answer": "6"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «إِحْسَان»؟",
+   "options": [
+    "ن",
+    "ى",
+    "ة"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «إِحْسَان»؟",
+   "options": [
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «يَرَى»؟",
+   "options": [
+    "ى",
+    "ة",
+    "ص"
+   ],
+   "answer": "ى"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «يَرَى»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «خَلْوَة»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «إِخْلَاص»؟",
+   "options": [
+    "ص",
+    "ة",
+    "ف"
+   ],
+   "answer": "ص"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «عِبَادَة»؟",
+   "options": [
+    "5",
+    "3",
+    "6"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «خَوْف»؟",
+   "options": [
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «أَمَانَة»؟",
+   "options": [
+    "5",
+    "3",
+    "6"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «مُرَاقَبَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «إِحْسَان» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «يَرَى» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «خَلْوَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «إِخْلَاص» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «خَوْف» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «أَمَانَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (مُرَاقَبَة / إِحْسَان / يَرَى / عِبَادَة)",
+   "options": [
+    "مُرَاقَبَة",
+    "إِحْسَان",
+    "يَرَى",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (إِحْسَان / يَرَى / خَلْوَة / خَلَقَ)",
+   "options": [
+    "إِحْسَان",
+    "يَرَى",
+    "خَلْوَة",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (يَرَى / خَلْوَة / إِخْلَاص / غَايَة)",
+   "options": [
+    "يَرَى",
+    "خَلْوَة",
+    "إِخْلَاص",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (خَلْوَة / إِخْلَاص / عِبَادَة / نِيَّة)",
+   "options": [
+    "خَلْوَة",
+    "إِخْلَاص",
+    "عِبَادَة",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (إِخْلَاص / عِبَادَة / خَوْف / قَلْب)",
+   "options": [
+    "إِخْلَاص",
+    "عِبَادَة",
+    "خَوْف",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (عِبَادَة / خَوْف / أَمَانَة / لِسَان)",
+   "options": [
+    "عِبَادَة",
+    "خَوْف",
+    "أَمَانَة",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (خَوْف / أَمَانَة / مُرَاقَبَة / جَوَارِح)",
+   "options": [
+    "خَوْف",
+    "أَمَانَة",
+    "مُرَاقَبَة",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (أَمَانَة / مُرَاقَبَة / إِحْسَان / بِسْمَة)",
+   "options": [
+    "أَمَانَة",
+    "مُرَاقَبَة",
+    "إِحْسَان",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "مُرَاقَبَة",
+     "watchfulness"
+    ],
+    [
+     "إِحْسَان",
+     "excellence"
+    ],
+    [
+     "يَرَى",
+     "sees"
+    ],
+    [
+     "خَلْوَة",
+     "privacy"
+    ],
+    [
+     "إِخْلَاص",
+     "sincerity"
+    ]
+   ]
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …رَاقَبَة  (watchfulness)",
+   "answer": "م",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مُ…اقَبَة  (watchfulness)",
+   "answer": "ر",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مُرَا…بَة  (watchfulness)",
+   "answer": "ق",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ مُرَاقَبَ…  (watchfulness)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …حْسَان  (excellence)",
+   "answer": "إ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِ…سَان  (excellence)",
+   "answer": "ح",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِحْ…ان  (excellence)",
+   "answer": "س",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِحْسَ…ن  (excellence)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِحْسَا…  (excellence)",
+   "answer": "ن",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …خْلَاص  (sincerity)",
+   "answer": "إ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِ…لَاص  (sincerity)",
+   "answer": "خ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِخْ…اص  (sincerity)",
+   "answer": "ل",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِخْلَ…ص  (sincerity)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِخْلَا…  (sincerity)",
+   "answer": "ص",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …بَادَة  (worship)",
+   "answer": "ع",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عِ…ادَة  (worship)",
+   "answer": "ب",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عِبَ…دَة  (worship)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عِبَا…ة  (worship)",
+   "answer": "د",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ عِبَادَ…  (worship)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …مَانَة  (trust)",
+   "answer": "أ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أَ…انَة  (trust)",
+   "answer": "م",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أَمَ…نَة  (trust)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أَمَا…ة  (trust)",
+   "answer": "ن",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أَمَانَ…  (trust)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَ______ أَنْ يَعْمَلَ الْعَبْدُ وَهُوَ يَعْلَمُ أَنَّ اللَّهَ يَرَاهُ، فَلَا يَفْعَلُ مَا يَسْتَحِي مِنْهُ.",
+   "q_en": "Complete the sentence: ______ means that a person acts knowing Allah sees him, so he does not do what he would be ashamed of.",
+   "answer": "الْمُرَاقَبَةُ",
+   "answer_en": "watchfulness"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______ أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ.",
+   "q_en": "Complete the sentence: ______ is to worship Allah as though you see Him; if you do not see Him, then He surely sees you.",
+   "answer": "الْإِحْسَانُ",
+   "answer_en": "excellence"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَ______ فِي الْعَمَلِ: أَنْ تُتْقِنَ مَا تَعْمَلُهُ، فَتَكْتُبَ بِخَطٍّ جَمِيلٍ، وَتُصَلِّيَ بِطُمَأْنِينَةٍ.",
+   "q_en": "Complete the sentence: ______ in work is to do it well: write with a good hand and pray with calm and care.",
+   "answer": "الْإِحْسَانُ",
+   "answer_en": "excellence"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَ______ مَعَ النَّاسِ: بِالْكَلِمَةِ الطَّيِّبَةِ، وَالْأَدَبِ، وَالْعَفْوِ، وَالْإِحْسَانِ إِلَى مَنْ يُسِيءُ إِلَيْكَ.",
+   "q_en": "Complete the sentence: ______ with people is a kind word, good manners, forgiveness, and doing good to the one who treats you badly.",
+   "answer": "الْإِحْسَانُ",
+   "answer_en": "excellence"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "اللَّهُ سُبْحَانَهُ ______ كُلَّ شَيْءٍ وَيَسْمَعُ كُلَّ شَيْءٍ، وَيَعْلَمُ مَا فِي الْقُلُوبِ وَمَا لَمْ نَقُلْهُ.",
+   "q_en": "Complete the sentence: Allah, glory be to Him, ______ everything, hears everything, and knows what is in the hearts and what we never said.",
+   "answer": "يَرَى",
+   "answer_en": "sees"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "إِذَا كُنْتُ وَحْدِي لَا أَفْعَلُ مَا لَا يُرْضِيهِ، فَ______ عِنْدِي كَالْعَلَنِ.",
+   "q_en": "Complete the sentence: When I am alone I do nothing that displeases Him; being alone is the same as being seen.",
+   "answer": "الْخَلْوَةُ",
+   "answer_en": "privacy"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أُتْقِنُ دَرْسِي وَعَمَلِي وَلَوْ لَمْ يَرَهُ أَحَدٌ، فَالْإِحْسَانُ ______ فِي الْكِتَابَةِ وَالتَّنْظِيفِ.",
+   "q_en": "Complete the sentence: I do my lesson and my work well even if no one sees it; excellence is ______ in writing and in tidying.",
+   "answer": "عِبَادَةٌ",
+   "answer_en": "worship"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أَسْتَحْضِرُ أَنَّ اللَّهَ يَرَانِي فِي الْخَطَأِ فَأَعْتَذِرُ فَوْرًا، وَلَا أُخْفِي غَلَطًا ______ا مِنَ النَّاسِ.",
+   "q_en": "Complete the sentence: I remember that Allah sees me when I err, so I apologise at once, and I do not hide a mistake for ______ of people.",
+   "answer": "خَوْفً",
+   "answer_en": "fear"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَ______ أَنْ يَعْمَلَ الْعَبْدُ وَهُوَ يَعْلَمُ أَنَّ اللَّهَ يَرَاهُ، فَلَا يَفْعَلُ مَا يَسْتَحِي مِنْهُ.",
+   "options": [
+    "مُرَاقَبَة",
+    "إِحْسَان",
+    "يَرَى"
+   ],
+   "answer": "مُرَاقَبَة"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______ أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ.",
+   "options": [
+    "إِحْسَان",
+    "يَرَى",
+    "خَلْوَة"
+   ],
+   "answer": "إِحْسَان"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: اللَّهُ سُبْحَانَهُ ______ كُلَّ شَيْءٍ وَيَسْمَعُ كُلَّ شَيْءٍ، وَيَعْلَمُ مَا فِي الْقُلُوبِ وَمَا لَمْ نَقُلْهُ.",
+   "options": [
+    "يَرَى",
+    "خَلْوَة",
+    "إِخْلَاص"
+   ],
+   "answer": "يَرَى"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: إِذَا كُنْتُ وَحْدِي لَا أَفْعَلُ مَا لَا يُرْضِيهِ، فَ______ عِنْدِي كَالْعَلَنِ.",
+   "options": [
+    "خَلْوَة",
+    "إِخْلَاص",
+    "عِبَادَة"
+   ],
+   "answer": "خَلْوَة"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: أُتْقِنُ دَرْسِي وَعَمَلِي وَلَوْ لَمْ يَرَهُ أَحَدٌ، فَالْإِحْسَانُ ______ فِي الْكِتَابَةِ وَالتَّنْظِيفِ.",
+   "options": [
+    "عِبَادَة",
+    "خَوْف",
+    "أَمَانَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: أَسْتَحْضِرُ أَنَّ اللَّهَ يَرَانِي فِي الْخَطَأِ فَأَعْتَذِرُ فَوْرًا، وَلَا أُخْفِي غَلَطًا ______ا مِنَ النَّاسِ.",
+   "options": [
+    "خَوْف",
+    "أَمَانَة",
+    "مُرَاقَبَة"
+   ],
+   "answer": "خَوْف"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَهُوَ / الْعَبْدُ / يَعْمَلَ / أَنْ / وَالْمُرَاقَبَةُ",
+   "q_en": "Put the words in order to make this sentence: Watchfulness means that a person acts knowing Allah sees him, so he does not do what he would be ashamed of.",
+   "answer": "وَالْمُرَاقَبَةُ أَنْ يَعْمَلَ الْعَبْدُ وَهُوَ",
+   "answer_en": "Watchfulness means that a person acts knowing Allah sees him, so he does not do what he would be ashamed of."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: كَأَنَّكَ / اللَّهَ / تَعْبُدَ / أَنْ / الْإِحْسَانُ",
+   "q_en": "Put the words in order to make this sentence: Excellence is to worship Allah as though you see Him; if you do not see Him, then He surely sees you.",
+   "answer": "الْإِحْسَانُ أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ",
+   "answer_en": "Excellence is to worship Allah as though you see Him; if you do not see Him, then He surely sees you."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: تُتْقِنَ / أَنْ / الْعَمَلِ: / فِي / وَالْإِحْسَانُ",
+   "q_en": "Put the words in order to make this sentence: Excellence in work is to do it well: write with a good hand and pray with calm and care.",
+   "answer": "وَالْإِحْسَانُ فِي الْعَمَلِ: أَنْ تُتْقِنَ",
+   "answer_en": "Excellence in work is to do it well: write with a good hand and pray with calm and care."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: الطَّيِّبَةِ / بِالْكَلِمَةِ / النَّاسِ: / مَعَ / وَالْإِحْسَانُ",
+   "q_en": "Put the words in order to make this sentence: Excellence with people is a kind word, good manners, forgiveness, and doing good to the one who treats you badly.",
+   "answer": "وَالْإِحْسَانُ مَعَ النَّاسِ: بِالْكَلِمَةِ الطَّيِّبَةِ",
+   "answer_en": "Excellence with people is a kind word, good manners, forgiveness, and doing good to the one who treats you badly."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: شَيْءٍ / كُلَّ / يَرَى / سُبْحَانَهُ / اللَّهُ",
+   "q_en": "Put the words in order to make this sentence: Allah, glory be to Him, sees everything, hears everything, and knows what is in the hearts and what we never said.",
+   "answer": "اللَّهُ سُبْحَانَهُ يَرَى كُلَّ شَيْءٍ",
+   "answer_en": "Allah, glory be to Him, sees everything, hears everything, and knows what is in the hearts and what we never said."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَيَسْمَعُ / شَيْءٍ / كُلَّ / يَرَى / سُبْحَانَهُ",
+   "q_en": "Put the words in order to make this sentence: Allah, glory be to Him, sees everything, hears everything, and knows what is in the hearts and what we never said.",
+   "answer": "سُبْحَانَهُ يَرَى كُلَّ شَيْءٍ وَيَسْمَعُ",
+   "answer_en": "Allah, glory be to Him, sees everything, hears everything, and knows what is in the hearts and what we never said."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … كُلَّ / وَيَسْمَعُ / شَيْءٍ / كُلَّ / يَرَى",
+   "q_en": "Put the words in order to make this sentence: Allah, glory be to Him, sees everything, hears everything, and knows what is in the hearts and what we never said.",
+   "answer": "يَرَى كُلَّ شَيْءٍ وَيَسْمَعُ كُلَّ",
+   "answer_en": "Allah, glory be to Him, sees everything, hears everything, and knows what is in the hearts and what we never said."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … كَالْعَلَنِ / عِنْدِي / فَالْخَلْوَةُ / يُرْضِيهِ، / لَا",
+   "q_en": "Put the words in order to make this sentence: When I am alone I do nothing that displeases Him; being alone is the same as being seen.",
+   "answer": "لَا يُرْضِيهِ، فَالْخَلْوَةُ عِنْدِي كَالْعَلَنِ",
+   "answer_en": "When I am alone I do nothing that displeases Him; being alone is the same as being seen."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … عِنْدِي / فَالْخَلْوَةُ / يُرْضِيهِ، / لَا / مَا",
+   "q_en": "Put the words in order to make this sentence: When I am alone I do nothing that displeases Him; being alone is the same as being seen.",
+   "answer": "مَا لَا يُرْضِيهِ، فَالْخَلْوَةُ عِنْدِي",
+   "answer_en": "When I am alone I do nothing that displeases Him; being alone is the same as being seen."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَالْخَلْوَةُ / يُرْضِيهِ، / لَا / مَا / أَفْعَلُ",
+   "q_en": "Put the words in order to make this sentence: When I am alone I do nothing that displeases Him; being alone is the same as being seen.",
+   "answer": "أَفْعَلُ مَا لَا يُرْضِيهِ، فَالْخَلْوَةُ",
+   "answer_en": "When I am alone I do nothing that displeases Him; being alone is the same as being seen."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْكِتَابَةِ / فِي / عِبَادَةٌ / فَالْإِحْسَانُ / أَحَدٌ،",
+   "q_en": "Put the words in order to make this sentence: I do my lesson and my work well even if no one sees it; excellence is worship in writing and in tidying.",
+   "answer": "أَحَدٌ، فَالْإِحْسَانُ عِبَادَةٌ فِي الْكِتَابَةِ",
+   "answer_en": "I do my lesson and my work well even if no one sees it; excellence is worship in writing and in tidying."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَالتَّنْظِيفِ / الْكِتَابَةِ / فِي / عِبَادَةٌ / فَالْإِحْسَانُ",
+   "q_en": "Put the words in order to make this sentence: I do my lesson and my work well even if no one sees it; excellence is worship in writing and in tidying.",
+   "answer": "فَالْإِحْسَانُ عِبَادَةٌ فِي الْكِتَابَةِ وَالتَّنْظِيفِ",
+   "answer_en": "I do my lesson and my work well even if no one sees it; excellence is worship in writing and in tidying."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فِي / عِبَادَةٌ / فَالْإِحْسَانُ / أَحَدٌ، / يَرَهُ",
+   "q_en": "Put the words in order to make this sentence: I do my lesson and my work well even if no one sees it; excellence is worship in writing and in tidying.",
+   "answer": "يَرَهُ أَحَدٌ، فَالْإِحْسَانُ عِبَادَةٌ فِي",
+   "answer_en": "I do my lesson and my work well even if no one sees it; excellence is worship in writing and in tidying."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … عِبَادَةٌ / فَالْإِحْسَانُ / أَحَدٌ، / يَرَهُ / لَمْ",
+   "q_en": "Put the words in order to make this sentence: I do my lesson and my work well even if no one sees it; excellence is worship in writing and in tidying.",
+   "answer": "لَمْ يَرَهُ أَحَدٌ، فَالْإِحْسَانُ عِبَادَةٌ",
+   "answer_en": "I do my lesson and my work well even if no one sees it; excellence is worship in writing and in tidying."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … النَّاسِ / مِنَ / خَوْفًا / غَلَطًا / أُخْفِي",
+   "q_en": "Put the words in order to make this sentence: I remember that Allah sees me when I err, so I apologise at once, and I do not hide a mistake for fear of people.",
+   "answer": "أُخْفِي غَلَطًا خَوْفًا مِنَ النَّاسِ",
+   "answer_en": "I remember that Allah sees me when I err, so I apologise at once, and I do not hide a mistake for fear of people."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … مِنَ / خَوْفًا / غَلَطًا / أُخْفِي / وَلَا",
+   "q_en": "Put the words in order to make this sentence: I remember that Allah sees me when I err, so I apologise at once, and I do not hide a mistake for fear of people.",
+   "answer": "وَلَا أُخْفِي غَلَطًا خَوْفًا مِنَ",
+   "answer_en": "I remember that Allah sees me when I err, so I apologise at once, and I do not hide a mistake for fear of people."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … خَوْفًا / غَلَطًا / أُخْفِي / وَلَا / فَوْرًا،",
+   "q_en": "Put the words in order to make this sentence: I remember that Allah sees me when I err, so I apologise at once, and I do not hide a mistake for fear of people.",
+   "answer": "فَوْرًا، وَلَا أُخْفِي غَلَطًا خَوْفًا",
+   "answer_en": "I remember that Allah sees me when I err, so I apologise at once, and I do not hide a mistake for fear of people."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: وَالْإِحْسَانُ أَنْ يَعْمَلَ الْعَبْدُ وَهُوَ يَعْلَمُ أَنَّ اللَّهَ يَرَاهُ، فَلَا يَفْعَلُ مَا يَسْتَحِي مِنْهُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: الْيَرَىُ أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: إِذَا كُنْتُ وَحْدِي لَا أَفْعَلُ مَا لَا يُرْضِيهِ، فَالْإِخْلَاصُ عِنْدِي كَالْعَلَنِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: أُتْقِنُ دَرْسِي وَعَمَلِي وَلَوْ لَمْ يَرَهُ أَحَدٌ، فَالْإِحْسَانُ خَوْفٌ فِي الْكِتَابَةِ وَالتَّنْظِيفِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: أَسْتَحْضِرُ أَنَّ اللَّهَ يَرَانِي فِي الْخَطَأِ فَأَعْتَذِرُ فَوْرًا، وَلَا أُخْفِي غَلَطًا أَمَانَةًا مِنَ النَّاسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَنْ يَرَى كُلَّ شَيْءٍ وَيَسْمَعُ كُلَّ شَيْءٍ؟",
+   "options": [
+    "اللَّهُ سُبْحَانَهُ وَتَعَالَى.",
+    "أَنْ تَعْمَلَ وَأَنْتَ تَعْلَمُ أَنَّ اللَّهَ يَرَاكَ.",
+    "أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، وَأَنْ تُتْقِنَ عَمَلَكَ."
+   ],
+   "answer": "اللَّهُ سُبْحَانَهُ وَتَعَالَى."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى الْمُرَاقَبَةِ؟",
+   "options": [
+    "أَنْ تَعْمَلَ وَأَنْتَ تَعْلَمُ أَنَّ اللَّهَ يَرَاكَ.",
+    "اللَّهُ سُبْحَانَهُ وَتَعَالَى.",
+    "أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، وَأَنْ تُتْقِنَ عَمَلَكَ."
+   ],
+   "answer": "أَنْ تَعْمَلَ وَأَنْتَ تَعْلَمُ أَنَّ اللَّهَ يَرَاكَ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى الْإِحْسَانِ؟",
+   "options": [
+    "أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، وَأَنْ تُتْقِنَ عَمَلَكَ.",
+    "اللَّهُ سُبْحَانَهُ وَتَعَالَى.",
+    "أَنْ تَعْمَلَ وَأَنْتَ تَعْلَمُ أَنَّ اللَّهَ يَرَاكَ."
+   ],
+   "answer": "أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، وَأَنْ تُتْقِنَ عَمَلَكَ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ نَخْتَفِي عَنْ نَظَرِ اللَّهِ فِي غُرْفَةٍ مُغْلَقَةٍ؟",
+   "options": [
+    "لَا، اللَّهُ يَرَانَا أَيْنَ كُنَّا.",
+    "اللَّهُ سُبْحَانَهُ وَتَعَالَى.",
+    "أَنْ تَعْمَلَ وَأَنْتَ تَعْلَمُ أَنَّ اللَّهَ يَرَاكَ."
+   ],
+   "answer": "لَا، اللَّهُ يَرَانَا أَيْنَ كُنَّا."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَيْفَ أُحْسِنُ فِي دَرْسِي؟",
+   "options": [
+    "بِالْإِتْقَانِ: أَكْتُبُ بِخَطٍّ جَمِيلٍ، وَأُرَاجِعُ وَلَا أَسْتَعْجِلُ.",
+    "اللَّهُ سُبْحَانَهُ وَتَعَالَى.",
+    "أَنْ تَعْمَلَ وَأَنْتَ تَعْلَمُ أَنَّ اللَّهَ يَرَاكَ."
+   ],
+   "answer": "بِالْإِتْقَانِ: أَكْتُبُ بِخَطٍّ جَمِيلٍ، وَأُرَاجِعُ وَلَا أَسْتَعْجِلُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَيْفَ أُحْسِنُ إِلَى مَنْ أَسَاءَ إِلَيَّ؟",
+   "options": [
+    "بِالْعَفْوِ وَالْكَلِمَةِ الطَّيِّبَةِ، وَلَا أَرُدُّ الشَّرَّ بِالشَّرِّ.",
+    "اللَّهُ سُبْحَانَهُ وَتَعَالَى.",
+    "أَنْ تَعْمَلَ وَأَنْتَ تَعْلَمُ أَنَّ اللَّهَ يَرَاكَ."
+   ],
+   "answer": "بِالْعَفْوِ وَالْكَلِمَةِ الطَّيِّبَةِ، وَلَا أَرُدُّ الشَّرَّ بِالشَّرِّ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا أَحَبُّ الْأَعْمَالِ إِلَى اللَّهِ فِي السِّرِّ؟",
+   "options": [
+    "الْعَمَلُ الَّذِي لَا يَعْلَمُهُ إِلَّا اللَّهُ، وَأَنْتَ تُرَاقِبُهُ فِيهِ.",
+    "اللَّهُ سُبْحَانَهُ وَتَعَالَى.",
+    "أَنْ تَعْمَلَ وَأَنْتَ تَعْلَمُ أَنَّ اللَّهَ يَرَاكَ."
+   ],
+   "answer": "الْعَمَلُ الَّذِي لَا يَعْلَمُهُ إِلَّا اللَّهُ، وَأَنْتَ تُرَاقِبُهُ فِيهِ."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "عِبَادَة",
+     "worship"
+    ],
+    [
+     "خَوْف",
+     "fear"
+    ],
+    [
+     "أَمَانَة",
+     "trust"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 78,
+  "hard": 71,
+  "total": 149
+ }
+}

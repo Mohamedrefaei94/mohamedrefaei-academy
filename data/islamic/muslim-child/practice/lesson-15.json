@@ -1,0 +1,1015 @@
+{
+ "lesson": 15,
+ "title_ar": "مُحَمَّدٌ ﷺ خَاتَمُ النَّبِيِّينَ",
+ "title_en": "Muhammad ﷺ, the Last of the Prophets",
+ "words": [
+  {
+   "ar": "نَبِيّ",
+   "en": "prophet"
+  },
+  {
+   "ar": "رَسُول",
+   "en": "messenger"
+  },
+  {
+   "ar": "خَاتَم",
+   "en": "seal"
+  },
+  {
+   "ar": "سِيرَة",
+   "en": "biography"
+  },
+  {
+   "ar": "سُنَّة",
+   "en": "Sunnah"
+  },
+  {
+   "ar": "أَمِين",
+   "en": "trustworthy"
+  },
+  {
+   "ar": "صِدْق",
+   "en": "truthfulness"
+  },
+  {
+   "ar": "أُمَّة",
+   "en": "nation"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «prophet»؟",
+   "options": [
+    "نَبِيّ",
+    "رَسُول",
+    "خَاتَم"
+   ],
+   "answer": "نَبِيّ"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «messenger»؟",
+   "options": [
+    "رَسُول",
+    "خَاتَم",
+    "سِيرَة"
+   ],
+   "answer": "رَسُول"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «seal»؟",
+   "options": [
+    "خَاتَم",
+    "سِيرَة",
+    "سُنَّة"
+   ],
+   "answer": "خَاتَم"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «biography»؟",
+   "options": [
+    "سِيرَة",
+    "سُنَّة",
+    "أَمِين"
+   ],
+   "answer": "سِيرَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «Sunnah»؟",
+   "options": [
+    "سُنَّة",
+    "أَمِين",
+    "صِدْق"
+   ],
+   "answer": "سُنَّة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «trustworthy»؟",
+   "options": [
+    "أَمِين",
+    "صِدْق",
+    "أُمَّة"
+   ],
+   "answer": "أَمِين"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «truthfulness»؟",
+   "options": [
+    "صِدْق",
+    "أُمَّة",
+    "نَبِيّ"
+   ],
+   "answer": "صِدْق"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «nation»؟",
+   "options": [
+    "أُمَّة",
+    "نَبِيّ",
+    "رَسُول"
+   ],
+   "answer": "أُمَّة"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَبِيّ» هُوَ prophet",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «نَبِيّ» هُوَ messenger",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَسُول» هُوَ messenger",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رَسُول» هُوَ seal",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَاتَم» هُوَ seal",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «خَاتَم» هُوَ biography",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «سِيرَة» هُوَ biography",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «سِيرَة» هُوَ Sunnah",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «سُنَّة» هُوَ Sunnah",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «سُنَّة» هُوَ trustworthy",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «أَمِين» هُوَ trustworthy",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «أَمِين» هُوَ truthfulness",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صِدْق» هُوَ truthfulness",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صِدْق» هُوَ nation",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «أُمَّة» هُوَ nation",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «أُمَّة» هُوَ prophet",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …بِيّ  (prophet)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَ…يّ  (prophet)",
+   "answer": "ب",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ نَبِ…  (prophet)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …سُول  (messenger)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَ…ول  (messenger)",
+   "answer": "س",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَسُ…ل  (messenger)",
+   "answer": "و",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رَسُو…  (messenger)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …اتَم  (seal)",
+   "answer": "خ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَ…تَم  (seal)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَا…م  (seal)",
+   "answer": "ت",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ خَاتَ…  (seal)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …يرَة  (biography)",
+   "answer": "س",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ سِ…رَة  (biography)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ سِي…ة  (biography)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ سِيرَ…  (biography)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …نَّة  (Sunnah)",
+   "answer": "س",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ سُ…ة  (Sunnah)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ سُنَّ…  (Sunnah)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …مِين  (trustworthy)",
+   "answer": "أ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أَ…ين  (trustworthy)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أَمِ…ن  (trustworthy)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أَمِي…  (trustworthy)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …دْق  (truthfulness)",
+   "answer": "ص",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صِ…ق  (truthfulness)",
+   "answer": "د",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صِدْ…  (truthfulness)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …مَّة  (nation)",
+   "answer": "أ",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أُ…ة  (nation)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ أُمَّ…  (nation)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «نَبِيّ»؟",
+   "options": [
+    "prophet",
+    "messenger",
+    "seal"
+   ],
+   "answer": "prophet"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رَسُول»؟",
+   "options": [
+    "messenger",
+    "seal",
+    "biography"
+   ],
+   "answer": "messenger"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «خَاتَم»؟",
+   "options": [
+    "seal",
+    "biography",
+    "Sunnah"
+   ],
+   "answer": "seal"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «سِيرَة»؟",
+   "options": [
+    "biography",
+    "Sunnah",
+    "trustworthy"
+   ],
+   "answer": "biography"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «سُنَّة»؟",
+   "options": [
+    "Sunnah",
+    "trustworthy",
+    "truthfulness"
+   ],
+   "answer": "Sunnah"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «أَمِين»؟",
+   "options": [
+    "trustworthy",
+    "truthfulness",
+    "nation"
+   ],
+   "answer": "trustworthy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «صِدْق»؟",
+   "options": [
+    "truthfulness",
+    "nation",
+    "prophet"
+   ],
+   "answer": "truthfulness"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «أُمَّة»؟",
+   "options": [
+    "nation",
+    "prophet",
+    "messenger"
+   ],
+   "answer": "nation"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نَبِيّ»؟",
+   "options": [
+    "ن",
+    "ر",
+    "خ"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «رَسُول»؟",
+   "options": [
+    "ر",
+    "خ",
+    "س"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «خَاتَم»؟",
+   "options": [
+    "خ",
+    "س",
+    "س"
+   ],
+   "answer": "خ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «سُنَّة»؟",
+   "options": [
+    "س",
+    "أ",
+    "ص"
+   ],
+   "answer": "س"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «صِدْق»؟",
+   "options": [
+    "ص",
+    "أ",
+    "ن"
+   ],
+   "answer": "ص"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «أُمَّة»؟",
+   "options": [
+    "أ",
+    "ن",
+    "ر"
+   ],
+   "answer": "أ"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «نَبِيّ»؟",
+   "options": [
+    "ي",
+    "ل",
+    "م"
+   ],
+   "answer": "ي"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «رَسُول»؟",
+   "options": [
+    "ل",
+    "م",
+    "ة"
+   ],
+   "answer": "ل"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «سُنَّة»؟",
+   "options": [
+    "ة",
+    "ن",
+    "ق"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «أَمِين»؟",
+   "options": [
+    "ن",
+    "ق",
+    "ة"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «صِدْق»؟",
+   "options": [
+    "ق",
+    "ة",
+    "ي"
+   ],
+   "answer": "ق"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «أُمَّة»؟",
+   "options": [
+    "ة",
+    "ي",
+    "ل"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «نَبِيّ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رَسُول» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «خَاتَم» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «سِيرَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «سُنَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «أَمِين» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «صِدْق» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «أُمَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (نَبِيّ / رَسُول / خَاتَم / عِبَادَة)",
+   "options": [
+    "نَبِيّ",
+    "رَسُول",
+    "خَاتَم",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رَسُول / خَاتَم / سِيرَة / خَلَقَ)",
+   "options": [
+    "رَسُول",
+    "خَاتَم",
+    "سِيرَة",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (خَاتَم / سِيرَة / سُنَّة / غَايَة)",
+   "options": [
+    "خَاتَم",
+    "سِيرَة",
+    "سُنَّة",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (سِيرَة / سُنَّة / أَمِين / نِيَّة)",
+   "options": [
+    "سِيرَة",
+    "سُنَّة",
+    "أَمِين",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (سُنَّة / أَمِين / صِدْق / قَلْب)",
+   "options": [
+    "سُنَّة",
+    "أَمِين",
+    "صِدْق",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (أَمِين / صِدْق / أُمَّة / لِسَان)",
+   "options": [
+    "أَمِين",
+    "صِدْق",
+    "أُمَّة",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (صِدْق / أُمَّة / نَبِيّ / جَوَارِح)",
+   "options": [
+    "صِدْق",
+    "أُمَّة",
+    "نَبِيّ",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (أُمَّة / نَبِيّ / رَسُول / بِسْمَة)",
+   "options": [
+    "أُمَّة",
+    "نَبِيّ",
+    "رَسُول",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "نَبِيّ",
+     "prophet"
+    ],
+    [
+     "رَسُول",
+     "messenger"
+    ],
+    [
+     "خَاتَم",
+     "seal"
+    ],
+    [
+     "سِيرَة",
+     "biography"
+    ],
+    [
+     "سُنَّة",
+     "Sunnah"
+    ]
+   ]
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "مُحَمَّدٌ ﷺ ______ اللَّهِ إِلَى النَّاسِ كَافَّةً، أَرْسَلَهُ اللَّهُ رَحْمَةً لِلْعَالَمِينَ.",
+   "q_en": "Complete the sentence: Muhammad ﷺ is the ______ of Allah to all people; Allah sent him as a mercy to the worlds.",
+   "answer": "رَسُولُ",
+   "answer_en": "messenger"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَلَا نَعْبُدُهُ، بَلْ نَعْبُدُ اللَّهَ وَحْدَهُ، وَنُحِبُّهُ وَنَتَّبِعُهُ لِأَنَّهُ عَبْدُ اللَّهِ وَ______هُ.",
+   "q_en": "Complete the sentence: We do not worship him; we worship Allah alone, and we love him and follow him because he is Allah’s servant and ______.",
+   "answer": "رَسُولُ",
+   "answer_en": "messenger"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "مُحَمَّدٌ ﷺ آخِرُ الْأَنْبِيَاءِ، لَا نَبِيَّ بَعْدَهُ وَلَا ______ إِلَى يَوْمِ الْقِيَامَةِ.",
+   "q_en": "Complete the sentence: Muhammad ﷺ is the last of the prophets: no prophet after him and no ______ until the Day of Judgement.",
+   "answer": "رَسُولَ",
+   "answer_en": "messenger"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَلِأَنَّهُ ______ النَّبِيِّينَ فَدِينُهُ بَاقٍ إِلَى الْقِيَامَةِ، وَكِتَابُهُ الْقُرْآنُ لَا يُبَدَّلُ وَلَا يَنْقُصُ.",
+   "q_en": "Complete the sentence: Because he is the last of the prophets, his religion remains until the Day of Judgement, and his book, the Quran, is never changed nor reduced.",
+   "answer": "خَاتَمُ",
+   "answer_en": "seal"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: مُحَمَّدٌ ﷺ ______ اللَّهِ إِلَى النَّاسِ كَافَّةً، أَرْسَلَهُ اللَّهُ رَحْمَةً لِلْعَالَمِينَ.",
+   "options": [
+    "رَسُول",
+    "خَاتَم",
+    "سِيرَة"
+   ],
+   "answer": "رَسُول"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَلِأَنَّهُ ______ النَّبِيِّينَ فَدِينُهُ بَاقٍ إِلَى الْقِيَامَةِ، وَكِتَابُهُ الْقُرْآنُ لَا يُبَدَّلُ وَلَا يَنْقُصُ.",
+   "options": [
+    "خَاتَم",
+    "سِيرَة",
+    "سُنَّة"
+   ],
+   "answer": "خَاتَم"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: إِلَى / اللَّهِ / رَسُولُ / ﷺ / مُحَمَّدٌ",
+   "q_en": "Put the words in order to make this sentence: Muhammad ﷺ is the Messenger of Allah to all people; Allah sent him as a mercy to the worlds.",
+   "answer": "مُحَمَّدٌ ﷺ رَسُولُ اللَّهِ إِلَى",
+   "answer_en": "Muhammad ﷺ is the Messenger of Allah to all people; Allah sent him as a mercy to the worlds."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … النَّاسِ / إِلَى / اللَّهِ / رَسُولُ / ﷺ",
+   "q_en": "Put the words in order to make this sentence: Muhammad ﷺ is the Messenger of Allah to all people; Allah sent him as a mercy to the worlds.",
+   "answer": "ﷺ رَسُولُ اللَّهِ إِلَى النَّاسِ",
+   "answer_en": "Muhammad ﷺ is the Messenger of Allah to all people; Allah sent him as a mercy to the worlds."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … كَافَّةً / النَّاسِ / إِلَى / اللَّهِ / رَسُولُ",
+   "q_en": "Put the words in order to make this sentence: Muhammad ﷺ is the Messenger of Allah to all people; Allah sent him as a mercy to the worlds.",
+   "answer": "رَسُولُ اللَّهِ إِلَى النَّاسِ كَافَّةً",
+   "answer_en": "Muhammad ﷺ is the Messenger of Allah to all people; Allah sent him as a mercy to the worlds."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: بَاقٍ / فَدِينُهُ / النَّبِيِّينَ / خَاتَمُ / وَلِأَنَّهُ",
+   "q_en": "Put the words in order to make this sentence: Because he is the last of the prophets, his religion remains until the Day of Judgement, and his book, the Quran, is never changed nor reduced.",
+   "answer": "وَلِأَنَّهُ خَاتَمُ النَّبِيِّينَ فَدِينُهُ بَاقٍ",
+   "answer_en": "Because he is the last of the prophets, his religion remains until the Day of Judgement, and his book, the Quran, is never changed nor reduced."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … إِلَى / بَاقٍ / فَدِينُهُ / النَّبِيِّينَ / خَاتَمُ",
+   "q_en": "Put the words in order to make this sentence: Because he is the last of the prophets, his religion remains until the Day of Judgement, and his book, the Quran, is never changed nor reduced.",
+   "answer": "خَاتَمُ النَّبِيِّينَ فَدِينُهُ بَاقٍ إِلَى",
+   "answer_en": "Because he is the last of the prophets, his religion remains until the Day of Judgement, and his book, the Quran, is never changed nor reduced."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: خَاتَمُ اللَّهِ إِلَى النَّاسِ كَافَّةً، أَرْسَلَهُ رَحْمَةً لِلْعَالَمِينَ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: وَلِأَنَّهُ سِيرَةُ النَّبِيِّينَ فَدِينُهُ بَاقٍ إِلَى الْقِيَامَةِ، وَكِتَابُهُ الْقُرْآنُ لَا يُبَدَّلُ وَلَا يَنْقُصُ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَنْ هُوَ مُحَمَّدٌ ﷺ؟",
+   "options": [
+    "رَسُولُ اللَّهِ إِلَى النَّاسِ كَافَّةً، أَرْسَلَهُ رَحْمَةً لِلْعَالَمِينَ.",
+    "أَنَّهُ آخِرُ الْأَنْبِيَاءِ، لَا نَبِيَّ بَعْدَهُ.",
+    "لَا، وَمَنْ قَالَ ذَلِكَ فَهُوَ كَاذِبٌ."
+   ],
+   "answer": "رَسُولُ اللَّهِ إِلَى النَّاسِ كَافَّةً، أَرْسَلَهُ رَحْمَةً لِلْعَالَمِينَ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا مَعْنَى خَاتَمِ النَّبِيِّينَ؟",
+   "options": [
+    "أَنَّهُ آخِرُ الْأَنْبِيَاءِ، لَا نَبِيَّ بَعْدَهُ.",
+    "رَسُولُ اللَّهِ إِلَى النَّاسِ كَافَّةً، أَرْسَلَهُ رَحْمَةً لِلْعَالَمِينَ.",
+    "لَا، وَمَنْ قَالَ ذَلِكَ فَهُوَ كَاذِبٌ."
+   ],
+   "answer": "أَنَّهُ آخِرُ الْأَنْبِيَاءِ، لَا نَبِيَّ بَعْدَهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ يُوجَدُ نَبِيٌّ بَعْدَ مُحَمَّدٍ ﷺ؟",
+   "options": [
+    "لَا، وَمَنْ قَالَ ذَلِكَ فَهُوَ كَاذِبٌ.",
+    "رَسُولُ اللَّهِ إِلَى النَّاسِ كَافَّةً، أَرْسَلَهُ رَحْمَةً لِلْعَالَمِينَ.",
+    "أَنَّهُ آخِرُ الْأَنْبِيَاءِ، لَا نَبِيَّ بَعْدَهُ."
+   ],
+   "answer": "لَا، وَمَنْ قَالَ ذَلِكَ فَهُوَ كَاذِبٌ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَيْنَ وُلِدَ النَّبِيُّ ﷺ؟",
+   "options": [
+    "فِي مَكَّةَ.",
+    "رَسُولُ اللَّهِ إِلَى النَّاسِ كَافَّةً، أَرْسَلَهُ رَحْمَةً لِلْعَالَمِينَ.",
+    "أَنَّهُ آخِرُ الْأَنْبِيَاءِ، لَا نَبِيَّ بَعْدَهُ."
+   ],
+   "answer": "فِي مَكَّةَ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "هَلْ نَعْبُدُ النَّبِيَّ ﷺ؟",
+   "options": [
+    "لَا، نَعْبُدُ اللَّهَ وَحْدَهُ، وَنُحِبُّ النَّبِيَّ وَنَتَّبِعُهُ.",
+    "رَسُولُ اللَّهِ إِلَى النَّاسِ كَافَّةً، أَرْسَلَهُ رَحْمَةً لِلْعَالَمِينَ.",
+    "أَنَّهُ آخِرُ الْأَنْبِيَاءِ، لَا نَبِيَّ بَعْدَهُ."
+   ],
+   "answer": "لَا، نَعْبُدُ اللَّهَ وَحْدَهُ، وَنُحِبُّ النَّبِيَّ وَنَتَّبِعُهُ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَيْفَ نُحِبُّ النَّبِيَّ ﷺ؟",
+   "options": [
+    "بِطَاعَتِهِ وَاتِّبَاعِ سُنَّتِهِ، وَالصَّلَاةِ عَلَيْهِ.",
+    "رَسُولُ اللَّهِ إِلَى النَّاسِ كَافَّةً، أَرْسَلَهُ رَحْمَةً لِلْعَالَمِينَ.",
+    "أَنَّهُ آخِرُ الْأَنْبِيَاءِ، لَا نَبِيَّ بَعْدَهُ."
+   ],
+   "answer": "بِطَاعَتِهِ وَاتِّبَاعِ سُنَّتِهِ، وَالصَّلَاةِ عَلَيْهِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا كِتَابُ النَّبِيِّ ﷺ الْبَاقِي إِلَى الْقِيَامَةِ؟",
+   "options": [
+    "الْقُرْآنُ الْكَرِيمُ، لَا يُبَدَّلُ.",
+    "رَسُولُ اللَّهِ إِلَى النَّاسِ كَافَّةً، أَرْسَلَهُ رَحْمَةً لِلْعَالَمِينَ.",
+    "أَنَّهُ آخِرُ الْأَنْبِيَاءِ، لَا نَبِيَّ بَعْدَهُ."
+   ],
+   "answer": "الْقُرْآنُ الْكَرِيمُ، لَا يُبَدَّلُ."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "أَمِين",
+     "trustworthy"
+    ],
+    [
+     "صِدْق",
+     "truthfulness"
+    ],
+    [
+     "أُمَّة",
+     "nation"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 89,
+  "hard": 25,
+  "total": 114
+ }
+}

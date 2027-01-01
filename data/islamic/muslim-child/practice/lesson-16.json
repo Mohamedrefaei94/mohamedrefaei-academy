@@ -1,0 +1,1240 @@
+{
+ "lesson": 16,
+ "title_ar": "أَرْكَانُ الْإِسْلَامِ وَالْإِيمَانِ",
+ "title_en": "The Pillars of Islam and of Faith",
+ "words": [
+  {
+   "ar": "رُكْن",
+   "en": "pillar"
+  },
+  {
+   "ar": "شَهَادَة",
+   "en": "testimony"
+  },
+  {
+   "ar": "صَلَاة",
+   "en": "prayer"
+  },
+  {
+   "ar": "زَكَاة",
+   "en": "charity"
+  },
+  {
+   "ar": "صِيَام",
+   "en": "fasting"
+  },
+  {
+   "ar": "حَجّ",
+   "en": "pilgrimage"
+  },
+  {
+   "ar": "إِيمَان",
+   "en": "faith"
+  },
+  {
+   "ar": "قَدَر",
+   "en": "decree"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «pillar»؟",
+   "options": [
+    "رُكْن",
+    "شَهَادَة",
+    "صَلَاة"
+   ],
+   "answer": "رُكْن"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «testimony»؟",
+   "options": [
+    "شَهَادَة",
+    "صَلَاة",
+    "زَكَاة"
+   ],
+   "answer": "شَهَادَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «prayer»؟",
+   "options": [
+    "صَلَاة",
+    "زَكَاة",
+    "صِيَام"
+   ],
+   "answer": "صَلَاة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «charity»؟",
+   "options": [
+    "زَكَاة",
+    "صِيَام",
+    "حَجّ"
+   ],
+   "answer": "زَكَاة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «fasting»؟",
+   "options": [
+    "صِيَام",
+    "حَجّ",
+    "إِيمَان"
+   ],
+   "answer": "صِيَام"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «pilgrimage»؟",
+   "options": [
+    "حَجّ",
+    "إِيمَان",
+    "قَدَر"
+   ],
+   "answer": "حَجّ"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «faith»؟",
+   "options": [
+    "إِيمَان",
+    "قَدَر",
+    "رُكْن"
+   ],
+   "answer": "إِيمَان"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «decree»؟",
+   "options": [
+    "قَدَر",
+    "رُكْن",
+    "شَهَادَة"
+   ],
+   "answer": "قَدَر"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رُكْن» هُوَ pillar",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «رُكْن» هُوَ testimony",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «شَهَادَة» هُوَ testimony",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «شَهَادَة» هُوَ prayer",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صَلَاة» هُوَ prayer",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صَلَاة» هُوَ charity",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «زَكَاة» هُوَ charity",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «زَكَاة» هُوَ fasting",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صِيَام» هُوَ fasting",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «صِيَام» هُوَ pilgrimage",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «حَجّ» هُوَ pilgrimage",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «حَجّ» هُوَ faith",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِيمَان» هُوَ faith",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «إِيمَان» هُوَ decree",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «قَدَر» هُوَ decree",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "مَعْنَى «قَدَر» هُوَ pillar",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …كْن  (pillar)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رُ…ن  (pillar)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ رُكْ…  (pillar)",
+   "answer": "ن",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …لَاة  (prayer)",
+   "answer": "ص",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَ…اة  (prayer)",
+   "answer": "ل",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَلَ…ة  (prayer)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صَلَا…  (prayer)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …كَاة  (charity)",
+   "answer": "ز",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ زَ…اة  (charity)",
+   "answer": "ك",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ زَكَ…ة  (charity)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ زَكَا…  (charity)",
+   "answer": "ة",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …يَام  (fasting)",
+   "answer": "ص",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صِ…ام  (fasting)",
+   "answer": "ي",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صِيَ…م  (fasting)",
+   "answer": "ا",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ صِيَا…  (fasting)",
+   "answer": "م",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …جّ  (pilgrimage)",
+   "answer": "ح",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ حَ…  (pilgrimage)",
+   "answer": "ج",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …دَر  (decree)",
+   "answer": "ق",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ قَ…ر  (decree)",
+   "answer": "د",
+   "level": "easy"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ قَدَ…  (decree)",
+   "answer": "ر",
+   "level": "easy"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «رُكْن»؟",
+   "options": [
+    "pillar",
+    "testimony",
+    "prayer"
+   ],
+   "answer": "pillar"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «شَهَادَة»؟",
+   "options": [
+    "testimony",
+    "prayer",
+    "charity"
+   ],
+   "answer": "testimony"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «صَلَاة»؟",
+   "options": [
+    "prayer",
+    "charity",
+    "fasting"
+   ],
+   "answer": "prayer"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «زَكَاة»؟",
+   "options": [
+    "charity",
+    "fasting",
+    "pilgrimage"
+   ],
+   "answer": "charity"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «صِيَام»؟",
+   "options": [
+    "fasting",
+    "pilgrimage",
+    "faith"
+   ],
+   "answer": "fasting"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «حَجّ»؟",
+   "options": [
+    "pilgrimage",
+    "faith",
+    "decree"
+   ],
+   "answer": "pilgrimage"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «إِيمَان»؟",
+   "options": [
+    "faith",
+    "decree",
+    "pillar"
+   ],
+   "answer": "faith"
+  },
+  {
+   "type": "meaning",
+   "level": "easy",
+   "q": "مَا مَعْنَى «قَدَر»؟",
+   "options": [
+    "decree",
+    "pillar",
+    "testimony"
+   ],
+   "answer": "decree"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «رُكْن»؟",
+   "options": [
+    "ر",
+    "ش",
+    "ص"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «شَهَادَة»؟",
+   "options": [
+    "ش",
+    "ص",
+    "ز"
+   ],
+   "answer": "ش"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «زَكَاة»؟",
+   "options": [
+    "ز",
+    "ص",
+    "ح"
+   ],
+   "answer": "ز"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «صِيَام»؟",
+   "options": [
+    "ص",
+    "ح",
+    "إ"
+   ],
+   "answer": "ص"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «حَجّ»؟",
+   "options": [
+    "ح",
+    "إ",
+    "ق"
+   ],
+   "answer": "ح"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «إِيمَان»؟",
+   "options": [
+    "إ",
+    "ق",
+    "ر"
+   ],
+   "answer": "إ"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «قَدَر»؟",
+   "options": [
+    "ق",
+    "ر",
+    "ش"
+   ],
+   "answer": "ق"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «رُكْن»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «زَكَاة»؟",
+   "options": [
+    "ة",
+    "م",
+    "ج"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «زَكَاة»؟",
+   "options": [
+    "4",
+    "2",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «صِيَام»؟",
+   "options": [
+    "م",
+    "ج",
+    "ن"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «صِيَام»؟",
+   "options": [
+    "4",
+    "2",
+    "3"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «حَجّ»؟",
+   "options": [
+    "ج",
+    "ن",
+    "ر"
+   ],
+   "answer": "ج"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «حَجّ»؟",
+   "options": [
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": "2"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «قَدَر»؟",
+   "options": [
+    "ر",
+    "ن",
+    "ة"
+   ],
+   "answer": "ر"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «قَدَر»؟",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «رُكْن» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «شَهَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «صَلَاة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «زَكَاة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «صِيَام» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «حَجّ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «إِيمَان» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "tf",
+   "level": "easy",
+   "q": "كَلِمَةُ «قَدَر» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "صَحّ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (رُكْن / شَهَادَة / صَلَاة / عِبَادَة)",
+   "options": [
+    "رُكْن",
+    "شَهَادَة",
+    "صَلَاة",
+    "عِبَادَة"
+   ],
+   "answer": "عِبَادَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (شَهَادَة / صَلَاة / زَكَاة / خَلَقَ)",
+   "options": [
+    "شَهَادَة",
+    "صَلَاة",
+    "زَكَاة",
+    "خَلَقَ"
+   ],
+   "answer": "خَلَقَ"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (صَلَاة / زَكَاة / صِيَام / غَايَة)",
+   "options": [
+    "صَلَاة",
+    "زَكَاة",
+    "صِيَام",
+    "غَايَة"
+   ],
+   "answer": "غَايَة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (زَكَاة / صِيَام / حَجّ / نِيَّة)",
+   "options": [
+    "زَكَاة",
+    "صِيَام",
+    "حَجّ",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (صِيَام / حَجّ / إِيمَان / قَلْب)",
+   "options": [
+    "صِيَام",
+    "حَجّ",
+    "إِيمَان",
+    "قَلْب"
+   ],
+   "answer": "قَلْب"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (حَجّ / إِيمَان / قَدَر / لِسَان)",
+   "options": [
+    "حَجّ",
+    "إِيمَان",
+    "قَدَر",
+    "لِسَان"
+   ],
+   "answer": "لِسَان"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (إِيمَان / قَدَر / رُكْن / جَوَارِح)",
+   "options": [
+    "إِيمَان",
+    "قَدَر",
+    "رُكْن",
+    "جَوَارِح"
+   ],
+   "answer": "جَوَارِح"
+  },
+  {
+   "type": "odd",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ لَيْسَتْ مِنْ كَلِمَاتِ هَذَا الدَّرْسِ؟ (قَدَر / رُكْن / شَهَادَة / بِسْمَة)",
+   "options": [
+    "قَدَر",
+    "رُكْن",
+    "شَهَادَة",
+    "بِسْمَة"
+   ],
+   "answer": "بِسْمَة"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "رُكْن",
+     "pillar"
+    ],
+    [
+     "شَهَادَة",
+     "testimony"
+    ],
+    [
+     "صَلَاة",
+     "prayer"
+    ],
+    [
+     "زَكَاة",
+     "charity"
+    ],
+    [
+     "صِيَام",
+     "fasting"
+    ]
+   ]
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …هَادَة  (testimony)",
+   "answer": "ش",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَ…ادَة  (testimony)",
+   "answer": "ه",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَهَ…دَة  (testimony)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَهَا…ة  (testimony)",
+   "answer": "د",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ شَهَادَ…  (testimony)",
+   "answer": "ة",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …يمَان  (faith)",
+   "answer": "إ",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِ…مَان  (faith)",
+   "answer": "ي",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِي…ان  (faith)",
+   "answer": "م",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِيمَ…ن  (faith)",
+   "answer": "ا",
+   "level": "hard"
+  },
+  {
+   "type": "letters",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ إِيمَا…  (faith)",
+   "answer": "ن",
+   "level": "hard"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «عِبَادَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «خَلَقَ» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «غَايَة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "كَلِمَةُ «نِيَّة» مِنْ كَلِمَاتِ هَذَا الدَّرْسِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَمَنْ أَنْكَرَ ______ا مِنْ أَرْكَانِ الْإِيمَانِ فَقَدْ خَرَجَ عَنِ الْإِيمَانِ، لِأَنَّهَا كُلَّهَا حَقٌّ مِنْ عِنْدِ اللَّهِ.",
+   "q_en": "Complete the sentence: Whoever denies one of the ______ of faith has left faith, because all of them are true from Allah.",
+   "answer": "رُكْنً",
+   "answer_en": "pillar"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "قَالَ ﷺ: بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: ______ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ.",
+   "q_en": "Complete the sentence: He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.",
+   "answer": "شَهَادَةِ",
+   "answer_en": "testimony"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أُخْرِجُ ______ أَوْ أُعْطِي صَدَقَةً مِنْ مَصْرُوفِي، وَأُشَارِكُ فِي إِفْطَارِ صَائِمٍ.",
+   "q_en": "Complete the sentence: I give zakat or ______ from my allowance, and I share in feeding a fasting person.",
+   "answer": "زَكَاةً",
+   "answer_en": "charity"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______ أَنْ تُؤْمِنَ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ خَيْرِهِ وَشَرِّهِ.",
+   "q_en": "Complete the sentence: ______ is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad.",
+   "answer": "الْإِيمَانُ",
+   "answer_en": "faith"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "فَ______ أَصْلُهُ فِي الْقَلْبِ، وَالْإِسْلَامُ عَمَلٌ ظَاهِرٌ، وَكُلُّ مُسْلِمٍ مُؤْمِنٌ، وَالْإِيمَانُ يَزِيدُ بِالطَّاعَةِ.",
+   "q_en": "Complete the sentence: ______ is rooted in the heart, while Islam is outward action; every Muslim is a believer, and faith grows with obedience.",
+   "answer": "الْإِيمَانُ",
+   "answer_en": "faith"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "______ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ.",
+   "q_en": "Complete the sentence: Belief in Allah, His angels, His books, His messengers, the Last Day, and the decree.",
+   "answer": "الْإِيمَانُ",
+   "answer_en": "faith"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "وَ______: كُلُّ مَا يَحْدُثُ بِعِلْمِ اللَّهِ وَمَشِيئَتِهِ، فَلَا يَحْزَنُ الْمُؤْمِنُ حُزْنًا قَاتِلًا وَلَا يَفْرَحُ فَخْرًا.",
+   "q_en": "Complete the sentence: The ______ means everything happens by Allah’s knowledge and will, so the believer does not grieve to despair nor rejoice in pride.",
+   "answer": "الْقَدَرُ",
+   "answer_en": "decree"
+  },
+  {
+   "type": "fill",
+   "level": "hard",
+   "q": "أُؤْمِنُ بِقَلْبِي بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ وَ______، وَلَا أُنْكِرُ شَيْئًا مِنْهَا.",
+   "q_en": "Complete the sentence: I believe in my heart in Allah, His angels, His books, His messengers, the Last Day and the ______, and I deny none of them.",
+   "answer": "الْقَدَرِ",
+   "answer_en": "decree"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَمَنْ أَنْكَرَ ______ا مِنْ أَرْكَانِ الْإِيمَانِ فَقَدْ خَرَجَ عَنِ الْإِيمَانِ، لِأَنَّهَا كُلَّهَا حَقٌّ مِنْ عِنْدِ اللَّهِ.",
+   "options": [
+    "رُكْن",
+    "شَهَادَة",
+    "صَلَاة"
+   ],
+   "answer": "رُكْن"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: قَالَ ﷺ: بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: ______ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ.",
+   "options": [
+    "شَهَادَة",
+    "صَلَاة",
+    "زَكَاة"
+   ],
+   "answer": "شَهَادَة"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: أُخْرِجُ ______ أَوْ أُعْطِي صَدَقَةً مِنْ مَصْرُوفِي، وَأُشَارِكُ فِي إِفْطَارِ صَائِمٍ.",
+   "options": [
+    "زَكَاة",
+    "صِيَام",
+    "حَجّ"
+   ],
+   "answer": "زَكَاة"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: ______ أَنْ تُؤْمِنَ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ خَيْرِهِ وَشَرِّهِ.",
+   "options": [
+    "إِيمَان",
+    "قَدَر",
+    "رُكْن"
+   ],
+   "answer": "إِيمَان"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "أَكْمِلْ: وَ______: كُلُّ مَا يَحْدُثُ بِعِلْمِ اللَّهِ وَمَشِيئَتِهِ، فَلَا يَحْزَنُ الْمُؤْمِنُ حُزْنًا قَاتِلًا وَلَا يَفْرَحُ فَخْرًا.",
+   "options": [
+    "قَدَر",
+    "رُكْن",
+    "شَهَادَة"
+   ],
+   "answer": "قَدَر"
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: أَرْكَانِ / مِنْ / رُكْنًا / أَنْكَرَ / وَمَنْ",
+   "q_en": "Put the words in order to make this sentence: Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.",
+   "answer": "وَمَنْ أَنْكَرَ رُكْنًا مِنْ أَرْكَانِ",
+   "answer_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْإِيمَانِ / أَرْكَانِ / مِنْ / رُكْنًا / أَنْكَرَ",
+   "q_en": "Put the words in order to make this sentence: Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.",
+   "answer": "أَنْكَرَ رُكْنًا مِنْ أَرْكَانِ الْإِيمَانِ",
+   "answer_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … فَقَدْ / الْإِيمَانِ / أَرْكَانِ / مِنْ / رُكْنًا",
+   "q_en": "Put the words in order to make this sentence: Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.",
+   "answer": "رُكْنًا مِنْ أَرْكَانِ الْإِيمَانِ فَقَدْ",
+   "answer_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … لَا / أَنْ / شَهَادَةِ / خَمْسٍ: / عَلَى",
+   "q_en": "Put the words in order to make this sentence: He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.",
+   "answer": "عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا",
+   "answer_en": "He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … إِلَهَ / لَا / أَنْ / شَهَادَةِ / خَمْسٍ:",
+   "q_en": "Put the words in order to make this sentence: He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.",
+   "answer": "خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ",
+   "answer_en": "He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … أَنْ / شَهَادَةِ / خَمْسٍ: / عَلَى / الْإِسْلَامُ",
+   "q_en": "Put the words in order to make this sentence: He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.",
+   "answer": "الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ",
+   "answer_en": "He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … إِلَّا / إِلَهَ / لَا / أَنْ / شَهَادَةِ",
+   "q_en": "Put the words in order to make this sentence: He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.",
+   "answer": "شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا",
+   "answer_en": "He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … شَهَادَةِ / خَمْسٍ: / عَلَى / الْإِسْلَامُ / بُنِيَ",
+   "q_en": "Put the words in order to make this sentence: He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan.",
+   "answer": "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ",
+   "answer_en": "He ﷺ said: Islam is built on five: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving the zakat, the pilgrimage, and fasting Ramadan."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: صَدَقَةً / أُعْطِي / أَوْ / زَكَاةً / أُخْرِجُ",
+   "q_en": "Put the words in order to make this sentence: I give zakat or charity from my allowance, and I share in feeding a fasting person.",
+   "answer": "أُخْرِجُ زَكَاةً أَوْ أُعْطِي صَدَقَةً",
+   "answer_en": "I give zakat or charity from my allowance, and I share in feeding a fasting person."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … مِنْ / صَدَقَةً / أُعْطِي / أَوْ / زَكَاةً",
+   "q_en": "Put the words in order to make this sentence: I give zakat or charity from my allowance, and I share in feeding a fasting person.",
+   "answer": "زَكَاةً أَوْ أُعْطِي صَدَقَةً مِنْ",
+   "answer_en": "I give zakat or charity from my allowance, and I share in feeding a fasting person."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَمَلَائِكَتِهِ / بِاللَّهِ، / تُؤْمِنَ / أَنْ / الْإِيمَانُ",
+   "q_en": "Put the words in order to make this sentence: Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad.",
+   "answer": "الْإِيمَانُ أَنْ تُؤْمِنَ بِاللَّهِ، وَمَلَائِكَتِهِ",
+   "answer_en": "Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: وَالْإِسْلَامُ / الْقَلْبِ، / فِي / أَصْلُهُ / فَالْإِيمَانُ",
+   "q_en": "Put the words in order to make this sentence: Faith is rooted in the heart, while Islam is outward action; every Muslim is a believer, and faith grows with obedience.",
+   "answer": "فَالْإِيمَانُ أَصْلُهُ فِي الْقَلْبِ، وَالْإِسْلَامُ",
+   "answer_en": "Faith is rooted in the heart, while Islam is outward action; every Muslim is a believer, and faith grows with obedience."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … خَرَجَ / فَقَدْ / الْإِيمَانِ / أَرْكَانِ / مِنْ",
+   "q_en": "Put the words in order to make this sentence: Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.",
+   "answer": "مِنْ أَرْكَانِ الْإِيمَانِ فَقَدْ خَرَجَ",
+   "answer_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … عَنِ / خَرَجَ / فَقَدْ / الْإِيمَانِ / أَرْكَانِ",
+   "q_en": "Put the words in order to make this sentence: Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.",
+   "answer": "أَرْكَانِ الْإِيمَانِ فَقَدْ خَرَجَ عَنِ",
+   "answer_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … الْإِيمَانِ / عَنِ / خَرَجَ / فَقَدْ / الْإِيمَانِ",
+   "q_en": "Put the words in order to make this sentence: Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah.",
+   "answer": "الْإِيمَانِ فَقَدْ خَرَجَ عَنِ الْإِيمَانِ",
+   "answer_en": "Whoever denies one of the pillars of faith has left faith, because all of them are true from Allah."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَشَرِّهِ / خَيْرِهِ / وَالْقَدَرِ / الْآخِرِ، / وَالْيَوْمِ",
+   "q_en": "Put the words in order to make this sentence: Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad.",
+   "answer": "وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ خَيْرِهِ وَشَرِّهِ",
+   "answer_en": "Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … خَيْرِهِ / وَالْقَدَرِ / الْآخِرِ، / وَالْيَوْمِ / وَرُسُلِهِ،",
+   "q_en": "Put the words in order to make this sentence: Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad.",
+   "answer": "وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ خَيْرِهِ",
+   "answer_en": "Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad."
+  },
+  {
+   "type": "order",
+   "level": "hard",
+   "q": "رَتِّبِ الْكَلِمَاتِ لِتُكَوِّنَ جُمْلَةً: … وَالْقَدَرِ / الْآخِرِ، / وَالْيَوْمِ / وَرُسُلِهِ، / وَكُتُبِهِ،",
+   "q_en": "Put the words in order to make this sentence: Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad.",
+   "answer": "وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ",
+   "answer_en": "Faith is to believe in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad."
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: أُخْرِجُ صِيَامً أَوْ أُعْطِي صَدَقَةً مِنْ مَصْرُوفِي، وَأُشَارِكُ فِي إِفْطَارِ صَائِمٍ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "tf",
+   "level": "hard",
+   "q": "صَحّ أَمْ خَطَأٌ: الْإِيمَانُ أَنْ تُؤْمِنَ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْرُكْنِ خَيْرِهِ وَشَرِّهِ.",
+   "answer": "خَطَأ"
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَمْ أَرْكَانُ الْإِسْلَامِ؟",
+   "options": [
+    "خَمْسَةٌ.",
+    "الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ.",
+    "سِتَّةٌ."
+   ],
+   "answer": "خَمْسَةٌ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا هِيَ أَرْكَانُ الْإِسْلَامِ؟",
+   "options": [
+    "الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ.",
+    "خَمْسَةٌ.",
+    "سِتَّةٌ."
+   ],
+   "answer": "الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "كَمْ أَرْكَانُ الْإِيمَانِ؟",
+   "options": [
+    "سِتَّةٌ.",
+    "خَمْسَةٌ.",
+    "الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ."
+   ],
+   "answer": "سِتَّةٌ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا هِيَ أَرْكَانُ الْإِيمَانِ؟",
+   "options": [
+    "الْإِيمَانُ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ.",
+    "خَمْسَةٌ.",
+    "الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ."
+   ],
+   "answer": "الْإِيمَانُ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَالْقَدَرِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَا الْفَرْقُ بَيْنَ الْإِسْلَامِ وَالْإِيمَانِ؟",
+   "options": [
+    "الْإِسْلَامُ عَمَلٌ ظَاهِرٌ، وَالْإِيمَانُ أَصْلُهُ فِي الْقَلْبِ، وَالدِّينُ قَلْبٌ وَعَمَلٌ.",
+    "خَمْسَةٌ.",
+    "الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ."
+   ],
+   "answer": "الْإِسْلَامُ عَمَلٌ ظَاهِرٌ، وَالْإِيمَانُ أَصْلُهُ فِي الْقَلْبِ، وَالدِّينُ قَلْبٌ وَعَمَلٌ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَتَى نُخْرِجُ الزَّكَاةَ؟",
+   "options": [
+    "فِي كُلِّ عَامٍ لِمَنِ اسْتَطَاعَ، وَهِيَ لِلْفُقَرَاءِ.",
+    "خَمْسَةٌ.",
+    "الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ."
+   ],
+   "answer": "فِي كُلِّ عَامٍ لِمَنِ اسْتَطَاعَ، وَهِيَ لِلْفُقَرَاءِ."
+  },
+  {
+   "type": "word",
+   "level": "hard",
+   "q": "مَتَى نَصُومُ؟",
+   "options": [
+    "فِي شَهْرِ رَمَضَانَ.",
+    "خَمْسَةٌ.",
+    "الشَّهَادَتَانِ، وَالصَّلَاةُ، وَالزَّكَاةُ، وَالْحَجُّ، وَصَوْمُ رَمَضَانَ."
+   ],
+   "answer": "فِي شَهْرِ رَمَضَانَ."
+  },
+  {
+   "type": "match",
+   "level": "hard",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "حَجّ",
+     "pilgrimage"
+    ],
+    [
+     "إِيمَان",
+     "faith"
+    ],
+    [
+     "قَدَر",
+     "decree"
+    ]
+   ]
+  }
+ ],
+ "counts": {
+  "easy": 85,
+  "hard": 55,
+  "total": 140
+ }
+}

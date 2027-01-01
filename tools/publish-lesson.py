@@ -74,6 +74,13 @@ def main():
         sys.exit(__doc__)
     n = int(sys.argv[1])
     pkg = os.path.abspath(sys.argv[2])
+    practice = None
+    if "--practice" in sys.argv:
+        practice = os.path.abspath(sys.argv[sys.argv.index("--practice") + 1])
+    else:
+        cand = os.path.join(ROOT, "data", "islamic", "muslim-child", "practice", "lesson-%02d.json" % n)
+        if os.path.isfile(cand):
+            practice = cand
     titles = json.load(open(TITLES, encoding="utf-8"))
     t = titles.get(str(n))
     if not t:
@@ -127,6 +134,12 @@ def main():
                            "--alt-label", "Lesson %d," % n,
                            "--source", os.path.join(pkg, "index.html"),
                            "--out", os.path.join(dest, "index.html")])
+
+    # 3) then the two practice pages and their cards, so a lesson never ships
+    #    with a dead «Read and write» or «Games» link
+    if practice:
+        subprocess.check_call([sys.executable, os.path.join(ROOT, "tools", "make-lesson-practice.py"), practice])
+    subprocess.check_call([sys.executable, os.path.join(ROOT, "tools", "add-practice-cards.py"), str(n)])
 
     print("lesson %02d: %d pages, %d clips, %d PDF links, PDF %.1f MB" %
           (n, len(imgs), len(clips), nlinks, os.path.getsize(pdf_path) / 1e6))
