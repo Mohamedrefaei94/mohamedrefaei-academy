@@ -1,0 +1,331 @@
+{
+ "lesson": 22,
+ "title_ar": "الْوُضُوءُ خُطْوَةً بِخُطْوَةٍ",
+ "title_en": "Wudu, Step by Step",
+ "words": [
+  {
+   "ar": "وُضُوء",
+   "en": "wudu (ablution)"
+  },
+  {
+   "ar": "نِيَّة",
+   "en": "intention"
+  },
+  {
+   "ar": "تَسْمِيَة",
+   "en": "saying \"bismillah\""
+  },
+  {
+   "ar": "مَضْمَضَة",
+   "en": "rinsing the mouth"
+  },
+  {
+   "ar": "اسْتِنْشَاق",
+   "en": "sniffing water into the nose"
+  },
+  {
+   "ar": "وَجْه",
+   "en": "face"
+  },
+  {
+   "ar": "مِرْفَق",
+   "en": "elbow"
+  },
+  {
+   "ar": "كَعْب",
+   "en": "ankle"
+  }
+ ],
+ "games": [
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «wudu (ablution)»؟",
+   "options": [
+    "مِرْفَق",
+    "مَضْمَضَة",
+    "وُضُوء"
+   ],
+   "answer": "وُضُوء"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «intention»؟",
+   "options": [
+    "وَجْه",
+    "اسْتِنْشَاق",
+    "نِيَّة"
+   ],
+   "answer": "نِيَّة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «saying \"bismillah\"»؟",
+   "options": [
+    "نِيَّة",
+    "كَعْب",
+    "تَسْمِيَة"
+   ],
+   "answer": "تَسْمِيَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «rinsing the mouth»؟",
+   "options": [
+    "مِرْفَق",
+    "كَعْب",
+    "مَضْمَضَة"
+   ],
+   "answer": "مَضْمَضَة"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «sniffing water into the nose»؟",
+   "options": [
+    "كَعْب",
+    "وُضُوء",
+    "اسْتِنْشَاق"
+   ],
+   "answer": "اسْتِنْشَاق"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «face»؟",
+   "options": [
+    "اسْتِنْشَاق",
+    "مِرْفَق",
+    "وَجْه"
+   ],
+   "answer": "وَجْه"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «elbow»؟",
+   "options": [
+    "مِرْفَق",
+    "وُضُوء",
+    "نِيَّة"
+   ],
+   "answer": "مِرْفَق"
+  },
+  {
+   "type": "word",
+   "level": "easy",
+   "q": "أَيُّ كَلِمَةٍ مَعْنَاهَا «ankle»؟",
+   "options": [
+    "نِيَّة",
+    "كَعْب",
+    "وُضُوء"
+   ],
+   "answer": "كَعْب"
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (١).",
+   "pairs": [
+    [
+     "وُضُوء",
+     "wudu (ablution)"
+    ],
+    [
+     "نِيَّة",
+     "intention"
+    ],
+    [
+     "تَسْمِيَة",
+     "saying \"bismillah\""
+    ],
+    [
+     "مَضْمَضَة",
+     "rinsing the mouth"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "level": "easy",
+   "prompt_ar": "صِلِ الْكَلِمَةَ بِمَعْنَاهَا (٢).",
+   "pairs": [
+    [
+     "اسْتِنْشَاق",
+     "sniffing water into the nose"
+    ],
+    [
+     "وَجْه",
+     "face"
+    ],
+    [
+     "مِرْفَق",
+     "elbow"
+    ],
+    [
+     "كَعْب",
+     "ankle"
+    ]
+   ]
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «وضوء»؟",
+   "options": [
+    "و",
+    "ن",
+    "ت"
+   ],
+   "answer": "و"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «وضوء»؟",
+   "options": [
+    "ء",
+    "ة",
+    "ق"
+   ],
+   "answer": "ء"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «وضوء»؟",
+   "options": [
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "4"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «نية»؟",
+   "options": [
+    "ن",
+    "ت",
+    "م"
+   ],
+   "answer": "ن"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «نية»؟",
+   "options": [
+    "ة",
+    "ق",
+    "ه"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «نية»؟",
+   "options": [
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": "3"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «تسمية»؟",
+   "options": [
+    "ت",
+    "م",
+    "ا"
+   ],
+   "answer": "ت"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «تسمية»؟",
+   "options": [
+    "ة",
+    "ه",
+    "ق"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «تسمية»؟",
+   "options": [
+    "5",
+    "4",
+    "6"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "first",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَبْدَأُ كَلِمَةُ «مضمضة»؟",
+   "options": [
+    "م",
+    "ا",
+    "و"
+   ],
+   "answer": "م"
+  },
+  {
+   "type": "last",
+   "level": "easy",
+   "q": "بِأَيِّ حَرْفٍ تَنْتَهِي كَلِمَةُ «مضمضة»؟",
+   "options": [
+    "ة",
+    "ق",
+    "ب"
+   ],
+   "answer": "ة"
+  },
+  {
+   "type": "count",
+   "level": "easy",
+   "q": "كَمْ حَرْفًا فِي كَلِمَةِ «مضمضة»؟",
+   "options": [
+    "5",
+    "4",
+    "6"
+   ],
+   "answer": "5"
+  },
+  {
+   "type": "letters",
+   "level": "easy",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ضوء  (wudu (ablution))",
+   "answer": "و"
+  },
+  {
+   "type": "letters",
+   "level": "easy",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ية  (intention)",
+   "answer": "ن"
+  },
+  {
+   "type": "letters",
+   "level": "easy",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …سمية  (saying \"bismillah\")",
+   "answer": "ت"
+  },
+  {
+   "type": "letters",
+   "level": "easy",
+   "q": "مَا الْحَرْفُ النَّاقِصُ؟ …ضمضة  (rinsing the mouth)",
+   "answer": "م"
+  }
+ ]
+}
