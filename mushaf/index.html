@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>المصحف الشريف — صفحة بصفحة</title>
+<meta name="description" content="المصحف الشريف كاملًا، ٦٠٤ صفحات بترتيب مصحف المدينة، بالرسم العثماني وخط المجمع، مع تقليب الصفحات والعلامات والفهرس والوضع الليلي.">
+<link rel="stylesheet" href="/mushaf/app.css">
+</head>
+<body>
+<div class="app">
+  <div class="top">
+    <button class="tbtn" id="idxBtn" aria-label="الفهرس"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <div class="head">
+      <div class="s" id="topSurah">المصحف الشريف</div>
+      <div class="j" id="pageLabel">١ / ٦٠٤</div>
+    </div>
+    <button class="tbtn" id="marksBtn" aria-label="علاماتي"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v16l-5-3.6L7 20z"/></svg><span class="badge" id="markCount" hidden>٠</span></button>
+    <button class="tbtn" id="nightBtn" aria-label="الوضع الليلي"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
+    <button class="tbtn" id="sizeBtn" aria-label="حجم الخط"><span style="font-size:15px;font-weight:800">أ</span></button>
+  </div>
+
+  <div class="stage" id="stage">
+    <button class="arrow prev" id="arrowPrev" aria-label="الصفحة السابقة">›</button>
+    <div class="pagewrap" id="pagewrap"><div class="page" id="page"></div></div>
+    <button class="arrow next" id="arrowNext" aria-label="الصفحة التالية">‹</button>
+  </div>
+
+  <div class="bottom">
+    <button class="bbtn" id="bIdx"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>الفهرس</span></button>
+    <button class="bbtn" id="bMarks"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v16l-5-3.6L7 20z"/></svg><span>علاماتي</span></button>
+    <button class="bbtn" id="bNight"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg><span>الوضع الليلي</span></button>
+  </div>
+</div>
+
+<div class="abar" id="abar" hidden>
+  <button type="button" class="pri" data-act="mark">علّم هنا</button>
+  <button type="button" data-act="cancel">إلغاء</button>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<div class="sheet" id="sheetIndex" hidden>
+  <div class="card">
+    <h3>الفهرس <button class="x" aria-label="إغلاق">✕</button></h3>
+    <div class="tabs">
+      <button type="button" class="on" data-tab="surah">السور</button>
+      <button type="button" data-tab="juz">الأجزاء</button>
+      <button type="button" data-tab="hizb">الأحزاب</button>
+    </div>
+    <div class="list" id="idxList"></div>
+    <div class="jump">
+      <input id="jumpInput" type="number" min="1" max="604" inputmode="numeric" placeholder="انتقل لصفحة (١–٦٠٤)">
+      <button type="button" id="jumpGo">انتقل</button>
+    </div>
+  </div>
+</div>
+
+<div class="sheet" id="sheetMarks" hidden>
+  <div class="card">
+    <h3><span id="marksTitle">علاماتي</span> <button class="x" aria-label="إغلاق">✕</button></h3>
+    <div class="list" id="marksList"></div>
+  </div>
+</div>
+
+<script src="/mushaf/app.js" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var map = { bIdx: "idxBtn", bMarks: "marksBtn", bNight: "nightBtn" };
+  Object.keys(map).forEach(function (k) {
+    var b = document.getElementById(k);
+    if (b) b.addEventListener("click", function () { document.getElementById(map[k]).click(); });
+  });
+});
+</script>
+</body>
+</html>
