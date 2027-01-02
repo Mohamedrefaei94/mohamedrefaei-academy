@@ -18,9 +18,108 @@
    "benefit_ar": "تَعْظِيمٌ لِلَّهِ فِي أَخْفَضِ مَوْضِعٍ يَضَعُ فِيهِ الْعَبْدُ نَفْسَهُ.",
    "benefit_en": "It honours Allah in the lowest position a servant puts himself in.",
    "fawaid": [
-    ["الرُّكُوعُ خُضُوعٌ بِالْجَسَدِ، وَالتَّسْبِيحُ خُضُوعٌ بِاللِّسَانِ، فَيَجْتَمِعَانِ.", "Bowing humbles the body and the tasbih humbles the tongue, so the two come together."],
-    ["الثَّلَاثُ سُنَّةٌ، وَالْإِيتَارُ بِهَا أَفْضَلُ.", "Saying it three times is the Sunnah, and keeping it to an odd number is better."]
-   ]
+    [
+     "الرُّكُوعُ خُضُوعٌ بِالْجَسَدِ، وَالتَّسْبِيحُ خُضُوعٌ بِاللِّسَانِ، فَيَجْتَمِعَانِ.",
+     "Bowing humbles the body and the tasbih humbles the tongue, so the two come together."
+    ],
+    [
+     "الثَّلَاثُ سُنَّةٌ، وَالْإِيتَارُ بِهَا أَفْضَلُ.",
+     "Saying it three times is the Sunnah, and keeping it to an odd number is better."
+    ]
+   ],
+   "teach": {
+    "meaning": [
+     "فِي الرُّكُوعِ تُنَزِّهُ رَبَّكَ الْعَظِيمَ، وَتَقُولُهَا ثَلَاثَ مَرَّاتٍ حَتَّى يَحْضُرَ الْقَلْبُ.",
+     "While bowing you declare your Lord, the Supreme, free of every fault, saying it three times so the heart is present."
+    ],
+    "lines": [
+     [
+      "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+      "أُنَزِّهُ رَبِّيَ الْعَظِيمَ عَنْ كُلِّ نَقْصٍ.",
+      "I declare my Lord, the Supreme, free of every fault."
+     ],
+     [
+      "ثَلَاثَ مَرَّاتٍ",
+      "تُقَالُ ثَلَاثًا، وَالزِّيَادَةُ خَيْرٌ.",
+      "It is said three times, and more is better."
+     ]
+    ],
+    "words": [
+     [
+      "سُبْحَانَ",
+      "تَنْزِيهٌ عَنْ كُلِّ نَقْصٍ.",
+      "Glory be: free of every fault."
+     ],
+     [
+      "الْعَظِيمِ",
+      "الْكَبِيرِ فِي ذَاتِهِ وَصِفَاتِهِ.",
+      "The Supreme."
+     ]
+    ],
+    "teaches": [
+     [
+      "أَنَّ الرُّكُوعَ مَوْضِعُ تَعْظِيمٍ.",
+      "That bowing is a place of magnifying Allah."
+     ],
+     [
+      "أَنَّ التَّكْرَارَ يُعِينُ عَلَى حُضُورِ الْقَلْبِ.",
+      "That repetition helps the heart stay present."
+     ]
+    ],
+    "virtues": [
+     [
+      "صَحِيحٌ عِنْدَ الْأَلْبَانِي.",
+      "Sahih according to al-Albani.",
+      "ثَابِت"
+     ],
+     [
+      "أَقْصَرُ مَا يُقَالُ فِي الرُّكُوعِ.",
+      "The shortest thing said while bowing.",
+      "سَهْل"
+     ]
+    ],
+    "adhkar": [
+     [
+      "«سُبْحَانَ رَبِّيَ الْعَظِيمِ» ثَلَاثًا.",
+      "'Glory be to my Lord, the Supreme' three times.",
+      "ثَابِت"
+     ],
+     [
+      "«سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ».",
+      "'Glory be to You, O Allah, our Lord, and praise be to You.'",
+      "ثَابِت"
+     ]
+    ],
+    "story": [
+     "قَالَ الْمُعَلِّمُ لِلْأَوْلَادِ: الرُّكُوعُ لَيْسَ انْحِنَاءَ جِسْمٍ فَقَطْ، بَلْ خَفْضُ نَفْسٍ. فَقَالَ طِفْلٌ: إِذًا أَقُولُهَا ثَلَاثًا وَأَنَا أَفْكُرُ فِيمَا أَقُولُ.",
+     "The teacher told the children: bowing is not only bending the body, it is lowering oneself. A child said: then I will say it three times while thinking about what I say."
+    ],
+    "mistake": [
+     "أَنْ يَقُولَهَا بِلِسَانٍ لَا يَفْهَمُهَا، أَوْ يَرْفَعُ رَأْسَهُ قَبْلَ إِتْمَامِهَا.",
+     "To say it with a tongue that does not understand it, or to lift the head before finishing."
+    ],
+    "questions": [
+     [
+      "كَمْ مَرَّةً نَقُولُهَا؟",
+      "ثَلَاثَ مَرَّاتٍ.",
+      "Three times."
+     ],
+     [
+      "مَا مَعْنَى «سُبْحَانَ»؟",
+      "تَنْزِيهُ اللَّهِ عَنْ كُلِّ نَقْصٍ.",
+      "Declaring Allah free of every fault."
+     ],
+     [
+      "أَيْنَ نَقُولُهَا؟",
+      "فِي الرُّكُوعِ.",
+      "While bowing."
+     ]
+    ],
+    "when": [
+     "تُقَالُ فِي الرُّكُوعِ فِي كُلِّ رَكْعَةٍ، وَهِيَ سُنَّةٌ، وَأَقَلُّهَا ثَلَاثٌ.",
+     "It is said while bowing in every unit of prayer; it is a sunnah, and the least is three times."
+    ]
+   }
   },
   {
    "n": 2,
@@ -34,9 +133,108 @@
    "benefit_ar": "يَجْمَعُ بَيْنَ التَّسْبِيحِ وَالْحَمْدِ وَطَلَبِ الْمَغْفِرَةِ فِي جُمْلَةٍ وَاحِدَةٍ.",
    "benefit_en": "It joins glorifying, praising and asking forgiveness in one short line.",
    "fawaid": [
-    ["كَانَ النَّبِيُّ ﷺ يُكْثِرُ مِنْهُ لَمَّا نَزَلَ قَوْلُهُ تَعَالَى: ﴿فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ﴾.", "The Prophet ﷺ said it often after the verse 'so glorify your Lord with praise and ask His forgiveness' was revealed."],
-    ["«رَبَّنَا» نِدَاءٌ لِلَّهِ بِأَنَّهُ يُرَبِّي عِبَادَهُ.", "'Rabbana' calls on Allah as the One who nurtures His servants."]
-   ]
+    [
+     "كَانَ النَّبِيُّ ﷺ يُكْثِرُ مِنْهُ لَمَّا نَزَلَ قَوْلُهُ تَعَالَى: ﴿فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ﴾.",
+     "The Prophet ﷺ said it often after the verse 'so glorify your Lord with praise and ask His forgiveness' was revealed."
+    ],
+    [
+     "«رَبَّنَا» نِدَاءٌ لِلَّهِ بِأَنَّهُ يُرَبِّي عِبَادَهُ.",
+     "'Rabbana' calls on Allah as the One who nurtures His servants."
+    ]
+   ],
+   "teach": {
+    "meaning": [
+     "فِي الرُّكُوعِ تُنَزِّهُ اللَّهَ وَتَحْمَدُهُ، ثُمَّ تَسْأَلُهُ الْمَغْفِرَةَ، وَكَانَ النَّبِيُّ ﷺ يُكْثِرُ مِنْهَا لِمَا فِي الْقُرْآنِ مِنْ أَمْرٍ بِالتَّسْبِيحِ وَاسْتِغْفَارٍ.",
+     "While bowing you declare Allah free of fault, praise Him, then ask His forgiveness; the Prophet ﷺ said it often, following the Qur'an's command to glorify and seek forgiveness."
+    ],
+    "lines": [
+     [
+      "سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ",
+      "أُنَزِّهُكَ يَا رَبَّنَا وَأَحْمَدُكَ.",
+      "I declare You free of fault, our Lord, and I praise You."
+     ],
+     [
+      "اللَّهُمَّ اغْفِرْ لِي",
+      "يَا اللَّهُ اسْتُرْ ذَنْبِي وَتَجَاوَزْ عَنِّي.",
+      "O Allah, cover my sin and pardon me."
+     ]
+    ],
+    "words": [
+     [
+      "رَبَّنَا",
+      "خَالِقُنَا وَمَالِكُنَا.",
+      "Our Lord."
+     ],
+     [
+      "اغْفِرْ لِي",
+      "اسْتُرْ ذَنْبِي.",
+      "Forgive me."
+     ]
+    ],
+    "teaches": [
+     [
+      "أَنَّ الثَّنَاءَ يَكُونُ قَبْلَ الطَّلَبِ.",
+      "That praise comes before the request."
+     ],
+     [
+      "أَنَّ الِاسْتِغْفَارَ يَكُونُ فِي الصَّلَاةِ نَفْسِهَا.",
+      "That seeking forgiveness belongs inside the prayer itself."
+     ]
+    ],
+    "virtues": [
+     [
+      "فِي الصَّحِيحَيْنِ.",
+      "In al-Bukhari and Muslim.",
+      "ثَابِت"
+     ],
+     [
+      "جَمَعَ تَسْبِيحًا وَحَمْدًا وَاسْتِغْفَارًا فِي سِتِّ كَلِمَاتٍ.",
+      "It joins glorifying, praising and seeking forgiveness in six words.",
+      "جَامِع"
+     ]
+    ],
+    "adhkar": [
+     [
+      "«سُبْحَانَ رَبِّيَ الْعَظِيمِ» ثَلَاثًا.",
+      "'Glory be to my Lord, the Supreme' three times.",
+      "ثَابِت"
+     ],
+     [
+      "«سُبْحَانَ ذِي الْجَبَرُوتِ…».",
+      "'Glory be to the Owner of power…'.",
+      "حَسَن"
+     ]
+    ],
+    "story": [
+     "سَمِعَ سَعِيدٌ أَبَاهُ يَقُولُ فِي الرُّكُوعِ: «اللَّهُمَّ اغْفِرْ لِي». فَقَالَ: يَا أَبَتِ، نَحْنُ نَسْتَغْفِرُ فِي الصَّلَاةِ؟ قَالَ: نَعَمْ، أَوَّلُ مَا نَفْعَلُ فِي الْعِبَادَةِ أَنْ نَعْتَرِفَ بِالتَّقْصِيرِ.",
+     "Saeed heard his father say while bowing: 'O Allah, forgive me.' He asked: do we seek forgiveness inside the prayer? He said: yes, the first thing we do in worship is admit our shortcoming."
+    ],
+    "mistake": [
+     "أَنْ يَقِفَ عِنْدَ التَّسْبِيحِ وَيَتْرُكَ الِاسْتِغْفَارَ، وَالسُّنَّةُ جَمْعُهُمَا.",
+     "To stop at the glorifying and leave out the forgiveness; the sunnah joins both."
+    ],
+    "questions": [
+     [
+      "مَاذَا نَسْأَلُ اللَّهَ فِي هَذَا الرُّكُوعِ؟",
+      "الْمَغْفِرَةَ.",
+      "Forgiveness."
+     ],
+     [
+      "مَنْ رَوَى الْحَدِيثَ؟",
+      "الْبُخَارِيُّ وَمُسْلِمٌ.",
+      "Al-Bukhari and Muslim."
+     ],
+     [
+      "كَمْ كَلِمَةً فِيهِ؟",
+      "سِتُّ كَلِمَاتٍ.",
+      "Six words."
+     ]
+    ],
+    "when": [
+     "تُقَالُ فِي الرُّكُوعِ، وَهِيَ سُنَّةٌ، وَيُسْتَحَبُّ الْجَمْعُ بَيْنَهَا وَبَيْنَ التَّسْبِيحِ.",
+     "It is said while bowing; it is a sunnah, and it is good to say it together with the glorifying."
+    ]
+   }
   },
   {
    "n": 3,
@@ -50,9 +248,118 @@
    "benefit_ar": "يُثْبِتُ لِلَّهِ كَمَالَ التَّنْزِيهِ، وَأَنَّهُ رَبُّ الْمَلَائِكَةِ وَجِبْرِيلَ.",
    "benefit_en": "It affirms that Allah is free of every fault, and that He is Lord of the angels and of Jibril.",
    "fawaid": [
-    ["«الرُّوحُ» هُنَا جِبْرِيلُ عَلَيْهِ السَّلَامُ.", "'Ar-Ruh' here is Jibril, peace be upon him."],
-    ["كَلِمَتَانِ قَصِيرَتَانِ يَسْهُلُ حِفْظُهُمَا عَلَى الطِّفْلِ.", "Two short words that a child can learn quickly."]
-   ]
+    [
+     "«الرُّوحُ» هُنَا جِبْرِيلُ عَلَيْهِ السَّلَامُ.",
+     "'Ar-Ruh' here is Jibril, peace be upon him."
+    ],
+    [
+     "كَلِمَتَانِ قَصِيرَتَانِ يَسْهُلُ حِفْظُهُمَا عَلَى الطِّفْلِ.",
+     "Two short words that a child can learn quickly."
+    ]
+   ],
+   "teach": {
+    "meaning": [
+     "كَلِمَتَانِ تُثْبِتَانِ أَنَّ اللَّهَ مُنَزَّهٌ عَنْ كُلِّ نَقْصٍ، وَأَنَّهُ رَبُّ الْمَلَائِكَةِ وَجِبْرِيلَ عَلَيْهِ السَّلَامُ.",
+     "Two words affirming that Allah is free of every fault, and that He is the Lord of the angels and of Jibril."
+    ],
+    "lines": [
+     [
+      "سُبُّوحٌ",
+      "مُنَزَّهٌ عَنْ كُلِّ نَقْصٍ، يُسَبِّحُهُ كُلُّ شَيْءٍ.",
+      "Free of every fault, glorified by all things."
+     ],
+     [
+      "قُدُّوسٌ",
+      "طَاهِرٌ مِنْ كُلِّ عَيْبٍ.",
+      "Holy, pure of every defect."
+     ],
+     [
+      "رَبُّ الْمَلَائِكَةِ وَالرُّوحِ",
+      "خَالِقُهُمْ وَمَالِكُهُمْ، وَالرُّوحُ جِبْرِيلُ.",
+      "Their creator and owner; the Spirit is Jibril."
+     ]
+    ],
+    "words": [
+     [
+      "سُبُّوحٌ",
+      "الْمُنَزَّهُ عَنِ النَّقْصِ.",
+      "The One free of fault."
+     ],
+     [
+      "قُدُّوسٌ",
+      "الطَّاهِرُ مِنْ كُلِّ عَيْبٍ.",
+      "The Holy."
+     ],
+     [
+      "الرُّوحُ",
+      "جِبْرِيلُ عَلَيْهِ السَّلَامُ.",
+      "The Spirit: Jibril."
+     ]
+    ],
+    "teaches": [
+     [
+      "أَنَّ اللَّهَ لَا يُشْبِهُ شَيْئًا، وَأَنَّهُ طَاهِرٌ مِنْ كُلِّ عَيْبٍ.",
+      "That Allah resembles nothing and is pure of every defect."
+     ],
+     [
+      "أَنَّ الْمَلَائِكَةَ خَلْقٌ مِنْ خَلْقِهِ يَرْبُبُهُمْ.",
+      "That the angels are among His creation and He is their Lord."
+     ]
+    ],
+    "virtues": [
+     [
+      "فِي صَحِيحِ مُسْلِمٍ.",
+      "In Sahih Muslim.",
+      "ثَابِت"
+     ],
+     [
+      "كَلِمَتَانِ فِيهِمَا تَنْزِيهٌ كَامِلٌ.",
+      "Two words carrying complete glorification.",
+      "جَامِع"
+     ]
+    ],
+    "adhkar": [
+     [
+      "«سُبْحَانَ رَبِّيَ الْعَظِيمِ».",
+      "'Glory be to my Lord, the Supreme'.",
+      "ثَابِت"
+     ],
+     [
+      "«سُبْحَانَ ذِي الْجَبَرُوتِ…».",
+      "'Glory be to the Owner of power…'.",
+      "حَسَن"
+     ]
+    ],
+    "story": [
+     "سَأَلَ طِفْلٌ: لِمَاذَا نَقُولُ «رَبُّ الْمَلَائِكَةِ» وَنَحْنُ لَا نَرَاهُمْ؟ فَقَالَ أَبُوهُ: لِأَنَّهُمْ أَكْثَرُ الْخَلْقِ وَأَقْوَاهُمْ، فَإِذَا كَانَ رَبُّهُمْ فَهُوَ رَبُّ كُلِّ شَيْءٍ.",
+     "A child asked: why do we say 'Lord of the angels' when we cannot see them? His father said: because they are the most numerous and strongest of creation, so if He is their Lord, He is the Lord of everything."
+    ],
+    "mistake": [
+     "أَنْ يَقُولَهَا بِلَفْظٍ وَاحِدٍ «سُبُّوحٌ قُدُّوسٌ» بِغَيْرِ تَمَهُّلٍ حَتَّى تَصِيرَ كَلِمَةً وَاحِدَةً غَيْرَ مَفْهُومَةٍ.",
+     "To run the two words together so they become one unclear word."
+    ],
+    "questions": [
+     [
+      "مَا مَعْنَى «قُدُّوسٌ»؟",
+      "الطَّاهِرُ مِنْ كُلِّ عَيْبٍ.",
+      "Pure of every defect."
+     ],
+     [
+      "مَنِ الرُّوحُ الْمَذْكُورُ؟",
+      "جِبْرِيلُ عَلَيْهِ السَّلَامُ.",
+      "Jibril."
+     ],
+     [
+      "أَيْنَ نَقُولُهَا؟",
+      "فِي الرُّكُوعِ وَالسُّجُودِ.",
+      "While bowing and prostrating."
+     ]
+    ],
+    "when": [
+     "تُقَالُ فِي الرُّكُوعِ وَالسُّجُودِ، وَهِيَ سُنَّةٌ.",
+     "It is said while bowing and prostrating; it is a sunnah."
+    ]
+   }
   },
   {
    "n": 4,
@@ -66,9 +373,132 @@
    "benefit_ar": "يُعَدِّدُ أَعْضَاءَ الْجَسَدِ وَاحِدًا وَاحِدًا، فَيُذَكِّرُ أَنَّهَا كُلَّهَا خَاضِعَةٌ لِلَّهِ.",
    "benefit_en": "It names the parts of the body one by one, reminding that all of them are humble before Allah.",
    "fawaid": [
-    ["يُعَلِّمُ الطِّفْلَ أَنَّ الصَّلَاةَ لَيْسَتْ حَرَكَةً فَقَطْ، بَلِ اسْتِسْلَامٌ.", "It teaches a child that prayer is not only movement, it is submission."],
-    ["فِيهِ إِقْرَارٌ بِالْإِيمَانِ بِاللَّهِ قَبْلَ الرُّكُوعِ لَهُ.", "It states belief in Allah before bowing to Him."]
-   ]
+    [
+     "يُعَلِّمُ الطِّفْلَ أَنَّ الصَّلَاةَ لَيْسَتْ حَرَكَةً فَقَطْ، بَلِ اسْتِسْلَامٌ.",
+     "It teaches a child that prayer is not only movement, it is submission."
+    ],
+    [
+     "فِيهِ إِقْرَارٌ بِالْإِيمَانِ بِاللَّهِ قَبْلَ الرُّكُوعِ لَهُ.",
+     "It states belief in Allah before bowing to Him."
+    ]
+   ],
+   "teach": {
+    "meaning": [
+     "فِي الرُّكُوعِ تُعْلِنُ أَنَّكَ رَكَعْتَ لِلَّهِ وَحْدَهُ، وَآمَنْتَ بِهِ، وَأَسْلَمْتَ لَهُ، ثُمَّ تُسَمِّي كُلَّ عُضْوٍ فِيكَ خَاضِعًا لَهُ.",
+     "While bowing you declare that you bowed to Allah alone, believed in Him and submitted to Him, then name every part of you as humble before Him."
+    ],
+    "lines": [
+     [
+      "اللَّهُمَّ لَكَ رَكَعْتُ",
+      "يَا اللَّهُ، رُكُوعِي لَكَ وَحْدَكَ.",
+      "O Allah, my bowing is for You alone."
+     ],
+     [
+      "وَبِكَ آمَنْتُ",
+      "وَصَدَّقْتُ بِكَ وَبِمَا أَخْبَرْتَ.",
+      "I believed in You and in what You told."
+     ],
+     [
+      "وَلَكَ أَسْلَمْتُ",
+      "وَخَضَعْتُ لِأَمْرِكَ.",
+      "I submitted to Your command."
+     ],
+     [
+      "خَشَعَ لَكَ سَمْعِي وَبَصَرِي وَمُخِّي وَعَظْمِي وَعَصَبِي وَمَا اسْتَقَلَّتْ بِهِ قَدَمِي",
+      "كُلُّ جِسْمِي خَاضِعٌ لَكَ.",
+      "My whole body is humble before You."
+     ]
+    ],
+    "words": [
+     [
+      "أَسْلَمْتُ",
+      "خَضَعْتُ وَاسْتَسْلَمْتُ.",
+      "I submitted."
+     ],
+     [
+      "خَشَعَ",
+      "ذَلَّ وَخَضَعَ.",
+      "Humbled."
+     ],
+     [
+      "مُخِّي",
+      "عَقْلِي.",
+      "My mind."
+     ],
+     [
+      "عَصَبِي",
+      "مَا فِي الْجَسَدِ مِنْ عَصَبٍ.",
+      "My nerves."
+     ]
+    ],
+    "teaches": [
+     [
+      "أَنَّ الرُّكُوعَ إِعْلَانُ عُبُودِيَّةٍ لِلَّهِ وَحْدَهُ.",
+      "That bowing is a declaration of servitude to Allah alone."
+     ],
+     [
+      "أَنَّ الْإِيمَانَ وَالْإِسْلَامَ قَوْلٌ وَعَمَلٌ.",
+      "That faith and submission are words and action."
+     ],
+     [
+      "أَنَّ كُلَّ عُضْوٍ فِي الْجَسَدِ يَخْضَعُ لِلَّهِ.",
+      "That every part of the body humbles itself to Allah."
+     ]
+    ],
+    "virtues": [
+     [
+      "فِي صَحِيحِ مُسْلِمٍ.",
+      "In Sahih Muslim.",
+      "ثَابِت"
+     ],
+     [
+      "فِيهِ تَسْمِيَةُ الْأَعْضَاءِ لِيَحْضُرَ الْجَسَدُ كُلُّهُ.",
+      "It names the body's parts so the whole body is present.",
+      "أَدَب"
+     ]
+    ],
+    "adhkar": [
+     [
+      "«سُبْحَانَ رَبِّيَ الْعَظِيمِ».",
+      "'Glory be to my Lord, the Supreme'.",
+      "ثَابِت"
+     ],
+     [
+      "«سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ».",
+      "'Glory be to You, O Allah, our Lord, and praise be to You.'",
+      "ثَابِت"
+     ]
+    ],
+    "story": [
+     "شَكَا طِفْلٌ أَنَّ رِجْلَهُ تَتَعِبُ فِي الصَّلَاةِ، فَقَالَ لَهُ الْمُعَلِّمُ: قُلْ «وَمَا اسْتَقَلَّتْ بِهِ قَدَمِي»، فَتَذَكَّرَ أَنَّ قَدَمَهُ لِلَّهِ، فَخَفَّ عَلَيْهِ الْقِيَامُ.",
+     "A child complained that his leg tired in prayer. The teacher told him: say 'and what my feet carry', so he remembered his foot belongs to Allah, and standing became easy for him."
+    ],
+    "mistake": [
+     "أَنْ يُسْرِعَ فِي عَدِّ الْأَعْضَاءِ دُونَ تَدَبُّرٍ، فَالْمَقْصُودُ حُضُورُ الْجَسَدِ مَعَ الْقَلْبِ.",
+     "To rush the list of body parts without reflection; the point is the body's presence with the heart."
+    ],
+    "questions": [
+     [
+      "لِمَنْ رَكَعْتَ؟",
+      "لِلَّهِ وَحْدَهُ.",
+      "To Allah alone."
+     ],
+     [
+      "مَا الْأَعْضَاءُ الَّتِي سُمِّيَتْ؟",
+      "السَّمْعُ وَالْبَصَرُ وَالْمُخُّ وَالْعَظْمُ وَالْعَصَبُ وَالْقَدَمُ.",
+      "Hearing, sight, the mind, bones, nerves and the feet."
+     ],
+     [
+      "مَا مَعْنَى «أَسْلَمْتُ»؟",
+      "خَضَعْتُ لِأَمْرِ اللَّهِ.",
+      "I submitted to Allah's command."
+     ]
+    ],
+    "when": [
+     "تُقَالُ فِي الرُّكُوعِ، وَهِيَ سُنَّةٌ.",
+     "It is said while bowing; it is a sunnah."
+    ]
+   }
   },
   {
    "n": 5,
@@ -82,9 +512,128 @@
    "benefit_ar": "أَرْبَعُ صِفَاتٍ كُلُّهَا لِلَّهِ: الْقُوَّةُ، وَالْمُلْكُ، وَالْمَجْدُ، وَالْعَظَمَةُ.",
    "benefit_en": "Four attributes, all His: power, dominion, majesty and greatness.",
    "fawaid": [
-    ["يُقَالُ فِي الرُّكُوعِ وَالسُّجُودِ.", "It is said in bowing and in prostration."],
-    ["فِيهِ تَنْزِيهُ اللَّهِ عَنْ كُلِّ نَقْصٍ مَعَ إِثْبَاتِ كَمَالِهِ.", "It declares Allah free of any shortcoming while affirming His perfection."]
-   ]
+    [
+     "يُقَالُ فِي الرُّكُوعِ وَالسُّجُودِ.",
+     "It is said in bowing and in prostration."
+    ],
+    [
+     "فِيهِ تَنْزِيهُ اللَّهِ عَنْ كُلِّ نَقْصٍ مَعَ إِثْبَاتِ كَمَالِهِ.",
+     "It declares Allah free of any shortcoming while affirming His perfection."
+    ]
+   ],
+   "teach": {
+    "meaning": [
+     "تُنَزِّهُ اللَّهَ وَهُوَ الْمَالِكُ لِلْقُوَّةِ وَالْمُلْكِ وَالْمَجْدِ وَالْعَظَمَةِ، أَرْبَعُ صِفَاتٍ كُلُّهَا لَهُ وَحْدَهُ.",
+     "You declare Allah free of fault as the Owner of power, dominion, majesty and greatness: four attributes, all His alone."
+    ],
+    "lines": [
+     [
+      "سُبْحَانَ ذِي الْجَبَرُوتِ",
+      "أُنَزِّهُ مَالِكَ الْقُوَّةِ وَالْقَهْرِ.",
+      "I declare free of fault the Owner of power and might."
+     ],
+     [
+      "وَالْمَلَكُوتِ",
+      "وَمَالِكَ الْمُلْكِ كُلِّهِ.",
+      "And the Owner of all dominion."
+     ],
+     [
+      "وَالْكِبْرِيَاءِ",
+      "وَالْعَظَمَةِ وَالْمَجْدِ.",
+      "And of majesty."
+     ],
+     [
+      "وَالْعَظَمَةِ",
+      "وَالْكِبَرِ الَّذِي لَا يَلِيقُ بِأَحَدٍ سِوَاهُ.",
+      "And of the greatness that belongs to no one but Him."
+     ]
+    ],
+    "words": [
+     [
+      "الْجَبَرُوتُ",
+      "الْقُوَّةُ وَالْقَهْرُ.",
+      "Power and might."
+     ],
+     [
+      "الْمَلَكُوتُ",
+      "الْمُلْكُ الْعَظِيمُ.",
+      "The great dominion."
+     ],
+     [
+      "الْكِبْرِيَاءُ",
+      "الْعَظَمَةُ وَالْمَجْدُ.",
+      "Majesty."
+     ],
+     [
+      "الْعَظَمَةُ",
+      "الْكِبَرُ الَّذِي لَا يَلِيقُ إِلَّا بِهِ.",
+      "Greatness."
+     ]
+    ],
+    "teaches": [
+     [
+      "أَنَّ الْقُوَّةَ وَالْمُلْكَ كُلَّهُ لِلَّهِ.",
+      "That power and dominion all belong to Allah."
+     ],
+     [
+      "أَنَّ الْكِبْرِيَاءَ لَا تَلِيقُ بِالْبَشَرِ.",
+      "That majesty does not belong to any human."
+     ]
+    ],
+    "virtues": [
+     [
+      "حَسَنٌ كَمَا نَبَّهَ الْأَلْبَانِي.",
+      "Hasan, as al-Albani noted.",
+      "حَسَن"
+     ],
+     [
+      "أَرْبَعُ صِفَاتٍ فِي كَلِمَاتٍ قَلِيلَةٍ.",
+      "Four attributes in a few words.",
+      "جَامِع"
+     ]
+    ],
+    "adhkar": [
+     [
+      "«سُبْحَانَ رَبِّيَ الْعَظِيمِ».",
+      "'Glory be to my Lord, the Supreme'.",
+      "ثَابِت"
+     ],
+     [
+      "«سُبُّوحٌ قُدُّوسٌ…».",
+      "'Perfect and Holy…'.",
+      "ثَابِت"
+     ]
+    ],
+    "story": [
+     "رَأَى طِفْلٌ صَخْرَةً كَبِيرَةً فَقَالَ: مَنْ يَرْفَعُهَا؟ فَقَالَ أَبُوهُ: لَا يَرْفَعُهَا إِلَّا مَنْ لَهُ الْجَبَرُوتُ، وَهُوَ اللَّهُ.",
+     "A child saw a great rock and asked: who can lift it? His father said: only the One who owns all power, and that is Allah."
+    ],
+    "mistake": [
+     "أَنْ يَقُولَ الطِّفْلُ «سُبْحَانَ ذِي الْجَبَرُوتِ» بِالرَّفْعِ، وَالصَّوَابُ بِالْيَاءِ لِأَنَّهَا مُضَافٌ إِلَيْهَا.",
+     "For a child to say 'subhana dhu al-jabarut' with the wrong ending; the right form is 'subhana dhi al-jabarut' because it is possessive."
+    ],
+    "questions": [
+     [
+      "كَمْ صِفَةً فِي هَذَا الذِّكْرِ؟",
+      "أَرْبَعٌ: الْجَبَرُوتُ وَالْمَلَكُوتُ وَالْكِبْرِيَاءُ وَالْعَظَمَةُ.",
+      "Four: power, dominion, majesty and greatness."
+     ],
+     [
+      "مَا مَعْنَى «الْمَلَكُوتِ»؟",
+      "الْمُلْكُ الْعَظِيمُ.",
+      "The great dominion."
+     ],
+     [
+      "مَنْ يَسْتَحِقُّ الْكِبْرِيَاءَ؟",
+      "اللَّهُ وَحْدَهُ.",
+      "Allah alone."
+     ]
+    ],
+    "when": [
+     "تُقَالُ فِي الرُّكُوعِ، وَهِيَ سُنَّةٌ.",
+     "It is said while bowing; it is a sunnah."
+    ]
+   }
   }
  ]
 }
