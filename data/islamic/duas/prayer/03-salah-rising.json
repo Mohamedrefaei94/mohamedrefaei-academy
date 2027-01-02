@@ -18,9 +18,103 @@
    "benefit_ar": "جُمْلَةٌ وَاحِدَةٌ تُقَالُ عِنْدَ الرَّفْعِ، وَمَعْنَاهَا أَنَّ اللَّهَ يَسْمَعُ حَمْدَ الْحَامِدِ.",
    "benefit_en": "One line said as you rise: Allah hears the praise of the one who praises Him.",
    "fawaid": [
-    ["يَقُولُهَا الْإِمَامُ وَالْمُنْفَرِدُ، وَالْمَأْمُومُ يَقُولُ: رَبَّنَا وَلَكَ الْحَمْدُ.", "The imam and the one praying alone say it; the one behind the imam says 'Rabbana wa laka al-hamd'."],
-    ["فِيهَا أَنَّ الْحَمْدَ سَبَبٌ لِاسْتِجَابَةِ اللَّهِ.", "It shows that praise is a reason for Allah's answer."]
-   ]
+    [
+     "يَقُولُهَا الْإِمَامُ وَالْمُنْفَرِدُ، وَالْمَأْمُومُ يَقُولُ: رَبَّنَا وَلَكَ الْحَمْدُ.",
+     "The imam and the one praying alone say it; the one behind the imam says 'Rabbana wa laka al-hamd'."
+    ],
+    [
+     "فِيهَا أَنَّ الْحَمْدَ سَبَبٌ لِاسْتِجَابَةِ اللَّهِ.",
+     "It shows that praise is a reason for Allah's answer."
+    ]
+   ],
+   "teach": {
+    "meaning": [
+     "عِنْدَمَا تَرْفَعُ رَأْسَكَ مِنَ الرُّكُوعِ تَقُولُ: «سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ»، أَيْ أَنَّ اللَّهَ يَسْمَعُ حَمْدَ مَنْ حَمِدَهُ وَيُجِيبُهُ.",
+     "As you lift your head from bowing you say: 'Allah hears the one who praises Him' — Allah hears the praise of whoever praises Him and answers him."
+    ],
+    "lines": [
+     [
+      "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+      "اللَّهُ يَسْمَعُ الْحَامِدَ وَيُثِيبُهُ.",
+      "Allah hears the one who praises Him and rewards him."
+     ]
+    ],
+    "words": [
+     [
+      "سَمِعَ",
+      "أَجَابَ وَقَبِلَ.",
+      "Heard and answered."
+     ],
+     [
+      "حَمِدَهُ",
+      "أَثْنَى عَلَيْهِ.",
+      "Praised Him."
+     ]
+    ],
+    "teaches": [
+     [
+      "أَنَّ الْحَمْدَ لَهُ أَثَرٌ عِنْدَ اللَّهِ.",
+      "That praise has an answer with Allah."
+     ],
+     [
+      "أَنَّ الرَّفْعَ مِنَ الرُّكُوعِ مَوْضِعُ حَمْدٍ.",
+      "That rising from bowing is a place of praise."
+     ]
+    ],
+    "virtues": [
+     [
+      "فِي صَحِيحِ الْبُخَارِيِّ.",
+      "In Sahih al-Bukhari.",
+      "ثَابِت"
+     ],
+     [
+      "جُمْلَةٌ وَاحِدَةٌ سَهْلَةٌ لِلطِّفْلِ.",
+      "One short line, easy for a child.",
+      "سَهْل"
+     ]
+    ],
+    "adhkar": [
+     [
+      "«رَبَّنَا وَلَكَ الْحَمْدُ».",
+      "'Our Lord, to You belongs all praise'.",
+      "ثَابِت"
+     ],
+     [
+      "«اللَّهُ أَكْبَرُ» عِنْدَ الْهُوِيِّ لِلسُّجُودِ.",
+      "'Allah is the Greatest' when going down to prostrate.",
+      "ثَابِت"
+     ]
+    ],
+    "story": [
+     "قَالَ طِفْلٌ: أَنَا صَغِيرٌ، فَهَلْ يَسْمَعُنِي اللَّهُ؟ فَقَالَ الْمُعَلِّمُ: قُلْ «سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ» وَاعْلَمْ أَنَّهُ سَمِعَكَ وَأَجَابَكَ.",
+     "A child asked: I am small, does Allah hear me? The teacher said: say 'Allah hears the one who praises Him' and know that He heard you and answered you."
+    ],
+    "mistake": [
+     "أَنْ يَقُولَهَا فِي الرُّكُوعِ نَفْسِهِ، وَهِيَ تُقَالُ عِنْدَ الرَّفْعِ مِنْهُ.",
+     "To say it while still bowing; it is said as you rise from bowing."
+    ],
+    "questions": [
+     [
+      "مَتَى نَقُولُهَا؟",
+      "عِنْدَ رَفْعِ الرَّأْسِ مِنَ الرُّكُوعِ.",
+      "When lifting the head from bowing."
+     ],
+     [
+      "مَا مَعْنَاهَا؟",
+      "أَنَّ اللَّهَ يَسْمَعُ مَنْ حَمِدَهُ.",
+      "That Allah hears the one who praises Him."
+     ],
+     [
+      "مَنْ رَوَاهَا؟",
+      "الْبُخَارِيُّ.",
+      "Al-Bukhari."
+     ]
+    ],
+    "when": [
+     "تُقَالُ عِنْدَ الرَّفْعِ مِنَ الرُّكُوعِ فِي كُلِّ رَكْعَةٍ، وَهِيَ سُنَّةٌ.",
+     "It is said when rising from bowing in every unit; it is a sunnah."
+    ]
+   }
   },
   {
    "n": 2,
@@ -34,9 +128,122 @@
    "benefit_ar": "ثَلَاثُ صِفَاتٍ لِلْحَمْدِ: كَثِيرٌ، طَيِّبٌ، مُبَارَكٌ فِيهِ.",
    "benefit_en": "Three descriptions of the praise: much, good, and blessed.",
    "fawaid": [
-    ["«رَبَّنَا» نِدَاءٌ بِالرُّبُوبِيَّةِ، وَفِيهِ اعْتِرَافٌ بِالتَّرْبِيَةِ.", "'Rabbana' calls on Him as Lord, acknowledging His care."],
-    ["يُقَالُ بَعْدَ «سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ».", "It is said right after 'Sami'a Allahu liman hamidah'."]
-   ]
+    [
+     "«رَبَّنَا» نِدَاءٌ بِالرُّبُوبِيَّةِ، وَفِيهِ اعْتِرَافٌ بِالتَّرْبِيَةِ.",
+     "'Rabbana' calls on Him as Lord, acknowledging His care."
+    ],
+    [
+     "يُقَالُ بَعْدَ «سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ».",
+     "It is said right after 'Sami'a Allahu liman hamidah'."
+    ]
+   ],
+   "teach": {
+    "meaning": [
+     "بَعْدَ الرَّفْعِ مِنَ الرُّكُوعِ تَحْمَدُ اللَّهَ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، ثَلَاثُ صِفَاتٍ لِلْحَمْدِ.",
+     "After rising from bowing you praise Allah with much, good and blessed praise: three descriptions of the praise."
+    ],
+    "lines": [
+     [
+      "رَبَّنَا وَلَكَ الْحَمْدُ",
+      "يَا رَبَّنَا، الْحَمْدُ لَكَ وَحْدَكَ.",
+      "Our Lord, praise belongs to You alone."
+     ],
+     [
+      "حَمْدًا كَثِيرًا",
+      "كَثِيرًا لَا قَلِيلَ فِيهِ.",
+      "Much, not little."
+     ],
+     [
+      "طَيِّبًا",
+      "خَالِصًا لَا رِيَاءَ فِيهِ.",
+      "Good and sincere, with no showing off."
+     ],
+     [
+      "مُبَارَكًا فِيهِ",
+      "يُبَارِكُ اللَّهُ فِيهِ وَيَقْبَلُهُ.",
+      "Blessed, which Allah accepts and blesses."
+     ]
+    ],
+    "words": [
+     [
+      "طَيِّبًا",
+      "خَالِصًا.",
+      "Good and pure."
+     ],
+     [
+      "مُبَارَكًا",
+      "كَثِيرَ الْخَيْرِ.",
+      "Blessed."
+     ]
+    ],
+    "teaches": [
+     [
+      "أَنَّ الْحَمْدَ يَكُونُ كَثِيرًا لَا قَلِيلًا.",
+      "That praise should be much, not little."
+     ],
+     [
+      "أَنَّ الْحَمْدَ يَكُونُ خَالِصًا لِلَّهِ.",
+      "That praise is for Allah alone."
+     ],
+     [
+      "أَنَّ الْحَمْدَ يُبَارِكُ اللَّهُ فِيهِ.",
+      "That Allah blesses such praise."
+     ]
+    ],
+    "virtues": [
+     [
+      "فِي صَحِيحِ الْبُخَارِيِّ.",
+      "In Sahih al-Bukhari.",
+      "ثَابِت"
+     ],
+     [
+      "ثَلَاثُ صِفَاتٍ جُمِعَتْ فِي جُمْلَةٍ.",
+      "Three descriptions gathered in one line.",
+      "جَامِع"
+     ]
+    ],
+    "adhkar": [
+     [
+      "«سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ».",
+      "'Allah hears the one who praises Him'.",
+      "ثَابِت"
+     ],
+     [
+      "حَمْدٌ أَطْوَلُ (الْكَرْدُ ٣).",
+      "The longer praise (card 3).",
+      "ثَابِت"
+     ]
+    ],
+    "story": [
+     "سَمِعَ أَبٌ ابْنَهُ يَقُولُ «حَمْدًا كَثِيرًا» فَسَأَلَهُ: لِمَاذَا كَثِيرًا؟ قَالَ: لِأَنَّ نِعَمَ اللَّهِ كَثِيرَةٌ، فَلَا يَكْفِيهَا حَمْدٌ قَلِيلٌ.",
+     "A father heard his son say 'much praise' and asked why. The boy said: because Allah's blessings are many, and little praise does not cover them."
+    ],
+    "mistake": [
+     "أَنْ يَقُولَهَا سَرِيعَةً فَتَخْرُجُ «حَمْدًا كَثِيرًا طَيِّبًا» كَلِمَةً وَاحِدَةً.",
+     "To rush it so the words run into one."
+    ],
+    "questions": [
+     [
+      "كَمْ صِفَةً لِلْحَمْدِ فِي الدُّعَاءِ؟",
+      "ثَلَاثٌ: كَثِيرٌ، طَيِّبٌ، مُبَارَكٌ فِيهِ.",
+      "Three: much, good, and blessed."
+     ],
+     [
+      "مَا مَعْنَى «طَيِّبًا»؟",
+      "خَالِصًا لِلَّهِ.",
+      "Sincere, for Allah alone."
+     ],
+     [
+      "مَتَى يُقَالُ؟",
+      "بَعْدَ الرَّفْعِ مِنَ الرُّكُوعِ.",
+      "After rising from bowing."
+     ]
+    ],
+    "when": [
+     "يُقَالُ بَعْدَ الرَّفْعِ مِنَ الرُّكُوعِ، وَهُوَ سُنَّةٌ.",
+     "It is said after rising from bowing; it is a sunnah."
+    ]
+   }
   },
   {
    "n": 3,
@@ -50,9 +257,142 @@
    "benefit_ar": "أَطْوَلُ حَمْدٍ فِي الصَّلَاةِ، وَفِيهِ تَوْحِيدٌ فِي الْعَطَاءِ وَالْمَنْعِ.",
    "benefit_en": "The longest praise in the prayer, and it puts giving and withholding in His hand alone.",
    "fawaid": [
-    ["يُقَالُ بَعْدَ حَمْدِ الرَّفْعِ مِنَ الرُّكُوعِ.", "It is said after the short praise when rising from bowing."],
-    ["آخِرُهُ يُعَلِّمُ أَنَّ الْجَاهَ وَالْمَالَ لَا يَنْفَعَانِ إِلَّا بِطَاعَتِهِ.", "Its end teaches that rank and wealth help only through obedience to Him."]
-   ]
+    [
+     "يُقَالُ بَعْدَ حَمْدِ الرَّفْعِ مِنَ الرُّكُوعِ.",
+     "It is said after the short praise when rising from bowing."
+    ],
+    [
+     "آخِرُهُ يُعَلِّمُ أَنَّ الْجَاهَ وَالْمَالَ لَا يَنْفَعَانِ إِلَّا بِطَاعَتِهِ.",
+     "Its end teaches that rank and wealth help only through obedience to Him."
+    ]
+   ],
+   "teach": {
+    "meaning": [
+     "أَطْوَلُ حَمْدٍ فِي الصَّلَاةِ: تَمْلَأُ بِهِ السَّمَاوَاتِ وَالْأَرْضَ وَمَا بَيْنَهُمَا، وَتُثْبِتُ أَنَّ الْعَطَاءَ وَالْمَنْعَ بِيَدِ اللَّهِ وَحْدَهُ.",
+     "The longest praise in the prayer: it fills the heavens, the earth and all between them, and affirms that giving and withholding are in Allah's hand alone."
+    ],
+    "lines": [
+     [
+      "مِلْءَ السَّمَاوَاتِ وَمِلْءَ الْأَرْضِ وَمَا بَيْنَهُمَا",
+      "حَمْدٌ لَوْ وُزِنَ لَمَلَأَ السَّمَاوَاتِ وَالْأَرْضَ.",
+      "Praise that, if weighed, would fill the heavens and the earth."
+     ],
+     [
+      "وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ",
+      "وَمِلْءَ كُلِّ شَيْءٍ تُرِيدُهُ بَعْدَ ذَلِكَ.",
+      "And fill whatever else You will."
+     ],
+     [
+      "أَهْلَ الثَّنَاءِ وَالْمَجْدِ",
+      "أَنْتَ أَهْلٌ لِكُلِّ ثَنَاءٍ وَمَجْدٍ.",
+      "You deserve all praise and glory."
+     ],
+     [
+      "أَحَقُّ مَا قَالَ الْعَبْدُ، وَكُلُّنَا لَكَ عَبْدٌ",
+      "أَصْدَقُ مَا يَقُولُهُ الْعَبْدُ، وَكُلُّنَا عَبِيدُكَ.",
+      "The truest thing a servant says, and all of us are Your servants."
+     ],
+     [
+      "اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ",
+      "مَا أَعْطَيْتَهُ لَا أَحَدَ يَمْنَعُهُ، وَمَا مَنَعْتَهُ لَا أَحَدَ يُعْطِيهِ.",
+      "What You give none can withhold, and what You withhold none can give."
+     ],
+     [
+      "وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+      "لَا يَنْفَعُ صَاحِبَ الْغِنَى غِنَاهُ عِنْدَكَ.",
+      "Wealth does not help its owner before You."
+     ]
+    ],
+    "words": [
+     [
+      "مِلْءَ",
+      "قَدْرَ مَا يَمْلَأُ.",
+      "As much as fills."
+     ],
+     [
+      "الثَّنَاءُ",
+      "الْحَمْدُ وَالذِّكْرُ الْحَسَنُ.",
+      "Praise."
+     ],
+     [
+      "الْمَجْدُ",
+      "الشَّرَفُ وَالْعَظَمَةُ.",
+      "Glory."
+     ],
+     [
+      "ذَا الْجَدِّ",
+      "صَاحِبَ الْغِنَى وَالْحَظِّ.",
+      "The wealthy and fortunate one."
+     ]
+    ],
+    "teaches": [
+     [
+      "أَنَّ حَمْدَ اللَّهِ لَا يَنْتَهِي.",
+      "That praise of Allah has no limit."
+     ],
+     [
+      "أَنَّ الْعَطَاءَ وَالْمَنْعَ بِيَدِهِ وَحْدَهُ.",
+      "That giving and withholding are in His hand alone."
+     ],
+     [
+      "أَنَّ الْغِنَى لَا يَنْفَعُ صَاحِبَهُ عِنْدَ اللَّهِ.",
+      "That wealth does not help its owner with Allah."
+     ]
+    ],
+    "virtues": [
+     [
+      "فِي صَحِيحِ مُسْلِمٍ.",
+      "In Sahih Muslim.",
+      "ثَابِت"
+     ],
+     [
+      "أَطْوَلُ حَمْدٍ فِي الصَّلَاةِ.",
+      "The longest praise in the prayer.",
+      "جَامِع"
+     ]
+    ],
+    "adhkar": [
+     [
+      "«رَبَّنَا وَلَكَ الْحَمْدُ حَمْدًا كَثِيرًا…».",
+      "'Our Lord, to You belongs all praise, much praise…'.",
+      "ثَابِت"
+     ],
+     [
+      "«سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ».",
+      "'Allah hears the one who praises Him'.",
+      "ثَابِت"
+     ]
+    ],
+    "story": [
+     "قَالَ طِفْلٌ لِأُمِّهِ: لِمَاذَا نَقُولُ «وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ»؟ قَالَتْ: لِأَنَّ الْمَالَ لَا يُنْجِي أَحَدًا، وَالْعَمَلُ هُوَ الَّذِي يُنْجِي.",
+     "A child asked his mother: why do we say 'wealth does not help its owner before You'? She said: because money saves no one; deeds are what save."
+    ],
+    "mistake": [
+     "أَنْ يَقِفَ الطِّفْلُ عِنْدَ «مِلْءَ السَّمَاوَاتِ» وَلَا يُكْمِلَ، وَالْحَدِيثُ فِيهِ زِيَادَةٌ بَعْدَهَا.",
+     "For a child to stop at 'filling the heavens' and not finish; the hadith continues after it."
+    ],
+    "questions": [
+     [
+      "بِمَاذَا يُمْلَأُ الْحَمْدُ؟",
+      "السَّمَاوَاتِ وَالْأَرْضَ وَمَا بَيْنَهُمَا.",
+      "The heavens, the earth and all between them."
+     ],
+     [
+      "مَنْ يَمْنَعُ مَا أَعْطَى اللَّهُ؟",
+      "لَا أَحَدَ.",
+      "No one."
+     ],
+     [
+      "مَا الَّذِي لَا يَنْفَعُ صَاحِبَهُ عِنْدَ اللَّهِ؟",
+      "الْغِنَى وَالْجَدُّ.",
+      "Wealth and fortune."
+     ]
+    ],
+    "when": [
+     "يُقَالُ بَعْدَ الرَّفْعِ مِنَ الرُّكُوعِ، وَهُوَ سُنَّةٌ، وَهُوَ أَطْوَلُ الْأَحْمِدَةِ فِي الصَّلَاةِ.",
+     "It is said after rising from bowing; it is a sunnah and the longest of the praises in the prayer."
+    ]
+   }
   }
  ]
 }
