@@ -31,14 +31,14 @@
   {
    "n": 2,
    "img": "dua-salah-sitting-2.jpg",
-   "action": "Seven things to ask Him in one line.",
-   "tit_ar": "سَبْعُ طَلَبَاتٍ فِي دُعَاءٍ وَاحِدٍ.",
-   "dua_ar": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَاجْبُرْنِي، وَعَافِنِي، وَارْزُقْنِي، وَارْفَعْنِي",
-   "tl": "Allahumma ighfir li, wa irhamni, wa ihdini, wa ijburni, wa 'afini, wa irzuqni, wa irfa'ni",
-   "en": "O Allah, forgive me, have mercy on me, guide me, mend me, give me health, provide for me, and raise me.",
+   "action": "Six things to ask Him in one line.",
+   "tit_ar": "سِتُّ طَلَبَاتٍ فِي دُعَاءٍ وَاحِدٍ.",
+   "dua_ar": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَاجْبُرْنِي، وَعَافِنِي، وَارْزُقْنِي",
+   "tl": "Allahumma ighfir li, wa irhamni, wa ihdini, wa ijburni, wa 'afini, wa irzuqni",
+   "en": "O Allah, forgive me, have mercy on me, guide me, mend me, give me health, and provide for me.",
    "src": "Abu Dawud · Ibn Majah · At-Tirmidhi — Hasan (al-Albani, al-Kalim at-Tayyib 98)",
-   "benefit_ar": "سَبْعُ طَلَبَاتٍ تَجْمَعُ الدِّينَ وَالدُّنْيَا: مَغْفِرَةٌ، رَحْمَةٌ، هِدَايَةٌ، جَبْرٌ، عَافِيَةٌ، رِزْقٌ، رِفْعَةٌ.",
-   "benefit_en": "Seven requests joining this life and the next: forgiveness, mercy, guidance, mending, health, provision, and being raised.",
+   "benefit_ar": "سِتُّ طَلَبَاتٍ تَجْمَعُ الدِّينَ وَالدُّنْيَا: مَغْفِرَةٌ، رَحْمَةٌ، هِدَايَةٌ، جَبْرٌ، عَافِيَةٌ، رِزْقٌ.",
+   "benefit_en": "Six requests joining this life and the next: forgiveness, mercy, guidance, mending, health and provision.",
    "fawaid": [
     [
      "«وَاجْبُرْنِي» أَيْ أَصْلِحْ مَا كَسَرَهُ الْفَقْرُ أَوِ الضَّعْفُ.",
@@ -47,6 +47,10 @@
     [
      "يَجْمَعُ بَيْنَ طَلَبِ الْعَافِيَةِ وَالرِّزْقِ، وَهُمَا مَا يَحْتَاجُهُ كُلُّ يَوْمٍ.",
      "It joins asking for health and provision, the two things needed every day."
+    ],
+    [
+     "وَجَاءَتْ «وَارْفَعْنِي» فِي رِوَايَةٍ أُخْرَى.",
+     "'And raise me' (warfa'ni) comes in another narration."
     ]
    ]
   }
