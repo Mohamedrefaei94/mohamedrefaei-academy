@@ -18,9 +18,122 @@
    "benefit_ar": "فِي الرُّكُوعِ «الْعَظِيمُ» وَفِي السُّجُودِ «الْأَعْلَى»، وَكِلَاهُمَا تَنْزِيهٌ لِلَّهِ.",
    "benefit_en": "Bowing says 'the Supreme' and prostration says 'the Most High'; both declare Him free of fault.",
    "fawaid": [
-    ["السُّجُودُ أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ، فَيُكْثِرُ فِيهِ الدُّعَاءَ.", "Prostration is the closest a servant gets to his Lord, so duas are said often in it."],
-    ["الثَّلَاثُ سُنَّةٌ، وَالْإِيتَارُ بِهَا أَفْضَلُ.", "Three is the Sunnah, and keeping it to an odd number is better."]
-   ]
+    [
+     "السُّجُودُ أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ، فَيُكْثِرُ فِيهِ الدُّعَاءَ.",
+     "Prostration is the closest a servant gets to his Lord, so duas are said often in it."
+    ],
+    [
+     "الثَّلَاثُ سُنَّةٌ، وَالْإِيتَارُ بِهَا أَفْضَلُ.",
+     "Three is the Sunnah, and keeping it to an odd number is better."
+    ]
+   ],
+   "teach": {
+    "meaning": [
+     "فِي السُّجُودِ يَكُونُ الْعَبْدُ فِي أَخْفَضِ مَوْضِعٍ مِنْ جَسَدِهِ، وَفِي أَعْلَى مَقَامٍ مِنَ الْقُرْبِ. يَقُولُ: «سُبْحَانَ رَبِّيَ الْأَعْلَى» ثَلَاثًا: تَنْزِيهًا لِلَّهِ عَنْ كُلِّ نَقْصٍ، وَإِقْرَارًا بِأَنَّهُ أَعْلَى مِنْ كُلِّ شَيْءٍ.",
+     "In prostration the servant is at the lowest position of his body and the highest point of nearness. He says, \"Glory to my Lord, the Most High\" three times: declaring Allah free of every fault, and affirming that He is above all things."
+    ],
+    "lines": [
+     [
+      "سُبْحَانَ رَبِّيَ",
+      "تَنْزِيهٌ لِلَّهِ عَنْ كُلِّ نَقْصٍ، وَبَرَاءَةٌ لَهُ مِمَّا لَا يَلِيقُ بِجَلَالِهِ.",
+      "Declaring my Lord free of every fault, and clear of all that does not befit His majesty."
+     ],
+     [
+      "الْأَعْلَى",
+      "الْعَالِي بِذَاتِهِ وَقَدْرِهِ وَصِفَاتِهِ، وَهُوَ أَعْلَى مِنْ كُلِّ شَيْءٍ.",
+      "The Most High: high in His being, His rank and His attributes, above all things."
+     ],
+     [
+      "الثَّلَاثُ مَرَّاتٍ",
+      "سُنَّةٌ، وَالْإِيتَارُ بِهَا أَفْضَلُ، وَمَنْ زَادَ فَهُوَ خَيْرٌ.",
+      "Three times is the sunna; keeping it odd is better, and more is good."
+     ]
+    ],
+    "words": [
+     [
+      "سُبْحَانَ",
+      "تَنْزِيهٌ وَتَبْعِيدٌ عَنِ النَّقْصِ.",
+      "Glory: declaring free and far from any fault."
+     ],
+     [
+      "رَبِّيَ",
+      "الْمَالِكُ الْمُتَصَرِّفُ الَّذِي يُرَبِّينِي بِنِعَمِهِ.",
+      "My Lord: the Owner who disposes of all and nurtures me with His gifts."
+     ],
+     [
+      "الْأَعْلَى",
+      "عُلُوٌّ مُطْلَقٌ، لَا يُقَاسُ بِعُلُوِّ الْمَخْلُوقِينَ.",
+      "The Most High: absolute highness, not measured against the height of created things."
+     ]
+    ],
+    "teaches": [
+     [
+      "أَنَّ أَخْفَضَ مَوْضِعٍ فِي الْجَسَدِ هُوَ مَوْضِعُ أَعْلَى ثَنَاءٍ.",
+      "That the lowest position of the body is the place of the highest praise."
+     ],
+     [
+      "أَنَّ التَّنْزِيهَ يَسْبِقُ الطَّلَبَ: نُنَزِّهُ اللَّهَ ثُمَّ نَسْأَلُهُ.",
+      "That declaring Allah free of fault comes before asking: we praise Him, then we ask."
+     ],
+     [
+      "أَنَّ الطِّفْلَ يَتَعَلَّمُ أَنَّ الْعَظَمَةَ لِلَّهِ وَحْدَهُ، لَا لِمَخْلُوقٍ.",
+      "That a child learns greatness belongs to Allah alone, not to any created thing."
+     ]
+    ],
+    "virtues": [
+     [
+      "أَنَّ السُّجُودَ أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ، فَيُكْثِرُ فِيهِ الدُّعَاءَ.",
+      "Prostration is the closest a servant gets to his Lord, so ask much in it.",
+      "ثَابِت"
+     ],
+     [
+      "أَنَّ النَّبِيَّ ﷺ كَانَ يَقُولُهُ فِي سُجُودِهِ.",
+      "The Prophet ﷺ used to say it in his prostration.",
+      "ثَابِت"
+     ]
+    ],
+    "adhkar": [
+     [
+      "سُبْحَانَ رَبِّيَ الْأَعْلَى — ثَلَاثًا فِي كُلِّ سَجْدَةٍ.",
+      "Glory to my Lord, the Most High, three times in every prostration.",
+      "ثَابِت"
+     ],
+     [
+      "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ — كَارْت ٣ فِي هَذَا الْبَابِ.",
+      "O Allah, forgive me all my sin (card 3 of this section).",
+      "ثَابِت"
+     ]
+    ],
+    "story": [
+     "كَانَ عَلِيٌّ يُسْرِعُ فِي سُجُودِهِ حَتَّى لَا يَكَادَ يَطْمَئِنُّ، فَقَالَ لَهُ أَبُوهُ: اجْلِسْ بِنَا نَتَعَلَّمْ مَعْنَى «سُبْحَانَ رَبِّيَ الْأَعْلَى». قَالَ: سُبْحَانَ مَعْنَاهَا تَنْزِيهٌ، وَالْأَعْلَى مَعْنَاهَا أَنَّهُ فَوْقَ كُلِّ شَيْءٍ. ثُمَّ قَالَ: وَأَنْتَ فِي أَخْفَضِ مَوْضِعٍ تَقُولُ ذَلِكَ، فَاعْلَمْ أَنَّكَ بَيْنَ يَدَيْ مَنْ هُوَ أَعْلَى مِنْ كُلِّ شَيْءٍ. فَصَارَ عَلِيٌّ يُطِيلُ السُّجُودَ.",
+     "Ali used to hurry his prostration until he barely settled. His father said: let us sit and learn what \"Glory to my Lord, the Most High\" means. \"Glory\" declares Allah free of fault, and \"the Most High\" means He is above everything. Then he said: you say that while you are in the lowest position, so know that you are before the One who is above all things. After that Ali began to lengthen his prostration."
+    ],
+    "mistake": [
+     "أَنْ يَرْفَعَ رَأْسَهُ قَبْلَ أَنْ تَسْتَقِرَّ أَعْضَاؤُهُ فِي السُّجُودِ، أَوْ يَقُولَهَا بِسُرْعَةٍ بِلَا فَهْمٍ، أَوْ يَظُنَّ الثَّلَاثَ شَرْطًا لِصِحَّةِ الصَّلَاةِ.",
+     "To lift his head before his limbs settle in the prostration, to rattle the words off without understanding, or to think the three times are a condition for the prayer to be valid."
+    ],
+    "questions": [
+     [
+      "مَاذَا نَقُولُ فِي السُّجُودِ؟",
+      "سُبْحَانَ رَبِّيَ الْأَعْلَى، ثَلَاثًا.",
+      "Glory to my Lord, the Most High, three times."
+     ],
+     [
+      "مَا مَعْنَى «الْأَعْلَى»؟",
+      "أَنَّ اللَّهَ عَالٍ بِذَاتِهِ وَقَدْرِهِ وَصِفَاتِهِ، فَوْقَ كُلِّ شَيْءٍ.",
+      "That Allah is high in His being, His rank and His attributes, above all things."
+     ],
+     [
+      "لِمَاذَا فِي الرُّكُوعِ «الْعَظِيمُ» وَفِي السُّجُودِ «الْأَعْلَى»؟",
+      "كِلَاهُمَا تَنْزِيهٌ، وَفِي السُّجُودِ تَنْزِيهٌ لِمَنْ هُوَ فَوْقَ كُلِّ شَيْءٍ.",
+      "Both declare Him free of fault; in prostration it declares Him free as the One above all things."
+     ]
+    ],
+    "when": [
+     "يُقَالُ فِي كُلِّ سَجْدَةٍ، وَفِي الصَّلَاةِ الرُّبَاعِيَّةِ ثَمَانُ سَجَدَاتٍ، فَتَقُولُهَا أَرْبَعًا وَعِشْرِينَ مَرَّةً إِذَا قُلْتَهَا ثَلَاثًا فِي كُلِّ سَجْدَةٍ. وَهُوَ سُنَّةٌ، وَمِنْ فَضْلِهِ أَنَّهُ يُعَلِّمُ الصَّغِيرَ أَنَّ الْقُرْبَ مِنَ اللَّهِ يَكُونُ بِالتَّوَاضُعِ.",
+     "It is said in every prostration. A four-unit prayer has eight prostrations, so if you say it three times each, you say it twenty-four times. It is a sunna, and its merit is that it teaches a child that nearness to Allah comes with humility."
+    ]
+   }
   },
   {
    "n": 2,
@@ -34,9 +147,142 @@
    "benefit_ar": "يَرْبِطُ السُّجُودَ بِالْخَلْقِ: الَّذِي خَلَقَ الْوَجْهَ هُوَ الَّذِي يُسْجَدُ لَهُ.",
    "benefit_en": "It ties prostration to creation: the One who made the face is the One it prostrates to.",
    "fawaid": [
-    ["فِيهِ اعْتِرَافٌ بِأَنَّ السَّمْعَ وَالْبَصَرَ مِنْ عَطَاءِ اللَّهِ.", "It acknowledges that hearing and sight are gifts from Allah."],
-    ["«أَحْسَنُ الْخَالِقِينَ» ثَنَاءٌ عَلَى اللَّهِ بِأَحْسَنِ مَا خَلَقَ.", "'Best of creators' praises Allah for the beauty of what He made."]
-   ]
+    [
+     "فِيهِ اعْتِرَافٌ بِأَنَّ السَّمْعَ وَالْبَصَرَ مِنْ عَطَاءِ اللَّهِ.",
+     "It acknowledges that hearing and sight are gifts from Allah."
+    ],
+    [
+     "«أَحْسَنُ الْخَالِقِينَ» ثَنَاءٌ عَلَى اللَّهِ بِأَحْسَنِ مَا خَلَقَ.",
+     "'Best of creators' praises Allah for the beauty of what He made."
+    ]
+   ],
+   "teach": {
+    "meaning": [
+     "سُجُودٌ فِيهِ إِعْلَانُ الِاسْتِسْلَامِ: لَكَ سَجَدْتُ يَا رَبِّي، وَبِكَ آمَنْتُ، وَلَكَ أَسْلَمْتُ. ثُمَّ يَرْبِطُ الْوَجْهَ بِخَالِقِهِ: «سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ وَصَوَّرَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ».",
+     "A prostration that declares submission: to You I have prostrated, in You I have believed, to You I have submitted. Then it ties the face to its Maker: \"My face has prostrated to the One who created it, shaped it, and opened its hearing and its sight.\""
+    ],
+    "lines": [
+     [
+      "اللَّهُمَّ لَكَ سَجَدْتُ",
+      "السُّجُودُ لِلَّهِ وَحْدَهُ، لَا لِصَنَمٍ وَلَا لِمَخْلُوقٍ.",
+      "Prostration is for Allah alone, not for any idol or created thing."
+     ],
+     [
+      "وَبِكَ آمَنْتُ",
+      "إِيمَانٌ يُصَاحِبُ الْعَمَلَ، لَا يَكْفِي الْقَوْلُ بِلَا تَصْدِيقٍ.",
+      "A faith that accompanies the deed; words without belief are not enough."
+     ],
+     [
+      "وَلَكَ أَسْلَمْتُ",
+      "أَسْلَمْتُ أَمْرِي لَكَ، وَرَضِيتُ بِحُكْمِكَ.",
+      "I have handed my affair to You and accepted Your decree."
+     ],
+     [
+      "سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ وَصَوَّرَهُ",
+      "وَجْهِيَ لِمَنْ خَلَقَهُ، لَا لِمَنْ لَا يَمْلِكُ لِنَفْسِهِ شَيْئًا.",
+      "My face belongs to the One who made it, not to one who owns nothing for himself."
+     ],
+     [
+      "وَشَقَّ سَمْعَهُ وَبَصَرَهُ",
+      "أَيْ فَتَحَهُمَا وَأَعْطَاهُمَا عَمَلَهُمَا، فَهُمَا نِعْمَةٌ.",
+      "He opened them and gave them their work, so hearing and sight are gifts."
+     ],
+     [
+      "تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ",
+      "ثَنَاءٌ عَلَى اللَّهِ بِأَحْسَنِ مَا خَلَقَ وَأَتْقَنَ.",
+      "Praise of Allah for the best and most perfect of what He made."
+     ]
+    ],
+    "words": [
+     [
+      "سَجَدْتُ",
+      "خَضَعْتُ وَأَطَعْتُ فِي أَخْفَضِ مَوْضِعٍ.",
+      "I prostrated: I submitted and obeyed in the lowest position."
+     ],
+     [
+      "أَسْلَمْتُ",
+      "أَذْعَنْتُ لِأَمْرِكَ ظَاهِرًا وَبَاطِنًا.",
+      "I submitted: I yielded to Your command outwardly and inwardly."
+     ],
+     [
+      "شَقَّ",
+      "فَتَحَ وَأَنْشَأَ، وَمِنْهُ سُمِّيَ الشَّقُّ لِأَنَّهُ فَتْحٌ.",
+      "Opened and brought forth; the same word is used for opening what was closed."
+     ],
+     [
+      "أَحْسَنُ الْخَالِقِينَ",
+      "أَتْقَنُ الْمُقَدِّرِينَ، وَلَا خَالِقَ فِي الْحَقِيقَةِ إِلَّا هُوَ.",
+      "The best of creators: the most perfect of makers, and in truth none creates but He."
+     ]
+    ],
+    "teaches": [
+     [
+      "أَنَّ السَّمْعَ وَالْبَصَرَ عَطَاءٌ مِنَ اللَّهِ، فَيُشْكَرُ عَلَيْهِمَا.",
+      "That hearing and sight are gifts from Allah, so they are to be thanked for."
+     ],
+     [
+      "أَنَّ الْإِيمَانَ وَالْإِسْلَامَ يُقَالَانِ بِاللِّسَانِ وَيُصَدَّقَانِ بِالْعَمَلِ.",
+      "That faith and submission are said with the tongue and proven by action."
+     ],
+     [
+      "أَنَّ الَّذِي خَلَقَ الْوَجْهَ هُوَ الَّذِي يُسْجَدُ لَهُ، فَلَا يُسْجَدُ لِغَيْرِهِ.",
+      "That the One who made the face is the One it prostrates to, and none else."
+     ]
+    ],
+    "virtues": [
+     [
+      "أَنَّ النَّبِيَّ ﷺ كَانَ يَقُولُهُ فِي سُجُودِهِ.",
+      "The Prophet ﷺ used to say it in his prostration.",
+      "ثَابِت"
+     ],
+     [
+      "فِيهِ اعْتِرَافٌ بِالْخَلْقِ وَالتَّصْوِيرِ وَالْعَطَاءِ فِي سَجْدَةٍ وَاحِدَةٍ.",
+      "In one prostration it admits His creation, His shaping and His giving.",
+      "ثَابِت"
+     ]
+    ],
+    "adhkar": [
+     [
+      "سُبْحَانَ رَبِّيَ الْأَعْلَى — كَارْت ١ فِي هَذَا الْبَابِ.",
+      "Glory to my Lord, the Most High (card 1 of this section).",
+      "ثَابِت"
+     ],
+     [
+      "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ — كَارْت ٣.",
+      "O Allah, forgive me all my sin (card 3).",
+      "ثَابِت"
+     ]
+    ],
+    "story": [
+     "أَغْمَضَ سَعِيدٌ عَيْنَيْهِ فِي سُجُودِهِ، فَسَمِعَ أُمَّهُ تَقُولُ بَعْدَ الصَّلَاةِ: لَقَدْ سَمِعْتُكَ تَقُولُ «سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ وَصَوَّرَهُ». فَقَالَ: نَعَمْ، وَأَنَا أَتَعَجَّبُ: الَّذِي خَلَقَ لِي عَيْنِي وَأُذُنِي هُوَ الَّذِي سَجَدْتُ لَهُ. فَقَالَتْ: فَاشْكُرْهُ عَلَى سَمْعِكَ وَبَصَرِكَ، فَإِنَّ نَاسًا حُرِمُوهُمَا. وَمِنْ يَوْمِهَا صَارَ سَعِيدٌ يَذْكُرُ ذَلِكَ فِي كُلِّ سَجْدَةٍ.",
+     "Saeed closed his eyes in prostration, and after the prayer his mother said: I heard you say, \"My face has prostrated to the One who created it and shaped it.\" He said: yes, and I wonder that the One who made my eye and my ear is the One I prostrated to. She said: then thank Him for your hearing and your sight, for some people are deprived of them. From that day he remembered it in every prostration."
+    ],
+    "mistake": [
+     "أَنْ يَقُولَ «سَجَدَ وَجْهِيَ» وَهُوَ لَمْ يَسْتَقِرَّ فِي السُّجُودِ، أَوْ أَنْ يَظُنَّ أَنَّ هَذِهِ الصِّيغَةَ تُغْنِي عَنْ تَسْبِيحِ السُّجُودِ فَيَتْرُكَ «سُبْحَانَ رَبِّيَ الْأَعْلَى».",
+     "To say \"my face has prostrated\" before he has settled in the prostration, or to think this wording replaces the prostration's tasbih, so he drops \"Glory to my Lord, the Most High\"."
+    ],
+    "questions": [
+     [
+      "لِمَنْ سَجَدَ وَجْهُكَ؟",
+      "لِلَّذِي خَلَقَهُ وَصَوَّرَهُ وَفَتَحَ سَمْعَهُ وَبَصَرَهُ.",
+      "To the One who created it, shaped it, and opened its hearing and sight."
+     ],
+     [
+      "مَا مَعْنَى «تَبَارَكَ اللَّهُ»؟",
+      "أَيْ كَثُرَ خَيْرُهُ وَبَرَكَتُهُ، وَتَعَالَى عَنْ كُلِّ نَقْصٍ.",
+      "That His good and blessing are abundant, and He is above every fault."
+     ],
+     [
+      "مَا نِعْمَتَانِ ذُكِرَتَا فِي الدُّعَاءِ؟",
+      "السَّمْعُ وَالْبَصَرُ، وَهُوَ يَشْكُرُ اللَّهَ عَلَيْهِمَا.",
+      "Hearing and sight, and he thanks Allah for them."
+     ]
+    ],
+    "when": [
+     "يُقَالُ فِي السُّجُودِ، وَهُوَ سُنَّةٌ، وَيَجُوزُ أَنْ تَجْمَعَ بَيْنَهُ وَبَيْنَ «سُبْحَانَ رَبِّيَ الْأَعْلَى». وَمِنْ فَضْلِهِ أَنَّهُ يُعَلِّمُ الصَّغِيرَ أَنَّ سَمْعَهُ وَبَصَرَهُ نِعْمَةٌ تُشْكَرُ، وَأَنَّ الْمَرْءَ لَا يَسْجُدُ إِلَّا لِخَالِقِهِ.",
+     "It is said in prostration, and it is a sunna. It may be joined with \"Glory to my Lord, the Most High\". Its merit is that it teaches a child that his hearing and sight are gifts to be thanked for, and that a person prostrates only to his Maker."
+    ]
+   }
   },
   {
    "n": 3,
@@ -50,9 +296,132 @@
    "benefit_ar": "سِتَّةُ أَقْسَامٍ لِلذَّنْبِ فِي دُعَاءٍ وَاحِدٍ، حَتَّى لَا يَبْقَى مِنْهُ شَيْءٌ.",
    "benefit_en": "Six kinds of sin named in one dua, so that none of it is left out.",
    "fawaid": [
-    ["«دِقَّهُ وَجِلَّهُ» أَيِ الصَّغِيرُ وَالْكَبِيرُ.", "'Diqqahu wa jillahu' means the small and the great."],
-    ["فِيهِ أَدَبٌ: لَا يَسْتَثْنِي الْعَبْدُ ذَنْبًا يَظُنُّهُ صَغِيرًا.", "It teaches manners: the servant leaves out no sin, even one he thinks is small."]
-   ]
+    [
+     "«دِقَّهُ وَجِلَّهُ» أَيِ الصَّغِيرُ وَالْكَبِيرُ.",
+     "'Diqqahu wa jillahu' means the small and the great."
+    ],
+    [
+     "فِيهِ أَدَبٌ: لَا يَسْتَثْنِي الْعَبْدُ ذَنْبًا يَظُنُّهُ صَغِيرًا.",
+     "It teaches manners: the servant leaves out no sin, even one he thinks is small."
+    ]
+   ],
+   "teach": {
+    "meaning": [
+     "دُعَاءٌ يَجْمَعُ الْمَغْفِرَةَ لِكُلِّ الذُّنُوبِ: صَغِيرِهَا وَكَبِيرِهَا، أَوَّلِهَا وَآخِرِهَا، ظَاهِرِهَا وَسِرِّهَا. سِتَّةُ أَقْسَامٍ لَا يَبْقَى بَعْدَهَا شَيْءٌ إِلَّا دَخَلَ فِي الطَّلَبِ.",
+     "A supplication that gathers forgiveness for every sin: small and great, first and last, open and hidden. Six kinds are named, so that nothing is left outside the request."
+    ],
+    "lines": [
+     [
+      "اغْفِرْ لِي ذَنْبِي كُلَّهُ",
+      "طَلَبٌ شَامِلٌ: لَا أَسْتَثْنِي مِنْ ذُنُوبِي شَيْئًا.",
+      "A comprehensive request: I leave out none of my sins."
+     ],
+     [
+      "دِقَّهُ وَجِلَّهُ",
+      "الدِّقُّ الصَّغِيرُ، وَالْجِلُّ الْكَبِيرُ.",
+      "Diqq is the small, jill is the great."
+     ],
+     [
+      "وَأَوَّلَهُ وَآخِرَهُ",
+      "مَا تَقَدَّمَ مِنْ عُمْرِي وَمَا يَأْتِي، فَيُسْأَلُ اللَّهُ الْعِصْمَةَ.",
+      "What is past of my life and what is to come, so I also ask to be protected."
+     ],
+     [
+      "وَعَلَانِيَتَهُ وَسِرَّهُ",
+      "مَا أَظْهَرْتُهُ أَمَامَ النَّاسِ وَمَا أَخْفَيْتُهُ فِي نَفْسِي.",
+      "What I did openly before people and what I kept hidden in myself."
+     ]
+    ],
+    "words": [
+     [
+      "دِقّ",
+      "الشَّيْءُ الْقَلِيلُ الَّذِي يَظُنُّ الْعَبْدُ أَنَّهُ لَا يُؤَاخَذُ بِهِ.",
+      "The small thing a person might think he is not held to account for."
+     ],
+     [
+      "جِلّ",
+      "الْعَظِيمُ الْكَبِيرُ مِنَ الذُّنُوبِ.",
+      "The great and serious of sins."
+     ],
+     [
+      "عَلَانِيَة",
+      "مَا يُعْلَنُ وَيَرَاهُ النَّاسُ.",
+      "What is shown and seen by people."
+     ],
+     [
+      "سِرّ",
+      "مَا يُخْفَى فِي الْقَلْبِ وَالْعَمَلِ.",
+      "What is hidden in the heart and the deed."
+     ]
+    ],
+    "teaches": [
+     [
+      "أَنَّ صَغِيرَ الذَّنْبِ لَا يُسْتَصْغَرُ، فَالدُّعَاءُ يَذْكُرُ «دِقَّهُ» قَبْلَ «جِلَّهُ».",
+      "That a small sin is not to be taken lightly: the dua names the small before the great."
+     ],
+     [
+      "أَنَّ الْعَبْدَ يَسْأَلُ الْمَغْفِرَةَ عَنِ السِّرِّ كَمَا عَنِ الْعَلَانِيَةِ.",
+      "That a person asks forgiveness for what is hidden just as for what is open."
+     ],
+     [
+      "أَنَّ الرَّجَاءَ فِي اللَّهِ وَاسِعٌ: يَطْلُبُ مَغْفِرَةَ الْكُلِّ.",
+      "That hope in Allah is wide: he asks forgiveness for all of it."
+     ]
+    ],
+    "virtues": [
+     [
+      "أَنَّهُ مِنْ أَدْعِيَةِ السُّجُودِ الَّتِي ثَبَتَتْ عَنِ النَّبِيِّ ﷺ.",
+      "It is among the prostration duas established from the Prophet ﷺ.",
+      "ثَابِت"
+     ],
+     [
+      "أَنَّهُ لَا يَتْرُكُ قِسْمًا مِنَ الذَّنْبِ إِلَّا شَمَلَهُ.",
+      "It leaves no kind of sin outside its scope.",
+      "ثَابِت"
+     ]
+    ],
+    "adhkar": [
+     [
+      "سُبْحَانَ رَبِّيَ الْأَعْلَى — ثَلَاثًا (كَارْت ١).",
+      "Glory to my Lord, the Most High, three times (card 1).",
+      "ثَابِت"
+     ],
+     [
+      "اللَّهُمَّ إِنِّي أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ — كَارْت ٤.",
+      "O Allah, I seek refuge in Your pleasure from Your anger (card 4).",
+      "ثَابِت"
+     ]
+    ],
+    "story": [
+     "قَالَ طِفْلٌ لِأُمِّهِ: أَنَا لَا أَظُنُّ أَنِّي أَذْنَبْتُ شَيْئًا كَبِيرًا، فَلِمَاذَا أَسْتَغْفِرُ؟ فَقَالَتْ: وَهَلْ تَظُنُّ أَنَّ اللَّهَ خَلَقَ لَنَا الِاسْتِغْفَارَ لِلْكَبَائِرِ فَقَطْ؟ ثُمَّ قَرَأَتْ عَلَيْهِ: «اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ، دِقَّهُ وَجِلَّهُ». فَقَالَ: إِذًا أَنَا أَحْتَاجُهُ كُلَّ يَوْمٍ. فَقَالَتْ: نَعَمْ، وَأَنْتَ تَقُولُهُ فِي كُلِّ سَجْدَةٍ.",
+     "A child asked his mother: I do not think I have done anything big, so why do I ask forgiveness? She said: do you think Allah made asking forgiveness only for great sins? Then she read to him: \"O Allah, forgive me all my sin, the small and the great.\" He said: then I need it every day. She said: yes, and you say it in every prostration."
+    ],
+    "mistake": [
+     "أَنْ يَسْتَصْغِرَ الذُّنْبَ الصَّغِيرَ فَلَا يَسْأَلْ عَنْهُ، أَوْ أَنْ يَقُولَ الدُّعَاءَ وَهُوَ يَعْتَقِدُ أَنَّهُ لَا ذَنْبَ لَهُ، فَيَصِيرُ لَفْظًا بِلَا مَعْنًى.",
+     "To think little of a small sin and never ask about it, or to say the dua while believing he has no sin at all, so the words carry no meaning."
+    ],
+    "questions": [
+     [
+      "مَا مَعْنَى «دِقَّهُ وَجِلَّهُ»؟",
+      "الصَّغِيرُ وَالْكَبِيرُ مِنَ الذُّنُوبِ.",
+      "The small and the great of sins."
+     ],
+     [
+      "لِمَاذَا ذُكِرَ الْأَوَّلُ وَالْآخِرُ؟",
+      "لِأَنَّ الْعَبْدَ يَسْأَلُ الْمَغْفِرَةَ عَمَّا مَضَى وَالْعِصْمَةَ فِيمَا بَقِيَ.",
+      "Because a person asks forgiveness for what passed and protection for what remains."
+     ],
+     [
+      "أَيْنَ يُقَالُ هَذَا الدُّعَاءُ؟",
+      "فِي السُّجُودِ، وَهُوَ مَوْضِعُ الدُّعَاءِ الْأَقْرَبُ إِلَى الْإِجَابَةِ.",
+      "In prostration, the place of supplication nearest to being answered."
+     ]
+    ],
+    "when": [
+     "يُقَالُ فِي السُّجُودِ، وَهُوَ سُنَّةٌ. وَمِنْ فَضْلِهِ أَنَّهُ يَشْمَلُ كُلَّ الذُّنُوبِ فَلَا يَبْقَى بَعْدَهُ مَا يُسْأَلُ عَنْهُ، وَيُعَلِّمُ الصَّغِيرَ أَنَّ الِاسْتِغْفَارَ لِلْكَبِيرِ وَالصَّغِيرِ.",
+     "It is said in prostration, and it is a sunna. Its merit is that it covers every sin, so nothing remains to be asked about, and it teaches a child that asking forgiveness covers the great and the small alike."
+    ]
+   }
   },
   {
    "n": 4,
@@ -66,9 +435,137 @@
    "benefit_ar": "أَدَبٌ عَظِيمٌ: الِاسْتِعَاذَةُ بِاللَّهِ مِنْهُ، وَالِاعْتِرَافُ بِأَنَّ الثَّنَاءَ لَا يُحْصَى.",
    "benefit_en": "Great manners: seeking refuge in Allah from Allah, and admitting that His praise cannot be counted.",
    "fawaid": [
-    ["يُقَالُ فِي السُّجُودِ، وَكَانَ النَّبِيُّ ﷺ يَقُولُهُ كَثِيرًا.", "It is said in prostration, and the Prophet ﷺ said it often."],
-    ["«أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ» أَيْ لَا يَبْلُغُ أَحَدٌ كَمَالَ ثَنَائِهِ.", "'You are as You have praised Yourself' means no one reaches the full praise due to Him."]
-   ]
+    [
+     "يُقَالُ فِي السُّجُودِ، وَكَانَ النَّبِيُّ ﷺ يَقُولُهُ كَثِيرًا.",
+     "It is said in prostration, and the Prophet ﷺ said it often."
+    ],
+    [
+     "«أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ» أَيْ لَا يَبْلُغُ أَحَدٌ كَمَالَ ثَنَائِهِ.",
+     "'You are as You have praised Yourself' means no one reaches the full praise due to Him."
+    ]
+   ],
+   "teach": {
+    "meaning": [
+     "دُعَاءٌ فِيهِ الْتِجَاءٌ إِلَى اللَّهِ مِنْ عِقَابِهِ إِلَى رِضَاهُ، وَاعْتِرَافٌ بِأَنَّ أَحَدًا لَا يُحْصِي الثَّنَاءَ عَلَيْهِ. وَهُوَ مِنَ الْأَدْعِيَةِ الَّتِي كَانَ النَّبِيُّ ﷺ يُكْثِرُ مِنْهَا فِي سُجُودِهِ.",
+     "A supplication turning to Allah from His punishment to His pleasure, and admitting that no one can count the praise due to Him. It is among the duas the Prophet ﷺ said often in his prostration."
+    ],
+    "lines": [
+     [
+      "أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ",
+      "أَلْجَأُ إِلَى رِضَاكَ لِيُجِيرَنِي مِنْ غَضَبِكَ.",
+      "I take refuge in Your pleasure so that it shields me from Your anger."
+     ],
+     [
+      "وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ",
+      "أَسْأَلُكَ الْعَفْوَ فَلَا تُؤَاخِذُنِي بِمَا أَذْنَبْتُ.",
+      "I ask Your pardon, that You not hold me to account for my sins."
+     ],
+     [
+      "وَأَعُوذُ بِكَ مِنْكَ",
+      "أَسْتَجِيرُ بِكَ يَا رَبِّ مِنْ عِقَابِكَ، فَلَا مُجِيرَ إِلَّا أَنْتَ.",
+      "I seek shelter in You, my Lord, from Your punishment; none shelters but You."
+     ],
+     [
+      "لَا أُحْصِي ثَنَاءً عَلَيْكَ",
+      "لَا أَقْدِرُ أَنْ أَعُدَّ كَمَالَ الثَّنَاءِ عَلَيْكَ.",
+      "I cannot count the full praise due to You."
+     ],
+     [
+      "أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ",
+      "الثَّنَاءُ يَنْتَهِي إِلَى مَا أَثْبَتَهُ لِنَفْسِهِ فِي كِتَابِهِ.",
+      "Praise ends where what You affirmed for Yourself in Your book begins."
+     ]
+    ],
+    "words": [
+     [
+      "أَعُوذُ",
+      "أَلْجَأُ وَأَسْتَجِيرُ.",
+      "I seek refuge: I take shelter."
+     ],
+     [
+      "رِضَاك",
+      "مَا تُرْضِيهِ وَتَقْبَلُهُ مِنْ عَمَلِ الْعَبْدِ.",
+      "Your pleasure: what You approve and accept of a servant's deed."
+     ],
+     [
+      "سَخَطِك",
+      "غَضَبُكَ وَعِقَابُكَ.",
+      "Your anger and Your punishment."
+     ],
+     [
+      "لَا أُحْصِي",
+      "لَا أَعُدُّ وَلَا أُحِيطُ.",
+      "I cannot count or encompass."
+     ]
+    ],
+    "teaches": [
+     [
+      "أَنَّ الرَّجَاءَ وَالْخَوْفَ يَجْتَمِعَانِ فِي دُعَاءٍ وَاحِدٍ: نَخَافُ سَخَطَهُ وَنَرْجُو رِضَاهُ.",
+      "That hope and fear meet in one dua: we fear His anger and hope for His pleasure."
+     ],
+     [
+      "أَنَّ الثَّنَاءَ الْكَامِلَ لَهُ وَحْدَهُ، فَلَا يَبْلُغُ أَحَدٌ مَدَاهُ.",
+      "That complete praise belongs to Him alone; no one reaches its limit."
+     ],
+     [
+      "أَنَّ الْأَدَبَ مَعَ اللَّهِ أَنْ يَعْتَرِفَ الْعَبْدُ بِتَقْصِيرِهِ فِي حَقِّهِ.",
+      "That manners before Allah are to admit one's shortfall in His due."
+     ]
+    ],
+    "virtues": [
+     [
+      "أَنَّ النَّبِيَّ ﷺ كَانَ يَقُولُهُ فِي سُجُودِهِ وَيُكْثِرُ مِنْهُ.",
+      "The Prophet ﷺ used to say it in his prostration and to repeat it often.",
+      "ثَابِت"
+     ],
+     [
+      "فِيهِ جَمْعٌ بَيْنَ الِاسْتِعَاذَةِ وَالِاعْتِرَافِ وَالثَّنَاءِ فِي دُعَاءٍ وَاحِدٍ.",
+      "In it refuge, admission and praise are joined in one dua.",
+      "ثَابِت"
+     ]
+    ],
+    "adhkar": [
+     [
+      "سُبْحَانَ رَبِّيَ الْأَعْلَى — ثَلَاثًا (كَارْت ١).",
+      "Glory to my Lord, the Most High, three times (card 1).",
+      "ثَابِت"
+     ],
+     [
+      "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ — كَارْت ٣.",
+      "O Allah, forgive me all my sin (card 3).",
+      "ثَابِت"
+     ]
+    ],
+    "story": [
+     "سَأَلَ طِفْلٌ أَبَاهُ: كَيْفَ نَشْكُرُ اللَّهَ وَهُوَ الَّذِي خَلَقَنَا وَرَزَقَنَا؟ قَالَ: نَحْمَدُهُ وَنُثْنِي عَلَيْهِ. قَالَ: وَهَلْ نَسْتَطِيعُ أَنْ نُحْصِيَ ثَنَاءَهُ؟ فَسَكَتَ أَبُوهُ ثُمَّ قَالَ: لَا، وَلِهَذَا كَانَ النَّبِيُّ ﷺ يَقُولُ فِي سُجُودِهِ: «لَا أُحْصِي ثَنَاءً عَلَيْكَ، أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ». فَقَالَ الطِّفْلُ: إِذًا نَقُولُ مِثْلَهُ وَنَسْكُتُ.",
+     "A child asked his father: how do we thank Allah, who created us and provided for us? He said: we praise and commend Him. The child said: can we count all His praise? The father paused, then said: no, and that is why the Prophet ﷺ said in his prostration, \"I cannot count praise of You; You are as You have praised Yourself.\" The child said: then we say the same and stay quiet."
+    ],
+    "mistake": [
+     "أَنْ يَظُنَّ الْعَبْدُ أَنَّهُ يُثْنِي عَلَى اللَّهِ كَمَا يَلِيقُ بِهِ، أَوْ يَقُولَهُ بِسُرْعَةٍ دُونَ تَدَبُّرٍ، أَوْ يُشْغِلَ نَفْسَهُ فِي سُجُودِهِ بِكَلَامِ النَّاسِ بَعْدَهُ.",
+     "To think one praises Allah as befits Him, to say it quickly without reflection, or to let the mind wander to people's talk while in prostration."
+    ],
+    "questions": [
+     [
+      "مَا مَعْنَى «أَعُوذُ بِكَ مِنْكَ»؟",
+      "أَسْتَجِيرُ بِكَ مِنْ عِقَابِكَ، فَلَا مُجِيرَ إِلَّا أَنْتَ.",
+      "I seek shelter in You from Your punishment; none shelters but You."
+     ],
+     [
+      "لِمَاذَا لَا نُحْصِي ثَنَاءً عَلَى اللَّهِ؟",
+      "لِأَنَّ كَمَالَ الثَّنَاءِ لَا يَبْلُغُهُ أَحَدٌ، فَنُثْنِي بِمَا أَثْنَى بِهِ عَلَى نَفْسِهِ.",
+      "Because no one reaches the full praise, so we praise with what He affirmed for Himself."
+     ],
+     [
+      "أَيْنَ يُقَالُ هَذَا الدُّعَاءُ؟",
+      "فِي السُّجُودِ، وَكَانَ النَّبِيُّ ﷺ يُكْثِرُ مِنْهُ.",
+      "In prostration, and the Prophet ﷺ said it often."
+     ]
+    ],
+    "when": [
+     "يُقَالُ فِي السُّجُودِ، وَهُوَ سُنَّةٌ. وَمِنْ فَضْلِهِ أَنَّهُ يَجْمَعُ الْخَوْفَ وَالرَّجَاءَ وَالِاعْتِرَافَ، وَيُعَلِّمُ الصَّغِيرَ أَنَّ الثَّنَاءَ الْكَامِلَ لِلَّهِ وَحْدَهُ.",
+     "It is said in prostration, and it is a sunna. Its merit is that it joins fear, hope and admission, and teaches a child that complete praise belongs to Allah alone."
+    ]
+   }
   }
  ]
 }
