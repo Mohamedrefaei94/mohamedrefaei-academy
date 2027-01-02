@@ -1,0 +1,370 @@
+{
+ "series": "Duas of the prayer — card images",
+ "site": "mohamedrefaei.com / islamic/duas",
+ "count": 40,
+ "note": "One prompt per card. Image filename comes from the spec's img field, never from the card number. qunut card 2 (the one that repeated sujud/4) is removed, so the series is 40 cards.",
+ "style": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image.",
+ "constraints": "No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise.",
+ "cards": [
+  {
+   "n": 1,
+   "slug": "salah-opening/1",
+   "chapter": "salah-opening",
+   "chapter_en": "Starting the Prayer",
+   "chapter_ar": "دُعَاءُ الِاسْتِفْتَاح",
+   "img": "dua-salah-opening-1.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy stands at the start of the prayer with both hands raised to his ears, and a wide window behind him shows a bright eastern horizon on one side and a pale western sky on the other, with light crossing the room. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 2,
+   "slug": "salah-opening/2",
+   "chapter": "salah-opening",
+   "chapter_en": "Starting the Prayer",
+   "chapter_ar": "دُعَاءُ الِاسْتِفْتَاح",
+   "img": "dua-salah-opening-2.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy stands with his hands folded, eyes lowered, a single soft glow of light above his head. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 3,
+   "slug": "salah-opening/3",
+   "chapter": "salah-opening",
+   "chapter_en": "Starting the Prayer",
+   "chapter_ar": "دُعَاءُ الِاسْتِفْتَاح",
+   "img": "dua-salah-opening-3.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy stands with open palms, facing a broad landscape where sky and earth meet at the horizon, as if he has turned his whole face to it. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 4,
+   "slug": "salah-opening/4",
+   "chapter": "salah-opening",
+   "chapter_en": "Starting the Prayer",
+   "chapter_ar": "دُعَاءُ الِاسْتِفْتَاح",
+   "img": "dua-salah-opening-4.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy stands in prayer at night, a starry sky behind him and three soft beams of light coming down from above, no figures in the sky. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 5,
+   "slug": "salah-opening/5",
+   "chapter": "salah-opening",
+   "chapter_en": "Starting the Prayer",
+   "chapter_ar": "دُعَاءُ الِاسْتِفْتَاح",
+   "img": "dua-salah-opening-6.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy stands in prayer while a great dome of warm light fills the sky above a distant mosque silhouette. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 6,
+   "slug": "salah-ruku/1",
+   "chapter": "salah-ruku",
+   "chapter_en": "Bowing in the Prayer",
+   "chapter_ar": "دُعَاءُ الرُّكُوع",
+   "img": "dua-salah-ruku-1.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy is bowing with his hands on his knees, and three small soft glows of light sit beside him on the mat. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 7,
+   "slug": "salah-ruku/2",
+   "chapter": "salah-ruku",
+   "chapter_en": "Bowing in the Prayer",
+   "chapter_ar": "دُعَاءُ الرُّكُوع",
+   "img": "dua-salah-ruku-2.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy is bowing with a warm glowing heart at his chest. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 8,
+   "slug": "salah-ruku/3",
+   "chapter": "salah-ruku",
+   "chapter_en": "Bowing in the Prayer",
+   "chapter_ar": "دُعَاءُ الرُّكُوع",
+   "img": "dua-salah-ruku-3.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy is bowing beneath a sky of soft layered clouds with rays of light between them. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 9,
+   "slug": "salah-ruku/4",
+   "chapter": "salah-ruku",
+   "chapter_en": "Bowing in the Prayer",
+   "chapter_ar": "دُعَاءُ الرُّكُوع",
+   "img": "dua-salah-ruku-4.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy is bowing, with small points of light resting on his head, hands, knees and feet. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 10,
+   "slug": "salah-ruku/5",
+   "chapter": "salah-ruku",
+   "chapter_en": "Bowing in the Prayer",
+   "chapter_ar": "دُعَاءُ الرُّكُوع",
+   "img": "dua-salah-ruku-5.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy is bowing in a wide hall of light framed by four tall pillars of golden light. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 11,
+   "slug": "salah-rising/1",
+   "chapter": "salah-rising",
+   "chapter_en": "Rising from Bowing",
+   "chapter_ar": "دُعَاءُ الرَّفْعِ مِنَ الرُّكُوع",
+   "img": "dua-salah-rising-1.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy is rising from the bowing position with his head lifted, and a beam of light comes down from above to meet him. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 12,
+   "slug": "salah-rising/2",
+   "chapter": "salah-rising",
+   "chapter_en": "Rising from Bowing",
+   "chapter_ar": "دُعَاءُ الرَّفْعِ مِنَ الرُّكُوع",
+   "img": "dua-salah-rising-2.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy stands upright after bowing with his hands at his sides, golden particles of light floating around him like seeds of praise. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 13,
+   "slug": "salah-rising/3",
+   "chapter": "salah-rising",
+   "chapter_en": "Rising from Bowing",
+   "chapter_ar": "دُعَاءُ الرَّفْعِ مِنَ الرُّكُوع",
+   "img": "dua-salah-rising-3.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy stands in prayer with the sky above and the ground below both washed in warm light. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 14,
+   "slug": "salah-sitting/1",
+   "chapter": "salah-sitting",
+   "chapter_en": "Sitting Between Prostrations",
+   "chapter_ar": "دُعَاءُ الْجِلْسَةِ بَيْنَ السَّجْدَتَيْن",
+   "img": "dua-salah-sitting-1.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits between two prostrations with his hands on his thighs, two soft glows of light beside the mat. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 15,
+   "slug": "salah-sitting/2",
+   "chapter": "salah-sitting",
+   "chapter_en": "Sitting Between Prostrations",
+   "chapter_ar": "دُعَاءُ الْجِلْسَةِ بَيْنَ السَّجْدَتَيْن",
+   "img": "dua-salah-sitting-2.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits in prayer with seven small warm lights arranged in an arc above his head. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 16,
+   "slug": "salah-sujud/1",
+   "chapter": "salah-sujud",
+   "chapter_en": "In Prostration",
+   "chapter_ar": "دُعَاءُ السُّجُود",
+   "img": "dua-salah-sujud-1.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy is prostrating on the mat, forehead to the ground, low warm light coming from a window. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 17,
+   "slug": "salah-sujud/2",
+   "chapter": "salah-sujud",
+   "chapter_en": "In Prostration",
+   "chapter_ar": "دُعَاءُ السُّجُود",
+   "img": "dua-salah-sujud-2.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy is prostrating while a soft glow rests over his face, his ears and his eyes. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 18,
+   "slug": "salah-sujud/3",
+   "chapter": "salah-sujud",
+   "chapter_en": "In Prostration",
+   "chapter_ar": "دُعَاءُ السُّجُود",
+   "img": "dua-salah-sujud-3.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy is prostrating while clean light washes over him from above like gentle rain. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 19,
+   "slug": "salah-sujud/4",
+   "chapter": "salah-sujud",
+   "chapter_en": "In Prostration",
+   "chapter_ar": "دُعَاءُ السُّجُود",
+   "img": "dua-salah-sujud-4.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy is prostrating inside a warm golden light, with a cool shadow far behind him in the room. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 20,
+   "slug": "salah-tashahhud/1",
+   "chapter": "salah-tashahhud",
+   "chapter_en": "The Tashahhud and the Prayer on the Prophet",
+   "chapter_ar": "التَّشَهُّدُ وَالصَّلَاةُ عَلَى النَّبِيّ",
+   "img": "dua-salah-tashahhud-1.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits in the tashahhud with his right index finger raised, a calm light around him and prayer beads beside the mat. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 21,
+   "slug": "salah-tashahhud/2",
+   "chapter": "salah-tashahhud",
+   "chapter_en": "The Tashahhud and the Prayer on the Prophet",
+   "chapter_ar": "التَّشَهُّدُ وَالصَّلَاةُ عَلَى النَّبِيّ",
+   "img": "dua-salah-salawat-1.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits in prayer with a green dome and a soft column of light in the distance, and pale petals of light in the air. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 22,
+   "slug": "salah-tashahhud/3",
+   "chapter": "salah-tashahhud",
+   "chapter_en": "The Tashahhud and the Prayer on the Prophet",
+   "chapter_ar": "التَّشَهُّدُ وَالصَّلَاةُ عَلَى النَّبِيّ",
+   "img": "dua-salah-salawat-2.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits in prayer with a small warmly lit house beside the distant dome of light. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 23,
+   "slug": "salah-before-salam/1",
+   "chapter": "salah-before-salam",
+   "chapter_en": "Before the Closing Salam",
+   "chapter_ar": "دُعَاءٌ قَبْلَ السَّلَام",
+   "img": "dua-salah-before-salam-1.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits at the end of the prayer with four soft shelters of light around the mat. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 24,
+   "slug": "salah-before-salam/2",
+   "chapter": "salah-before-salam",
+   "chapter_en": "Before the Closing Salam",
+   "chapter_ar": "دُعَاءٌ قَبْلَ السَّلَام",
+   "img": "dua-salah-before-salam-2.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits with open palms and his head slightly lowered, a gentle rain of light falling around him. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 25,
+   "slug": "salah-before-salam/3",
+   "chapter": "salah-before-salam",
+   "chapter_en": "Before the Closing Salam",
+   "chapter_ar": "دُعَاءٌ قَبْلَ السَّلَام",
+   "img": "dua-salah-before-salam-3.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits in prayer with a glowing heart, a small clock face of light and open hands. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 26,
+   "slug": "salah-before-salam/4",
+   "chapter": "salah-before-salam",
+   "chapter_en": "Before the Closing Salam",
+   "chapter_ar": "دُعَاءٌ قَبْلَ السَّلَام",
+   "img": "dua-salah-before-salam-4.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits in prayer with a garden gate of light on one side and cool shade on the other. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 27,
+   "slug": "salah-before-salam/5",
+   "chapter": "salah-before-salam",
+   "chapter_en": "Before the Closing Salam",
+   "chapter_ar": "دُعَاءٌ قَبْلَ السَّلَام",
+   "img": "dua-salah-before-salam-5.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits in prayer inside a soft shield of light, the room calm and ordinary, nothing frightening. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 28,
+   "slug": "salah-before-salam/6",
+   "chapter": "salah-before-salam",
+   "chapter_en": "Before the Closing Salam",
+   "chapter_ar": "دُعَاءٌ قَبْلَ السَّلَام",
+   "img": "dua-salah-before-salam-6.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits in prayer with light flowing along the mat from behind him and on ahead of him. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 29,
+   "slug": "salah-before-salam/7",
+   "chapter": "salah-before-salam",
+   "chapter_en": "Before the Closing Salam",
+   "chapter_ar": "دُعَاءٌ قَبْلَ السَّلَام",
+   "img": "dua-salah-before-salam-7.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits in prayer with a small closed purse on one side and a shield of light on the other. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 30,
+   "slug": "salah-before-salam/8",
+   "chapter": "salah-before-salam",
+   "chapter_en": "Before the Closing Salam",
+   "chapter_ar": "دُعَاءٌ قَبْلَ السَّلَام",
+   "img": "dua-salah-before-salam-8.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy stands under a tree of light, half of him in warm sun and half in cool shade. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 31,
+   "slug": "salah-before-salam/9",
+   "chapter": "salah-before-salam",
+   "chapter_en": "Before the Closing Salam",
+   "chapter_ar": "دُعَاءٌ قَبْلَ السَّلَام",
+   "img": "dua-salah-before-salam-9.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy stands in prayer with one great sun of light in a clear sky, and nothing else in the sky. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 32,
+   "slug": "salah-before-salam/10",
+   "chapter": "salah-before-salam",
+   "chapter_en": "Before the Closing Salam",
+   "chapter_ar": "دُعَاءٌ قَبْلَ السَّلَام",
+   "img": "dua-salah-before-salam-10.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy stands in prayer with an open book of light beside him and rays rising from its pages. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 33,
+   "slug": "salah-before-salam/11",
+   "chapter": "salah-before-salam",
+   "chapter_en": "Before the Closing Salam",
+   "chapter_ar": "دُعَاءٌ قَبْلَ السَّلَام",
+   "img": "dua-salah-before-salam-11.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy stands in prayer with one finger raised in witness and a wide clear sky behind him. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 34,
+   "slug": "salah-after/1",
+   "chapter": "salah-after",
+   "chapter_en": "After the Prayer",
+   "chapter_ar": "أَذْكَارٌ بَعْدَ الصَّلَاة",
+   "img": "dua-salah-after-1.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits on the mat just after finishing the prayer, lips parted in forgiveness, three small glows of light beside him. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 35,
+   "slug": "salah-after/2",
+   "chapter": "salah-after",
+   "chapter_en": "After the Prayer",
+   "chapter_ar": "أَذْكَارٌ بَعْدَ الصَّلَاة",
+   "img": "dua-salah-after-2.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits after the prayer with open hands, and two white doves of light near the window. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 36,
+   "slug": "salah-after/3",
+   "chapter": "salah-after",
+   "chapter_en": "After the Prayer",
+   "chapter_ar": "أَذْكَارٌ بَعْدَ الصَّلَاة",
+   "img": "dua-salah-after-3.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits after the prayer with ten small golden lights circling the mat. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 37,
+   "slug": "salah-after/4",
+   "chapter": "salah-after",
+   "chapter_en": "After the Prayer",
+   "chapter_ar": "أَذْكَارٌ بَعْدَ الصَّلَاة",
+   "img": "dua-salah-after-4.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits after the prayer with a single bright line of light crossing the room above him. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 38,
+   "slug": "salah-after/5",
+   "chapter": "salah-after",
+   "chapter_en": "After the Prayer",
+   "chapter_ar": "أَذْكَارٌ بَعْدَ الصَّلَاة",
+   "img": "dua-salah-after-5.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy sits after the dawn prayer in early morning light, an open book, a small basket of fruit and the prayer mat folded beside him. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 39,
+   "slug": "salah-qunut/1",
+   "chapter": "salah-qunut",
+   "chapter_en": "Qunut in the Witr Prayer",
+   "chapter_ar": "الْقُنُوتُ فِي الْوِتْر",
+   "img": "dua-salah-qunut-1.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy stands in the qunut of the witr prayer with both hands raised, and a path of light leads on ahead of him. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  },
+  {
+   "n": 40,
+   "slug": "salah-qunut/2",
+   "chapter": "salah-qunut",
+   "chapter_en": "Qunut in the Witr Prayer",
+   "chapter_ar": "الْقُنُوتُ فِي الْوِتْر",
+   "img": "dua-salah-qunut-2.jpg",
+   "prompt": "Warm 2D storybook illustration, same look as the existing duas cards on the site: a young Muslim boy about eight years old, dark hair, white kufi and a plain white thobe, clean soft linework, warm cream and gold palette with deep green accents, gentle sunlight and soft shadows, calm and dignified mood, no text anywhere in the image. The boy stands in qunut with both hands raised, half of the scene in warm light and half in soft shadow, calm and full of awe. No text, no lettering, no numbers, no logos, no watermarks, no speech bubbles. No depiction of Allah, of the Prophet, of angels or of any prophet as a figure. No women in the image. No frightening or violent content. One boy, centered, praying on a green prayer rug with gold pattern in a sunlit room unless the scene says otherwise."
+  }
+ ]
+}
