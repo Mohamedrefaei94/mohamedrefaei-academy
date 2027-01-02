@@ -12,6 +12,10 @@
   var marks = load(MARKS, []);
   var SIZES = [1, 1.12, 1.26, 1.45];
   var JUZ_AR = ["الجزء الأول","الجزء الثاني","الجزء الثالث","الجزء الرابع","الجزء الخامس","الجزء السادس","الجزء السابع","الجزء الثامن","الجزء التاسع","الجزء العاشر","الجزء الحادي عشر","الجزء الثاني عشر","الجزء الثالث عشر","الجزء الرابع عشر","الجزء الخامس عشر","الجزء السادس عشر","الجزء السابع عشر","الجزء الثامن عشر","الجزء التاسع عشر","الجزء العشرون","الجزء الحادي والعشرون","الجزء الثاني والعشرون","الجزء الثالث والعشرون","الجزء الرابع والعشرون","الجزء الخامس والعشرون","الجزء السادس والعشرون","الجزء السابع والعشرون","الجزء الثامن والعشرون","الجزء التاسع والعشرون","الجزء الثلاثون"];
+  // first page of each juz / hizb in the Madinah mushaf (verified against the page files:
+  // every one of these pages contains that juz/hizb opening verse)
+  var JUZ_PAGES = [1,22,42,62,82,102,121,142,162,182,201,222,242,262,282,302,322,342,362,382,402,422,442,462,482,502,522,542,562,582];
+  var HIZB_PAGES = [1,11,22,32,42,51,62,72,82,92,102,112,121,132,142,151,162,173,182,192,201,212,222,231,242,252,262,272,282,292,302,312,322,332,342,352,362,371,382,392,402,413,422,431,442,451,462,472,482,491,502,513,522,531,542,553,562,572,582,591];
 
   function $(s, r) { return (r || document).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
@@ -125,34 +129,69 @@
   /* ------------------------------------------------------------ swipe */
   var suppressClick = false;
   function wireSwipe() {
-    var stage = $("#stage"), startX = 0, startY = 0, dx = 0, dragging = false, moved = false;
-    var wrap = $("#pagewrap");
-    // pointer drag (mouse, pen and touch all come through pointer events)
-    stage.addEventListener("pointerdown", function (e) {
-      if (e.target.closest(".arrow") || e.pointerType === "mouse" && e.button !== 0) return;
-      dragging = true; moved = false; dx = 0; startX = e.clientX; startY = e.clientY;
-      try { stage.setPointerCapture(e.pointerId); } catch (err) {}
+    var stage = $("#stage"), wrap = $("#pagewrap");
+    var startX = 0, startY = 0, dx = 0, dy = 0, dragging = false, moved = false, axis = null;
+    var THRESH = 55;   // px the finger has to travel sideways to turn the page
+    var LOCK = 10;     // px before the gesture decides: sideways or vertical scroll
+    function isArrow(el) { return !!(el && el.closest && el.closest(".arrow")); }
+    function onDown(x, y) {
+      if (dragging) return;
+      dragging = true; moved = false; axis = null; dx = 0; dy = 0;
+      startX = x; startY = y;
       wrap.style.transition = "none";
-    });
-    stage.addEventListener("pointermove", function (e) {
+      stage.classList.add("dragging");
+    }
+    function onMove(x, y) {
       if (!dragging) return;
-      dx = e.clientX - startX;
-      var dy = e.clientY - startY;
-      if (Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy)) {
-        moved = true;
-        wrap.style.transform = "translateX(" + (dx * 0.55) + "px)";
+      dx = x - startX; dy = y - startY;
+      if (!axis) {
+        if (Math.abs(dx) > LOCK && Math.abs(dx) > Math.abs(dy) * 1.1) axis = "h";
+        else if (Math.abs(dy) > LOCK && Math.abs(dy) >= Math.abs(dx)) axis = "v";
       }
-    });
-    function endDrag() {
+      if (axis === "h") { moved = true; wrap.style.transform = "translateX(" + (dx * 0.55) + "px)"; }
+    }
+    function onEnd() {
       if (!dragging) return;
       dragging = false;
+      stage.classList.remove("dragging");
       wrap.style.transition = "transform .2s ease-out";
       wrap.style.transform = "";
-      if (moved && Math.abs(dx) > 55) { go(dx < 0 ? page + 1 : page - 1); suppressClick = true; setTimeout(function () { suppressClick = false; }, 350); }
-      else if (moved) { suppressClick = true; setTimeout(function () { suppressClick = false; }, 350); }
+      if (axis === "h" && Math.abs(dx) >= THRESH) go(dx < 0 ? page + 1 : page - 1);
+      if (moved) { suppressClick = true; setTimeout(function () { suppressClick = false; }, 400); }
+      axis = null; dx = 0; dy = 0;
     }
-    stage.addEventListener("pointerup", endDrag);
-    stage.addEventListener("pointercancel", endDrag);
+
+    if (window.PointerEvent) {
+      // one path covers finger, pen and mouse drag
+      stage.addEventListener("pointerdown", function (e) {
+        if (e.pointerType === "mouse" && e.button !== 0) return;
+        if (isArrow(e.target)) return;
+        onDown(e.clientX, e.clientY);
+        try { stage.setPointerCapture(e.pointerId); } catch (err) {}
+      });
+      stage.addEventListener("pointermove", function (e) { onMove(e.clientX, e.clientY); });
+      stage.addEventListener("pointerup", onEnd);
+      stage.addEventListener("pointercancel", onEnd);
+    } else {
+      // fallback for browsers without pointer events
+      stage.addEventListener("touchstart", function (e) {
+        if (isArrow(e.target) || e.touches.length !== 1) return;
+        onDown(e.touches[0].clientX, e.touches[0].clientY);
+      }, { passive: true });
+      stage.addEventListener("touchmove", function (e) {
+        if (e.touches.length !== 1) return;
+        onMove(e.touches[0].clientX, e.touches[0].clientY);
+      }, { passive: true });
+      stage.addEventListener("touchend", onEnd, { passive: true });
+      stage.addEventListener("touchcancel", onEnd, { passive: true });
+      var mouseDown = false;
+      stage.addEventListener("mousedown", function (e) {
+        if (e.button !== 0 || isArrow(e.target)) return;
+        mouseDown = true; onDown(e.clientX, e.clientY);
+      });
+      window.addEventListener("mousemove", function (e) { if (mouseDown) onMove(e.clientX, e.clientY); });
+      window.addEventListener("mouseup", function () { if (mouseDown) { mouseDown = false; onEnd(); } });
+    }
   }
 
   /* ------------------------------------------------------------ ayah selection + marks */
@@ -227,26 +266,14 @@
           '<span class="t"><b>سورة ' + c.ar + "</b><em>" + c.en + " · " + arNum(c.count) + " آية</em></span></div>";
       }).join("");
     } else if (tab === "juz") {
-      var byJuz = {};
-      Object.keys(index.pages).forEach(function (p) {
-        var j = index.pages[p].j;
-        if (!byJuz[j]) byJuz[j] = parseInt(p, 10);
-        else byJuz[j] = Math.min(byJuz[j], parseInt(p, 10));
-      });
-      html = Object.keys(byJuz).sort(function (a, b) { return a - b; }).map(function (j) {
-        return '<div class="row" data-p="' + byJuz[j] + '"><span class="n">' + arNum(j) + "</span>" +
-          '<span class="t"><b>' + (JUZ_AR[j - 1] || ("الجزء " + arNum(j))) + "</b><em>صفحة " + arNum(byJuz[j]) + "</em></span></div>";
+      html = JUZ_PAGES.map(function (p, i) {
+        return '<div class="row" data-p="' + p + '"><span class="n">' + arNum(i + 1) + "</span>" +
+          '<span class="t"><b>' + (JUZ_AR[i] || ("الجزء " + arNum(i + 1))) + "</b><em>صفحة " + arNum(p) + "</em></span></div>";
       }).join("");
     } else {
-      var byH = {};
-      Object.keys(index.pages).forEach(function (p) {
-        var h = index.pages[p].h;
-        if (!byH[h]) byH[h] = parseInt(p, 10);
-        else byH[h] = Math.min(byH[h], parseInt(p, 10));
-      });
-      html = Object.keys(byH).sort(function (a, b) { return a - b; }).map(function (h) {
-        return '<div class="row" data-p="' + byH[h] + '"><span class="n">' + arNum(h) + "</span>" +
-          '<span class="t"><b>الحزب ' + arNum(h) + "</b><em>صفحة " + arNum(byH[h]) + "</em></span></div>";
+      html = HIZB_PAGES.map(function (p, i) {
+        return '<div class="row" data-p="' + p + '"><span class="n">' + arNum(i + 1) + "</span>" +
+          '<span class="t"><b>الحزب ' + arNum(i + 1) + "</b><em>صفحة " + arNum(p) + "</em></span></div>";
       }).join("");
     }
     box.innerHTML = html;
